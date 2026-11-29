@@ -1,0 +1,107 @@
+{
+  "id": "n4-noni-youto",
+  "level": "N4",
+  "order": 56,
+  "title": "～のに (dùng để)",
+  "pattern": "V(thể từ điển) のに ＋ つかいます／べんりです／かかります",
+  "meaning_vi": "Dùng để / cần (thời gian, tiền) để V",
+  "explanation": [
+    {
+      "heading": "Cách dùng",
+      "body": "V(từ điển) のに biến động từ thành một “mục đích sử dụng”. Đi với: つかいます (dùng để), べんりです (tiện để), いいです (tốt để), やくに たちます, và với thời gian / tiền: かかります. Ví dụ: はさみは かみを きるのに つかいます. この ほんを よむのに みっか かかりました."
+    },
+    {
+      "heading": "Lưu ý",
+      "body": "のに này khác hẳn ～のに “vậy mà” (bài 55): ở đây vế sau là nhận xét về công dụng, chi phí, thời gian. Có thể thay bằng ～ために khi nói về mục đích, nhưng với つかいます, かかります thì のに tự nhiên hơn. Danh từ hóa động từ: dùng thể từ điển, không dùng thể ます."
+    }
+  ],
+  "notes": [
+    "Với danh từ thì dùng N に つかいます: この ナイフは りょうりに つかいます (dao này dùng để nấu ăn)."
+  ],
+  "examples": [
+    {
+      "ja": "はさみは 紙を 切るのに 使います。",
+      "ruby": "はさみは 紙[かみ]を 切[き]るのに 使[つか]います。",
+      "vi": "Kéo dùng để cắt giấy."
+    },
+    {
+      "ja": "この 道は 駅へ 行くのに べんりです。",
+      "ruby": "この 道[みち]は 駅[えき]へ 行[い]くのに べんりです。",
+      "vi": "Con đường này tiện để đi ra ga."
+    },
+    {
+      "ja": "この アプリは 日本語を 勉強するのに 使います。",
+      "ruby": "この アプリは 日本語[にほんご]を 勉強[べんきょう]するのに 使[つか]います。",
+      "vi": "Ứng dụng này dùng để học tiếng Nhật."
+    },
+    {
+      "ja": "この 本を 読むのに 三日 かかりました。",
+      "ruby": "この 本[ほん]を 読[よ]むのに 三日[みっか] かかりました。",
+      "vi": "Tôi mất ba ngày để đọc cuốn sách này."
+    }
+  ],
+  "exercises": [
+    {
+      "type": "cloze",
+      "prompt_ja": "このほんを よむ のに みっか ＿＿。",
+      "answer": "かかりました",
+      "choices": [
+        "かかりました",
+        "ありました",
+        "しました",
+        "なりました"
+      ],
+      "vi": "Tôi mất ba ngày để đọc cuốn sách này."
+    },
+    {
+      "type": "cloze",
+      "prompt_ja": "このじしょは にほんごを べんきょうする＿＿ べんりです。",
+      "answer": "のに",
+      "choices": [
+        "のに",
+        "ので",
+        "のを",
+        "のと"
+      ],
+      "vi": "Từ điển này tiện để học tiếng Nhật."
+    },
+    {
+      "type": "cloze",
+      "prompt_ja": "はさみは かみ＿＿ きるのに つかいます。",
+      "answer": "を",
+      "choices": [
+        "を",
+        "に",
+        "で",
+        "が"
+      ],
+      "vi": "Kéo dùng để cắt giấy."
+    },
+    {
+      "type": "cloze",
+      "prompt_ja": "にほんで すむ のに、いくらぐらい ＿＿ か。",
+      "answer": "かかります",
+      "choices": [
+        "かかります",
+        "あります",
+        "します",
+        "なります"
+      ],
+      "vi": "Sống ở Nhật thì tốn khoảng bao nhiêu tiền?"
+    },
+    {
+      "type": "cloze",
+      "prompt_ja": "ペンは なまえを ＿＿ のに つかいます。",
+      "answer": "かく",
+      "choices": [
+        "かく",
+        "かいた",
+        "かいて",
+        "かき"
+      ],
+      "vi": "Bút dùng để viết tên."
+    }
+  ],
+  "trang_thai": "nhap",
+  "nguoi_bien_soan": "nháp tự động, chờ tác giả duyệt"
+}

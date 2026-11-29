@@ -1,0 +1,107 @@
+{
+  "id": "n4-sou-denbun",
+  "level": "N4",
+  "order": 30,
+  "title": "～そうです (nghe nói)",
+  "pattern": "thể thường + そうです ／ N, Aな (thể thường: だ) + そうです",
+  "meaning_vi": "Nghe nói rằng ...",
+  "explanation": [
+    {
+      "heading": "Cách dùng",
+      "body": "Truyền đạt thông tin mình nghe được từ người khác, báo, tin tức: あしたは あめだそうです. Thường mở đầu bằng nguồn tin: ～に よると, ～の はなしでは. Danh từ và tính từ な giữ だ trước そうです."
+    },
+    {
+      "heading": "Lưu ý",
+      "body": "So với ～そうです (trông có vẻ): あめが ふりそうです = nhìn trời thấy sắp mưa (gắn vào gốc từ); あめが ふるそうです = nghe nói sẽ mưa (gắn vào thể thường). Phủ định nghe nói dùng thể thường: おいしくないそうです."
+    }
+  ],
+  "notes": [
+    "Người nói chỉ truyền lại tin, không khẳng định đúng sai; vì vậy câu hợp với tin tức, lời kể của người khác."
+  ],
+  "examples": [
+    {
+      "ja": "ニュースに よると、あしたは 雨だそうです。",
+      "ruby": "ニュースに よると、あしたは 雨[あめ]だそうです。",
+      "vi": "Theo bản tin, ngày mai trời sẽ mưa."
+    },
+    {
+      "ja": "先生の 話では、この 店の ラーメンは おいしいそうです。",
+      "ruby": "先生[せんせい]の 話[はなし]では、この 店[みせ]の ラーメンは おいしいそうです。",
+      "vi": "Nghe thầy giáo nói, mì ramen ở quán này rất ngon."
+    },
+    {
+      "ja": "友だちの 話では、東京は 物が 高いそうです。",
+      "ruby": "友[とも]だちの 話[はなし]では、東京[とうきょう]は 物[もの]が 高[たか]いそうです。",
+      "vi": "Nghe bạn nói, ở Tokyo đồ đạc đắt."
+    },
+    {
+      "ja": "ナムさんは 来月 国へ 帰るそうです。",
+      "ruby": "ナムさんは 来月[らいげつ] 国[くに]へ 帰[かえ]るそうです。",
+      "vi": "Nghe nói tháng sau anh Nam sẽ về nước."
+    }
+  ],
+  "exercises": [
+    {
+      "type": "cloze",
+      "prompt_ja": "ニュースに よると、あした あめが ＿＿そうです。",
+      "answer": "ふる",
+      "choices": [
+        "ふる",
+        "ふり",
+        "ふって",
+        "ふれ"
+      ],
+      "vi": "Theo bản tin, ngày mai trời sẽ mưa."
+    },
+    {
+      "type": "cloze",
+      "prompt_ja": "ナムさんの はなしでは、らいげつ くにへ ＿＿そうです。",
+      "answer": "かえる",
+      "choices": [
+        "かえる",
+        "かえり",
+        "かえって",
+        "かえれ"
+      ],
+      "vi": "Nghe anh Nam nói, tháng sau anh ấy sẽ về nước."
+    },
+    {
+      "type": "cloze",
+      "prompt_ja": "ニュースに よると、あしたは あめ＿＿そうです。",
+      "answer": "だ",
+      "choices": [
+        "だ",
+        "な",
+        "の",
+        "で"
+      ],
+      "vi": "Theo bản tin, ngày mai trời sẽ mưa."
+    },
+    {
+      "type": "cloze",
+      "prompt_ja": "せんせいの はなしでは、らいしゅうの テストは むずかしくない＿＿。",
+      "answer": "そうです",
+      "choices": [
+        "そうです",
+        "だそうです",
+        "なそうです",
+        "でそうです"
+      ],
+      "vi": "Nghe thầy nói, bài kiểm tra tuần sau không khó."
+    },
+    {
+      "type": "cloze",
+      "prompt_ja": "ともだちの はなしでは、とうきょうは ものが たかい＿＿。",
+      "answer": "そうです",
+      "choices": [
+        "そうです",
+        "だそうです",
+        "なそうです",
+        "でそうです"
+      ],
+      "vi": "Nghe bạn nói, ở Tokyo đồ đạc đắt."
+    }
+  ],
+  "trang_thai": "nhap",
+  "nguoi_bien_soan": "nháp tự động, chờ tác giả duyệt"
+}

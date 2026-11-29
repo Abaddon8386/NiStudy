@@ -1,0 +1,107 @@
+{
+  "id": "n4-toka",
+  "level": "N4",
+  "order": 72,
+  "title": "～とか",
+  "pattern": "N とか N とか ／ V とか V とか",
+  "meaning_vi": "Nào là… nào là…, ví dụ như… (liệt kê, văn nói)",
+  "explanation": [
+    {
+      "heading": "Cách dùng",
+      "body": "Liệt kê một vài ví dụ trong nhiều thứ, giọng thân mật. Với danh từ: りんごとか バナナとか. Với động từ: えいがを みるとか、かいものに いくとか. Thường lặp とか sau mỗi mục; mục cuối cũng có とか. Sau đó là phần tóm tắt: すきです, します, おおいです."
+    },
+    {
+      "heading": "Lưu ý",
+      "body": "So với ～や (N5): や liệt kê danh từ và có thể kết bằng など, dùng được cả lời nói và văn viết; とか thân mật hơn, dùng được cả với động từ và tính từ. Không dùng とか trong văn bản trang trọng hay bài thi viết. Không dùng とか để liệt kê trọn vẹn (đó là と)."
+    }
+  ],
+  "notes": [
+    "Có thể chỉ nêu một mục rồi dừng, hàm ý “và những thứ tương tự”: コーヒーとか のみます。"
+  ],
+  "examples": [
+    {
+      "ja": "休みの 日は、映画を 見るとか、ともだちと 買い物に 行くとか します。",
+      "ruby": "休[やす]みの 日[ひ]は、映画[えいが]を 見[み]るとか、ともだちと 買[か]い物[もの]に 行[い]くとか します。",
+      "vi": "Ngày nghỉ tôi hay xem phim, hoặc đi mua sắm với bạn."
+    },
+    {
+      "ja": "くだものは りんごとか バナナとかが すきです。",
+      "ruby": "くだものは りんごとか バナナとかが すきです。",
+      "vi": "Về trái cây, tôi thích táo, chuối và những thứ như vậy."
+    },
+    {
+      "ja": "日本の 食べ物では、すしとか ラーメンとかが 人気です。",
+      "ruby": "日本[にほん]の 食[た]べ物[もの]では、すしとか ラーメンとかが 人気[にんき]です。",
+      "vi": "Trong đồ ăn Nhật, sushi hay ramen khá được ưa chuộng."
+    },
+    {
+      "ja": "クラスには ミンさんとか リンさんとか、ベトナムの 学生が 多いです。",
+      "ruby": "クラスには ミンさんとか リンさんとか、ベトナムの 学生[がくせい]が 多[おお]いです。",
+      "vi": "Lớp có nhiều học sinh Việt Nam như Minh, Linh…"
+    }
+  ],
+  "exercises": [
+    {
+      "type": "cloze",
+      "prompt_ja": "りんご＿＿、バナナとか、よく たべます。",
+      "answer": "とか",
+      "choices": [
+        "とか",
+        "へ",
+        "と",
+        "も"
+      ],
+      "vi": "Tôi hay ăn táo, chuối…"
+    },
+    {
+      "type": "cloze",
+      "prompt_ja": "すしとか ラーメンと＿＿ が にんきです。",
+      "answer": "か",
+      "choices": [
+        "か",
+        "は",
+        "も",
+        "を"
+      ],
+      "vi": "Sushi hay ramen được ưa chuộng."
+    },
+    {
+      "type": "cloze",
+      "prompt_ja": "えいがを みるとか、かいものに いくとか ＿＿。",
+      "answer": "します",
+      "choices": [
+        "します",
+        "あります",
+        "なります",
+        "います"
+      ],
+      "vi": "Tôi hay xem phim, hoặc đi mua sắm."
+    },
+    {
+      "type": "cloze",
+      "prompt_ja": "ミンさん＿＿ リンさんとか、ベトナムの ひとが おおいです。",
+      "answer": "とか",
+      "choices": [
+        "とか",
+        "とは",
+        "には",
+        "でも"
+      ],
+      "vi": "Có nhiều người Việt như Minh, Linh…"
+    },
+    {
+      "type": "cloze",
+      "prompt_ja": "しゅみは テニスとか サッカー＿＿ です。",
+      "answer": "とか",
+      "choices": [
+        "とか",
+        "とは",
+        "でも",
+        "には"
+      ],
+      "vi": "Sở thích của tôi là quần vợt, bóng đá…"
+    }
+  ],
+  "trang_thai": "nhap",
+  "nguoi_bien_soan": "nháp tự động, chờ tác giả duyệt"
+}

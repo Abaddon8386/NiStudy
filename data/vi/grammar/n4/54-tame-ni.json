@@ -1,0 +1,107 @@
+{
+  "id": "n4-tame-ni",
+  "level": "N4",
+  "order": 54,
+  "title": "～ために",
+  "pattern": "V(thể từ điển) ために ／ N の ために",
+  "meaning_vi": "Để, vì (mục đích hoặc lợi ích); vì (nguyên nhân, với N)",
+  "explanation": [
+    {
+      "heading": "Cách dùng",
+      "body": "Mục đích: V(từ điển) ために + hành động. Hai vế cùng chủ ngữ và vế trước là hành động có ý chí: にほんへ いく ために、おかねを ためて います。 Vì ai / vì cái gì: N の ために: かぞくの ために、はたらきます。 Nguyên nhân (thường là việc không hay, văn viết): びょうきの ために、かいしゃを やすみました。"
+    },
+    {
+      "heading": "Lưu ý",
+      "body": "Không dùng ために với thể khả năng hay vế trước không có ý chí: dùng ように (bài 53). Không nói “いくのために”: động từ nối thẳng, danh từ cần の. Khi là nguyên nhân thì vế sau là việc đã xảy ra (không phải mệnh lệnh hay ý chí)."
+    }
+  ],
+  "notes": [
+    "Với lý do trong hội thoại hằng ngày, người Nhật hay dùng ～から／～ので hơn ～ために."
+  ],
+  "examples": [
+    {
+      "ja": "日本へ 行くために、お金を ためて います。",
+      "ruby": "日本[にほん]へ 行[い]くために、お金[かね]を ためて います。",
+      "vi": "Để đi Nhật, tôi đang để dành tiền."
+    },
+    {
+      "ja": "家族の ために、毎日 はたらいて います。",
+      "ruby": "家族[かぞく]の ために、毎日[まいにち] はたらいて います。",
+      "vi": "Tôi làm việc mỗi ngày vì gia đình."
+    },
+    {
+      "ja": "病気の ために、会社を 休みました。",
+      "ruby": "病気[びょうき]の ために、会社[かいしゃ]を 休[やす]みました。",
+      "vi": "Vì bị bệnh nên tôi đã nghỉ làm."
+    },
+    {
+      "ja": "車を 買うために、アルバイトを して います。",
+      "ruby": "車[くるま]を 買[か]うために、アルバイトを して います。",
+      "vi": "Để mua xe, tôi đang làm thêm."
+    }
+  ],
+  "exercises": [
+    {
+      "type": "cloze",
+      "prompt_ja": "にほんで はたらく＿＿、にほんごを べんきょうして います。",
+      "answer": "ために",
+      "choices": [
+        "ために",
+        "ように",
+        "ところに",
+        "ことに"
+      ],
+      "vi": "Để làm việc ở Nhật, tôi đang học tiếng Nhật."
+    },
+    {
+      "type": "cloze",
+      "prompt_ja": "かぞく＿＿ ために、まいにち はたらいて います。",
+      "answer": "の",
+      "choices": [
+        "の",
+        "が",
+        "を",
+        "に"
+      ],
+      "vi": "Tôi làm việc mỗi ngày vì gia đình."
+    },
+    {
+      "type": "cloze",
+      "prompt_ja": "きのう、びょうきの ために、がっこうを ＿＿。",
+      "answer": "やすみました",
+      "choices": [
+        "やすみました",
+        "やすみます",
+        "やすみたいです",
+        "やすみません"
+      ],
+      "vi": "Hôm qua vì bị bệnh nên tôi đã nghỉ học."
+    },
+    {
+      "type": "cloze",
+      "prompt_ja": "くるまを かう ＿＿、アルバイトを して います。",
+      "answer": "ために",
+      "choices": [
+        "ために",
+        "ように",
+        "ことに",
+        "ことが"
+      ],
+      "vi": "Để mua xe, tôi đang làm thêm."
+    },
+    {
+      "type": "cloze",
+      "prompt_ja": "ともだちに あう ＿＿、えきへ いきます。",
+      "answer": "ために",
+      "choices": [
+        "ために",
+        "ように",
+        "ところに",
+        "ことに"
+      ],
+      "vi": "Tôi đến ga để gặp bạn."
+    }
+  ],
+  "trang_thai": "nhap",
+  "nguoi_bien_soan": "nháp tự động, chờ tác giả duyệt"
+}

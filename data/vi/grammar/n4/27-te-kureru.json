@@ -1,0 +1,107 @@
+{
+  "id": "n4-te-kureru",
+  "level": "N4",
+  "order": 27,
+  "title": "～てくれます",
+  "pattern": "N1 は (わたしに) V(thể て) くれます",
+  "meaning_vi": "N1 làm giúp (tôi / người nhà tôi), thể hiện lòng biết ơn",
+  "explanation": [
+    {
+      "heading": "Cách dùng",
+      "body": "Người làm là chủ ngữ, người được giúp là mình hoặc người trong nhà mình (thường lược わたしに). Câu mang cảm giác biết ơn: ともだちが えきまで おくって くれました."
+    },
+    {
+      "heading": "Lưu ý",
+      "body": "So với てあげます: てあげます là mình làm giúp người khác, てくれます là người khác làm giúp mình. Người Việt hay dịch cả hai thành “giúp”, nên hãy nhìn ai là người nhận lợi ích. Không nói ×ともだちは わたしに おしえて あげました."
+    }
+  ],
+  "notes": [
+    "Có thể đổi góc nhìn sang てもらいます: ともだちが おしえて くれました = ともだちに おしえて もらいました."
+  ],
+  "examples": [
+    {
+      "ja": "友だちが 駅まで 車で 送って くれました。",
+      "ruby": "友[とも]だちが 駅[えき]まで 車[くるま]で 送[おく]って くれました。",
+      "vi": "Bạn đã chở tôi ra ga bằng ô tô."
+    },
+    {
+      "ja": "先生は 漢字の 読み方を 教えて くれました。",
+      "ruby": "先生[せんせい]は 漢字[かんじ]の 読[よ]み方[かた]を 教[おし]えて くれました。",
+      "vi": "Thầy giáo đã chỉ cho tôi cách đọc chữ Hán."
+    },
+    {
+      "ja": "母は 毎朝 おべんとうを 作って くれます。",
+      "ruby": "母[はは]は 毎朝[まいあさ] おべんとうを 作[つく]って くれます。",
+      "vi": "Mẹ làm cơm hộp cho tôi mỗi sáng."
+    },
+    {
+      "ja": "姉が わたしの 話を 聞いて くれました。",
+      "ruby": "姉[あね]が わたしの 話[はなし]を 聞[き]いて くれました。",
+      "vi": "Chị gái đã lắng nghe tôi nói."
+    }
+  ],
+  "exercises": [
+    {
+      "type": "cloze",
+      "prompt_ja": "ともだちが わたしを えきまで おくって ＿＿。",
+      "answer": "くれました",
+      "choices": [
+        "くれました",
+        "あげました",
+        "もらいました",
+        "ください"
+      ],
+      "vi": "Bạn đã đưa tôi ra ga."
+    },
+    {
+      "type": "cloze",
+      "prompt_ja": "せんせいは わたし＿＿ かんじを おしえて くれました。",
+      "answer": "に",
+      "choices": [
+        "に",
+        "を",
+        "で",
+        "と"
+      ],
+      "vi": "Thầy giáo đã dạy chữ Hán cho tôi."
+    },
+    {
+      "type": "cloze",
+      "prompt_ja": "ははは まいあさ わたしに おべんとうを つくって ＿＿。",
+      "answer": "くれます",
+      "choices": [
+        "くれます",
+        "あげます",
+        "もらいます",
+        "ください"
+      ],
+      "vi": "Mẹ làm cơm hộp cho tôi mỗi sáng."
+    },
+    {
+      "type": "cloze",
+      "prompt_ja": "あねが わたしの はなしを ＿＿ くれました。",
+      "answer": "きいて",
+      "choices": [
+        "きいて",
+        "きき",
+        "きく",
+        "きいた"
+      ],
+      "vi": "Chị gái đã lắng nghe tôi nói."
+    },
+    {
+      "type": "cloze",
+      "prompt_ja": "きのう ともだちが うちに きて ＿＿。",
+      "answer": "くれました",
+      "choices": [
+        "くれました",
+        "あげました",
+        "もらいました",
+        "いました"
+      ],
+      "vi": "Hôm qua bạn đã đến nhà tôi chơi (làm tôi vui)."
+    }
+  ],
+  "trang_thai": "nhap",
+  "nguoi_bien_soan": "nháp tự động, chờ tác giả duyệt"
+}

@@ -1,0 +1,107 @@
+{
+  "id": "n4-you-ni-suru",
+  "level": "N4",
+  "order": 51,
+  "title": "～ようにします",
+  "pattern": "V(thể từ điển / thể ない) ように します",
+  "meaning_vi": "Cố gắng (làm / không làm) V",
+  "explanation": [
+    {
+      "heading": "Cách dùng",
+      "body": "Diễn tả nỗ lực đều đặn để giữ thói quen hoặc đạt một trạng thái. ようにしています: hiện đang cố gắng duy trì (thói quen). ようにします: từ giờ sẽ cố gắng. Có thể dùng thể ない: おそく たべないように しています (cố không ăn muộn)."
+    },
+    {
+      "heading": "Lưu ý",
+      "body": "ようにする là “cố gắng”, còn ことにする là “quyết định hẳn”. Ví dụ まいにち やさいを たべるように しています (cố ăn rau mỗi ngày) mềm hơn ことに しています (đã đặt quy tắc). Người Việt hay quên ように mà nói thẳng ～するします: sai."
+    }
+  ],
+  "notes": [
+    "Dùng ～ようにして ください để khuyên người khác “hãy cố gắng…”: はやく ねるように して ください。"
+  ],
+  "examples": [
+    {
+      "ja": "毎日、やさいを 食べるようにしています。",
+      "ruby": "毎日[まいにち]、やさいを 食[た]べるようにしています。",
+      "vi": "Mỗi ngày tôi cố gắng ăn rau."
+    },
+    {
+      "ja": "夜は おそく 食べないようにしています。",
+      "ruby": "夜[よる]は おそく 食[た]べないようにしています。",
+      "vi": "Buổi tối tôi cố gắng không ăn muộn."
+    },
+    {
+      "ja": "あしたから 早く 起きるようにします。",
+      "ruby": "あしたから 早[はや]く 起[お]きるようにします。",
+      "vi": "Từ ngày mai tôi sẽ cố gắng dậy sớm."
+    },
+    {
+      "ja": "先生と 日本語で 話すようにしています。",
+      "ruby": "先生[せんせい]と 日本語[にほんご]で 話[はな]すようにしています。",
+      "vi": "Tôi cố gắng nói chuyện bằng tiếng Nhật với giáo viên."
+    }
+  ],
+  "exercises": [
+    {
+      "type": "cloze",
+      "prompt_ja": "まいにち やさいを たべる＿＿ して います。",
+      "answer": "ように",
+      "choices": [
+        "ように",
+        "ような",
+        "ようで",
+        "ようだ"
+      ],
+      "vi": "Mỗi ngày tôi cố gắng ăn rau."
+    },
+    {
+      "type": "cloze",
+      "prompt_ja": "よるは おそく ＿＿ ように して います。",
+      "answer": "たべない",
+      "choices": [
+        "たべない",
+        "たべた",
+        "たべて",
+        "たべます"
+      ],
+      "vi": "Buổi tối tôi cố gắng không ăn muộn."
+    },
+    {
+      "type": "cloze",
+      "prompt_ja": "あしたから はやく おきる ようにし＿＿。",
+      "answer": "ます",
+      "choices": [
+        "ます",
+        "ました",
+        "ません",
+        "でした"
+      ],
+      "vi": "Từ ngày mai tôi sẽ cố gắng dậy sớm."
+    },
+    {
+      "type": "cloze",
+      "prompt_ja": "にほんご＿＿ はなす ようにして います。",
+      "answer": "で",
+      "choices": [
+        "で",
+        "に",
+        "が",
+        "へ"
+      ],
+      "vi": "Tôi cố gắng nói bằng tiếng Nhật."
+    },
+    {
+      "type": "cloze",
+      "prompt_ja": "しゅくだいは まいにち ＿＿ ように して います。",
+      "answer": "する",
+      "choices": [
+        "する",
+        "した",
+        "して",
+        "しない"
+      ],
+      "vi": "Tôi cố gắng làm bài tập mỗi ngày."
+    }
+  ],
+  "trang_thai": "nhap",
+  "nguoi_bien_soan": "nháp tự động, chờ tác giả duyệt"
+}

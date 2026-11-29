@@ -1,0 +1,107 @@
+{
+  "id": "n4-aida",
+  "level": "N4",
+  "order": 44,
+  "title": "～間／～間に",
+  "pattern": "V ている／V(thể từ điển) 間 ／ 間に ／ N の 間 ／ Aい 間 ／ Aな + な 間",
+  "meaning_vi": "Trong suốt lúc ... / trong lúc ... (xảy ra việc khác)",
+  "explanation": [
+    {
+      "heading": "Cách dùng",
+      "body": "あいだ: trạng thái kéo dài suốt khoảng thời gian đó, hai việc cùng diễn ra: ははが かいものを して いる あいだ、わたしは ほんを よんで いました. あいだに: trong khoảng đó, một việc ngắn xảy ra một lần: こどもが ねて いる あいだに りょうりを つくります."
+    },
+    {
+      "heading": "Lưu ý",
+      "body": "Cách nhớ: あいだ + việc liên tục (đọc sách, ở lại, đợi), あいだに + việc xảy ra một lần (gọi điện, mua, nộp). Trước あいだ thường là dạng ている hoặc trạng thái. Danh từ thêm の: なつやすみの あいだ."
+    }
+  ],
+  "notes": [
+    "Ý “đến khi” là まで, còn あいだ là “trong suốt khoảng đó”; đừng nhầm hai từ."
+  ],
+  "examples": [
+    {
+      "ja": "母が 買い物を して いる 間、わたしは 本を 読んで いました。",
+      "ruby": "母[はは]が 買[か]い物[もの]を して いる 間[あいだ]、わたしは 本[ほん]を 読[よ]んで いました。",
+      "vi": "Trong lúc mẹ đang mua sắm, tôi đã đọc sách."
+    },
+    {
+      "ja": "夏休みの 間に 日本語を 勉強しました。",
+      "ruby": "夏[なつ]休[やす]みの 間[あいだ]に 日本語[にほんご]を 勉強[べんきょう]しました。",
+      "vi": "Trong kỳ nghỉ hè, tôi đã học tiếng Nhật."
+    },
+    {
+      "ja": "子どもが ねて いる 間に 料理を 作ります。",
+      "ruby": "子[こ]どもが ねて いる 間[あいだ]に 料理[りょうり]を 作[つく]ります。",
+      "vi": "Trong lúc con ngủ, tôi nấu ăn."
+    },
+    {
+      "ja": "日本に いる 間、毎日 日本語で 話しました。",
+      "ruby": "日本[にほん]に いる 間[あいだ]、毎日[まいにち] 日本語[にほんご]で 話[はな]しました。",
+      "vi": "Suốt thời gian ở Nhật, hằng ngày tôi nói tiếng Nhật."
+    }
+  ],
+  "exercises": [
+    {
+      "type": "cloze",
+      "prompt_ja": "ははが かいものを して いる＿＿、わたしは ほんを よんで いました。",
+      "answer": "あいだ",
+      "choices": [
+        "あいだ",
+        "あと",
+        "ところ",
+        "まえ"
+      ],
+      "vi": "Trong lúc mẹ đang mua sắm, tôi đã đọc sách."
+    },
+    {
+      "type": "cloze",
+      "prompt_ja": "なつやすみの ＿＿に にほんごを べんきょうしました。",
+      "answer": "あいだ",
+      "choices": [
+        "あいだ",
+        "まま",
+        "ため",
+        "はず"
+      ],
+      "vi": "Trong kỳ nghỉ hè, tôi đã học tiếng Nhật."
+    },
+    {
+      "type": "cloze",
+      "prompt_ja": "こどもが ねて いる あいだ＿＿ りょうりを つくります。",
+      "answer": "に",
+      "choices": [
+        "に",
+        "で",
+        "を",
+        "が"
+      ],
+      "vi": "Trong lúc con ngủ, tôi nấu ăn."
+    },
+    {
+      "type": "cloze",
+      "prompt_ja": "にほんに いる＿＿、まいにち にほんごで はなしました。",
+      "answer": "あいだ",
+      "choices": [
+        "あいだ",
+        "あいだに",
+        "あとで",
+        "まえに"
+      ],
+      "vi": "Suốt thời gian ở Nhật, hằng ngày tôi nói tiếng Nhật."
+    },
+    {
+      "type": "cloze",
+      "prompt_ja": "ひるやすみの ＿＿ ともだちに でんわを かけます。",
+      "answer": "あいだに",
+      "choices": [
+        "あいだに",
+        "あとで",
+        "ところに",
+        "まえに"
+      ],
+      "vi": "Trong giờ nghỉ trưa, tôi sẽ gọi điện cho bạn."
+    }
+  ],
+  "trang_thai": "nhap",
+  "nguoi_bien_soan": "nháp tự động, chờ tác giả duyệt"
+}

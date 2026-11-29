@@ -1,0 +1,107 @@
+{
+  "id": "n4-ta-bakari",
+  "level": "N4",
+  "order": 42,
+  "title": "～たばかりです",
+  "pattern": "V(thể た) ばかりです",
+  "meaning_vi": "Vừa mới làm gì (theo cảm nhận của người nói)",
+  "explanation": [
+    {
+      "heading": "Cách dùng",
+      "body": "Nói việc xảy ra chưa lâu, theo cảm giác của người nói. Khoảng thời gian có thể là vài phút hoặc vài tháng: せんげつ にほんに きた ばかりです. Trước danh từ dùng たばかりの: にほんに きた ばかりの ひと."
+    },
+    {
+      "heading": "Lưu ý",
+      "body": "So với たところです: たところ chỉ dùng cho việc vừa xong cách đây vài phút, còn たばかり dùng được cả khi đã qua một khoảng thời gian dài hơn nhưng người nói vẫn thấy “mới”. Vì vậy 先月 (tháng trước) đi với たばかり, không đi với たところ. Ngược lại, khi muốn nói “đúng lúc này vừa xong” thì dùng たところ."
+    }
+  ],
+  "notes": [
+    "Dạng hay gặp trong lời giải thích: まだ ～ばかりですから (vì mới … nên vẫn chưa …)."
+  ],
+  "examples": [
+    {
+      "ja": "日本に 来た ばかりです。",
+      "ruby": "日本[にほん]に 来[き]た ばかりです。",
+      "vi": "Tôi vừa mới đến Nhật."
+    },
+    {
+      "ja": "昼ごはんを 食べた ばかりですから、まだ おなかが いっぱいです。",
+      "ruby": "昼[ひる]ごはんを 食[た]べた ばかりですから、まだ おなかが いっぱいです。",
+      "vi": "Tôi vừa ăn cơm trưa xong nên vẫn còn no."
+    },
+    {
+      "ja": "この 車は 先月 買った ばかりです。",
+      "ruby": "この 車[くるま]は 先月[せんげつ] 買[か]った ばかりです。",
+      "vi": "Chiếc xe này tôi mới mua tháng trước."
+    },
+    {
+      "ja": "日本に 来た ばかりの 人は まだ 道を 知りません。",
+      "ruby": "日本[にほん]に 来[き]た ばかりの 人[ひと]は まだ 道[みち]を 知[し]りません。",
+      "vi": "Người mới đến Nhật vẫn chưa biết đường."
+    }
+  ],
+  "exercises": [
+    {
+      "type": "cloze",
+      "prompt_ja": "せんげつ にほんに きた＿＿です。",
+      "answer": "ばかり",
+      "choices": [
+        "ばかり",
+        "ところ",
+        "ほど",
+        "まで"
+      ],
+      "vi": "Tôi mới đến Nhật hồi tháng trước."
+    },
+    {
+      "type": "cloze",
+      "prompt_ja": "にほんに きた＿＿の ひとは まだ みちを しりません。",
+      "answer": "ばかり",
+      "choices": [
+        "ばかり",
+        "ところ",
+        "ほど",
+        "まで"
+      ],
+      "vi": "Người mới đến Nhật vẫn chưa biết đường."
+    },
+    {
+      "type": "cloze",
+      "prompt_ja": "この くるまは せんげつ ＿＿ ばかりです。",
+      "answer": "かった",
+      "choices": [
+        "かった",
+        "かう",
+        "かって",
+        "かい"
+      ],
+      "vi": "Chiếc xe này tôi mới mua tháng trước."
+    },
+    {
+      "type": "cloze",
+      "prompt_ja": "にほんに ＿＿ ばかりで、まだ なにも わかりません。",
+      "answer": "きた",
+      "choices": [
+        "きた",
+        "くる",
+        "きて",
+        "き"
+      ],
+      "vi": "Tôi mới đến Nhật nên vẫn chưa hiểu gì cả."
+    },
+    {
+      "type": "cloze",
+      "prompt_ja": "あさ ごはんを たべた ばかり＿＿、もう おなかが すきました。",
+      "answer": "なのに",
+      "choices": [
+        "なのに",
+        "ですから",
+        "ので",
+        "から"
+      ],
+      "vi": "Tôi vừa mới ăn sáng vậy mà đã đói bụng rồi."
+    }
+  ],
+  "trang_thai": "nhap",
+  "nguoi_bien_soan": "nháp tự động, chờ tác giả duyệt"
+}

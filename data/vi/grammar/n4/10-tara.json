@@ -1,0 +1,107 @@
+{
+  "id": "n4-tara",
+  "level": "N4",
+  "order": 10,
+  "title": "～たら",
+  "pattern": "V(thể た) ら ／ い-Adj(bỏ い)かったら ／ N, な-Adj + だったら",
+  "meaning_vi": "Nếu ～ thì ～ ／ Sau khi ～ thì ～",
+  "explanation": [
+    {
+      "heading": "Cách dùng",
+      "body": "Thêm ら vào thể た (thể quá khứ) để tạo vế điều kiện: 雨が ふったら、行きません。 Cũng dùng cho nghĩa “sau khi xong việc đó thì…”: 家に 帰ったら、すぐ 電話して ください。 Vế sau có thể là ý chí, lời nhờ hoặc rủ rê."
+    },
+    {
+      "heading": "Lưu ý",
+      "body": "Dù dùng thể た, ～たら không phải câu quá khứ; thì của câu do vế sau quyết định. Khác với ～と (kết quả tự nhiên), vế sau của ～たら tự do hơn. Phủ định: 行かなかったら, 安くなかったら. Danh từ: 雨だったら."
+    }
+  ],
+  "notes": [
+    "～たら là mẫu điều kiện dễ dùng nhất, khi chưa chắc nên dùng mẫu nào thì dùng ～たら."
+  ],
+  "examples": [
+    {
+      "ja": "家に 帰ったら、すぐ 電話して ください。",
+      "ruby": "家[いえ]に 帰[かえ]ったら、すぐ 電話[でんわ]して ください。",
+      "vi": "Về đến nhà thì hãy gọi điện ngay nhé."
+    },
+    {
+      "ja": "雨が ふったら、行きません。",
+      "ruby": "雨[あめ]が ふったら、行[い]きません。",
+      "vi": "Nếu trời mưa thì tôi sẽ không đi."
+    },
+    {
+      "ja": "安かったら、買います。",
+      "ruby": "安[やす]かったら、買[か]います。",
+      "vi": "Nếu rẻ thì tôi sẽ mua."
+    },
+    {
+      "ja": "仕事が 終わったら、いっしょに 食べませんか。",
+      "ruby": "仕事[しごと]が 終[お]わったら、いっしょに 食[た]べませんか。",
+      "vi": "Xong việc rồi chúng ta cùng đi ăn nhé?"
+    }
+  ],
+  "exercises": [
+    {
+      "type": "cloze",
+      "prompt_ja": "いえに ＿＿ ら、でんわして ください。",
+      "answer": "かえった",
+      "choices": [
+        "かえった",
+        "かえる",
+        "かえって",
+        "かえり"
+      ],
+      "vi": "Về đến nhà thì hãy gọi điện nhé."
+    },
+    {
+      "type": "cloze",
+      "prompt_ja": "あめが ＿＿ ら、いきません。",
+      "answer": "ふった",
+      "choices": [
+        "ふった",
+        "ふる",
+        "ふって",
+        "ふり"
+      ],
+      "vi": "Nếu trời mưa thì tôi không đi."
+    },
+    {
+      "type": "cloze",
+      "prompt_ja": "やすかっ＿＿、かいます。",
+      "answer": "たら",
+      "choices": [
+        "たら",
+        "ても",
+        "ので",
+        "ながら"
+      ],
+      "vi": "Nếu rẻ thì tôi sẽ mua."
+    },
+    {
+      "type": "cloze",
+      "prompt_ja": "しごとが ＿＿ たら、いっしょに たべませんか。",
+      "answer": "おわっ",
+      "choices": [
+        "おわっ",
+        "おわり",
+        "おわる",
+        "おわら"
+      ],
+      "vi": "Xong việc rồi chúng ta cùng đi ăn nhé?"
+    },
+    {
+      "type": "cloze",
+      "prompt_ja": "あした あめが ふらな＿＿、ピクニックに いきます。",
+      "answer": "かったら",
+      "choices": [
+        "かったら",
+        "くったら",
+        "いたら",
+        "かったり"
+      ],
+      "vi": "Nếu ngày mai trời không mưa thì chúng ta đi dã ngoại."
+    }
+  ],
+  "trang_thai": "nhap",
+  "nguoi_bien_soan": "nháp tự động, chờ tác giả duyệt"
+}

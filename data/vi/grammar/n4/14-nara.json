@@ -1,0 +1,107 @@
+{
+  "id": "n4-nara",
+  "level": "N4",
+  "order": 14,
+  "title": "～なら",
+  "pattern": "[Thể thường] なら ／ N, な-Adj + なら",
+  "meaning_vi": "Nếu là ～ thì ～ (tiếp lời người khác)",
+  "explanation": [
+    {
+      "heading": "Cách dùng",
+      "body": "Nhận lấy chủ đề người khác vừa nói rồi đưa ra lời khuyên, gợi ý, đánh giá: 来週 東京へ 行きます。— 東京へ 行くなら、電車が べんりですよ。 Với danh từ dùng thẳng: 買い物なら、あの 店が 安いです。 Với tính từ đuôi な bỏ だ: 好きなら."
+    },
+    {
+      "heading": "Lưu ý",
+      "body": "～なら nhận chủ đề đã có trong câu chuyện, nên vế trước là điều người nghe đã nói hoặc đã biết. Khác ～たら: ～たら nói về việc sẽ xảy ra sau khi điều kiện hoàn thành. Vế sau thường là lời khuyên, đề nghị, ý kiến của người nói."
+    }
+  ],
+  "notes": [
+    "Khi vế trước là động từ, ～なら cho thấy hành động chưa xảy ra hoặc là dự định của người nghe."
+  ],
+  "examples": [
+    {
+      "ja": "来週、東京へ 行きます。東京へ 行くなら、電車が べんりですよ。",
+      "ruby": "来週[らいしゅう]、東京[とうきょう]へ 行[い]きます。東京[とうきょう]へ 行[い]くなら、電車[でんしゃ]が べんりですよ。",
+      "vi": "“Tuần sau tôi đi Tokyo.” “Nếu đi Tokyo thì đi tàu điện tiện đấy.”"
+    },
+    {
+      "ja": "日本語を 勉強するなら、この 本が いいですよ。",
+      "ruby": "日本語[にほんご]を 勉強[べんきょう]するなら、この 本[ほん]が いいですよ。",
+      "vi": "Nếu học tiếng Nhật thì cuốn sách này hay đấy."
+    },
+    {
+      "ja": "安い 店を さがして いるなら、駅の 前に ありますよ。",
+      "ruby": "安[やす]い 店[みせ]を さがして いるなら、駅[えき]の 前[まえ]に ありますよ。",
+      "vi": "Nếu bạn đang tìm quán rẻ thì có một quán trước ga đấy."
+    },
+    {
+      "ja": "買い物なら、あの 店が 安いです。",
+      "ruby": "買[か]い物[もの]なら、あの 店[みせ]が 安[やす]いです。",
+      "vi": "Nếu là chuyện mua sắm thì cửa hàng kia rẻ."
+    }
+  ],
+  "exercises": [
+    {
+      "type": "cloze",
+      "prompt_ja": "にほんごを べんきょうする＿＿、この ほんが いいですよ。",
+      "answer": "なら",
+      "choices": [
+        "なら",
+        "たら",
+        "ても",
+        "のに"
+      ],
+      "vi": "Nếu học tiếng Nhật thì cuốn sách này hay đấy."
+    },
+    {
+      "type": "cloze",
+      "prompt_ja": "かいもの＿＿、あの みせが やすいです。",
+      "answer": "なら",
+      "choices": [
+        "なら",
+        "たら",
+        "ても",
+        "ので"
+      ],
+      "vi": "Nếu là chuyện mua sắm thì cửa hàng kia rẻ."
+    },
+    {
+      "type": "cloze",
+      "prompt_ja": "とうきょうへ ＿＿ なら、でんしゃが べんりです。",
+      "answer": "いく",
+      "choices": [
+        "いく",
+        "いって",
+        "いけ",
+        "いき"
+      ],
+      "vi": "Nếu đi Tokyo thì tàu điện tiện lắm."
+    },
+    {
+      "type": "cloze",
+      "prompt_ja": "やすい みせを さがしている＿＿、えきの まえに ありますよ。",
+      "answer": "なら",
+      "choices": [
+        "なら",
+        "から",
+        "のに",
+        "けど"
+      ],
+      "vi": "Nếu bạn đang tìm quán rẻ thì có một quán trước ga đấy."
+    },
+    {
+      "type": "cloze",
+      "prompt_ja": "えいがが すき＿＿、これを みて ください。",
+      "answer": "なら",
+      "choices": [
+        "なら",
+        "だなら",
+        "のなら",
+        "でなら"
+      ],
+      "vi": "Nếu bạn thích phim thì hãy xem cái này."
+    }
+  ],
+  "trang_thai": "nhap",
+  "nguoi_bien_soan": "nháp tự động, chờ tác giả duyệt"
+}

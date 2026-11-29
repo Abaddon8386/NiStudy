@@ -1,0 +1,107 @@
+{
+  "id": "n4-noni-gyakusetsu",
+  "level": "N4",
+  "order": 55,
+  "title": "～のに (nghịch tiếp)",
+  "pattern": "Thể thường (V / Aい) のに ／ Aな・N + なのに",
+  "meaning_vi": "Vậy mà, mặc dù… (bất mãn, ngạc nhiên, tiếc nuối)",
+  "explanation": [
+    {
+      "heading": "Cách dùng",
+      "body": "Nối hai vế trái với kỳ vọng thông thường, kèm cảm xúc bất ngờ, bất mãn hoặc tiếc nuối của người nói. Dùng thể thường: V / Aい như bình thường (たべたのに, たかいのに). Aな và danh từ dùng なのに: ひまなのに, にちようびなのに."
+    },
+    {
+      "heading": "Lưu ý",
+      "body": "Gần nghĩa với ～けど／～が, nhưng のに mang cảm xúc mạnh hơn, và vế sau không dùng để ra lệnh, rủ rê hay nhờ vả. Đừng nói “にちようびだのに”, phải là なのに. Không nhầm với ～ので (vì…, nguyên nhân) và ～のに ở bài 56 (dùng để…)."
+    }
+  ],
+  "notes": [
+    "Có thể kết câu bằng のに để thể hiện tiếc nuối, bỏ lửng: せっかく つくったのに…"
+  ],
+  "examples": [
+    {
+      "ja": "日曜日なのに、会社へ 行きます。",
+      "ruby": "日曜日[にちようび]なのに、会社[かいしゃ]へ 行[い]きます。",
+      "vi": "Chủ nhật mà tôi vẫn phải đến công ty."
+    },
+    {
+      "ja": "たくさん 勉強したのに、しけんに おちました。",
+      "ruby": "たくさん 勉強[べんきょう]したのに、しけんに おちました。",
+      "vi": "Đã học rất nhiều vậy mà tôi vẫn thi trượt."
+    },
+    {
+      "ja": "この 車は 古いのに、とても じょうぶです。",
+      "ruby": "この 車[くるま]は 古[ふる]いのに、とても じょうぶです。",
+      "vi": "Chiếc xe này cũ vậy mà rất bền."
+    },
+    {
+      "ja": "春なのに、まだ さむいです。",
+      "ruby": "春[はる]なのに、まだ さむいです。",
+      "vi": "Đã là mùa xuân rồi mà vẫn còn lạnh."
+    }
+  ],
+  "exercises": [
+    {
+      "type": "cloze",
+      "prompt_ja": "にちようびな＿＿、かいしゃへ いきます。",
+      "answer": "のに",
+      "choices": [
+        "のに",
+        "のを",
+        "のが",
+        "のは"
+      ],
+      "vi": "Chủ nhật mà tôi vẫn đi đến công ty."
+    },
+    {
+      "type": "cloze",
+      "prompt_ja": "はる＿＿のに、まだ さむいです。",
+      "answer": "な",
+      "choices": [
+        "な",
+        "の",
+        "だ",
+        "で"
+      ],
+      "vi": "Đã là mùa xuân rồi mà vẫn còn lạnh."
+    },
+    {
+      "type": "cloze",
+      "prompt_ja": "この くるまは ふるい＿＿、じょうぶです。",
+      "answer": "のに",
+      "choices": [
+        "のに",
+        "ために",
+        "ように",
+        "ことに"
+      ],
+      "vi": "Chiếc xe này cũ vậy mà rất bền."
+    },
+    {
+      "type": "cloze",
+      "prompt_ja": "あめが ふって いる＿＿、かさを もって いません。",
+      "answer": "のに",
+      "choices": [
+        "のに",
+        "ために",
+        "ように",
+        "ことに"
+      ],
+      "vi": "Trời đang mưa vậy mà tôi không mang ô."
+    },
+    {
+      "type": "cloze",
+      "prompt_ja": "さっき たくさん たべた＿＿、もう おなかが すきました。",
+      "answer": "のに",
+      "choices": [
+        "のに",
+        "ので",
+        "から",
+        "ながら"
+      ],
+      "vi": "Vừa ăn rất nhiều vậy mà tôi đã đói bụng rồi."
+    }
+  ],
+  "trang_thai": "nhap",
+  "nguoi_bien_soan": "nháp tự động, chờ tác giả duyệt"
+}

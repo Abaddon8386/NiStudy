@@ -1,0 +1,107 @@
+{
+  "id": "n4-no-meishika",
+  "level": "N4",
+  "order": 24,
+  "title": "～のは／～のが／～のを",
+  "pattern": "[Thể thường] の + は／が／を",
+  "meaning_vi": "Việc ～ (danh từ hóa cả mệnh đề)",
+  "explanation": [
+    {
+      "heading": "Cách dùng",
+      "body": "Thêm の sau thể thường để biến câu thành cụm danh từ, rồi gắn trợ từ: 日本語を 話すのは むずかしいです。 歌を 歌うのが すきです。 駅の 前に 人が 立って いるのを 見ました。 Hay đi với すき, きらい, じょうず, へた, むずかしい, 見る, 聞く, 待つ."
+    },
+    {
+      "heading": "Lưu ý",
+      "body": "Nghĩa gần ～こと (趣味は 本を 読むことです), nhưng với 見る, 聞こえる, 待つ, 手伝う phải dùng の, không dùng こと. Còn こと dùng cho 趣味, できる (～ことができる). Trợ từ do vị ngữ quyết định: すき／じょうず đi với が, 見る／待つ đi với を."
+    }
+  ],
+  "notes": [
+    "Vế trước の dùng thể thường. Danh từ và tính từ đuôi な thêm な: きれいなのが すき."
+  ],
+  "examples": [
+    {
+      "ja": "日本語を 話すのは むずかしいです。",
+      "ruby": "日本語[にほんご]を 話[はな]すのは むずかしいです。",
+      "vi": "Nói tiếng Nhật thì khó."
+    },
+    {
+      "ja": "わたしは 歌を 歌うのが すきです。",
+      "ruby": "わたしは 歌[うた]を 歌[うた]うのが すきです。",
+      "vi": "Tôi thích hát."
+    },
+    {
+      "ja": "ナムさんは 料理を 作るのが 上手です。",
+      "ruby": "ナムさんは 料理[りょうり]を 作[つく]るのが 上手[じょうず]です。",
+      "vi": "Anh Nam nấu ăn giỏi."
+    },
+    {
+      "ja": "駅の 前に 人が 立って いるのを 見ました。",
+      "ruby": "駅[えき]の 前[まえ]に 人[ひと]が 立[た]って いるのを 見[み]ました。",
+      "vi": "Tôi đã thấy có người đứng trước ga."
+    }
+  ],
+  "exercises": [
+    {
+      "type": "cloze",
+      "prompt_ja": "にほんごを はなす＿＿は むずかしいです。",
+      "answer": "の",
+      "choices": [
+        "の",
+        "に",
+        "を",
+        "で"
+      ],
+      "vi": "Nói tiếng Nhật thì khó."
+    },
+    {
+      "type": "cloze",
+      "prompt_ja": "わたしは うたを うたう＿＿が すきです。",
+      "answer": "の",
+      "choices": [
+        "の",
+        "に",
+        "を",
+        "と"
+      ],
+      "vi": "Tôi thích hát."
+    },
+    {
+      "type": "cloze",
+      "prompt_ja": "ナムさんは りょうりを つくる＿＿ じょうずです。",
+      "answer": "のが",
+      "choices": [
+        "のが",
+        "のを",
+        "のと",
+        "ので"
+      ],
+      "vi": "Anh Nam nấu ăn giỏi."
+    },
+    {
+      "type": "cloze",
+      "prompt_ja": "えきの まえに ひとが たって いる＿＿ みました。",
+      "answer": "のを",
+      "choices": [
+        "のを",
+        "のが",
+        "のは",
+        "のに"
+      ],
+      "vi": "Tôi đã thấy có người đứng trước ga."
+    },
+    {
+      "type": "cloze",
+      "prompt_ja": "ともだちが くる＿＿ まって います。",
+      "answer": "のを",
+      "choices": [
+        "のを",
+        "のが",
+        "のは",
+        "のに"
+      ],
+      "vi": "Tôi đang đợi bạn đến."
+    }
+  ],
+  "trang_thai": "nhap",
+  "nguoi_bien_soan": "nháp tự động, chờ tác giả duyệt"
+}

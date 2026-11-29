@@ -1,0 +1,107 @@
+{
+  "id": "n4-made-ni",
+  "level": "N4",
+  "order": 43,
+  "title": "～までに",
+  "pattern": "N までに V ／ V(thể từ điển) までに V",
+  "meaning_vi": "Trước (thời hạn) ... phải làm xong",
+  "explanation": [
+    {
+      "heading": "Cách dùng",
+      "body": "までに chỉ thời hạn chót: làm xong việc trước thời điểm đó. きんようびまでに レポートを だして ください (nộp trước thứ Sáu). Có thể đi sau danh từ chỉ thời điểm hoặc sau động từ thể từ điển: ははが かえるまでに りょうりを つくります."
+    },
+    {
+      "heading": "Lưu ý",
+      "body": "So với まで: まで là việc kéo dài liên tục cho đến thời điểm đó: ６じまで まって います (chờ đến 6 giờ). までに là hành động xảy ra một lần trước thời điểm: ６じまでに きて ください (đến trước 6 giờ). Người Việt hay quên に nên nói ×６じまで きて ください."
+    }
+  ],
+  "notes": [
+    "Động từ trước までに thường là việc kết thúc một lần: だす, つく, おわる, かえる."
+  ],
+  "examples": [
+    {
+      "ja": "金曜日までに レポートを 出して ください。",
+      "ruby": "金曜日[きんようび]までに レポートを 出[だ]して ください。",
+      "vi": "Xin hãy nộp báo cáo trước thứ Sáu."
+    },
+    {
+      "ja": "十時までに 駅に 来て ください。",
+      "ruby": "十時[じゅうじ]までに 駅[えき]に 来[き]て ください。",
+      "vi": "Xin hãy đến ga trước mười giờ."
+    },
+    {
+      "ja": "明日までに しゅくだいを 出して ください。",
+      "ruby": "明日[あした]までに しゅくだいを 出[だ]して ください。",
+      "vi": "Xin hãy nộp bài tập về nhà trước ngày mai."
+    },
+    {
+      "ja": "日本に 行くまでに 日本語を 勉強したいです。",
+      "ruby": "日本[にほん]に 行[い]くまでに 日本語[にほんご]を 勉強[べんきょう]したいです。",
+      "vi": "Tôi muốn học tiếng Nhật trước khi đi Nhật."
+    }
+  ],
+  "exercises": [
+    {
+      "type": "cloze",
+      "prompt_ja": "きんようび＿＿ レポートを だして ください。",
+      "answer": "までに",
+      "choices": [
+        "までに",
+        "まで",
+        "まえに",
+        "から"
+      ],
+      "vi": "Xin hãy nộp báo cáo trước thứ Sáu."
+    },
+    {
+      "type": "cloze",
+      "prompt_ja": "ごご ６じ＿＿ ここで まって います。",
+      "answer": "まで",
+      "choices": [
+        "まで",
+        "までに",
+        "から",
+        "ばかり"
+      ],
+      "vi": "Tôi đợi ở đây đến 6 giờ chiều."
+    },
+    {
+      "type": "cloze",
+      "prompt_ja": "あしたの あさ ９じ＿＿ かいぎしつに きて ください。",
+      "answer": "までに",
+      "choices": [
+        "までに",
+        "まで",
+        "から",
+        "より"
+      ],
+      "vi": "Sáng mai xin hãy đến phòng họp trước 9 giờ."
+    },
+    {
+      "type": "cloze",
+      "prompt_ja": "でんしゃが くる＿＿ ここで まって いましょう。",
+      "answer": "まで",
+      "choices": [
+        "まで",
+        "までに",
+        "ために",
+        "ばかり"
+      ],
+      "vi": "Chúng ta đợi ở đây cho đến khi tàu đến nhé."
+    },
+    {
+      "type": "cloze",
+      "prompt_ja": "ごご ６じ＿＿ しごとを して います。",
+      "answer": "まで",
+      "choices": [
+        "まで",
+        "までに",
+        "ばかり",
+        "ほど"
+      ],
+      "vi": "Tôi làm việc đến 6 giờ chiều."
+    }
+  ],
+  "trang_thai": "nhap",
+  "nguoi_bien_soan": "nháp tự động, chờ tác giả duyệt"
+}

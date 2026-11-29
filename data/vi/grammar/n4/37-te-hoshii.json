@@ -1,0 +1,107 @@
+{
+  "id": "n4-te-hoshii",
+  "level": "N4",
+  "order": 37,
+  "title": "～てほしい",
+  "pattern": "N に V(thể て) ほしいです ／ N に V(thể ない)で ほしいです",
+  "meaning_vi": "Muốn (ai đó) làm gì cho mình",
+  "explanation": [
+    {
+      "heading": "Cách dùng",
+      "body": "Người nói muốn người khác làm một việc. Người được mong đợi làm việc đi với に: ともだちに うちへ きて ほしいです. Muốn người khác đừng làm: V ないで ほしいです: こどもに よる ゲームを しないで ほしいです."
+    },
+    {
+      "heading": "Lưu ý",
+      "body": "Khác ～たい: たい là mình muốn làm, てほしい là mình muốn người khác làm. Không nói ×わたしは いって ほしいです để diễn đạt mình muốn đi. Câu này nghe khá trực tiếp, với người trên nên dùng cách nhờ lịch sự hơn."
+    }
+  ],
+  "notes": [
+    "Chủ ngữ của てほしい luôn là người nói; người ta hay lược わたしは."
+  ],
+  "examples": [
+    {
+      "ja": "友だちに 日本語を 教えて ほしいです。",
+      "ruby": "友[とも]だちに 日本語[にほんご]を 教[おし]えて ほしいです。",
+      "vi": "Tôi muốn bạn dạy tiếng Nhật cho tôi."
+    },
+    {
+      "ja": "先生に もう 少し ゆっくり 話して ほしいです。",
+      "ruby": "先生[せんせい]に もう 少[すこ]し ゆっくり 話[はな]して ほしいです。",
+      "vi": "Tôi muốn thầy nói chậm hơn một chút."
+    },
+    {
+      "ja": "子どもに 夜 ゲームを しないで ほしいです。",
+      "ruby": "子[こ]どもに 夜[よる] ゲームを しないで ほしいです。",
+      "vi": "Tôi muốn con đừng chơi game vào buổi tối."
+    },
+    {
+      "ja": "友だちに 日曜日 うちへ 来て ほしいです。",
+      "ruby": "友[とも]だちに 日曜日[にちようび] うちへ 来[き]て ほしいです。",
+      "vi": "Tôi muốn bạn đến nhà tôi vào Chủ nhật."
+    }
+  ],
+  "exercises": [
+    {
+      "type": "cloze",
+      "prompt_ja": "ともだちに うちへ き＿＿ ほしいです。",
+      "answer": "て",
+      "choices": [
+        "て",
+        "たい",
+        "ない",
+        "ます"
+      ],
+      "vi": "Tôi muốn bạn đến nhà tôi."
+    },
+    {
+      "type": "cloze",
+      "prompt_ja": "わたしは にほんへ いき＿＿。",
+      "answer": "たいです",
+      "choices": [
+        "たいです",
+        "て ほしいです",
+        "たがります",
+        "て あげます"
+      ],
+      "vi": "Tôi muốn đi Nhật."
+    },
+    {
+      "type": "cloze",
+      "prompt_ja": "こどもに よる ゲームを ＿＿ ほしいです。",
+      "answer": "しないで",
+      "choices": [
+        "しないで",
+        "しなくて",
+        "しなかった",
+        "しません"
+      ],
+      "vi": "Tôi muốn con đừng chơi game vào buổi tối."
+    },
+    {
+      "type": "cloze",
+      "prompt_ja": "せんせいに もう すこし ゆっくり はなして ＿＿。",
+      "answer": "ほしいです",
+      "choices": [
+        "ほしいです",
+        "たいです",
+        "あげます",
+        "います"
+      ],
+      "vi": "Tôi muốn thầy nói chậm hơn một chút."
+    },
+    {
+      "type": "cloze",
+      "prompt_ja": "ははに もっと ＿＿ ほしいです。",
+      "answer": "やすんで",
+      "choices": [
+        "やすんで",
+        "やすみ",
+        "やすんだ",
+        "やすむ"
+      ],
+      "vi": "Tôi muốn mẹ nghỉ ngơi nhiều hơn."
+    }
+  ],
+  "trang_thai": "nhap",
+  "nguoi_bien_soan": "nháp tự động, chờ tác giả duyệt"
+}

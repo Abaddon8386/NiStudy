@@ -1,0 +1,107 @@
+{
+  "id": "n4-te-itadakemasenka",
+  "level": "N4",
+  "order": 5,
+  "title": "～ていただけませんか",
+  "pattern": "V(thể て) いただけませんか",
+  "meaning_vi": "Anh/chị làm ～ giúp tôi được không ạ?",
+  "explanation": [
+    {
+      "heading": "Cách dùng",
+      "body": "Cách nhờ rất lịch sự, dùng với người trên hoặc người chưa quen: すみません、もう少し ゆっくり 話していただけませんか。 Mức lịch sự tăng dần: ～てください, ～てくださいませんか, ～ていただけませんか."
+    },
+    {
+      "heading": "Lưu ý",
+      "body": "Chú ý đuôi: いただけませんか (hỏi có được không, dạng khả năng phủ định). Đừng nhầm với いただきませんか, câu này không phải lời nhờ. Thường mở đầu bằng すみません hoặc あの để nghe nhẹ nhàng. Người nghe là người làm, nên không dùng cho việc mình làm."
+    }
+  ],
+  "notes": [
+    "Có thể trả lời đồng ý bằng はい、いいですよ／わかりました, từ chối nhẹ bằng すみません、ちょっと…。"
+  ],
+  "examples": [
+    {
+      "ja": "すみません、もう 少し ゆっくり 話して いただけませんか。",
+      "ruby": "すみません、もう 少[すこ]し ゆっくり 話[はな]して いただけませんか。",
+      "vi": "Xin lỗi, anh/chị có thể nói chậm hơn một chút được không ạ?"
+    },
+    {
+      "ja": "先生、この 漢字の 読み方を 教えて いただけませんか。",
+      "ruby": "先生[せんせい]、この 漢字[かんじ]の 読[よ]み方[かた]を 教[おし]えて いただけませんか。",
+      "vi": "Thưa thầy/cô, thầy/cô có thể chỉ cho em cách đọc chữ Hán này được không ạ?"
+    },
+    {
+      "ja": "ここに 名前を 書いて いただけませんか。",
+      "ruby": "ここに 名前[なまえ]を 書[か]いて いただけませんか。",
+      "vi": "Anh/chị có thể viết tên vào đây giúp tôi được không ạ?"
+    },
+    {
+      "ja": "すみません、ドアを 開けて いただけませんか。",
+      "ruby": "すみません、ドアを 開[あ]けて いただけませんか。",
+      "vi": "Xin lỗi, anh/chị có thể mở cửa giúp tôi được không ạ?"
+    }
+  ],
+  "exercises": [
+    {
+      "type": "cloze",
+      "prompt_ja": "すみません、もういちど いって＿＿。",
+      "answer": "いただけませんか",
+      "choices": [
+        "いただけませんか",
+        "いただきませんか",
+        "もらいませんか",
+        "あげませんか"
+      ],
+      "vi": "Xin lỗi, anh/chị có thể nói lại một lần nữa được không ạ?"
+    },
+    {
+      "type": "cloze",
+      "prompt_ja": "せんせい、この ことばの いみを おしえて いただ＿＿。",
+      "answer": "けませんか",
+      "choices": [
+        "けませんか",
+        "きませんか",
+        "けます",
+        "きました"
+      ],
+      "vi": "Thưa thầy/cô, thầy/cô có thể giải nghĩa từ này giúp em được không ạ?"
+    },
+    {
+      "type": "cloze",
+      "prompt_ja": "ここに なまえを かいて いただけ＿＿。",
+      "answer": "ませんか",
+      "choices": [
+        "ませんか",
+        "ません",
+        "ないか",
+        "なくて"
+      ],
+      "vi": "Anh/chị có thể viết tên vào đây giúp tôi được không ạ?"
+    },
+    {
+      "type": "cloze",
+      "prompt_ja": "すみません、ドアを あけて ＿＿ けませんか。",
+      "answer": "いただ",
+      "choices": [
+        "いただ",
+        "くださ",
+        "やり",
+        "あげ"
+      ],
+      "vi": "Xin lỗi, anh/chị có thể mở cửa giúp tôi được không ạ?"
+    },
+    {
+      "type": "cloze",
+      "prompt_ja": "ゆっくり はなして ＿＿。",
+      "answer": "いただけませんか",
+      "choices": [
+        "いただけませんか",
+        "いただきます",
+        "ほしいですか",
+        "いただきませんか"
+      ],
+      "vi": "Anh/chị có thể nói chậm lại giúp tôi được không ạ?"
+    }
+  ],
+  "trang_thai": "nhap",
+  "nguoi_bien_soan": "nháp tự động, chờ tác giả duyệt"
+}

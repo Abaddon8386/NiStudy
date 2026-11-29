@@ -1,0 +1,107 @@
+{
+  "id": "n4-yasui-nikui",
+  "level": "N4",
+  "order": 39,
+  "title": "～やすい／～にくい",
+  "pattern": "V(bỏ ます) やすいです ／ V(bỏ ます) にくいです",
+  "meaning_vi": "Dễ làm gì / khó làm gì",
+  "explanation": [
+    {
+      "heading": "Cách dùng",
+      "body": "Nói về tính chất của đồ vật, nơi chốn khiến việc làm trở nên dễ hoặc khó: このペンは かきやすいです (bút này viết dễ), このほんは よみにくいです (sách này khó đọc). やすい／にくい hoạt động như tính từ い: かきやすかったです, かきやすくないです."
+    },
+    {
+      "heading": "Lưu ý",
+      "body": "Đừng nhầm やすい (dễ làm) với やすい (rẻ, viết 安い). Hai chữ khác nghĩa nhưng nghe giống nhau. にくい nói về đặc tính của vật; nếu nói về khó khăn của việc học, bài tập thì dùng むずかしい. Trợ từ của vật được đánh giá thường là は hoặc が."
+    }
+  ],
+  "notes": [
+    "やすい／にくい luôn đi sau gốc động từ (bỏ ます), khác với かんたん／むずかしい đứng một mình."
+  ],
+  "examples": [
+    {
+      "ja": "この ペンは 書きやすいです。",
+      "ruby": "この ペンは 書[か]きやすいです。",
+      "vi": "Cây bút này dễ viết."
+    },
+    {
+      "ja": "この 本は 字が 小さくて 読みにくいです。",
+      "ruby": "この 本[ほん]は 字[じ]が 小[ちい]さくて 読[よ]みにくいです。",
+      "vi": "Sách này chữ nhỏ nên khó đọc."
+    },
+    {
+      "ja": "この くつは 歩きやすいです。",
+      "ruby": "この くつは 歩[ある]きやすいです。",
+      "vi": "Đôi giày này dễ đi bộ."
+    },
+    {
+      "ja": "この 道は 夜 くらくて 歩きにくいです。",
+      "ruby": "この 道[みち]は 夜[よる] くらくて 歩[ある]きにくいです。",
+      "vi": "Con đường này ban đêm tối nên khó đi."
+    }
+  ],
+  "exercises": [
+    {
+      "type": "cloze",
+      "prompt_ja": "この ペンは か＿＿やすいです。",
+      "answer": "き",
+      "choices": [
+        "き",
+        "いて",
+        "く",
+        "かない"
+      ],
+      "vi": "Cây bút này dễ viết."
+    },
+    {
+      "type": "cloze",
+      "prompt_ja": "この ほんは じが ちいさくて ＿＿にくいです。",
+      "answer": "よみ",
+      "choices": [
+        "よみ",
+        "よんで",
+        "よむ",
+        "よま"
+      ],
+      "vi": "Sách này chữ nhỏ nên khó đọc."
+    },
+    {
+      "type": "cloze",
+      "prompt_ja": "この くつは かるいですから、あるき＿＿。",
+      "answer": "やすいです",
+      "choices": [
+        "やすいです",
+        "にくいです",
+        "すぎます",
+        "はじめます"
+      ],
+      "vi": "Đôi giày này nhẹ nên dễ đi bộ."
+    },
+    {
+      "type": "cloze",
+      "prompt_ja": "この みちは くらくて、あるき＿＿です。",
+      "answer": "にくい",
+      "choices": [
+        "にくい",
+        "やすい",
+        "すぎる",
+        "たい"
+      ],
+      "vi": "Con đường này tối nên khó đi."
+    },
+    {
+      "type": "cloze",
+      "prompt_ja": "この ペンは かきやすく＿＿です。",
+      "answer": "ない",
+      "choices": [
+        "ない",
+        "ません",
+        "なって",
+        "ないで"
+      ],
+      "vi": "Cây bút này không dễ viết."
+    }
+  ],
+  "trang_thai": "nhap",
+  "nguoi_bien_soan": "nháp tự động, chờ tác giả duyệt"
+}

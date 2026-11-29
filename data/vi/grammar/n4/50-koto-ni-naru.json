@@ -1,0 +1,107 @@
+{
+  "id": "n4-koto-ni-naru",
+  "level": "N4",
+  "order": 50,
+  "title": "～ことになります",
+  "pattern": "V(thể từ điển / thể ない) ことに なります",
+  "meaning_vi": "Được quyết định là V (không do mình quyết)",
+  "explanation": [
+    {
+      "heading": "Cách dùng",
+      "body": "Diễn tả việc đã được quyết định bởi người khác, tổ chức hoặc hoàn cảnh: lịch của công ty, quy định, sắp xếp. ことになりました: đã được quyết định như vậy. ことになっています: đó là quy tắc, thông lệ hiện hành."
+    },
+    {
+      "heading": "Lưu ý",
+      "body": "Đừng nhầm với ～ことにします: ことにします là tự mình quyết, ことになります là kết quả bên ngoài đưa đến. Người Việt hay dùng ことにしました cho cả hai trường hợp; hãy hỏi “ai quyết định?” trước khi chọn. Khi nói quy tắc chung, dùng ことになっています."
+    }
+  ],
+  "notes": [
+    "Cũng dùng để nói nhẹ nhàng, lịch sự về quyết định của chính mình trong văn trang trọng, nhưng ở N4 chỉ cần nhớ nghĩa “được quyết định”."
+  ],
+  "examples": [
+    {
+      "ja": "来月から 東京で はたらくことになりました。",
+      "ruby": "来月[らいげつ]から 東京[とうきょう]で はたらくことになりました。",
+      "vi": "Từ tháng sau tôi sẽ làm việc ở Tokyo (đã được quyết định)."
+    },
+    {
+      "ja": "この 会社では 毎朝 八時に 集まることになっています。",
+      "ruby": "この 会社[かいしゃ]では 毎朝[まいあさ] 八時[はちじ]に 集[あつ]まることになっています。",
+      "vi": "Ở công ty này có quy định mỗi sáng 8 giờ tập trung."
+    },
+    {
+      "ja": "来週、先生と 話すことになりました。",
+      "ruby": "来週[らいしゅう]、先生[せんせい]と 話[はな]すことになりました。",
+      "vi": "Tuần sau tôi sẽ nói chuyện với giáo viên (đã được sắp xếp)."
+    },
+    {
+      "ja": "日本では 家に 入る とき、くつを ぬぐことに なっています。",
+      "ruby": "日本[にほん]では 家[いえ]に 入[はい]る とき、くつを ぬぐことに なっています。",
+      "vi": "Ở Nhật, khi vào nhà thì phải cởi giày (đó là quy tắc)."
+    }
+  ],
+  "exercises": [
+    {
+      "type": "cloze",
+      "prompt_ja": "らいげつ から おおさかへ ＿＿ ことに なりました。",
+      "answer": "いく",
+      "choices": [
+        "いく",
+        "いった",
+        "いって",
+        "いき"
+      ],
+      "vi": "Từ tháng sau tôi sẽ đi (làm việc) ở Osaka."
+    },
+    {
+      "type": "cloze",
+      "prompt_ja": "この クラスでは にほんごだけ はなす ＿＿ なって います。",
+      "answer": "ことに",
+      "choices": [
+        "ことに",
+        "ことが",
+        "ことを",
+        "ことで"
+      ],
+      "vi": "Ở lớp này quy định chỉ nói tiếng Nhật."
+    },
+    {
+      "type": "cloze",
+      "prompt_ja": "かいぎは らいしゅうの げつようびに ある ことに ＿＿。",
+      "answer": "なりました",
+      "choices": [
+        "なりました",
+        "できました",
+        "ありました",
+        "いました"
+      ],
+      "vi": "Cuộc họp được quyết định diễn ra vào thứ Hai tuần sau."
+    },
+    {
+      "type": "cloze",
+      "prompt_ja": "ここでは たばこを すわない ことに ＿＿ います。",
+      "answer": "なって",
+      "choices": [
+        "なって",
+        "なった",
+        "なる",
+        "なり"
+      ],
+      "vi": "Ở đây quy định không hút thuốc."
+    },
+    {
+      "type": "cloze",
+      "prompt_ja": "かいしゃから いわれて、アメリカへ いく ことに ＿＿。",
+      "answer": "なりました",
+      "choices": [
+        "なりました",
+        "しました",
+        "ありました",
+        "いきました"
+      ],
+      "vi": "Công ty yêu cầu nên tôi sẽ đi Mỹ."
+    }
+  ],
+  "trang_thai": "nhap",
+  "nguoi_bien_soan": "nháp tự động, chờ tác giả duyệt"
+}

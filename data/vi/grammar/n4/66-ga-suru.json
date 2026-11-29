@@ -1,0 +1,107 @@
+{
+  "id": "n4-ga-suru",
+  "level": "N4",
+  "order": 66,
+  "title": "～がします",
+  "pattern": "N が します (N: おと, におい, あじ, こえ…)",
+  "meaning_vi": "Có (nghe thấy / ngửi thấy / cảm thấy) N",
+  "explanation": [
+    {
+      "heading": "Cách dùng",
+      "body": "します ở đây là “cảm nhận bằng giác quan”. Dùng với: おとが します (nghe thấy tiếng động), こえが します (nghe thấy tiếng nói), においが します (có mùi), あじが します (có vị), さむけが します (thấy ớn lạnh). Dạng định ngữ: いい においの する へや."
+    },
+    {
+      "heading": "Lưu ý",
+      "body": "Trợ từ là が, không dùng を hay に. Đừng dịch máy móc sang ～が あります: おとが あります nghe như “có một cái âm thanh (vật) ở đó”. Trong tiếng Việt chỉ nói “có tiếng, có mùi”, tiếng Nhật cần します. Câu phủ định: おとは しません."
+    }
+  ],
+  "notes": [
+    "Thường nối với から chỉ nguồn: となりの へやから おとが します."
+  ],
+  "examples": [
+    {
+      "ja": "となりの へやから 音が します。",
+      "ruby": "となりの へやから 音[おと]が します。",
+      "vi": "Có tiếng động từ phòng bên cạnh."
+    },
+    {
+      "ja": "この 花は いい においが します。",
+      "ruby": "この 花[はな]は いい においが します。",
+      "vi": "Bông hoa này có mùi thơm."
+    },
+    {
+      "ja": "この スープは 少し 魚の 味が します。",
+      "ruby": "この スープは 少[すこ]し 魚[さかな]の 味[あじ]が します。",
+      "vi": "Món súp này có chút vị cá."
+    },
+    {
+      "ja": "外から 子どもの こえが します。",
+      "ruby": "外[そと]から 子[こ]どもの こえが します。",
+      "vi": "Có tiếng trẻ con từ bên ngoài."
+    }
+  ],
+  "exercises": [
+    {
+      "type": "cloze",
+      "prompt_ja": "いい におい＿＿ します。",
+      "answer": "が",
+      "choices": [
+        "が",
+        "を",
+        "に",
+        "で"
+      ],
+      "vi": "Có mùi thơm."
+    },
+    {
+      "type": "cloze",
+      "prompt_ja": "あの へやから へんな おとが ＿＿。",
+      "answer": "します",
+      "choices": [
+        "します",
+        "なります",
+        "できます",
+        "います"
+      ],
+      "vi": "Từ căn phòng đó có tiếng động lạ."
+    },
+    {
+      "type": "cloze",
+      "prompt_ja": "この ジュースは のむと レモンの ＿＿ が します。",
+      "answer": "あじ",
+      "choices": [
+        "あじ",
+        "おと",
+        "こえ",
+        "いろ"
+      ],
+      "vi": "Nước ép này khi uống có vị chanh."
+    },
+    {
+      "type": "cloze",
+      "prompt_ja": "そとから こどもの ＿＿ が します。",
+      "answer": "こえ",
+      "choices": [
+        "こえ",
+        "あじ",
+        "におい",
+        "いろ"
+      ],
+      "vi": "Có tiếng trẻ con từ bên ngoài."
+    },
+    {
+      "type": "cloze",
+      "prompt_ja": "この へやは ふるい ほんの においが ＿＿。",
+      "answer": "します",
+      "choices": [
+        "します",
+        "おもいます",
+        "かんがえます",
+        "わかります"
+      ],
+      "vi": "Căn phòng này có mùi sách cũ."
+    }
+  ],
+  "trang_thai": "nhap",
+  "nguoi_bien_soan": "nháp tự động, chờ tác giả duyệt"
+}

@@ -1,0 +1,107 @@
+{
+  "id": "n4-you-to-omou",
+  "level": "N4",
+  "order": 16,
+  "title": "～(よ)うと思っています",
+  "pattern": "V(thể ý chí) と思っています",
+  "meaning_vi": "Tôi đang định ～",
+  "explanation": [
+    {
+      "heading": "Cách dùng",
+      "body": "Nói về dự định đã có trong đầu từ trước lúc nói: 来年、日本へ 行こうと 思っています。 Động từ trước と ở thể ý chí (行こう, 食べよう). Dùng 思っています (đang nghĩ) cho dự định kéo dài."
+    },
+    {
+      "heading": "Lưu ý",
+      "body": "思います (thể ます) là ý nghĩ nảy ra ngay lúc nói. 思っています cho thấy ý định đã có từ trước. Phủ định dự định: ～ないつもりです, không nói ～ないようと思っています. Với người thứ ba: dùng ～(よ)うと思っているそうです (nghe nói họ định ~)."
+    }
+  ],
+  "notes": [
+    "Dự định còn mơ hồ, chưa chắc. Kế hoạch đã chốt thì dùng ～予定です."
+  ],
+  "examples": [
+    {
+      "ja": "来年、日本へ 行こうと 思って います。",
+      "ruby": "来年[らいねん]、日本[にほん]へ 行[い]こうと 思[おも]って います。",
+      "vi": "Năm sau tôi định đi Nhật."
+    },
+    {
+      "ja": "土曜日は 家で 休もうと 思って います。",
+      "ruby": "土曜日[どようび]は 家[いえ]で 休[やす]もうと 思[おも]って います。",
+      "vi": "Thứ Bảy tôi định nghỉ ngơi ở nhà."
+    },
+    {
+      "ja": "大学で 日本語を 勉強しようと 思って います。",
+      "ruby": "大学[だいがく]で 日本語[にほんご]を 勉強[べんきょう]しようと 思[おも]って います。",
+      "vi": "Tôi định học tiếng Nhật ở trường đại học."
+    },
+    {
+      "ja": "今日は 早く ねようと 思って います。",
+      "ruby": "今日[きょう]は 早[はや]く ねようと 思[おも]って います。",
+      "vi": "Hôm nay tôi định đi ngủ sớm."
+    }
+  ],
+  "exercises": [
+    {
+      "type": "cloze",
+      "prompt_ja": "らいねん にほんへ ＿＿ と おもって います。",
+      "answer": "いこう",
+      "choices": [
+        "いこう",
+        "いこ",
+        "いきよう",
+        "いけば"
+      ],
+      "vi": "Năm sau tôi định đi Nhật."
+    },
+    {
+      "type": "cloze",
+      "prompt_ja": "どようびは いえで ＿＿ と おもって います。",
+      "answer": "やすもう",
+      "choices": [
+        "やすもう",
+        "やすぼう",
+        "やすろう",
+        "やすおう"
+      ],
+      "vi": "Thứ Bảy tôi định nghỉ ở nhà."
+    },
+    {
+      "type": "cloze",
+      "prompt_ja": "だいがくで にほんごを べんきょうしよう＿＿ おもって います。",
+      "answer": "と",
+      "choices": [
+        "と",
+        "が",
+        "を",
+        "に"
+      ],
+      "vi": "Tôi định học tiếng Nhật ở trường đại học."
+    },
+    {
+      "type": "cloze",
+      "prompt_ja": "らいしゅうから まいにち ジョギングを ＿＿ と おもって います。",
+      "answer": "しよう",
+      "choices": [
+        "しよう",
+        "すろう",
+        "しおう",
+        "せよう"
+      ],
+      "vi": "Từ tuần sau tôi định chạy bộ mỗi ngày."
+    },
+    {
+      "type": "cloze",
+      "prompt_ja": "あたらしい くるまを ＿＿ と おもって います。",
+      "answer": "かおう",
+      "choices": [
+        "かおう",
+        "かよう",
+        "かろう",
+        "かうよう"
+      ],
+      "vi": "Tôi định mua một chiếc ô tô mới."
+    }
+  ],
+  "trang_thai": "nhap",
+  "nguoi_bien_soan": "nháp tự động, chờ tác giả duyệt"
+}

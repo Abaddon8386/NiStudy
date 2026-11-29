@@ -1,0 +1,107 @@
+{
+  "id": "n4-yotei",
+  "level": "N4",
+  "order": 17,
+  "title": "～予定です",
+  "pattern": "V(thể từ điển／ない) 予定です ／ N の予定です",
+  "meaning_vi": "Dự kiến sẽ ～ (kế hoạch đã định)",
+  "explanation": [
+    {
+      "heading": "Cách dùng",
+      "body": "予定 (よてい) là kế hoạch đã sắp xếp, như lịch trình, thời gian biểu: 来月、日本へ 行く 予定です。 Với danh từ dùng の: 会議は 午後二時からの 予定です。 Phủ định: 行かない 予定です (dự kiến không đi)."
+    },
+    {
+      "heading": "Lưu ý",
+      "body": "So với つもり (N5): つもり là ý định riêng của người nói, có thể đổi; 予定 là kế hoạch đã được định sẵn, thường liên quan lịch hoặc người khác. Có thể dùng 予定 cho cả người khác: 姉は 来週、会社を 休む 予定です。 Khi nói về lịch cố định của công ty hay trường học, dùng 予定, không dùng つもり."
+    }
+  ],
+  "notes": [
+    "Hỏi kế hoạch: 来週の 予定は どう なって いますか。"
+  ],
+  "examples": [
+    {
+      "ja": "来月、日本へ 行く よていです。",
+      "ruby": "来月[らいげつ]、日本[にほん]へ 行[い]く よていです。",
+      "vi": "Tháng sau tôi dự định đi Nhật."
+    },
+    {
+      "ja": "あしたの かいぎは 午後 二時からの よていです。",
+      "ruby": "あしたの かいぎは 午後[ごご] 二時[にじ]からの よていです。",
+      "vi": "Cuộc họp ngày mai dự kiến bắt đầu từ 2 giờ chiều."
+    },
+    {
+      "ja": "わたしは 来年、大学を 出る よていです。",
+      "ruby": "わたしは 来年[らいねん]、大学[だいがく]を 出[で]る よていです。",
+      "vi": "Năm sau tôi dự kiến sẽ ra trường đại học."
+    },
+    {
+      "ja": "姉は 来週、会社を 休む よていです。",
+      "ruby": "姉[あね]は 来週[らいしゅう]、会社[かいしゃ]を 休[やす]む よていです。",
+      "vi": "Tuần sau chị gái tôi dự kiến nghỉ làm."
+    }
+  ],
+  "exercises": [
+    {
+      "type": "cloze",
+      "prompt_ja": "らいげつ にほんへ いく ＿＿です。",
+      "answer": "よてい",
+      "choices": [
+        "よてい",
+        "よやく",
+        "よしゅう",
+        "よほう"
+      ],
+      "vi": "Tháng sau tôi dự định đi Nhật."
+    },
+    {
+      "type": "cloze",
+      "prompt_ja": "あしたの かいぎは 2じからの ＿＿です。",
+      "answer": "よてい",
+      "choices": [
+        "よてい",
+        "つもり",
+        "ところ",
+        "はず"
+      ],
+      "vi": "Cuộc họp ngày mai dự kiến từ 2 giờ."
+    },
+    {
+      "type": "cloze",
+      "prompt_ja": "わたしは らいねん だいがくを ＿＿ よていです。",
+      "answer": "でる",
+      "choices": [
+        "でる",
+        "でた",
+        "でて",
+        "でれ"
+      ],
+      "vi": "Năm sau tôi dự kiến ra trường đại học."
+    },
+    {
+      "type": "cloze",
+      "prompt_ja": "あしたは どこへも ＿＿ よていです。",
+      "answer": "いかない",
+      "choices": [
+        "いかない",
+        "いきません",
+        "いかなくて",
+        "いかなかった"
+      ],
+      "vi": "Ngày mai tôi dự kiến không đi đâu cả."
+    },
+    {
+      "type": "cloze",
+      "prompt_ja": "あねは らいしゅう かいしゃを やすむ ＿＿ です。",
+      "answer": "よてい",
+      "choices": [
+        "よてい",
+        "よやく",
+        "よしゅう",
+        "よほう"
+      ],
+      "vi": "Tuần sau chị gái tôi dự kiến nghỉ làm."
+    }
+  ],
+  "trang_thai": "nhap",
+  "nguoi_bien_soan": "nháp tự động, chờ tác giả duyệt"
+}

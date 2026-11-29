@@ -1,0 +1,107 @@
+{
+  "id": "n4-te-morau",
+  "level": "N4",
+  "order": 28,
+  "title": "～てもらいます",
+  "pattern": "N1 は N2 に V(thể て) もらいます",
+  "meaning_vi": "N1 nhờ / được N2 làm giúp",
+  "explanation": [
+    {
+      "heading": "Cách dùng",
+      "body": "Chủ ngữ là người được giúp; người làm đi với に. Dịch là “nhờ ai làm” hoặc “được ai làm cho”: せんせいに さくぶんを みて もらいました."
+    },
+    {
+      "heading": "Lưu ý",
+      "body": "Cùng một sự việc với てくれます, chỉ đổi góc nhìn: ともだちが おしえて くれました = ともだちに おしえて もらいました. Người làm đi với に, không dùng が: ×ともだちが おしえて もらいました. Hay gặp khi đi khám bệnh, nhờ sửa bài, nhờ chở."
+    }
+  ],
+  "notes": [
+    "Muốn nhờ lịch sự, người học sẽ gặp thêm ～て もらえませんか ở bài sau."
+  ],
+  "examples": [
+    {
+      "ja": "友だちに 日本語を 教えて もらいました。",
+      "ruby": "友[とも]だちに 日本語[にほんご]を 教[おし]えて もらいました。",
+      "vi": "Tôi được bạn dạy tiếng Nhật."
+    },
+    {
+      "ja": "先生に 作文を 見て もらいました。",
+      "ruby": "先生[せんせい]に 作文[さくぶん]を 見[み]て もらいました。",
+      "vi": "Tôi đã nhờ thầy giáo xem bài văn."
+    },
+    {
+      "ja": "病院で 医者に 見て もらいました。",
+      "ruby": "病院[びょういん]で 医者[いしゃ]に 見[み]て もらいました。",
+      "vi": "Tôi đã đến bệnh viện nhờ bác sĩ khám."
+    },
+    {
+      "ja": "兄に 車で 駅まで 送って もらいました。",
+      "ruby": "兄[あに]に 車[くるま]で 駅[えき]まで 送[おく]って もらいました。",
+      "vi": "Tôi được anh trai chở ra ga bằng ô tô."
+    }
+  ],
+  "exercises": [
+    {
+      "type": "cloze",
+      "prompt_ja": "ともだち＿＿ にほんごを おしえて もらいました。",
+      "answer": "に",
+      "choices": [
+        "に",
+        "が",
+        "を",
+        "は"
+      ],
+      "vi": "Tôi được bạn dạy tiếng Nhật."
+    },
+    {
+      "type": "cloze",
+      "prompt_ja": "わたしの さくぶんを せんせいに みて ＿＿。",
+      "answer": "もらいました",
+      "choices": [
+        "もらいました",
+        "くれました",
+        "あげました",
+        "ください"
+      ],
+      "vi": "Tôi đã nhờ thầy xem bài văn của mình."
+    },
+    {
+      "type": "cloze",
+      "prompt_ja": "あには わたしを えきまで おくって ＿＿。",
+      "answer": "くれました",
+      "choices": [
+        "くれました",
+        "もらいました",
+        "あげました",
+        "ください"
+      ],
+      "vi": "Anh trai đã đưa tôi ra ga."
+    },
+    {
+      "type": "cloze",
+      "prompt_ja": "びょういんで いしゃ＿＿ みて もらいました。",
+      "answer": "に",
+      "choices": [
+        "に",
+        "が",
+        "を",
+        "へ"
+      ],
+      "vi": "Ở bệnh viện, tôi được bác sĩ khám."
+    },
+    {
+      "type": "cloze",
+      "prompt_ja": "わたしは せんせいに かんじの よみかたを ＿＿ もらいました。",
+      "answer": "おしえて",
+      "choices": [
+        "おしえて",
+        "おしえ",
+        "おしえた",
+        "おしえる"
+      ],
+      "vi": "Tôi được thầy chỉ cách đọc chữ Hán."
+    }
+  ],
+  "trang_thai": "nhap",
+  "nguoi_bien_soan": "nháp tự động, chờ tác giả duyệt"
+}

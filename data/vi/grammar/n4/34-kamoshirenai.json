@@ -1,0 +1,107 @@
+{
+  "id": "n4-kamoshirenai",
+  "level": "N4",
+  "order": 34,
+  "title": "～かもしれません",
+  "pattern": "thể thường かもしれません ／ N, Aな (bỏ だ) かもしれません",
+  "meaning_vi": "Có lẽ ... / có thể ...",
+  "explanation": [
+    {
+      "heading": "Cách dùng",
+      "body": "Nói khả năng xảy ra nhưng không chắc: あしたは あめかもしれません. Gắn vào thể thường; danh từ và tính từ な bỏ だ. Có thể dùng quá khứ (かえったかもしれません) và phủ định (わからないかもしれません). Văn nói thân mật hay rút gọn thành かも."
+    },
+    {
+      "heading": "Lưu ý",
+      "body": "Không nói ×あめだ かもしれません. Mức chắc chắn thấp hơn でしょう, và thấp hơn nhiều so với はずです. Dùng khi mình cũng không chắc, ví dụ báo trước cho người nghe: すこし おくれるかもしれません."
+    }
+  ],
+  "notes": [
+    "Câu hỏi bằng かもしれません ít dùng; muốn hỏi ý đoán thì dùng でしょうか."
+  ],
+  "examples": [
+    {
+      "ja": "あしたは 雨かもしれません。",
+      "ruby": "あしたは 雨[あめ]かもしれません。",
+      "vi": "Có thể ngày mai trời sẽ mưa."
+    },
+    {
+      "ja": "山田さんは もう 家に 帰ったかもしれません。",
+      "ruby": "山田[やまだ]さんは もう 家[いえ]に 帰[かえ]ったかもしれません。",
+      "vi": "Có thể anh Yamada đã về nhà rồi."
+    },
+    {
+      "ja": "この 店は 日曜日は 休みかもしれません。",
+      "ruby": "この 店[みせ]は 日曜日[にちようび]は 休[やす]みかもしれません。",
+      "vi": "Có thể cửa hàng này nghỉ vào Chủ nhật."
+    },
+    {
+      "ja": "道が こんで いますから、少し おくれるかもしれません。",
+      "ruby": "道[みち]が こんで いますから、少[すこ]し おくれるかもしれません。",
+      "vi": "Đường đang đông nên có thể tôi sẽ đến muộn một chút."
+    }
+  ],
+  "exercises": [
+    {
+      "type": "cloze",
+      "prompt_ja": "あしたは あめ＿＿しれません。",
+      "answer": "かも",
+      "choices": [
+        "かも",
+        "でも",
+        "ほど",
+        "から"
+      ],
+      "vi": "Có thể ngày mai trời sẽ mưa."
+    },
+    {
+      "type": "cloze",
+      "prompt_ja": "やまださんの せきに いません。もう うちに ＿＿ かもしれません。",
+      "answer": "かえった",
+      "choices": [
+        "かえった",
+        "かえって",
+        "かえり",
+        "かえら"
+      ],
+      "vi": "Anh Yamada không có ở chỗ ngồi. Có thể anh ấy đã về nhà rồi."
+    },
+    {
+      "type": "cloze",
+      "prompt_ja": "みちが こんで いますから、すこし ＿＿ かもしれません。",
+      "answer": "おくれる",
+      "choices": [
+        "おくれる",
+        "おくれ",
+        "おくれて",
+        "おくれます"
+      ],
+      "vi": "Đường đông nên có thể tôi sẽ đến muộn một chút."
+    },
+    {
+      "type": "cloze",
+      "prompt_ja": "かれは にほんごが わから＿＿ かもしれません。",
+      "answer": "ない",
+      "choices": [
+        "ない",
+        "ません",
+        "なく",
+        "なくて"
+      ],
+      "vi": "Có thể anh ấy không hiểu tiếng Nhật."
+    },
+    {
+      "type": "cloze",
+      "prompt_ja": "あの ひとは ＿＿ かもしれません。",
+      "answer": "せんせい",
+      "choices": [
+        "せんせい",
+        "せんせいだ",
+        "せんせいの",
+        "せんせいな"
+      ],
+      "vi": "Có thể người kia là giáo viên."
+    }
+  ],
+  "trang_thai": "nhap",
+  "nguoi_bien_soan": "nháp tự động, chờ tác giả duyệt"
+}

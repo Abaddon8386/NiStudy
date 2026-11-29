@@ -1,0 +1,107 @@
+{
+  "id": "n4-baai",
+  "level": "N4",
+  "order": 65,
+  "title": "～場合は",
+  "pattern": "Thể thường (V / Aい) ＋ 場合は ／ Aな・N + な／の ＋ 場合は",
+  "meaning_vi": "Trong trường hợp…, nếu như…",
+  "explanation": [
+    {
+      "heading": "Cách dùng",
+      "body": "Nêu một tình huống cụ thể và hướng dẫn cách xử lý. Trước 場合 là thể thường: わからない 場合は, 病気で 休む 場合は. Aな + な: ひまな 場合は. Danh từ + の: あめの 場合は, かじの 場合は. Vế sau thường là hướng dẫn, quy định, lời khuyên."
+    },
+    {
+      "heading": "Lưu ý",
+      "body": "So với ～とき (N5): とき chỉ thời điểm chung, 場合 chỉ trường hợp có thể xảy ra, hay là tình huống bất thường hoặc cần chuẩn bị (hỏa hoạn, tai nạn, sự cố). Trước 場合 dùng thể thường: không dùng thể ます (わからない 場合は, không phải わかりません 場合は)."
+    }
+  ],
+  "notes": [
+    "Có thể thêm も しも／もし ở đầu câu để nhấn “nếu như”: もし こまった 場合は、でんわして ください。"
+  ],
+  "examples": [
+    {
+      "ja": "雨の ばあいは、うちで 勉強します。",
+      "ruby": "雨[あめ]の ばあいは、うちで 勉強[べんきょう]します。",
+      "vi": "Nếu trời mưa thì tôi sẽ học ở nhà."
+    },
+    {
+      "ja": "わからない ばあいは、先生に 聞いて ください。",
+      "ruby": "わからない ばあいは、先生[せんせい]に 聞[き]いて ください。",
+      "vi": "Nếu có chỗ không hiểu thì hãy hỏi giáo viên."
+    },
+    {
+      "ja": "火事の ばあいは、すぐ 外へ 出て ください。",
+      "ruby": "火事[かじ]の ばあいは、すぐ 外[そと]へ 出[で]て ください。",
+      "vi": "Trong trường hợp hỏa hoạn, hãy ra ngoài ngay."
+    },
+    {
+      "ja": "病気で 休む ばあいは、会社に 電話して ください。",
+      "ruby": "病気[びょうき]で 休[やす]む ばあいは、会社[かいしゃ]に 電話[でんわ]して ください。",
+      "vi": "Nếu nghỉ vì bị bệnh thì hãy gọi điện cho công ty."
+    }
+  ],
+  "exercises": [
+    {
+      "type": "cloze",
+      "prompt_ja": "あめの ＿＿は、うちで べんきょうします。",
+      "answer": "ばあい",
+      "choices": [
+        "ばあい",
+        "ところ",
+        "ため",
+        "はず"
+      ],
+      "vi": "Nếu trời mưa thì tôi sẽ học ở nhà."
+    },
+    {
+      "type": "cloze",
+      "prompt_ja": "わからない ばあい＿＿ せんせいに きいて ください。",
+      "answer": "は",
+      "choices": [
+        "は",
+        "を",
+        "と",
+        "へ"
+      ],
+      "vi": "Nếu có chỗ không hiểu thì hãy hỏi giáo viên."
+    },
+    {
+      "type": "cloze",
+      "prompt_ja": "かじ＿＿ ばあいは、すぐ そとへ でて ください。",
+      "answer": "の",
+      "choices": [
+        "の",
+        "な",
+        "で",
+        "が"
+      ],
+      "vi": "Trong trường hợp hỏa hoạn, hãy ra ngoài ngay."
+    },
+    {
+      "type": "cloze",
+      "prompt_ja": "もし ひま＿＿ ばあいは、てつだって ください。",
+      "answer": "な",
+      "choices": [
+        "な",
+        "の",
+        "だ",
+        "で"
+      ],
+      "vi": "Nếu rảnh thì hãy giúp tôi."
+    },
+    {
+      "type": "cloze",
+      "prompt_ja": "もし じこが ＿＿ ばあいは、すぐ けいさつに でんわして ください。",
+      "answer": "おきた",
+      "choices": [
+        "おきた",
+        "おきて",
+        "おきます",
+        "おきれば"
+      ],
+      "vi": "Nếu xảy ra tai nạn, hãy gọi cảnh sát ngay."
+    }
+  ],
+  "trang_thai": "nhap",
+  "nguoi_bien_soan": "nháp tự động, chờ tác giả duyệt"
+}

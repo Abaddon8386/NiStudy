@@ -1,0 +1,107 @@
+{
+  "id": "n4-you-desu",
+  "level": "N4",
+  "order": 31,
+  "title": "～ようです",
+  "pattern": "thể thường ようです ／ N の ようです ／ Aな + な ようです",
+  "meaning_vi": "Hình như ... / có vẻ như ... (suy đoán từ điều mình quan sát)",
+  "explanation": [
+    {
+      "heading": "Cách dùng",
+      "body": "Suy đoán dựa trên điều mình tự thấy, nghe hoặc cảm nhận: でんきが ついて いますから、だれか いる ようです. Danh từ thêm の, tính từ な thêm な: びょうきの ようです, しずかな ようです. Còn dùng để so sánh “giống như”: ゆめの ようです."
+    },
+    {
+      "heading": "Lưu ý",
+      "body": "Khác ～そうです (nghe nói): ようです là suy đoán từ chính quan sát của mình, không phải lời của người khác. So với ～そうです (trông có vẻ), ようです dựa trên nhiều dấu hiệu hơn và kết luận chắc hơn. Trong hội thoại thân mật dùng みたいです (bài sau)."
+    }
+  ],
+  "notes": [
+    "Trước danh từ dùng ような: びょうきの ような ひと."
+  ],
+  "examples": [
+    {
+      "ja": "でんきが ついて いますから、だれか いる ようです。",
+      "ruby": "でんきが ついて いますから、だれか いる ようです。",
+      "vi": "Đèn đang bật nên hình như có ai đó ở trong."
+    },
+    {
+      "ja": "山田さんは 病気の ようです。",
+      "ruby": "山田[やまだ]さんは 病気[びょうき]の ようです。",
+      "vi": "Anh Yamada hình như bị bệnh."
+    },
+    {
+      "ja": "この 町は 夜は しずかな ようです。",
+      "ruby": "この 町[まち]は 夜[よる]は しずかな ようです。",
+      "vi": "Thị trấn này ban đêm có vẻ yên tĩnh."
+    },
+    {
+      "ja": "外は 風が 強い ようです。",
+      "ruby": "外[そと]は 風[かぜ]が 強[つよ]い ようです。",
+      "vi": "Bên ngoài gió có vẻ mạnh."
+    }
+  ],
+  "exercises": [
+    {
+      "type": "cloze",
+      "prompt_ja": "やまださんは びょうき＿＿ ようです。",
+      "answer": "の",
+      "choices": [
+        "の",
+        "な",
+        "だ",
+        "で"
+      ],
+      "vi": "Anh Yamada hình như bị bệnh."
+    },
+    {
+      "type": "cloze",
+      "prompt_ja": "この まちは よるは しずか＿＿ ようです。",
+      "answer": "な",
+      "choices": [
+        "な",
+        "の",
+        "だ",
+        "に"
+      ],
+      "vi": "Thị trấn này ban đêm có vẻ yên tĩnh."
+    },
+    {
+      "type": "cloze",
+      "prompt_ja": "そとは かぜが つよい ＿＿。",
+      "answer": "ようです",
+      "choices": [
+        "ようです",
+        "ように",
+        "ような",
+        "ようで"
+      ],
+      "vi": "Bên ngoài gió có vẻ mạnh."
+    },
+    {
+      "type": "cloze",
+      "prompt_ja": "いえの でんきが きえて います。だれも いない ＿＿です。",
+      "answer": "よう",
+      "choices": [
+        "よう",
+        "こと",
+        "ため",
+        "ところ"
+      ],
+      "vi": "Đèn trong nhà đã tắt. Hình như không có ai ở nhà."
+    },
+    {
+      "type": "cloze",
+      "prompt_ja": "あの ひとは さっきから なにも たべて いません。おなかが すいて いる ＿＿です。",
+      "answer": "よう",
+      "choices": [
+        "よう",
+        "ところ",
+        "ため",
+        "ばかり"
+      ],
+      "vi": "Người kia nãy giờ chưa ăn gì. Hình như đang đói bụng."
+    }
+  ],
+  "trang_thai": "nhap",
+  "nguoi_bien_soan": "nháp tự động, chờ tác giả duyệt"
+}

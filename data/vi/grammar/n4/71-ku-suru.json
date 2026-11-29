@@ -1,0 +1,107 @@
+{
+  "id": "n4-ku-suru",
+  "level": "N4",
+  "order": 71,
+  "title": "～く／～に します",
+  "pattern": "Aい(bỏ い) ＋ く ＋ します ／ Aな・N ＋ に ＋ します",
+  "meaning_vi": "Làm cho… trở nên…",
+  "explanation": [
+    {
+      "heading": "Cách dùng",
+      "body": "Dùng khi bạn (hoặc ai đó) chủ động làm cho vật gì đó thay đổi trạng thái. Tính từ い: bỏ い + く + します: おとを ちいさく します, やすく して ください. Tính từ な và danh từ: ＋ に + します: へやを きれいに します, かいぎを あしたに します (dời cuộc họp sang ngày mai). Chủ thể là người, đối tượng đi với を."
+    },
+    {
+      "heading": "Lưu ý",
+      "body": "So với ～く／～に なります (N5): なります là tự trở nên, không có người tác động (さむく なります); します là có người làm cho nó như vậy (へやを あたたかく します). Dùng を với します, và が với なります. Cũng dùng khi gọi món, nhờ vả: すこし あまく して ください."
+    }
+  ],
+  "notes": [
+    "Cũng gặp trong cách chọn: コーヒーを ホットに します (tôi chọn cà phê nóng)."
+  ],
+  "examples": [
+    {
+      "ja": "テレビの 音を 小さく して ください。",
+      "ruby": "テレビの 音[おと]を 小[ちい]さく して ください。",
+      "vi": "Xin hãy vặn nhỏ tiếng tivi."
+    },
+    {
+      "ja": "へやを きれいに しました。",
+      "ruby": "へやを きれいに しました。",
+      "vi": "Tôi đã dọn phòng cho sạch."
+    },
+    {
+      "ja": "先生は しけんを 少し やさしく しました。",
+      "ruby": "先生[せんせい]は しけんを 少[すこ]し やさしく しました。",
+      "vi": "Giáo viên đã làm bài thi dễ hơn một chút."
+    },
+    {
+      "ja": "もう 少し 安く して ください。",
+      "ruby": "もう 少[すこ]し 安[やす]く して ください。",
+      "vi": "Xin giảm giá thêm một chút."
+    }
+  ],
+  "exercises": [
+    {
+      "type": "cloze",
+      "prompt_ja": "テレビの おとを ちいさ＿＿ して ください。",
+      "answer": "く",
+      "choices": [
+        "く",
+        "に",
+        "さ",
+        "な"
+      ],
+      "vi": "Xin hãy vặn nhỏ tiếng tivi."
+    },
+    {
+      "type": "cloze",
+      "prompt_ja": "へやを きれい＿＿ しました。",
+      "answer": "に",
+      "choices": [
+        "に",
+        "く",
+        "な",
+        "の"
+      ],
+      "vi": "Tôi đã dọn phòng cho sạch."
+    },
+    {
+      "type": "cloze",
+      "prompt_ja": "みせで「もう すこし やすく ＿＿ ください」",
+      "answer": "して",
+      "choices": [
+        "して",
+        "なって",
+        "なる",
+        "した"
+      ],
+      "vi": "Ở cửa hàng: “Xin giảm giá thêm một chút.”"
+    },
+    {
+      "type": "cloze",
+      "prompt_ja": "せんせいは しけんを やさしく ＿＿。",
+      "answer": "しました",
+      "choices": [
+        "しました",
+        "なりました",
+        "ありました",
+        "でした"
+      ],
+      "vi": "Giáo viên đã làm bài thi dễ hơn."
+    },
+    {
+      "type": "cloze",
+      "prompt_ja": "コーヒーを あまく ＿＿ か。",
+      "answer": "します",
+      "choices": [
+        "します",
+        "なります",
+        "あります",
+        "です"
+      ],
+      "vi": "Bạn có muốn làm cà phê ngọt hơn không?"
+    }
+  ],
+  "trang_thai": "nhap",
+  "nguoi_bien_soan": "nháp tự động, chờ tác giả duyệt"
+}

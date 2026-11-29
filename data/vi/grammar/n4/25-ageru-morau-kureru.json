@@ -1,0 +1,107 @@
+{
+  "id": "n4-ageru-morau-kureru",
+  "level": "N4",
+  "order": 25,
+  "title": "あげます／もらいます／くれます",
+  "pattern": "N1 は N2 に N3 を あげます ／ N2 は N1 に N3 を もらいます ／ N1 は わたしに N3 を くれます",
+  "meaning_vi": "Cho / nhận / được (ai đó) cho đồ vật",
+  "explanation": [
+    {
+      "heading": "Cách dùng",
+      "body": "あげます: mình (hoặc người này) cho người khác. もらいます: mình nhận từ ai đó; chủ ngữ là người nhận, người cho đi với に (hoặc から). くれます: người khác cho mình hoặc người trong nhà mình. Cùng một sự việc có thể nói bằng hai góc nhìn: ともだちに ほんを もらいました = ともだちが ほんを くれました."
+    },
+    {
+      "heading": "Lưu ý",
+      "body": "Người Việt hay nhầm くれます với あげます. Khi người nhận là mình, luôn dùng くれます: ともだちは わたしに おかしを くれました (không nói ともだちは わたしに あげました). Người nhận là người nhà mình cũng dùng くれます: ははは いもうとに セーターを くれました."
+    }
+  ],
+  "notes": [
+    "Trợ từ người cho với もらいます là に hoặc から: ともだちに／から もらいました. Với くれます và あげます, người nhận luôn đi với に."
+  ],
+  "examples": [
+    {
+      "ja": "わたしは 友だちに 本を あげました。",
+      "ruby": "わたしは 友[とも]だちに 本[ほん]を あげました。",
+      "vi": "Tôi đã tặng bạn một quyển sách."
+    },
+    {
+      "ja": "姉に かばんを もらいました。",
+      "ruby": "姉[あね]に かばんを もらいました。",
+      "vi": "Tôi được chị gái cho một cái cặp."
+    },
+    {
+      "ja": "先生は わたしに 日本語の 本を くれました。",
+      "ruby": "先生[せんせい]は わたしに 日本語[にほんご]の 本[ほん]を くれました。",
+      "vi": "Thầy giáo đã cho tôi một quyển sách tiếng Nhật."
+    },
+    {
+      "ja": "ナムさんは リンさんに 花を あげました。",
+      "ruby": "ナムさんは リンさんに 花[はな]を あげました。",
+      "vi": "Anh Nam đã tặng hoa cho chị Linh."
+    }
+  ],
+  "exercises": [
+    {
+      "type": "cloze",
+      "prompt_ja": "ともだちの たんじょうびです。わたしは ともだちに ケーキを ＿＿。",
+      "answer": "あげました",
+      "choices": [
+        "あげました",
+        "もらいました",
+        "くれました",
+        "おしえました"
+      ],
+      "vi": "Hôm nay là sinh nhật bạn. Tôi đã tặng bạn một cái bánh kem."
+    },
+    {
+      "type": "cloze",
+      "prompt_ja": "わたしは いもうとから とけいを ＿＿。",
+      "answer": "もらいました",
+      "choices": [
+        "あげました",
+        "もらいました",
+        "くれました",
+        "かしました"
+      ],
+      "vi": "Tôi đã nhận một chiếc đồng hồ từ em gái."
+    },
+    {
+      "type": "cloze",
+      "prompt_ja": "ともだちは わたしに おかしを ＿＿。",
+      "answer": "くれました",
+      "choices": [
+        "あげました",
+        "もらいました",
+        "くれました",
+        "かりました"
+      ],
+      "vi": "Bạn đã cho tôi kẹo bánh."
+    },
+    {
+      "type": "cloze",
+      "prompt_ja": "ははは わたし＿＿ セーターを くれました。",
+      "answer": "に",
+      "choices": [
+        "に",
+        "を",
+        "が",
+        "と"
+      ],
+      "vi": "Mẹ đã cho tôi một cái áo len."
+    },
+    {
+      "type": "cloze",
+      "prompt_ja": "リンさんは ナムさんに ほんを ＿＿。ナムさんは リンさんに ほんを もらいました。",
+      "answer": "あげました",
+      "choices": [
+        "あげました",
+        "くれました",
+        "もらいました",
+        "かりました"
+      ],
+      "vi": "Chị Linh đã tặng sách cho anh Nam. Anh Nam nhận sách từ chị Linh."
+    }
+  ],
+  "trang_thai": "nhap",
+  "nguoi_bien_soan": "nháp tự động, chờ tác giả duyệt"
+}

@@ -1,0 +1,107 @@
+{
+  "id": "n4-ikoukei",
+  "level": "N4",
+  "order": 15,
+  "title": "Thể ý chí (～よう／～おう)",
+  "pattern": "Nhóm I: 行く→行こう ・ Nhóm II: 食べる→食べよう ・ Nhóm III: する→しよう, 来る→来よう",
+  "meaning_vi": "Cùng ～ nhé / Để ～ nào (rủ rê thân mật)",
+  "explanation": [
+    {
+      "heading": "Cách dùng",
+      "body": "Nhóm I: đổi âm cuối hàng う sang âm hàng お rồi thêm う (行く→行こう, 飲む→飲もう, 帰る→帰ろう). Nhóm II: bỏ る thêm よう (食べよう). する→しよう, 来る→来よう (đọc こよう). Dùng để rủ bạn bè: いっしょに 帰ろう。 hoặc tự nhủ: 昼ごはんは ラーメンを 食べよう。"
+    },
+    {
+      "heading": "Lưu ý",
+      "body": "Đây là dạng thân mật của ～ましょう (N5). Với người trên, nói ～ましょう. Thể ý chí còn là nền của ～(よ)うと思います (dự định) và ～(よ)うとする (định làm). Câu hỏi rủ rê dùng ～ようか／～ない？"
+    }
+  ],
+  "notes": [
+    "Nhóm I: 休む→休もう, 話す→話そう, 待つ→待とう. Nhớ quy tắc: hàng う đổi sang hàng お."
+  ],
+  "examples": [
+    {
+      "ja": "いっしょに 帰ろう。",
+      "ruby": "いっしょに 帰[かえ]ろう。",
+      "vi": "Cùng về nhé."
+    },
+    {
+      "ja": "もう 少し 休もう。",
+      "ruby": "もう 少[すこ]し 休[やす]もう。",
+      "vi": "Nghỉ thêm một chút nữa nhé."
+    },
+    {
+      "ja": "今日は 映画を 見に 行こう。",
+      "ruby": "今日[きょう]は 映画[えいが]を 見[み]に 行[い]こう。",
+      "vi": "Hôm nay mình đi xem phim nhé."
+    },
+    {
+      "ja": "昼ごはんは ラーメンを 食べよう。",
+      "ruby": "昼[ひる]ごはんは ラーメンを 食[た]べよう。",
+      "vi": "Bữa trưa mình ăn mì ramen nhé."
+    }
+  ],
+  "exercises": [
+    {
+      "type": "cloze",
+      "prompt_ja": "いっしょに かえ＿＿。",
+      "answer": "ろう",
+      "choices": [
+        "ろう",
+        "よう",
+        "おう",
+        "ります"
+      ],
+      "vi": "Cùng về nhé."
+    },
+    {
+      "type": "cloze",
+      "prompt_ja": "もう すこし やす＿＿。",
+      "answer": "もう",
+      "choices": [
+        "もう",
+        "ぼう",
+        "ろう",
+        "よう"
+      ],
+      "vi": "Nghỉ thêm một chút nữa nhé."
+    },
+    {
+      "type": "cloze",
+      "prompt_ja": "ひるごはんは ラーメンを たべ＿＿。",
+      "answer": "よう",
+      "choices": [
+        "よう",
+        "ろう",
+        "もう",
+        "おう"
+      ],
+      "vi": "Bữa trưa mình ăn ramen nhé."
+    },
+    {
+      "type": "cloze",
+      "prompt_ja": "あした 7じに ここに ＿＿。",
+      "answer": "こよう",
+      "choices": [
+        "こよう",
+        "きよう",
+        "くろう",
+        "こう"
+      ],
+      "vi": "Ngày mai 7 giờ mình đến đây nhé."
+    },
+    {
+      "type": "cloze",
+      "prompt_ja": "いっしょに ゲームを ＿＿。",
+      "answer": "しよう",
+      "choices": [
+        "しよう",
+        "すろう",
+        "しろう",
+        "しおう"
+      ],
+      "vi": "Cùng chơi game nhé."
+    }
+  ],
+  "trang_thai": "nhap",
+  "nguoi_bien_soan": "nháp tự động, chờ tác giả duyệt"
+}

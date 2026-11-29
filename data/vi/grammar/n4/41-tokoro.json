@@ -1,0 +1,107 @@
+{
+  "id": "n4-tokoro",
+  "level": "N4",
+  "order": 41,
+  "title": "～ところです",
+  "pattern": "V(thể từ điển) ところです ／ V ている ところです ／ V(thể た) ところです",
+  "meaning_vi": "Sắp làm / đang làm / vừa mới làm xong",
+  "explanation": [
+    {
+      "heading": "Cách dùng",
+      "body": "Chỉ giai đoạn của hành động tại thời điểm nói. V る ところ: sắp làm (これから たべる ところです). V ている ところ: đang làm (いま はなして いる ところです). V た ところ: vừa làm xong (いま ついた ところです). Hay đi kèm これから, いま, ちょうど."
+    },
+    {
+      "heading": "Lưu ý",
+      "body": "ところ ở đây chỉ “thời điểm”, không phải “nơi chốn”. Với たところ, khoảng cách rất ngắn, vài phút trước. Nếu muốn nói “mới làm cách đây một thời gian, vẫn còn mới” thì dùng たばかり ở bài sau."
+    }
+  ],
+  "notes": [
+    "Cả ba dạng thường đứng cuối câu và có thể chia thì: ところでした (lúc đó đang định / đang / vừa)."
+  ],
+  "examples": [
+    {
+      "ja": "これから 昼ごはんを 食べる ところです。",
+      "ruby": "これから 昼[ひる]ごはんを 食[た]べる ところです。",
+      "vi": "Bây giờ tôi sắp ăn cơm trưa."
+    },
+    {
+      "ja": "今 電話で 母と 話して いる ところです。",
+      "ruby": "今[いま] 電話[でんわ]で 母[はは]と 話[はな]して いる ところです。",
+      "vi": "Bây giờ tôi đang nói chuyện với mẹ qua điện thoại."
+    },
+    {
+      "ja": "今 学校から 帰った ところです。",
+      "ruby": "今[いま] 学校[がっこう]から 帰[かえ]った ところです。",
+      "vi": "Tôi vừa mới từ trường về."
+    },
+    {
+      "ja": "今 駅に 着いた ところです。",
+      "ruby": "今[いま] 駅[えき]に 着[つ]いた ところです。",
+      "vi": "Tôi vừa mới đến ga."
+    }
+  ],
+  "exercises": [
+    {
+      "type": "cloze",
+      "prompt_ja": "これから ひるごはんを たべる＿＿です。",
+      "answer": "ところ",
+      "choices": [
+        "ところ",
+        "ばかり",
+        "ほど",
+        "あいだ"
+      ],
+      "vi": "Bây giờ tôi sắp ăn cơm trưa."
+    },
+    {
+      "type": "cloze",
+      "prompt_ja": "いま でんわで はなして いる＿＿です。",
+      "answer": "ところ",
+      "choices": [
+        "ところ",
+        "ばかり",
+        "あと",
+        "まえ"
+      ],
+      "vi": "Bây giờ tôi đang nói chuyện điện thoại."
+    },
+    {
+      "type": "cloze",
+      "prompt_ja": "いま えきに ＿＿ ところです。いま ホームに います。",
+      "answer": "ついた",
+      "choices": [
+        "ついた",
+        "つく",
+        "ついて",
+        "つき"
+      ],
+      "vi": "Tôi vừa mới đến ga. Bây giờ tôi đang ở trên sân ga."
+    },
+    {
+      "type": "cloze",
+      "prompt_ja": "いま ごはんを ＿＿ いる ところです。",
+      "answer": "たべて",
+      "choices": [
+        "たべて",
+        "たべ",
+        "たべた",
+        "たべる"
+      ],
+      "vi": "Bây giờ tôi đang ăn cơm."
+    },
+    {
+      "type": "cloze",
+      "prompt_ja": "さむいですから、これから コートを ＿＿ ところです。",
+      "answer": "きる",
+      "choices": [
+        "きる",
+        "きた",
+        "きて",
+        "きて いる"
+      ],
+      "vi": "Trời lạnh nên bây giờ tôi sắp mặc áo khoác."
+    }
+  ],
+  "trang_thai": "nhap",
+  "nguoi_bien_soan": "nháp tự động, chờ tác giả duyệt"
+}

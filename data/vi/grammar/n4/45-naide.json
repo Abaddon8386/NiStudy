@@ -1,0 +1,107 @@
+{
+  "id": "n4-naide",
+  "level": "N4",
+  "order": 45,
+  "title": "～ないで",
+  "pattern": "V(thể ない) ないで V2",
+  "meaning_vi": "Làm V2 mà không làm V1",
+  "explanation": [
+    {
+      "heading": "Cách dùng",
+      "body": "Nối hai hành động: làm V2 trong tình trạng không làm V1. あさごはんを たべないで がっこうへ いきました (đi học mà không ăn sáng). Cũng có nghĩa “thay vì V1 thì làm V2”."
+    },
+    {
+      "heading": "Lưu ý",
+      "body": "Khác なくて: なくて thường nêu nguyên nhân hoặc liệt kê (でんしゃが こなくて おくれました). ないで nói cách thức, tình trạng đi kèm. Đừng nhầm với ないで ください (xin đừng ...), cùng hình thức nhưng là lời đề nghị ở cuối câu."
+    }
+  ],
+  "notes": [
+    "Ngoài ra còn dạng văn viết ～ずに, người học sẽ gặp sau."
+  ],
+  "examples": [
+    {
+      "ja": "朝ごはんを 食べないで 学校へ 行きました。",
+      "ruby": "朝[あさ]ごはんを 食[た]べないで 学校[がっこう]へ 行[い]きました。",
+      "vi": "Tôi đã đi học mà không ăn sáng."
+    },
+    {
+      "ja": "かさを 持たないで 出かけました。",
+      "ruby": "かさを 持[も]たないで 出[で]かけました。",
+      "vi": "Tôi đã ra ngoài mà không mang ô."
+    },
+    {
+      "ja": "メモを 見ないで 話します。",
+      "ruby": "メモを 見[み]ないで 話[はな]します。",
+      "vi": "Tôi nói mà không nhìn ghi chú."
+    },
+    {
+      "ja": "しゅくだいを しないで あそびに 行きました。",
+      "ruby": "しゅくだいを しないで あそびに 行[い]きました。",
+      "vi": "Tôi đã đi chơi mà không làm bài tập."
+    }
+  ],
+  "exercises": [
+    {
+      "type": "cloze",
+      "prompt_ja": "あさごはんを たべ＿＿ がっこうへ いきました。",
+      "answer": "ないで",
+      "choices": [
+        "ないで",
+        "なくて",
+        "なかった",
+        "ません"
+      ],
+      "vi": "Tôi đã đi học mà không ăn sáng."
+    },
+    {
+      "type": "cloze",
+      "prompt_ja": "かさを もた＿＿ でかけました。",
+      "answer": "ないで",
+      "choices": [
+        "ないで",
+        "なくて",
+        "ないから",
+        "なければ"
+      ],
+      "vi": "Tôi đã ra ngoài mà không mang ô."
+    },
+    {
+      "type": "cloze",
+      "prompt_ja": "しゅくだいを ＿＿ あそびに いきました。",
+      "answer": "しないで",
+      "choices": [
+        "しないで",
+        "しなくて",
+        "しません",
+        "しなかった"
+      ],
+      "vi": "Tôi đã đi chơi mà không làm bài tập."
+    },
+    {
+      "type": "cloze",
+      "prompt_ja": "でんしゃが こ＿＿、がっこうに おくれました。",
+      "answer": "なくて",
+      "choices": [
+        "なくて",
+        "ないで",
+        "ないと",
+        "なければ"
+      ],
+      "vi": "Tàu không đến nên tôi đã đến trường muộn."
+    },
+    {
+      "type": "cloze",
+      "prompt_ja": "くるまを つかわ＿＿、あるいて きました。",
+      "answer": "ないで",
+      "choices": [
+        "ないで",
+        "なくて",
+        "ないと",
+        "ません"
+      ],
+      "vi": "Tôi không dùng ô tô mà đi bộ đến."
+    }
+  ],
+  "trang_thai": "nhap",
+  "nguoi_bien_soan": "nháp tự động, chờ tác giả duyệt"
+}

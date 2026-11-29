@@ -1,0 +1,107 @@
+{
+  "id": "n4-sugiru",
+  "level": "N4",
+  "order": 38,
+  "title": "～すぎます",
+  "pattern": "V(bỏ ます) すぎます ／ Aい(bỏ い) すぎます ／ Aな (bỏ な) すぎます",
+  "meaning_vi": "Quá ... (vượt mức vừa phải)",
+  "explanation": [
+    {
+      "heading": "Cách dùng",
+      "body": "Diễn tả làm gì quá nhiều hoặc tính chất quá mức: たべすぎました (ăn quá nhiều), この かばんは たかすぎます (đắt quá). Gắn vào gốc từ rồi chia như động từ nhóm 2: たべすぎる, たべすぎて, たべすぎました. いい → よすぎます, ない → なさすぎます."
+    },
+    {
+      "heading": "Lưu ý",
+      "body": "すぎます thường mang ý hơi tiêu cực (nhiều quá, không tốt). Muốn khen thì dùng とても hoặc すごく, không dùng すぎます. Khác とても: とても chỉ mức độ cao, すぎます là vượt quá mức chấp nhận được."
+    }
+  ],
+  "notes": [
+    "Dạng hay gặp: のみすぎ, たべすぎ, ねすぎ, はたらきすぎ, おおすぎる."
+  ],
+  "examples": [
+    {
+      "ja": "きのう ケーキを 食べすぎました。",
+      "ruby": "きのう ケーキを 食[た]べすぎました。",
+      "vi": "Hôm qua tôi đã ăn bánh kem quá nhiều."
+    },
+    {
+      "ja": "この かばんは 高すぎます。",
+      "ruby": "この かばんは 高[たか]すぎます。",
+      "vi": "Cái cặp này đắt quá."
+    },
+    {
+      "ja": "きのうの 夜、ビールを 飲みすぎました。",
+      "ruby": "きのうの 夜[よる]、ビールを 飲[の]みすぎました。",
+      "vi": "Tối qua tôi đã uống bia quá nhiều."
+    },
+    {
+      "ja": "この 町は しずかすぎて、少し さびしいです。",
+      "ruby": "この 町[まち]は しずかすぎて、少[すこ]し さびしいです。",
+      "vi": "Thị trấn này yên tĩnh quá nên hơi buồn."
+    }
+  ],
+  "exercises": [
+    {
+      "type": "cloze",
+      "prompt_ja": "きのう ケーキを たべ＿＿ました。",
+      "answer": "すぎ",
+      "choices": [
+        "すぎ",
+        "すぎて",
+        "すぎる",
+        "すぎた"
+      ],
+      "vi": "Hôm qua tôi đã ăn bánh kem quá nhiều."
+    },
+    {
+      "type": "cloze",
+      "prompt_ja": "この かばんは ＿＿すぎます。",
+      "answer": "たか",
+      "choices": [
+        "たか",
+        "たかい",
+        "たかく",
+        "たかくて"
+      ],
+      "vi": "Cái cặp này đắt quá."
+    },
+    {
+      "type": "cloze",
+      "prompt_ja": "この くつは ＿＿すぎて、あるけません。",
+      "answer": "ちいさ",
+      "choices": [
+        "ちいさ",
+        "ちいさい",
+        "ちいさく",
+        "ちいさくて"
+      ],
+      "vi": "Đôi giày này nhỏ quá nên không đi bộ được."
+    },
+    {
+      "type": "cloze",
+      "prompt_ja": "この まちは ＿＿すぎます。",
+      "answer": "しずか",
+      "choices": [
+        "しずか",
+        "しずかな",
+        "しずかに",
+        "しずかで"
+      ],
+      "vi": "Thị trấn này yên tĩnh quá."
+    },
+    {
+      "type": "cloze",
+      "prompt_ja": "けさ ＿＿すぎて、がっこうに おくれました。",
+      "answer": "ね",
+      "choices": [
+        "ね",
+        "ねて",
+        "ねる",
+        "ねた"
+      ],
+      "vi": "Sáng nay tôi ngủ quá giờ nên đi học muộn."
+    }
+  ],
+  "trang_thai": "nhap",
+  "nguoi_bien_soan": "nháp tự động, chờ tác giả duyệt"
+}

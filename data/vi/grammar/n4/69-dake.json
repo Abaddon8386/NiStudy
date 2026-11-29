@@ -1,0 +1,107 @@
+{
+  "id": "n4-dake",
+  "level": "N4",
+  "order": 69,
+  "title": "～だけ",
+  "pattern": "N／V(thể thường) ＋ だけ",
+  "meaning_vi": "Chỉ (giới hạn, không thêm gì khác)",
+  "explanation": [
+    {
+      "heading": "Cách dùng",
+      "body": "Nêu giới hạn một cách trung tính: パンだけ たべました (chỉ ăn bánh mì), ミンさんだけ きました (chỉ có Minh đến), ちょっと みるだけです (chỉ xem thôi). Đặt sau danh từ hoặc động từ thể thường. Trợ từ が, を thường bỏ, に, で, と giữ lại: ともだちとだけ いきます."
+    },
+    {
+      "heading": "Lưu ý",
+      "body": "So với しか～ない (bài 68): だけ đi với câu khẳng định, nghĩa trung tính; しか～ない đi với phủ định và nhấn “quá ít”. Hai câu cùng nghĩa: ひとつだけ たべました / ひとつしか たべませんでした, nhưng câu sau có cảm giác chưa đủ. Cũng không nhầm với ～ばかり (toàn là…)."
+    }
+  ],
+  "notes": [
+    "N だけ ＋ の ＋ N: これだけの おかね (chỉ chừng này tiền)."
+  ],
+  "examples": [
+    {
+      "ja": "昼ごはんは パンだけ 食べました。",
+      "ruby": "昼[ひる]ごはんは パンだけ 食[た]べました。",
+      "vi": "Bữa trưa tôi chỉ ăn bánh mì."
+    },
+    {
+      "ja": "ミンさんだけ パーティーに 来ました。",
+      "ruby": "ミンさんだけ パーティーに 来[き]ました。",
+      "vi": "Chỉ có Minh đến bữa tiệc."
+    },
+    {
+      "ja": "ちょっと 見るだけです。",
+      "ruby": "ちょっと 見[み]るだけです。",
+      "vi": "Tôi chỉ xem một chút thôi."
+    },
+    {
+      "ja": "今日は 一時間だけ 勉強しました。",
+      "ruby": "今日[きょう]は 一時間[いちじかん]だけ 勉強[べんきょう]しました。",
+      "vi": "Hôm nay tôi chỉ học một tiếng."
+    }
+  ],
+  "exercises": [
+    {
+      "type": "cloze",
+      "prompt_ja": "ひるごはんは パン＿＿ たべました。",
+      "answer": "だけ",
+      "choices": [
+        "だけ",
+        "しか",
+        "まで",
+        "から"
+      ],
+      "vi": "Bữa trưa tôi chỉ ăn bánh mì."
+    },
+    {
+      "type": "cloze",
+      "prompt_ja": "ミンさん＿＿ パーティーに きました。",
+      "answer": "だけ",
+      "choices": [
+        "だけ",
+        "しか",
+        "より",
+        "ほど"
+      ],
+      "vi": "Chỉ có Minh đến bữa tiệc."
+    },
+    {
+      "type": "cloze",
+      "prompt_ja": "ちょっと みる＿＿ です。",
+      "answer": "だけ",
+      "choices": [
+        "だけ",
+        "しか",
+        "だけに",
+        "ほど"
+      ],
+      "vi": "Tôi chỉ xem một chút thôi."
+    },
+    {
+      "type": "cloze",
+      "prompt_ja": "おかねは せんえん＿＿ あります。",
+      "answer": "だけ",
+      "choices": [
+        "だけ",
+        "しか",
+        "まで",
+        "から"
+      ],
+      "vi": "Tôi chỉ có 1.000 yên."
+    },
+    {
+      "type": "cloze",
+      "prompt_ja": "ここでは にほんご＿＿ はなして ください。",
+      "answer": "だけ",
+      "choices": [
+        "だけ",
+        "しか",
+        "より",
+        "ほど"
+      ],
+      "vi": "Ở đây xin hãy chỉ nói tiếng Nhật."
+    }
+  ],
+  "trang_thai": "nhap",
+  "nguoi_bien_soan": "nháp tự động, chờ tác giả duyệt"
+}

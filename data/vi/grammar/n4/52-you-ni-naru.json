@@ -1,0 +1,107 @@
+{
+  "id": "n4-you-ni-naru",
+  "level": "N4",
+  "order": 52,
+  "title": "～ようになります",
+  "pattern": "V(thể từ điển / thể khả năng / thể ない) ように なります",
+  "meaning_vi": "Trở nên (có thể) V; bắt đầu V (thay đổi so với trước)",
+  "explanation": [
+    {
+      "heading": "Cách dùng",
+      "body": "Diễn tả sự thay đổi dần: trước đây không làm được / không làm, nay đã làm được / đã làm. Hay đi với thể khả năng: にほんごが はなせるように なりました (đã nói được tiếng Nhật). Với động từ thường: さいきん ニュースを みるように なりました (dạo này tôi bắt đầu xem tin tức). Thể ない: たべられないように なりました (trở nên không ăn được)."
+    },
+    {
+      "heading": "Lưu ý",
+      "body": "ようになる nói về thay đổi thói quen hoặc năng lực, không phải thay đổi tính chất của tính từ (cái đó dùng ～く／～に なります ở N5). Thường đi với ～ました vì thay đổi đã xảy ra. Đừng nhầm với ～ことになる (được quyết định)."
+    }
+  ],
+  "notes": [
+    "Ngược lại: ～なくなります (không còn nữa): にほんごを つかわなく なりました."
+  ],
+  "examples": [
+    {
+      "ja": "日本語で 話せるようになりました。",
+      "ruby": "日本語[にほんご]で 話[はな]せるようになりました。",
+      "vi": "Tôi đã nói được bằng tiếng Nhật."
+    },
+    {
+      "ja": "毎日 走って いたら、すぐ つかれないように なりました。",
+      "ruby": "毎日[まいにち] 走[はし]って いたら、すぐ つかれないように なりました。",
+      "vi": "Chạy mỗi ngày nên giờ tôi không còn mệt ngay nữa."
+    },
+    {
+      "ja": "子どもが 一人で 歩くようになりました。",
+      "ruby": "子[こ]どもが 一人[ひとり]で 歩[ある]くようになりました。",
+      "vi": "Đứa bé đã biết tự đi một mình."
+    },
+    {
+      "ja": "さいきん、日本の ニュースを 見るように なりました。",
+      "ruby": "さいきん、日本[にほん]の ニュースを 見[み]るように なりました。",
+      "vi": "Dạo này tôi bắt đầu xem tin tức Nhật."
+    }
+  ],
+  "exercises": [
+    {
+      "type": "cloze",
+      "prompt_ja": "にほんごが はなせる＿＿ なりました。",
+      "answer": "ように",
+      "choices": [
+        "ように",
+        "ことに",
+        "ために",
+        "ことが"
+      ],
+      "vi": "Tôi đã nói được tiếng Nhật."
+    },
+    {
+      "type": "cloze",
+      "prompt_ja": "ひらがなが ＿＿ ように なりました。",
+      "answer": "よめる",
+      "choices": [
+        "よめる",
+        "よむ",
+        "よんで",
+        "よみ"
+      ],
+      "vi": "Tôi đã đọc được chữ hiragana."
+    },
+    {
+      "type": "cloze",
+      "prompt_ja": "まえは すきでは ありませんでしたが、いまは コーヒーを のむ ＿＿ なりました。",
+      "answer": "ように",
+      "choices": [
+        "ように",
+        "ことに",
+        "ために",
+        "ほうに"
+      ],
+      "vi": "Trước đây tôi không thích, nhưng giờ tôi đã uống cà phê."
+    },
+    {
+      "type": "cloze",
+      "prompt_ja": "あさ はやく おきられる ように ＿＿。",
+      "answer": "なりました",
+      "choices": [
+        "なりました",
+        "しました",
+        "ありました",
+        "できました"
+      ],
+      "vi": "Tôi đã có thể dậy sớm vào buổi sáng."
+    },
+    {
+      "type": "cloze",
+      "prompt_ja": "でんしゃ＿＿ のれる ように なりました。",
+      "answer": "に",
+      "choices": [
+        "に",
+        "を",
+        "で",
+        "へ"
+      ],
+      "vi": "Tôi đã đi được tàu điện."
+    }
+  ],
+  "trang_thai": "nhap",
+  "nguoi_bien_soan": "nháp tự động, chờ tác giả duyệt"
+}

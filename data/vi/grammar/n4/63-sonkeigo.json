@@ -1,0 +1,107 @@
+{
+  "id": "n4-sonkeigo",
+  "level": "N4",
+  "order": 63,
+  "title": "Tôn kính ngữ (そんけいご)",
+  "pattern": "お＋V(thể ます, bỏ ます)＋に なります ／ động từ đặc biệt",
+  "meaning_vi": "Cách nói tôn kính khi hành động do người trên làm",
+  "explanation": [
+    {
+      "heading": "Cách dùng",
+      "body": "Tôn kính ngữ nâng hành động của người trên (thầy cô, khách, cấp trên). Mẫu chung: お＋V(ます bỏ ます)＋に なります: おかえりに なります (về), およみに なります (đọc). Động từ đặc biệt: いきます／きます／います → いらっしゃいます; たべます／のみます → めしあがります; いいます → おっしゃいます; します → なさいます; みます → ごらんに なります."
+    },
+    {
+      "heading": "Lưu ý",
+      "body": "Chỉ dùng cho hành động của người khác (người trên), không dùng cho chính mình (cái đó là khiêm nhường ngữ, bài 64). Một số động từ ngắn không có mẫu お～に なります (みます, きます, います…): phải dùng từ đặc biệt. Hỏi người trên bằng いらっしゃいますか chứ không dùng おりますか."
+    }
+  ],
+  "notes": [
+    "Cách đơn giản hơn: V(bị động) — せんせいが かえられました. Người học N4 ưu tiên お～に なります và các từ đặc biệt."
+  ],
+  "examples": [
+    {
+      "ja": "先生は もう お帰りに なりました。",
+      "ruby": "先生[せんせい]は もう お帰[かえ]りに なりました。",
+      "vi": "Thầy đã về rồi ạ."
+    },
+    {
+      "ja": "社長は 今、どちらに いらっしゃいますか。",
+      "ruby": "社長[しゃちょう]は 今[いま]、どちらに いらっしゃいますか。",
+      "vi": "Giám đốc bây giờ đang ở đâu ạ?"
+    },
+    {
+      "ja": "先生は 何を めしあがりますか。",
+      "ruby": "先生[せんせい]は 何[なに]を めしあがりますか。",
+      "vi": "Thầy sẽ dùng món gì ạ?"
+    },
+    {
+      "ja": "先生は 「あした 来なさい」と おっしゃいました。",
+      "ruby": "先生[せんせい]は 「あした 来[き]なさい」と おっしゃいました。",
+      "vi": "Thầy đã nói: “Ngày mai hãy đến.”"
+    }
+  ],
+  "exercises": [
+    {
+      "type": "cloze",
+      "prompt_ja": "せんせいは もう おかえり＿＿ なりました。",
+      "answer": "に",
+      "choices": [
+        "に",
+        "を",
+        "で",
+        "が"
+      ],
+      "vi": "Thầy đã về rồi ạ."
+    },
+    {
+      "type": "cloze",
+      "prompt_ja": "しゃちょうは いま どちらに ＿＿ か。（そんけいご）",
+      "answer": "いらっしゃいます",
+      "choices": [
+        "いらっしゃいます",
+        "まいります",
+        "おります",
+        "いただきます"
+      ],
+      "vi": "Giám đốc bây giờ đang ở đâu ạ?"
+    },
+    {
+      "type": "cloze",
+      "prompt_ja": "せんせい、なにを ＿＿ か。（たべる・そんけいご）",
+      "answer": "めしあがります",
+      "choices": [
+        "めしあがります",
+        "いただきます",
+        "たべます",
+        "いたします"
+      ],
+      "vi": "Thưa thầy, thầy dùng món gì ạ?"
+    },
+    {
+      "type": "cloze",
+      "prompt_ja": "せんせいは 「あした きなさい」と ＿＿。（そんけいご）",
+      "answer": "おっしゃいました",
+      "choices": [
+        "おっしゃいました",
+        "もうしました",
+        "いいました",
+        "いただきました"
+      ],
+      "vi": "Thầy đã nói: “Ngày mai hãy đến.”"
+    },
+    {
+      "type": "cloze",
+      "prompt_ja": "せんせいは しんぶんを お＿＿になります。",
+      "answer": "よみ",
+      "choices": [
+        "よみ",
+        "よむ",
+        "よんで",
+        "よめ"
+      ],
+      "vi": "Thầy đọc báo."
+    }
+  ],
+  "trang_thai": "nhap",
+  "nguoi_bien_soan": "nháp tự động, chờ tác giả duyệt"
+}

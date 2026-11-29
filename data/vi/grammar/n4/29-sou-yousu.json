@@ -1,0 +1,107 @@
+{
+  "id": "n4-sou-yousu",
+  "level": "N4",
+  "order": 29,
+  "title": "～そうです (trông có vẻ)",
+  "pattern": "V(bỏ ます) そうです ／ Aい(bỏ い) そうです ／ Aな(bỏ な) そうです",
+  "meaning_vi": "Trông có vẻ ... / sắp ...",
+  "explanation": [
+    {
+      "heading": "Cách dùng",
+      "body": "Nói điều mình đoán từ vẻ bề ngoài đang nhìn thấy: このケーキは おいしそうです (nhìn là thấy ngon), あめが ふりそうです (trời sắp mưa). Gắn vào gốc từ: bỏ ます, bỏ い, bỏ な. Hai trường hợp đặc biệt: いい → よさそう, ない → なさそう. Phủ định: おいしくなさそうです, ふらなさそうです."
+    },
+    {
+      "heading": "Lưu ý",
+      "body": "Đừng nhầm với ～そうです (nghe nói) ở bài sau. Ở đây そう gắn vào gốc từ (おいし＋そう); nghe nói thì gắn vào thể thường (おいしい＋そうです). Cách này chỉ nói về điều mình nhìn thấy, không dùng để kết luận chắc chắn."
+    }
+  ],
+  "notes": [
+    "Dùng trước danh từ thì đổi そうな: おいしそうな ケーキ."
+  ],
+  "examples": [
+    {
+      "ja": "この ケーキは おいしそうですね。",
+      "ruby": "この ケーキは おいしそうですね。",
+      "vi": "Cái bánh này trông ngon nhỉ."
+    },
+    {
+      "ja": "空が くらいですから、雨が ふりそうです。",
+      "ruby": "空[そら]が くらいですから、雨[あめ]が ふりそうです。",
+      "vi": "Trời tối quá, có vẻ sắp mưa."
+    },
+    {
+      "ja": "あの 人は 元気そうです。",
+      "ruby": "あの 人[ひと]は 元気[げんき]そうです。",
+      "vi": "Người kia trông khỏe mạnh."
+    },
+    {
+      "ja": "この 店は 安くて よさそうです。",
+      "ruby": "この 店[みせ]は 安[やす]くて よさそうです。",
+      "vi": "Quán này trông rẻ và có vẻ tốt."
+    }
+  ],
+  "exercises": [
+    {
+      "type": "cloze",
+      "prompt_ja": "この りょうりは ＿＿そうですね。",
+      "answer": "おいし",
+      "choices": [
+        "おいし",
+        "おいしい",
+        "おいしく",
+        "おいしくて"
+      ],
+      "vi": "Món này trông ngon nhỉ."
+    },
+    {
+      "type": "cloze",
+      "prompt_ja": "この みせは やすくて ＿＿そうです。",
+      "answer": "よさ",
+      "choices": [
+        "よさ",
+        "いい",
+        "よい",
+        "よく"
+      ],
+      "vi": "Quán này trông rẻ và có vẻ tốt."
+    },
+    {
+      "type": "cloze",
+      "prompt_ja": "くもが おおくて、あした あめが ふり＿＿です。",
+      "answer": "そう",
+      "choices": [
+        "そう",
+        "よう",
+        "みたい",
+        "らしい"
+      ],
+      "vi": "Nhiều mây quá, ngày mai có vẻ sẽ mưa."
+    },
+    {
+      "type": "cloze",
+      "prompt_ja": "きょうは あめが ふら＿＿そうです。",
+      "answer": "なさ",
+      "choices": [
+        "なさ",
+        "ない",
+        "なく",
+        "ません"
+      ],
+      "vi": "Hôm nay có vẻ sẽ không mưa."
+    },
+    {
+      "type": "cloze",
+      "prompt_ja": "この シャツは あまり ＿＿そうじゃ ありません。",
+      "answer": "よさ",
+      "choices": [
+        "よさ",
+        "いい",
+        "よい",
+        "よく"
+      ],
+      "vi": "Cái áo sơ mi này trông không được tốt lắm."
+    }
+  ],
+  "trang_thai": "nhap",
+  "nguoi_bien_soan": "nháp tự động, chờ tác giả duyệt"
+}

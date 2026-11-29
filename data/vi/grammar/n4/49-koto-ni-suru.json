@@ -1,0 +1,107 @@
+{
+  "id": "n4-koto-ni-suru",
+  "level": "N4",
+  "order": 49,
+  "title": "～ことにします",
+  "pattern": "V(thể từ điển / thể ない) ことに します",
+  "meaning_vi": "Quyết định (làm / không làm) V",
+  "explanation": [
+    {
+      "heading": "Cách dùng",
+      "body": "Dùng khi chính người nói tự quyết định làm gì. ことにします: quyết định ngay lúc nói. ことにしました: đã quyết định (báo kết quả). ことにしています: một quy tắc cá nhân đã đặt ra và vẫn giữ, ví dụ まいあさ はしることに しています."
+    },
+    {
+      "heading": "Lưu ý",
+      "body": "Chỉ dùng khi bạn là người quyết định. Nếu quyết định đến từ bên ngoài (công ty, quy định) thì dùng ～ことになります. So với ～つもりです (N5, ý định còn có thể đổi), ～ことにしました nghe chắc chắn hơn: quyết định đã xong. Trợ từ là に, không phải が hay を."
+    }
+  ],
+  "notes": [
+    "Phủ định: V(ない) ことにします = quyết định không làm: たばこを すわないことにしました."
+  ],
+  "examples": [
+    {
+      "ja": "来年、日本で はたらくことにしました。",
+      "ruby": "来年[らいねん]、日本[にほん]で はたらくことにしました。",
+      "vi": "Năm sau tôi quyết định làm việc ở Nhật."
+    },
+    {
+      "ja": "今日は おさけを 飲まないことにします。",
+      "ruby": "今日[きょう]は おさけを 飲[の]まないことにします。",
+      "vi": "Hôm nay tôi quyết định không uống rượu."
+    },
+    {
+      "ja": "夏休みは ベトナムへ 帰ることにしました。",
+      "ruby": "夏休[なつやす]みは ベトナムへ 帰[かえ]ることにしました。",
+      "vi": "Kỳ nghỉ hè tôi quyết định về Việt Nam."
+    },
+    {
+      "ja": "電車は 高いですから、バスで 行くことにしました。",
+      "ruby": "電車[でんしゃ]は 高[たか]いですから、バスで 行[い]くことにしました。",
+      "vi": "Tàu điện đắt nên tôi quyết định đi bằng xe buýt."
+    }
+  ],
+  "exercises": [
+    {
+      "type": "cloze",
+      "prompt_ja": "らいねん、にほんで ＿＿ことに しました。",
+      "answer": "はたらく",
+      "choices": [
+        "はたらく",
+        "はたらいた",
+        "はたらいて",
+        "はたらきます"
+      ],
+      "vi": "Năm sau tôi quyết định làm việc ở Nhật."
+    },
+    {
+      "type": "cloze",
+      "prompt_ja": "きょうは おさけを ＿＿ことに します。",
+      "answer": "のまない",
+      "choices": [
+        "のまない",
+        "のんだ",
+        "のみます",
+        "のまなかった"
+      ],
+      "vi": "Hôm nay tôi quyết định không uống rượu."
+    },
+    {
+      "type": "cloze",
+      "prompt_ja": "わたしは まいにち あるいて がっこうへ いく＿＿ しました。",
+      "answer": "ことに",
+      "choices": [
+        "ことに",
+        "ことが",
+        "ことを",
+        "ことで"
+      ],
+      "vi": "Tôi quyết định mỗi ngày đi bộ đến trường."
+    },
+    {
+      "type": "cloze",
+      "prompt_ja": "きのう、たばこを やめる ことに ＿＿。",
+      "answer": "しました",
+      "choices": [
+        "しました",
+        "します",
+        "しません",
+        "しませんでした"
+      ],
+      "vi": "Hôm qua tôi đã quyết định bỏ thuốc lá."
+    },
+    {
+      "type": "cloze",
+      "prompt_ja": "でんしゃは たかいですから、バスで ＿＿ ことに しました。",
+      "answer": "いく",
+      "choices": [
+        "いく",
+        "いった",
+        "いって",
+        "いき"
+      ],
+      "vi": "Tàu điện đắt nên tôi quyết định đi bằng xe buýt."
+    }
+  ],
+  "trang_thai": "nhap",
+  "nguoi_bien_soan": "nháp tự động, chờ tác giả duyệt"
+}

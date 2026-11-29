@@ -1,0 +1,107 @@
+{
+  "id": "n4-you-ni-iu",
+  "level": "N4",
+  "order": 62,
+  "title": "～ように言う／頼む",
+  "pattern": "V(thể từ điển / thể ない) ように いいます／たのみます／ちゅういします",
+  "meaning_vi": "Bảo / nhờ / nhắc ai (hãy / đừng) làm V",
+  "explanation": [
+    {
+      "heading": "Cách dùng",
+      "body": "Truyền đạt gián tiếp lời nhờ, lời khuyên hoặc lời nhắc, không trích nguyên văn. Lời nói trực tiếp: 「はやく かえりなさい」 → ははに はやく かえるように いわれました. Phủ định: V(ない) ように. Động từ đi kèm: いう, たのむ, ちゅういする, つたえる, いわれる (bị / được bảo)."
+    },
+    {
+      "heading": "Lưu ý",
+      "body": "Dùng ように chứ không dùng と: ～と いいました dùng khi trích nguyên văn có 「 」. Vế trước ように là thể từ điển hoặc thể ない, không dùng thể ます. Người được bảo đi với に: せんせいは がくせいに ～ように いいました."
+    }
+  ],
+  "notes": [
+    "Dạng bị động いわれました (bị / được bảo) rất hay gặp: いしゃに ねるように いわれました."
+  ],
+  "examples": [
+    {
+      "ja": "先生は 学生に 教室で 日本語だけを 話すように 言いました。",
+      "ruby": "先生[せんせい]は 学生[がくせい]に 教室[きょうしつ]で 日本語[にほんご]だけを 話[はな]すように 言[い]いました。",
+      "vi": "Giáo viên bảo học sinh chỉ nói tiếng Nhật trong lớp."
+    },
+    {
+      "ja": "母に 早く 帰るように 言われました。",
+      "ruby": "母[はは]に 早[はや]く 帰[かえ]るように 言[い]われました。",
+      "vi": "Tôi bị mẹ nhắc là phải về sớm."
+    },
+    {
+      "ja": "医者に たばこを やめるように 言われました。",
+      "ruby": "医者[いしゃ]に たばこを やめるように 言[い]われました。",
+      "vi": "Bác sĩ bảo tôi bỏ thuốc lá."
+    },
+    {
+      "ja": "田中さんに 電話して くれるように たのみました。",
+      "ruby": "田中[たなか]さんに 電話[でんわ]して くれるように たのみました。",
+      "vi": "Tôi nhờ anh Tanaka gọi điện cho tôi."
+    }
+  ],
+  "exercises": [
+    {
+      "type": "cloze",
+      "prompt_ja": "いしゃに たばこを やめる＿＿ いわれました。",
+      "answer": "ように",
+      "choices": [
+        "ように",
+        "ために",
+        "ことに",
+        "ところに"
+      ],
+      "vi": "Bác sĩ bảo tôi bỏ thuốc lá."
+    },
+    {
+      "type": "cloze",
+      "prompt_ja": "ははに はやく ＿＿ ように いわれました。",
+      "answer": "かえる",
+      "choices": [
+        "かえる",
+        "かえった",
+        "かえって",
+        "かえり"
+      ],
+      "vi": "Tôi bị mẹ nhắc là phải về sớm."
+    },
+    {
+      "type": "cloze",
+      "prompt_ja": "せんせいは がくせいに しずかに ＿＿ いいました。",
+      "answer": "するように",
+      "choices": [
+        "するように",
+        "したように",
+        "するために",
+        "することに"
+      ],
+      "vi": "Giáo viên bảo học sinh giữ yên lặng."
+    },
+    {
+      "type": "cloze",
+      "prompt_ja": "ここで しゃしんを ＿＿ ように ちゅういしました。",
+      "answer": "とらない",
+      "choices": [
+        "とらない",
+        "とった",
+        "とって",
+        "とります"
+      ],
+      "vi": "Tôi đã nhắc là đừng chụp ảnh ở đây."
+    },
+    {
+      "type": "cloze",
+      "prompt_ja": "ともだちに あした 九じに ＿＿ ように たのみました。",
+      "answer": "くる",
+      "choices": [
+        "くる",
+        "きた",
+        "きて",
+        "きます"
+      ],
+      "vi": "Tôi nhờ bạn ngày mai đến lúc 9 giờ."
+    }
+  ],
+  "trang_thai": "nhap",
+  "nguoi_bien_soan": "nháp tự động, chờ tác giả duyệt"
+}

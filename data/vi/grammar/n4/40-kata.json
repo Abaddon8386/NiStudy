@@ -1,0 +1,107 @@
+{
+  "id": "n4-kata",
+  "level": "N4",
+  "order": 40,
+  "title": "～方",
+  "pattern": "V(bỏ ます) 方 ／ N の V(bỏ ます) 方",
+  "meaning_vi": "Cách làm gì",
+  "explanation": [
+    {
+      "heading": "Cách dùng",
+      "body": "Biến động từ thành danh từ chỉ “cách làm”: よむ → よみかた (cách đọc), つくる → つくりかた (cách nấu, cách làm). Tân ngữ đổi を thành の: かんじの よみかた, でんわの つかいかた."
+    },
+    {
+      "heading": "Lưu ý",
+      "body": "Không nói ×かんじを よみかた; phải là かんじの よみかた. Chữ 方 trong mẫu này đọc là かた (không phải ほう như ở ほうが いい). Cả cụm là danh từ nên nối tiếp bằng を, が, は: かきかたを おしえて ください; つかいかたが わかりません."
+    }
+  ],
+  "notes": [
+    "Danh từ có します: べんきょうする → べんきょうの しかた (cách học)."
+  ],
+  "examples": [
+    {
+      "ja": "漢字の 読み方を 教えて ください。",
+      "ruby": "漢字[かんじ]の 読[よ]み方[かた]を 教[おし]えて ください。",
+      "vi": "Xin hãy chỉ cho tôi cách đọc chữ Hán."
+    },
+    {
+      "ja": "この 料理の 作り方を 知って いますか。",
+      "ruby": "この 料理[りょうり]の 作[つく]り方[かた]を 知[し]って いますか。",
+      "vi": "Bạn có biết cách làm món này không?"
+    },
+    {
+      "ja": "この 電話の 使い方が わかりません。",
+      "ruby": "この 電話[でんわ]の 使[つか]い方[かた]が わかりません。",
+      "vi": "Tôi không biết cách dùng chiếc điện thoại này."
+    },
+    {
+      "ja": "日本語の 書き方を 勉強します。",
+      "ruby": "日本語[にほんご]の 書[か]き方[かた]を 勉強[べんきょう]します。",
+      "vi": "Tôi học cách viết tiếng Nhật."
+    }
+  ],
+  "exercises": [
+    {
+      "type": "cloze",
+      "prompt_ja": "かんじ＿＿ よみかたを おしえて ください。",
+      "answer": "の",
+      "choices": [
+        "の",
+        "を",
+        "が",
+        "に"
+      ],
+      "vi": "Xin hãy chỉ cách đọc chữ Hán."
+    },
+    {
+      "type": "cloze",
+      "prompt_ja": "この りょうりの つくり＿＿を おしえて ください。",
+      "answer": "かた",
+      "choices": [
+        "かた",
+        "ほう",
+        "こと",
+        "もの"
+      ],
+      "vi": "Xin hãy chỉ cách làm món này."
+    },
+    {
+      "type": "cloze",
+      "prompt_ja": "この でんわの ＿＿かたが わかりません。",
+      "answer": "つかい",
+      "choices": [
+        "つかい",
+        "つかって",
+        "つかう",
+        "つかわ"
+      ],
+      "vi": "Tôi không biết cách dùng điện thoại này."
+    },
+    {
+      "type": "cloze",
+      "prompt_ja": "にほんごの ＿＿かたを べんきょうします。",
+      "answer": "かき",
+      "choices": [
+        "かき",
+        "かく",
+        "かいて",
+        "かか"
+      ],
+      "vi": "Tôi học cách viết tiếng Nhật."
+    },
+    {
+      "type": "cloze",
+      "prompt_ja": "メールの かきかた＿＿ わかりません。",
+      "answer": "が",
+      "choices": [
+        "が",
+        "を",
+        "に",
+        "で"
+      ],
+      "vi": "Tôi không biết cách viết email."
+    }
+  ],
+  "trang_thai": "nhap",
+  "nguoi_bien_soan": "nháp tự động, chờ tác giả duyệt"
+}

@@ -1,0 +1,107 @@
+{
+  "id": "n4-nasai",
+  "level": "N4",
+  "order": 61,
+  "title": "～なさい",
+  "pattern": "V(thể ます, bỏ ます) なさい",
+  "meaning_vi": "Hãy V đi (mệnh lệnh nhẹ, người trên nói với người dưới)",
+  "explanation": [
+    {
+      "heading": "Cách dùng",
+      "body": "Bỏ ます rồi thêm なさい: おきます → おきなさい, します → しなさい, かきます → かきなさい. Dùng khi cha mẹ nói với con, thầy cô nói với học sinh, hoặc trong đề thi (かきなさい, えらびなさい). Mềm hơn thể mệnh lệnh (おきろ) nhưng vẫn là mệnh lệnh."
+    },
+    {
+      "heading": "Lưu ý",
+      "body": "Không dùng với người trên hoặc người ngang hàng lạ: với họ dùng ～て ください. Đây là điểm người Việt hay nhầm vì nghĩa “hãy…” giống nhau. Trong đề thi, ～なさい là cách ra lệnh lịch sự trung tính, người học vẫn đọc bình thường."
+    }
+  ],
+  "notes": [
+    "Viết tắt thân mật: ～な (おきな, たべな) — gặp trong lời mẹ nói với con."
+  ],
+  "examples": [
+    {
+      "ja": "早く 起きなさい。",
+      "ruby": "早[はや]く 起[お]きなさい。",
+      "vi": "Dậy nhanh lên con."
+    },
+    {
+      "ja": "しゅくだいを しなさい。",
+      "ruby": "しゅくだいを しなさい。",
+      "vi": "Làm bài tập đi."
+    },
+    {
+      "ja": "ここに 名前を 書きなさい。",
+      "ruby": "ここに 名前[なまえ]を 書[か]きなさい。",
+      "vi": "Hãy viết tên vào đây. (đề thi)"
+    },
+    {
+      "ja": "もう 夜ですよ。早く ねなさい。",
+      "ruby": "もう 夜[よる]ですよ。早[はや]く ねなさい。",
+      "vi": "Đã tối rồi đấy. Đi ngủ sớm đi."
+    }
+  ],
+  "exercises": [
+    {
+      "type": "cloze",
+      "prompt_ja": "はやく おき＿＿。",
+      "answer": "なさい",
+      "choices": [
+        "なさい",
+        "なさる",
+        "ください",
+        "ません"
+      ],
+      "vi": "Dậy nhanh lên con."
+    },
+    {
+      "type": "cloze",
+      "prompt_ja": "ははが いいました。「しゅくだいを ＿＿。」",
+      "answer": "しなさい",
+      "choices": [
+        "しなさい",
+        "すなさい",
+        "します",
+        "しない"
+      ],
+      "vi": "Mẹ nói: “Làm bài tập đi.”"
+    },
+    {
+      "type": "cloze",
+      "prompt_ja": "ここに なまえを ＿＿なさい。",
+      "answer": "かき",
+      "choices": [
+        "かき",
+        "かく",
+        "かいて",
+        "かか"
+      ],
+      "vi": "Hãy viết tên vào đây."
+    },
+    {
+      "type": "cloze",
+      "prompt_ja": "もう よるですよ。はやく ＿＿なさい。",
+      "answer": "ね",
+      "choices": [
+        "ね",
+        "ねる",
+        "ねて",
+        "ねた"
+      ],
+      "vi": "Đã tối rồi đấy. Đi ngủ sớm đi."
+    },
+    {
+      "type": "cloze",
+      "prompt_ja": "ははは「ちゃんと ひとの はなしを ＿＿なさい」と いいました。",
+      "answer": "きき",
+      "choices": [
+        "きき",
+        "きく",
+        "きいて",
+        "きか"
+      ],
+      "vi": "Mẹ nói: “Hãy nghe người khác nói cho đàng hoàng.”"
+    }
+  ],
+  "trang_thai": "nhap",
+  "nguoi_bien_soan": "nháp tự động, chờ tác giả duyệt"
+}

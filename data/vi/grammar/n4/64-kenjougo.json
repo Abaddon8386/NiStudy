@@ -1,0 +1,107 @@
+{
+  "id": "n4-kenjougo",
+  "level": "N4",
+  "order": 64,
+  "title": "Khiêm nhường ngữ (けんじょうご)",
+  "pattern": "お＋V(thể ます, bỏ ます)＋します ／ động từ đặc biệt",
+  "meaning_vi": "Cách nói khiêm nhường khi hành động do chính mình làm cho người trên",
+  "explanation": [
+    {
+      "heading": "Cách dùng",
+      "body": "Khiêm nhường ngữ hạ thấp hành động của mình (hoặc người trong nhóm mình) để nâng người nghe. Mẫu chung: お＋V(ます bỏ ます)＋します: おもちします (mang giúp ngài), おあいします (xin được gặp). Động từ đặc biệt: いきます／きます → まいります; いいます → もうします; します → いたします; みます → はいけんします; います → おります; たべます／のみます／もらいます → いただきます."
+    },
+    {
+      "heading": "Lưu ý",
+      "body": "Chỉ dùng cho hành động của mình, không dùng cho hành động của người trên (đó là tôn kính ngữ, bài 63). Ví dụ: わたしが もうします (tôi xin nói) / せんせいが おっしゃいます (thầy nói). Người học hay dùng まいります cho cả người trên: sai. Cũng không dùng お～します với động từ lạ, nên nhớ các từ đặc biệt."
+    }
+  ],
+  "notes": [
+    "Tự giới thiệu trang trọng: はじめまして。わたしは リンと もうします。"
+  ],
+  "examples": [
+    {
+      "ja": "私が お持ちします。",
+      "ruby": "私[わたし]が お持[も]ちします。",
+      "vi": "Để tôi xách giúp ngài."
+    },
+    {
+      "ja": "はじめまして。私は ミンと もうします。",
+      "ruby": "はじめまして。私[わたし]は ミンと もうします。",
+      "vi": "Xin chào. Tôi tên là Minh."
+    },
+    {
+      "ja": "あした、八時に ここへ まいります。",
+      "ruby": "あした、八時[はちじ]に ここへ まいります。",
+      "vi": "Ngày mai tôi sẽ đến đây lúc 8 giờ."
+    },
+    {
+      "ja": "先生の しゃしんを はいけんしました。",
+      "ruby": "先生[せんせい]の しゃしんを はいけんしました。",
+      "vi": "Tôi đã được xem ảnh của thầy."
+    }
+  ],
+  "exercises": [
+    {
+      "type": "cloze",
+      "prompt_ja": "にもつは わたしが お＿＿します。",
+      "answer": "もち",
+      "choices": [
+        "もち",
+        "もつ",
+        "もって",
+        "もた"
+      ],
+      "vi": "Hành lý để tôi xách giúp ạ."
+    },
+    {
+      "type": "cloze",
+      "prompt_ja": "はじめまして。わたしは リンと ＿＿。（けんじょうご）",
+      "answer": "もうします",
+      "choices": [
+        "もうします",
+        "もうされます",
+        "いいます",
+        "おっしゃいます"
+      ],
+      "vi": "Xin chào. Tôi tên là Linh."
+    },
+    {
+      "type": "cloze",
+      "prompt_ja": "あした、そちらへ ＿＿。（けんじょうご）",
+      "answer": "まいります",
+      "choices": [
+        "まいります",
+        "いらっしゃいます",
+        "きます",
+        "ごらんになります"
+      ],
+      "vi": "Ngày mai tôi sẽ đến chỗ ngài ạ."
+    },
+    {
+      "type": "cloze",
+      "prompt_ja": "せんせいの しゃしんを ＿＿。（みる・けんじょうご）",
+      "answer": "はいけんしました",
+      "choices": [
+        "はいけんしました",
+        "ごらんになりました",
+        "みられました",
+        "めしあがりました"
+      ],
+      "vi": "Tôi đã được xem ảnh của thầy."
+    },
+    {
+      "type": "cloze",
+      "prompt_ja": "わたしが ごせつめいを ＿＿。",
+      "answer": "いたします",
+      "choices": [
+        "いたします",
+        "なさいます",
+        "くださいます",
+        "いらっしゃいます"
+      ],
+      "vi": "Để tôi xin giải thích ạ."
+    }
+  ],
+  "trang_thai": "nhap",
+  "nguoi_bien_soan": "nháp tự động, chờ tác giả duyệt"
+}

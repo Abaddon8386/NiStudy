@@ -1,0 +1,107 @@
+{
+  "id": "n4-koto-ga-aru",
+  "level": "N4",
+  "order": 67,
+  "title": "～ことがあります",
+  "pattern": "V(thể từ điển / thể ない) ことが あります",
+  "meaning_vi": "Có khi / thỉnh thoảng V",
+  "explanation": [
+    {
+      "heading": "Cách dùng",
+      "body": "Diễn tả việc không thường xuyên nhưng thỉnh thoảng vẫn xảy ra. Hay đi với ときどき: ときどき バスで がっこうへ いく ことが あります. Thể ない: あさごはんを たべない ことが あります (thỉnh thoảng không ăn sáng). Có thể dùng cho cả chuyện của mình và người khác."
+    },
+    {
+      "heading": "Lưu ý",
+      "body": "So với V(た) ことが あります (N5): V(た) là kinh nghiệm đã từng (にほんへ いった ことが あります), còn V(từ điển) là việc thỉnh thoảng xảy ra (にほんへ いく ことが あります: thỉnh thoảng tôi đi Nhật). Chỉ khác ở thể động từ trước こと, nên dễ nhầm. Với ない: V(ない) ことが あります (thỉnh thoảng không làm) khác V(なかった) ことが あります (từng không làm)."
+    }
+  ],
+  "notes": [
+    "Phó từ thường đi kèm: ときどき, たまに. Không dùng với việc xảy ra mỗi ngày."
+  ],
+  "examples": [
+    {
+      "ja": "私は ときどき、バスで 学校へ 行くことが あります。",
+      "ruby": "私[わたし]は ときどき、バスで 学校[がっこう]へ 行[い]くことが あります。",
+      "vi": "Thỉnh thoảng tôi đi học bằng xe buýt."
+    },
+    {
+      "ja": "日曜日にも 会社へ 行くことが あります。",
+      "ruby": "日曜日[にちようび]にも 会社[かいしゃ]へ 行[い]くことが あります。",
+      "vi": "Có khi Chủ nhật tôi cũng phải đến công ty."
+    },
+    {
+      "ja": "朝ごはんを 食べない ことが あります。",
+      "ruby": "朝[あさ]ごはんを 食[た]べない ことが あります。",
+      "vi": "Thỉnh thoảng tôi không ăn sáng."
+    },
+    {
+      "ja": "弟は 夜 おそく 帰ることが あります。",
+      "ruby": "弟[おとうと]は 夜[よる] おそく 帰[かえ]ることが あります。",
+      "vi": "Thỉnh thoảng em trai tôi về muộn vào ban đêm."
+    }
+  ],
+  "exercises": [
+    {
+      "type": "cloze",
+      "prompt_ja": "ときどき あさごはんを たべない＿＿ あります。",
+      "answer": "ことが",
+      "choices": [
+        "ことが",
+        "ことを",
+        "ことに",
+        "ことで"
+      ],
+      "vi": "Thỉnh thoảng tôi không ăn sáng."
+    },
+    {
+      "type": "cloze",
+      "prompt_ja": "まいにちではありませんが、ときどき バスで がっこうへ ＿＿ ことが あります。",
+      "answer": "いく",
+      "choices": [
+        "いく",
+        "いった",
+        "いって",
+        "いき"
+      ],
+      "vi": "Không phải ngày nào, nhưng thỉnh thoảng tôi đi học bằng xe buýt."
+    },
+    {
+      "type": "cloze",
+      "prompt_ja": "ときどき でんしゃが おくれる ＿＿ あります。",
+      "answer": "ことが",
+      "choices": [
+        "ことが",
+        "ものが",
+        "ところが",
+        "ほうが"
+      ],
+      "vi": "Thỉnh thoảng tàu điện bị trễ."
+    },
+    {
+      "type": "cloze",
+      "prompt_ja": "ときどき、ねぼうして あさごはんを ＿＿ ことが あります。",
+      "answer": "たべない",
+      "choices": [
+        "たべない",
+        "たべた",
+        "たべて",
+        "たべます"
+      ],
+      "vi": "Thỉnh thoảng tôi ngủ quên nên không ăn sáng."
+    },
+    {
+      "type": "cloze",
+      "prompt_ja": "おとうとは ときどき よる おそく ＿＿ ことが あります。",
+      "answer": "かえる",
+      "choices": [
+        "かえる",
+        "かえった",
+        "かえって",
+        "かえり"
+      ],
+      "vi": "Thỉnh thoảng em trai tôi về muộn vào ban đêm."
+    }
+  ],
+  "trang_thai": "nhap",
+  "nguoi_bien_soan": "nháp tự động, chờ tác giả duyệt"
+}

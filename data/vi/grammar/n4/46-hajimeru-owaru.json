@@ -1,0 +1,107 @@
+{
+  "id": "n4-hajimeru-owaru",
+  "level": "N4",
+  "order": 46,
+  "title": "～始める／～出す／～終わる",
+  "pattern": "V(bỏ ます) はじめます ／ だします ／ おわります",
+  "meaning_vi": "Bắt đầu làm / đột nhiên bắt đầu / làm xong",
+  "explanation": [
+    {
+      "heading": "Cách dùng",
+      "body": "Gắn vào gốc động từ để tạo động từ ghép. はじめる: bắt đầu có chủ ý (べんきょうしはじめる). だす: bắt đầu đột ngột, ngoài ý muốn (あめが ふりだす, あかちゃんが なきだす). おわる: làm xong (よみおわる, たべおわる)."
+    },
+    {
+      "heading": "Lưu ý",
+      "body": "Khác たばかり (vừa làm xong): ～おわる nói việc đã hoàn thành. Chỉ dùng ～だす khi việc diễn ra tự nhiên hoặc bất ngờ; việc có kế hoạch như “từ tháng sau bắt đầu học” dùng ～はじめる. Gốc động từ ghép chia như động từ thường: ふりだしました, よみおわりました."
+    }
+  ],
+  "notes": [
+    "Dạng ～おわったら (xong rồi thì ...) rất hay dùng để hẹn việc tiếp theo."
+  ],
+  "examples": [
+    {
+      "ja": "来月から 日本語を 勉強し始めます。",
+      "ruby": "来月[らいげつ]から 日本語[にほんご]を 勉強[べんきょう]し始[はじ]めます。",
+      "vi": "Từ tháng sau tôi bắt đầu học tiếng Nhật."
+    },
+    {
+      "ja": "雨が ふりだしました。",
+      "ruby": "雨[あめ]が ふりだしました。",
+      "vi": "Trời bắt đầu mưa."
+    },
+    {
+      "ja": "この 本を 読み終わりましたから、貸して あげます。",
+      "ruby": "この 本[ほん]を 読[よ]み終[お]わりましたから、貸[か]して あげます。",
+      "vi": "Tôi đọc xong quyển sách này rồi nên sẽ cho bạn mượn."
+    },
+    {
+      "ja": "食べ終わったら、教室へ 行きましょう。",
+      "ruby": "食[た]べ終[お]わったら、教室[きょうしつ]へ 行[い]きましょう。",
+      "vi": "Ăn xong thì chúng ta cùng đến lớp nhé."
+    }
+  ],
+  "exercises": [
+    {
+      "type": "cloze",
+      "prompt_ja": "らいげつから にほんごを べんきょうし＿＿ます。",
+      "answer": "はじめ",
+      "choices": [
+        "はじめ",
+        "だし",
+        "おわり",
+        "つづき"
+      ],
+      "vi": "Từ tháng sau tôi bắt đầu học tiếng Nhật."
+    },
+    {
+      "type": "cloze",
+      "prompt_ja": "とつぜん あめが ふり＿＿ました。",
+      "answer": "だし",
+      "choices": [
+        "だし",
+        "おわり",
+        "にくい",
+        "たがり"
+      ],
+      "vi": "Đột nhiên trời đổ mưa."
+    },
+    {
+      "type": "cloze",
+      "prompt_ja": "この ほんを よみ＿＿ましたから、かして あげます。",
+      "answer": "おわり",
+      "choices": [
+        "おわり",
+        "はじめ",
+        "だし",
+        "すぎ"
+      ],
+      "vi": "Tôi đọc xong quyển sách này rồi nên sẽ cho bạn mượn."
+    },
+    {
+      "type": "cloze",
+      "prompt_ja": "ごはんを ＿＿、きょうしつへ いきましょう。",
+      "answer": "たべおわったら",
+      "choices": [
+        "たべおわったら",
+        "たべはじめたら",
+        "たべだしたら",
+        "たべすぎたら"
+      ],
+      "vi": "Ăn cơm xong thì chúng ta cùng đến lớp nhé."
+    },
+    {
+      "type": "cloze",
+      "prompt_ja": "さんじゅっぷんで レポートを かき＿＿ました。",
+      "answer": "おわり",
+      "choices": [
+        "おわり",
+        "だし",
+        "すぎ",
+        "にくい"
+      ],
+      "vi": "Tôi đã viết xong báo cáo trong ba mươi phút."
+    }
+  ],
+  "trang_thai": "nhap",
+  "nguoi_bien_soan": "nháp tự động, chờ tác giả duyệt"
+}

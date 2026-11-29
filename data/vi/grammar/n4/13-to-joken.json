@@ -1,0 +1,107 @@
+{
+  "id": "n4-to-joken",
+  "level": "N4",
+  "order": 13,
+  "title": "～と (điều kiện)",
+  "pattern": "V(thể từ điển) と、～ ／ い-Adj と ／ N, な-Adj + だと",
+  "meaning_vi": "Hễ ～ thì (tự nhiên) ～",
+  "explanation": [
+    {
+      "heading": "Cách dùng",
+      "body": "Diễn tả kết quả đương nhiên xảy ra khi có điều kiện: quy luật tự nhiên, cách vận hành máy móc, chỉ đường. Ví dụ: 春に なると、花が たくさん さきます。 お金を 入れると、きっぷが 出ます。 ここを まっすぐ 行くと、右に 駅が あります。"
+    },
+    {
+      "heading": "Lưu ý",
+      "body": "Vế sau của ～と không dùng ý chí, lời nhờ, rủ rê hay mệnh lệnh. Câu “Về đến nhà thì gọi điện nhé” phải dùng ～たら (家に 帰ったら、電話して ください), không dùng ～と. Vế trước thường ở thể từ điển hoặc thể ない, kể cả khi vế sau ở quá khứ."
+    }
+  ],
+  "notes": [
+    "Đừng nhầm với と ở N5 (cùng, và): ở đây と nối hai mệnh đề, nên đứng sau động từ thể từ điển."
+  ],
+  "examples": [
+    {
+      "ja": "ここを まっすぐ 行くと、右に 駅が あります。",
+      "ruby": "ここを まっすぐ 行[い]くと、右[みぎ]に 駅[えき]が あります。",
+      "vi": "Đi thẳng lối này thì bên phải có ga."
+    },
+    {
+      "ja": "お金を 入れると、きっぷが 出ます。",
+      "ruby": "お金[かね]を 入[い]れると、きっぷが 出[で]ます。",
+      "vi": "Bỏ tiền vào thì vé sẽ ra."
+    },
+    {
+      "ja": "春に なると、花が たくさん さきます。",
+      "ruby": "春[はる]に なると、花[はな]が たくさん さきます。",
+      "vi": "Hễ đến mùa xuân là hoa nở rất nhiều."
+    },
+    {
+      "ja": "スイッチを 入れると、電気が つきます。",
+      "ruby": "スイッチを 入[い]れると、電気[でんき]が つきます。",
+      "vi": "Bật công tắc thì đèn sáng."
+    }
+  ],
+  "exercises": [
+    {
+      "type": "cloze",
+      "prompt_ja": "ここを まっすぐ ＿＿ と、みぎに えきが あります。",
+      "answer": "いく",
+      "choices": [
+        "いく",
+        "いった",
+        "いって",
+        "いきます"
+      ],
+      "vi": "Đi thẳng lối này thì bên phải có ga."
+    },
+    {
+      "type": "cloze",
+      "prompt_ja": "おかねを ＿＿ と、きっぷが でます。",
+      "answer": "いれる",
+      "choices": [
+        "いれる",
+        "いれた",
+        "いれて",
+        "いれれば"
+      ],
+      "vi": "Bỏ tiền vào thì vé sẽ ra."
+    },
+    {
+      "type": "cloze",
+      "prompt_ja": "はるに ＿＿ と、はなが さきます。",
+      "answer": "なる",
+      "choices": [
+        "なる",
+        "なれ",
+        "なった",
+        "なって"
+      ],
+      "vi": "Hễ đến mùa xuân là hoa nở."
+    },
+    {
+      "type": "cloze",
+      "prompt_ja": "スイッチを ＿＿、でんきが つきます。",
+      "answer": "いれると",
+      "choices": [
+        "いれると",
+        "いれて",
+        "いれない",
+        "いれ"
+      ],
+      "vi": "Bật công tắc thì đèn sáng."
+    },
+    {
+      "type": "cloze",
+      "prompt_ja": "あの みちを ＿＿ と、えきが みえます。",
+      "answer": "まがる",
+      "choices": [
+        "まがる",
+        "まがれ",
+        "まがって",
+        "まがった"
+      ],
+      "vi": "Rẽ ở con đường kia thì sẽ thấy ga."
+    }
+  ],
+  "trang_thai": "nhap",
+  "nguoi_bien_soan": "nháp tự động, chờ tác giả duyệt"
+}

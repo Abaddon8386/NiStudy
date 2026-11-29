@@ -1,0 +1,107 @@
+{
+  "id": "n4-tagaru",
+  "level": "N4",
+  "order": 36,
+  "title": "～たがる",
+  "pattern": "V(bỏ ます) たがります ／ たがって います",
+  "meaning_vi": "(Người thứ ba) muốn làm gì",
+  "explanation": [
+    {
+      "heading": "Cách dùng",
+      "body": "たい nói về điều mình muốn, hoặc hỏi người nghe muốn gì. Khi nói về mong muốn của người thứ ba thì đổi たい thành たがる. Dạng hay gặp là たがって います (đang muốn / tỏ ra muốn): おとうとは ゲームを したがって います."
+    },
+    {
+      "heading": "Lưu ý",
+      "body": "Không nói ×リンさんは にほんへ いきたいです trong câu kể về người khác (nghe như mình đoán chắc cảm xúc của họ). Ngược lại, dùng たがる cho chính mình là sai: ×わたしは ケーキを たべたがります. Với たがる, tân ngữ chỉ đi với を, không dùng が."
+    }
+  ],
+  "notes": [
+    "Trong câu hỏi, たい dùng với người nghe: なにを たべたいですか. Hỏi về người khác thì dùng たがって いますか."
+  ],
+  "examples": [
+    {
+      "ja": "弟は ゲームを したがって います。",
+      "ruby": "弟[おとうと]は ゲームを したがって います。",
+      "vi": "Em trai tôi đang muốn chơi game."
+    },
+    {
+      "ja": "子どもは 外で あそびたがります。",
+      "ruby": "子[こ]どもは 外[そと]で あそびたがります。",
+      "vi": "Trẻ con muốn chơi ở bên ngoài."
+    },
+    {
+      "ja": "友だちは 日本へ 行きたがって います。",
+      "ruby": "友[とも]だちは 日本[にほん]へ 行[い]きたがって います。",
+      "vi": "Bạn tôi đang muốn đi Nhật."
+    },
+    {
+      "ja": "母は あの 店の ケーキを 食べたがって います。",
+      "ruby": "母[はは]は あの 店[みせ]の ケーキを 食[た]べたがって います。",
+      "vi": "Mẹ tôi đang muốn ăn bánh kem của quán kia."
+    }
+  ],
+  "exercises": [
+    {
+      "type": "cloze",
+      "prompt_ja": "わたしは ケーキを たべ＿＿。",
+      "answer": "たいです",
+      "choices": [
+        "たいです",
+        "たがります",
+        "たがって います",
+        "たがる"
+      ],
+      "vi": "Tôi muốn ăn bánh kem."
+    },
+    {
+      "type": "cloze",
+      "prompt_ja": "おとうとは ゲームを し＿＿ います。",
+      "answer": "たがって",
+      "choices": [
+        "たがって",
+        "たくて",
+        "たいで",
+        "たがり"
+      ],
+      "vi": "Em trai đang muốn chơi game."
+    },
+    {
+      "type": "cloze",
+      "prompt_ja": "いもうとは にほんへ いきたがって ＿＿。",
+      "answer": "います",
+      "choices": [
+        "います",
+        "いきます",
+        "あります",
+        "です"
+      ],
+      "vi": "Em gái đang muốn đi Nhật."
+    },
+    {
+      "type": "cloze",
+      "prompt_ja": "リンさんは あした ともだちに あい＿＿ いますか。",
+      "answer": "たがって",
+      "choices": [
+        "たがって",
+        "たくて",
+        "たい",
+        "たがる"
+      ],
+      "vi": "Chị Linh có đang muốn gặp bạn vào ngày mai không?"
+    },
+    {
+      "type": "cloze",
+      "prompt_ja": "あなたは なにを たべ＿＿ ですか。",
+      "answer": "たい",
+      "choices": [
+        "たい",
+        "たがり",
+        "たがる",
+        "たがって"
+      ],
+      "vi": "Bạn muốn ăn gì?"
+    }
+  ],
+  "trang_thai": "nhap",
+  "nguoi_bien_soan": "nháp tự động, chờ tác giả duyệt"
+}

@@ -1,0 +1,107 @@
+{
+  "id": "n4-te-mo",
+  "level": "N4",
+  "order": 11,
+  "title": "～ても",
+  "pattern": "V(thể て) も ／ い-Adj(bỏ い)くても ／ N, な-Adj + でも",
+  "meaning_vi": "Dù ～ cũng ～",
+  "explanation": [
+    {
+      "heading": "Cách dùng",
+      "body": "Diễn tả “dù điều kiện đó xảy ra, kết quả vẫn không đổi”. Động từ: 雨が ふっても、行きます。 い-Adj: 高くても、買います。 Danh từ và tính từ đuôi な: 日曜日でも、会社へ 行きます。 Hay đi với いくら, 何度: いくら 勉強しても わかりません。"
+    },
+    {
+      "heading": "Lưu ý",
+      "body": "Đừng nhầm với ～てもいいです (N5, cho phép). Cùng hình thức nhưng ～ても ở đây đứng giữa câu và nối hai vế. Thể て của động từ chia như thường: 読んでも, 行っても. Phủ định: 行かなくても (dù không đi), 高くなくても."
+    }
+  ],
+  "notes": [
+    "Ngược nghĩa với ～たら／～ば: vế sau đi ngược với điều ta thường nghĩ."
+  ],
+  "examples": [
+    {
+      "ja": "雨が ふっても、行きます。",
+      "ruby": "雨[あめ]が ふっても、行[い]きます。",
+      "vi": "Dù trời mưa tôi vẫn đi."
+    },
+    {
+      "ja": "高くても、この かばんを 買います。",
+      "ruby": "高[たか]くても、この かばんを 買[か]います。",
+      "vi": "Dù đắt tôi vẫn mua chiếc cặp này."
+    },
+    {
+      "ja": "何度 読んでも、意味が わかりません。",
+      "ruby": "何度[なんど] 読[よ]んでも、意味[いみ]が わかりません。",
+      "vi": "Đọc bao nhiêu lần tôi vẫn không hiểu nghĩa."
+    },
+    {
+      "ja": "日曜日でも、会社へ 行きます。",
+      "ruby": "日曜日[にちようび]でも、会社[かいしゃ]へ 行[い]きます。",
+      "vi": "Dù là Chủ nhật tôi vẫn đến công ty."
+    }
+  ],
+  "exercises": [
+    {
+      "type": "cloze",
+      "prompt_ja": "あめが ふっ＿＿、いきます。",
+      "answer": "ても",
+      "choices": [
+        "ても",
+        "たら",
+        "ては",
+        "ので"
+      ],
+      "vi": "Dù trời mưa tôi vẫn đi."
+    },
+    {
+      "type": "cloze",
+      "prompt_ja": "この かばんは たか＿＿ かいます。",
+      "answer": "くても",
+      "choices": [
+        "くても",
+        "くて",
+        "いても",
+        "でも"
+      ],
+      "vi": "Dù chiếc cặp này đắt tôi vẫn mua."
+    },
+    {
+      "type": "cloze",
+      "prompt_ja": "なんど よん＿＿、いみが わかりません。",
+      "answer": "でも",
+      "choices": [
+        "でも",
+        "だら",
+        "で",
+        "だり"
+      ],
+      "vi": "Đọc bao nhiêu lần tôi vẫn không hiểu nghĩa."
+    },
+    {
+      "type": "cloze",
+      "prompt_ja": "にちようび＿＿、かいしゃへ いきます。",
+      "answer": "でも",
+      "choices": [
+        "でも",
+        "ても",
+        "だも",
+        "のも"
+      ],
+      "vi": "Dù là Chủ nhật tôi vẫn đến công ty."
+    },
+    {
+      "type": "cloze",
+      "prompt_ja": "いくら べんきょう＿＿、わかりません。",
+      "answer": "しても",
+      "choices": [
+        "しても",
+        "したら",
+        "すると",
+        "しながら"
+      ],
+      "vi": "Dù học bao nhiêu tôi vẫn không hiểu."
+    }
+  ],
+  "trang_thai": "nhap",
+  "nguoi_bien_soan": "nháp tự động, chờ tác giả duyệt"
+}

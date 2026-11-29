@@ -1,0 +1,111 @@
+{
+  "id": "n4-ukemi",
+  "level": "N4",
+  "order": 57,
+  "title": "Thể bị động (～られる)",
+  "pattern": "N1 は N2 に V(thể bị động)",
+  "meaning_vi": "N1 bị / được N2 làm gì",
+  "explanation": [
+    {
+      "heading": "Cách chia",
+      "body": "Nhóm 1: đổi âm cuối hàng う sang hàng あ rồi thêm れる: かく → かかれる, よぶ → よばれる, ふむ → ふまれる (かう → かわれる). Nhóm 2: bỏ る + られる: ほめる → ほめられる, たべる → たべられる. Nhóm 3: する → される, くる → こられる."
+    },
+    {
+      "heading": "Cách dùng",
+      "body": "Người chịu tác động làm chủ ngữ, người gây ra hành động đi với に: せんせいに ほめられました (được cô khen), ははに しかられました (bị mẹ mắng). Bị động “phiền toái”: có thể dùng cả khi động từ không có tân ngữ: あめに ふられました (bị mưa dính, bị ướt) — người nói gặp chuyện khó chịu."
+    },
+    {
+      "heading": "Lưu ý",
+      "body": "Tiếng Việt “bị / được” khác nhau, tiếng Nhật dùng cùng một thể; nghĩa tốt hay xấu nằm ở động từ. Thể bị động của nhóm 2 giống thể khả năng (たべられる): phải dựa vào ngữ cảnh và に. Câu khách quan (không nói người làm): にほんごは せかいで はなされて います."
+    }
+  ],
+  "notes": [
+    "Với vật hoặc sự việc làm chủ ngữ, thường bỏ に: この ほんは せかいで よまれて います."
+  ],
+  "examples": [
+    {
+      "ja": "先生に ほめられました。",
+      "ruby": "先生[せんせい]に ほめられました。",
+      "vi": "Tôi được giáo viên khen."
+    },
+    {
+      "ja": "母に しかられました。",
+      "ruby": "母[はは]に しかられました。",
+      "vi": "Tôi bị mẹ mắng."
+    },
+    {
+      "ja": "電車で 足を ふまれました。",
+      "ruby": "電車[でんしゃ]で 足[あし]を ふまれました。",
+      "vi": "Tôi bị giẫm vào chân trên tàu điện."
+    },
+    {
+      "ja": "雨に ふられて、服が ぬれました。",
+      "ruby": "雨[あめ]に ふられて、服[ふく]が ぬれました。",
+      "vi": "Bị mưa nên quần áo của tôi ướt hết."
+    }
+  ],
+  "exercises": [
+    {
+      "type": "cloze",
+      "prompt_ja": "せんせいに ほめ＿＿。",
+      "answer": "られました",
+      "choices": [
+        "られました",
+        "させました",
+        "れました",
+        "ました"
+      ],
+      "vi": "Tôi được giáo viên khen."
+    },
+    {
+      "type": "cloze",
+      "prompt_ja": "ははに しか＿＿。",
+      "answer": "られました",
+      "choices": [
+        "れました",
+        "られました",
+        "らせました",
+        "れて"
+      ],
+      "vi": "Tôi bị mẹ mắng."
+    },
+    {
+      "type": "cloze",
+      "prompt_ja": "でんしゃで あしを ＿＿。",
+      "answer": "ふまれました",
+      "choices": [
+        "ふまれました",
+        "ふみました",
+        "ふませました",
+        "ふんで"
+      ],
+      "vi": "Tôi bị giẫm vào chân trên tàu điện."
+    },
+    {
+      "type": "cloze",
+      "prompt_ja": "あめに ＿＿て、ふくが ぬれました。",
+      "answer": "ふられ",
+      "choices": [
+        "ふられ",
+        "ふり",
+        "ふらせ",
+        "ふって"
+      ],
+      "vi": "Bị mưa nên quần áo tôi ướt hết."
+    },
+    {
+      "type": "cloze",
+      "prompt_ja": "ともだちに パーティーに ＿＿ました。",
+      "answer": "よばれ",
+      "choices": [
+        "よばれ",
+        "よび",
+        "よばせ",
+        "よんで"
+      ],
+      "vi": "Tôi được bạn mời đến bữa tiệc."
+    }
+  ],
+  "trang_thai": "nhap",
+  "nguoi_bien_soan": "nháp tự động, chờ tác giả duyệt"
+}

@@ -1,0 +1,107 @@
+{
+  "id": "n4-ba",
+  "level": "N4",
+  "order": 12,
+  "title": "Thể ば",
+  "pattern": "Nhóm I: 行く→行けば ・ Nhóm II: 食べる→食べれば ・ Nhóm III: すれば／くれば ・ い-Adj: 安ければ ・ N, な-Adj: ～なら(ば)",
+  "meaning_vi": "Nếu ～ thì ～",
+  "explanation": [
+    {
+      "heading": "Cách dùng",
+      "body": "Nhóm I: đổi âm cuối hàng う sang hàng え rồi thêm ば (行く→行けば, 急ぐ→急げば). Nhóm II: bỏ る thêm れば (食べれば). い-Adj: bỏ い thêm ければ (安ければ, よければ). Ví dụ: お金が あれば、旅行に 行きたいです。 Dùng khi vế trước là điều kiện cần cho vế sau."
+    },
+    {
+      "heading": "Lưu ý",
+      "body": "Vế sau thường là sự việc, trạng thái. Nếu vế sau là ý chí, lời nhờ hay rủ rê, và vế trước là động từ chỉ hành động thì nên dùng ～たら. Phủ định: 行かなければ (nếu không đi), 安くなければ. Chú ý い-Adj よい chia thành よければ."
+    }
+  ],
+  "notes": [
+    "Thể ば cũng có trong câu quen thuộc: よければ、どうぞ。 (Nếu anh/chị thấy ổn thì mời)."
+  ],
+  "examples": [
+    {
+      "ja": "安ければ、買います。",
+      "ruby": "安[やす]ければ、買[か]います。",
+      "vi": "Nếu rẻ thì tôi sẽ mua."
+    },
+    {
+      "ja": "急げば、電車に まに あいます。",
+      "ruby": "急[いそ]げば、電車[でんしゃ]に まに あいます。",
+      "vi": "Nếu vội thì kịp tàu."
+    },
+    {
+      "ja": "お金が あれば、旅行に 行きたいです。",
+      "ruby": "お金[かね]が あれば、旅行[りょこう]に 行[い]きたいです。",
+      "vi": "Nếu có tiền thì tôi muốn đi du lịch."
+    },
+    {
+      "ja": "天気が よければ、海へ 行きましょう。",
+      "ruby": "天気[てんき]が よければ、海[うみ]へ 行[い]きましょう。",
+      "vi": "Nếu trời đẹp thì chúng ta đi biển nhé."
+    }
+  ],
+  "exercises": [
+    {
+      "type": "cloze",
+      "prompt_ja": "この かばんは やす＿＿、かいます。",
+      "answer": "ければ",
+      "choices": [
+        "ければ",
+        "くなれば",
+        "くれば",
+        "いれば"
+      ],
+      "vi": "Nếu chiếc cặp này rẻ thì tôi mua."
+    },
+    {
+      "type": "cloze",
+      "prompt_ja": "いそ＿＿、まだ まに あいます。",
+      "answer": "げば",
+      "choices": [
+        "げば",
+        "ぎば",
+        "ごば",
+        "げれば"
+      ],
+      "vi": "Nếu vội thì vẫn kịp."
+    },
+    {
+      "type": "cloze",
+      "prompt_ja": "おかねが ＿＿、りょこうに いきたいです。",
+      "answer": "あれば",
+      "choices": [
+        "あれば",
+        "あるば",
+        "ありば",
+        "あれ"
+      ],
+      "vi": "Nếu có tiền thì tôi muốn đi du lịch."
+    },
+    {
+      "type": "cloze",
+      "prompt_ja": "てんきが ＿＿、うみへ いきましょう。",
+      "answer": "よければ",
+      "choices": [
+        "よければ",
+        "いければ",
+        "よくば",
+        "よいば"
+      ],
+      "vi": "Nếu trời đẹp thì chúng ta đi biển nhé."
+    },
+    {
+      "type": "cloze",
+      "prompt_ja": "まっすぐ ＿＿、えきが あります。",
+      "answer": "いけば",
+      "choices": [
+        "いけば",
+        "いきば",
+        "いけれ",
+        "いくば"
+      ],
+      "vi": "Nếu đi thẳng thì sẽ thấy ga."
+    }
+  ],
+  "trang_thai": "nhap",
+  "nguoi_bien_soan": "nháp tự động, chờ tác giả duyệt"
+}

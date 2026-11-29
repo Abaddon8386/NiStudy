@@ -1,0 +1,111 @@
+{
+  "id": "n4-meireikei",
+  "level": "N4",
+  "order": 60,
+  "title": "Thể mệnh lệnh và ～な (cấm)",
+  "pattern": "V(thể mệnh lệnh) ／ V(thể từ điển) な",
+  "meaning_vi": "Hãy làm V! (mệnh lệnh) / Cấm V! (đừng V)",
+  "explanation": [
+    {
+      "heading": "Cách chia",
+      "body": "Nhóm 1: đổi âm cuối hàng う sang hàng え: いく → いけ, とまる → とまれ, がんばる → がんばれ. Nhóm 2: đổi る thành ろ: たべる → たべろ, おきる → おきろ. Nhóm 3: する → しろ, くる → こい. Cấm: V(thể từ điển) + な: はしるな, はいるな."
+    },
+    {
+      "heading": "Cách dùng",
+      "body": "Thể mệnh lệnh rất mạnh. Hay gặp trên biển báo (とまれ = dừng lại), trong cổ vũ thể thao (がんばれ!), hoặc nam giới nói với bạn bè, đàn em rất thân. Thể cấm ～な gặp ở biển báo: はいるな, さわるな, hoặc cảnh báo khẩn cấp."
+    },
+    {
+      "heading": "Lưu ý",
+      "body": "Không dùng với thầy cô, người lạ, cấp trên. Người học nên dùng ～て ください, ～ないで ください khi nói chuyện. Với người Việt, thể cấm ～な dễ bị nhầm với ～ないで ください: ～な nghe như quát. Học để hiểu, không phải để dùng hằng ngày."
+    }
+  ],
+  "notes": [
+    "Cấm lịch sự trong biển báo công cộng thường dùng ～ないで ください hoặc ～ては いけません."
+  ],
+  "examples": [
+    {
+      "ja": "止まれ！",
+      "ruby": "止[と]まれ！",
+      "vi": "Dừng lại! (biển báo)"
+    },
+    {
+      "ja": "ここに 入るな！",
+      "ruby": "ここに 入[はい]るな！",
+      "vi": "Cấm vào đây!"
+    },
+    {
+      "ja": "みんな、がんばれ！",
+      "ruby": "みんな、がんばれ！",
+      "vi": "Mọi người, cố lên!"
+    },
+    {
+      "ja": "早く 食べろ！ おくれるぞ。",
+      "ruby": "早[はや]く 食[た]べろ！ おくれるぞ。",
+      "vi": "Ăn nhanh lên! Trễ bây giờ đấy."
+    }
+  ],
+  "exercises": [
+    {
+      "type": "cloze",
+      "prompt_ja": "ひょうしきに 『ここで ＿＿』と かいて あります。",
+      "answer": "とまれ",
+      "choices": [
+        "とまれ",
+        "とまり",
+        "とまって",
+        "とまろ"
+      ],
+      "vi": "Biển báo ghi “Dừng lại ở đây”."
+    },
+    {
+      "type": "cloze",
+      "prompt_ja": "あぶないですから、ここに はいる＿＿！",
+      "answer": "な",
+      "choices": [
+        "な",
+        "れ",
+        "ろ",
+        "ない"
+      ],
+      "vi": "Nguy hiểm nên cấm vào đây!"
+    },
+    {
+      "type": "cloze",
+      "prompt_ja": "はやく ＿＿！ おくれるぞ。",
+      "answer": "たべろ",
+      "choices": [
+        "たべろ",
+        "たべれ",
+        "たべない",
+        "たべます"
+      ],
+      "vi": "Ăn nhanh lên! Trễ bây giờ."
+    },
+    {
+      "type": "cloze",
+      "prompt_ja": "しあいが はじまります。みんな、＿＿！",
+      "answer": "がんばれ",
+      "choices": [
+        "がんばれ",
+        "がんばろ",
+        "がんばる",
+        "がんばった"
+      ],
+      "vi": "Trận đấu bắt đầu. Mọi người, cố lên!"
+    },
+    {
+      "type": "cloze",
+      "prompt_ja": "おい、はやく ここへ ＿＿！",
+      "answer": "こい",
+      "choices": [
+        "こい",
+        "きろ",
+        "くれ",
+        "きれ"
+      ],
+      "vi": "Này, mau lại đây!"
+    }
+  ],
+  "trang_thai": "nhap",
+  "nguoi_bien_soan": "nháp tự động, chờ tác giả duyệt"
+}

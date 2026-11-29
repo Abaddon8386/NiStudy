@@ -1,0 +1,107 @@
+{
+  "id": "n4-te-oku",
+  "level": "N4",
+  "order": 19,
+  "title": "～ておく",
+  "pattern": "V(thể て) おく ／ V(thể て) おきます",
+  "meaning_vi": "Làm sẵn ～ (để chuẩn bị)",
+  "explanation": [
+    {
+      "heading": "Cách dùng",
+      "body": "Làm trước một việc để chuẩn bị cho sau này: 旅行の 前に、ホテルを よやくしておきます。 Cũng có nghĩa “để nguyên như vậy”: ドアを 開けておいて ください。 (Cứ để cửa mở nhé.)"
+    },
+    {
+      "heading": "Lưu ý",
+      "body": "Trong hội thoại thân mật, ～ておく thành ～とく: コピーしとく。 Thể ～ておきました nghĩa là đã làm sẵn xong. Đừng nhầm với ～てある: ～てある nhấn mạnh trạng thái hiện tại do ai đó đã làm sẵn, còn ～ておく nhấn mạnh hành động chuẩn bị."
+    }
+  ],
+  "notes": [
+    "Thường đi với các từ chỉ trước đó: 前に, あらかじめ, 先に."
+  ],
+  "examples": [
+    {
+      "ja": "旅行の 前に、ホテルを よやくしておきます。",
+      "ruby": "旅行[りょこう]の 前[まえ]に、ホテルを よやくしておきます。",
+      "vi": "Trước chuyến đi, tôi sẽ đặt sẵn khách sạn."
+    },
+    {
+      "ja": "先生が 来る 前に、へやを そうじしておきました。",
+      "ruby": "先生[せんせい]が 来[く]る 前[まえ]に、へやを そうじしておきました。",
+      "vi": "Tôi đã dọn dẹp phòng sẵn trước khi thầy/cô đến."
+    },
+    {
+      "ja": "あしたは 早いから、今 かばんに ものを 入れておきます。",
+      "ruby": "あしたは 早[はや]いから、今[いま] かばんに ものを 入[い]れておきます。",
+      "vi": "Mai phải dậy sớm nên bây giờ tôi xếp sẵn đồ vào cặp."
+    },
+    {
+      "ja": "ドアを 開けておいて ください。",
+      "ruby": "ドアを 開[あ]けておいて ください。",
+      "vi": "Hãy để cửa mở nhé."
+    }
+  ],
+  "exercises": [
+    {
+      "type": "cloze",
+      "prompt_ja": "りょこうの まえに ホテルを よやくして ＿＿。",
+      "answer": "おきます",
+      "choices": [
+        "おきます",
+        "いきます",
+        "ください",
+        "ました"
+      ],
+      "vi": "Trước chuyến đi tôi sẽ đặt sẵn khách sạn."
+    },
+    {
+      "type": "cloze",
+      "prompt_ja": "せんせいが くる まえに、へやを そうじして ＿＿ ました。",
+      "answer": "おき",
+      "choices": [
+        "おき",
+        "いき",
+        "あげ",
+        "おい"
+      ],
+      "vi": "Tôi đã dọn sẵn phòng trước khi thầy/cô đến."
+    },
+    {
+      "type": "cloze",
+      "prompt_ja": "ドアを あけて ＿＿ ください。",
+      "answer": "おいて",
+      "choices": [
+        "おいて",
+        "おきて",
+        "おって",
+        "おいで"
+      ],
+      "vi": "Hãy để cửa mở nhé."
+    },
+    {
+      "type": "cloze",
+      "prompt_ja": "あした つかうから、いま コピーし＿＿。",
+      "answer": "とく",
+      "choices": [
+        "とく",
+        "どく",
+        "ちゃった",
+        "じゃう"
+      ],
+      "vi": "Mai dùng nên bây giờ tớ photo sẵn."
+    },
+    {
+      "type": "cloze",
+      "prompt_ja": "パーティーの まえに ビールを かって ＿＿ ましょう。",
+      "answer": "おき",
+      "choices": [
+        "おき",
+        "いき",
+        "あり",
+        "くださ"
+      ],
+      "vi": "Trước bữa tiệc, chúng ta hãy mua sẵn bia nhé."
+    }
+  ],
+  "trang_thai": "nhap",
+  "nguoi_bien_soan": "nháp tự động, chờ tác giả duyệt"
+}

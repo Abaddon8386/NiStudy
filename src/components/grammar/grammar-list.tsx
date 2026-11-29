@@ -9,32 +9,36 @@ import { PageHeader } from "@/ui/PageHeader";
 import { Seal } from "@/ui/Seal";
 import { Reveal } from "@/ui/motion/Reveal";
 import { learnedGrammarIds, listGrammar, type GrammarListItem } from "@/lib/learning/grammar";
+import { fetchProfile } from "@/lib/profile/settings";
 
 interface GrammarData {
   points: GrammarListItem[];
   learned: Set<string>;
+  profileLevel: Level | null;
 }
 
 type Level = "N5" | "N4";
-const LEVELS: { level: Level; soon: boolean }[] = [
-  { level: "N5", soon: false },
-  { level: "N4", soon: true },
-];
+const LEVELS: Level[] = ["N5", "N4"];
 
 export function GrammarList() {
   const [data, setData] = useState<GrammarData | null>(null);
   const [failed, setFailed] = useState(false);
-  const [level, setLevel] = useState<Level>("N5");
+  // null: người dùng chưa chọn tab, dùng cấp độ hồ sơ (mặc định N5).
+  const [picked, setPicked] = useState<Level | null>(null);
 
   function load() {
     setFailed(false);
     setData(null);
     Promise.all([
       listGrammar(),
+      // Lỗi đọc hồ sơ chỉ làm mất tab mặc định theo cấp độ.
+      fetchProfile()
+        .then((r) => (r.ok && (r.data.profile.level === "N5" || r.data.profile.level === "N4") ? r.data.profile.level : null))
+        .catch(() => null),
       // Lỗi đọc trạng thái chỉ làm mất nhãn "Đã học", không chặn danh sách.
       learnedGrammarIds().catch(() => new Set<string>()),
     ])
-      .then(([points, learned]) => setData({ points, learned }))
+      .then(([points, profileLevel, learned]) => setData({ points, learned, profileLevel }))
       .catch(() => setFailed(true));
   }
   useEffect(() => {
@@ -43,7 +47,9 @@ export function GrammarList() {
     load();
   }, []);
 
+  const level: Level = picked ?? data?.profileLevel ?? "N5";
   const list = (data?.points ?? []).filter((p) => p.level === level);
+  const hasN4 = (data?.points ?? []).some((p) => p.level === "N4");
 
   return (
     <main id="noi-dung" tabIndex={-1} className="flex flex-col px-4 pt-4 pb-8 lg:px-10 lg:pt-10">
@@ -51,20 +57,20 @@ export function GrammarList() {
 
       <div role="tablist" aria-label="Cấp độ" className="mt-5 flex gap-2 lg:max-w-[420px]">
         {LEVELS.map((l) => {
-          const active = l.level === level;
+          const active = l === level;
           return (
             <button
-              key={l.level}
+              key={l}
               role="tab"
               type="button"
               aria-selected={active}
-              onClick={() => setLevel(l.level)}
+              onClick={() => setPicked(l)}
               className={`press min-h-11 flex-1 rounded-full border-2 border-ink px-4 text-base font-bold ${
                 active ? "bg-ink text-paper" : "bg-paper text-ink hover:bg-sand"
               }`}
             >
-              {l.level}
-              {l.soon ? <span className="ml-1.5 text-[14px] font-medium">Sắp có</span> : null}
+              {l}
+              {l === "N4" && data !== null && !hasN4 ? <span className="ml-1.5 text-[14px] font-medium">Sắp có</span> : null}
             </button>
           );
         })}

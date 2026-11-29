@@ -1,0 +1,107 @@
+{
+  "id": "n4-hazu",
+  "level": "N4",
+  "order": 35,
+  "title": "～はずです",
+  "pattern": "thể thường はずです ／ N の はずです ／ Aな + な はずです",
+  "meaning_vi": "Chắc chắn là ... (theo lẽ thường)",
+  "explanation": [
+    {
+      "heading": "Cách dùng",
+      "body": "Suy luận có căn cứ nên khá chắc: やまださんは きょう かいしゃに くる はずです (vì hôm nay là ngày đi làm). Danh từ thêm の, tính từ な thêm な: ぎんこうは やすみの はずです."
+    },
+    {
+      "heading": "Lưu ý",
+      "body": "Khác かもしれません: かもしれません chỉ là có khả năng, はずです là tin chắc theo lý. Phủ định: はずが ありません (chắc chắn không, không thể nào): せんせいが そんな ことを いう はずが ありません. Đừng nhầm với つもり: つもり là ý định của mình, はずです là suy luận về sự việc."
+    }
+  ],
+  "notes": [
+    "Nếu sự thật khác với dự đoán, thường nói: ～はずでしたが… (lẽ ra là … nhưng …)."
+  ],
+  "examples": [
+    {
+      "ja": "山田さんは 今日 会社に 来るはずです。",
+      "ruby": "山田[やまだ]さんは 今日[きょう] 会社[かいしゃ]に 来[く]るはずです。",
+      "vi": "Hôm nay chắc chắn anh Yamada sẽ đến công ty."
+    },
+    {
+      "ja": "あの 人は 日本に 三年 住んで いましたから、日本語が 上手なはずです。",
+      "ruby": "あの 人[ひと]は 日本[にほん]に 三年[さんねん] 住[す]んで いましたから、日本語[にほんご]が 上手[じょうず]なはずです。",
+      "vi": "Người kia đã sống ở Nhật ba năm nên chắc chắn giỏi tiếng Nhật."
+    },
+    {
+      "ja": "今日は 日曜日ですから、銀行は 休みのはずです。",
+      "ruby": "今日[きょう]は 日曜日[にちようび]ですから、銀行[ぎんこう]は 休[やす]みのはずです。",
+      "vi": "Hôm nay là Chủ nhật nên chắc chắn ngân hàng nghỉ."
+    },
+    {
+      "ja": "先生が そんな ことを 言うはずが ありません。",
+      "ruby": "先生[せんせい]が そんな ことを 言[い]うはずが ありません。",
+      "vi": "Thầy giáo chắc chắn không nói điều như thế."
+    }
+  ],
+  "exercises": [
+    {
+      "type": "cloze",
+      "prompt_ja": "あの ひとは にほんに さんねん すんで いましたから、にほんごが じょうず＿＿ はずです。",
+      "answer": "な",
+      "choices": [
+        "な",
+        "の",
+        "だ",
+        "で"
+      ],
+      "vi": "Người kia đã sống ở Nhật ba năm nên chắc chắn giỏi tiếng Nhật."
+    },
+    {
+      "type": "cloze",
+      "prompt_ja": "きょうは にちようびですから、ぎんこうは やすみ＿＿ はずです。",
+      "answer": "の",
+      "choices": [
+        "の",
+        "な",
+        "だ",
+        "に"
+      ],
+      "vi": "Hôm nay là Chủ nhật nên chắc chắn ngân hàng nghỉ."
+    },
+    {
+      "type": "cloze",
+      "prompt_ja": "やまださんは きょう かいしゃに ＿＿ はずです。",
+      "answer": "くる",
+      "choices": [
+        "くる",
+        "きて",
+        "き",
+        "きます"
+      ],
+      "vi": "Hôm nay chắc chắn anh Yamada sẽ đến công ty."
+    },
+    {
+      "type": "cloze",
+      "prompt_ja": "せんせいが そんな ことを いう ＿＿ ありません。",
+      "answer": "はずが",
+      "choices": [
+        "はずが",
+        "ために",
+        "ほうが",
+        "ように"
+      ],
+      "vi": "Thầy giáo chắc chắn không nói điều như thế."
+    },
+    {
+      "type": "cloze",
+      "prompt_ja": "あの ひとは だいがくで にほんごを べんきょうして いましたから、にほんごが ＿＿ はずです。",
+      "answer": "わかる",
+      "choices": [
+        "わかる",
+        "わかって",
+        "わかり",
+        "わかれ"
+      ],
+      "vi": "Người kia đã học tiếng Nhật ở đại học nên chắc chắn hiểu tiếng Nhật."
+    }
+  ],
+  "trang_thai": "nhap",
+  "nguoi_bien_soan": "nháp tự động, chờ tác giả duyệt"
+}

@@ -48,10 +48,11 @@ interface Ctl {
 
 async function mockGrammar(
   page: Page,
-  opts: { points?: (typeof POINTS)[number][]; failDetails?: boolean; queue?: object } = {},
+  opts: { points?: (typeof POINTS)[number][]; failDetails?: boolean; queue?: object; profileLevel?: string } = {},
 ): Promise<Ctl> {
   const ctl: Ctl = { submitReviews: 0, submitQuiz: 0, reviewed: [] };
-  await mockLoggedInBackend(page);
+  const backend = await mockLoggedInBackend(page);
+  if (opts.profileLevel) backend.row.level = opts.profileLevel;
   await page.route("**/rest/v1/grammar_details**", (r) => {
     if (opts.failDetails) return r.fulfill({ status: 500, json: { message: "boom" } });
     const url = new URL(r.request().url());
@@ -296,4 +297,46 @@ test("phiên ôn: thẻ đã học là câu điền, thẻ mới có bài học 
   await expect(page.getByRole("heading", { name: "Xong rồi." })).toBeVisible();
   await expect.poll(() => ctl.reviewed.length).toBe(2);
   expect(ctl.reviewed).toEqual(["grammar:wa-desu", "grammar:no-possessive"]);
+});
+
+const N4_POINTS = [
+  point("n4-b", 2, "〜てから", { level: "N4" }),
+  point("n4-a", 1, "〜たことがある", { level: "N4" }),
+];
+
+test("có điểm N4: tab N4 hiện danh sách, không còn nhãn Sắp có, mở được chi tiết", async ({ page }) => {
+  await mockGrammar(page, { points: [...POINTS, ...N4_POINTS] });
+  await loginViaForm(page);
+  await page.goto("/ngu-phap");
+  const tabN4 = page.getByRole("tab", { name: /N4/ });
+  await expect(page.getByRole("tabpanel").getByRole("listitem")).toHaveCount(3);
+  await expect(tabN4).not.toContainText("Sắp có");
+  await tabN4.click();
+  await expect(tabN4).toHaveAttribute("aria-selected", "true");
+  const items = page.getByRole("tabpanel").getByRole("listitem");
+  await expect(items).toHaveCount(2);
+  await expect(items.nth(0)).toContainText("〜たことがある");
+  await expect(page.getByText("Ngữ pháp N4 sắp có")).toHaveCount(0);
+  await axe(page);
+  await items.nth(0).getByRole("link").click();
+  await expect(page).toHaveURL(/\/ngu-phap\/n4-a$/);
+  await expect(page.getByRole("heading", { level: 1 })).toContainText("〜たことがある");
+});
+
+test("không có điểm N4: tab N4 có nhãn Sắp có và hiện trạng thái rỗng", async ({ page }) => {
+  await mockGrammar(page);
+  await loginViaForm(page);
+  await page.goto("/ngu-phap");
+  const tabN4 = page.getByRole("tab", { name: /N4/ });
+  await expect(tabN4).toContainText("Sắp có");
+  await tabN4.click();
+  await expect(page.getByText("Ngữ pháp N4 sắp có")).toBeVisible();
+});
+
+test("hồ sơ cấp N4: tab N4 được chọn sẵn khi có điểm N4", async ({ page }) => {
+  await mockGrammar(page, { points: [...POINTS, ...N4_POINTS], profileLevel: "N4" });
+  await loginViaForm(page);
+  await page.goto("/ngu-phap");
+  await expect(page.getByRole("tab", { name: /N4/ })).toHaveAttribute("aria-selected", "true");
+  await expect(page.getByRole("tabpanel").getByRole("listitem")).toHaveCount(2);
 });

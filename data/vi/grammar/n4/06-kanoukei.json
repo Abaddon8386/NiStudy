@@ -1,0 +1,107 @@
+{
+  "id": "n4-kanoukei",
+  "level": "N4",
+  "order": 6,
+  "title": "Thể khả năng (～られる／～える)",
+  "pattern": "Nhóm I: 書く→書ける ・ Nhóm II: 食べる→食べられる ・ Nhóm III: する→できる, 来る→来られる",
+  "meaning_vi": "Có thể làm ～",
+  "explanation": [
+    {
+      "heading": "Cách dùng",
+      "body": "Nhóm I: đổi âm cuối hàng う sang hàng え rồi thêm る (書く→書ける, 話す→話せる, 読む→読める). Nhóm II: bỏ る, thêm られる (食べる→食べられる). Nhóm III: する→できる, 来る→来られる. Tân ngữ thường đổi を thành が: 日本語が 話せます。 Thể khả năng đều chia như động từ nhóm II."
+    },
+    {
+      "heading": "Lưu ý",
+      "body": "Nghĩa giống ～ことができます (N5), nhưng thể khả năng ngắn gọn và hay dùng hơn khi nói. Cách nói 食べれる, 起きれる (bỏ ら) rất phổ biến trong hội thoại, nhưng khi học và viết nên dùng 食べられる, 起きられる. Đừng nhầm 食べられる (khả năng) với dạng bị động cùng hình thức; ngữ cảnh sẽ cho biết."
+    }
+  ],
+  "notes": [
+    "Động từ như わかる, ある, 見える không có thể khả năng riêng vì tự nó đã có nghĩa “hiểu được, thấy được”."
+  ],
+  "examples": [
+    {
+      "ja": "わたしは 日本語が 少し 話せます。",
+      "ruby": "わたしは 日本語[にほんご]が 少[すこ]し 話[はな]せます。",
+      "vi": "Tôi nói được một chút tiếng Nhật."
+    },
+    {
+      "ja": "リンさんは 漢字が 書けます。",
+      "ruby": "リンさんは 漢字[かんじ]が 書[か]けます。",
+      "vi": "Chị Linh viết được chữ Hán."
+    },
+    {
+      "ja": "朝は 早く 起きられません。",
+      "ruby": "朝[あさ]は 早[はや]く 起[お]きられません。",
+      "vi": "Buổi sáng tôi không dậy sớm được."
+    },
+    {
+      "ja": "この 駅で きっぷが 買えます。",
+      "ruby": "この 駅[えき]で きっぷが 買[か]えます。",
+      "vi": "Ở ga này có thể mua vé."
+    }
+  ],
+  "exercises": [
+    {
+      "type": "cloze",
+      "prompt_ja": "わたしは すしが ＿＿。",
+      "answer": "たべられます",
+      "choices": [
+        "たべられます",
+        "たべれば",
+        "たべさせます",
+        "たべます"
+      ],
+      "vi": "Tôi ăn được sushi."
+    },
+    {
+      "type": "cloze",
+      "prompt_ja": "リンさんは かんじが ＿＿。",
+      "answer": "かけます",
+      "choices": [
+        "かけます",
+        "かきます",
+        "かかれます",
+        "かかせます"
+      ],
+      "vi": "Chị Linh viết được chữ Hán."
+    },
+    {
+      "type": "cloze",
+      "prompt_ja": "わたしは あさ はやく ＿＿ません。",
+      "answer": "おきられ",
+      "choices": [
+        "おきられ",
+        "おきよう",
+        "おきれば",
+        "おきる"
+      ],
+      "vi": "Buổi sáng tôi không dậy sớm được."
+    },
+    {
+      "type": "cloze",
+      "prompt_ja": "この えきで きっぷが ＿＿。",
+      "answer": "かえます",
+      "choices": [
+        "かえます",
+        "かります",
+        "かいます",
+        "かわれます"
+      ],
+      "vi": "Ở ga này có thể mua vé."
+    },
+    {
+      "type": "cloze",
+      "prompt_ja": "わたしは にほんごが すこし ＿＿ます。",
+      "answer": "はなせ",
+      "choices": [
+        "はなせ",
+        "はなし",
+        "はなさ",
+        "はなそ"
+      ],
+      "vi": "Tôi nói được một chút tiếng Nhật."
+    }
+  ],
+  "trang_thai": "nhap",
+  "nguoi_bien_soan": "nháp tự động, chờ tác giả duyệt"
+}

@@ -1,0 +1,107 @@
+{
+  "id": "n4-you-ni-mokuteki",
+  "level": "N4",
+  "order": 53,
+  "title": "～ように (mục đích)",
+  "pattern": "V(thể khả năng / thể ない / thể từ điển của động từ vô ý chí) ように、～",
+  "meaning_vi": "Để (cho) V; mục đích là một trạng thái mong muốn",
+  "explanation": [
+    {
+      "heading": "Cách dùng",
+      "body": "Nối mục đích với hành động ở vế sau. Vế trước là trạng thái mong muốn, thường là thể khả năng (はなせる, きこえる, わかる) hoặc thể ない (わすれない, ひかない). Vế sau là việc bạn làm có chủ ý để đạt trạng thái đó: わすれないように、メモを かきます。"
+    },
+    {
+      "heading": "Lưu ý",
+      "body": "So với ～ために: ために dùng khi vế trước là hành động có ý chí và cùng chủ ngữ với vế sau (にほんへ いく ために、おかねを ためます). ように dùng khi vế trước là trạng thái, khả năng, hoặc chủ ngữ hai vế khác nhau (うしろの ひとにも きこえる ように はなします). Thường đặt dấu phẩy sau ように."
+    }
+  ],
+  "notes": [
+    "Mẹo nhớ: động từ có thể ra lệnh được (いく, かく) thường đi với ために; động từ khả năng / vô ý chí (きこえる, わかる, ～ない) đi với ように."
+  ],
+  "examples": [
+    {
+      "ja": "日本語が 話せるように、毎日 日本語の 歌を 聞いて います。",
+      "ruby": "日本語[にほんご]が 話[はな]せるように、毎日[まいにち] 日本語[にほんご]の 歌[うた]を 聞[き]いて います。",
+      "vi": "Để nói được tiếng Nhật, mỗi ngày tôi nghe bài hát tiếng Nhật."
+    },
+    {
+      "ja": "わすれないように、メモを 書きます。",
+      "ruby": "わすれないように、メモを 書[か]きます。",
+      "vi": "Để không quên, tôi ghi chú lại."
+    },
+    {
+      "ja": "後ろの 人にも 聞こえるように、大きい こえで 話して ください。",
+      "ruby": "後[うし]ろの 人[ひと]にも 聞[き]こえるように、大[おお]きい こえで 話[はな]して ください。",
+      "vi": "Hãy nói to để cả người ngồi phía sau cũng nghe được."
+    },
+    {
+      "ja": "かぜを ひかないように、うちに 帰ったら 手を あらって ください。",
+      "ruby": "かぜを ひかないように、うちに 帰[かえ]ったら 手[て]を あらって ください。",
+      "vi": "Để không bị cảm, về đến nhà hãy rửa tay."
+    }
+  ],
+  "exercises": [
+    {
+      "type": "cloze",
+      "prompt_ja": "にほんごが はなせる＿＿、まいにち べんきょうして います。",
+      "answer": "ように",
+      "choices": [
+        "ように",
+        "ために",
+        "ことに",
+        "ところに"
+      ],
+      "vi": "Để nói được tiếng Nhật, tôi học mỗi ngày."
+    },
+    {
+      "type": "cloze",
+      "prompt_ja": "わすれない＿＿、メモを かきます。",
+      "answer": "ように",
+      "choices": [
+        "ように",
+        "ために",
+        "ことに",
+        "ようで"
+      ],
+      "vi": "Để không quên, tôi ghi chú lại."
+    },
+    {
+      "type": "cloze",
+      "prompt_ja": "にほんへ りゅうがくする＿＿、おかねを ためて います。",
+      "answer": "ために",
+      "choices": [
+        "ために",
+        "ように",
+        "ことに",
+        "ところに"
+      ],
+      "vi": "Để đi du học ở Nhật, tôi đang để dành tiền."
+    },
+    {
+      "type": "cloze",
+      "prompt_ja": "リンさんにも ＿＿ ように、ゆっくり はなして ください。",
+      "answer": "わかる",
+      "choices": [
+        "わかる",
+        "わかった",
+        "わかって",
+        "わかり"
+      ],
+      "vi": "Hãy nói chậm để chị Linh cũng hiểu."
+    },
+    {
+      "type": "cloze",
+      "prompt_ja": "うしろの ひとにも きこえる＿＿、おおきい こえで はなして ください。",
+      "answer": "ように",
+      "choices": [
+        "ように",
+        "ために",
+        "ことに",
+        "ところに"
+      ],
+      "vi": "Hãy nói to để cả người ngồi phía sau cũng nghe được."
+    }
+  ],
+  "trang_thai": "nhap",
+  "nguoi_bien_soan": "nháp tự động, chờ tác giả duyệt"
+}

@@ -1,0 +1,107 @@
+{
+  "id": "n4-te-miru",
+  "level": "N4",
+  "order": 21,
+  "title": "～てみる",
+  "pattern": "V(thể て) みる ／ V(thể て) みます",
+  "meaning_vi": "Thử làm ～ (xem sao)",
+  "explanation": [
+    {
+      "heading": "Cách dùng",
+      "body": "Làm thử một việc để xem kết quả, cảm giác: 日本の 料理を 作ってみました。 この 本を 読んでみて ください。 Khi muốn xin phép thử: この 服を 着てみても いいですか。 Khi nhờ ai trả lời: 先生に 聞いてみます。"
+    },
+    {
+      "heading": "Lưu ý",
+      "body": "Chữ みる ở đây viết bằng hiragana, không còn nghĩa “nhìn”. ～てみたい là “muốn thử”: 一度 すしを 食べてみたいです。 Không dùng ～てみる với việc đã xảy ra ngoài ý muốn hoặc việc cố định, chắc chắn."
+    }
+  ],
+  "notes": [
+    "Cách nói lịch sự khi chưa chắc về việc nhờ: ちょっと 聞いてみます。"
+  ],
+  "examples": [
+    {
+      "ja": "この 服を 着てみても いいですか。",
+      "ruby": "この 服[ふく]を 着[き]てみても いいですか。",
+      "vi": "Tôi mặc thử bộ này có được không ạ?"
+    },
+    {
+      "ja": "日本の 料理を 作ってみました。",
+      "ruby": "日本[にほん]の 料理[りょうり]を 作[つく]ってみました。",
+      "vi": "Tôi đã thử nấu món ăn Nhật."
+    },
+    {
+      "ja": "この 本を 読んでみて ください。おもしろいですよ。",
+      "ruby": "この 本[ほん]を 読[よ]んでみて ください。おもしろいですよ。",
+      "vi": "Bạn đọc thử cuốn sách này đi. Hay lắm đấy."
+    },
+    {
+      "ja": "先生に 聞いてみます。",
+      "ruby": "先生[せんせい]に 聞[き]いてみます。",
+      "vi": "Tôi sẽ hỏi thử thầy/cô."
+    }
+  ],
+  "exercises": [
+    {
+      "type": "cloze",
+      "prompt_ja": "この ふくを きて ＿＿も いいですか。",
+      "answer": "みて",
+      "choices": [
+        "みて",
+        "おいて",
+        "しまって",
+        "あげて"
+      ],
+      "vi": "Tôi mặc thử bộ này có được không ạ?"
+    },
+    {
+      "type": "cloze",
+      "prompt_ja": "にほんの りょうりを つくって ＿＿。",
+      "answer": "みました",
+      "choices": [
+        "みました",
+        "みえました",
+        "みせました",
+        "みつけました"
+      ],
+      "vi": "Tôi đã thử nấu món ăn Nhật."
+    },
+    {
+      "type": "cloze",
+      "prompt_ja": "この ほんを よんで ＿＿ ください。おもしろいですよ。",
+      "answer": "みて",
+      "choices": [
+        "みて",
+        "みえて",
+        "みつけて",
+        "あって"
+      ],
+      "vi": "Bạn đọc thử cuốn sách này đi. Hay lắm đấy."
+    },
+    {
+      "type": "cloze",
+      "prompt_ja": "せんせいに きいて ＿＿。",
+      "answer": "みます",
+      "choices": [
+        "みます",
+        "みえます",
+        "みせます",
+        "みつけます"
+      ],
+      "vi": "Tôi sẽ hỏi thử thầy/cô."
+    },
+    {
+      "type": "cloze",
+      "prompt_ja": "いちど すしを ＿＿ みたいです。",
+      "answer": "たべて",
+      "choices": [
+        "たべて",
+        "たべ",
+        "たべた",
+        "たべれ"
+      ],
+      "vi": "Tôi muốn ăn thử sushi một lần."
+    }
+  ],
+  "trang_thai": "nhap",
+  "nguoi_bien_soan": "nháp tự động, chờ tác giả duyệt"
+}

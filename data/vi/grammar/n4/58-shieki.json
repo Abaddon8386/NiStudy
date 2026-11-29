@@ -1,0 +1,111 @@
+{
+  "id": "n4-shieki",
+  "level": "N4",
+  "order": 58,
+  "title": "Thể sai khiến (～させる)",
+  "pattern": "N1 は N2 に／を V(thể sai khiến)",
+  "meaning_vi": "N1 bắt / cho / làm cho N2 làm gì",
+  "explanation": [
+    {
+      "heading": "Cách chia",
+      "body": "Nhóm 1: đổi âm cuối hàng う sang hàng あ rồi thêm せる: かく → かかせる, よむ → よませる, まつ → またせる. Nhóm 2: bỏ る + させる: たべる → たべさせる. Nhóm 3: する → させる, くる → こさせる."
+    },
+    {
+      "heading": "Cách dùng",
+      "body": "Người có quyền hoặc ảnh hưởng (cha mẹ, thầy cô, cấp trên) làm chủ ngữ. Nghĩa “bắt làm”: ははは こどもに やさいを たべさせます. Nghĩa “cho phép làm”: せんせいは がくせいに すきな ほんを よませました. Gây cảm xúc: せんせいは みんなを わらわせました (làm mọi người cười)."
+    },
+    {
+      "heading": "Lưu ý",
+      "body": "Động từ có tân ngữ (を) thì người bị sai khiến dùng に: こどもに やさいを たべさせる. Động từ không có tân ngữ thì dùng を: こどもを いかせる. Đừng nhầm với bị động (られる): せんせいが がくせいに よませる (sai khiến: thầy bắt học sinh đọc) khác với がくせいが せんせいに ほめられる (bị động: học sinh được thầy khen). Chú ý người ra lệnh là chủ ngữ ở câu sai khiến."
+    }
+  ],
+  "notes": [
+    "Thể sai khiến-bị động (よまされる = bị bắt đọc) sẽ gặp ở trình độ cao hơn; ở N4 chỉ cần nhận ra."
+  ],
+  "examples": [
+    {
+      "ja": "母は 子どもに やさいを 食べさせます。",
+      "ruby": "母[はは]は 子[こ]どもに やさいを 食[た]べさせます。",
+      "vi": "Mẹ bắt con ăn rau."
+    },
+    {
+      "ja": "先生は 学生に 本を 読ませました。",
+      "ruby": "先生[せんせい]は 学生[がくせい]に 本[ほん]を 読[よ]ませました。",
+      "vi": "Giáo viên cho học sinh đọc sách."
+    },
+    {
+      "ja": "友だちは 私を 一時間 待たせました。",
+      "ruby": "友[とも]だちは 私[わたし]を 一時間[いちじかん] 待[ま]たせました。",
+      "vi": "Bạn đã bắt tôi chờ một tiếng."
+    },
+    {
+      "ja": "先生は みんなを わらわせました。",
+      "ruby": "先生[せんせい]は みんなを わらわせました。",
+      "vi": "Thầy giáo làm mọi người cười."
+    }
+  ],
+  "exercises": [
+    {
+      "type": "cloze",
+      "prompt_ja": "ははは こどもに やさいを ＿＿。",
+      "answer": "たべさせます",
+      "choices": [
+        "たべさせます",
+        "たべられます",
+        "たべます",
+        "たべたいです"
+      ],
+      "vi": "Mẹ bắt con ăn rau."
+    },
+    {
+      "type": "cloze",
+      "prompt_ja": "せんせいは がくせいに ほんを ＿＿。",
+      "answer": "よませました",
+      "choices": [
+        "よませました",
+        "よまれました",
+        "よみました",
+        "よめました"
+      ],
+      "vi": "Giáo viên cho học sinh đọc sách."
+    },
+    {
+      "type": "cloze",
+      "prompt_ja": "わたしは ともだちを いちじかん ＿＿。",
+      "answer": "またせました",
+      "choices": [
+        "またせました",
+        "またれました",
+        "まちました",
+        "まてました"
+      ],
+      "vi": "Tôi đã bắt bạn chờ một tiếng."
+    },
+    {
+      "type": "cloze",
+      "prompt_ja": "ちちは おとうとに まいにち しゅくだいを ＿＿。",
+      "answer": "させます",
+      "choices": [
+        "させます",
+        "されます",
+        "します",
+        "できます"
+      ],
+      "vi": "Bố bắt em trai làm bài tập mỗi ngày."
+    },
+    {
+      "type": "cloze",
+      "prompt_ja": "せんせいは みんなを ＿＿。",
+      "answer": "わらわせました",
+      "choices": [
+        "わらわせました",
+        "わらわれました",
+        "わらいました",
+        "わらえました"
+      ],
+      "vi": "Thầy giáo làm mọi người cười."
+    }
+  ],
+  "trang_thai": "nhap",
+  "nguoi_bien_soan": "nháp tự động, chờ tác giả duyệt"
+}

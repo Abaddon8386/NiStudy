@@ -1,0 +1,107 @@
+{
+  "id": "n4-to-omoimasu",
+  "level": "N4",
+  "order": 2,
+  "title": "～と思います",
+  "pattern": "[Thể thường] と思います",
+  "meaning_vi": "Tôi nghĩ rằng ～",
+  "explanation": [
+    {
+      "heading": "Cách dùng",
+      "body": "Dùng để nêu ý kiến hoặc phỏng đoán của mình. Trước と là thể thường: 雨が降ると思います. Với danh từ và tính từ đuôi な, thêm だ: 学生だと思います. Muốn hỏi ý kiến người khác: どう思いますか。"
+    },
+    {
+      "heading": "Lưu ý",
+      "body": "Muốn nói “tôi nghĩ là không”, đặt phủ định trước と: 来ないと思います (tự nhiên hơn 来ると思いません). Không dùng thể ます trước と. Với sự thật hiển nhiên hay điều chắc chắn, không dùng ～と思います; dùng câu khẳng định thẳng."
+    }
+  ],
+  "notes": [
+    "～と思います làm câu nói mềm hơn, nên rất hay dùng khi đưa ý kiến với người khác."
+  ],
+  "examples": [
+    {
+      "ja": "明日は 雨が ふると 思います。",
+      "ruby": "明日[あした]は 雨[あめ]が ふると 思[おも]います。",
+      "vi": "Tôi nghĩ ngày mai trời sẽ mưa."
+    },
+    {
+      "ja": "ナムさんは もう 家に 帰ったと 思います。",
+      "ruby": "ナムさんは もう 家[いえ]に 帰[かえ]ったと 思[おも]います。",
+      "vi": "Tôi nghĩ anh Nam đã về nhà rồi."
+    },
+    {
+      "ja": "この 店の 料理は おいしいと 思います。",
+      "ruby": "この 店[みせ]の 料理[りょうり]は おいしいと 思[おも]います。",
+      "vi": "Tôi nghĩ món ăn của quán này ngon."
+    },
+    {
+      "ja": "リンさんは 今日 来ないと 思います。",
+      "ruby": "リンさんは 今日[きょう] 来[こ]ないと 思[おも]います。",
+      "vi": "Tôi nghĩ hôm nay chị Linh sẽ không đến."
+    }
+  ],
+  "exercises": [
+    {
+      "type": "cloze",
+      "prompt_ja": "あしたは あめが ＿＿ と おもいます。",
+      "answer": "ふる",
+      "choices": [
+        "ふる",
+        "ふります",
+        "ふって",
+        "ふれば"
+      ],
+      "vi": "Tôi nghĩ ngày mai trời sẽ mưa."
+    },
+    {
+      "type": "cloze",
+      "prompt_ja": "この もんだいは むずかしい＿＿ おもいます。",
+      "answer": "と",
+      "choices": [
+        "と",
+        "が",
+        "を",
+        "に"
+      ],
+      "vi": "Tôi nghĩ bài này khó."
+    },
+    {
+      "type": "cloze",
+      "prompt_ja": "リンさんは あしたは こ＿＿ と おもいます。",
+      "answer": "ない",
+      "choices": [
+        "ない",
+        "ません",
+        "なかった",
+        "なくて"
+      ],
+      "vi": "Tôi nghĩ ngày mai chị Linh sẽ không đến."
+    },
+    {
+      "type": "cloze",
+      "prompt_ja": "やまださんは にほんじん＿＿ と おもいます。",
+      "answer": "だ",
+      "choices": [
+        "だ",
+        "です",
+        "な",
+        "の"
+      ],
+      "vi": "Tôi nghĩ anh Yamada là người Nhật."
+    },
+    {
+      "type": "cloze",
+      "prompt_ja": "この えいがを どう ＿＿か。",
+      "answer": "おもいます",
+      "choices": [
+        "おもいます",
+        "いいます",
+        "みます",
+        "ききます"
+      ],
+      "vi": "Bạn nghĩ sao về bộ phim này?"
+    }
+  ],
+  "trang_thai": "nhap",
+  "nguoi_bien_soan": "nháp tự động, chờ tác giả duyệt"
+}

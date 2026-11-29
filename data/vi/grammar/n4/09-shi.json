@@ -1,0 +1,107 @@
+{
+  "id": "n4-shi",
+  "level": "N4",
+  "order": 9,
+  "title": "～し、～し",
+  "pattern": "[Thể thường] し、[Thể thường] し、～",
+  "meaning_vi": "Vừa ～, lại vừa ～ (nên ～)",
+  "explanation": [
+    {
+      "heading": "Cách dùng",
+      "body": "Liệt kê nhiều lý do hoặc điều kiện cùng hướng để đưa ra một kết luận: この 店は 安いし、おいしいし、よく 行きます。 Mỗi vế dùng thể thường. Danh từ và tính từ đuôi な thêm だ: 雨だし、さむいし."
+    },
+    {
+      "heading": "Lưu ý",
+      "body": "Câu thường có từ nối như も (人も 親切だし、食べ物も おいしい). Vế cuối nêu kết quả hoặc nhận xét. Khác với から (chỉ một lý do), ～し gợi ý còn nhiều lý do khác nữa. Khi nói lịch sự, có thể dùng ですし／ますし nhưng dạng thể thường vẫn phổ biến."
+    }
+  ],
+  "notes": [
+    "Có thể liệt kê cả hai điều tốt hoặc cả hai điều xấu, nhưng không trộn điều tốt với điều xấu trong cùng một câu."
+  ],
+  "examples": [
+    {
+      "ja": "この 店は 安いし、おいしいし、よく 行きます。",
+      "ruby": "この 店[みせ]は 安[やす]いし、おいしいし、よく 行[い]きます。",
+      "vi": "Quán này vừa rẻ vừa ngon nên tôi hay đến."
+    },
+    {
+      "ja": "あの 町は きれいだし、人も 親切だし、住みやすいです。",
+      "ruby": "あの 町[まち]は きれいだし、人[ひと]も 親切[しんせつ]だし、住[す]みやすいです。",
+      "vi": "Thị trấn đó vừa sạch đẹp, người dân lại thân thiện nên dễ sống."
+    },
+    {
+      "ja": "今日は 雨だし、さむいし、出かけたくありません。",
+      "ruby": "今日[きょう]は 雨[あめ]だし、さむいし、出[で]かけたくありません。",
+      "vi": "Hôm nay trời mưa, lại lạnh nên tôi không muốn ra ngoài."
+    },
+    {
+      "ja": "あの 先生は 話が おもしろいし、教え方も 上手です。",
+      "ruby": "あの 先生[せんせい]は 話[はなし]が おもしろいし、教[おし]え方[かた]も 上手[じょうず]です。",
+      "vi": "Thầy/cô đó nói chuyện thú vị, cách dạy cũng giỏi."
+    }
+  ],
+  "exercises": [
+    {
+      "type": "cloze",
+      "prompt_ja": "この みせは やすい＿＿、おいしいし、よく いきます。",
+      "answer": "し",
+      "choices": [
+        "し",
+        "が",
+        "から",
+        "ので"
+      ],
+      "vi": "Quán này vừa rẻ vừa ngon nên tôi hay đến."
+    },
+    {
+      "type": "cloze",
+      "prompt_ja": "きょうは あめ＿＿、さむいし、いえに います。",
+      "answer": "だし",
+      "choices": [
+        "だし",
+        "だった",
+        "じゃなくて",
+        "な"
+      ],
+      "vi": "Hôm nay trời mưa, lại lạnh nên tôi ở nhà."
+    },
+    {
+      "type": "cloze",
+      "prompt_ja": "あの まちは きれい＿＿、ひとも しんせつだし、すみやすいです。",
+      "answer": "だし",
+      "choices": [
+        "だし",
+        "なし",
+        "くし",
+        "でし"
+      ],
+      "vi": "Thị trấn đó sạch đẹp, người dân thân thiện, lại dễ sống."
+    },
+    {
+      "type": "cloze",
+      "prompt_ja": "えいごも はなせる＿＿、にほんごも はなせます。",
+      "answer": "し",
+      "choices": [
+        "し",
+        "から",
+        "ので",
+        "のに"
+      ],
+      "vi": "Tôi nói được cả tiếng Anh, và cả tiếng Nhật nữa."
+    },
+    {
+      "type": "cloze",
+      "prompt_ja": "わたしは おかねも ＿＿、じかんも ないから、りょこうに いきません。",
+      "answer": "ないし",
+      "choices": [
+        "ないし",
+        "なくし",
+        "なかったし",
+        "ないで"
+      ],
+      "vi": "Tôi không có tiền mà cũng không có thời gian nên không đi du lịch."
+    }
+  ],
+  "trang_thai": "nhap",
+  "nguoi_bien_soan": "nháp tự động, chờ tác giả duyệt"
+}

@@ -1,0 +1,107 @@
+{
+  "id": "n4-te-ageru",
+  "level": "N4",
+  "order": 26,
+  "title": "～てあげます",
+  "pattern": "N1 は N2 に V(thể て) あげます",
+  "meaning_vi": "N1 làm việc gì đó giúp N2",
+  "explanation": [
+    {
+      "heading": "Cách dùng",
+      "body": "Dùng khi mình (hoặc một người) làm việc có ích cho người khác. Người được giúp đi với に: いもうとに ほんを よんで あげます. Có thể dùng cho bạn bè, người thân, trẻ nhỏ."
+    },
+    {
+      "heading": "Lưu ý",
+      "body": "てあげます nghe như đang “làm ơn” cho người ta, nên với người trên hãy tránh. Muốn đề nghị giúp thì nói ましょうか: にもつを もちましょうか. Đừng nhầm với てくれます: người làm là người khác và người được giúp là mình."
+    }
+  ],
+  "notes": [
+    "Người được giúp thường là người thân, bạn bè hoặc người nhỏ tuổi hơn. Với người trên thì tránh ～てあげます; muốn đề nghị giúp thì dùng ～ましょうか."
+  ],
+  "examples": [
+    {
+      "ja": "わたしは 友だちに 日本語を 教えて あげました。",
+      "ruby": "わたしは 友[とも]だちに 日本語[にほんご]を 教[おし]えて あげました。",
+      "vi": "Tôi đã dạy tiếng Nhật giúp bạn."
+    },
+    {
+      "ja": "妹に 本を 読んで あげます。",
+      "ruby": "妹[いもうと]に 本[ほん]を 読[よ]んで あげます。",
+      "vi": "Tôi đọc sách cho em gái nghe."
+    },
+    {
+      "ja": "母の にもつを 持って あげました。",
+      "ruby": "母[はは]の にもつを 持[も]って あげました。",
+      "vi": "Tôi đã cầm hành lý giúp mẹ."
+    },
+    {
+      "ja": "弟に 自転車を 買って あげました。",
+      "ruby": "弟[おとうと]に 自転車[じてんしゃ]を 買[か]って あげました。",
+      "vi": "Tôi đã mua xe đạp cho em trai."
+    }
+  ],
+  "exercises": [
+    {
+      "type": "cloze",
+      "prompt_ja": "わたしは いもうとの ために ほんを よんで ＿＿。",
+      "answer": "あげました",
+      "choices": [
+        "あげました",
+        "くれました",
+        "もらいました",
+        "ください"
+      ],
+      "vi": "Tôi đã đọc sách cho em gái."
+    },
+    {
+      "type": "cloze",
+      "prompt_ja": "ともだち＿＿ にほんごを おしえて あげました。",
+      "answer": "に",
+      "choices": [
+        "に",
+        "を",
+        "から",
+        "が"
+      ],
+      "vi": "Tôi đã dạy tiếng Nhật giúp bạn."
+    },
+    {
+      "type": "cloze",
+      "prompt_ja": "わたしは ははの にもつを もって ＿＿。",
+      "answer": "あげました",
+      "choices": [
+        "あげました",
+        "くれました",
+        "もらいました",
+        "いました"
+      ],
+      "vi": "Tôi đã cầm hành lý giúp mẹ."
+    },
+    {
+      "type": "cloze",
+      "prompt_ja": "おとうとに じてんしゃを ＿＿ あげました。",
+      "answer": "かって",
+      "choices": [
+        "かって",
+        "かい",
+        "かう",
+        "かった"
+      ],
+      "vi": "Tôi đã mua xe đạp cho em trai."
+    },
+    {
+      "type": "cloze",
+      "prompt_ja": "ともだちに にほんごを おしえ＿＿ あげました。",
+      "answer": "て",
+      "choices": [
+        "て",
+        "で",
+        "た",
+        "に"
+      ],
+      "vi": "Tôi đã dạy tiếng Nhật giúp bạn."
+    }
+  ],
+  "trang_thai": "nhap",
+  "nguoi_bien_soan": "nháp tự động, chờ tác giả duyệt"
+}

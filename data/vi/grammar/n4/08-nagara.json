@@ -1,0 +1,107 @@
+{
+  "id": "n4-nagara",
+  "level": "N4",
+  "order": 8,
+  "title": "～ながら",
+  "pattern": "V1(bỏ ます) ながら V2",
+  "meaning_vi": "Vừa V1 vừa V2",
+  "explanation": [
+    {
+      "heading": "Cách dùng",
+      "body": "Diễn tả một người làm hai việc cùng lúc. Việc chính là V2 ở cuối câu, V1 là việc phụ: 音楽を 聞きながら 勉強します (việc chính là học). Cả hai việc có cùng chủ ngữ và đều kéo dài trong một khoảng thời gian."
+    },
+    {
+      "heading": "Lưu ý",
+      "body": "Không dùng ながら khi hai việc nối tiếp nhau (dùng ～て／～てから) hoặc có hai chủ ngữ khác nhau. Thì của câu nằm ở V2, V1 luôn giữ nguyên dạng ます bỏ ます. Động từ chỉ khoảnh khắc như 着く, 死ぬ không dùng với ながら."
+    }
+  ],
+  "notes": [
+    "Lời cảnh báo hay gặp: 歩きながら スマホを 使わないで ください (đừng vừa đi vừa dùng điện thoại)."
+  ],
+  "examples": [
+    {
+      "ja": "音楽を 聞きながら 勉強します。",
+      "ruby": "音楽[おんがく]を 聞[き]きながら 勉強[べんきょう]します。",
+      "vi": "Tôi vừa nghe nhạc vừa học."
+    },
+    {
+      "ja": "朝ごはんを 食べながら ニュースを 見ます。",
+      "ruby": "朝[あさ]ごはんを 食[た]べながら ニュースを 見[み]ます。",
+      "vi": "Tôi vừa ăn sáng vừa xem tin tức."
+    },
+    {
+      "ja": "母は 歌いながら 料理を 作って います。",
+      "ruby": "母[はは]は 歌[うた]いながら 料理[りょうり]を 作[つく]って います。",
+      "vi": "Mẹ vừa hát vừa nấu ăn."
+    },
+    {
+      "ja": "歩きながら 電話で 話さないで ください。",
+      "ruby": "歩[ある]きながら 電話[でんわ]で 話[はな]さないで ください。",
+      "vi": "Xin đừng vừa đi vừa nói chuyện điện thoại."
+    }
+  ],
+  "exercises": [
+    {
+      "type": "cloze",
+      "prompt_ja": "おんがくを ＿＿ ながら べんきょうします。",
+      "answer": "きき",
+      "choices": [
+        "きき",
+        "きいて",
+        "きく",
+        "きいた"
+      ],
+      "vi": "Tôi vừa nghe nhạc vừa học."
+    },
+    {
+      "type": "cloze",
+      "prompt_ja": "あるき＿＿ でんわで はなさないで ください。",
+      "answer": "ながら",
+      "choices": [
+        "ながら",
+        "たら",
+        "ても",
+        "ので"
+      ],
+      "vi": "Xin đừng vừa đi vừa nói chuyện điện thoại."
+    },
+    {
+      "type": "cloze",
+      "prompt_ja": "あさごはんを たべ＿＿ ニュースを みます。",
+      "answer": "ながら",
+      "choices": [
+        "ながら",
+        "なら",
+        "ように",
+        "たいで"
+      ],
+      "vi": "Tôi vừa ăn sáng vừa xem tin tức."
+    },
+    {
+      "type": "cloze",
+      "prompt_ja": "ははは ＿＿ ながら りょうりを つくっています。",
+      "answer": "うたい",
+      "choices": [
+        "うたい",
+        "うたって",
+        "うたう",
+        "うたった"
+      ],
+      "vi": "Mẹ vừa hát vừa nấu ăn."
+    },
+    {
+      "type": "cloze",
+      "prompt_ja": "コーヒーを のみ＿＿ しんぶんを よみます。",
+      "answer": "ながら",
+      "choices": [
+        "ながら",
+        "てから",
+        "たり",
+        "ので"
+      ],
+      "vi": "Tôi vừa uống cà phê vừa đọc báo."
+    }
+  ],
+  "trang_thai": "nhap",
+  "nguoi_bien_soan": "nháp tự động, chờ tác giả duyệt"
+}

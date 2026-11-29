@@ -1,0 +1,107 @@
+{
+  "id": "n4-shika-nai",
+  "level": "N4",
+  "order": 68,
+  "title": "～しか～ない",
+  "pattern": "N／số lượng／V(thể từ điển) ＋ しか ＋ V(thể phủ định)",
+  "meaning_vi": "Chỉ có… (ít, không đủ như mong muốn)",
+  "explanation": [
+    {
+      "heading": "Cách dùng",
+      "body": "しか luôn đi với vế phủ định, nghĩa là “ngoài ra không có / không làm”. Dùng với danh từ, số lượng, hoặc trợ từ: 百円しか ありません, 二人しか いません, ひらがなしか よめません. Trợ từ が, を thường biến mất; に, で, へ… giữ lại: ともだちにしか はなしません."
+    },
+    {
+      "heading": "Lưu ý",
+      "body": "So với だけ (bài 69): だけ đi với khẳng định và chỉ nêu số lượng trung tính (パンだけ たべました), còn しか～ない mang ý “ít, chưa đủ”, người nói thấy thiếu (ひとつしか たべませんでした: chỉ ăn có một cái thôi, thấy ít). Không dùng しか với vế khẳng định."
+    }
+  ],
+  "notes": [
+    "Có thể dùng với V(từ điển): みるしか ない (chỉ còn cách xem), nhưng ở N4 chủ yếu dùng với danh từ và số lượng."
+  ],
+  "examples": [
+    {
+      "ja": "さいふには 百円しか ありません。",
+      "ruby": "さいふには 百円[ひゃくえん]しか ありません。",
+      "vi": "Trong ví tôi chỉ có 100 yên."
+    },
+    {
+      "ja": "私は ひらがなしか 読めません。",
+      "ruby": "私[わたし]は ひらがなしか 読[よ]めません。",
+      "vi": "Tôi chỉ đọc được chữ hiragana."
+    },
+    {
+      "ja": "今日は 一つしか 食べませんでした。",
+      "ruby": "今日[きょう]は 一[ひと]つしか 食[た]べませんでした。",
+      "vi": "Hôm nay tôi chỉ ăn có một cái."
+    },
+    {
+      "ja": "この クラスには 男の 学生が 二人しか いません。",
+      "ruby": "この クラスには 男[おとこ]の 学生[がくせい]が 二人[ふたり]しか いません。",
+      "vi": "Lớp này chỉ có hai học sinh nam."
+    }
+  ],
+  "exercises": [
+    {
+      "type": "cloze",
+      "prompt_ja": "さいふには ひゃくえん＿＿ ありません。",
+      "answer": "しか",
+      "choices": [
+        "しか",
+        "だけ",
+        "も",
+        "に"
+      ],
+      "vi": "Trong ví chỉ có 100 yên."
+    },
+    {
+      "type": "cloze",
+      "prompt_ja": "このクラスには おとこの がくせいが ふたり＿＿ いません。",
+      "answer": "しか",
+      "choices": [
+        "しか",
+        "だけ",
+        "より",
+        "ほど"
+      ],
+      "vi": "Lớp này chỉ có hai học sinh nam."
+    },
+    {
+      "type": "cloze",
+      "prompt_ja": "わたしは ひらがな＿＿ よめません。",
+      "answer": "しか",
+      "choices": [
+        "しか",
+        "から",
+        "にも",
+        "でも"
+      ],
+      "vi": "Tôi chỉ đọc được chữ hiragana."
+    },
+    {
+      "type": "cloze",
+      "prompt_ja": "きょうは ひとつ しか ＿＿。",
+      "answer": "たべませんでした",
+      "choices": [
+        "たべませんでした",
+        "たべました",
+        "たべます",
+        "たべたいです"
+      ],
+      "vi": "Hôm nay tôi chỉ ăn có một cái."
+    },
+    {
+      "type": "cloze",
+      "prompt_ja": "ともだちは ひとり しか ＿＿。",
+      "answer": "きませんでした",
+      "choices": [
+        "きませんでした",
+        "きました",
+        "きます",
+        "きたいです"
+      ],
+      "vi": "Chỉ có một người bạn đến."
+    }
+  ],
+  "trang_thai": "nhap",
+  "nguoi_bien_soan": "nháp tự động, chờ tác giả duyệt"
+}

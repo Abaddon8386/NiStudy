@@ -1,0 +1,107 @@
+{
+  "id": "n4-futsukei",
+  "level": "N4",
+  "order": 1,
+  "title": "Thể thường (普通形)",
+  "pattern": "V: 食べる／食べない／食べた／食べなかった ・ い-Adj: 高い／高くない／高かった／高くなかった ・ N, な-Adj: 学生だ／学生じゃない／学生だった／学生じゃなかった",
+  "meaning_vi": "Dạng thường (thân mật) của động từ, tính từ và danh từ",
+  "explanation": [
+    {
+      "heading": "Cách dùng",
+      "body": "Thể thường là dạng không có ます／です. Nó dùng khi nói chuyện thân mật với bạn bè, người nhà, và nằm bên trong câu phức (trước と, から, し, んです…). Động từ: 食べる (hiện tại), 食べない (phủ định), 食べた (quá khứ), 食べなかった (quá khứ phủ định). Danh từ và tính từ đuôi な: です thành だ, ではありません thành じゃない, でした thành だった."
+    },
+    {
+      "heading": "Lưu ý",
+      "body": "Đừng trộn thể thường và thể lịch sự trong cùng một đoạn nói với một người. Với người lớn tuổi hoặc cấp trên, vẫn nói ます／です. い-Adj không thêm だ: “高いだ” là sai, chỉ cần 高い. Trong hội thoại thân mật, câu hỏi thường bỏ か và lên giọng: 行く？"
+    }
+  ],
+  "notes": [
+    "Đây là nền cho nhiều mẫu sau: ～と思います, ～んです, ～し, ～なら… Nhớ kỹ bốn dạng của động từ trước."
+  ],
+  "examples": [
+    {
+      "ja": "明日は 学校に 行かない。",
+      "ruby": "明日[あした]は 学校[がっこう]に 行[い]かない。",
+      "vi": "Ngày mai tớ không đi học."
+    },
+    {
+      "ja": "きのうは 雨だった。",
+      "ruby": "きのうは 雨[あめ]だった。",
+      "vi": "Hôm qua trời mưa."
+    },
+    {
+      "ja": "この 料理は 安くて おいしい。",
+      "ruby": "この 料理[りょうり]は 安[やす]くて おいしい。",
+      "vi": "Món này rẻ mà ngon."
+    },
+    {
+      "ja": "あの 人は 学生じゃない。先生だ。",
+      "ruby": "あの 人[ひと]は 学生[がくせい]じゃない。先生[せんせい]だ。",
+      "vi": "Người kia không phải sinh viên. Đó là giáo viên."
+    }
+  ],
+  "exercises": [
+    {
+      "type": "cloze",
+      "prompt_ja": "あしたは ひまだから、がっこうに いか＿＿。",
+      "answer": "ない",
+      "choices": [
+        "ない",
+        "ません",
+        "ないです",
+        "なくて"
+      ],
+      "vi": "Ngày mai rảnh nên tớ không đi học."
+    },
+    {
+      "type": "cloze",
+      "prompt_ja": "きのうは かぜを ひいて、がっこうを やすん＿＿。",
+      "answer": "だ",
+      "choices": [
+        "だ",
+        "で",
+        "ました",
+        "ます"
+      ],
+      "vi": "Hôm qua tớ bị cảm nên đã nghỉ học."
+    },
+    {
+      "type": "cloze",
+      "prompt_ja": "きのう たべた カレーは からく＿＿。",
+      "answer": "なかった",
+      "choices": [
+        "なかった",
+        "くない",
+        "なくて",
+        "なかったら"
+      ],
+      "vi": "Món cà ri hôm qua ăn không cay."
+    },
+    {
+      "type": "cloze",
+      "prompt_ja": "あの ひとは がくせい＿＿。せんせいだ。",
+      "answer": "じゃない",
+      "choices": [
+        "じゃない",
+        "じゃありません",
+        "だ",
+        "じゃなかった"
+      ],
+      "vi": "Người kia không phải sinh viên. Đó là giáo viên."
+    },
+    {
+      "type": "cloze",
+      "prompt_ja": "きのうは あめ＿＿。それで かさを かった。",
+      "answer": "だった",
+      "choices": [
+        "だった",
+        "だ",
+        "でした",
+        "じゃない"
+      ],
+      "vi": "Hôm qua trời mưa. Vì vậy tớ đã mua ô."
+    }
+  ],
+  "trang_thai": "nhap",
+  "nguoi_bien_soan": "nháp tự động, chờ tác giả duyệt"
+}

@@ -1,0 +1,107 @@
+{
+  "id": "n4-mitai",
+  "level": "N4",
+  "order": 32,
+  "title": "～みたいです",
+  "pattern": "thể thường みたいです ／ N みたいです ／ Aな (bỏ な) みたいです",
+  "meaning_vi": "Hình như ... / giống như ... (văn nói)",
+  "explanation": [
+    {
+      "heading": "Cách dùng",
+      "body": "Văn nói thân mật của ようです. Suy đoán từ điều mình quan sát: あの ひとは ねつが あるみたいです. Cũng dùng để so sánh “giống như”: リンさんは にほんじんみたいに にほんごが じょうずです."
+    },
+    {
+      "heading": "Lưu ý",
+      "body": "Danh từ và tính từ な đứng trước みたい mà không có の hay な: びょうきみたいです, しずかみたいです. Không nói ×びょうきの みたいです. Trước danh từ dùng みたいな: こどもみたいな ひと. Văn viết và bài phát biểu trang trọng nên dùng ようです."
+    }
+  ],
+  "notes": [
+    "みたいです và ようです cùng nghĩa; khác ở mức độ thân mật, không khác ở nội dung."
+  ],
+  "examples": [
+    {
+      "ja": "山田さんは 病気みたいです。",
+      "ruby": "山田[やまだ]さんは 病気[びょうき]みたいです。",
+      "vi": "Anh Yamada hình như bị bệnh."
+    },
+    {
+      "ja": "リンさんは 日本人みたいに 日本語が 上手です。",
+      "ruby": "リンさんは 日本人[にほんじん]みたいに 日本語[にほんご]が 上手[じょうず]です。",
+      "vi": "Chị Linh giỏi tiếng Nhật như người Nhật."
+    },
+    {
+      "ja": "でんきが きえて いますから、だれも いないみたいです。",
+      "ruby": "でんきが きえて いますから、だれも いないみたいです。",
+      "vi": "Đèn đã tắt nên hình như không có ai."
+    },
+    {
+      "ja": "あの 店は 人が 多いから、おいしいみたいです。",
+      "ruby": "あの 店[みせ]は 人[ひと]が 多[おお]いから、おいしいみたいです。",
+      "vi": "Quán kia đông người nên có vẻ ngon."
+    }
+  ],
+  "exercises": [
+    {
+      "type": "cloze",
+      "prompt_ja": "あの ひとは ねつが ある＿＿です。",
+      "answer": "みたい",
+      "choices": [
+        "みたい",
+        "ような",
+        "ように",
+        "ばかり"
+      ],
+      "vi": "Người kia hình như bị sốt."
+    },
+    {
+      "type": "cloze",
+      "prompt_ja": "リンさんは にほんじん＿＿に にほんごが じょうずです。",
+      "answer": "みたい",
+      "choices": [
+        "みたい",
+        "らしい",
+        "そう",
+        "よう"
+      ],
+      "vi": "Chị Linh giỏi tiếng Nhật như người Nhật."
+    },
+    {
+      "type": "cloze",
+      "prompt_ja": "この まちは よるは しずか＿＿です。",
+      "answer": "みたい",
+      "choices": [
+        "みたい",
+        "なみたい",
+        "のみたい",
+        "だみたい"
+      ],
+      "vi": "Thị trấn này ban đêm có vẻ yên tĩnh."
+    },
+    {
+      "type": "cloze",
+      "prompt_ja": "だれも いませんね。もう ＿＿みたいです。",
+      "answer": "かえった",
+      "choices": [
+        "かえった",
+        "かえって",
+        "かえり",
+        "かえら"
+      ],
+      "vi": "Không có ai nhỉ. Hình như họ đã về rồi."
+    },
+    {
+      "type": "cloze",
+      "prompt_ja": "かれは まるで こども＿＿ですね。",
+      "answer": "みたい",
+      "choices": [
+        "みたい",
+        "ような",
+        "ように",
+        "そう"
+      ],
+      "vi": "Anh ấy cứ như trẻ con nhỉ."
+    }
+  ],
+  "trang_thai": "nhap",
+  "nguoi_bien_soan": "nháp tự động, chờ tác giả duyệt"
+}

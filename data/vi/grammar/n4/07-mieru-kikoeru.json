@@ -1,0 +1,107 @@
+{
+  "id": "n4-mieru-kikoeru",
+  "level": "N4",
+  "order": 7,
+  "title": "見えます／聞こえます",
+  "pattern": "N が 見えます ／ N が 聞こえます",
+  "meaning_vi": "Nhìn thấy N (tự vào mắt) ／ nghe thấy N (tự vào tai)",
+  "explanation": [
+    {
+      "heading": "Cách dùng",
+      "body": "見えます nghĩa là cảnh vật tự lọt vào mắt, không cần cố ý nhìn: ここから 山が 見えます。 聞こえます nghĩa là âm thanh tự lọt vào tai: 夜は 海の 音が 聞こえます。 Danh từ đi với が."
+    },
+    {
+      "heading": "Lưu ý",
+      "body": "見られます／聞けます (thể khả năng) nói về việc có thể xem/nghe vì có điều kiện hoặc cơ hội: インターネットで 日本の ニュースが 見られます。 Còn 見えます／聞こえます không phụ thuộc ý muốn của người nói. Khi chủ động nhìn, nghe thì dùng 見ます／聞きます."
+    }
+  ],
+  "notes": [
+    "Phủ định: 見えません (nhìn không thấy, vì xa hoặc bị che), 聞こえません (nghe không rõ)."
+  ],
+  "examples": [
+    {
+      "ja": "ここから 山が 見えます。",
+      "ruby": "ここから 山[やま]が 見[み]えます。",
+      "vi": "Từ đây có thể nhìn thấy núi."
+    },
+    {
+      "ja": "後ろの せきでは 先生の こえが 聞こえません。",
+      "ruby": "後[うし]ろの せきでは 先生[せんせい]の こえが 聞[き]こえません。",
+      "vi": "Ở dãy ghế sau, tôi không nghe thấy giọng của thầy/cô."
+    },
+    {
+      "ja": "夜は 海の 音が 聞こえます。",
+      "ruby": "夜[よる]は 海[うみ]の 音[おと]が 聞[き]こえます。",
+      "vi": "Ban đêm có thể nghe thấy tiếng sóng biển."
+    },
+    {
+      "ja": "インターネットで 日本の ニュースが 見られます。",
+      "ruby": "インターネットで 日本[にほん]の ニュースが 見[み]られます。",
+      "vi": "Có thể xem tin tức Nhật Bản qua Internet."
+    }
+  ],
+  "exercises": [
+    {
+      "type": "cloze",
+      "prompt_ja": "まどから やまが ＿＿。",
+      "answer": "みえます",
+      "choices": [
+        "みえます",
+        "みられます",
+        "みます",
+        "みせます"
+      ],
+      "vi": "Từ cửa sổ nhìn thấy núi."
+    },
+    {
+      "type": "cloze",
+      "prompt_ja": "うしろの せきでは こえが ＿＿ません。",
+      "answer": "きこえ",
+      "choices": [
+        "きこえ",
+        "きき",
+        "きか",
+        "きかせ"
+      ],
+      "vi": "Ở dãy ghế sau, tôi không nghe thấy giọng nói."
+    },
+    {
+      "type": "cloze",
+      "prompt_ja": "インターネットで にほんの ニュースが ＿＿。",
+      "answer": "みられます",
+      "choices": [
+        "みられます",
+        "みえます",
+        "きこえます",
+        "ききます"
+      ],
+      "vi": "Có thể xem tin tức Nhật Bản qua Internet."
+    },
+    {
+      "type": "cloze",
+      "prompt_ja": "よるは うみの おとが ＿＿。",
+      "answer": "きこえます",
+      "choices": [
+        "きこえます",
+        "ききます",
+        "みえます",
+        "みます"
+      ],
+      "vi": "Ban đêm nghe thấy tiếng sóng biển."
+    },
+    {
+      "type": "cloze",
+      "prompt_ja": "あの たてものは とおくて ＿＿ません。",
+      "answer": "みえ",
+      "choices": [
+        "みえ",
+        "み",
+        "みせ",
+        "みよう"
+      ],
+      "vi": "Tòa nhà kia xa quá nên không nhìn thấy."
+    }
+  ],
+  "trang_thai": "nhap",
+  "nguoi_bien_soan": "nháp tự động, chờ tác giả duyệt"
+}

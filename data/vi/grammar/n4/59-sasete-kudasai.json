@@ -1,0 +1,107 @@
+{
+  "id": "n4-sasete-kudasai",
+  "level": "N4",
+  "order": 59,
+  "title": "～させてください",
+  "pattern": "V(thể sai khiến, dạng て) ください",
+  "meaning_vi": "Xin hãy cho phép tôi làm V",
+  "explanation": [
+    {
+      "heading": "Cách dùng",
+      "body": "Dạng て của thể sai khiến + ください: người nói xin phép được làm một việc. Ví dụ: すこし やすませて ください (cho tôi nghỉ một chút), あした はやく かえらせて ください (cho tôi về sớm ngày mai). Lịch sự hơn: ～させて いただけませんか."
+    },
+    {
+      "heading": "Lưu ý",
+      "body": "Khác với ～て ください (nhờ người khác làm việc cho mình): よんで ください (hãy đọc đi) và よませて ください (cho tôi đọc). Người làm hành động là chính bạn. Dùng với người trên (thầy, cấp trên); với bạn bè thân thì nói ～ても いい？ là đủ."
+    }
+  ],
+  "notes": [
+    "Cách chia て của thể sai khiến: よませる → よませて, たべさせる → たべさせて, する → させて, くる → こさせて."
+  ],
+  "examples": [
+    {
+      "ja": "私にも 読ませて ください。",
+      "ruby": "私[わたし]にも 読[よ]ませて ください。",
+      "vi": "Xin cho tôi đọc nữa."
+    },
+    {
+      "ja": "少し 休ませて ください。",
+      "ruby": "少[すこ]し 休[やす]ませて ください。",
+      "vi": "Xin cho tôi nghỉ một chút."
+    },
+    {
+      "ja": "あした、早く 帰らせて ください。",
+      "ruby": "あした、早[はや]く 帰[かえ]らせて ください。",
+      "vi": "Ngày mai xin cho tôi về sớm."
+    },
+    {
+      "ja": "もう 少し 考えさせて ください。",
+      "ruby": "もう 少[すこ]し 考[かんが]えさせて ください。",
+      "vi": "Xin cho tôi suy nghĩ thêm một chút."
+    }
+  ],
+  "exercises": [
+    {
+      "type": "cloze",
+      "prompt_ja": "すこし やすま＿＿ ください。",
+      "answer": "せて",
+      "choices": [
+        "せて",
+        "れて",
+        "させて",
+        "られて"
+      ],
+      "vi": "Xin cho tôi nghỉ một chút."
+    },
+    {
+      "type": "cloze",
+      "prompt_ja": "あした、はやく かえら＿＿ ください。",
+      "answer": "せて",
+      "choices": [
+        "せて",
+        "れて",
+        "させて",
+        "られて"
+      ],
+      "vi": "Ngày mai xin cho tôi về sớm."
+    },
+    {
+      "type": "cloze",
+      "prompt_ja": "もう すこし かんがえ＿＿ ください。",
+      "answer": "させて",
+      "choices": [
+        "させて",
+        "せて",
+        "られて",
+        "れて"
+      ],
+      "vi": "Xin cho tôi suy nghĩ thêm một chút."
+    },
+    {
+      "type": "cloze",
+      "prompt_ja": "わたしにも この ほんを ＿＿ ください。じぶんで よみたいです。",
+      "answer": "よませて",
+      "choices": [
+        "よませて",
+        "よんで",
+        "よまれて",
+        "よめて"
+      ],
+      "vi": "Xin cho tôi đọc cuốn sách này nữa. Tôi muốn tự đọc."
+    },
+    {
+      "type": "cloze",
+      "prompt_ja": "ここで しゃしんを と＿＿ ください。",
+      "answer": "らせて",
+      "choices": [
+        "らせて",
+        "らされて",
+        "らせない",
+        "らせた"
+      ],
+      "vi": "Xin cho tôi chụp ảnh ở đây."
+    }
+  ],
+  "trang_thai": "nhap",
+  "nguoi_bien_soan": "nháp tự động, chờ tác giả duyệt"
+}

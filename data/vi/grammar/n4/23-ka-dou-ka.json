@@ -1,0 +1,107 @@
+{
+  "id": "n4-ka-dou-ka",
+  "level": "N4",
+  "order": 23,
+  "title": "～か／～かどうか",
+  "pattern": "[Từ nghi vấn] ～か ／ [Thể thường] か どうか",
+  "meaning_vi": "Câu hỏi lồng trong câu: ～ hay không / ～ là gì, khi nào, ở đâu…",
+  "explanation": [
+    {
+      "heading": "Cách dùng",
+      "body": "Biến một câu hỏi thành một phần của câu lớn hơn. Câu hỏi có từ nghi vấn (いつ, どこ, だれ, 何…): thêm か sau thể thường: ナムさんが いつ 来るか 知って いますか。 Câu hỏi có/không: thêm かどうか: あした 雨が ふるか どうか わかりません。"
+    },
+    {
+      "heading": "Lưu ý",
+      "body": "Với danh từ và tính từ đuôi な, bỏ だ trước か: 親切かどうか (không nói 親切だか). Câu hỏi có từ nghi vấn không dùng かどうか: ✕ いつ 来るかどうか. Khi giữ thể thường trước か, không dùng ます: 行くか, không 行きますか (trong câu lồng)."
+    }
+  ],
+  "notes": [
+    "Động từ đi cùng thường là: 知っている, わかる, 教える, 聞く, しらべる (kiểm tra)."
+  ],
+  "examples": [
+    {
+      "ja": "あした 雨が ふるか どうか わかりません。",
+      "ruby": "あした 雨[あめ]が ふるか どうか わかりません。",
+      "vi": "Tôi không biết ngày mai trời có mưa hay không."
+    },
+    {
+      "ja": "この 電車が 駅に 止まるか どうか 教えて ください。",
+      "ruby": "この 電車[でんしゃ]が 駅[えき]に 止[と]まるか どうか 教[おし]えて ください。",
+      "vi": "Xin cho tôi biết chuyến tàu này có dừng ở ga không."
+    },
+    {
+      "ja": "ナムさんが いつ 来るか 知って いますか。",
+      "ruby": "ナムさんが いつ 来[く]るか 知[し]って いますか。",
+      "vi": "Bạn có biết khi nào anh Nam đến không?"
+    },
+    {
+      "ja": "これは だれの かばんか わかりますか。",
+      "ruby": "これは だれの かばんか わかりますか。",
+      "vi": "Bạn có biết đây là cặp của ai không?"
+    }
+  ],
+  "exercises": [
+    {
+      "type": "cloze",
+      "prompt_ja": "あした あめが ふる＿＿ どうか わかりません。",
+      "answer": "か",
+      "choices": [
+        "か",
+        "が",
+        "と",
+        "を"
+      ],
+      "vi": "Tôi không biết ngày mai trời có mưa hay không."
+    },
+    {
+      "type": "cloze",
+      "prompt_ja": "ナムさんが いつ ＿＿ か しっていますか。",
+      "answer": "くる",
+      "choices": [
+        "くる",
+        "きます",
+        "きて",
+        "くれば"
+      ],
+      "vi": "Bạn có biết khi nào anh Nam đến không?"
+    },
+    {
+      "type": "cloze",
+      "prompt_ja": "これは だれの かばん＿＿ わかりますか。",
+      "answer": "か",
+      "choices": [
+        "か",
+        "のか",
+        "だかどうか",
+        "なか"
+      ],
+      "vi": "Bạn có biết đây là cặp của ai không?"
+    },
+    {
+      "type": "cloze",
+      "prompt_ja": "この でんしゃが えきに とまる＿＿ おしえて ください。",
+      "answer": "かどうか",
+      "choices": [
+        "かどうか",
+        "どうか",
+        "のどうか",
+        "かどう"
+      ],
+      "vi": "Xin cho tôi biết chuyến tàu này có dừng ở ga không."
+    },
+    {
+      "type": "cloze",
+      "prompt_ja": "あの ひとが しんせつ＿＿ どうか わかりません。",
+      "answer": "か",
+      "choices": [
+        "か",
+        "だか",
+        "なか",
+        "のか"
+      ],
+      "vi": "Tôi không biết người kia có thân thiện hay không."
+    }
+  ],
+  "trang_thai": "nhap",
+  "nguoi_bien_soan": "nháp tự động, chờ tác giả duyệt"
+}

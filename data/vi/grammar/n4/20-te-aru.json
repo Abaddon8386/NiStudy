@@ -1,0 +1,107 @@
+{
+  "id": "n4-te-aru",
+  "level": "N4",
+  "order": 20,
+  "title": "～てある",
+  "pattern": "N が V(thể て) ある",
+  "meaning_vi": "N đã được (ai đó) làm ～ sẵn, vẫn còn ở trạng thái đó",
+  "explanation": [
+    {
+      "heading": "Cách dùng",
+      "body": "Diễn tả trạng thái còn lại do ai đó cố ý làm trước đó. Động từ là tha động từ (có tân ngữ) và danh từ đi với が: テーブルの 上に 花が おいて あります。 かべに 地図が はって あります。 ホテルは もう よやくして あります。"
+    },
+    {
+      "heading": "Lưu ý",
+      "body": "So sánh: ドアが 開いて います (cửa đang mở, chỉ nói trạng thái, không biết ai mở, dùng tự động từ). ドアが 開けて あります (có ai đó cố ý mở sẵn). ～てある thường có ý “để chuẩn bị, để dùng”. Người làm thường không được nhắc đến; nếu muốn nói người làm, dùng ～ておきました."
+    }
+  ],
+  "notes": [
+    "Dùng が (hoặc は để đối chiếu), không dùng を trong mẫu này."
+  ],
+  "examples": [
+    {
+      "ja": "テーブルの 上に 花が おいて あります。",
+      "ruby": "テーブルの 上[うえ]に 花[はな]が おいて あります。",
+      "vi": "Trên bàn có đặt sẵn hoa."
+    },
+    {
+      "ja": "かべに 地図が はって あります。",
+      "ruby": "かべに 地図[ちず]が はって あります。",
+      "vi": "Trên tường có dán bản đồ."
+    },
+    {
+      "ja": "ホテルは もう よやくして あります。",
+      "ruby": "ホテルは もう よやくして あります。",
+      "vi": "Khách sạn đã được đặt rồi."
+    },
+    {
+      "ja": "ドアが 開けて あります。だれか いるでしょう。",
+      "ruby": "ドアが 開[あ]けて あります。だれか いるでしょう。",
+      "vi": "Cửa đang được mở sẵn. Chắc có ai đó ở trong."
+    }
+  ],
+  "exercises": [
+    {
+      "type": "cloze",
+      "prompt_ja": "テーブルの うえに はなが おいて ＿＿。",
+      "answer": "あります",
+      "choices": [
+        "あります",
+        "います",
+        "いきます",
+        "おきます"
+      ],
+      "vi": "Trên bàn có đặt sẵn hoa."
+    },
+    {
+      "type": "cloze",
+      "prompt_ja": "ホテルは もう よやく＿＿ あります。",
+      "answer": "して",
+      "choices": [
+        "して",
+        "した",
+        "する",
+        "しよう"
+      ],
+      "vi": "Khách sạn đã được đặt rồi."
+    },
+    {
+      "type": "cloze",
+      "prompt_ja": "かべに ちずが ＿＿ あります。",
+      "answer": "はって",
+      "choices": [
+        "はって",
+        "はれて",
+        "はっている",
+        "はろう"
+      ],
+      "vi": "Trên tường có dán bản đồ."
+    },
+    {
+      "type": "cloze",
+      "prompt_ja": "ドアが ＿＿ あります。だれか いるでしょう。",
+      "answer": "あけて",
+      "choices": [
+        "あけて",
+        "あいて",
+        "しめて",
+        "あけた"
+      ],
+      "vi": "Cửa đang được mở sẵn. Chắc có ai đó ở trong."
+    },
+    {
+      "type": "cloze",
+      "prompt_ja": "かんじで なまえが ＿＿ あります。",
+      "answer": "かいて",
+      "choices": [
+        "かいて",
+        "かけて",
+        "かかれて",
+        "かいた"
+      ],
+      "vi": "Tên được viết sẵn bằng chữ Hán."
+    }
+  ],
+  "trang_thai": "nhap",
+  "nguoi_bien_soan": "nháp tự động, chờ tác giả duyệt"
+}

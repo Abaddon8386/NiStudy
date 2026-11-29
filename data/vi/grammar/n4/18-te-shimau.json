@@ -1,0 +1,107 @@
+{
+  "id": "n4-te-shimau",
+  "level": "N4",
+  "order": 18,
+  "title": "～てしまう",
+  "pattern": "V(thể て) しまう ／ V(thể て) しまいました",
+  "meaning_vi": "Làm xong hẳn ～ ／ Lỡ ～ mất rồi",
+  "explanation": [
+    {
+      "heading": "Cách dùng",
+      "body": "Có hai nghĩa. Một là làm xong hoàn toàn một việc: この 本を 一日で 読んでしまいました。 Hai là lỡ làm, kèm cảm giác tiếc nuối, hối hận: 電車に かさを わすれてしまいました。 Nghĩa nào do ngữ cảnh quyết định."
+    },
+    {
+      "heading": "Lưu ý",
+      "body": "Trong hội thoại thân mật, ～てしまう rút thành ～ちゃう, ～でしまう rút thành ～じゃう: 食べちゃった, 飲んじゃった. Dạng này không dùng trong văn viết trang trọng. Không dùng ～てしまう cho việc xảy ra theo ý muốn mà không có cảm giác “xong hết rồi”, ví dụ thói quen hằng ngày."
+    }
+  ],
+  "notes": [
+    "Dạng ～ちゃった rất hay nghe trong phim và hội thoại bạn bè."
+  ],
+  "examples": [
+    {
+      "ja": "この 本を 一日で 読んでしまいました。",
+      "ruby": "この 本[ほん]を 一日[いちにち]で 読[よ]んでしまいました。",
+      "vi": "Tôi đã đọc hết cuốn sách này trong một ngày."
+    },
+    {
+      "ja": "電車に かさを わすれてしまいました。",
+      "ruby": "電車[でんしゃ]に かさを わすれてしまいました。",
+      "vi": "Tôi lỡ để quên ô trên tàu mất rồi."
+    },
+    {
+      "ja": "お金を ぜんぶ 使ってしまいました。",
+      "ruby": "お金[かね]を ぜんぶ 使[つか]ってしまいました。",
+      "vi": "Tôi đã tiêu hết sạch tiền rồi."
+    },
+    {
+      "ja": "朝ごはんを 食べないで 来ちゃった。",
+      "ruby": "朝[あさ]ごはんを 食[た]べないで 来[き]ちゃった。",
+      "vi": "Tớ lỡ đến mà chưa ăn sáng."
+    }
+  ],
+  "exercises": [
+    {
+      "type": "cloze",
+      "prompt_ja": "でんしゃに かさを わすれて ＿＿。",
+      "answer": "しまいました",
+      "choices": [
+        "しまいました",
+        "おきました",
+        "みました",
+        "いきました"
+      ],
+      "vi": "Tôi lỡ để quên ô trên tàu mất rồi."
+    },
+    {
+      "type": "cloze",
+      "prompt_ja": "おかねを ぜんぶ つかっ＿＿ しまいました。",
+      "answer": "て",
+      "choices": [
+        "て",
+        "た",
+        "ない",
+        "ば"
+      ],
+      "vi": "Tôi đã tiêu hết sạch tiền rồi."
+    },
+    {
+      "type": "cloze",
+      "prompt_ja": "あさごはんを たべないで き＿＿。",
+      "answer": "ちゃった",
+      "choices": [
+        "ちゃった",
+        "じゃった",
+        "ちゃって",
+        "ちゃおう"
+      ],
+      "vi": "Tớ lỡ đến mà chưa ăn sáng."
+    },
+    {
+      "type": "cloze",
+      "prompt_ja": "ともだちの ほんを なくして ＿＿ ました。",
+      "answer": "しまい",
+      "choices": [
+        "しまい",
+        "しまえ",
+        "しまう",
+        "しまっ"
+      ],
+      "vi": "Tôi đã làm mất sách của bạn."
+    },
+    {
+      "type": "cloze",
+      "prompt_ja": "きょうの しごとは もう おわって ＿＿。",
+      "answer": "しまいました",
+      "choices": [
+        "しまいました",
+        "あげました",
+        "もらいました",
+        "くれました"
+      ],
+      "vi": "Công việc hôm nay tôi đã xong hết rồi."
+    }
+  ],
+  "trang_thai": "nhap",
+  "nguoi_bien_soan": "nháp tự động, chờ tác giả duyệt"
+}

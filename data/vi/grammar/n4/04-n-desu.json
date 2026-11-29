@@ -1,0 +1,107 @@
+{
+  "id": "n4-n-desu",
+  "level": "N4",
+  "order": 4,
+  "title": "～んです",
+  "pattern": "[Thể thường] んです ／ N, な-Adj + なんです",
+  "meaning_vi": "Là vì ～ (giải thích, hỏi lý do)",
+  "explanation": [
+    {
+      "heading": "Cách dùng",
+      "body": "Dùng để giải thích lý do, hoặc hỏi lý do khi thấy tình huống khác thường: どうしたんですか。 (Bạn bị sao vậy?) — かぜを ひいたんです。 Trước んです là thể thường. Với danh từ và tính từ đuôi な, đổi だ thành な: 試験なんです."
+    },
+    {
+      "heading": "Lưu ý",
+      "body": "Không dùng んです cho câu thông tin thông thường, ví dụ khi tự giới thiệu: 学生です chứ không phải 学生なんです. Khi từ chối lời mời, んです làm lời từ chối mềm hơn: すみません、今日は 行けないんです。 Dạng viết đầy đủ là のです, dạng nói là んです."
+    }
+  ],
+  "notes": [
+    "Trong hội thoại thân mật, んですか rút thành の？: どうしたの？"
+  ],
+  "examples": [
+    {
+      "ja": "どうしたんですか。かぜを ひいたんです。",
+      "ruby": "どうしたんですか。かぜを ひいたんです。",
+      "vi": "Bạn bị sao vậy? Mình bị cảm."
+    },
+    {
+      "ja": "すみません、今日は 行けないんです。用事が あるんです。",
+      "ruby": "すみません、今日[きょう]は 行[い]けないんです。用事[ようじ]が あるんです。",
+      "vi": "Xin lỗi, hôm nay tôi không đi được. Tôi có việc bận."
+    },
+    {
+      "ja": "あした 試験なんです。それで 今 勉強して いるんです。",
+      "ruby": "あした 試験[しけん]なんです。それで 今[いま] 勉強[べんきょう]して いるんです。",
+      "vi": "Ngày mai tôi có kỳ thi. Vì vậy bây giờ tôi đang học."
+    },
+    {
+      "ja": "元気が ありませんね。何か あったんですか。",
+      "ruby": "元気[げんき]が ありませんね。何[なに]か あったんですか。",
+      "vi": "Bạn trông không khỏe nhỉ. Có chuyện gì à?"
+    }
+  ],
+  "exercises": [
+    {
+      "type": "cloze",
+      "prompt_ja": "どうしたんですか。 ー ねつが ある＿＿。",
+      "answer": "んです",
+      "choices": [
+        "んです",
+        "です",
+        "ました",
+        "ですか"
+      ],
+      "vi": "Bạn bị sao vậy? — Mình bị sốt."
+    },
+    {
+      "type": "cloze",
+      "prompt_ja": "あした しけん＿＿ んです。",
+      "answer": "な",
+      "choices": [
+        "な",
+        "の",
+        "だ",
+        "で"
+      ],
+      "vi": "Ngày mai tôi có kỳ thi."
+    },
+    {
+      "type": "cloze",
+      "prompt_ja": "どうして べんきょうしない＿＿か。",
+      "answer": "んです",
+      "choices": [
+        "んです",
+        "ません",
+        "ます",
+        "でした"
+      ],
+      "vi": "Tại sao bạn không học vậy?"
+    },
+    {
+      "type": "cloze",
+      "prompt_ja": "すみません、きょうは ＿＿ んです。",
+      "answer": "いけない",
+      "choices": [
+        "いけない",
+        "いけません",
+        "いけなくて",
+        "いけないで"
+      ],
+      "vi": "Xin lỗi, hôm nay tôi không đi được."
+    },
+    {
+      "type": "cloze",
+      "prompt_ja": "どうして おくれたんですか。 ー バスが こ＿＿ んです。",
+      "answer": "なかった",
+      "choices": [
+        "なかった",
+        "ない",
+        "なくて",
+        "ません"
+      ],
+      "vi": "Tại sao bạn đến muộn? — Vì xe buýt đã không đến."
+    }
+  ],
+  "trang_thai": "nhap",
+  "nguoi_bien_soan": "nháp tự động, chờ tác giả duyệt"
+}

@@ -1,0 +1,107 @@
+{
+  "id": "n4-to-iimashita",
+  "level": "N4",
+  "order": 3,
+  "title": "～と言いました",
+  "pattern": "「câu nói」と言いました ／ [Thể thường] と言いました",
+  "meaning_vi": "(Ai đó) đã nói rằng ～",
+  "explanation": [
+    {
+      "heading": "Cách dùng",
+      "body": "Trích dẫn trực tiếp: giữ nguyên lời người nói trong 「 」 rồi thêm と言いました. Trích dẫn gián tiếp: thuật lại ý, dùng thể thường trước と: ナムさんは 来週 国へ 帰ると言いました. Hỏi cách nói: 「ありがとう」は ベトナム語で 何と言いますか。"
+    },
+    {
+      "heading": "Lưu ý",
+      "body": "Trong trích dẫn gián tiếp, đừng để ます／です trước と. Hội thoại thân mật thường rút と言って thành って: リンさんは 来られないって言ってたよ。 Cần phân biệt với と思います: 言います là điều người đó đã nói ra, 思います là suy nghĩ của chính mình."
+    }
+  ],
+  "notes": [
+    "Thì của động từ trong câu trích không đổi theo 言いました: 明日 行くと言いました (anh ấy nói ngày mai sẽ đi)."
+  ],
+  "examples": [
+    {
+      "ja": "先生は 「あした テストが あります」と 言いました。",
+      "ruby": "先生[せんせい]は 「あした テストが あります」と 言[い]いました。",
+      "vi": "Cô giáo nói: “Ngày mai có bài kiểm tra.”"
+    },
+    {
+      "ja": "ナムさんは 来週 国へ 帰ると 言いました。",
+      "ruby": "ナムさんは 来週[らいしゅう] 国[くに]へ 帰[かえ]ると 言[い]いました。",
+      "vi": "Anh Nam nói tuần sau anh ấy sẽ về nước."
+    },
+    {
+      "ja": "母は 今日 うちで 食べると 言いました。",
+      "ruby": "母[はは]は 今日[きょう] うちで 食[た]べると 言[い]いました。",
+      "vi": "Mẹ nói hôm nay mẹ sẽ ăn ở nhà."
+    },
+    {
+      "ja": "「ありがとう」は ベトナム語で 何と 言いますか。",
+      "ruby": "「ありがとう」は ベトナム語[ご]で 何[なん]と 言[い]いますか。",
+      "vi": "“ありがとう” trong tiếng Việt nói thế nào?"
+    }
+  ],
+  "exercises": [
+    {
+      "type": "cloze",
+      "prompt_ja": "せんせいは 「あした やすみです」＿＿ いいました。",
+      "answer": "と",
+      "choices": [
+        "と",
+        "が",
+        "を",
+        "で"
+      ],
+      "vi": "Cô giáo nói: “Ngày mai nghỉ.”"
+    },
+    {
+      "type": "cloze",
+      "prompt_ja": "ナムさんは らいしゅう くにへ ＿＿ と いいました。",
+      "answer": "かえる",
+      "choices": [
+        "かえる",
+        "かえります",
+        "かえって",
+        "かえり"
+      ],
+      "vi": "Anh Nam nói tuần sau anh ấy sẽ về nước."
+    },
+    {
+      "type": "cloze",
+      "prompt_ja": "「ありがとう」は ベトナムごで なんと ＿＿か。",
+      "answer": "いいます",
+      "choices": [
+        "いいます",
+        "あげます",
+        "もらいます",
+        "います"
+      ],
+      "vi": "“ありがとう” trong tiếng Việt nói thế nào?"
+    },
+    {
+      "type": "cloze",
+      "prompt_ja": "リンさんは あした これない＿＿ いってたよ。",
+      "answer": "って",
+      "choices": [
+        "って",
+        "たら",
+        "から",
+        "けど"
+      ],
+      "vi": "Chị Linh nói là ngày mai không đến được đấy."
+    },
+    {
+      "type": "cloze",
+      "prompt_ja": "せんせいは あした テストが ＿＿ と いいました。",
+      "answer": "ある",
+      "choices": [
+        "ある",
+        "あります",
+        "あって",
+        "あれば"
+      ],
+      "vi": "Cô giáo nói ngày mai có bài kiểm tra."
+    }
+  ],
+  "trang_thai": "nhap",
+  "nguoi_bien_soan": "nháp tự động, chờ tác giả duyệt"
+}

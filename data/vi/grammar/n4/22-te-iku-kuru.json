@@ -1,0 +1,107 @@
+{
+  "id": "n4-te-iku-kuru",
+  "level": "N4",
+  "order": 22,
+  "title": "～ていく／～てくる",
+  "pattern": "V(thể て) いく ／ V(thể て) くる",
+  "meaning_vi": "Làm ～ rồi đi / rồi đến ／ dần dần (đã / sẽ) thay đổi",
+  "explanation": [
+    {
+      "heading": "Cách dùng",
+      "body": "Nghĩa 1, hướng di chuyển: 買って くる (mua rồi quay lại), 買って いく (mua rồi đi tiếp), 歩いて 来ました. Ví dụ: ちょっと 買い物に 行って きます。 Nghĩa 2, sự thay đổi theo thời gian: ～てくる là thay đổi từ quá khứ đến hiện tại (日本語が 上手に なって きました), ～ていく là tiếp diễn từ nay về sau (これからも 勉強して いきます)."
+    },
+    {
+      "heading": "Lưu ý",
+      "body": "Với nghĩa di chuyển, いく hướng ra xa người nói, くる hướng về phía người nói. 行って きます là câu chào khi ra khỏi nhà (đáp lại bằng 行って らっしゃい). Thể て đi với くる, いく viết bằng hiragana trong mẫu này."
+    }
+  ],
+  "notes": [
+    "Cặp hay gặp: だんだん ふえてきました (dần dần tăng lên), これから ふえていくでしょう (từ nay sẽ tăng dần)."
+  ],
+  "examples": [
+    {
+      "ja": "ちょっと コンビニで 飲み物を 買って きます。",
+      "ruby": "ちょっと コンビニで 飲[の]み物[もの]を 買[か]って きます。",
+      "vi": "Tôi ra cửa hàng tiện lợi mua đồ uống rồi về."
+    },
+    {
+      "ja": "日本に 来てから、日本語が 上手に なって きました。",
+      "ruby": "日本[にほん]に 来[き]てから、日本語[にほんご]が 上手[じょうず]に なって きました。",
+      "vi": "Từ khi đến Nhật, tiếng Nhật của tôi đã dần giỏi lên."
+    },
+    {
+      "ja": "これからも 日本語を 勉強して いきます。",
+      "ruby": "これからも 日本語[にほんご]を 勉強[べんきょう]して いきます。",
+      "vi": "Từ nay tôi cũng sẽ tiếp tục học tiếng Nhật."
+    },
+    {
+      "ja": "ここまで 歩いて 来ました。",
+      "ruby": "ここまで 歩[ある]いて 来[き]ました。",
+      "vi": "Tôi đã đi bộ đến tận đây."
+    }
+  ],
+  "exercises": [
+    {
+      "type": "cloze",
+      "prompt_ja": "ここまで あるいて ＿＿。",
+      "answer": "きました",
+      "choices": [
+        "きました",
+        "いきました",
+        "おきました",
+        "みました"
+      ],
+      "vi": "Tôi đã đi bộ đến tận đây."
+    },
+    {
+      "type": "cloze",
+      "prompt_ja": "にほんに きてから、にほんごが じょうずに なって ＿＿。",
+      "answer": "きました",
+      "choices": [
+        "きました",
+        "いきました",
+        "ありました",
+        "おきました"
+      ],
+      "vi": "Từ khi đến Nhật, tiếng Nhật của tôi dần giỏi lên."
+    },
+    {
+      "type": "cloze",
+      "prompt_ja": "これからも にほんごを べんきょうして ＿＿。",
+      "answer": "いきます",
+      "choices": [
+        "いきます",
+        "きます",
+        "おきます",
+        "みます"
+      ],
+      "vi": "Từ nay tôi cũng sẽ tiếp tục học tiếng Nhật."
+    },
+    {
+      "type": "cloze",
+      "prompt_ja": "ちょっと コンビニで ジュースを かって ＿＿。",
+      "answer": "きます",
+      "choices": [
+        "きます",
+        "いました",
+        "あります",
+        "あげます"
+      ],
+      "vi": "Tôi ra cửa hàng tiện lợi mua nước ép rồi về."
+    },
+    {
+      "type": "cloze",
+      "prompt_ja": "にほんごを べんきょうする ひとが ここ 5ねんで だんだん ふえて ＿＿。",
+      "answer": "きました",
+      "choices": [
+        "きました",
+        "いくでしょう",
+        "いました",
+        "ありました"
+      ],
+      "vi": "Số người học tiếng Nhật đã tăng dần trong 5 năm nay."
+    }
+  ],
+  "trang_thai": "nhap",
+  "nguoi_bien_soan": "nháp tự động, chờ tác giả duyệt"
+}

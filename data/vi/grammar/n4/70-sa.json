@@ -1,0 +1,107 @@
+{
+  "id": "n4-sa",
+  "level": "N4",
+  "order": 70,
+  "title": "～さ (danh từ hóa tính từ)",
+  "pattern": "Aい(bỏ い) ＋ さ ／ Aな(bỏ な) ＋ さ",
+  "meaning_vi": "Độ…, mức độ… (biến tính từ thành danh từ)",
+  "explanation": [
+    {
+      "heading": "Cách dùng",
+      "body": "Thêm さ vào gốc tính từ để chỉ mức độ của tính chất đó: たかい → たかさ (độ cao), おおきい → おおきさ (kích thước), あつい → あつさ (độ nóng), ながい → ながさ (độ dài). Tính từ な: しんせつ → しんせつさ, べんり → べんりさ. Kết quả là danh từ, đi với の, は, が, を như bình thường."
+    },
+    {
+      "heading": "Lưu ý",
+      "body": "Dùng khi nói về mức độ hoặc đo đạc: この やまの たかさは さんぜんメートルです. Tiếng Việt thường nói “độ cao, độ dài, độ nóng” nên rất dễ nhớ. Một số tính từ có dạng riêng, ví dụ いい → よさ, không phải いさ. Không phải tính từ nào cũng tự nhiên với さ, khi gặp hãy học theo từng từ."
+    }
+  ],
+  "notes": [
+    "Thêm み tạo nghĩa cảm giác (たかみ, あかるみ) nhưng ít dùng và chỉ với vài tính từ. Ở N4 chỉ cần さ."
+  ],
+  "examples": [
+    {
+      "ja": "この 山の 高さは 三千 メートルです。",
+      "ruby": "この 山[やま]の 高[たか]さは 三千[さんぜん] メートルです。",
+      "vi": "Độ cao của ngọn núi này là 3.000 mét."
+    },
+    {
+      "ja": "日本の 夏の あつさに びっくりしました。",
+      "ruby": "日本[にほん]の 夏[なつ]の あつさに びっくりしました。",
+      "vi": "Tôi giật mình vì cái nóng mùa hè ở Nhật."
+    },
+    {
+      "ja": "この かばんの 大きさは どのくらいですか。",
+      "ruby": "この かばんの 大[おお]きさは どのくらいですか。",
+      "vi": "Cái cặp này cỡ bao nhiêu vậy?"
+    },
+    {
+      "ja": "友だちの 親切さが うれしかったです。",
+      "ruby": "友[とも]だちの 親切[しんせつ]さが うれしかったです。",
+      "vi": "Tôi rất vui vì sự tử tế của bạn."
+    }
+  ],
+  "exercises": [
+    {
+      "type": "cloze",
+      "prompt_ja": "この やまの ＿＿ は さんぜん メートルです。",
+      "answer": "たかさ",
+      "choices": [
+        "たかさ",
+        "たかい",
+        "たかく",
+        "たかみ"
+      ],
+      "vi": "Độ cao của ngọn núi này là 3.000 mét."
+    },
+    {
+      "type": "cloze",
+      "prompt_ja": "この かばんの ＿＿ は どのくらいですか。",
+      "answer": "おおきさ",
+      "choices": [
+        "おおきさ",
+        "おおきい",
+        "おおきく",
+        "おおき"
+      ],
+      "vi": "Cái cặp này cỡ bao nhiêu vậy?"
+    },
+    {
+      "type": "cloze",
+      "prompt_ja": "ともだちの しんせつ＿＿ が うれしかったです。",
+      "answer": "さ",
+      "choices": [
+        "さ",
+        "み",
+        "な",
+        "の"
+      ],
+      "vi": "Tôi rất vui vì sự tử tế của bạn."
+    },
+    {
+      "type": "cloze",
+      "prompt_ja": "にほんの なつの ＿＿ に びっくりしました。",
+      "answer": "あつさ",
+      "choices": [
+        "あつさ",
+        "あつい",
+        "あつく",
+        "あつ"
+      ],
+      "vi": "Tôi giật mình vì cái nóng mùa hè ở Nhật."
+    },
+    {
+      "type": "cloze",
+      "prompt_ja": "この かわの ＿＿ は ひゃくメートルです。",
+      "answer": "ふかさ",
+      "choices": [
+        "ふかさ",
+        "ふかい",
+        "ふかく",
+        "ふか"
+      ],
+      "vi": "Độ sâu của con sông này là 100 mét."
+    }
+  ],
+  "trang_thai": "nhap",
+  "nguoi_bien_soan": "nháp tự động, chờ tác giả duyệt"
+}

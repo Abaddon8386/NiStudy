@@ -1,0 +1,107 @@
+{
+  "id": "n4-hodo-nai",
+  "level": "N4",
+  "order": 47,
+  "title": "～ほど～ない",
+  "pattern": "N1 は N2 ほど A ない ／ N1 は N2 ほど V ない",
+  "meaning_vi": "N1 không ... bằng N2",
+  "explanation": [
+    {
+      "heading": "Cách dùng",
+      "body": "So sánh phủ định: N1 kém hơn N2 về tính chất đó. きょうは きのうほど さむくないです (hôm nay không lạnh bằng hôm qua). N2 là mốc so sánh; vế sau luôn ở dạng phủ định."
+    },
+    {
+      "heading": "Lưu ý",
+      "body": "ほど chỉ đi với phủ định. Muốn nói khẳng định thì dùng より (bài N5): きのうは きょうより さむかったです. Hai câu có thể cùng nghĩa: きょうは きのうほど さむくない = きのうは きょうより さむかった. Còn muốn nói “bằng nhau” thì dùng おなじくらい."
+    }
+  ],
+  "notes": [
+    "N2 là vế được xem là “mốc” cao hơn; N1 chưa đạt tới mức của N2."
+  ],
+  "examples": [
+    {
+      "ja": "今日は きのうほど さむくないです。",
+      "ruby": "今日[きょう]は きのうほど さむくないです。",
+      "vi": "Hôm nay không lạnh bằng hôm qua."
+    },
+    {
+      "ja": "この 町は 東京ほど 人が 多くありません。",
+      "ruby": "この 町[まち]は 東京[とうきょう]ほど 人[ひと]が 多[おお]くありません。",
+      "vi": "Thị trấn này không đông người bằng Tokyo."
+    },
+    {
+      "ja": "弟は 兄ほど 走るのが 上手じゃありません。",
+      "ruby": "弟[おとうと]は 兄[あに]ほど 走[はし]るのが 上手[じょうず]じゃありません。",
+      "vi": "Em trai chạy không giỏi bằng anh trai."
+    },
+    {
+      "ja": "この 店は あの 店ほど 高くないです。",
+      "ruby": "この 店[みせ]は あの 店[みせ]ほど 高[たか]くないです。",
+      "vi": "Quán này không đắt bằng quán kia."
+    }
+  ],
+  "exercises": [
+    {
+      "type": "cloze",
+      "prompt_ja": "きょうは きのうほど ＿＿。",
+      "answer": "さむくないです",
+      "choices": [
+        "さむくないです",
+        "さむいです",
+        "さむかったです",
+        "さむくなります"
+      ],
+      "vi": "Hôm nay không lạnh bằng hôm qua."
+    },
+    {
+      "type": "cloze",
+      "prompt_ja": "この まちは とうきょう＿＿ ひとが おおくありません。",
+      "answer": "ほど",
+      "choices": [
+        "ほど",
+        "まで",
+        "ばかり",
+        "など"
+      ],
+      "vi": "Thị trấn này không đông người bằng Tokyo."
+    },
+    {
+      "type": "cloze",
+      "prompt_ja": "おとうとは あにほど はしるのが ＿＿。",
+      "answer": "じょうずじゃありません",
+      "choices": [
+        "じょうずじゃありません",
+        "じょうずです",
+        "じょうずでした",
+        "じょうずになりました"
+      ],
+      "vi": "Em trai chạy không giỏi bằng anh trai."
+    },
+    {
+      "type": "cloze",
+      "prompt_ja": "この みせは あの みせほど たか＿＿。",
+      "answer": "くないです",
+      "choices": [
+        "くないです",
+        "いです",
+        "かったです",
+        "くなります"
+      ],
+      "vi": "Quán này không đắt bằng quán kia."
+    },
+    {
+      "type": "cloze",
+      "prompt_ja": "にほんごは えいご＿＿ むずかしくないと おもいます。",
+      "answer": "ほど",
+      "choices": [
+        "ほど",
+        "から",
+        "まで",
+        "なら"
+      ],
+      "vi": "Tôi nghĩ tiếng Nhật không khó bằng tiếng Anh."
+    }
+  ],
+  "trang_thai": "nhap",
+  "nguoi_bien_soan": "nháp tự động, chờ tác giả duyệt"
+}

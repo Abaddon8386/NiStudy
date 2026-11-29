@@ -1,0 +1,107 @@
+{
+  "id": "n4-to-onaji",
+  "level": "N4",
+  "order": 48,
+  "title": "～と同じ／～とちがう",
+  "pattern": "N1 は N2 と おなじです ／ N2 と おなじ N ／ N1 は N2 と ちがいます",
+  "meaning_vi": "N1 giống / khác N2",
+  "explanation": [
+    {
+      "heading": "Cách dùng",
+      "body": "N2 と おなじです: giống N2. N2 と おなじ + danh từ: cùng/giống N2 (あねと おなじ がっこう). N2 と ちがいます: khác N2. Hai người, hai vật cùng làm chủ ngữ: わたしと ともだちは おなじ としです."
+    },
+    {
+      "heading": "Lưu ý",
+      "body": "おなじ đứng trước danh từ và không thêm な hay の: ×おなじな かばん, ×おなじの かばん; nói おなじ かばん. Khi hết câu thì おなじです. ちがいます còn có nghĩa “sai” (đáp án sai) và dùng để phủ nhận: いいえ、ちがいます."
+    }
+  ],
+  "notes": [
+    "Dạng so sánh với tính chất: ～と おなじぐらい (bằng ... cỡ)."
+  ],
+  "examples": [
+    {
+      "ja": "わたしの かばんは リンさんの かばんと 同じです。",
+      "ruby": "わたしの かばんは リンさんの かばんと 同[おな]じです。",
+      "vi": "Cái cặp của tôi giống cái cặp của chị Linh."
+    },
+    {
+      "ja": "姉と 同じ 学校に 行って いました。",
+      "ruby": "姉[あね]と 同[おな]じ 学校[がっこう]に 行[い]って いました。",
+      "vi": "Tôi đã học cùng trường với chị gái."
+    },
+    {
+      "ja": "この 店の 料理は あの 店と ちがいます。",
+      "ruby": "この 店[みせ]の 料理[りょうり]は あの 店[みせ]と ちがいます。",
+      "vi": "Món ăn của quán này khác quán kia."
+    },
+    {
+      "ja": "わたしと 弟は 食べ物が ちがいます。",
+      "ruby": "わたしと 弟[おとうと]は 食[た]べ物[もの]が ちがいます。",
+      "vi": "Tôi và em trai khác nhau về món ăn."
+    }
+  ],
+  "exercises": [
+    {
+      "type": "cloze",
+      "prompt_ja": "わたしの かばんは リンさんの かばん＿＿ おなじです。",
+      "answer": "と",
+      "choices": [
+        "と",
+        "に",
+        "を",
+        "が"
+      ],
+      "vi": "Cái cặp của tôi giống cái cặp của chị Linh."
+    },
+    {
+      "type": "cloze",
+      "prompt_ja": "あねと ＿＿ がっこうに いって いました。",
+      "answer": "おなじ",
+      "choices": [
+        "おなじ",
+        "おなじな",
+        "おなじの",
+        "おなじに"
+      ],
+      "vi": "Tôi đã học cùng trường với chị gái."
+    },
+    {
+      "type": "cloze",
+      "prompt_ja": "この りょうりは あの りょうりと ぜんぜん ＿＿。",
+      "answer": "ちがいます",
+      "choices": [
+        "ちがいます",
+        "おなじです",
+        "おなじでした",
+        "おなじでしょう"
+      ],
+      "vi": "Món này hoàn toàn khác món kia."
+    },
+    {
+      "type": "cloze",
+      "prompt_ja": "ナムさんは わたし＿＿ おなじ かいしゃで はたらいて います。",
+      "answer": "と",
+      "choices": [
+        "と",
+        "が",
+        "を",
+        "に"
+      ],
+      "vi": "Anh Nam làm việc ở cùng công ty với tôi."
+    },
+    {
+      "type": "cloze",
+      "prompt_ja": "リンさんは わたしと おなじ ＿＿に すんで います。",
+      "answer": "まち",
+      "choices": [
+        "まち",
+        "まちの",
+        "まちな",
+        "まちに"
+      ],
+      "vi": "Chị Linh sống ở cùng thị trấn với tôi."
+    }
+  ],
+  "trang_thai": "nhap",
+  "nguoi_bien_soan": "nháp tự động, chờ tác giả duyệt"
+}

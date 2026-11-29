@@ -1,0 +1,107 @@
+{
+  "id": "n4-rashii",
+  "level": "N4",
+  "order": 33,
+  "title": "～らしいです",
+  "pattern": "thể thường らしいです ／ N らしい (Aな bỏ だ)",
+  "meaning_vi": "Nghe nói / hình như ... ; đúng chất N, ra dáng N",
+  "explanation": [
+    {
+      "heading": "Cách dùng",
+      "body": "Nghĩa 1: suy đoán dựa trên thông tin nghe được từ người khác, kèm cảm giác không chắc: ともだちの はなしでは、あの ひとは がくせいらしいです. Nghĩa 2: N らしい = đúng chất, ra dáng N: はるらしい てんき (thời tiết đúng chất mùa xuân), おとこらしい ひと (người đàn ông đúng chất đàn ông)."
+    },
+    {
+      "heading": "Lưu ý",
+      "body": "Danh từ gắn trực tiếp vào らしい, không có の hay だ: ×がくせいだらしい. Phủ định: ふゆらしくない (không ra dáng mùa đông). Khác みたい: みたい suy đoán từ thứ mình thấy trực tiếp, らしい dựa nhiều vào thông tin gián tiếp. こどもらしい (đúng chất trẻ con) khác こどもみたい (giống như trẻ con)."
+    }
+  ],
+  "notes": [
+    "Trước danh từ dùng thể thường + らしい: がくせいらしい ひと."
+  ],
+  "examples": [
+    {
+      "ja": "友だちの 話では、あの 店は 安くて おいしいらしいです。",
+      "ruby": "友[とも]だちの 話[はなし]では、あの 店[みせ]は 安[やす]くて おいしいらしいです。",
+      "vi": "Nghe bạn nói, quán kia vừa rẻ vừa ngon."
+    },
+    {
+      "ja": "田中さんは 来月 会社を やめるらしいです。",
+      "ruby": "田中[たなか]さんは 来月[らいげつ] 会社[かいしゃ]を やめるらしいです。",
+      "vi": "Hình như tháng sau anh Tanaka sẽ nghỉ công ty."
+    },
+    {
+      "ja": "今日は 春らしい 天気です。",
+      "ruby": "今日[きょう]は 春[はる]らしい 天気[てんき]です。",
+      "vi": "Hôm nay thời tiết đúng chất mùa xuân."
+    },
+    {
+      "ja": "ナムさんは 男らしい 人です。",
+      "ruby": "ナムさんは 男[おとこ]らしい 人[ひと]です。",
+      "vi": "Anh Nam là người đàn ông đúng chất đàn ông."
+    }
+  ],
+  "exercises": [
+    {
+      "type": "cloze",
+      "prompt_ja": "きょうは はる＿＿ てんきですね。",
+      "answer": "らしい",
+      "choices": [
+        "らしい",
+        "みたい",
+        "そう",
+        "よう"
+      ],
+      "vi": "Hôm nay thời tiết đúng chất mùa xuân nhỉ."
+    },
+    {
+      "type": "cloze",
+      "prompt_ja": "たなかさんは らいげつ かいしゃを やめる＿＿です。",
+      "answer": "らしい",
+      "choices": [
+        "らしい",
+        "らしく",
+        "らしくて",
+        "らしかった"
+      ],
+      "vi": "Hình như tháng sau anh Tanaka sẽ nghỉ công ty."
+    },
+    {
+      "type": "cloze",
+      "prompt_ja": "ともだちの はなしでは、あの ひとは ＿＿らしいです。",
+      "answer": "がくせい",
+      "choices": [
+        "がくせい",
+        "がくせいだ",
+        "がくせいの",
+        "がくせいな"
+      ],
+      "vi": "Nghe bạn nói, người kia hình như là sinh viên."
+    },
+    {
+      "type": "cloze",
+      "prompt_ja": "ナムさんは おとこ＿＿ ひとです。",
+      "answer": "らしい",
+      "choices": [
+        "らしい",
+        "みたい",
+        "そう",
+        "よう"
+      ],
+      "vi": "Anh Nam là người đàn ông đúng chất đàn ông."
+    },
+    {
+      "type": "cloze",
+      "prompt_ja": "ふゆなのに あたたかいです。ふゆ＿＿ ないです。",
+      "answer": "らしく",
+      "choices": [
+        "らしく",
+        "らしい",
+        "らしくて",
+        "らしかった"
+      ],
+      "vi": "Đang mùa đông mà trời ấm. Không ra dáng mùa đông chút nào."
+    }
+  ],
+  "trang_thai": "nhap",
+  "nguoi_bien_soan": "nháp tự động, chờ tác giả duyệt"
+}
