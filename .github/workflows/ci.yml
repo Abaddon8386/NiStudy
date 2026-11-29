@@ -7,6 +7,12 @@ on:
 permissions:
   contents: read
 
+# Giá trị giả, không phải khóa: client Supabase cần URL/khóa để khởi tạo; e2e chặn mọi request tới
+# Supabase bằng page.route nên không bao giờ gọi tới host này. Không đặt khóa thật hay service role ở đây.
+env:
+  NEXT_PUBLIC_SUPABASE_URL: https://ci-placeholder.supabase.co
+  NEXT_PUBLIC_SUPABASE_ANON_KEY: ci-placeholder-anon-key
+
 jobs:
   check:
     name: Lint, typecheck, test, build
