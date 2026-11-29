@@ -2,21 +2,54 @@
 
 import { useRef, type CSSProperties, type ReactNode } from "react";
 import { splitWords } from "@/ui/motion/split";
-import { passProgress, pinnedProgress, useScrollScene } from "./scroll";
+import { heroFrame, passProgress, pinnedProgress, toneAt, useScrollScene } from "./scroll";
 
 const wide = () => matchMedia("(min-width: 1024px)").matches;
 
+/** Màu nền/chữ của sân khấu hero ứng với từng khung, ghi bằng tên biến CSS token (vd "--teal"). */
+export interface HeroTone {
+  bg: string;
+  fg: string;
+}
+
 /**
- * Hero: từ 1024px, khung giữa câu là một cuộn phim dọc chạy theo cuộn trang trong khi hai nửa câu
- * đứng yên (sân khấu sticky). Điện thoại, reduced-motion, không JS: bố cục tĩnh.
+ * Hero: từ 1024px, khung giữa câu là một ô cố định; bên trong là cuộn phim dọc chạy theo cuộn trang
+ * (mỗi khung dừng lại rồi trượt sang khung kế) trong khi hai nửa câu đứng yên (sân khấu sticky).
+ * Nền và màu chữ của sân khấu pha màu theo khung đang hiện (`--bg`, `--fg`); `data-away` bật khi đã
+ * rời khung đầu (ẩn đoạn dẫn và nút). Điện thoại, reduced-motion, không JS: bố cục tĩnh.
  */
-export function HeroStage({ frames, className, children }: { frames: number; className?: string; children: ReactNode }) {
+export function HeroStage({
+  frames,
+  tones,
+  className,
+  children,
+}: {
+  frames: number;
+  tones: HeroTone[];
+  className?: string;
+  children: ReactNode;
+}) {
   const ref = useRef<HTMLElement>(null);
+  const palette = useRef<{ bg: string[]; fg: string[] } | null>(null);
   useScrollScene(
     ref,
     (el) => {
       const r = el.getBoundingClientRect();
-      el.style.setProperty("--p", pinnedProgress(r.top, r.height, innerHeight).toFixed(4));
+      const p = pinnedProgress(r.top, r.height, innerHeight);
+      const f = heroFrame(p, frames);
+      if (!palette.current) {
+        const root = getComputedStyle(document.documentElement);
+        const hex = (name: string) => root.getPropertyValue(name).trim();
+        palette.current = { bg: tones.map((t) => hex(t.bg)), fg: tones.map((t) => hex(t.fg)) };
+      }
+      const { bg, fg } = palette.current;
+      el.style.setProperty("--p", p.toFixed(4));
+      el.style.setProperty("--f", f.toFixed(4));
+      if (bg.every((c) => c.startsWith("#")) && fg.every((c) => c.startsWith("#"))) {
+        el.style.setProperty("--bg", toneAt(bg, f));
+        el.style.setProperty("--fg", toneAt(fg, f));
+      }
+      el.toggleAttribute("data-away", f > 0.12);
     },
     wide,
   );

@@ -1,5 +1,5 @@
 import { describe, expect, it } from "vitest";
-import { clamp01, passProgress, pinnedProgress } from "./scroll";
+import { clamp01, heroFrame, mixHex, passProgress, pinnedProgress, toneAt } from "./scroll";
 
 describe("tiến độ cuộn của cảnh", () => {
   it("clamp01 giữ trong [0, 1]", () => {
@@ -24,5 +24,26 @@ describe("tiến độ cuộn của cảnh", () => {
     expect(passProgress(550, 1000)).toBeCloseTo(0.5);
     expect(passProgress(250, 1000)).toBe(1);
     expect(passProgress(-400, 1000)).toBe(1);
+  });
+
+  it("heroFrame: dừng ở từng khung rồi mới trượt sang khung kế", () => {
+    expect(heroFrame(0, 5)).toBe(0);
+    expect(heroFrame(1, 5)).toBe(4);
+    expect(heroFrame(0.25, 5)).toBe(1); // đúng giữa chặng: khung 1 đứng yên
+    expect(heroFrame(0.2, 5)).toBe(1); // vừa trượt xong thì đứng yên
+    expect(heroFrame(0.15, 5)).toBeCloseTo(0.9375, 4); // đang trượt, easing
+    expect(heroFrame(0.125, 5)).toBeCloseTo(0.5, 5); // nửa đường
+    expect(heroFrame(0.3, 1)).toBe(0);
+  });
+
+  it("mixHex và toneAt pha màu theo vị trí khung", () => {
+    expect(mixHex("#000000", "#ffffff", 0.5)).toBe("#808080");
+    expect(mixHex("#102030", "#102030", 0.7)).toBe("#102030");
+    expect(mixHex("#fff", "#000", 0.5)).toBe("#808080"); // dạng viết gọn do CSS nén
+    const tones = ["#000000", "#ffffff", "#ff0000"];
+    expect(toneAt(tones, 0)).toBe("#000000");
+    expect(toneAt(tones, 1)).toBe("#ffffff");
+    expect(toneAt(tones, 1.5)).toBe("#ff8080");
+    expect(toneAt(tones, 2)).toBe("#ff0000");
   });
 });

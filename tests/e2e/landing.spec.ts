@@ -1,7 +1,12 @@
 import AxeBuilder from "@axe-core/playwright";
 import { expect, test, type Page } from "@playwright/test";
 import { readFileSync } from "node:fs";
-import { loginViaForm, mockLoggedInBackend } from "./helpers";
+import { emulateCapableDevice, loginViaForm, mockLoggedInBackend } from "./helpers";
+
+// Các test ở đây kiểm chuyển động; CI có 4 nhân nên app sẽ tự tắt nếu không giả lập máy đủ mạnh.
+test.beforeEach(async ({ page }) => {
+  await emulateCapableDevice(page);
+});
 
 const AXE_TAGS = ["wcag2a", "wcag2aa", "wcag21a", "wcag21aa"];
 const credits = JSON.parse(readFileSync("public/media/credits.json", "utf8")) as { caption: string; license: string }[];
@@ -166,7 +171,7 @@ test.describe("chuyển động", () => {
         marquee: getComputedStyle(document.querySelector(".lp-marquee-track")!).animationName,
         live: document.querySelectorAll("[data-live]").length,
         lenis: document.documentElement.classList.contains("lenis"),
-        hidden: [...document.querySelectorAll("[data-motion], .lp-step, .lp-step-text p")].filter(
+        hidden: [...document.querySelectorAll("[data-motion], .lp-step, .lp-step-text p, .lp-clip figcaption")].filter(
           (e) => Number(getComputedStyle(e).opacity) < 1,
         ).length,
       };
@@ -215,6 +220,66 @@ test.describe("chuyển động", () => {
     await expect
       .poll(() => page.evaluate(() => Number(getComputedStyle(document.querySelector(".lp-hero")!).getPropertyValue("--p"))))
       .toBeGreaterThan(0.2);
+  });
+});
+
+test.describe("hero: khung phim và tiêu đề", () => {
+  for (const [w, h] of [
+    [1280, 800],
+    [1440, 900],
+    [1920, 1080],
+  ] as const) {
+    test(`${w}px: cửa sổ phim có viền, mỗi nửa câu một dòng không đè khung`, async ({ page }) => {
+      await page.setViewportSize({ width: w, height: h });
+      await page.goto("/gioi-thieu");
+      await expect(page.locator(".lp-hero")).toHaveAttribute("data-live", "");
+      await page.waitForTimeout(1500); // chờ chữ trồi và cửa sổ mở xong
+      const m = await page.evaluate(() => {
+        const rect = (s: string) => document.querySelector(s)!.getBoundingClientRect();
+        const reel = rect(".lp-reel");
+        const a = rect(".lp-hero-a [data-split]");
+        const b = rect(".lp-hero-b");
+        const fs = parseFloat(getComputedStyle(document.querySelector(".lp-hero-title")!).fontSize);
+        return {
+          border: getComputedStyle(document.querySelector(".lp-reel")!).borderTopWidth,
+          lines: Math.round(a.height / (fs * 1.0)),
+          aRight: a.right,
+          bLeft: b.left,
+          reelLeft: reel.left,
+          reelRight: reel.right,
+        };
+      });
+      expect(m.border).toBe("3px");
+      expect(m.lines).toBeLessThanOrEqual(2); // đệm mặt nạ chữ làm cao hơn 1 dòng một chút, nhưng không thể là 2 dòng
+      expect(m.aRight).toBeLessThanOrEqual(m.reelLeft);
+      expect(m.bLeft).toBeGreaterThanOrEqual(m.reelRight);
+    });
+  }
+
+  test("cuộn hero: khung nằm trong cửa sổ, nền sân khấu đổi màu theo khung", async ({ page }) => {
+    await page.setViewportSize({ width: 1440, height: 900 });
+    await page.goto("/gioi-thieu");
+    await expect(page.locator(".lp-hero")).toHaveAttribute("data-live", "");
+    const bg = () => page.evaluate(() => getComputedStyle(document.querySelector(".lp-hero")!).backgroundColor);
+    const start = await bg();
+    // Khung giữa (あ) đứng yên ở ~1/4 hero: nền chuyển sang teal, chữ chuyển sang trắng.
+    await page.evaluate(() => {
+      const hero = document.querySelector<HTMLElement>(".lp-hero")!;
+      scrollTo(0, (hero.offsetHeight - innerHeight) * 0.25);
+    });
+    await expect.poll(bg).not.toBe(start);
+    const state = await page.evaluate(() => {
+      const reel = document.querySelector(".lp-reel")!.getBoundingClientRect();
+      const frame = document.querySelectorAll(".lp-frame")[1].getBoundingClientRect();
+      return {
+        inside: frame.top >= reel.top - 1 && frame.bottom <= reel.bottom + 1,
+        text: getComputedStyle(document.querySelector(".lp-hero-title")!).color,
+        away: document.querySelector(".lp-hero")!.hasAttribute("data-away"),
+      };
+    });
+    expect(state.inside).toBe(true);
+    expect(state.text).toBe("rgb(255, 255, 255)");
+    expect(state.away).toBe(true);
   });
 });
 

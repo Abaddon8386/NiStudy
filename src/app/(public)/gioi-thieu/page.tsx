@@ -5,10 +5,12 @@ import Link from "next/link";
 import kanjiDetails from "../../../../data/build/kanji_details.json";
 import vocabDetails from "../../../../data/build/vocab_details.json";
 import { buildHanVietData } from "@/components/landing/hanviet";
+import { ClipFig } from "@/components/landing/clip-fig";
+import { FootWord } from "@/components/landing/foot-word";
 import { HanVietLookup } from "@/components/landing/hanviet-lookup";
 import { LoopVideo } from "@/components/landing/loop-video";
 import { Marquee, type MarqueeItem } from "@/components/landing/marquee";
-import { HeroStage, ScrollRead, StoryStage } from "@/components/landing/scenes";
+import { HeroStage, ScrollRead, StoryStage, type HeroTone } from "@/components/landing/scenes";
 import { SessionCta } from "@/components/landing/session-cta";
 import { SmoothScroll } from "@/components/landing/smooth-scroll";
 import { LANDING_SCENES } from "@/components/media/japan-scenes";
@@ -48,6 +50,15 @@ const WORDS: MarqueeItem[] = [
   { ja: "漢字", reading: "かんじ", vi: "chữ Hán" },
   { ja: "電話", reading: "でんわ", vi: "điện thoại" },
   { ja: "銀行", reading: "ぎんこう", vi: "ngân hàng" },
+];
+
+// Nền/chữ sân khấu hero theo từng khung của cuộn phim (khung ảnh, あ, 学生, 学, はじめまして).
+const HERO_TONES: HeroTone[] = [
+  { bg: "--paper", fg: "--ink" },
+  { bg: "--teal", fg: "--paper" },
+  { bg: "--ink", fg: "--paper" },
+  { bg: "--marker", fg: "--ink" },
+  { bg: "--sand", fg: "--ink" },
 ];
 
 const ROWS = [
@@ -203,11 +214,15 @@ export default function LandingPage() {
       </header>
 
       <main id="noi-dung" tabIndex={-1}>
-        <HeroStage className="lp-hero" frames={5}>
+        <HeroStage className="lp-hero" frames={5} tones={HERO_TONES}>
           <div className="lp-hero-stage">
             <h1 id="lp-title" className="lp-hero-title">
-              <span className="lp-hero-a">Học tiếng Nhật</span>{" "}
-              <span className="lp-hero-b">trọn vẹn.</span>
+              <SplitWords text="Học tiếng Nhật" className="lp-hero-a" />{" "}
+              <span className="lp-hero-b">
+                <span className="lp-sweep">
+                  <SplitWords text="trọn vẹn." />
+                </span>
+              </span>
             </h1>
             <div className="lp-reel" role="region" aria-label="Ví dụ chữ Nhật trong Nihongo" tabIndex={0}>
               <ul className="lp-reel-track">
@@ -257,7 +272,7 @@ export default function LandingPage() {
                       はじめまして。
                     </span>
                     <span className="text-[20px] font-bold">Rất vui được gặp bạn.</span>
-                    <span className="lp-card-note">Hội thoại: sắp có</span>
+                    <span className="lp-badge">Hội thoại: sắp có</span>
                   </div>
                 </li>
               </ul>
@@ -285,19 +300,16 @@ export default function LandingPage() {
                   <h3 className="lp-h3">{r.title}</h3>
                   <p>{r.text}</p>
                 </Reveal>
-                <Reveal index={1} className="lp-fig" style={{ "--w": r.width } as CSSProperties}>
-                  <figure>
-                    <Image
-                      src={r.img.src}
-                      width={r.img.w}
-                      height={r.img.h}
-                      sizes={`(min-width: 1024px) ${r.width}, 90vw`}
-                      alt={r.alt}
-                      style={{ aspectRatio: r.ratio }}
-                    />
-                    <figcaption>{r.caption}</figcaption>
-                  </figure>
-                </Reveal>
+                <ClipFig caption={r.caption} style={{ "--w": r.width } as CSSProperties}>
+                  <Image
+                    src={r.img.src}
+                    width={r.img.w}
+                    height={r.img.h}
+                    sizes={`(min-width: 1024px) ${r.width}, 90vw`}
+                    alt={r.alt}
+                    style={{ aspectRatio: r.ratio }}
+                  />
+                </ClipFig>
               </li>
             ))}
             <li className="lp-row">
@@ -308,18 +320,15 @@ export default function LandingPage() {
                   hình chính như một ứng dụng.
                 </p>
               </Reveal>
-              <Reveal index={1} className="lp-fig" style={{ "--w": "600px" } as CSSProperties}>
-                <figure>
-                  <LoopVideo
-                    src="/media/tau-tozai-waseda.mp4"
-                    poster="/media/tau-tozai-waseda-poster.webp"
-                    width={854}
-                    height={480}
-                    className="aspect-video overflow-hidden rounded-[4px]"
-                  />
-                  <figcaption>Tàu tuyến Tōzai vào ga Waseda, Tokyo.</figcaption>
-                </figure>
-              </Reveal>
+              <ClipFig caption="Tàu tuyến Tōzai vào ga Waseda, Tokyo." style={{ "--w": "600px" } as CSSProperties}>
+                <LoopVideo
+                  src="/media/tau-tozai-waseda.mp4"
+                  poster="/media/tau-tozai-waseda-poster.webp"
+                  width={854}
+                  height={480}
+                  className="aspect-video overflow-hidden rounded-[4px]"
+                />
+              </ClipFig>
             </li>
           </ul>
         </section>
@@ -410,19 +419,16 @@ export default function LandingPage() {
             </h2>
           </Reveal>
           <div className="lp-list-body">
-            <Reveal index={1} className="lp-list-photo lp-fig">
-              <figure>
-                <Image
-                  src="/media/torii-itsukushima.webp"
-                  width={1400}
-                  height={933}
-                  sizes="(min-width: 1024px) 22vw, 60vw"
-                  alt="Cổng torii đỏ đứng trên mặt nước, phía sau là núi và thành phố."
-                  style={{ aspectRatio: "4 / 5" }}
-                />
-                <figcaption>Cổng torii đền Itsukushima, Miyajima.</figcaption>
-              </figure>
-            </Reveal>
+            <ClipFig caption="Cổng torii đền Itsukushima, Miyajima." className="lp-list-photo">
+              <Image
+                src="/media/torii-itsukushima.webp"
+                width={1400}
+                height={933}
+                sizes="(min-width: 1024px) 22vw, 60vw"
+                alt="Cổng torii đỏ đứng trên mặt nước, phía sau là núi và thành phố."
+                style={{ aspectRatio: "4 / 5" }}
+              />
+            </ClipFig>
             <div className="lp-table-wrap">
               <table className="lp-table">
                 <caption>Nội dung học</caption>
@@ -517,9 +523,7 @@ export default function LandingPage() {
             Lên đầu trang
           </a>
         </div>
-        <p className="lp-foot-word" aria-hidden="true" lang="ja">
-          日本語
-        </p>
+        <FootWord text="日本語" />
         <div className="lp-foot-meta">
           <p className="flex flex-wrap gap-x-4">
             <Link href="/nguon-du-lieu" className="inline-flex min-h-11 items-center">

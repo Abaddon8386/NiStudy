@@ -76,11 +76,20 @@ html.lenis body {
 }
 
 /* ---------- Hero ---------- */
+/*
+ * --bg/--fg: nền và chữ của sân khấu; JS (HeroStage) pha màu theo khung đang hiện khi cuộn ghim.
+ * --f: vị trí khung của cuộn phim (số thực 0..n-1).
+ */
 .lp-hero {
   --p: 0;
+  --f: 0;
+  --bg: var(--paper);
+  --fg: var(--ink);
   --fw: 85vw;
+  --win-r: 20px;
   position: relative;
-  background: var(--paper);
+  background: var(--bg);
+  color: var(--fg);
 }
 .lp-hero-stage {
   display: flex;
@@ -95,10 +104,37 @@ html.lenis body {
   line-height: 1;
   font-weight: 800;
   letter-spacing: -0.03em;
+  text-wrap: balance;
 }
 .lp-hero-b {
   align-self: flex-end;
   text-align: right;
+}
+/* Vệt dạ quang quét dưới "trọn vẹn." (chữ nằm trên vệt, vệt nằm sau). */
+.lp-sweep {
+  position: relative;
+  isolation: isolate;
+  display: inline-block;
+  color: var(--ink);
+}
+.lp-sweep::before {
+  content: "";
+  position: absolute;
+  z-index: -1;
+  inset: auto -0.06em 0.04em;
+  height: 0.46em;
+  border-radius: 6px;
+  background: var(--marker);
+  transform-origin: left;
+  transition: opacity var(--dur-2) var(--ease-out);
+}
+/* Cửa sổ phim: một khung cố định có viền; mọi khung của cuộn phim chạy bên trong nó. */
+.lp-reel {
+  position: relative;
+  border: 3px solid var(--fg);
+  border-radius: var(--win-r);
+  overflow: hidden;
+  background: var(--paper);
 }
 .lp-reel-track {
   display: flex;
@@ -112,9 +148,9 @@ html.lenis body {
   flex: 1 1 auto;
   aspect-ratio: 4 / 3;
   overflow: hidden;
-  border-radius: 4px;
-  background: var(--sand);
   position: relative;
+  background: var(--sand);
+  color: var(--ink);
 }
 .lp-frame img {
   width: 100%;
@@ -126,12 +162,53 @@ html.lenis body {
   font-size: 18px;
   line-height: 1.5;
 }
+/* Nhãn "sắp có": huy hiệu, không phải chữ lỗi. */
+.lp-badge {
+  display: inline-flex;
+  align-items: center;
+  min-height: 32px;
+  margin-top: 4px;
+  padding: 0 14px;
+  border: 2px solid var(--ink);
+  border-radius: 9999px;
+  background: var(--marker);
+  color: var(--ink);
+  font-size: 14px;
+  font-weight: 700;
+  line-height: 1.2;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  /* Mở trang: cửa sổ phim mở từ đường giữa ra, vệt dạ quang quét sau khi chữ đã trồi. */
+  .motion-ready .lp-reel {
+    animation: lp-gate var(--dur-4) var(--ease-in-out) 150ms both;
+  }
+  .motion-ready .lp-sweep::before {
+    animation: lp-sweep 700ms var(--ease-out) 900ms both;
+  }
+  .motion-ready .lp-hero-foot {
+    animation: card-in var(--dur-4) var(--ease-out) 500ms both;
+  }
+}
+@keyframes lp-gate {
+  from {
+    clip-path: inset(50% 0 50% 0 round var(--win-r));
+  }
+  to {
+    clip-path: inset(0 0 0 0 round var(--win-r));
+  }
+}
+@keyframes lp-sweep {
+  from {
+    transform: scaleX(0);
+  }
+}
 
 @media (min-width: 1024px) {
   .lp-hero {
-    --fw: 42vw;
-    --fh: min(calc(42vw * 3 / 4), 64svh);
-    --gap: calc((100svh - var(--fh)) / 2 - 60px);
+    --fw: 36vw;
+    --fh: min(calc(36vw * 3 / 4), 62svh);
+    --win-r: 28px;
   }
   .lp-hero-stage {
     position: relative;
@@ -144,6 +221,7 @@ html.lenis body {
     padding: 0 var(--m);
     overflow: hidden;
   }
+  /* Một câu liền: nửa đầu ôm sát khung bên trái, nửa sau bên phải; mỗi nửa một dòng, cỡ chữ theo chỗ trống. */
   .lp-hero-title {
     grid-row: 2;
     grid-column: 1 / -1;
@@ -151,67 +229,71 @@ html.lenis body {
     grid-template-columns: 1fr var(--fw) 1fr;
     column-gap: 32px;
     align-items: center;
-    font-size: clamp(44px, 4.6vw, 76px);
+    font-size: clamp(36px, calc((100vw - 4 * var(--m) - var(--fw)) / 15), 88px);
+    white-space: nowrap;
   }
   .lp-hero-a {
     grid-column: 1;
+    justify-self: end;
+    text-align: right;
   }
   .lp-hero-b {
     grid-column: 3;
-    justify-self: end;
+    justify-self: start;
+    text-align: left;
   }
   .lp-reel {
     position: absolute;
-    top: 0;
-    bottom: 0;
+    top: 50%;
     left: 50%;
     width: var(--fw);
-    margin: 0;
-    transform: translateX(-50%);
-    overflow: hidden;
-    pointer-events: none;
+    height: var(--fh);
+    transform: translate(-50%, -50%);
+    box-shadow: 0 28px 48px -28px rgb(31 32 29 / 0.5);
+  }
+  .lp-reel-track {
+    flex-direction: column;
+    height: 100%;
+    transform: translate3d(0, calc(var(--f) * -100%), 0);
   }
   .lp-frame + .lp-frame {
     display: block;
   }
-  .lp-reel-track {
-    flex-direction: column;
-    gap: var(--gap);
-    padding: 0;
-    transform: translate3d(
-      0,
-      calc((100svh - var(--fh)) / 2 - var(--p) * (var(--n) - 1) * (var(--fh) + var(--gap))),
-      0
-    );
-  }
   .lp-frame {
-    flex: 0 0 var(--fh);
-    width: var(--fw);
+    flex: 0 0 100%;
+    width: 100%;
+    height: 100%;
     aspect-ratio: auto;
-    height: var(--fh);
   }
   .lp-hero-foot {
     grid-row: 3;
     grid-column: 1;
     align-self: end;
     padding-bottom: 32px;
+    transition:
+      opacity var(--dur-2) var(--ease-out),
+      transform var(--dur-2) var(--ease-out),
+      visibility 0s;
   }
-  /* Nửa câu bám sát khung giữa (không trôi ra hai mép xa). */
-  .lp-hero-a {
-    justify-self: end;
-    text-align: right;
-  }
-  .lp-hero-b {
-    justify-self: start !important;
-    text-align: left;
-  }
-  /* Ghim: sân khấu đứng yên ~1,6 màn trong khi cuộn phim chạy. */
+  /* Ghim: sân khấu đứng yên ~3,4 màn trong khi cuộn phim chạy, nền đổi màu theo khung. */
   .lp-hero[data-live] {
-    height: 220svh;
+    height: 340svh;
   }
   .lp-hero[data-live] .lp-hero-stage {
     position: sticky;
     top: 0;
+  }
+  .lp-hero[data-live][data-away] .lp-hero-foot {
+    opacity: 0;
+    transform: translate3d(0, 12px, 0);
+    visibility: hidden;
+    transition-delay: 0s, 0s, var(--dur-2);
+  }
+  .lp-hero[data-live][data-away] .lp-sweep::before {
+    opacity: 0;
+  }
+  .lp-hero[data-live][data-away] .lp-sweep {
+    color: var(--fg);
   }
 }
 
@@ -227,11 +309,11 @@ html.lenis body {
   text-align: center;
 }
 .lp-card-big {
-  font-size: clamp(64px, 7vw, 112px);
+  font-size: clamp(72px, 9vw, 160px);
   line-height: 1;
 }
 .lp-card-key {
-  font-size: clamp(24px, 2.4vw, 40px);
+  font-size: clamp(24px, 3vw, 52px);
   font-weight: 800;
   line-height: 1.2;
 }
@@ -282,6 +364,30 @@ html.lenis body {
   height: auto;
   border-radius: 4px;
   object-fit: cover;
+}
+/* Ảnh có khung mở bằng clip-path khi vào màn; parallax nhẹ từ 1024px (--py: -1..1 do ClipFig đặt). */
+.lp-clip-box {
+  overflow: hidden;
+  border-radius: 4px;
+}
+@media (prefers-reduced-motion: no-preference) {
+  .motion-ready .lp-clip .lp-clip-box {
+    transition: clip-path 1000ms var(--ease-in-out);
+  }
+  .motion-ready .lp-clip:not(.is-in) .lp-clip-box {
+    clip-path: inset(0 0 100% 0);
+  }
+  .motion-ready .lp-clip figcaption {
+    transition: opacity var(--dur-4) var(--ease-out) 450ms;
+  }
+  .motion-ready .lp-clip:not(.is-in) figcaption {
+    opacity: 0;
+  }
+  .lp-clip-box[data-live] img,
+  .lp-clip-box[data-live] video {
+    transform: translate3d(0, calc(var(--py, 0) * -5%), 0) scale(1.14);
+    will-change: transform;
+  }
 }
 .lp-fig figcaption {
   margin-top: 8px;
@@ -357,10 +463,11 @@ html.lenis body {
 }
 .lp-read {
   margin-top: 24px;
-  font-size: clamp(22px, 2.2vw, 32px);
-  line-height: 1.3;
-  font-weight: 700;
-  max-width: 30ch;
+  font-size: clamp(26px, 3.4vw, 54px);
+  line-height: 1.2;
+  font-weight: 800;
+  letter-spacing: -0.02em;
+  max-width: 24ch;
 }
 .lp-read [aria-hidden] > span {
   transition: opacity 200ms linear;
@@ -449,6 +556,27 @@ html.lenis body {
 }
 .motion-ready .lp-hit {
   animation: card-in var(--dur-2) var(--ease-out) both;
+}
+/* Hover/press: nút và thẻ phản hồi rõ (chỉ transform, chỉ khi có chuột). */
+@media (hover: hover) {
+  .lp .press:hover:not(:active, [aria-disabled="true"]) {
+    transform: translate3d(0, -3px, 0);
+  }
+  .lp-hit {
+    transition:
+      transform var(--dur-1) var(--ease-out),
+      background-color var(--dur-1) var(--ease-out);
+  }
+  .lp-hit:hover {
+    transform: translate3d(0, -3px, 0);
+    background: var(--hair);
+  }
+}
+.lp-chip {
+  transition: transform var(--dur-1) var(--ease-out);
+}
+.lp-chip:active {
+  transform: scale(0.96);
 }
 
 /* ---------- Một ngày học (ghim) ---------- */
@@ -830,10 +958,28 @@ html.lenis body {
   text-underline-offset: 4px;
 }
 .lp-foot-word {
+  display: flex;
   font-size: clamp(64px, 19vw, 300px);
   line-height: 0.85;
   font-weight: 800;
-  letter-spacing: -0.05em;
+  gap: 0.03em;
+}
+.lp-foot-mask {
+  display: inline-block;
+  overflow: hidden;
+  padding: 0.1em 0.02em 0.12em;
+  margin: -0.1em -0.02em -0.12em;
+}
+.lp-foot-char {
+  display: inline-block;
+}
+@media (prefers-reduced-motion: no-preference) {
+  .motion-ready .lp-foot-char {
+    transition: transform 900ms var(--ease-out) calc(var(--i, 0) * 110ms);
+  }
+  .motion-ready .lp-foot-word:not(.is-in) .lp-foot-char {
+    transform: translate3d(0, 105%, 0);
+  }
 }
 .lp-foot-meta {
   display: grid;

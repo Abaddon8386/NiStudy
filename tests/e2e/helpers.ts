@@ -72,3 +72,14 @@ export async function loginViaForm(page: Page) {
   await page.getByLabel("Mật khẩu", { exact: true }).fill("matkhau-hop-le");
   await page.getByRole("button", { name: "Đăng nhập" }).click();
 }
+
+/**
+ * Giả lập máy đủ mạnh: app coi ≤4 nhân hoặc ≤4GB là máy yếu và tắt chuyển động nền
+ * (GitHub runner có 4 nhân). Dùng cho test kiểm hành vi chuyển động.
+ */
+export async function emulateCapableDevice(page: Page) {
+  await page.addInitScript(() => {
+    Object.defineProperty(navigator, "hardwareConcurrency", { get: () => 8 });
+    Object.defineProperty(navigator, "deviceMemory", { get: () => 8 });
+  });
+}
