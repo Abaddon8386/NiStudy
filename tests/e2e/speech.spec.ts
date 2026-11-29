@@ -99,9 +99,9 @@ test.describe("phát âm tiếng Nhật (FR-C1, FR-C2)", () => {
     await expect(page.getByText("がくせい").first()).toBeVisible();
     const btn = page.getByRole("button", { name: "Phát âm: がくせい" });
     await expect(btn).toBeVisible();
-    const box = await btn.boundingBox();
-    expect(box!.width).toBeGreaterThanOrEqual(44);
-    expect(box!.height).toBeGreaterThanOrEqual(44);
+    // Đo sau khi hiệu ứng lật thẻ kết thúc: giữa chừng khung bị co theo transform.
+    await expect.poll(async () => (await btn.boundingBox())?.width ?? 0).toBeGreaterThanOrEqual(44);
+    await expect.poll(async () => (await btn.boundingBox())?.height ?? 0).toBeGreaterThanOrEqual(44);
     expect(await spoken(page)).toEqual([]);
     await btn.click();
     expect(await spoken(page)).toEqual(["ja-JP|がくせい"]);
