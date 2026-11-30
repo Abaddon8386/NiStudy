@@ -1,8 +1,8 @@
 # Đặc tả yêu cầu phần mềm (SRS) — Nihongo MVP
 
-Trạng thái: Đã review, chốt quyết định — 17/11/2026; sửa FR-13 và thêm mục 10 (yêu cầu dự kiến) — 19/11/2026; thêm ngữ pháp (FR-31..FR-35, US-17, sửa FR-13) theo ADR-0009 — 28/11/2026; thêm đọc hiểu (FR-36..FR-40, US-18, quyết định 26, sửa NFR-15) theo ADR-0010 — 29/11/2026; thêm nghe hội thoại (FR-41..FR-44, US-19, quyết định 27) theo ADR-0011 — 30/11/2026
+Trạng thái: Đã review, chốt quyết định — 17/11/2026; sửa FR-13 và thêm mục 10 (yêu cầu dự kiến) — 19/11/2026; thêm ngữ pháp (FR-31..FR-35, US-17, sửa FR-13) theo ADR-0009 — 28/11/2026; thêm đọc hiểu (FR-36..FR-40, US-18, quyết định 26, sửa NFR-15) theo ADR-0010 — 29/11/2026; thêm nghe hội thoại (FR-41..FR-44, US-19, quyết định 27) theo ADR-0011 — 30/11/2026; thêm nói/kaiwa (FR-45..FR-49, US-20, US-21, quyết định 28, sửa NFR-15) theo ADR-0012 — 30/11/2026
 
-Phiên bản: 0.6
+Phiên bản: 0.7
 
 Tài liệu này thuộc giai đoạn 1 (Yêu cầu và SRS) của `docs/00-plan.md`.
 
@@ -226,7 +226,19 @@ Thêm 30/11/2026 theo ADR-0011 (`docs/adr/0011-nghe-hoi-thoai.md`). Chuyển t�
 
 Nội dung bài nghe: do tác giả tự soạn trong `data/vi/listening/`, CC BY-SA 4.0, mỗi bài 2–3 người nói, cùng trạng thái `nhap`/`duyet` và quy tắc kanji theo cấp như FR-40; trang FR-29 nêu nguồn là do dự án tự biên soạn. Các quy tắc này được áp dụng theo FR-40 và validator, không đánh mã riêng.
 
-Tổng cộng 44 yêu cầu chức năng (30 của MVP, 5 của giai đoạn D, 5 của giai đoạn E, 4 của giai đoạn F).
+### 3.14 Nói và kaiwa
+
+Thêm 30/11/2026 theo ADR-0012 (`docs/adr/0012-noi-kaiwa.md`). Chuyển từ mã tạm FR-G1..G5 (mục 10). Shadowing dùng lại bài nghe (mục 3.13). Giai đoạn này không chấm điểm nói, không XP, không gửi âm thanh lên máy chủ.
+
+| Mã | Tên | Mô tả | Ưu tiên | Nguồn |
+|---|---|---|---|---|
+| FR-45 | Trang Nói | Hệ thống phải có trang `/noi` gồm hai khối: "Nói theo" (danh sách bài nghe theo tab N5 và N4, mặc định theo cấp trong hồ sơ, mỗi bài hiển thị số câu đã luyện trên tổng số câu) và "Kaiwa" (liên kết tới `/kaiwa`). Thanh bên có mục "Nói" sau "Nghe"; thanh đáy giữ 4 mục; trang chính có ô "Luyện nói". Nội dung đọc từ CSDL lúc chạy nên cần mạng; khi mất mạng hệ thống báo theo FR-26. | Phải có | `docs/00-plan.md` GĐ G, ADR-0012 |
+| FR-46 | Nói theo (shadowing) | (Mã tạm cũ FR-G1.) Trang `/noi/[id]` hiển thị từng câu thoại của một bài nghe, một câu mỗi thẻ: người nói, câu tiếng Nhật có furigana và bản dịch theo hai nút bật/tắt chung với FR-37. Mỗi câu có: "Nghe mẫu" (`speechSynthesis` giọng `ja-JP`, cách đọc lấy từ ruby, cao độ theo người nói như FR-42, tốc độ Chậm 0.75 hoặc Thường 0.95 dùng chung với `/nghe`), "Ghi" và "Dừng" (hiện đếm giây, chỉ báo đang ghi không chỉ dựa vào màu), "Nghe lại", "So sánh" (phát mẫu rồi bản của người học), "Câu trước" và "Câu sau", và dấu "đã luyện" lưu cục bộ. Dùng được bằng bàn phím. Không chấm điểm, không XP, không gửi gì lên máy chủ. Khi thiết bị không có giọng `ja-JP`, xử lý như FR-44: báo rõ và hiện chữ; nút Nghe mẫu và So sánh ẩn. | Phải có | `docs/00-plan.md` GĐ G, FR-42, FR-44, ADR-0008, ADR-0012 |
+| FR-47 | Ghi âm cục bộ, quyền micro và xóa bản ghi | (Mã tạm cũ FR-G2, G3, G5.) Hệ thống chỉ xin quyền micro khi người học bấm "Ghi", dừng mọi track micro sau khi ghi, và tự dừng ở 20 giây mỗi bản. Bản ghi chỉ lưu trong IndexedDB của thiết bị, khóa theo người dùng, nguồn (`noi` hoặc `kaiwa`), mã bài và số câu; mỗi khóa giữ bản mới nhất; tổng tối đa 60 bản, vượt thì xóa bản cũ nhất. Hệ thống không tải bản ghi lên máy chủ, không gửi tới dịch vụ ngoài. Cạnh nút Ghi có dòng "Bản ghi chỉ lưu trên máy này, không tải lên". Khi bị từ chối quyền hoặc thiết bị không hỗ trợ ghi âm (`MediaRecorder`, `getUserMedia`), hệ thống báo rõ lý do và hướng dẫn ngắn; phần nghe mẫu vẫn dùng được. Người học xóa từng bản bằng nút xóa, hoặc dùng "Xóa mọi bản ghi âm trên máy này" trong Cài đặt (hiện số bản). Đăng xuất và xóa tài khoản xóa mọi bản ghi (FR-03, FR-30, FR-05). | Phải có | `docs/00-plan.md` GĐ G, ADR-0008, ADR-0012, NFR-15, NFR-17 |
+| FR-48 | Kaiwa theo kịch bản | (Mã tạm cũ FR-G4.) Trang `/kaiwa` liệt kê kịch bản theo cấp N5 và N4; trang `/kaiwa/[id]` hiển thị bối cảnh, vai của người học và khung chat. Lượt của người kia tự đọc bằng `speechSynthesis` khi tới, có nút đọc lại. Đến lượt người học, hệ thống hiện đúng 3 lựa chọn dạng nút (furigana và bản dịch theo nút chung). Chọn sai thì đánh dấu, hiện giải thích bằng tiếng Việt và cho chọn lại đến khi đúng; chọn đúng thì câu vào khung chat, được đọc mẫu, có nút "Ghi lại câu này" (tùy chọn, theo FR-47) và nút "Tiếp". Hết kịch bản, hệ thống hiện số lượt chọn đúng ngay lần đầu và nút "Luyện lại". Kaiwa không cộng XP, không tính ngày học hay chuỗi ngày, không đổi FSRS; trạng thái "đã hoàn thành" chỉ lưu cục bộ theo người dùng. Phản hồi sau khi chọn trong ≤160ms (NFR-03). Khi thiết bị không có giọng `ja-JP`, xử lý như FR-44 (báo rõ, hiện chữ). | Phải có | `docs/00-plan.md` GĐ G, FR-44, FR-47, ADR-0012 |
+| FR-49 | Nội dung kaiwa: nguồn, nháp/duyệt, luật | Kịch bản kaiwa do tác giả tự soạn trong `data/vi/kaiwa/<level>/<NN>-<slug>.json`, giấy phép CC BY-SA 4.0, lưu bảng `kaiwa_scripts` chỉ đọc; trang FR-29 nêu nguồn là do dự án tự biên soạn. Mỗi kịch bản có trạng thái `nhap` hoặc `duyet`: dev hiển thị cả hai, prod chỉ hiển thị kịch bản `duyet`. Công cụ kiểm tra dữ liệu phải báo lỗi khi vi phạm: kịch bản có 6–16 lượt; đúng 2 người nói (`p` và `u`, tên không có kanji); 3–6 lượt của người học, không có hai lượt liền nhau; mỗi lượt của người học có đúng 3 phương án khác nhau, đúng 1 phương án đúng, mỗi phương án có ruby, bản dịch và giải thích; ruby khớp chữ gốc, kanji theo cấp như FR-40, chuẩn hóa NFC. Phương án sai phải là lỗi người Việt hay mắc (sai trợ từ, sai kính ngữ, trả lời lạc đề, chia sai thì) và câu đúng phụ thuộc lượt ngay trước. | Phải có | NFR-23, FR-40, ADR-0012 |
+
+Tổng cộng 49 yêu cầu chức năng (30 của MVP, 5 của giai đoạn D, 5 của giai đoạn E, 4 của giai đoạn F, 5 của giai đoạn G).
 
 ## 4. Yêu cầu phi chức năng
 
@@ -271,7 +283,7 @@ Mỗi yêu cầu có tiêu chí đo được và cách kiểm.
 
 | Mã | Yêu cầu | Tiêu chí đo | Ưu tiên |
 |---|---|---|---|
-| NFR-15 | Dữ liệu tối thiểu. | Dữ liệu người dùng chỉ gồm: email, trạng thái thẻ FSRS, log ôn (gồm mã lượt ôn, `study_date`, `session_id`), cài đặt (cấp, kana, ngày thi, mục tiêu, giới hạn ôn, thời điểm hoàn tất khởi đầu), số câu đúng của mỗi bài trắc nghiệm, đáp án đã chọn và số câu đúng của mỗi bài đọc (mỗi bài mỗi ngày học), và mốc +5 XP đã nhận. XP, chuỗi và tổng ngày học được tính từ các dữ liệu trên. Log ôn có thể lưu kèm trạng thái thẻ trước/sau và thời điểm máy chủ nhận. Kiểm bằng rà soát lược đồ CSDL. | Phải có |
+| NFR-15 | Dữ liệu tối thiểu. | Dữ liệu người dùng chỉ gồm: email, trạng thái thẻ FSRS, log ôn (gồm mã lượt ôn, `study_date`, `session_id`), cài đặt (cấp, kana, ngày thi, mục tiêu, giới hạn ôn, thời điểm hoàn tất khởi đầu), số câu đúng của mỗi bài trắc nghiệm, đáp án đã chọn và số câu đúng của mỗi bài đọc (mỗi bài mỗi ngày học), và mốc +5 XP đã nhận. XP, chuỗi và tổng ngày học được tính từ các dữ liệu trên. Bản ghi âm luyện nói (FR-47) và tiến độ shadowing, kaiwa chỉ nằm trên thiết bị (IndexedDB, `localStorage`), không phải dữ liệu máy chủ và không được gửi đi; đăng xuất và xóa tài khoản xóa chúng. Log ôn có thể lưu kèm trạng thái thẻ trước/sau và thời điểm máy chủ nhận. Kiểm bằng rà soát lược đồ CSDL. | Phải có |
 | NFR-16 | Thống kê truy cập. | Chỉ dùng cookie và lưu trữ cần thiết cho đăng nhập; không cookie theo dõi và không có dịch vụ quảng cáo. Kiểm bằng xem cookie, lưu trữ cục bộ và yêu cầu mạng của trang. | Phải có |
 | NFR-17 | Xóa hết dữ liệu. | Sau khi xóa tài khoản, bản ghi trong `auth.users` và mọi bảng dữ liệu theo người dùng đó trả về 0 dòng, và dữ liệu cục bộ trên thiết bị đã bị xóa. Giới hạn: bản sao lưu của Supabase còn giữ dữ liệu đến khi bản sao lưu hết hạn theo chu kỳ của nhà cung cấp. | Phải có |
 | NFR-25 | Giám sát lỗi không lộ dữ liệu cá nhân. | Sentry chỉ dùng để ghi lỗi; không gửi email, nội dung thẻ hay dữ liệu ôn; tắt ghi lại phiên (session replay). Kiểm bằng cấu hình Sentry và xem nội dung gửi đi. | Phải có |
@@ -682,7 +694,46 @@ Tiêu chí chấp nhận:
 
 FR liên quan: FR-41, FR-42, FR-43, FR-44, FR-40, FR-23. Ưu tiên: Phải có.
 
-Tổng cộng 19 user story (16 của MVP, US-17 của giai đoạn D, US-18 của giai đoạn E, US-19 của giai đoạn F).
+### US-20 Nói theo mẫu và nghe lại giọng mình
+
+Là Hùng, tôi muốn nghe câu mẫu rồi tự ghi âm nói theo và nghe lại, để luyện phát âm mà không phải gửi giọng mình cho ai.
+
+Tiêu chí chấp nhận:
+- Given tôi đã đăng nhập và có mạng, When tôi mở `/noi`, Then tôi thấy khối "Nói theo" liệt kê bài nghe theo tab N5 và N4 (mặc định theo cấp hồ sơ) với số câu đã luyện, và khối "Kaiwa" có liên kết tới `/kaiwa`.
+- Given tôi mở một bài ở `/noi/[id]` và thiết bị có giọng `ja-JP`, When tôi bấm "Nghe mẫu", Then hệ thống đọc câu đó với cao độ của người nói và tốc độ tôi đã chọn.
+- Given tôi chưa bấm "Ghi", When tôi xem trang, Then trình duyệt chưa hỏi quyền micro; khi tôi bấm "Ghi" lần đầu thì mới hỏi.
+- Given tôi đang ghi, When trang hiện ra, Then tôi thấy chỉ báo đang ghi có chữ và đếm giây (không chỉ đổi màu), và việc ghi tự dừng ở 20 giây.
+- Given tôi vừa dừng ghi, When tôi bấm "Nghe lại" rồi "So sánh", Then hệ thống phát bản của tôi, rồi phát mẫu và bản của tôi nối tiếp nhau.
+- Given tôi ghi lại cùng một câu lần nữa, When tôi nghe lại, Then chỉ còn bản mới nhất của câu đó.
+- Given tôi đã có 60 bản ghi và ghi thêm một bản, When lưu xong, Then bản cũ nhất bị xóa và tổng vẫn là 60.
+- Given tôi bấm xóa một bản ghi, When xác nhận, Then bản đó biến mất và nút "Nghe lại" của câu đó bị vô hiệu.
+- Given tôi mở Cài đặt, When tôi bấm "Xóa mọi bản ghi âm trên máy này", Then số bản ghi hiện trước khi xóa và về 0 sau khi xóa.
+- Given tôi từ chối quyền micro hoặc trình duyệt không hỗ trợ ghi âm, When tôi bấm "Ghi", Then hệ thống báo rõ lý do kèm hướng dẫn ngắn và tôi vẫn nghe mẫu được.
+- Given tôi đã ghi âm rồi đăng xuất hoặc xóa tài khoản, When tôi đăng nhập lại bằng tài khoản khác hoặc kiểm tra IndexedDB, Then không còn bản ghi nào.
+- Given tôi nói theo một câu, When tôi kiểm tra yêu cầu mạng và XP, Then không có yêu cầu nào chứa âm thanh, và XP, chuỗi ngày, FSRS không đổi.
+- Given thiết bị không có giọng `ja-JP`, When tôi mở một bài ở `/noi/[id]`, Then tôi thấy thông báo "Thiết bị chưa có giọng tiếng Nhật", chữ hiện sẵn, nút Nghe mẫu và So sánh ẩn.
+
+FR liên quan: FR-45, FR-46, FR-47, FR-44, FR-42. Ưu tiên: Phải có.
+
+### US-21 Luyện hội thoại theo kịch bản
+
+Là Hùng, tôi muốn đóng một vai trong tình huống thực tế (mua đồ, hỏi đường...) và chọn câu trả lời hợp ngữ cảnh, để quen cách nói tự nhiên mà không cần người đối thoại.
+
+Tiêu chí chấp nhận:
+- Given tôi đã đăng nhập và có mạng, When tôi mở `/kaiwa`, Then tôi thấy kịch bản theo tab N5 và N4, mỗi kịch bản có tiêu đề, bối cảnh và dấu "đã hoàn thành" nếu có.
+- Given tôi mở một kịch bản, When trang hiện ra, Then tôi thấy bối cảnh và vai của tôi, và lượt của người kia tự được đọc (có nút đọc lại) khi thiết bị có giọng `ja-JP`.
+- Given tới lượt tôi, When trang hiện ra, Then tôi thấy đúng 3 lựa chọn dạng nút, furigana và bản dịch theo hai nút bật/tắt chung.
+- Given tôi chọn một phương án sai, When tôi bấm, Then phương án đó được đánh dấu sai (có chữ, không chỉ màu), tôi thấy giải thích bằng tiếng Việt trong ≤160ms và chọn lại được.
+- Given tôi chọn phương án đúng, When tôi bấm, Then câu vào khung chat, được đọc mẫu, tôi thấy nút "Ghi lại câu này" và nút "Tiếp".
+- Given tôi bấm "Ghi lại câu này", When tôi ghi và dừng, Then bản ghi lưu cục bộ theo FR-47 và nghe lại được; tôi bỏ qua bước này vẫn bấm "Tiếp" được.
+- Given tôi đã qua lượt cuối, When kịch bản kết thúc, Then tôi thấy số lượt chọn đúng ngay lần đầu trên tổng số lượt của tôi và nút "Luyện lại"; bấm "Luyện lại" thì đếm lại từ đầu.
+- Given tôi hoàn thành một kịch bản, When tôi quay lại `/kaiwa` trên cùng thiết bị và tài khoản, Then kịch bản đó có dấu "đã hoàn thành"; XP, chuỗi ngày, FSRS không đổi và không có yêu cầu nào lưu tiến độ lên máy chủ.
+- Given thiết bị không có giọng `ja-JP`, When tôi mở một kịch bản, Then tôi thấy "Thiết bị chưa có giọng tiếng Nhật", chữ hiện sẵn và tôi vẫn chọn câu trả lời được.
+- Given một kịch bản có trạng thái `nhap`, When tôi dùng bản prod, Then kịch bản đó không xuất hiện ở danh sách và không mở được; trên dev thì xuất hiện.
+
+FR liên quan: FR-48, FR-49, FR-47, FR-44. Ưu tiên: Phải có.
+
+Tổng cộng 21 user story (16 của MVP, US-17 của giai đoạn D, US-18 của giai đoạn E, US-19 của giai đoạn F, US-20 và US-21 của giai đoạn G).
 
 ## 7. Ma trận truy vết
 
@@ -733,7 +784,12 @@ Bảng này nối mỗi yêu cầu chức năng với user story và use case. D
 | FR-41 | US-19 | — |
 | FR-42 | US-19 | — |
 | FR-43 | US-19 | — |
-| FR-44 | US-19 | — |
+| FR-44 | US-19, US-20, US-21 | — |
+| FR-45 | US-20 | — |
+| FR-46 | US-20 | — |
+| FR-47 | US-20, US-21 | — |
+| FR-48 | US-21 | — |
+| FR-49 | US-21 | — |
 
 Ghi chú: FR-04, FR-24, FR-25 và FR-29 chưa có use case riêng vì luồng đủ đơn giản, được bao bởi user story và tiêu chí chấp nhận. FR-04 có thể thêm thành luồng thay thế của UC-01 khi thiết kế chi tiết.
 
@@ -795,11 +851,13 @@ Các điểm mở khi viết bản nháp đã được chốt và đưa vào yê
 
 27. **Nghe hội thoại (30/11/2026, ADR-0011):** nội dung tự soạn trong `data/vi/listening/`; bài nghe là một dòng của `reading_passages` với `kind = 'listening'` (thêm `scene_vi`, `speakers`), dùng chung `reading_attempts`, RPC `submit_reading` và quy tắc XP của quyết định 26, không thêm RPC; âm thanh bằng `speechSynthesis`, phân biệt người nói bằng cao độ (1.0, 1.3, 0.8), tốc độ Chậm 0.75 hoặc Thường 0.95; lời thoại ẩn mặc định và tự mở sau khi nộp; không có giọng `ja-JP` thì báo và hiện lời thoại; không thu âm, không AI, không file audio; chất lượng giọng tùy thiết bị, cần thử Windows, Android, iOS (FR-41..FR-44, US-19).
 
+28. **Nói và kaiwa (30/11/2026, ADR-0012):** shadowing dùng lại bài nghe (`/noi`, `/noi/[id]`), không thêm bảng hay RPC; ghi âm bằng `MediaRecorder`, chỉ xin micro khi bấm "Ghi", tối đa 20 giây mỗi bản và 60 bản, lưu IndexedDB `nihongo` (store `recordings`, DB version 2) và không tải lên; đăng xuất và xóa tài khoản xóa hết (hàm xóa dữ liệu cục bộ xóa cả DB); kaiwa là bảng riêng `kaiwa_scripts` chỉ đọc, nội dung tự soạn trong `data/vi/kaiwa/`; kaiwa và shadowing không XP, không lưu tiến độ máy chủ (không kiểm chứng được nói, giữ dữ liệu tối thiểu), tiến độ "đã luyện/hoàn thành" ở `localStorage` theo `userId`; không chấm phát âm bằng nhận dạng giọng, không AI hội thoại (FR-45..FR-49, US-20, US-21).
+
 Không còn điểm CẦN QUYẾT cho phạm vi MVP. Các yêu cầu dự kiến sau MVP nằm ở mục 10, chưa chốt.
 
 ## 10. Yêu cầu dự kiến (chưa chốt)
 
-Thêm 19/11/2026 theo `docs/00-plan.md` mục "Mở rộng phạm vi" và `docs/01-vision.md` mục 10 (quyết định 12–16). Mã `FR-C1`, `FR-D1`… là mã tạm theo giai đoạn. Chưa có tiêu chí chấp nhận, chưa vào ma trận truy vết (mục 7), chưa tính vào 30 FR của MVP. Khi chốt sẽ đánh mã `FR-xx` chính thức. Giai đoạn D đã chốt 28/11/2026 và chuyển thành FR-31..FR-35 (mục 3.11, US-17); bảng FR-D dưới đây giữ để đối chiếu mã cũ. Giai đoạn E đã chốt 29/11/2026 và chuyển thành FR-36..FR-40 (mục 3.12, US-18); bảng FR-E giữ để đối chiếu. Giai đoạn F đã chốt 30/11/2026 và chuyển thành FR-41..FR-44 (mục 3.13, US-19); bảng FR-F giữ để đối chiếu.
+Thêm 19/11/2026 theo `docs/00-plan.md` mục "Mở rộng phạm vi" và `docs/01-vision.md` mục 10 (quyết định 12–16). Mã `FR-C1`, `FR-D1`… là mã tạm theo giai đoạn. Chưa có tiêu chí chấp nhận, chưa vào ma trận truy vết (mục 7), chưa tính vào 30 FR của MVP. Khi chốt sẽ đánh mã `FR-xx` chính thức. Giai đoạn D đã chốt 28/11/2026 và chuyển thành FR-31..FR-35 (mục 3.11, US-17); bảng FR-D dưới đây giữ để đối chiếu mã cũ. Giai đoạn E đã chốt 29/11/2026 và chuyển thành FR-36..FR-40 (mục 3.12, US-18); bảng FR-E giữ để đối chiếu. Giai đoạn F đã chốt 30/11/2026 và chuyển thành FR-41..FR-44 (mục 3.13, US-19); bảng FR-F giữ để đối chiếu. Giai đoạn G đã chốt 30/11/2026 và chuyển thành FR-45..FR-49 (mục 3.14, US-20, US-21); bảng FR-G giữ để đối chiếu.
 
 ### Giai đoạn C: âm thanh
 
@@ -857,11 +915,13 @@ FR-41 (danh sách bài nghe) và FR-44 (không có giọng `ja-JP`) là yêu c�
 
 | Mã tạm | Yêu cầu dự kiến |
 |---|---|
-| FR-G1 | Shadowing: hệ thống phát câu mẫu bằng TTS để người học nhại theo. |
-| FR-G2 | Người học ghi âm bằng MediaRecorder và nghe lại; bản ghi chỉ lưu cục bộ trên thiết bị, không tải lên. |
-| FR-G3 | Hệ thống xin quyền micro khi cần và hiển thị rõ khi bị từ chối. |
-| FR-G4 | Hội thoại theo kịch bản: người học chọn câu trả lời trong các lựa chọn. |
-| FR-G5 | Người học xóa được bản ghi âm cục bộ; đăng xuất và xóa tài khoản xóa luôn bản ghi (nhất quán với mục 9 điểm 8). |
+| FR-G1 | Đã chốt 30/11/2026, thành FR-46 (shadowing). |
+| FR-G2 | Đã chốt 30/11/2026, thành FR-47 (ghi âm cục bộ, không tải lên). |
+| FR-G3 | Đã chốt 30/11/2026, thành FR-47 (xin quyền micro khi bấm, báo khi bị từ chối). |
+| FR-G4 | Đã chốt 30/11/2026, thành FR-48 (kaiwa theo kịch bản). |
+| FR-G5 | Đã chốt 30/11/2026, thành FR-47 (xóa từng bản, xóa khi đăng xuất và xóa tài khoản). |
+
+FR-45 (trang Nói) và FR-49 (nội dung kaiwa) là yêu cầu mới. Chi tiết: `docs/adr/0012-noi-kaiwa.md`.
 
 ### Ngoài phạm vi hiện tại (phương án tương lai)
 

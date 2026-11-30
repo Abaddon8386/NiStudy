@@ -17,6 +17,7 @@ ADR (Architecture Decision Record) ghi lại một quyết định kiến trúc:
 | [0009](0009-ngu-phap.md) | Ngữ pháp: nội dung tự soạn trong repo, lưu CSDL, một thẻ FSRS cho mỗi điểm | Đã chấp nhận, 28/11/2026 |
 | [0010](0010-doc-hieu.md) | Đọc hiểu: bài đọc tự soạn trong repo, lưu CSDL, chấm ở máy chủ, không vào FSRS | Đã chấp nhận, 29/11/2026 |
 | [0011](0011-nghe-hoi-thoai.md) | Nghe hội thoại: dùng chung bảng và RPC đọc hiểu, đọc bằng TTS, không thu âm, không AI | Đã chấp nhận, 30/11/2026 |
+| [0012](0012-noi-kaiwa.md) | Nói và kaiwa: shadowing dùng lại bài nghe, ghi âm chỉ lưu cục bộ, kaiwa theo kịch bản, không AI | Đã chấp nhận, 30/11/2026 |
 
 ## Mẫu
 
