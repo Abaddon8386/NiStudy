@@ -1,7 +1,8 @@
 /*
- * Trang giới thiệu /gioi-thieu (v4 "Một chuyến đi Nhật"): mỗi cảnh phủ kín màn hình, một câu tiếng Nhật
+ * Trang giới thiệu /gioi-thieu (v5 "Một chuyến đi Nhật"): mỗi cảnh phủ kín màn hình, một câu tiếng Nhật
  * khổng lồ, nghĩa tiếng Việt ngắn, nút loa. Chuyển động chỉ chạy khi JS gắn `data-fx` trên .lp
- * (không JS, reduced-motion, máy yếu: cảnh xếp dọc, ảnh tĩnh, đủ nội dung).
+ * (không JS, reduced-motion, máy yếu: cảnh xếp dọc, ảnh tĩnh, đủ nội dung). Từ 1024px JS thêm `data-pin`:
+ * sân khấu ghim, mọi cảnh chồng nhau, biến --r/--e/--o/--x theo tiến độ cuộn (xem landing-shell.tsx).
  */
 @layer components {
 .lp {
@@ -36,24 +37,39 @@ html.lenis body {
   overscroll-behavior: contain;
 }
 
-/* Nút dừng chuyển động (WCAG 2.2.2): luôn nằm trong tầm nhìn, nền sáng để đọc được trên mọi cảnh. */
-.lp-pause {
+/* Chỉ báo cảnh "02 / 06 · Nghe" (chỉ khi ghim). Trang trí, không nhận chuột. */
+.lp-ind {
   position: fixed;
-  right: 16px;
-  bottom: 16px;
-  z-index: 40;
-  min-height: 44px;
-  padding: 0 18px;
-  border: 2px solid var(--ink);
+  top: 24px;
+  right: var(--m);
+  z-index: 30;
+  display: none;
+  align-items: center;
+  gap: 10px;
+  min-height: 36px;
+  padding: 0 16px;
   border-radius: 9999px;
-  background: var(--paper);
-  color: var(--ink);
+  background: rgba(16, 18, 20, 0.58);
+  color: #fff;
   font-size: 14px;
   font-weight: 700;
+  font-variant-numeric: tabular-nums;
+  opacity: 0;
+  pointer-events: none;
+  transition: opacity var(--dur-3) var(--ease-out);
 }
-.lp-pause:focus-visible {
-  outline-color: var(--marker);
-  outline-offset: 3px;
+.lp[data-pin] .lp-ind {
+  display: inline-flex;
+}
+.lp-ind[data-live] {
+  opacity: 1;
+}
+.lp-ind-dot {
+  width: 4px;
+  height: 4px;
+  border-radius: 9999px;
+  background: currentColor;
+  opacity: 0.7;
 }
 
 /* ---------- Thanh trên (chỉ logo, nằm trên cảnh đầu) ---------- */
@@ -78,13 +94,114 @@ html.lenis body {
   background: #101214;
   color: #fff;
 }
-/* Từ 1024px: các cảnh xếp chồng, cảnh sau trượt lên phủ cảnh trước (ghim, chỉ CSS). */
-@media (min-width: 1024px) and (min-height: 640px) {
-  .lp[data-fx] .lp-scenes > .sc {
-    position: sticky;
-    top: 0;
-    height: 100svh;
+/*
+ * Sân khấu ghim (JS gắn data-pin: >=1024px, đủ cao, được chạy chuyển động). Mọi cảnh chồng trong một ô lưới,
+ * sticky 100svh; cảnh sau lộ ra bằng clip-path nở từ giữa màn hình theo --e, media thu 1.15 -> 1.
+ * Cảnh đang rời: media phóng nhẹ + tối dần (--o), chữ trôi lên và mờ đi (--x) TRƯỚC khi cảnh sau phủ tới.
+ */
+.lp-scenes {
+  --span: 150svh;
+}
+.lp[data-pin] .lp-scenes {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  height: calc((var(--n, 6) - 0.5) * var(--span) + 100svh);
+}
+.lp[data-pin] .lp-scenes > .sc {
+  --r: 1;
+  --e: 1;
+  --o: 0;
+  --x: 0;
+  --w: 1;
+  grid-area: 1 / 1;
+  align-self: start;
+  position: sticky;
+  top: 0;
+  height: 100svh;
+  min-height: 0;
+  clip-path: inset(
+    calc((1 - var(--e)) * 50%) calc((1 - var(--e)) * 50%) calc((1 - var(--e)) * 50%) calc((1 - var(--e)) * 50%)
+      round calc((1 - var(--e)) * 40px)
+  );
+}
+.lp[data-pin] .lp-scenes > .sc:not(:first-child) {
+  --r: 0;
+  --e: 0;
+  --w: 0;
+}
+.lp[data-pin] .lp-scenes > .sc::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  background: #080a0e;
+  opacity: calc(var(--o) * 0.6);
+}
+.lp[data-pin] .lp-scenes > .sc .sc-media {
+  transform: scale(calc(1.15 - 0.15 * var(--e) + 0.06 * var(--o)));
+  will-change: transform;
+}
+.lp[data-pin] .lp-scenes > .sc .sc-body {
+  opacity: min(calc(1 - var(--x)), var(--w));
+  transform: translate3d(0, calc(var(--x) * -64px), 0);
+}
+
+/* Chữ cảnh mới vào MỘT lần khi cảnh lộ >= 60% (data-in): câu Nhật trồi theo ký tự, rồi nghĩa, rồi nút loa. */
+.ch {
+  display: inline-block;
+}
+.w {
+  display: inline-block;
+  white-space: nowrap;
+}
+.lp[data-pin] .lp-scenes > .sc:not([data-in]) .ch,
+.lp[data-pin] .lp-scenes > .sc:not([data-in]) .sc-listen {
+  opacity: 0;
+}
+.lp[data-pin] .lp-scenes > .sc[data-in] .ch {
+  animation: ch-in 800ms var(--ease-out) both;
+  animation-delay: calc(var(--i, 0) * 55ms);
+}
+.lp[data-pin] .lp-scenes > .sc[data-in] .sc-listen {
+  animation: pop-in 600ms var(--ease-spring-soft) 700ms both;
+}
+@keyframes ch-in {
+  from {
+    opacity: 0;
+    transform: translate3d(0, 55%, 0);
   }
+  to {
+    opacity: 1;
+    transform: none;
+  }
+}
+@keyframes pop-in {
+  from {
+    opacity: 0;
+    transform: scale(0.6);
+  }
+  to {
+    opacity: 1;
+    transform: none;
+  }
+}
+.lp[data-pin] .lp-scenes > .sc:not([data-in]) [data-motion] {
+  opacity: 0;
+  transform: translate3d(0, 28px, 0);
+  transition: none;
+}
+.lp[data-pin] .lp-scenes > .sc[data-in] [data-motion] {
+  opacity: 1;
+  transform: none;
+  transition:
+    opacity var(--dur-4) var(--ease-out) calc(var(--base, 450ms) + var(--motion-delay, 0ms)),
+    transform var(--dur-4) var(--ease-out) calc(var(--base, 450ms) + var(--motion-delay, 0ms));
+}
+/* Hàng câu Nhật tự có hoạt ảnh theo ký tự: không trượt cả khối. */
+.lp[data-pin] .lp-scenes > .sc .sc-say[data-motion] {
+  opacity: 1;
+  transform: none;
+  transition: none;
 }
 .sc-media {
   position: absolute;
@@ -138,10 +255,30 @@ html.lenis body {
     transform: scale(1.09) translate3d(-1.2%, -1%, 0);
   }
 }
-.lp[data-paused] *,
-.lp[data-paused] *::before,
-.lp[data-paused] *::after {
-  animation-play-state: paused !important;
+/* Chỉ cảnh đang thấy mới chạy Ken Burns. */
+.lp[data-fx] .lp-scenes > .sc:not([data-on]) .sc-img[data-kb] {
+  animation-play-state: paused;
+}
+
+/* Nút tạm dừng/phát video của cảnh (WCAG 2.2.2): 48px, góc dưới phải, chỉ có khi cảnh có clip. */
+.sc-vp {
+  position: absolute;
+  right: var(--m);
+  bottom: clamp(24px, 6vh, 48px);
+  z-index: 3;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 48px;
+  height: 48px;
+  border: 2px solid rgba(255, 255, 255, 0.9);
+  border-radius: 9999px;
+  background: rgba(16, 18, 20, 0.62);
+  color: #fff;
+  text-shadow: none;
+}
+.sc-vp:hover {
+  background: rgba(16, 18, 20, 0.82);
 }
 
 .sc-tag {
@@ -258,7 +395,10 @@ html.lenis body {
   pointer-events: none;
 }
 .lp[data-fx] .sc-listen::after {
-  animation: ping 2.8s var(--ease-out) infinite;
+  animation: ping 2.2s var(--ease-out) 1.4s 2; /* hai nhịp, < 5s */
+}
+.lp[data-pin] .lp-scenes > .sc:not([data-in]) .sc-listen::after {
+  animation: none;
 }
 @keyframes ping {
   0% {
@@ -306,7 +446,7 @@ html.lenis body {
   }
 }
 
-/* ---------- Nhìn thử app ---------- */
+/* ---------- Nhìn thử app: ba mảnh app thật, mỗi mảnh một tương tác nhỏ ---------- */
 .app {
   padding: clamp(64px, 12vh, 140px) var(--m);
   background: var(--ground);
@@ -326,65 +466,162 @@ html.lenis body {
 .app-grid {
   list-style: none;
   display: grid;
-  gap: 40px 24px;
+  gap: 28px;
   margin-top: clamp(32px, 6vh, 64px);
 }
 @media (min-width: 900px) {
   .app-grid {
     grid-template-columns: repeat(3, minmax(0, 1fr));
+    align-items: center;
+    gap: 32px;
+  }
+  /* Xếp lệch, nghiêng nhẹ cho có nhịp (chỉ máy tính). */
+  .app-item:nth-child(1) .card {
+    transform: rotate(-2deg) translateY(14px);
+  }
+  .app-item:nth-child(2) .card {
+    transform: rotate(1.5deg) translateY(-14px);
+  }
+  .app-item:nth-child(3) .card {
+    transform: rotate(-1deg) translateY(10px);
   }
 }
 .app-item {
   display: flex;
-  flex-direction: column;
-  gap: 16px;
 }
-.app-cap {
-  font-size: 22px;
-  font-weight: 800;
-}
-.mock {
+.card {
+  position: relative;
   display: flex;
   flex-direction: column;
   align-items: center;
   justify-content: center;
-  gap: 12px;
-  min-height: 340px;
-  padding: 28px 24px;
-  border: 3px solid var(--ink);
-  border-radius: 32px;
-  background: var(--paper);
+  gap: 16px;
+  width: 100%;
+  min-height: 400px;
+  padding: 72px 24px 28px;
+  border-radius: 40px;
+  color: var(--paper);
+  box-shadow:
+    0 30px 60px -24px rgba(31, 32, 29, 0.45),
+    0 6px 14px -6px rgba(31, 32, 29, 0.2);
   overflow: hidden;
 }
-.mock-card {
+.card-chip {
+  position: absolute;
+  top: 20px;
+  left: 20px;
+  display: inline-flex;
+  align-items: center;
+  min-height: 32px;
+  padding: 0 14px;
+  border-radius: 9999px;
+  background: var(--marker);
+  color: var(--ink);
+  font-size: 16px;
+  font-weight: 800;
+}
+.card-kanji {
   background: var(--teal);
+}
+.card-chat {
+  background: var(--marker);
+  color: var(--ink);
+}
+.card-chat .card-chip {
+  background: var(--ink);
   color: var(--paper);
 }
-.mock-kanji {
-  font-size: 150px;
+.card-rec {
+  background: var(--seal);
+}
+.card-rec .card-chip {
+  background: var(--paper);
+}
+
+/* Thẻ kanji lật (nút). Hover/focus xem trước, bấm để giữ. */
+.kflip {
+  position: relative;
+  display: block;
+  width: min(100%, 240px);
+  height: 270px;
+  color: inherit;
+}
+.kface {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 14px;
+  border-radius: 28px;
+  backface-visibility: hidden;
+  -webkit-backface-visibility: hidden;
+  transition: transform 450ms var(--ease-out);
+}
+.kface-front {
+  background: rgba(255, 255, 255, 0.14);
+  transform: perspective(900px) rotateY(0deg);
+}
+.kface-back {
+  background: var(--paper);
+  color: var(--ink);
+  transform: perspective(900px) rotateY(180deg);
+}
+.kflip[data-flipped] .kface-front,
+.kflip:not([data-flipped]):focus-visible .kface-front {
+  transform: perspective(900px) rotateY(-180deg);
+}
+.kflip[data-flipped] .kface-back,
+.kflip:not([data-flipped]):focus-visible .kface-back {
+  transform: perspective(900px) rotateY(0deg);
+}
+@media (hover: hover) {
+  .kflip:not([data-flipped]):hover .kface-front {
+    transform: perspective(900px) rotateY(-180deg);
+  }
+  .kflip:not([data-flipped]):hover .kface-back {
+    transform: perspective(900px) rotateY(0deg);
+  }
+}
+.kface-kanji {
+  font-size: 128px;
   font-weight: 600;
   line-height: 1;
 }
-.mock-hv {
-  padding: 0 14px;
-  border-radius: 10px;
-  background: var(--marker);
-  color: var(--ink);
-  font-size: 40px;
-  font-weight: 800;
+.kface-hint {
+  font-size: 16px;
+  font-weight: 700;
 }
-.mock-on {
+.kface-hv {
+  padding: 0 16px;
+  border-radius: 12px;
+  background: var(--marker);
+  font-size: 48px;
+  font-weight: 800;
+  line-height: 1.2;
+}
+.kface-mean {
+  font-size: 20px;
+  font-weight: 700;
+}
+.kface-on {
   font-size: 18px;
 }
-.mock-chat {
-  align-items: stretch;
-  background: var(--sand);
+
+/* Hội thoại: bong bóng hiện lần lượt, câu đúng sáng lên. */
+.chat {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  width: 100%;
 }
 .bub {
-  max-width: 88%;
+  position: relative;
+  max-width: 94%;
   padding: 12px 18px;
-  border-radius: 22px;
-  font-size: 24px;
+  border-radius: 24px;
+  font-size: 22px;
   font-weight: 700;
   line-height: 1.3;
 }
@@ -394,93 +631,154 @@ html.lenis body {
   background: var(--ink);
   color: var(--paper);
 }
-.bub-me {
+.bub-opt {
   align-self: flex-end;
   border-bottom-right-radius: 6px;
-  background: var(--marker);
+  background: var(--paper);
   color: var(--ink);
 }
-.bub-alt {
-  align-self: flex-end;
-  border: 2px dashed var(--control);
-  color: var(--ink-2);
+.bub-right::after {
+  content: "";
+  position: absolute;
+  inset: -5px;
+  border: 3px solid var(--ink);
+  border-radius: inherit;
+  border-bottom-right-radius: 10px;
+  pointer-events: none;
 }
-.mock-say {
+.bub-tick {
+  display: inline-block;
+  margin-right: 8px;
+  color: var(--good);
+}
+.bub-wrong {
+  opacity: 0.55;
+}
+.motion-ready .app-item:not(.is-in) .bub,
+.motion-ready .app-item:not(.is-in) .bub-right::after,
+.motion-ready .app-item:not(.is-in) .bub-tick {
+  opacity: 0;
+}
+.motion-ready .app-item.is-in .bub-them {
+  animation: bub-in 500ms var(--ease-out) 200ms both;
+}
+.motion-ready .app-item.is-in .bub-right {
+  animation: bub-in 500ms var(--ease-out) 900ms both;
+}
+.motion-ready .app-item.is-in .bub-wrong {
+  animation: bub-wrong 2000ms var(--ease-out) 1100ms both;
+}
+.motion-ready .app-item.is-in .bub-right::after {
+  animation: lit 500ms var(--ease-out) 1900ms both;
+}
+.motion-ready .app-item.is-in .bub-tick {
+  animation: pop-in 400ms var(--ease-spring-soft) 1900ms both;
+}
+@keyframes bub-in {
+  from {
+    opacity: 0;
+    transform: translate3d(0, 14px, 0) scale(0.96);
+  }
+  to {
+    opacity: 1;
+    transform: none;
+  }
+}
+@keyframes bub-wrong {
+  0% {
+    opacity: 0;
+    transform: translate3d(0, 14px, 0) scale(0.96);
+  }
+  25%,
+  60% {
+    opacity: 1;
+    transform: none;
+  }
+  100% {
+    opacity: 0.55;
+    transform: none;
+  }
+}
+@keyframes lit {
+  from {
+    opacity: 0;
+    transform: scale(1.08);
+  }
+  to {
+    opacity: 1;
+    transform: none;
+  }
+}
+
+/* Nói: sóng âm nhấp nhô khi vào khung; micro chỉ là mô phỏng. */
+.rec-say {
   font-size: 56px;
   font-weight: 800;
-}
-.rec-btn {
-  display: inline-flex;
-  align-items: center;
-  justify-content: center;
-  width: 96px;
-  height: 96px;
-  border-radius: 9999px;
-  background: var(--seal);
-  color: var(--paper);
+  line-height: 1.2;
 }
 .rec-bars {
   display: flex;
   align-items: center;
-  gap: 6px;
-  height: 56px;
+  gap: 7px;
+  height: 64px;
 }
 .rec-bars i {
   display: block;
   width: 8px;
-  height: 40%;
-  border-radius: 4px;
-  background: var(--ink);
-}
-.rec-bars i:nth-child(2n) {
-  height: 70%;
-}
-.rec-bars i:nth-child(3n) {
   height: 100%;
+  border-radius: 4px;
+  background: var(--paper);
+  transform: scaleY(var(--h, 0.5));
 }
-.lp[data-fx] .rec-bars i {
-  animation: bar 900ms ease-in-out infinite alternate;
-  animation-delay: calc(var(--n, 0) * 90ms);
+.rec-bars i:nth-child(1) { --h: 0.3; --n: 0; }
+.rec-bars i:nth-child(2) { --h: 0.6; --n: 1; }
+.rec-bars i:nth-child(3) { --h: 0.9; --n: 2; }
+.rec-bars i:nth-child(4) { --h: 0.5; --n: 3; }
+.rec-bars i:nth-child(5) { --h: 1; --n: 4; }
+.rec-bars i:nth-child(6) { --h: 0.45; --n: 5; }
+.rec-bars i:nth-child(7) { --h: 0.8; --n: 6; }
+.rec-bars i:nth-child(8) { --h: 0.55; --n: 7; }
+.rec-bars i:nth-child(9) { --h: 0.3; --n: 8; }
+.motion-ready .app-item.is-in .rec-bars i {
+  animation: bar 600ms ease-in-out 5 alternate both;
+  animation-delay: calc(var(--n) * 70ms);
 }
-.rec-bars i:nth-child(1) { --n: 0; }
-.rec-bars i:nth-child(2) { --n: 1; }
-.rec-bars i:nth-child(3) { --n: 2; }
-.rec-bars i:nth-child(4) { --n: 3; }
-.rec-bars i:nth-child(5) { --n: 4; }
-.rec-bars i:nth-child(6) { --n: 5; }
-.rec-bars i:nth-child(7) { --n: 6; }
+.motion-ready .app-item.is-in .rec-bars[data-rec] i {
+  animation: bar 380ms ease-in-out infinite alternate both;
+  animation-delay: calc(var(--n) * 40ms);
+}
 @keyframes bar {
   from {
-    transform: scaleY(0.35);
+    transform: scaleY(0.2);
   }
   to {
-    transform: scaleY(1);
+    transform: scaleY(var(--h, 1));
   }
 }
-.lp[data-fx] .mock-hv {
-  animation: pop 4s var(--ease-out) infinite;
+.rec-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  min-height: 56px;
+  padding: 0 24px 0 16px;
+  border-radius: 9999px;
+  background: var(--paper);
+  color: var(--seal);
+  font-size: 16px;
+  font-weight: 800;
 }
-@keyframes pop {
-  0%,
-  8% {
-    transform: translate3d(0, 8px, 0) scale(0.9);
-  }
-  18%,
-  100% {
-    transform: none;
-  }
+.rec-btn[aria-pressed="true"] {
+  background: var(--marker);
+  color: var(--ink);
 }
-.lp[data-fx] .bub-me {
-  animation: slide-in 5s var(--ease-out) infinite;
-}
-@keyframes slide-in {
-  0%,
-  10% {
-    transform: translate3d(24px, 0, 0);
+
+@media (max-width: 767px) {
+  .card {
+    min-height: 360px;
+    padding-inline: 16px;
   }
-  22%,
-  100% {
-    transform: none;
+  .bub {
+    font-size: 20px;
   }
 }
 
@@ -607,25 +905,18 @@ html.lenis body {
   color: rgba(255, 255, 255, 0.78);
 }
 
-@media (max-width: 767px) {
-  .mock {
-    padding-inline: 16px;
-  }
-  .bub {
-    max-width: 100%;
-    padding-inline: 14px;
-    font-size: 20px;
-  }
-}
-
 /* ---------- Giảm chuyển động / máy yếu ---------- */
 @media (prefers-reduced-motion: reduce) {
   .sc-img[data-kb],
   .sc-listen::after,
   .rec-bars i,
-  .mock-hv,
-  .bub-me {
+  .bub,
+  .bub::after,
+  .bub-tick {
     animation: none !important;
+  }
+  .kface {
+    transition: none;
   }
 }
 html.low-power .lp .sc-img[data-kb] {

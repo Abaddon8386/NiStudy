@@ -1,10 +1,10 @@
 import type { Metadata } from "next";
-import type { ReactNode } from "react";
+import type { CSSProperties, ReactNode } from "react";
 import Link from "next/link";
-import credits from "../../../../public/media/credits.json";
 import kanjiDetails from "../../../../data/build/kanji_details.json";
 import vocabDetails from "../../../../data/build/vocab_details.json";
 import { buildHanVietData } from "@/components/landing/hanviet";
+import { AppDemo } from "@/components/landing/app-demo";
 import { HanVietLookup } from "@/components/landing/hanviet-lookup";
 import { JaRuby } from "@/components/landing/ja-ruby";
 import { LandingShell } from "@/components/landing/landing-shell";
@@ -25,24 +25,10 @@ export const metadata: Metadata = {
 // Dựng lúc build từ dữ liệu thật; chỉ âm Hán Việt + cách đọc (không có nghĩa nháp).
 const hanViet = buildHanVietData(kanjiDetails, vocabDetails);
 
-/** Các ảnh/video dùng trên trang; tác giả và giấy phép lấy từ credits.json để chân trang luôn khớp. */
-const MEDIA = [
-  "chochin-dem.mp4",
-  "tau-tozai-waseda.mp4",
-  "canh-den-long-gion.webp",
-  "torii-fushimi-inari.webp",
-  "bien-chi-duong-shinjuku.webp",
-  "phu-si-ben-ho.mp4",
-  "canh-kodaiji-dem-thu.webp",
-];
-const CREDITED = MEDIA.map((f) => {
-  const c = credits.find((x) => x.file === `/media/${f}`);
-  if (!c) throw new Error(`Thiếu ${f} trong credits.json`);
-  return c;
-});
-
 interface SceneProps {
   id: string;
+  /** Tên ngắn của cảnh cho chỉ báo "02 / 06". */
+  label: string;
   /** Nhãn kỹ năng 1-3 chữ (tiêu đề h2 của cảnh). Cảnh không có nhãn thì tự truyền `heading`. */
   tag?: string;
   heading?: ReactNode;
@@ -57,14 +43,14 @@ interface SceneProps {
   labelledBy?: string;
 }
 
-function Scene({ id, tag, heading, ruby, size = "std", vi, extra, children, media, tone, labelledBy }: SceneProps) {
+function Scene({ id, label, tag, heading, ruby, size = "std", vi, extra, children, media, tone, labelledBy }: SceneProps) {
   const reading = rubyToReading(ruby);
   return (
-    <section id={id} className="sc" data-size={size} data-tone={tone} aria-labelledby={labelledBy ?? `${id}-h`}>
+    <section id={id} className="sc" data-label={label} data-size={size} data-tone={tone} aria-labelledby={labelledBy ?? `${id}-h`}>
       {media}
       <div className="sc-body">
         {tag ? (
-          <Reveal as="div">
+          <Reveal as="div" style={{ "--base": "0ms" } as CSSProperties}>
             <h2 id={`${id}-h`} className="sc-tag">
               {tag}
             </h2>
@@ -107,6 +93,7 @@ export default function LandingPage() {
         <div className="lp-scenes">
           <Scene
             id="mo-dau"
+            label="Xin chào"
             size="hero"
             labelledBy="lp-title"
             ruby="はじめまして"
@@ -125,14 +112,16 @@ export default function LandingPage() {
 
           <Scene
             id="nghe"
+            label="Nghe"
             tag="Nghe"
-            ruby="次[つぎ]は 新宿[しんじゅく]"
-            vi="Ga tới: Shinjuku."
+            ruby="次[つぎ]は 高田馬場[たかだのばば]"
+            vi="Ga tới: Takadanobaba."
             media={<SceneMedia src="/media/tau-tozai-waseda-poster.webp" clip={{ base: "/media/tau-tozai-waseda", webm: false }} />}
           />
 
           <Scene
             id="noi"
+            label="Nói"
             tag="Nói"
             ruby="ラーメンを ください"
             vi="Cho tôi một bát ramen."
@@ -141,6 +130,7 @@ export default function LandingPage() {
 
           <Scene
             id="kanji"
+            label="Kanji"
             tag="Kanji"
             size="kanji"
             ruby="学[がっ]校[こう]"
@@ -155,6 +145,7 @@ export default function LandingPage() {
 
           <Scene
             id="doc"
+            label="Đọc"
             tag="Đọc"
             ruby="出口[でぐち]"
             vi="Lối ra."
@@ -163,18 +154,19 @@ export default function LandingPage() {
 
           <Scene
             id="muc-tieu"
+            label="Cố lên"
             ruby="頑張[がんば]って"
             tone="fuji"
             heading={
               <Reveal as="div">
                 <h2 id="muc-tieu-h" className="sc-h2">
-                  Đỗ N5. Rồi N4.
+                  Cố lên!
                 </h2>
               </Reveal>
             }
             media={<SceneMedia src="/media/phu-si-ben-ho-poster.webp" clip={{ base: "/media/phu-si-ben-ho", webm: true }} />}
           >
-            <SessionCta primary="onHero" showSecondary={false} primaryLabel="Bắt đầu" />
+            <SessionCta primary="onHero" showSecondary={false} primaryLabel="Bắt đầu học" />
           </Scene>
         </div>
 
@@ -182,57 +174,7 @@ export default function LandingPage() {
           <h2 id="app-h" className="app-h">
             <Reveal as="span">Nhìn thử app</Reveal>
           </h2>
-          <ul className="app-grid">
-            <Reveal as="li" className="app-item">
-              <div className="mock mock-card" aria-hidden="true">
-                <span lang="ja" className="font-kanji mock-kanji">
-                  学
-                </span>
-                <span className="mock-hv">HỌC</span>
-                <span lang="ja" className="font-jp mock-on">
-                  ガク · まな.ぶ
-                </span>
-              </div>
-              <p className="app-cap">Kanji</p>
-            </Reveal>
-            <Reveal as="li" index={1} className="app-item">
-              <div className="mock mock-chat" aria-hidden="true">
-                <p lang="ja" className="font-jp bub bub-them">
-                  いらっしゃいませ！
-                </p>
-                <p lang="ja" className="font-jp bub bub-me">
-                  ラーメンを ください
-                </p>
-                <p lang="ja" className="font-jp bub bub-alt">
-                  さようなら
-                </p>
-              </div>
-              <p className="app-cap">Hội thoại</p>
-            </Reveal>
-            <Reveal as="li" index={2} className="app-item">
-              <div className="mock mock-rec" aria-hidden="true">
-                <p lang="ja" className="font-jp mock-say">
-                  ありがとう
-                </p>
-                <span className="rec-btn">
-                  <svg viewBox="0 0 24 24" width="40" height="40" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
-                    <rect x="9" y="3" width="6" height="12" rx="3" fill="currentColor" />
-                    <path d="M5 11a7 7 0 0 0 14 0M12 18v3" />
-                  </svg>
-                </span>
-                <span className="rec-bars">
-                  <i />
-                  <i />
-                  <i />
-                  <i />
-                  <i />
-                  <i />
-                  <i />
-                </span>
-              </div>
-              <p className="app-cap">Nói</p>
-            </Reveal>
-          </ul>
+          <AppDemo />
         </section>
 
         <section className="hv" aria-labelledby="hv-h">
@@ -274,19 +216,9 @@ export default function LandingPage() {
             <Link href="/nguon-du-lieu">Nguồn dữ liệu</Link>
             <Link href="/dang-ky">Đăng ký</Link>
             <Link href="/dang-nhap">Đăng nhập</Link>
-            <a href="#noi-dung">Lên đầu trang</a>
           </nav>
         </div>
-        <p className="lp-foot-credit">
-          Ảnh và video:{" "}
-          {CREDITED.map((c, i) => (
-            <span key={c.file}>
-              {i > 0 ? "; " : ""}
-              {c.creator.split(",")[0]} ({c.license})
-            </span>
-          ))}
-          . Chi tiết ở trang Nguồn dữ liệu.
-        </p>
+        <p className="lp-foot-credit">Ảnh và video ghi nguồn tại trang Nguồn dữ liệu.</p>
       </footer>
     </LandingShell>
   );

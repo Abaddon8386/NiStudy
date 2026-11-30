@@ -12,18 +12,6 @@
     "changes": "Cắt khung 16:9, thu nhỏ và nén sang WebP."
   },
   {
-    "file": "/media/but-long-kanji.webp",
-    "kind": "image",
-    "caption": "Bàn tay viết thư pháp kanji bằng bút lông trên giấy trắng.",
-    "title": "Kanji (Unsplash)",
-    "creator": "Niketh Vellanki",
-    "license": "CC0",
-    "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
-    "source_url": "https://commons.wikimedia.org/wiki/File:Kanji_(Unsplash).jpg",
-    "via": "Wikimedia Commons",
-    "changes": "Cắt khung 3:2, thu nhỏ và nén sang WebP."
-  },
-  {
     "file": "/media/torii-fushimi-inari.webp",
     "kind": "image",
     "caption": "Lối đi dưới những cổng torii đỏ khắc chữ ở đền Fushimi Inari, Kyoto.",
@@ -33,7 +21,7 @@
     "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
     "source_url": "https://commons.wikimedia.org/wiki/File:Torii_path_with_lantern_at_Fushimi_Inari_Taisha_Shrine,_Kyoto,_Japan.jpg",
     "via": "Wikimedia Commons",
-    "changes": "Thu nhỏ và nén sang WebP."
+    "changes": "Thu nhỏ từ bản gốc xuống 2560 px chiều ngang và nén sang WebP."
   },
   {
     "file": "/media/bien-chi-duong-shinjuku.webp",
@@ -45,55 +33,7 @@
     "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
     "source_url": "https://commons.wikimedia.org/wiki/File:Shinjukuogado-W._intersection_in_Tokyo,_2019_-_022.jpg",
     "via": "Wikimedia Commons",
-    "changes": "Thu nhỏ và nén sang WebP."
-  },
-  {
-    "file": "/media/den-long-yasaka.webp",
-    "kind": "image",
-    "caption": "Những hàng đèn lồng giấy viết chữ ở đền Yasaka, Kyoto.",
-    "title": "White paper lanterns hanging in Buden Yasaka Shrine in Kyoto Japan",
-    "creator": "Basile Morin",
-    "license": "CC BY-SA 4.0",
-    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
-    "source_url": "https://commons.wikimedia.org/wiki/File:White_paper_lanterns_hanging_in_Buden_Yasaka_Shrine_in_Kyoto_Japan.jpg",
-    "via": "Wikimedia Commons",
-    "changes": "Cắt khung 3:2, thu nhỏ và nén sang WebP."
-  },
-  {
-    "file": "/media/pho-yasaka-dori.webp",
-    "kind": "image",
-    "caption": "Phố Yasaka-dori lúc sáng sớm, cuối phố là tháp Yasaka, Kyoto.",
-    "title": "Yasaka-dori early morning with street lanterns and the Tower of Yasaka (Hokan-ji Temple), Kyoto, Japan",
-    "creator": "Basile Morin",
-    "license": "CC BY-SA 4.0",
-    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
-    "source_url": "https://commons.wikimedia.org/wiki/File:Yasaka-dori_early_morning_with_street_lanterns_and_the_Tower_of_Yasaka_(Hokan-ji_Temple),_Kyoto,_Japan.jpg",
-    "via": "Wikimedia Commons",
-    "changes": "Cắt khung dọc 4:5, thu nhỏ và nén sang WebP."
-  },
-  {
-    "file": "/media/torii-itsukushima.webp",
-    "kind": "image",
-    "caption": "Cổng torii trên mặt nước của đền Itsukushima, Miyajima.",
-    "title": "20181111 Itsukushima Shrine torii-2",
-    "creator": "Balon Greyjoy",
-    "license": "CC0",
-    "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
-    "source_url": "https://commons.wikimedia.org/wiki/File:20181111_Itsukushima_Shrine_torii-2.jpg",
-    "via": "Wikimedia Commons",
-    "changes": "Thu nhỏ và nén sang WebP."
-  },
-  {
-    "file": "/media/tranh-pho-kyoto.webp",
-    "kind": "image",
-    "caption": "Tranh bình phong \"Cảnh phố Kyoto\", Nhật Bản, cuối thế kỷ 17.",
-    "title": "Street Scenes in Kyoto",
-    "creator": "Không rõ tác giả (Nhật Bản), The Metropolitan Museum of Art",
-    "license": "Phạm vi công cộng (CC0)",
-    "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
-    "source_url": "https://www.metmuseum.org/art/collection/search/45753",
-    "via": "The Metropolitan Museum of Art",
-    "changes": "Cắt khung ngang, thu nhỏ và nén sang WebP."
+    "changes": "Thu nhỏ từ bản gốc xuống 2560 px chiều ngang và nén sang WebP."
   },
   {
     "file": "/media/tau-tozai-waseda.mp4",
@@ -106,7 +46,7 @@
     "license_url": "https://creativecommons.org/licenses/by/4.0/",
     "source_url": "https://commons.wikimedia.org/wiki/File:Tokyo_Metro_Tozai_Line_train_pulling_into_Waseda_Station_2015_3_25.webm",
     "via": "Wikimedia Commons",
-    "changes": "Bỏ âm thanh, chuyển sang MP4 (H.264); ảnh poster lấy từ giây thứ 2."
+    "changes": "Bỏ âm thanh, lấy 14 giây đầu của bản gốc 1920×1080, chuyển sang MP4 (H.264, 1080p); ảnh poster 1920×1080 lấy từ giây thứ 2 (WebP)."
   },
   {
     "file": "/media/canh-fuji-kawaguchiko.webp",
@@ -130,7 +70,7 @@
     "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
     "source_url": "https://commons.wikimedia.org/wiki/File:Kodai-ji,_Kyoto_-_Kodaiji7299.jpg",
     "via": "Wikimedia Commons",
-    "changes": "Cắt khung 3:2, thu nhỏ và nén sang WebP."
+    "changes": "Thu nhỏ xuống 2200 px chiều ngang và nén sang WebP."
   },
   {
     "file": "/media/canh-den-long-gion.webp",
