@@ -1,6 +1,6 @@
 import AxeBuilder from "@axe-core/playwright";
 import { expect, test, type Page } from "@playwright/test";
-import { loginViaForm, mockLoggedInBackend } from "./helpers";
+import { emulateCapableDevice, loginViaForm, mockLoggedInBackend } from "./helpers";
 
 // Tranh vẽ bằng code ở màn học: có mặt ở LessonHero và /hoc, tắt chuyển động khi reduced-motion/low-power.
 const AXE_TAGS = ["wcag2a", "wcag2aa", "wcag21a", "wcag21aa"];
@@ -59,6 +59,7 @@ test.describe("chuyển động của tranh", () => {
   test.use({ viewport: { width: 1280, height: 800 } });
 
   test("chạy khi tranh trong khung nhìn", async ({ page }) => {
+    await emulateCapableDevice(page); // runner CI 4 nhân bị coi là máy yếu (low-power) nên tắt chuyển động
     await login(page);
     await page.goto("/ngu-phap");
     await expect.poll(() => petalAnim(page)).toEqual({ name: "art-fall", state: "running" });
