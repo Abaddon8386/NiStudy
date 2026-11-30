@@ -107,7 +107,7 @@ const progress = (page: Page, text: string) => expect(page.locator("header p[ari
 const gradeGood = async (page: Page) => {
   await expect(page.getByRole("button", { name: /Lật thẻ/ })).toBeVisible();
   await page.keyboard.press("Space");
-  await expect(page.getByRole("button", { name: /^Được/ })).toBeVisible();
+  await expect(page.getByRole("button", { name: /^Nhớ/ })).toBeVisible();
   await page.keyboard.press("3");
 };
 const axe = async (page: Page) => {
@@ -188,7 +188,7 @@ test.describe("ôn tập khi mất mạng (FR-27, FR-28)", () => {
     ctl.status = "duplicate";
     await page.evaluate(() => window.dispatchEvent(new Event("online")));
     await expect.poll(async () => (await outboxIds(page)).length).toBe(0);
-    await expect(page.getByTestId("send-status")).toHaveText("Đã lưu hết.");
+    await expect(page.getByTestId("send-status")).toHaveText("");
     expect(submitted).toHaveLength(1);
   });
 

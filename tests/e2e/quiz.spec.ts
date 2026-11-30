@@ -127,7 +127,7 @@ test.describe("trắc nghiệm (máy tính 1280px)", () => {
     await expect(page.getByTestId("quiz-score")).toContainText("8/10");
     await expect(page.getByTestId("quiz-xp")).toHaveText("+8 XP");
     await expect(page.getByTestId("wrong-list").getByRole("listitem")).toHaveCount(2);
-    await expect(page.getByTestId("save-status")).toContainText("Đã lưu");
+    await expect(page.getByTestId("save-status")).toBeEmpty();
     await expect(page.getByRole("link", { name: "Về trang chính" })).toBeVisible();
     await axe(page);
 
@@ -157,7 +157,7 @@ test.describe("trắc nghiệm (máy tính 1280px)", () => {
       await page.keyboard.press("Enter");
     }
     await expect(page.getByTestId("quiz-score")).toContainText("10/10");
-    await expect(page.getByTestId("save-status")).toContainText("Đã lưu");
+    await expect(page.getByTestId("save-status")).toBeEmpty();
     expect(writes.filter((w) => !w.includes("/profiles"))).toEqual([]);
   });
 
@@ -210,7 +210,7 @@ test.describe("trắc nghiệm (máy tính 1280px)", () => {
     await expect(page.getByTestId("save-status")).toContainText("Chưa lưu được");
     expect(ctl.submits).toEqual([]);
     await page.getByRole("button", { name: "Thử lại" }).click();
-    await expect(page.getByTestId("save-status")).toContainText("Đã lưu");
+    await expect(page.getByTestId("save-status")).toBeEmpty();
     expect(ctl.submits).toHaveLength(1);
     expect(ctl.submits[0].p_correct).toBe(9);
     expect(ids).toHaveLength(2);
@@ -416,7 +416,7 @@ test.describe("trắc nghiệm nghe (FR-C3)", () => {
     await expect(wrongItem).toContainText(/語\d+/);
     await expect(wrongItem).toContainText(/ご\d+/);
     await expect(wrongItem).toContainText(/nghĩa \d+/);
-    await expect(page.getByTestId("save-status")).toContainText("Đã lưu");
+    await expect(page.getByTestId("save-status")).toBeEmpty();
     await axe(page);
     expect(ctl.submits).toHaveLength(1);
     expect(ctl.submits[0].p_correct).toBe(9);

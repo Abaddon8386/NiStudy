@@ -3,33 +3,70 @@
 import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { Logo } from "@/ui/Logo";
+import { skillById, toneClass, type SkillId, type SkillTone } from "@/ui/skills";
 
-/** Thanh bên máy tính (≥1024px): đủ các mục, nhãn dài. */
-const SIDE_NAV = [
-  { href: "/", label: "Trang chính" },
-  { href: "/on-tap", label: "Ôn tập" },
-  { href: "/trac-nghiem", label: "Trắc nghiệm" },
-  { href: "/kana", label: "Bảng kana" },
-  { href: "/ngu-phap", label: "Ngữ pháp" },
-  { href: "/doc", label: "Đọc" },
-  { href: "/nghe", label: "Nghe" },
-  { href: "/noi", label: "Nói" },
-  { href: "/cai-dat", label: "Cài đặt" },
-] as const;
+interface NavItem {
+  href: string;
+  label: string;
+  glyph: string;
+  tone: SkillTone;
+  /** Đường dẫn khác cũng tính là "đang ở mục này" (vd. mục Học gồm các kỹ năng). */
+  also?: readonly string[];
+}
 
-/** Thanh đáy điện thoại: 4 mục, nhãn ngắn một dòng. "Cài đặt" nằm ở header. */
-const BOTTOM_NAV = [
-  { href: "/", label: "Hôm nay" },
-  { href: "/on-tap", label: "Ôn tập" },
-  { href: "/trac-nghiem", label: "Kiểm tra" },
-  { href: "/kana", label: "Kana" },
-] as const;
+const fromSkill = (id: SkillId, label?: string): NavItem => {
+  const s = skillById(id);
+  return { href: s.href, label: label ?? s.label, glyph: s.glyph, tone: s.tone };
+};
+
+const HOME: NavItem = { href: "/", label: "Trang chính", glyph: "日", tone: "seal" };
+const SETTINGS: NavItem = { href: "/cai-dat", label: "Cài đặt", glyph: "設", tone: "ink" };
+
+/** Thanh bên máy tính (≥1024px): ba nhóm — hôm nay, kỹ năng, cài đặt; mỗi mục có ô glyph màu theo kỹ năng. */
+const SIDE_GROUPS: readonly (readonly NavItem[])[] = [
+  [HOME, fromSkill("on-tap"), fromSkill("trac-nghiem", "Trắc nghiệm")],
+  [
+    fromSkill("ngu-phap"),
+    fromSkill("doc"),
+    fromSkill("nghe"),
+    fromSkill("noi"),
+    fromSkill("kaiwa"),
+    fromSkill("kana", "Bảng kana"),
+  ],
+  [SETTINGS],
+];
+
+const LEARN_PATHS = ["/hoc", "/ngu-phap", "/doc", "/nghe", "/noi", "/kaiwa", "/kana"] as const;
+
+/** Thanh đáy điện thoại: 4 mục, glyph nhỏ + nhãn ngắn một dòng. "Cài đặt" nằm ở header. */
+const BOTTOM_NAV: readonly NavItem[] = [
+  { href: "/", label: "Hôm nay", glyph: "日", tone: "seal" },
+  fromSkill("on-tap"),
+  { href: "/hoc", label: "Học", glyph: "学", tone: "teal", also: LEARN_PATHS },
+  fromSkill("trac-nghiem", "Kiểm tra"),
+];
 
 /** Chế độ tập trung (docs/03-design.md 3.4): không điều hướng chung, trang tự có nút thoát. */
 const FOCUS_PATHS = ["/on-tap", "/trac-nghiem", "/khoi-dau"];
 
-function isActive(href: string, pathname: string) {
-  return href === "/" ? pathname === "/" : pathname === href || pathname.startsWith(`${href}/`);
+function isActive(item: Pick<NavItem, "href" | "also">, pathname: string) {
+  const match = (href: string) => (href === "/" ? pathname === "/" : pathname === href || pathname.startsWith(`${href}/`));
+  return match(item.href) || (item.also ?? []).some(match);
+}
+
+/** Ô glyph vuông bo tròn; `size` theo ngữ cảnh (thanh bên 32px, thanh đáy 28px). */
+function GlyphTile({ item, className, active }: { item: NavItem; className: string; active?: boolean }) {
+  return (
+    <span
+      aria-hidden="true"
+      lang="ja"
+      className={`inline-flex shrink-0 items-center justify-center font-kanji leading-none font-semibold ${
+        active === false ? "bg-hair text-ink" : toneClass[item.tone]
+      } ${className}`}
+    >
+      {item.glyph}
+    </span>
+  );
 }
 
 /**
@@ -39,38 +76,41 @@ function isActive(href: string, pathname: string) {
 export function AppShell({ children }: { children: React.ReactNode }) {
   const pathname = usePathname();
   if (FOCUS_PATHS.includes(pathname)) return <>{children}</>;
-  const settingsActive = isActive("/cai-dat", pathname);
+  const settingsActive = isActive(SETTINGS, pathname);
 
   return (
     <>
-      <aside className="fixed inset-y-0 left-0 z-20 hidden w-56 flex-col px-4 py-6 lg:flex">
+      <aside className="fixed inset-y-0 left-0 z-20 hidden w-56 flex-col overflow-y-auto px-4 py-6 lg:flex">
         <div className="px-2">
           <Logo />
         </div>
-        <nav aria-label="Điều hướng chính" className="mt-8">
+        <nav aria-label="Điều hướng chính" className="mt-6">
           <ul className="flex list-none flex-col gap-1 p-0">
-            {SIDE_NAV.map((n) => {
-              const active = isActive(n.href, pathname);
-              return (
-                <li key={n.href}>
-                  <Link
-                    href={n.href}
-                    aria-current={active ? "page" : undefined}
-                    className={`flex min-h-12 items-center rounded-full px-4 text-base ${
-                      active ? "bg-ink font-bold text-paper" : "font-medium text-ink hover:bg-hair"
-                    }`}
-                  >
-                    {n.label}
-                  </Link>
-                </li>
-              );
-            })}
+            {SIDE_GROUPS.flatMap((group, g) =>
+              group.map((n, i) => {
+                const active = isActive(n, pathname);
+                return (
+                  <li key={n.href} className={g > 0 && i === 0 ? "mt-3 border-t-2 border-hair pt-4" : undefined}>
+                    <Link
+                      href={n.href}
+                      aria-current={active ? "page" : undefined}
+                      className={`flex min-h-12 items-center gap-3 rounded-full border-2 py-1 pr-4 pl-1.5 text-base ${
+                        active ? "border-ink bg-paper font-bold" : "border-transparent font-medium hover:bg-hair"
+                      }`}
+                    >
+                      <GlyphTile item={n} className="size-9 rounded-full text-[18px]" />
+                      {n.label}
+                    </Link>
+                  </li>
+                );
+              }),
+            )}
           </ul>
         </nav>
       </aside>
 
       <div className="lg:pl-56">
-        <div className="mx-auto min-h-dvh w-full max-w-[480px] bg-paper pb-[calc(4.5rem+env(safe-area-inset-bottom))] lg:max-w-none lg:bg-ground lg:pb-0">
+        <div className="mx-auto min-h-dvh w-full max-w-[480px] bg-paper pb-[calc(5.5rem+env(safe-area-inset-bottom))] lg:max-w-none lg:bg-ground lg:pb-0">
           <header className="flex h-14 items-center justify-between px-4 min-[480px]:px-5 lg:hidden">
             <Logo />
             <Link
@@ -91,18 +131,19 @@ export function AppShell({ children }: { children: React.ReactNode }) {
         aria-label="Điều hướng chính"
         className="fixed inset-x-0 bottom-0 z-20 border-t border-hair bg-paper pb-[env(safe-area-inset-bottom)] lg:hidden"
       >
-        <ul className="mx-auto flex max-w-[480px] list-none gap-1 p-1">
+        <ul className="mx-auto flex max-w-[480px] list-none gap-1 px-3 pt-1.5 pb-2">
           {BOTTOM_NAV.map((n) => {
-            const active = isActive(n.href, pathname);
+            const active = isActive(n, pathname);
             return (
               <li key={n.href} className="min-w-0 flex-1">
                 <Link
                   href={n.href}
                   aria-current={active ? "page" : undefined}
-                  className={`flex min-h-12 items-center justify-center rounded-full px-1 text-center text-[14px] leading-[1.2] whitespace-nowrap ${
-                    active ? "bg-ink font-bold text-paper" : "font-medium text-ink hover:bg-hair"
+                  className={`press flex min-h-14 flex-col items-center justify-center gap-0.5 rounded-2xl px-1 py-1 text-center text-[14px] leading-[1.2] whitespace-nowrap ${
+                    active ? "bg-sand font-bold" : "font-medium hover:bg-hair"
                   }`}
                 >
+                  <GlyphTile item={n} active={active} className="size-8 rounded-full text-[18px]" />
                   {n.label}
                 </Link>
               </li>

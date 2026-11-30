@@ -3,7 +3,7 @@ export type BigKanjiVariant = "front" | "back" | "quiz";
 /** Cỡ tối đa và bề ngang khả dụng (px, điện thoại 375) của từng chỗ dùng. */
 const CONFIG: Record<BigKanjiVariant, { max: number; avail: number }> = {
   front: { max: 160, avail: 280 },
-  back: { max: 96, avail: 280 },
+  back: { max: 120, avail: 280 },
   quiz: { max: 144, avail: 280 },
 };
 

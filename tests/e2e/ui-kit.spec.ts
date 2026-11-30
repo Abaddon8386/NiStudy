@@ -62,11 +62,12 @@ for (const width of [360, 375]) {
     test("thanh đáy 4 mục, mỗi nhãn một dòng; Cài đặt nằm ở header", async ({ page }) => {
       await login(page);
       const nav = page.getByRole("navigation", { name: "Điều hướng chính" });
-      await expect(nav.getByRole("link")).toHaveText(["Hôm nay", "Ôn tập", "Kiểm tra", "Kana"]);
+      await expect(nav.getByRole("link")).toHaveText([/Hôm nay$/, /Ôn tập$/, /Học$/, /Kiểm tra$/]);
       for (const link of await nav.getByRole("link").all()) {
         const lines = await link.evaluate((el) => {
           const r = document.createRange();
-          r.selectNodeContents(el);
+          // Chỉ đo nhãn chữ (nút cuối); chữ Nhật trang trí đứng một hàng riêng phía trên.
+          r.selectNodeContents(el.lastChild as Node);
           // Số dòng = số giá trị `top` khác nhau của các hộp chữ.
           return new Set(Array.from(r.getClientRects()).map((c) => Math.round(c.top))).size;
         });

@@ -3,10 +3,12 @@
 import { useEffect, useRef, useState } from "react";
 import { rubyToReading } from "@/ui/ruby-parse";
 import { Button } from "@/ui/Button";
-import { Card } from "@/ui/Card";
 import { Notice } from "@/ui/Notice";
 import { Ruby } from "@/ui/Ruby";
-import { SectionTitle } from "@/ui/SectionTitle";
+import { Fold } from "@/ui/Fold";
+import { LessonHero, heroButtonVariant } from "@/ui/LessonHero";
+import { SpeedChips } from "@/ui/SpeedChips";
+import { ToggleChip } from "@/ui/ToggleChip";
 import { SpeakButton } from "@/ui/SpeakButton";
 import { speakSequence, stopSpeaking, useJapaneseVoice } from "@/lib/speech";
 import {
@@ -39,11 +41,6 @@ function writeSpeed(v: ListeningSpeed) {
     /* chỉ đổi trong phiên */
   }
 }
-
-const SPEEDS: { value: ListeningSpeed; label: string }[] = [
-  { value: "slow", label: `Chậm (${SPEED_RATE.slow})` },
-  { value: "normal", label: `Thường (${SPEED_RATE.normal})` },
-];
 
 export function ListeningBody({
   passage,
@@ -122,15 +119,28 @@ export function ListeningBody({
         Về danh sách
       </Button>
       <div className="mx-auto w-full lg:max-w-[760px]">
-        <div className="rounded-[28px] bg-teal p-6 text-white lg:p-8">
-          <p className="text-[14px] font-bold tracking-wide">
-            {passage.level} · Bài {passage.sort} · {passage.topic}
-          </p>
-          <h1 className="mt-3 text-[32px] leading-[1.8] font-extrabold [overflow-wrap:anywhere] lg:text-[40px]">
-            <Ruby text={passage.titleRuby || passage.titleJa} hide={!showRuby} />
-          </h1>
-          <p className="mt-2 text-[20px] leading-[1.35] font-semibold">{passage.title}</p>
-        </div>
+        <LessonHero
+          skill="nghe"
+          ruby
+          eyebrow={`${passage.level} · Bài ${passage.sort} · ${passage.topic}`}
+          title={<Ruby text={passage.titleRuby || passage.titleJa} hide={!showRuby} />}
+          subtitle={passage.title}
+        >
+          {!noVoice ? (
+            <Button
+              size="lg"
+              variant={heroButtonVariant("nghe")}
+              className="w-full sm:w-auto sm:min-w-[260px]"
+              aria-pressed={playing}
+              data-playing={playing ? "true" : "false"}
+              disabled={status !== "ready"}
+              onClick={togglePlay}
+            >
+              <span aria-hidden="true">{playing ? "■" : "▶"}</span>
+              {playing ? "Dừng" : "Phát hội thoại"}
+            </Button>
+          ) : null}
+        </LessonHero>
 
         {passage.sceneVi ? (
           <p className="mt-5 text-base">
@@ -160,88 +170,65 @@ export function ListeningBody({
             </Notice>
           </div>
         ) : (
-          <Card tone="sand" className="mt-5 flex flex-col gap-4 lg:p-5">
-            <div className="flex flex-wrap items-center gap-3">
-              <Button
-                size="lg"
-                aria-pressed={playing}
-                data-playing={playing ? "true" : "false"}
-                disabled={status !== "ready"}
-                onClick={togglePlay}
-              >
-                <span aria-hidden="true">{playing ? "■" : "▶"}</span>
-                {playing ? "Dừng" : "Phát hội thoại"}
-              </Button>
-              <div role="group" aria-label="Tốc độ phát" className="flex flex-wrap gap-2">
-                {SPEEDS.map((o) => (
-                  <Button
-                    key={o.value}
-                    variant="secondary"
-                    aria-pressed={speed === o.value}
-                    className={speed === o.value ? "!bg-marker" : undefined}
-                    onClick={() => {
-                      writeSpeed(o.value);
-                      setSpeed(o.value);
-                    }}
-                  >
-                    {o.label}
-                  </Button>
-                ))}
-              </div>
-            </div>
-            <p role="status" className="min-h-7 text-base">
+          <div
+            data-playing={playing ? "true" : "false"}
+            className={`mt-5 flex flex-wrap items-center gap-x-4 gap-y-2 rounded-[22px] px-4 py-3 ${playing ? "bg-marker" : "bg-sand lg:bg-paper"}`}
+          >
+            <SpeedChips
+              value={speed}
+              onChange={(v) => {
+                writeSpeed(v);
+                setSpeed(v);
+              }}
+            />
+            <p role="status" className="min-h-6 min-w-0 flex-1 text-base">
               {speaking ? (
                 <>
+                  <span aria-hidden="true" className="mr-2 inline-block size-2.5 rounded-full bg-seal" />
                   Đang nói:{" "}
                   <span lang="ja" className="font-jp font-bold">
                     {speaking.name}
                   </span>{" "}
-                  <span className="text-ink-2">({speaking.name_vi})</span>
+                  <span>({speaking.name_vi})</span>
                 </>
               ) : status === "checking" ? (
-                <span className="text-ink-2">Đang kiểm tra giọng tiếng Nhật…</span>
+                <span>Đang kiểm tra giọng tiếng Nhật…</span>
               ) : null}
             </p>
-          </Card>
+          </div>
         )}
 
-        <div role="group" aria-label="Tùy chọn hiển thị" className="mt-5 flex flex-wrap gap-3">
+        <div role="group" aria-label="Tùy chọn hiển thị" className="mt-4 flex flex-wrap gap-3">
           {!noVoice ? (
-            <Button
-              variant="secondary"
-              aria-expanded={transcriptShown}
+            <ToggleChip
+              label="Lời thoại"
+              pressed={transcriptShown}
               aria-controls="ls-transcript"
-              onClick={() => {
+              onToggle={() => {
                 // Đã tự mở sau khi nộp thì bấm là ẩn hẳn.
                 const nextShown = !transcriptShown;
                 writeFlag(TRANSCRIPT_KEY, nextShown);
                 setTranscriptPref(nextShown);
                 setOpened(false);
               }}
-            >
-              {transcriptShown ? "Ẩn lời thoại" : "Hiện lời thoại"}
-            </Button>
+            />
           ) : null}
-          <Button
-            variant="secondary"
-            aria-pressed={showRuby}
-            onClick={() => {
+          <ToggleChip
+            label="Furigana"
+            pressed={showRuby}
+            onToggle={() => {
               writeFlag(FURIGANA_KEY, !showRuby);
               setShowRuby(!showRuby);
             }}
-          >
-            Furigana: {showRuby ? "Bật" : "Tắt"}
-          </Button>
-          <Button
-            variant="secondary"
-            aria-pressed={showVi}
-            onClick={() => {
+          />
+          <ToggleChip
+            label="Bản dịch"
+            pressed={showVi}
+            onToggle={() => {
               writeFlag(TRANSLATION_KEY, !showVi);
               setShowVi(!showVi);
             }}
-          >
-            Bản dịch: {showVi ? "Bật" : "Tắt"}
-          </Button>
+          />
         </div>
 
         <section id="ls-transcript" aria-label="Lời thoại" hidden={!transcriptShown} className="mt-6">
@@ -307,24 +294,25 @@ export function ListeningBody({
         ) : null}
 
         {transcriptShown && passage.glossary.length > 0 ? (
-          <section aria-labelledby="r-glossary" className="mt-10">
-            <SectionTitle id="r-glossary">Từ vựng trong bài</SectionTitle>
-            <ul className="m-0 mt-4 grid list-none grid-cols-1 gap-2 p-0 sm:grid-cols-2">
-              {passage.glossary.map((g, i) => (
-                <li key={i} className="rounded-[16px] bg-sand px-4 py-3 lg:bg-paper lg:outline-2 lg:outline-hair">
-                  <span lang="ja" className="font-jp text-[22px] leading-[1.4] font-bold">
-                    {g.word}
-                  </span>
-                  {g.reading && g.reading !== g.word ? (
-                    <span lang="ja" className="font-jp ml-2 text-base text-ink-2">
-                      {g.reading}
+          <div className="mt-8">
+            <Fold id="r-glossary" title="Từ vựng trong bài" hint={`${passage.glossary.length} từ`}>
+              <ul className="m-0 mt-1 mb-3 grid list-none grid-cols-1 gap-2 p-0 sm:grid-cols-2">
+                {passage.glossary.map((g, i) => (
+                  <li key={i} className="rounded-[16px] bg-sand px-4 py-3 lg:bg-paper lg:outline-2 lg:outline-hair">
+                    <span lang="ja" className="font-jp text-[22px] leading-[1.4] font-bold">
+                      {g.word}
                     </span>
-                  ) : null}
-                  <span className="block text-base">{g.vi}</span>
-                </li>
-              ))}
-            </ul>
-          </section>
+                    {g.reading && g.reading !== g.word ? (
+                      <span lang="ja" className="font-jp ml-2 text-base text-ink-2">
+                        {g.reading}
+                      </span>
+                    ) : null}
+                    <span className="block text-base">{g.vi}</span>
+                  </li>
+                ))}
+              </ul>
+            </Fold>
+          </div>
         ) : null}
 
         <nav aria-label="Chuyển bài" className="mt-10 flex flex-wrap items-center justify-between gap-3">

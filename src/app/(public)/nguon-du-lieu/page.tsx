@@ -37,8 +37,20 @@ function viDate(iso: string) {
 
 const linkCls = "inline-flex min-h-11 items-center break-all text-base underline underline-offset-4";
 const cardCls = "rounded-[28px] bg-sand p-5 lg:bg-paper";
+const sumCls =
+  "flex min-h-11 cursor-pointer list-none items-center justify-between gap-3 [&::-webkit-details-marker]:hidden";
 const chipCls =
   "inline-flex min-h-8 items-center rounded-[14px] border-2 border-ink bg-paper px-3 text-[14px] leading-[1.3] font-bold lg:bg-sand";
+
+/** Dấu cộng xoay thành trừ khi mở (CSS theo group-open), chỉ trang trí. */
+function Plus() {
+  return (
+    <span aria-hidden="true" className="relative size-5 shrink-0">
+      <i className="absolute inset-x-0 top-1/2 h-0.5 -translate-y-1/2 rounded-full bg-ink" />
+      <i className="absolute inset-y-0 left-1/2 w-0.5 -translate-x-1/2 rounded-full bg-ink transition-transform duration-150 group-open:rotate-90" />
+    </span>
+  );
+}
 
 /** Ảnh thu nhỏ: ảnh dùng chính file, video dùng ảnh poster cùng tên. */
 function thumbOf(m: { file: string; kind: string }) {
@@ -60,7 +72,7 @@ export default function DataSourcesPage() {
         <PageHeader
           title="Nguồn dữ liệu"
           mark="dữ liệu"
-          meta="Nihongo dùng dữ liệu mở của các dự án dưới đây. Cảm ơn những người đã tạo ra chúng."
+          meta="Dữ liệu mở mà Nihongo đang dùng. Cảm ơn những người đã tạo ra chúng."
         />
 
         <ul className="mt-8 flex flex-col gap-4">
@@ -69,26 +81,34 @@ export default function DataSourcesPage() {
             const url = splitUrl(s.url);
             return (
               <li key={s.name} className={cardCls}>
-                <h2 className="text-[20px] leading-[1.25] font-bold">{s.name}</h2>
-                <p className="mt-1 text-[14px] leading-[1.4] text-ink-2">{s.author}</p>
-                <p className="mt-3 text-base">
-                  Giấy phép: <span className={chipCls}>{s.license}</span>
-                </p>
-                <p className="mt-3 text-base">Ngày tải: {viDate(s.downloaded_on)}</p>
-                <p className="mt-2 text-base">{s.note}.</p>
-                <div className="mt-2 flex flex-col">
-                  {lic ? (
-                    <a className={linkCls} href={lic.href} rel="noopener noreferrer">
-                      {lic.label}
-                    </a>
-                  ) : null}
-                  {url.href ? (
-                    <a className={linkCls} href={url.href} rel="noopener noreferrer">
-                      Trang nguồn
-                    </a>
-                  ) : null}
-                </div>
-                {url.extra ? <p className="text-[14px] leading-[1.4] text-ink-2">{url.extra}</p> : null}
+                <details className="group">
+                  <summary className={sumCls}>
+                    <div className="min-w-0 py-1">
+                      <h2 className="text-[20px] leading-[1.25] font-bold">{s.name}</h2>
+                      <p className="mt-1 text-[14px] leading-[1.4] text-ink-2">{s.license}</p>
+                    </div>
+                    <Plus />
+                  </summary>
+                  <p className="mt-1 text-[14px] leading-[1.4] text-ink-2">{s.author}</p>
+                  <p className="mt-3 text-base">
+                    Giấy phép: <span className={chipCls}>{s.license}</span>
+                  </p>
+                  <p className="mt-3 text-base">Ngày tải: {viDate(s.downloaded_on)}</p>
+                  <p className="mt-2 text-base">{s.note}.</p>
+                  <div className="mt-2 flex flex-col">
+                    {lic ? (
+                      <a className={linkCls} href={lic.href} rel="noopener noreferrer">
+                        {lic.label}
+                      </a>
+                    ) : null}
+                    {url.href ? (
+                      <a className={linkCls} href={url.href} rel="noopener noreferrer">
+                        Trang nguồn
+                      </a>
+                    ) : null}
+                  </div>
+                  {url.extra ? <p className="text-[14px] leading-[1.4] text-ink-2">{url.extra}</p> : null}
+                </details>
               </li>
             );
           })}
@@ -101,9 +121,14 @@ export default function DataSourcesPage() {
             không bắt buộc ghi công, nhưng chúng tôi vẫn ghi). Chúng cho thấy chữ Nhật và cảnh Nhật Bản ngoài đời,
             không phải ảnh của ứng dụng hay người dùng.
           </p>
-          <ul className="mt-6 grid gap-4 sm:grid-cols-2">
+          <details className="group mt-4 rounded-[28px] bg-sand p-5 lg:bg-paper">
+            <summary className={`${sumCls} text-base font-bold`}>
+              Xem {media.length} hình ảnh và clip
+              <Plus />
+            </summary>
+          <ul className="mt-4 grid gap-4 sm:grid-cols-2">
             {media.map((m) => (
-              <li key={m.file} className={`${cardCls} flex flex-col gap-4 min-[480px]:flex-row`}>
+              <li key={m.file} className={`rounded-[22px] border-2 border-hair p-4 flex flex-col gap-4 min-[480px]:flex-row`}>
                 <Image
                   src={thumbOf(m)}
                   alt=""
@@ -134,6 +159,7 @@ export default function DataSourcesPage() {
               </li>
             ))}
           </ul>
+          </details>
         </section>
 
         <div className="mt-12 flex flex-col gap-8">

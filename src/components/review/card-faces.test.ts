@@ -49,7 +49,7 @@ describe("mặt thẻ ngữ pháp", () => {
     const html = renderToStaticMarkup(createElement(CardBack, { card: learned }));
     expect(html).toContain('<span class="ui-mark"');
     expect(html).toContain(">は<");
-    expect(html).toContain("N1 は N2 です");
+    expect(html).toContain("A は B です");
     expect(html).toContain("A là B");
     expect(html).toContain('href="/ngu-phap/wa-desu"');
   });

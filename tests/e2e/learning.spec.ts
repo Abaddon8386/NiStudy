@@ -70,7 +70,7 @@ const progress = (page: Page, text: string) => expect(page.locator("header p[ari
 const flip = async (page: Page) => {
   await expect(page.getByRole("button", { name: /Lật thẻ/ })).toBeVisible();
   await page.keyboard.press("Space");
-  await expect(page.getByRole("button", { name: /^Được/ })).toBeVisible();
+  await expect(page.getByRole("button", { name: /^Nhớ/ })).toBeVisible();
 };
 const axe = async (page: Page) => {
   await page.waitForTimeout(700); // chờ hiệu ứng lật/hiện nút xong để đo tương phản đúng
@@ -79,14 +79,14 @@ const axe = async (page: Page) => {
 };
 
 test.describe("phiên ôn (S-07, S-08)", () => {
-  test("một lần bấm từ trang chính; Space lật; phím 3 chấm Được; Lại đưa thẻ về cuối; tổng kết", async ({ page }) => {
+  test("một lần bấm từ trang chính; Space lật; phím 3 chấm Nhớ; Quên đưa thẻ về cuối; tổng kết", async ({ page }) => {
     const { submitted } = await openReview(page, queue3);
 
     // Thẻ đầu tiên hiện ngay: từ vựng đến hạn, chỉ có nút Lật thẻ.
     await progress(page, "1 / 3");
     await expect(page.getByText("学生").first()).toBeVisible();
     await expect(page.getByRole("button", { name: /Lật thẻ/ })).toBeVisible();
-    await expect(page.getByRole("button", { name: /^Được/ })).toHaveCount(0);
+    await expect(page.getByRole("button", { name: /^Nhớ/ })).toHaveCount(0);
     await axe(page);
 
     await page.keyboard.press("Space");
@@ -119,11 +119,11 @@ test.describe("phiên ôn (S-07, S-08)", () => {
     await expect(page.getByRole("heading", { name: "Xong rồi." })).toBeVisible();
     await expect(page.getByText("4 lượt ôn · 2 thẻ mới")).toBeVisible();
     const counts = page.locator("dl > div");
-    await expect(counts.nth(0)).toContainText("Lại1");
-    await expect(counts.nth(1)).toContainText("Khó0");
-    await expect(counts.nth(2)).toContainText("Được2");
+    await expect(counts.nth(0)).toContainText("Quên1");
+    await expect(counts.nth(1)).toContainText("Khó nhớ0");
+    await expect(counts.nth(2)).toContainText("Nhớ2");
     await expect(counts.nth(3)).toContainText("Dễ1");
-    await expect(page.getByTestId("send-status")).toHaveText("Đã lưu hết.");
+    await expect(page.getByTestId("send-status")).toHaveText("");
     await axe(page);
 
     expect(submitted).toHaveLength(4);
@@ -165,7 +165,7 @@ test.describe("phiên ôn (S-07, S-08)", () => {
     expect(submitted).toHaveLength(0);
 
     ctl.failSubmit = false;
-    await expect(page.getByTestId("send-status")).toHaveText("Đã lưu hết.", { timeout: 15_000 });
+    await expect(page.getByTestId("send-status")).toHaveText("", { timeout: 15_000 });
     expect(submitted).toHaveLength(1);
   });
 

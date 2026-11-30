@@ -172,51 +172,70 @@ export function RecordControls({ recordKey, maxMs = MAX_RECORD_MS, compare, onSa
   const showCompare = !!compare && voiceStatus === "ready" && !!saved;
   const busy = rec.state === "requesting";
 
+  const recLabel = recording ? "Dừng" : busy ? "Đang xin micro…" : saved ? "Ghi lại" : "Ghi";
+
   return (
     <div className={`flex flex-col gap-3 ${className ?? ""}`.trim()} data-testid="record-controls">
-      <div className="flex flex-wrap items-center gap-3">
-        <Button
-          variant={recording ? "danger" : "primary"}
+      <div className="flex items-center gap-4">
+        {/* Nút ghi tròn đỏ: chấm tròn khi chờ, ô vuông khi đang ghi (kèm vòng đập nhẹ, tắt khi reduced-motion). */}
+        <button
+          type="button"
+          aria-label={recLabel}
           aria-pressed={recording}
+          data-recording={recording ? "true" : "false"}
           disabled={!recordKey || busy || rec.state === "unsupported"}
           onClick={onRecord}
+          className="press relative inline-flex size-[72px] shrink-0 items-center justify-center rounded-full border-4 border-ink bg-bad text-white disabled:cursor-default disabled:border-ring disabled:bg-hair disabled:text-ink-2"
         >
-          <span aria-hidden="true">{recording ? "■" : "●"}</span>
-          {recording ? "Dừng" : busy ? "Đang xin micro…" : saved ? "Ghi lại" : "Ghi"}
-        </Button>
-        {saved ? (
-          <>
-            <Button variant="secondary" disabled={recording} aria-pressed={playing === "mine"} onClick={onListen}>
-              <span aria-hidden="true">{playing === "mine" ? "■" : "▶"}</span>
-              {playing === "mine" ? "Dừng nghe" : "Nghe lại"}
-            </Button>
-            {showCompare ? (
-              <Button variant="secondary" disabled={recording} aria-pressed={playing === "compare"} onClick={onCompare}>
-                <span aria-hidden="true">{playing === "compare" ? "■" : "⇄"}</span>
-                {playing === "compare" ? "Dừng so sánh" : "So sánh"}
-              </Button>
-            ) : null}
-            <Button variant="ghost" disabled={recording} onClick={() => void onDelete()}>
-              Xóa bản ghi
-            </Button>
-          </>
-        ) : null}
+          {recording ? (
+            <span aria-hidden="true" className="absolute -inset-2 rounded-full border-2 border-bad opacity-60 motion-safe:animate-pulse" />
+          ) : null}
+          <span aria-hidden="true" className={`block bg-current ${recording ? "size-6 rounded-md" : "size-6 rounded-full"}`} />
+        </button>
+        <div className="min-w-0 flex-1">
+          {recording ? (
+            <p className="flex items-center gap-2 text-base font-bold tabular-nums" data-testid="rec-indicator">
+              <span aria-hidden="true" className="inline-block size-3 rounded-full bg-bad" />
+              <span role="status">Đang ghi</span>
+              <span aria-hidden="true">
+                {fmt(rec.elapsedMs)} / {fmt(maxMs)}
+              </span>
+            </p>
+          ) : (
+            <p aria-hidden="true" className="text-base font-bold">
+              {busy ? "Đang xin micro…" : saved ? "Ghi lại" : "Ghi âm"}
+            </p>
+          )}
+          <p className="mt-0.5 flex items-center gap-1.5 text-[14px] leading-[1.4] text-ink-2">
+            <svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" strokeWidth="1.6" strokeLinecap="round" strokeLinejoin="round">
+              <rect x="3" y="7" width="10" height="7" rx="1.5" />
+              <path d="M5.5 7V5a2.5 2.5 0 0 1 5 0v2" />
+            </svg>
+            Chỉ lưu trên máy này
+          </p>
+        </div>
       </div>
 
-      {recording ? (
-        <p className="flex items-center gap-2 text-base font-bold tabular-nums" data-testid="rec-indicator">
-          <span aria-hidden="true" className="inline-block size-3 rounded-full bg-bad" />
-          <span role="status">Đang ghi</span>
-          <span aria-hidden="true">
-            {fmt(rec.elapsedMs)} / {fmt(maxMs)}
-          </span>
-        </p>
+      {saved ? (
+        <div className="flex flex-wrap items-center gap-3">
+          <Button variant="secondary" disabled={recording} aria-pressed={playing === "mine"} onClick={onListen}>
+            <span aria-hidden="true">{playing === "mine" ? "■" : "▶"}</span>
+            {playing === "mine" ? "Dừng nghe" : "Nghe lại"}
+          </Button>
+          {showCompare ? (
+            <Button variant="secondary" disabled={recording} aria-pressed={playing === "compare"} onClick={onCompare}>
+              <span aria-hidden="true">{playing === "compare" ? "■" : "⇄"}</span>
+              {playing === "compare" ? "Dừng so sánh" : "So sánh"}
+            </Button>
+          ) : null}
+          <Button variant="ghost" disabled={recording} onClick={() => void onDelete()}>
+            Xóa bản ghi
+          </Button>
+        </div>
       ) : null}
 
       {rec.error ? <Notice tone={rec.state === "error" ? "error" : "warn"}>{rec.error}</Notice> : null}
       {notice ? <Notice tone="info">{notice}</Notice> : null}
-
-      <p className="text-[14px] leading-[1.5] text-ink-2">Bản ghi chỉ lưu trên máy này, không tải lên.</p>
     </div>
   );
 }

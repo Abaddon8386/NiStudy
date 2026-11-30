@@ -1,3 +1,4 @@
+import { Art } from "@/components/art/Art";
 import type { QuizScore } from "@/lib/domain/quiz";
 import { Button } from "@/ui/Button";
 import { Card } from "@/ui/Card";
@@ -5,10 +6,11 @@ import { Notice } from "@/ui/Notice";
 import { Seal } from "@/ui/Seal";
 import { CountUp } from "@/ui/motion/CountUp";
 import { Reveal } from "@/ui/motion/Reveal";
+import "@/components/review/celebrate.css";
 
 export type SaveState = "saving" | "saved" | "failed";
 
-/** Kết quả trắc nghiệm (S-11): điểm lớn trong khối sand (dấu triện khi đúng hết), XP, câu sai kèm đáp án đúng. */
+/** Kết quả trắc nghiệm (S-11): điểm lớn trong khối seal (ăn mừng nhẹ khi đúng hết), XP, câu sai kèm đáp án đúng. */
 export function QuizResult({
   score,
   save,
@@ -27,21 +29,28 @@ export function QuizResult({
       tabIndex={-1}
       className="mx-auto flex min-h-dvh w-full max-w-[440px] flex-col bg-paper px-4 py-8 lg:max-w-[640px] lg:bg-ground lg:px-0"
     >
-      <h1 className="text-[40px] leading-[1.15] font-extrabold">Xong bài</h1>
-      <Card tone="sand" className="relative mt-5 p-6 text-center">
-        {perfect ? <Seal char="満" size={72} rotate={-8} stamp className="absolute -top-4 -right-2" /> : null}
-        <p className="text-[72px] leading-none font-extrabold" data-testid="quiz-score">
+      <section className="relative overflow-hidden rounded-[32px] bg-seal p-6 text-paper lg:p-8">
+        <div aria-hidden="true" className="celebrate">
+          {perfect
+            ? [8, 22, 36, 50, 64, 78, 92].map((l, i) => (
+                <span key={l} className={`confetti ${i % 2 ? "confetti-marker" : "confetti-paper"}`} style={{ left: `${l}%`, animationDelay: `${i * 40}ms` }} />
+              ))
+            : null}
+        </div>
+        <Art scene="trac-nghiem" className="art-fade-b -mx-6 -mt-6 mb-4 h-[112px] lg:-mx-8 lg:-mt-8 lg:h-[150px]" />
+        {perfect ? <Seal char="満" size={72} rotate={-8} stamp className="absolute top-4 right-4 !bg-paper !text-seal" /> : null}
+        <h1 className="relative text-[32px] leading-[1.15] font-extrabold">Xong bài</h1>
+        <p className="relative mt-3 text-[88px] leading-none font-extrabold tabular-nums" data-testid="quiz-score">
           <CountUp value={score.correct} />/{score.total}
         </p>
-        <p className="mt-2 text-[18px] text-ink-2">câu đúng</p>
-        <p className="mt-3 inline-block rounded-full bg-marker px-4 py-1 text-[20px] font-bold" data-testid="quiz-xp">
+        <p className="relative mt-2 text-[18px]">câu đúng</p>
+        <p className="relative mt-4 inline-block rounded-full bg-marker px-4 py-1 text-[20px] font-bold text-ink" data-testid="quiz-xp">
           +{score.correct} XP
         </p>
-      </Card>
+      </section>
 
-      <div data-testid="save-status" className="mt-4 min-h-12">
+      <div data-testid="save-status" role="status" className="mt-4 empty:mt-0">
         {save === "saving" ? <Notice tone="info">Đang lưu kết quả…</Notice> : null}
-        {save === "saved" ? <Notice tone="success">Đã lưu.</Notice> : null}
         {save === "failed" ? (
           <Notice tone="error">
             <span className="flex flex-wrap items-center gap-3">

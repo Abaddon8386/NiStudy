@@ -16,14 +16,15 @@ import { deleteSnapshot, loadSnapshot, saveSnapshot } from "@/lib/offline/db";
 import { useOnline } from "@/lib/offline/network-status";
 import { speak, speechTextForCard, useAutoSpeak, useJapaneseVoice } from "@/lib/speech";
 import { CardBack, CardFront } from "./card-faces";
+import { KindBand } from "./kind-band";
 import { ReviewSummary } from "./review-summary";
 import { Notice } from "@/ui/Notice";
 import { RatingButton } from "@/ui/RatingButton";
 
 const RATING_LABELS: { rating: FsrsRating; label: string }[] = [
-  { rating: 1, label: "Lại" },
-  { rating: 2, label: "Khó" },
-  { rating: 3, label: "Được" },
+  { rating: 1, label: "Quên" },
+  { rating: 2, label: "Khó nhớ" },
+  { rating: 3, label: "Nhớ" },
   { rating: 4, label: "Dễ" },
 ];
 
@@ -302,9 +303,8 @@ export function ReviewSession() {
   }
 
   const total = s.cards.length;
-  const remaining = total - s.index - 1; // thẻ còn lại sau thẻ này: quyết định số lớp "chồng thẻ" phía sau
-  const face = "flip-face flex flex-col rounded-[32px] border-2 border-ink bg-paper p-6 lg:p-10";
-  const layer = "pointer-events-none absolute inset-x-0 top-0 bottom-5 origin-bottom rounded-[32px] border-2 border-ink bg-paper";
+  const face = "flip-face flex flex-col overflow-hidden rounded-[32px] border-2 border-ink bg-paper";
+  const body = "flex flex-1 flex-col p-6 lg:p-10";
   return (
     <main id="noi-dung" tabIndex={-1} className={shell}>
       <h1 className="sr-only">Phiên ôn</h1>
@@ -337,36 +337,42 @@ export function ReviewSession() {
         </p>
       </header>
 
-      <div className="relative mt-4 flex min-h-[420px] flex-1 flex-col pb-5 lg:min-h-[520px]">
-        {remaining >= 2 ? <div aria-hidden="true" className={`${layer} translate-y-5 scale-[0.92]`} /> : null}
-        {remaining >= 1 ? <div aria-hidden="true" className={`${layer} translate-y-2.5 scale-[0.96]`} /> : null}
+      <div className="relative mt-4 flex min-h-[420px] flex-1 flex-col lg:min-h-[520px]">
         {card.isNew ? (
-          <span className="absolute top-4 left-4 z-20 rounded-lg bg-marker px-2 py-0.5 text-sm font-bold">Thẻ mới</span>
+          <span className="absolute top-2 right-4 z-20 rounded-lg bg-paper px-2 py-0.5 text-[14px] font-bold text-ink lg:right-6">
+            Thẻ mới
+          </span>
         ) : null}
         <div key={cardKey} className="flip-card card-in relative z-10 flex-1">
           <div className="flip-inner" data-flipped={flipped}>
             <div className={face} data-active={!flipped} inert={flipped} aria-hidden={flipped}>
-              <CardFront card={card} flipRef={flipBtn} onFlip={flip} />
+              <KindBand card={card} />
+              <div className={body}>
+                <CardFront card={card} flipRef={flipBtn} onFlip={flip} />
+              </div>
             </div>
             <div
               ref={backRef}
               tabIndex={-1}
               role="group"
               aria-label="Mặt sau của thẻ"
-              className={`${face} flip-back focus:outline-none`}
+              className={`${face} flip-back focus-visible:outline-none!`}
               data-active={flipped}
               inert={!flipped}
               aria-hidden={!flipped}
             >
-              <CardBack card={card} />
+              <KindBand card={card} />
+              <div className={body}>
+                <CardBack card={card} />
+              </div>
             </div>
           </div>
         </div>
       </div>
 
-      <div className="mt-1 min-h-[76px]">
+      <div className="mt-4 min-h-[144px] sm:min-h-[68px]">
         {flipped ? (
-          <div className="rating-in grid grid-cols-4 gap-2">
+          <div className="rating-in grid grid-cols-2 gap-2 sm:grid-cols-4">
             {RATING_LABELS.map(({ rating, label }) => (
               <RatingButton
                 key={rating}
@@ -379,9 +385,9 @@ export function ReviewSession() {
           </div>
         ) : null}
       </div>
-      <p className="mt-3 hidden text-center text-sm text-ink-2 lg:block" data-testid="shortcut-hint">
+      <p className="mt-3 hidden text-center text-[14px] text-ink-2 md:block" data-testid="shortcut-hint">
         Phím tắt: <kbd className="font-sans font-bold">Space</kbd> lật thẻ · <kbd className="font-sans font-bold">1</kbd>{" "}
-        Lại · <kbd className="font-sans font-bold">2</kbd> Khó · <kbd className="font-sans font-bold">3</kbd> Được ·{" "}
+        Quên · <kbd className="font-sans font-bold">2</kbd> Khó nhớ · <kbd className="font-sans font-bold">3</kbd> Nhớ ·{" "}
         <kbd className="font-sans font-bold">4</kbd> Dễ
       </p>
     </main>

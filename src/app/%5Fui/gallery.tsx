@@ -1,6 +1,8 @@
 "use client";
 
 import { useState } from "react";
+import { Art } from "@/components/art/Art";
+import { SKILLS } from "@/ui/skills";
 import { Button } from "@/ui/Button";
 import { Card } from "@/ui/Card";
 import { ChipGroup } from "@/ui/ChipGroup";
@@ -36,6 +38,15 @@ export function UiGallery() {
         <Seal char="学" size={48} rotate={-8} />
         <Seal char="日" size={24} />
       </div>
+
+      <SectionTitle>Tranh kỹ năng</SectionTitle>
+      <ul className="m-0 grid list-none gap-3 p-0">
+        {SKILLS.map((s) => (
+          <li key={s.id}>
+            <Art scene={s.id} className="aspect-[5/3] rounded-[22px]" />
+          </li>
+        ))}
+      </ul>
 
       <SectionTitle>Nút</SectionTitle>
       <div className="flex flex-col items-start gap-3">

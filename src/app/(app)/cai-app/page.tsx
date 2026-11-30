@@ -11,7 +11,7 @@ export default function InstallPage() {
         title="Cài ứng dụng"
         mark="ứng dụng"
         back={{ href: "/cai-dat", label: "Cài đặt" }}
-        meta="Đặt Nihongo lên màn hình chính để mở nhanh, không cần gõ địa chỉ."
+        meta="Mở nhanh từ màn hình chính."
       />
       <InstallGuide />
     </main>

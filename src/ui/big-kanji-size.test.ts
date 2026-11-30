@@ -4,7 +4,7 @@ import { bigKanjiSize } from "./big-kanji-size";
 describe("bigKanjiSize", () => {
   it("một chữ dùng cỡ tối đa của từng chỗ", () => {
     expect(bigKanjiSize("学", "front")).toBe(160);
-    expect(bigKanjiSize("学", "back")).toBe(96);
+    expect(bigKanjiSize("学", "back")).toBe(120);
     expect(bigKanjiSize("学", "quiz")).toBe(144);
   });
   it("co lại khi từ dài hơn và không bao giờ vượt bề ngang 280px", () => {

@@ -122,7 +122,7 @@ test.describe("phát âm tiếng Nhật (FR-C1, FR-C2)", () => {
     await fakeSpeech(page, [{ name: "English", lang: "en-US" }], true);
     await openReview(page);
     await page.keyboard.press("Space");
-    await expect(page.getByRole("button", { name: /^Được/ })).toBeVisible();
+    await expect(page.getByRole("button", { name: /^Nhớ/ })).toBeVisible();
     await expect(page.getByRole("button", { name: /Phát âm/ })).toHaveCount(0);
     expect(await spoken(page)).toEqual([]);
 

@@ -8,7 +8,9 @@ import { Card } from "@/ui/Card";
 import { EmptyState } from "@/ui/EmptyState";
 import { Notice } from "@/ui/Notice";
 import { Ruby } from "@/ui/Ruby";
-import { SectionTitle } from "@/ui/SectionTitle";
+import { Fold } from "@/ui/Fold";
+import { LessonHero, heroButtonVariant } from "@/ui/LessonHero";
+import { ToggleChip } from "@/ui/ToggleChip";
 import { SpeakButton } from "@/ui/SpeakButton";
 import { speak, stopSpeaking, useJapaneseVoice } from "@/lib/speech";
 import { FURIGANA_KEY, TRANSLATION_KEY, readFlag, writeFlag } from "./flags";
@@ -44,10 +46,10 @@ function ListenAll({ passage }: { passage: ReadingPassage }) {
   const text = passage.paragraphs.map((p) => p.map(sentenceText).join("")).join("\n");
   return (
     <Button
-      variant="secondary"
+      variant={heroButtonVariant("doc")}
+      size="lg"
       aria-pressed={playing}
       data-playing={playing ? "true" : "false"}
-      className={playing ? "!bg-marker" : undefined}
       onClick={() => {
         if (playing) {
           stopSpeaking();
@@ -112,38 +114,33 @@ function Body({ passage, prev, next }: { passage: ReadingPassage; prev: ReadingL
         Về danh sách
       </Button>
       <div className="mx-auto w-full lg:max-w-[760px]">
-        <div className="rounded-[28px] bg-teal p-6 text-white lg:p-8">
-          <p className="text-[14px] font-bold tracking-wide">
-            {passage.level} · Bài {passage.sort} · {passage.topic}
-          </p>
-          <h1 className="mt-3 text-[32px] leading-[1.8] font-extrabold [overflow-wrap:anywhere] lg:text-[40px]">
-            <Ruby text={passage.titleRuby || passage.titleJa} hide={!showRuby} />
-          </h1>
-          <p className="mt-2 text-[20px] leading-[1.35] font-semibold">{passage.title}</p>
-        </div>
+        <LessonHero
+          skill="doc"
+          ruby
+          eyebrow={`${passage.level} · Bài ${passage.sort} · ${passage.topic}`}
+          title={<Ruby text={passage.titleRuby || passage.titleJa} hide={!showRuby} />}
+          subtitle={passage.title}
+        >
+          <ListenAll passage={passage} />
+        </LessonHero>
 
         <div role="group" aria-label="Tùy chọn đọc" className="mt-5 flex flex-wrap gap-3">
-          <Button
-            variant="secondary"
-            aria-pressed={showRuby}
-            onClick={() => {
+          <ToggleChip
+            label="Furigana"
+            pressed={showRuby}
+            onToggle={() => {
               writeFlag(FURIGANA_KEY, !showRuby);
               setShowRuby(!showRuby);
             }}
-          >
-            Furigana: {showRuby ? "Bật" : "Tắt"}
-          </Button>
-          <Button
-            variant="secondary"
-            aria-pressed={showVi}
-            onClick={() => {
+          />
+          <ToggleChip
+            label="Bản dịch"
+            pressed={showVi}
+            onToggle={() => {
               writeFlag(TRANSLATION_KEY, !showVi);
               setShowVi(!showVi);
             }}
-          >
-            Bản dịch: {showVi ? "Bật" : "Tắt"}
-          </Button>
-          <ListenAll passage={passage} />
+          />
         </div>
         <p className="mt-2 text-[14px] text-ink-2">Chạm vào một câu để xem hoặc ẩn bản dịch của câu đó.</p>
 
@@ -158,24 +155,25 @@ function Body({ passage, prev, next }: { passage: ReadingPassage; prev: ReadingL
         </section>
 
         {passage.glossary.length > 0 ? (
-          <section aria-labelledby="r-glossary" className="mt-10">
-            <SectionTitle id="r-glossary">Từ vựng trong bài</SectionTitle>
-            <ul className="m-0 mt-4 grid list-none grid-cols-1 gap-2 p-0 sm:grid-cols-2">
-              {passage.glossary.map((g, i) => (
-                <li key={i} className="rounded-[16px] bg-sand px-4 py-3 lg:bg-paper lg:outline-2 lg:outline-hair">
-                  <span lang="ja" className="font-jp text-[22px] leading-[1.4] font-bold">
-                    {g.word}
-                  </span>
-                  {g.reading && g.reading !== g.word ? (
-                    <span lang="ja" className="font-jp ml-2 text-base text-ink-2">
-                      {g.reading}
+          <div className="mt-8">
+            <Fold id="r-glossary" title="Từ vựng trong bài" hint={`${passage.glossary.length} từ`}>
+              <ul className="m-0 mt-1 mb-3 grid list-none grid-cols-1 gap-2 p-0 sm:grid-cols-2">
+                {passage.glossary.map((g, i) => (
+                  <li key={i} className="rounded-[16px] bg-sand px-4 py-3 lg:bg-paper lg:outline-2 lg:outline-hair">
+                    <span lang="ja" className="font-jp text-[22px] leading-[1.4] font-bold">
+                      {g.word}
                     </span>
-                  ) : null}
-                  <span className="block text-base">{g.vi}</span>
-                </li>
-              ))}
-            </ul>
-          </section>
+                    {g.reading && g.reading !== g.word ? (
+                      <span lang="ja" className="font-jp ml-2 text-base text-ink-2">
+                        {g.reading}
+                      </span>
+                    ) : null}
+                    <span className="block text-base">{g.vi}</span>
+                  </li>
+                ))}
+              </ul>
+            </Fold>
+          </div>
         ) : null}
 
         {passage.questions.length > 0 ? (

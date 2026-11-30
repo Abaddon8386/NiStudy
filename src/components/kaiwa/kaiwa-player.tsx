@@ -5,7 +5,10 @@ import { rubyToReading } from "@/ui/ruby-parse";
 import { Button } from "@/ui/Button";
 import { Card } from "@/ui/Card";
 import { Notice } from "@/ui/Notice";
+import { LessonHero, heroButtonVariant } from "@/ui/LessonHero";
 import { Ruby } from "@/ui/Ruby";
+import { SpeedChips } from "@/ui/SpeedChips";
+import { ToggleChip } from "@/ui/ToggleChip";
 import { SpeakButton } from "@/ui/SpeakButton";
 import { speak, stopSpeaking, useJapaneseVoice } from "@/lib/speech";
 import { SPEED_RATE, type ListeningSpeed } from "@/lib/learning/listening";
@@ -53,6 +56,9 @@ export function KaiwaPlayer({ script, renderRecord }: { script: KaiwaScript; ren
   const alive = useRef(true);
   const savedRef = useRef(false);
   const startedRef = useRef(false);
+  // Khi một nút/khối vừa bấm biến mất (Bắt đầu, Tiếp, phương án đúng) focus phải vào nội dung mới,
+  // không để rơi về đầu trang (làm lộ liên kết "Bỏ qua tới nội dung chính").
+  const [focusReq, setFocusReq] = useState(0);
 
   useEffect(() => {
     alive.current = true;
@@ -75,6 +81,11 @@ export function KaiwaPlayer({ script, renderRecord }: { script: KaiwaScript; ren
       if (uid) saveKaiwaDone(uid, script.id, result);
     });
   }, [finished, firstTry, total, script.id]);
+
+  useEffect(() => {
+    if (focusReq === 0) return;
+    document.querySelector<HTMLElement>("[data-kw-focus]")?.focus({ preventScroll: true });
+  }, [focusReq, shown, choosing, started, finished]);
 
   // Khung chat luôn cuộn tới lượt mới nhất.
   useEffect(() => {
@@ -105,6 +116,7 @@ export function KaiwaPlayer({ script, renderRecord }: { script: KaiwaScript; ren
   }
 
   function start() {
+    setFocusReq((n) => n + 1);
     startedRef.current = true;
     setStarted(true);
     reveal(0);
@@ -120,12 +132,14 @@ export function KaiwaPlayer({ script, renderRecord }: { script: KaiwaScript; ren
       return;
     }
     setLastFeedback({ ok: true, text: opt.feedback_vi });
+    setFocusReq((n) => n + 1);
     say(opt.ruby || opt.ja);
     setShown(turnIndex + 1);
     setChoosing(null);
   }
 
   function restart() {
+    setFocusReq((n) => n + 1);
     stopSpeaking();
     savedRef.current = false;
     startedRef.current = false;
@@ -151,24 +165,32 @@ export function KaiwaPlayer({ script, renderRecord }: { script: KaiwaScript; ren
         Về danh sách
       </Button>
       <div className="mx-auto w-full lg:max-w-[760px]">
-        <div className="rounded-[28px] bg-teal p-6 text-white lg:p-8">
-          <p className="text-[14px] font-bold tracking-wide">
-            {script.level} · Kaiwa {script.sort}
-          </p>
-          <h1 className="mt-3 text-[32px] leading-[1.8] font-extrabold [overflow-wrap:anywhere] lg:text-[40px]">
-            <Ruby text={script.titleRuby || script.titleJa} hide={!showRuby} />
-          </h1>
-          <p className="mt-2 text-[20px] leading-[1.35] font-semibold">{script.title}</p>
-        </div>
-
-        <p className="mt-5 text-base">
-          <span className="font-bold">Bối cảnh: </span>
-          {script.sceneVi}
-        </p>
-        <p className="mt-1 text-base">
-          <span className="font-bold">Vai của bạn: </span>
-          {script.roleVi}
-        </p>
+        <LessonHero
+          skill="kaiwa"
+          ruby
+          eyebrow={`${script.level} · Kaiwa ${script.sort}`}
+          title={<Ruby text={script.titleRuby || script.titleJa} hide={!showRuby} />}
+          subtitle={script.title}
+        >
+          <div className="flex w-full flex-col gap-1">
+            <p className="text-base">
+              <span className="font-bold">Bối cảnh: </span>
+              {script.sceneVi}
+            </p>
+            <p className="text-base">
+              <span className="font-bold">Vai của bạn: </span>
+              {script.roleVi}
+            </p>
+            {!started ? (
+              <div className="mt-4">
+                <Button size="lg" variant={heroButtonVariant("kaiwa")} data-kw-focus="" onClick={start}>
+                  <span aria-hidden="true">▶</span>
+                  Bắt đầu
+                </Button>
+              </div>
+            ) : null}
+          </div>
+        </LessonHero>
 
         {noVoice ? (
           <div className="mt-5">
@@ -179,68 +201,40 @@ export function KaiwaPlayer({ script, renderRecord }: { script: KaiwaScript; ren
           </div>
         ) : null}
 
-        <div role="group" aria-label="Tùy chọn hiển thị" className="mt-5 flex flex-wrap gap-3">
-          <Button
-            variant="secondary"
-            aria-pressed={showRuby}
-            onClick={() => {
+        <div role="group" aria-label="Tùy chọn hiển thị" className="mt-5 flex flex-wrap items-center gap-3">
+          <ToggleChip
+            label="Furigana"
+            pressed={showRuby}
+            onToggle={() => {
               writeFlag(FURIGANA_KEY, !showRuby);
               setShowRuby(!showRuby);
             }}
-          >
-            Furigana: {showRuby ? "Bật" : "Tắt"}
-          </Button>
-          <Button
-            variant="secondary"
-            aria-pressed={showVi}
-            onClick={() => {
+          />
+          <ToggleChip
+            label="Bản dịch"
+            pressed={showVi}
+            onToggle={() => {
               writeFlag(TRANSLATION_KEY, !showVi);
               setShowVi(!showVi);
             }}
-          >
-            Bản dịch: {showVi ? "Bật" : "Tắt"}
-          </Button>
+          />
           {!noVoice ? (
-            <div role="group" aria-label="Tốc độ đọc" className="flex gap-2">
-              {(["slow", "normal"] as const).map((v) => (
-                <Button
-                  key={v}
-                  variant="secondary"
-                  aria-pressed={speed === v}
-                  className={speed === v ? "!bg-marker" : undefined}
-                  onClick={() => {
-                    try {
-                      localStorage.setItem(SPEED_KEY, v);
-                    } catch {
-                      /* chỉ đổi trong phiên */
-                    }
-                    setSpeed(v);
-                  }}
-                >
-                  {v === "slow" ? `Chậm (${SPEED_RATE.slow})` : `Thường (${SPEED_RATE.normal})`}
-                </Button>
-              ))}
-            </div>
+            <SpeedChips
+              label="Tốc độ đọc"
+              value={speed}
+              onChange={(v) => {
+                try {
+                  localStorage.setItem(SPEED_KEY, v);
+                } catch {
+                  /* chỉ đổi trong phiên */
+                }
+                setSpeed(v);
+              }}
+            />
           ) : null}
         </div>
 
-        {!started ? (
-          <Card tone="sand" className="mt-6 flex flex-col items-start gap-3 lg:p-5">
-            <p className="text-base">
-              Bạn đóng vai <span className="font-bold">{me?.name_vi ?? "người học"}</span>
-              {other ? (
-                <>
-                  , nói chuyện với <span className="font-bold">{other.name_vi}</span>
-                </>
-              ) : null}
-              . Đến lượt bạn, chọn câu trả lời tự nhiên nhất trong 3 câu.
-            </p>
-            <Button size="lg" onClick={start}>
-              <span aria-hidden="true">▶</span>
-              Bắt đầu
-            </Button>
-          </Card>
-        ) : (
+        {started ? (
           <section aria-label="Hội thoại" className="mt-6 flex flex-col gap-3">
             {turns.slice(0, shown).map((t, i) => {
               const mine = t.speaker === "u";
@@ -259,7 +253,11 @@ export function KaiwaPlayer({ script, renderRecord }: { script: KaiwaScript; ren
                       <Ruby text={line.ruby || line.ja} hide={!showRuby} />
                     </p>
                     {showVi ? <p className="text-base text-ink-2">{line.vi}</p> : null}
-                    {mine && i === lastU && renderRecord ? <div className="mt-2">{renderRecord({ itemId: script.id, lineIndex: i, text: rubyToReading(line.ruby || line.ja), rate })}</div> : null}
+                    {mine && i === lastU && renderRecord ? (
+                      <div className="mt-2">
+                        {renderRecord({ itemId: script.id, lineIndex: i, text: rubyToReading(line.ruby || line.ja), rate })}
+                      </div>
+                    ) : null}
                   </div>
                   <SpeakButton text={rubyToReading(line.ruby || line.ja)} label={line.ja} pitch={PITCH} rate={rate} className="mt-1" />
                 </div>
@@ -273,7 +271,7 @@ export function KaiwaPlayer({ script, renderRecord }: { script: KaiwaScript; ren
                   const bad = wrong[choosing] ?? [];
                   const order = optionOrder(script.id, choosing, t.options.length);
                   return (
-                    <Card tone="outlined" className="!p-4" aria-label="Lượt của bạn">
+                    <Card tone="outlined" className="!p-4 outline-none" aria-label="Lượt của bạn" tabIndex={-1} data-kw-focus="">
                       <p className="text-base font-bold">Lượt của bạn: chọn câu trả lời</p>
                       <ul className="m-0 mt-3 flex list-none flex-col gap-3 p-0">
                         {order.map((oi) => {
@@ -286,12 +284,15 @@ export function KaiwaPlayer({ script, renderRecord }: { script: KaiwaScript; ren
                                 aria-disabled={isBad}
                                 aria-describedby={isBad ? `kw-fb-${oi}` : undefined}
                                 onClick={() => (isBad ? undefined : pick(choosing, oi))}
-                                className={`press flex min-h-11 w-full items-start gap-2 rounded-[18px] border-2 px-4 py-3 text-left ${
+                                className={`press flex min-h-11 w-full items-start gap-3 rounded-[18px] border-2 px-4 py-3 text-left ${
                                   isBad ? "border-bad bg-paper text-ink-2" : "border-ink bg-paper hover:bg-sand"
                                 }`}
                               >
                                 {isBad ? (
-                                  <span aria-hidden="true" className="mt-1 text-bad font-bold">
+                                  <span
+                                    aria-hidden="true"
+                                    className="mt-2 flex size-6 shrink-0 items-center justify-center rounded-full bg-bad text-[14px] leading-none font-bold text-white"
+                                  >
                                     ✕
                                   </span>
                                 ) : null}
@@ -321,18 +322,29 @@ export function KaiwaPlayer({ script, renderRecord }: { script: KaiwaScript; ren
               : null}
 
             {choosing === null && lastFeedback?.ok && lastU === shown - 1 ? (
-              <Notice tone="success">{lastFeedback.text}</Notice>
+              <Notice tone="success">
+                <span className="font-bold text-good">Đúng rồi. </span>
+                {lastFeedback.text}
+              </Notice>
             ) : null}
 
             {choosing === null && shown < turns.length ? (
-              <Button className="self-end" size="lg" onClick={() => reveal(shown)}>
+              <Button
+                className="self-end"
+                size="lg"
+                data-kw-focus=""
+                onClick={() => {
+                  setFocusReq((n) => n + 1);
+                  reveal(shown);
+                }}
+              >
                 Tiếp
                 <span aria-hidden="true">→</span>
               </Button>
             ) : null}
 
             {finished ? (
-              <Card tone="hero" className="mt-2" aria-label="Tổng kết">
+              <Card tone="hero" className="mt-2 outline-none" aria-label="Tổng kết" tabIndex={-1} data-kw-focus="">
                 <h2 className="text-[24px] font-extrabold">Hoàn thành!</h2>
                 <p className="mt-2 text-[20px] font-semibold">
                   Đúng ngay lần đầu: {firstTry}/{total} lượt
@@ -347,9 +359,10 @@ export function KaiwaPlayer({ script, renderRecord }: { script: KaiwaScript; ren
                 </div>
               </Card>
             ) : null}
-            <div id="kw-end" />
+            {/* Chừa chỗ dưới cho thanh điều hướng cố định của điện thoại khi cuộn tới lượt mới. */}
+            <div id="kw-end" className="scroll-mb-32 lg:scroll-mb-8" />
           </section>
-        )}
+        ) : null}
       </div>
     </main>
   );

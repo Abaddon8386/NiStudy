@@ -3,6 +3,7 @@
 import Link from "next/link";
 import type { CSSProperties } from "react";
 import { useCallback, useEffect, useRef, useState } from "react";
+import { Art } from "@/components/art/Art";
 import { loadDashboard } from "@/lib/learning/dashboard";
 import { usePendingCount } from "@/lib/learning/outbox";
 import {
@@ -17,6 +18,8 @@ import { Card } from "@/ui/Card";
 import { Mark } from "@/ui/Mark";
 import { Notice } from "@/ui/Notice";
 import { CountUp } from "@/ui/motion/CountUp";
+import { SkillTile } from "@/ui/SkillTile";
+import { skillById, type SkillId } from "@/ui/skills";
 import { Reveal } from "@/ui/motion/Reveal";
 import { useInView } from "@/ui/motion/use-in-view";
 import "./dashboard.css";
@@ -84,11 +87,16 @@ function Skeleton() {
   const bone = "rounded-[28px] bg-hair";
   return (
     <div aria-busy="true" aria-label="Đang tải số liệu" className="grid grid-cols-2 gap-4 lg:grid-cols-12 lg:gap-6">
-      <div className={`${bone} col-span-2 h-[316px] lg:col-span-8 lg:h-[380px]`} />
-      <div className={`${bone} col-span-2 h-[372px] lg:col-span-4 lg:h-[380px]`} />
+      <div className={`${bone} col-span-2 h-[316px] lg:col-span-8 lg:row-start-1 lg:h-[380px]`} />
+      <div className="col-span-2 grid grid-cols-3 gap-3 lg:col-span-12 lg:row-start-2 lg:grid-cols-6 lg:gap-6">
+        {Array.from({ length: 6 }, (_, i) => (
+          <div key={i} className="h-[112px] rounded-[22px] bg-hair lg:h-[152px]" />
+        ))}
+      </div>
+      <div className={`${bone} col-span-2 h-[372px] lg:col-span-4 lg:col-start-9 lg:row-start-1 lg:h-[380px]`} />
       <div className="h-[132px] rounded-[22px] bg-hair lg:col-span-4 lg:h-[148px]" />
       <div className="h-[132px] rounded-[22px] bg-hair lg:col-span-4 lg:h-[148px]" />
-      <div className="col-span-2 h-16 rounded-full bg-hair lg:col-span-4 lg:h-[148px] lg:rounded-[28px]" />
+      <div className="col-span-2 h-24 rounded-[22px] bg-hair lg:col-span-4 lg:h-[148px]" />
     </div>
   );
 }
@@ -125,22 +133,16 @@ function SealGlyph({ className, style, fresh }: { className: string; style?: CSS
   );
 }
 
-function HeroDeco() {
-  return (
-    <>
-      <span aria-hidden="true" className="dash-deco dash-waves" />
-      {/* Chữ vẽ bằng ::before (không phải nút văn bản) để công cụ đo tương phản bỏ qua phần trang trí. */}
-      <span aria-hidden="true" lang="ja" className="dash-deco dash-kanji font-kanji" />
-    </>
-  );
+function HeroDeco({ narrow = false }: { narrow?: boolean }) {
+  return <Art scene="on-tap" className="art-fade-hero dash-art" narrow={narrow} />;
 }
 
 function Hero({ view, studiedToday, fresh }: { view: DashboardView; studiedToday: boolean; fresh: boolean }) {
   if (view.done) {
     return (
-      <Reveal as="section" index={0} aria-label="Ôn hôm nay" className="col-span-2 lg:col-span-8">
+      <Reveal as="section" index={0} aria-label="Ôn hôm nay" className="col-span-2 lg:col-span-8 lg:col-start-1 lg:row-start-1">
         <Card tone="hero" className="dash-hero flex h-full flex-col gap-6 lg:flex-row lg:items-center lg:gap-10 lg:p-10">
-          <HeroDeco />
+          <HeroDeco narrow />
           {studiedToday ? (
             <span
               aria-hidden="true"
@@ -169,14 +171,14 @@ function Hero({ view, studiedToday, fresh }: { view: DashboardView; studiedToday
 
   const p = view.newProgress;
   return (
-    <Reveal as="section" index={0} aria-label="Ôn hôm nay" className="col-span-2 lg:col-span-8">
+    <Reveal as="section" index={0} aria-label="Ôn hôm nay" className="col-span-2 lg:col-span-8 lg:col-start-1 lg:row-start-1">
       <Card tone="hero" className="dash-hero flex h-full flex-col lg:p-10">
         <HeroDeco />
         <div className="flex items-center gap-4">
           <p className="text-[96px] leading-[0.9] font-extrabold tracking-[-2px] tabular-nums lg:text-[120px]">
             <CountUp value={view.dueToday} />
           </p>
-          <p className="max-w-[7ch] text-[20px] leading-[1.25] font-medium lg:text-[24px]">thẻ đến hạn</p>
+          <p className="max-w-[12ch] text-[20px] leading-[1.25] font-medium lg:text-[24px]">thẻ cần ôn</p>
         </div>
         <p className="mt-3 text-[18px] font-bold tabular-nums">+ {nf.format(view.newRemaining)} thẻ mới</p>
         <div className="mt-3 max-w-[440px]">
@@ -199,7 +201,7 @@ function StudyDays({ d, today, fresh }: { d: DashboardData; today: string; fresh
   const grid = d.studyDays ? studyGrid(d.studyDays, today, d.studiedToday) : null;
   let s = 0;
   return (
-    <Reveal as="section" index={1} aria-labelledby="blk-days" className="dash-days col-span-2 lg:col-span-4">
+    <Reveal as="section" index={1} aria-labelledby="blk-days" className="dash-days col-span-2 lg:col-span-4 lg:col-start-9 lg:row-start-1">
       <Card tone="outlined" className="flex h-full flex-col p-5 lg:p-6">
         <h2 id="blk-days" className="sr-only">
           Ngày học
@@ -253,7 +255,7 @@ function StudyDays({ d, today, fresh }: { d: DashboardData; today: string; fresh
 function ExamTile({ view, d }: { view: DashboardView; d: DashboardData }) {
   const level = d.level;
   const exam = view.exam;
-  const tile = "flex h-full flex-col justify-between tabular-nums lg:p-6";
+  const tile = "flex h-full flex-col justify-between gap-2 tabular-nums lg:p-6";
   const label = "text-[14px] leading-[1.3] text-ink-2";
   const name = `Thi JLPT${level ? ` ${level}` : ""}`;
   if (!exam) {
@@ -279,11 +281,11 @@ function ExamTile({ view, d }: { view: DashboardView; d: DashboardData }) {
         </h2>
         {exam.kind === "days" && (
           <>
-            <p className="text-[40px] leading-[1.15] font-extrabold">
+            <p className="text-[44px] leading-none font-extrabold lg:text-[64px]">
               <CountUp value={exam.days} />
-              <small className="ml-1.5 text-base font-normal">ngày</small>
+              <small className="ml-1.5 text-[18px] font-medium">ngày</small>
             </p>
-            <p className={label}>{fmtDate(d.examDate ?? "", { day: "numeric", month: "numeric", year: "numeric" })}</p>
+            <p className="text-base leading-[1.3] font-medium">{fmtDate(d.examDate ?? "", { day: "numeric", month: "numeric", year: "numeric" })}</p>
           </>
         )}
         {exam.kind === "today" && <p className="text-[32px] leading-[1.15] font-extrabold">Hôm nay thi</p>}
@@ -303,95 +305,54 @@ function ExamTile({ view, d }: { view: DashboardView; d: DashboardData }) {
 function XpTile({ d }: { d: DashboardData }) {
   return (
     <Reveal as="section" index={3} aria-labelledby="blk-xp" className="lg:col-span-4">
-      <Card tone="sand" className="flex h-full flex-col justify-between tabular-nums lg:p-6">
+      <Card tone="sand" className="flex h-full flex-col justify-between gap-2 tabular-nums lg:p-6">
         <h2 id="blk-xp" className="text-[14px] leading-[1.3] text-ink-2">
           Điểm XP
         </h2>
-        <p className="text-[40px] leading-[1.15] font-extrabold">
+        <p className="text-[44px] leading-none font-extrabold lg:text-[64px]">
           <CountUp value={d.xpTotal} />
         </p>
-        <p className="text-[14px] leading-[1.3] text-ink-2">hôm nay +{nf.format(d.xpToday)}</p>
+        <p className="text-base leading-[1.3] font-medium">hôm nay +{nf.format(d.xpToday)}</p>
       </Card>
+    </Reveal>
+  );
+}
+
+const HOME_SKILLS: readonly SkillId[] = ["ngu-phap", "doc", "nghe", "noi", "kaiwa", "kana"];
+
+/** Hàng ô kỹ năng: ngay sau hero trên điện thoại (3 cột), một hàng 6 ô trên máy tính. */
+function SkillsRow() {
+  return (
+    <Reveal
+      as="section"
+      index={1}
+      aria-labelledby="blk-skills"
+      className="col-span-2 lg:col-span-12 lg:col-start-1 lg:row-start-2"
+    >
+      <h2 id="blk-skills" className="sr-only">
+        Kỹ năng
+      </h2>
+      <ul className="grid list-none grid-cols-3 gap-3 p-0 lg:grid-cols-6 lg:gap-6">
+        {HOME_SKILLS.map((id) => (
+          <li key={id} className="flex">
+            <SkillTile skill={skillById(id)} className="w-full" />
+          </li>
+        ))}
+      </ul>
     </Reveal>
   );
 }
 
 function QuizEntry() {
   return (
-    <Reveal index={4} className="col-span-2 lg:col-span-4">
-      <Link
-        href="/trac-nghiem"
-        className="dash-quiz flex min-h-16 w-full items-center justify-between gap-4 rounded-full border-2 border-ink bg-paper px-6 text-[18px] font-bold lg:h-full lg:flex-col lg:items-start lg:rounded-[28px] lg:p-6"
-      >
-        <span>Trắc nghiệm · 10 câu</span>
-        <span aria-hidden="true" className="text-[24px] leading-none lg:self-end lg:text-[32px]">
-          →
-        </span>
-      </Link>
-    </Reveal>
-  );
-}
-
-function GrammarEntry() {
-  return (
-    <Reveal index={5} className="col-span-2 lg:col-span-4">
-      <Link
-        href="/ngu-phap"
-        className="dash-quiz flex min-h-16 w-full items-center justify-between gap-4 rounded-full border-2 border-ink bg-paper px-6 text-[18px] font-bold"
-      >
-        <span>Ngữ pháp N5</span>
-        <span aria-hidden="true" className="text-[24px] leading-none">
-          →
-        </span>
-      </Link>
-    </Reveal>
-  );
-}
-
-function ReadingEntry() {
-  return (
-    <Reveal index={6} className="col-span-2 lg:col-span-4">
-      <Link
-        href="/doc"
-        className="dash-quiz flex min-h-16 w-full items-center justify-between gap-4 rounded-full border-2 border-ink bg-paper px-6 text-[18px] font-bold"
-      >
-        <span>Đọc hiểu</span>
-        <span aria-hidden="true" className="text-[24px] leading-none">
-          →
-        </span>
-      </Link>
-    </Reveal>
-  );
-}
-
-function ListeningEntry() {
-  return (
-    <Reveal index={7} className="col-span-2 lg:col-span-6">
-      <Link
-        href="/nghe"
-        className="dash-quiz flex min-h-16 w-full items-center justify-between gap-4 rounded-full border-2 border-ink bg-paper px-6 text-[18px] font-bold"
-      >
-        <span>Nghe hội thoại</span>
-        <span aria-hidden="true" className="text-[24px] leading-none">
-          →
-        </span>
-      </Link>
-    </Reveal>
-  );
-}
-
-function SpeakingEntry() {
-  return (
-    <Reveal index={8} className="col-span-2 lg:col-span-6">
-      <Link
-        href="/noi"
-        className="dash-quiz flex min-h-16 w-full items-center justify-between gap-4 rounded-full border-2 border-ink bg-paper px-6 text-[18px] font-bold"
-      >
-        <span>Luyện nói</span>
-        <span aria-hidden="true" className="text-[24px] leading-none">
-          →
-        </span>
-      </Link>
+    <Reveal index={4} className="col-span-2 flex lg:col-span-4">
+      <SkillTile
+        skill={skillById("trac-nghiem")}
+        label="Trắc nghiệm · 10 câu"
+        tagline="Thử sức nhanh, có chấm điểm"
+        taglineOnMobile
+        className="w-full max-lg:min-h-[96px] max-lg:flex-row max-lg:items-center max-lg:justify-start max-lg:gap-5"
+      />
     </Reveal>
   );
 }
@@ -476,14 +437,11 @@ export function Dashboard() {
       {view && d && loaded && (
         <div className="grid grid-cols-2 gap-4 lg:grid-cols-12 lg:gap-6">
           <Hero view={view} studiedToday={d.studiedToday} fresh={loaded.fresh} />
+          <SkillsRow />
           <StudyDays d={d} today={loaded.today} fresh={loaded.fresh} />
           <ExamTile view={view} d={d} />
           <XpTile d={d} />
           <QuizEntry />
-          <GrammarEntry />
-          <ReadingEntry />
-          <ListeningEntry />
-          <SpeakingEntry />
         </div>
       )}
 

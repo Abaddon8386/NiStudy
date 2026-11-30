@@ -63,6 +63,10 @@ test.describe("khởi đầu (S-05)", () => {
     await page.setViewportSize({ width: 375, height: 812 });
     await loginViaForm(page);
     await expect(page.getByRole("button", { name: "Bắt đầu học" })).toBeVisible();
+    // Đo tương phản ở trạng thái cuối: chờ các khối hiện dần (Reveal) xong.
+    await expect
+      .poll(() => page.$$eval("[data-motion].is-in", (els) => els.every((e) => getComputedStyle(e).opacity === "1")))
+      .toBe(true);
     const results = await new AxeBuilder({ page }).withTags(["wcag2a", "wcag2aa", "wcag21a", "wcag21aa"]).analyze();
     expect(results.violations.map((v) => `${v.id}: ${v.nodes.map((n) => n.target).join(" | ")}`)).toEqual([]);
     const overflow = await page.evaluate(() => document.documentElement.scrollWidth - document.documentElement.clientWidth);
@@ -161,7 +165,7 @@ test.describe("trình bày mới", () => {
     const backend = await mockLoggedInBackend(page, true);
     await loginViaForm(page);
     await page.getByRole("link", { name: "Cài đặt" }).click();
-    const sw = page.getByRole("switch", { name: "Đã biết kana" });
+    const sw = page.getByRole("switch", { name: "Bạn đã thuộc bảng chữ kana?" });
     await expect(sw).not.toBeChecked();
     await sw.focus();
     await page.keyboard.press("Space");

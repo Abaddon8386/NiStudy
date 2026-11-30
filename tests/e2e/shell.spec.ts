@@ -8,8 +8,10 @@ const kanaRows = [
   { id: "kana:hira:a", sort_order: 1, kana_details: { script: "hira", kana: "あ", romaji: "a", grp: "basic" } },
   { id: "kana:hira:ga", sort_order: 2, kana_details: { script: "hira", kana: "が", romaji: "ga", grp: "dakuten" } },
 ];
-const NAV_NAMES = ["Trang chính", "Ôn tập", "Trắc nghiệm", "Bảng kana", "Ngữ pháp", "Đọc", "Nghe", "Nói", "Cài đặt"];
-const BOTTOM_NAMES = ["Hôm nay", "Ôn tập", "Kiểm tra", "Kana"];
+const NAV_NAMES = ["Trang chính", "Ôn tập", "Trắc nghiệm", "Ngữ pháp", "Đọc", "Nghe", "Nói", "Kaiwa", "Bảng kana", "Cài đặt"];
+const BOTTOM_NAMES = ["Hôm nay", "Ôn tập", "Học", "Kiểm tra"];
+/** Mỗi mục điều hướng có một chữ Nhật (aria-hidden) đứng trước nhãn: so khớp phần đuôi là nhãn. */
+const endsWith = (names: string[]) => names.map((n) => new RegExp(`${n}$`));
 
 async function login(page: Page) {
   await mockLoggedInBackend(page);
@@ -29,11 +31,11 @@ const overflow = (page: Page) =>
 test.describe("khung điều hướng (máy tính 1280px)", () => {
   test.use({ viewport: { width: 1280, height: 800 } });
 
-  test("thanh bên có 9 mục, aria-current theo trang đang mở", async ({ page }) => {
+  test("thanh bên có 10 mục, aria-current theo trang đang mở", async ({ page }) => {
     await login(page);
     const nav = page.getByRole("navigation", { name: "Điều hướng chính" });
     await expect(nav).toHaveCount(1);
-    await expect(nav.getByRole("link")).toHaveText(NAV_NAMES);
+    await expect(nav.getByRole("link")).toHaveText(endsWith(NAV_NAMES));
     await expect(nav.getByRole("link", { name: "Trang chính" })).toHaveAttribute("aria-current", "page");
     await expect(nav.locator("[aria-current]")).toHaveCount(1);
     expect((await nav.boundingBox())?.width).toBeLessThanOrEqual(224);
@@ -61,10 +63,10 @@ test.describe("khung điều hướng (máy tính 1280px)", () => {
     const hint = page.getByTestId("shortcut-hint");
     await expect(hint).toBeVisible();
     await expect(hint).toContainText("Space");
-    await expect(hint).toContainText("Được");
+    await expect(hint).toContainText("Nhớ");
   });
 
-  for (const path of ["/", "/cai-dat", "/kana"]) {
+  for (const path of ["/", "/hoc", "/cai-dat", "/kana"]) {
     test(`axe ${path} không có vi phạm A/AA`, async ({ page }) => {
       await login(page);
       await page.goto(path);
@@ -94,7 +96,7 @@ test.describe("khung điều hướng (điện thoại 375px)", () => {
     await expect(nav).toHaveCount(1);
     await expect(nav).toBeVisible();
     const links = nav.getByRole("link");
-    await expect(links).toHaveText(BOTTOM_NAMES);
+    await expect(links).toHaveText(endsWith(BOTTOM_NAMES));
     for (const l of await links.all()) {
       const box = await l.boundingBox();
       expect(box?.height).toBeGreaterThanOrEqual(44);
@@ -104,7 +106,7 @@ test.describe("khung điều hướng (điện thoại 375px)", () => {
     await expect(page.getByRole("link", { name: "Cài đặt" })).toBeVisible();
     const navBox = await nav.boundingBox();
     expect(Math.round((navBox?.y ?? 0) + (navBox?.height ?? 0))).toBe(812);
-    for (const path of ["/", "/kana", "/cai-dat"]) {
+    for (const path of ["/", "/hoc", "/kana", "/cai-dat"]) {
       await page.goto(path);
       await expect(page.getByRole("heading", { level: 1 })).toBeVisible();
       expect(await overflow(page)).toBeLessThanOrEqual(0);

@@ -165,9 +165,11 @@ const axe = async (page: Page) => {
 const overflow = (page: Page) =>
   page.evaluate(() => document.documentElement.scrollWidth - document.documentElement.clientWidth);
 
+// Mỗi lần hiện một câu: chọn đáp án rồi bấm "Câu tiếp" (câu cuối thì dừng ở nút Nộp bài).
 async function answerAll(page: Page, picks: [string, string, string]) {
   for (let i = 0; i < 3; i++) {
     await page.getByRole("group", { name: `Đáp án câu ${i + 1}` }).getByRole("button", { name: new RegExp(picks[i]) }).click();
+    if (i < 2) await page.getByRole("button", { name: /^Câu tiếp/ }).click();
   }
 }
 
@@ -218,7 +220,7 @@ test("thanh bên có mục Đọc; lỗi tải có nút thử lại", async ({ p
   await expect(page.getByRole("button", { name: "Thử lại" })).toBeVisible();
 });
 
-test("trang chính có ô Đọc hiểu", async ({ page }) => {
+test("trang chính có ô kỹ năng Đọc", async ({ page }) => {
   await mockReading(page);
   await page.route("**/rest/v1/rpc/get_dashboard", (r) =>
     r.fulfill({
@@ -226,7 +228,7 @@ test("trang chính có ô Đọc hiểu", async ({ page }) => {
     }),
   );
   await loginViaForm(page);
-  await page.getByRole("link", { name: /Đọc hiểu/ }).click();
+  await page.getByRole("main").getByRole("link", { name: /^Đọc/ }).click();
   await expect(page).toHaveURL(/\/doc$/);
 });
 
@@ -252,8 +254,8 @@ test("trình đọc: furigana và bản dịch nhớ sau reload, chạm câu hi�
   await expect(page.locator("ruby")).toHaveCount(0);
 
   await page.reload();
-  await expect(page.getByRole("button", { name: /Bản dịch: Bật/ })).toBeVisible();
-  await expect(page.getByRole("button", { name: /Furigana: Tắt/ })).toBeVisible();
+  await expect(page.getByRole("button", { name: "Bản dịch" })).toHaveAttribute("aria-pressed", "true");
+  await expect(page.getByRole("button", { name: "Furigana" })).toHaveAttribute("aria-pressed", "false");
   await expect(page.getByText("Tôi là sinh viên.")).toBeVisible();
   await expect(page.locator("ruby")).toHaveCount(0);
   await expect(page.getByRole("heading", { name: "Từ vựng trong bài" })).toBeVisible();
@@ -329,8 +331,10 @@ test("trả lời 3 câu: chấm ngay, giải thích, RPC đúng tham số, làm
   const ctl = await mockReading(page);
   await loginViaForm(page);
   await page.goto("/doc/n5-a");
+  // Hiện từng câu: chưa chọn thì chưa qua được câu tiếp.
+  await expect(page.getByRole("button", { name: /^Câu tiếp/ })).toBeDisabled();
+  await expect(page.getByRole("group", { name: "Đáp án câu 2" })).toHaveCount(0);
   const submit = page.getByRole("button", { name: "Nộp bài" });
-  await expect(submit).toBeDisabled();
 
   // Câu 1 đúng (ベトナム), câu 2 sai (đáp án là にほん), câu 3 đúng (ちゅうごく).
   await answerAll(page, ["ベトナム", "ベトナム", "ちゅうごく"]);
@@ -340,14 +344,13 @@ test("trả lời 3 câu: chấm ngay, giải thích, RPC đúng tham số, làm
   await expect(page.getByText("Đúng 2/3 câu")).toBeVisible();
   await expect(page.getByText("Giải thích câu 1.")).toBeVisible();
   await expect(page.getByText("Giải thích câu 2.")).toBeVisible();
-  await expect(page.getByText("Đã lưu kết quả.")).toBeVisible();
-  expect(ctl.bodies).toHaveLength(1);
+  await expect.poll(() => ctl.bodies.length).toBe(1);
   expect(ctl.bodies[0].p_passage_id).toBe("n5-a");
   expect(ctl.bodies[0].p_study_date).toMatch(/^\d{4}-\d{2}-\d{2}$/);
   expect(ctl.bodies[0].p_answers).toEqual([0, 0, 2]);
 
   await page.getByRole("button", { name: "Làm lại" }).click();
-  await expect(page.getByRole("button", { name: "Nộp bài" })).toBeDisabled();
+  await expect(page.getByRole("button", { name: /^Câu tiếp/ })).toBeDisabled();
   await expect(page.getByText("Giải thích câu 1.")).toHaveCount(0);
 });
 
@@ -367,8 +370,8 @@ test("RPC lỗi: vẫn hiện kết quả, báo chưa lưu; thử lại gửi đ
   // Qua vài ngày rồi mới thử lại: ngày học vẫn là ngày lúc nộp.
   await page.evaluate(() => ((window as unknown as { __off: number }).__off = 3 * 86_400_000));
   await page.getByRole("button", { name: "Thử lại" }).click();
-  await expect(page.getByText("Đã lưu kết quả.")).toBeVisible();
-  expect(ctl.bodies).toHaveLength(2);
+  await expect(page.getByText("Chưa lưu được kết quả, cần mạng.")).toHaveCount(0);
+  await expect.poll(() => ctl.bodies.length).toBe(2);
   expect(ctl.bodies[1].p_study_date).toBe(ctl.bodies[0].p_study_date);
   expect(ctl.bodies[1].p_answers).toEqual(ctl.bodies[0].p_answers);
 });

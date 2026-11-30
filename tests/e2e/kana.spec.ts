@@ -37,11 +37,21 @@ for (const [w, h] of [
     const ka = await box("か, ka");
     const ya = await box("や, ya");
     const yo = await box("よ, yo");
-    expect(Math.abs(ka.x - a.x)).toBeLessThan(2); // か cùng cột あ, hàng dưới
-    expect(ka.y).toBeGreaterThan(a.y + 20);
-    expect(Math.abs(o.x - yo.x)).toBeLessThan(2); // お và よ cùng cột thứ 5
-    expect(Math.abs(ya.x - a.x)).toBeLessThan(2); // や ở cột 1, ゆ trống giữa や và よ
-    expect(yo.x - ya.x).toBeGreaterThan(ya.width * 3.5);
+    if (w >= 1024) {
+      // Máy tính: bảng xoay, mỗi cột một hàng vần (a-i-u-e-o đi xuống).
+      expect(Math.abs(ka.y - a.y)).toBeLessThan(2); // か cùng hàng あ, cột kế bên
+      expect(ka.x).toBeGreaterThan(a.x + 20);
+      expect(Math.abs(o.x - a.x)).toBeLessThan(2); // お cùng cột あ, hàng thứ 5
+      expect(o.y).toBeGreaterThan(a.y + 100);
+      expect(Math.abs(yo.x - ya.x)).toBeLessThan(2); // や và よ cùng cột, ゆ ở giữa
+      expect(yo.y).toBeGreaterThan(ya.y + ya.height * 1.5);
+    } else {
+      expect(Math.abs(ka.x - a.x)).toBeLessThan(2); // か cùng cột あ, hàng dưới
+      expect(ka.y).toBeGreaterThan(a.y + 20);
+      expect(Math.abs(o.x - yo.x)).toBeLessThan(2); // お và よ cùng cột thứ 5
+      expect(Math.abs(ya.x - a.x)).toBeLessThan(2); // や ở cột 1, ゆ trống giữa や và よ
+      expect(yo.x - ya.x).toBeGreaterThan(ya.width * 3.5);
+    }
     expect(a.width).toBeGreaterThanOrEqual(44);
     expect(a.height).toBeGreaterThanOrEqual(56);
 

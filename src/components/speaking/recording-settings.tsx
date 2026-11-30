@@ -60,9 +60,11 @@ export function RecordingSettings() {
             </Button>
           </div>
         ) : (
-          <Button variant="secondary" className="mt-4" disabled={!userId || !count} onClick={() => setConfirming(true)}>
-            Xóa mọi bản ghi âm trên máy này
-          </Button>
+          userId && count ? (
+            <Button variant="danger" className="mt-4" onClick={() => setConfirming(true)}>
+              Xóa mọi bản ghi âm trên máy này
+            </Button>
+          ) : null
         )}
       </Panel>
     </section>

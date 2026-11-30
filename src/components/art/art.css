@@ -1,0 +1,170 @@
+/*
+ * Tranh trang trí (src/components/art). Chuyển động chỉ dùng transform/opacity, chạy khi tranh trong
+ * khung nhìn (data-live); ngoài khung thì tạm dừng. Reduced-motion và html.low-power: tắt hẳn, tranh tĩnh.
+ */
+@layer components {
+  .art {
+    position: relative;
+    overflow: hidden;
+    pointer-events: none;
+    background: #2a2347;
+  }
+  .art-svg {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    display: block;
+  }
+  /* Mờ dần vào nền khối màu: trái (máy tính, tranh nằm bên phải chữ) hoặc đáy (điện thoại, dải phía trên). */
+  .art-fade-l {
+    -webkit-mask-image: linear-gradient(to right, transparent 0, #000 42%);
+    mask-image: linear-gradient(to right, transparent 0, #000 42%);
+  }
+  .art-fade-b {
+    -webkit-mask-image: linear-gradient(to bottom, #000 72%, transparent 100%);
+    mask-image: linear-gradient(to bottom, #000 72%, transparent 100%);
+  }
+  .art-fade-t {
+    -webkit-mask-image: linear-gradient(to top, #000 55%, transparent 100%);
+    mask-image: linear-gradient(to top, #000 55%, transparent 100%);
+  }
+  /* Hero: dải trên (mờ đáy) ở điện thoại, nửa phải (mờ trái) từ 1024px. */
+  .art-fade-hero {
+    -webkit-mask-image: linear-gradient(to bottom, #000 62%, transparent 100%);
+    mask-image: linear-gradient(to bottom, #000 62%, transparent 100%);
+  }
+  @media (min-width: 1024px) {
+    .art-fade-hero {
+      -webkit-mask-image: linear-gradient(to right, transparent 0, #000 42%);
+      mask-image: linear-gradient(to right, transparent 0, #000 42%);
+    }
+  }
+
+  .art-petal,
+  .art-drift,
+  .art-steam,
+  .art-sway,
+  .art-sound,
+  .art-shimmer {
+    animation-play-state: paused;
+  }
+  .art[data-live] .art-petal,
+  .art[data-live] .art-drift,
+  .art[data-live] .art-steam,
+  .art[data-live] .art-sway,
+  .art[data-live] .art-sound,
+  .art[data-live] .art-shimmer {
+    animation-play-state: running;
+  }
+  .art-petal {
+    animation: art-fall linear infinite;
+  }
+  .art-drift {
+    animation: art-drift 40s ease-in-out infinite alternate;
+  }
+  .art-steam {
+    animation: art-steam 3s ease-out infinite;
+  }
+  .art-sway {
+    transform-box: fill-box;
+    transform-origin: 50% 0;
+    animation: art-sway 3.6s ease-in-out infinite alternate;
+  }
+  .art-sound {
+    animation: art-sound 1.8s ease-in-out infinite;
+  }
+  .art-shimmer {
+    animation: art-shimmer 3.2s ease-in-out infinite alternate;
+  }
+  /* Tàu: chỉ lướt vào một lần khi tranh lần đầu vào khung nhìn; chưa tới thì đứng ngoài khung. */
+  .motion-ready .art:not([data-played]) .art-train {
+    transform: translateX(-680px);
+  }
+  .art[data-played] .art-train {
+    animation: art-train 2.4s cubic-bezier(0.16, 1, 0.3, 1) both;
+  }
+
+  @keyframes art-fall {
+    0% {
+      transform: translate(0, 0);
+      opacity: 0;
+    }
+    12% {
+      opacity: 1;
+    }
+    85% {
+      opacity: 1;
+    }
+    100% {
+      transform: translate(var(--dx), var(--dy));
+      opacity: 0;
+    }
+  }
+  @keyframes art-drift {
+    to {
+      transform: translateX(70px);
+    }
+  }
+  @keyframes art-steam {
+    0% {
+      transform: translateY(0);
+      opacity: 0;
+    }
+    30% {
+      opacity: 0.8;
+    }
+    100% {
+      transform: translateY(-22px);
+      opacity: 0;
+    }
+  }
+  @keyframes art-sway {
+    from {
+      transform: rotate(-2.5deg);
+    }
+    to {
+      transform: rotate(2.5deg);
+    }
+  }
+  @keyframes art-sound {
+    0%,
+    100% {
+      opacity: 0.2;
+    }
+    50% {
+      opacity: 0.95;
+    }
+  }
+  @keyframes art-shimmer {
+    from {
+      transform: translateX(-6px);
+      opacity: 0.6;
+    }
+    to {
+      transform: translateX(6px);
+      opacity: 1;
+    }
+  }
+  @keyframes art-train {
+    from {
+      transform: translateX(-680px);
+    }
+    to {
+      transform: translateX(0);
+    }
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    .art *,
+    .art .art-train {
+      animation: none !important;
+      transform: none !important;
+    }
+  }
+  html.low-power .art *,
+  html.low-power .art .art-train {
+    animation: none !important;
+    transform: none !important;
+  }
+}

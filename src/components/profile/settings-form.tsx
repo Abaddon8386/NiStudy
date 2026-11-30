@@ -147,8 +147,8 @@ export function SettingsForm() {
           />
           <div className="py-2">
             <Switch
-              label="Đã biết kana"
-              description="Bật thì sẽ không có thẻ kana mới."
+              label="Bạn đã thuộc bảng chữ kana?"
+              description="Bật để bỏ qua thẻ kana mới."
               checked={knowsKana}
               onChange={(v) => {
                 setKnowsKana(v);
@@ -199,6 +199,12 @@ export function SettingsForm() {
       </section>
 
       <div className="flex flex-col gap-8">
+        <SoundSettings />
+
+        <RecordingSettings />
+      </div>
+
+      <div className="flex flex-col gap-8 lg:col-start-2 lg:row-span-2 lg:row-start-1">
         <section aria-labelledby="account-h" className="flex flex-col gap-4">
           <SectionTitle id="account-h">Tài khoản</SectionTitle>
           <Panel rows>
@@ -212,10 +218,6 @@ export function SettingsForm() {
             </div>
           </Panel>
         </section>
-
-        <SoundSettings />
-
-        <RecordingSettings />
 
         <section aria-labelledby="app-h" className="flex flex-col gap-4">
           <SectionTitle id="app-h">Ứng dụng</SectionTitle>

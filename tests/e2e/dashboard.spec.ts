@@ -44,12 +44,12 @@ const AXE_TAGS = ["wcag2a", "wcag2aa", "wcag21a", "wcag21aa"];
 test.describe("trang chính", () => {
   test.use({ viewport: { width: 1280, height: 800 } });
 
-  test("hero: thẻ đến hạn, thẻ mới, tiến độ, Bắt đầu ôn", async ({ page }) => {
+  test("hero: thẻ cần ôn, thẻ mới, tiến độ, Bắt đầu ôn", async ({ page }) => {
     await open(page, base);
     await expect(page.getByRole("heading", { level: 1 })).toHaveAccessibleName("Hôm nay: 28 thẻ, khoảng 10 phút");
     const hero = page.getByRole("region", { name: "Ôn hôm nay" });
     await expect(hero).toContainText("24");
-    await expect(hero).toContainText("thẻ đến hạn");
+    await expect(hero).toContainText("thẻ cần ôn");
     await expect(hero).toContainText("+ 4 thẻ mới");
     const bar = hero.getByRole("progressbar", { name: "Thẻ mới hôm nay" });
     await expect(bar).toHaveAttribute("aria-valuenow", "6");
@@ -107,7 +107,7 @@ test.describe("trang chính", () => {
     await expect(xp).toContainText("1.234");
     await expect(xp).toContainText("hôm nay +33");
     await expect(page.getByRole("link", { name: "Trắc nghiệm · 10 câu" })).toHaveAttribute("href", "/trac-nghiem");
-    await expect(page.getByRole("link", { name: "Nghe hội thoại" })).toHaveAttribute("href", "/nghe");
+    await expect(page.getByRole("main").getByRole("link", { name: /^Nghe/ })).toHaveAttribute("href", "/nghe");
   });
 
   test("chưa đặt ngày thi: ô gợi ý dẫn tới Cài đặt", async ({ page }) => {

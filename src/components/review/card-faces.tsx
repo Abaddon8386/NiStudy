@@ -2,6 +2,7 @@ import Link from "next/link";
 import type { Ref } from "react";
 import { Cloze } from "@/components/grammar/cloze";
 import { fillCloze, pickExercise } from "@/components/grammar/pick-exercise";
+import { displayPattern } from "@/components/grammar/pattern-display";
 import type { GrammarCardDetails as GrammarPoint, GrammarExercise } from "@/lib/domain/queue";
 import type { KanaDetails, KanjiDetails, SessionCard, VocabDetails } from "@/lib/domain/queue";
 import { buttonClasses } from "@/ui/button-styles";
@@ -10,6 +11,7 @@ import { Mark } from "@/ui/Mark";
 import { rubyToReading } from "@/ui/ruby-parse";
 import { Ruby } from "@/ui/Ruby";
 import { SpeakButton } from "@/ui/SpeakButton";
+import { Zone } from "./zone";
 
 // Thẻ ngữ pháp (ADR-0009).
 export function isGrammarCard(card: SessionCard): boolean {
@@ -97,7 +99,7 @@ function GrammarPrompt({ card, g }: { card: SessionCard; g: GrammarPoint }) {
             {g.title}
           </p>
           <p lang="ja" className={patternChip}>
-            {g.pattern}
+            {displayPattern(g.pattern)}
           </p>
           <p className="text-[18px] leading-[1.35] font-semibold">{g.meaning_vi}</p>
           {example ? (
@@ -130,36 +132,50 @@ function GrammarPrompt({ card, g }: { card: SessionCard; g: GrammarPoint }) {
   );
 }
 
-/** Mặt sau thẻ ngữ pháp: câu hoàn chỉnh (đáp án được bôi vàng), mẫu câu, nghĩa và liên kết tới bài. */
+/** Mặt sau thẻ ngữ pháp: câu hoàn chỉnh (đáp án được bôi vàng), mẫu câu + nghĩa, tóm tắt cách dùng và liên kết tới bài. */
 function GrammarBack({ card, g }: { card: SessionCard; g: GrammarPoint }) {
   const ex = exerciseFor(card, g);
   const example = g.examples[0];
   const spoken = ex ? fillCloze(ex.prompt_ja, ex.answer) : example ? rubyToReading(example.ruby || example.ja) : null;
+  const usage = g.explanation[0]?.body;
   return (
-    <div className="flex flex-1 flex-col items-center justify-center gap-3 text-center">
-      {ex ? (
-        <div className="flex items-center justify-center gap-3">
-          <p className="text-[26px] leading-[2] [overflow-wrap:anywhere]" data-testid="grammar-answer">
-            <Cloze prompt={ex.prompt_ja} fill={ex.answer} />
-          </p>
-          {spoken ? <SpeakButton text={spoken} /> : null}
-        </div>
-      ) : example ? (
-        <div className="flex items-center justify-center gap-3">
-          <p className="text-[24px] leading-[2.1]">
-            <Ruby text={example.ruby || example.ja} />
-          </p>
-          {spoken ? <SpeakButton text={spoken} label={example.ja} /> : null}
-        </div>
+    <div className="flex flex-1 flex-col justify-between gap-4 text-center">
+      <div className="flex flex-col items-center gap-2">
+        {ex ? (
+          <div className="flex items-center justify-center gap-3">
+            <p className="text-[26px] leading-[2] [overflow-wrap:anywhere]" data-testid="grammar-answer">
+              <Cloze prompt={ex.prompt_ja} fill={ex.answer} />
+            </p>
+            {spoken ? <SpeakButton text={spoken} /> : null}
+          </div>
+        ) : example ? (
+          <div className="flex items-center justify-center gap-3">
+            <p className="text-[24px] leading-[2.1]">
+              <Ruby text={example.ruby || example.ja} />
+            </p>
+            {spoken ? <SpeakButton text={spoken} label={example.ja} /> : null}
+          </div>
+        ) : null}
+        {ex ? (
+          <p className="text-base text-ink-2">{ex.vi}</p>
+        ) : example ? (
+          <p className="text-base text-ink-2">{example.vi}</p>
+        ) : null}
+      </div>
+      <div className="flex flex-col items-center gap-2 rounded-2xl bg-sand px-4 py-5">
+        <p lang="ja" className={patternChip}>
+          {displayPattern(g.pattern)}
+        </p>
+        <p className="text-[22px] leading-[1.3] font-bold lg:text-[26px]">{g.meaning_vi}</p>
+      </div>
+      {usage ? (
+        <Zone label="Cách dùng">
+          <p className="line-clamp-4 text-base leading-[1.5]">{usage}</p>
+        </Zone>
       ) : null}
-      {ex ? <p className="text-base text-ink-2">{ex.vi}</p> : null}
-      <p lang="ja" className={patternChip}>
-        {g.pattern}
-      </p>
-      <p className="text-[20px] leading-[1.3] font-semibold">{g.meaning_vi}</p>
       <Link
         href={`/ngu-phap/${encodeURIComponent(g.point_id)}`}
-        className="inline-flex min-h-11 items-center text-base font-bold underline underline-offset-4"
+        className="inline-flex min-h-11 items-center justify-center text-base font-bold underline underline-offset-4"
       >
         Xem bài
       </Link>
@@ -177,7 +193,7 @@ export function CardBack({ card }: { card: SessionCard }) {
   if (card.card.kind === "kana") {
     return (
       <div className="flex flex-1 flex-col items-center justify-center gap-5 text-center">
-        <Big card={card} variant="back" />
+        <BigKanji text={(d as KanaDetails).kana} variant="front" />
         <p className="text-[56px] leading-[1.2] font-extrabold">
           <Mark>{(d as KanaDetails).romaji}</Mark>
         </p>
@@ -189,17 +205,21 @@ export function CardBack({ card }: { card: SessionCard }) {
   if (card.card.kind === "vocab") {
     const v = d as VocabDetails;
     return (
-      <div className="flex flex-1 flex-col items-center justify-center gap-3 text-center">
-        <Big card={card} variant="back" />
-        <div className="flex items-center justify-center gap-3">
-          <p lang="ja" className="font-jp text-[28px] leading-[1.25] font-bold [overflow-wrap:anywhere]">
-            {v.reading}
-          </p>
-          <SpeakButton text={v.reading || v.word} label={v.reading || v.word} />
+      <div className="flex flex-1 flex-col justify-center gap-5 text-center">
+        <div className="flex flex-col items-center gap-3 pt-2">
+          <Big card={card} variant="back" />
+          <div className="flex items-center justify-center gap-3">
+            <p lang="ja" className="font-jp text-[28px] leading-[1.25] font-bold [overflow-wrap:anywhere] lg:text-[32px]">
+              {v.reading}
+            </p>
+            <SpeakButton text={v.reading || v.word} label={v.reading || v.word} />
+          </div>
         </div>
-        <p className="text-[22px] leading-[1.3] font-semibold">{v.meaning_vi ?? "Đang bổ sung"}</p>
+        <p className="rounded-2xl bg-sand px-4 py-5 text-[26px] leading-[1.3] font-extrabold lg:text-[32px]">
+          {v.meaning_vi ?? "Đang bổ sung"}
+        </p>
         {v.example_ja ? (
-          <div className={`${exampleBox} mt-2`}>
+          <Zone label="Ví dụ" className="mt-auto">
             <div className="flex items-start justify-between gap-3">
               <p lang="ja" className="font-jp min-w-0 text-[20px] leading-snug">
                 {v.example_ja}
@@ -207,7 +227,7 @@ export function CardBack({ card }: { card: SessionCard }) {
               <SpeakButton text={v.example_ja} />
             </div>
             {v.example_vi ? <p className="mt-1 text-base text-ink-2">{v.example_vi}</p> : null}
-          </div>
+          </Zone>
         ) : null}
       </div>
     );
@@ -218,32 +238,36 @@ export function CardBack({ card }: { card: SessionCard }) {
   const others = (k.han_viet_other ?? []).map((o) => o.toLocaleUpperCase("vi"));
   const examples = k.examples ?? [];
   return (
-    <div className="flex flex-1 flex-col items-center justify-center gap-3 text-center">
-      <Big card={card} variant="back" />
-      {main ? (
-        <p className="text-[40px] leading-[1.3] font-extrabold">
-          <Mark>{main}</Mark>
-        </p>
-      ) : (
-        <p className="text-[20px] leading-tight font-bold text-ink-2">Đang bổ sung</p>
-      )}
-      {others.length > 0 ? <p className="text-[14px] text-ink-2">Âm khác: {others.join(", ")}</p> : null}
-      <p className="text-[22px] leading-[1.3] font-semibold">{k.meaning_vi ?? "Đang bổ sung"}</p>
-      <p className="flex flex-wrap items-baseline justify-center gap-x-4 gap-y-1">
-        <span>
-          <span className="text-[14px] font-bold tracking-wide text-ink-2">ON </span>
-          <span lang="ja" className="font-jp text-[20px]">
-            {k.on_readings.length ? k.on_readings.join("、") : "—"}
-          </span>
-        </span>
-        <span>
-          <span className="text-[14px] font-bold tracking-wide text-ink-2">KUN </span>
-          <span lang="ja" className="font-jp text-[20px]">
-            {k.kun_readings.length ? k.kun_readings.join("、") : "—"}
-          </span>
-        </span>
-      </p>
-      <div className={`${exampleBox} mt-1`}>
+    <div className="flex flex-1 flex-col gap-4">
+      <div className="grid flex-1 content-center gap-4 lg:grid-cols-[minmax(0,2fr)_minmax(0,3fr)] lg:items-center">
+        <div className="flex flex-col items-center justify-center gap-2 text-center">
+          <Big card={card} variant="back" />
+          {main ? (
+            <p className="text-[40px] leading-[1.3] font-extrabold">
+              <Mark>{main}</Mark>
+            </p>
+          ) : (
+            <p className="text-[20px] leading-tight font-bold text-ink-2">Đang bổ sung</p>
+          )}
+          {others.length > 0 ? <p className="text-[14px] text-ink-2">Âm khác: {others.join(", ")}</p> : null}
+        </div>
+        <div className="flex flex-col gap-3 text-center lg:text-left">
+          <p className="text-[24px] leading-[1.3] font-bold lg:text-[28px]">{k.meaning_vi ?? "Đang bổ sung"}</p>
+          <div className="grid grid-cols-2 gap-3 text-left">
+            <Zone label="Âm On">
+              <span lang="ja" className="font-jp text-[24px] leading-snug">
+                {k.on_readings.length ? k.on_readings.join("、") : "—"}
+              </span>
+            </Zone>
+            <Zone label="Âm Kun">
+              <span lang="ja" className="font-jp text-[24px] leading-snug">
+                {k.kun_readings.length ? k.kun_readings.join("、") : "—"}
+              </span>
+            </Zone>
+          </div>
+        </div>
+      </div>
+      <Zone label="Từ ví dụ" className="mt-auto">
         {examples.length === 0 ? (
           <p className="text-base text-ink-2">Chưa có từ ví dụ</p>
         ) : (
@@ -264,7 +288,7 @@ export function CardBack({ card }: { card: SessionCard }) {
             ))}
           </ul>
         )}
-      </div>
+      </Zone>
     </div>
   );
 }

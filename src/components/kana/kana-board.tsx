@@ -88,10 +88,36 @@ function layoutRows(grp: Group, script: Script, list: KanaItem[]): (KanaItem | n
   return rows;
 }
 
-const GROUPS: { grp: Group; label: string; cols: 5 | 3 }[] = [
-  { grp: "basic", label: "Cơ bản", cols: 5 },
-  { grp: "dakuten", label: "Âm đục", cols: 5 },
-  { grp: "yoon", label: "Âm ghép", cols: 3 },
+/**
+ * Mỗi nhóm một sắc nhẹ (cơ bản trắng, âm đục teal nhạt, âm ghép vàng nhạt) và một lưới riêng.
+ * Từ 1024px bảng cơ bản xoay thành 11 cột (mỗi cột một hàng vần, a-i-u-e-o đi xuống) để cả bảng vừa một màn hình;
+ * âm đục và âm ghép đứng cạnh nhau (âm ghép 6 cột).
+ */
+const GROUPS: { grp: Group; label: string; section: string; grid: string; cell: string; tint: string }[] = [
+  {
+    grp: "basic",
+    label: "Cơ bản",
+    section: "lg:col-span-2",
+    grid: "grid-cols-5 lg:auto-cols-fr lg:grid-flow-col lg:grid-cols-none lg:grid-rows-5",
+    cell: "text-[32px] lg:min-h-14 lg:text-[28px]",
+    tint: "bg-sand hover:bg-hair lg:bg-paper",
+  },
+  {
+    grp: "dakuten",
+    label: "Âm đục",
+    section: "",
+    grid: "grid-cols-5",
+    cell: "text-[32px] lg:min-h-14 lg:text-[28px]",
+    tint: "bg-teal/10 hover:bg-teal/20",
+  },
+  {
+    grp: "yoon",
+    label: "Âm ghép",
+    section: "",
+    grid: "grid-cols-3 lg:grid-cols-6",
+    cell: "text-[32px] lg:min-h-12 lg:text-[22px]",
+    tint: "bg-marker/30 hover:bg-marker/50",
+  },
 ];
 
 /** FR-10: đọc bảng cards + kana_details (nội dung công khai, RLS cho phép SELECT). */
@@ -155,7 +181,7 @@ export function KanaBoard() {
 
   return (
     <main id="noi-dung" tabIndex={-1} className="flex flex-col px-4 pt-4 pb-8 lg:px-10 lg:pt-10">
-      <PageHeader title="Bảng kana" mark="kana" meta="Chọn một chữ để xem cách đọc." />
+      <PageHeader title="Bảng kana" mark="kana" />
 
       <div role="tablist" aria-label="Bộ chữ" onKeyDown={onTabKey} className="mt-5 flex gap-2 lg:max-w-[420px]">
         {TABS.map((t) => {
@@ -187,10 +213,10 @@ export function KanaBoard() {
         id="kana-panel"
         role="tabpanel"
         aria-labelledby={`tab-${script}`}
-        className="mt-4 lg:grid lg:grid-cols-[minmax(0,1fr)_340px] lg:items-start lg:gap-10"
+        className="mt-4 lg:grid lg:grid-cols-[minmax(0,1fr)_300px] lg:items-start lg:gap-8"
       >
         <div
-          className="sticky top-2 z-10 flex min-h-[148px] items-center justify-center rounded-[28px] bg-teal p-4 text-white lg:top-6 lg:order-2 lg:min-h-[320px] lg:p-6"
+          className="sticky top-2 z-10 flex min-h-[148px] items-center justify-center rounded-[28px] bg-teal p-4 text-white lg:top-6 lg:order-2 lg:min-h-[360px] lg:p-6"
           data-testid="kana-detail"
         >
           <div className="flex items-center justify-center gap-5 lg:flex-col lg:gap-6">
@@ -227,42 +253,42 @@ export function KanaBoard() {
               Đang tải…
             </p>
           ) : (
-            GROUPS.map((g) => {
-              const list = inScript.filter((i) => i.grp === g.grp);
-              if (list.length === 0) return null;
-              return (
-                <section key={g.grp} className="mt-8 first:mt-6" aria-labelledby={`grp-${g.grp}`}>
-                  <SectionTitle id={`grp-${g.grp}`}>
-                    {g.label} <span className="text-base font-normal text-ink-2">({list.length} chữ)</span>
-                  </SectionTitle>
-                  <div className={`mt-4 grid gap-2 lg:gap-3 ${g.cols === 5 ? "grid-cols-5" : "grid-cols-3 lg:max-w-[60%]"}`}>
-                    {layoutRows(g.grp, script, list).flatMap((row, r) =>
-                      row.map((cell, c) =>
-                        cell ? (
-                          <button
-                            key={cell.id}
-                            type="button"
-                            lang="ja"
-                            aria-pressed={cell.id === selected}
-                            aria-label={`${cell.kana}, ${cell.romaji}`}
-                            onClick={() => setSelected(cell.id)}
-                            className={`press font-kanji min-h-16 w-full rounded-[18px] text-[32px] leading-none font-semibold transition-colors duration-150 lg:min-h-20 ${
-                              cell.id === selected
-                                ? "bg-marker outline-2 outline-ink"
-                                : "bg-sand hover:bg-hair lg:bg-paper lg:hover:bg-hair"
-                            }`}
-                          >
-                            {cell.kana}
-                          </button>
-                        ) : (
-                          <span key={`gap-${r}-${c}`} aria-hidden="true" />
+            <div className="lg:grid lg:grid-cols-[minmax(0,5fr)_minmax(0,6fr)] lg:gap-x-2">
+              {GROUPS.map((g) => {
+                const list = inScript.filter((i) => i.grp === g.grp);
+                if (list.length === 0) return null;
+                return (
+                  <section key={g.grp} className={`mt-8 first:mt-6 lg:mt-6 ${g.section}`} aria-labelledby={`grp-${g.grp}`}>
+                    <SectionTitle id={`grp-${g.grp}`}>
+                      {g.label} <span className="text-base font-normal text-ink-2">({list.length} chữ)</span>
+                    </SectionTitle>
+                    <div className={`mt-4 grid gap-2 ${g.grid}`}>
+                      {layoutRows(g.grp, script, list).flatMap((row, r) =>
+                        row.map((cell, c) =>
+                          cell ? (
+                            <button
+                              key={cell.id}
+                              type="button"
+                              lang="ja"
+                              aria-pressed={cell.id === selected}
+                              aria-label={`${cell.kana}, ${cell.romaji}`}
+                              onClick={() => setSelected(cell.id)}
+                              className={`press font-kanji min-h-16 w-full rounded-[18px] leading-none font-semibold transition-colors duration-150 ${g.cell} ${
+                                cell.id === selected ? "bg-ink text-paper" : g.tint
+                              }`}
+                            >
+                              {cell.kana}
+                            </button>
+                          ) : (
+                            <span key={`gap-${r}-${c}`} aria-hidden="true" />
+                          ),
                         ),
-                      ),
-                    )}
-                  </div>
-                </section>
-              );
-            })
+                      )}
+                    </div>
+                  </section>
+                );
+              })}
+            </div>
           )}
         </div>
       </div>

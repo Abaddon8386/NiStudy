@@ -190,9 +190,11 @@ const axe = async (page: Page) => {
 const overflow = (page: Page) =>
   page.evaluate(() => document.documentElement.scrollWidth - document.documentElement.clientWidth);
 
+// Mỗi lần hiện một câu: chọn đáp án rồi bấm "Câu tiếp" (câu cuối thì dừng ở nút Nộp bài).
 async function answerAll(page: Page, picks: [string, string, string]) {
   for (let i = 0; i < 3; i++) {
     await page.getByRole("group", { name: `Đáp án câu ${i + 1}` }).getByRole("button", { name: new RegExp(picks[i]) }).click();
+    if (i < 2) await page.getByRole("button", { name: /^Câu tiếp/ }).click();
   }
 }
 
@@ -247,7 +249,7 @@ test("trang chính có ô Nghe hội thoại dẫn tới /nghe", async ({ page }
     }),
   );
   await loginViaForm(page);
-  await page.getByRole("link", { name: /Nghe hội thoại/ }).click();
+  await page.getByRole("main").getByRole("link", { name: /^Nghe/ }).click();
   await expect(page).toHaveURL(/\/nghe$/);
 });
 
@@ -306,15 +308,15 @@ test("tốc độ: chọn Chậm thì phát rate 0.75 và nhớ sau reload", asy
   await mockListening(page);
   await loginViaForm(page);
   await page.goto("/nghe/nghe-n5-a");
-  const slow = page.getByRole("button", { name: "Chậm (0.75)" });
-  const normal = page.getByRole("button", { name: "Thường (0.95)" });
+  const slow = page.getByRole("button", { name: "Chậm" });
+  const normal = page.getByRole("button", { name: "Thường" });
   await expect(normal).toHaveAttribute("aria-pressed", "true");
   await slow.click();
   await expect(slow).toHaveAttribute("aria-pressed", "true");
   await expect(normal).toHaveAttribute("aria-pressed", "false");
 
   await page.reload();
-  await expect(page.getByRole("button", { name: "Chậm (0.75)" })).toHaveAttribute("aria-pressed", "true");
+  await expect(page.getByRole("button", { name: "Chậm" })).toHaveAttribute("aria-pressed", "true");
   await page.getByRole("button", { name: "Phát hội thoại" }).click();
   await expect(page.getByRole("button", { name: "Phát hội thoại" })).toBeVisible();
   const s = await spoken(page);
@@ -328,13 +330,13 @@ test("lời thoại: ẩn mặc định, hiện/ẩn nhớ sau reload, bong bón
   await mockListening(page);
   await loginViaForm(page);
   await page.goto("/nghe/nghe-n5-a");
-  const toggle = page.getByRole("button", { name: "Hiện lời thoại" });
-  await expect(toggle).toHaveAttribute("aria-expanded", "false");
+  const toggle = page.getByRole("button", { name: "Lời thoại" });
+  await expect(toggle).toHaveAttribute("aria-pressed", "false");
   await expect(page.getByText(FIRST_LINE)).toHaveCount(0);
   await expect(page.getByRole("button", { name: /Phát âm/ })).toHaveCount(0);
 
   await toggle.click();
-  await expect(page.getByRole("button", { name: "Ẩn lời thoại" })).toHaveAttribute("aria-expanded", "true");
+  await expect(toggle).toHaveAttribute("aria-pressed", "true");
   await expect(page.getByText(FIRST_LINE)).toBeVisible();
   await expect(page.locator("ruby rt").first()).toBeVisible();
   await expect(page.getByText("Xin mời quý khách.")).toHaveCount(0);
@@ -356,15 +358,15 @@ test("lời thoại: ẩn mặc định, hiện/ẩn nhớ sau reload, bong bón
   expect((await spoken(page)).at(-1)).toEqual({ lang: "ja-JP", text: "パンをください。", pitch: 1.3, rate: 0.95 });
 
   await page.reload();
-  await expect(page.getByRole("button", { name: "Ẩn lời thoại" })).toBeVisible();
+  await expect(page.getByRole("button", { name: "Lời thoại" })).toHaveAttribute("aria-pressed", "true");
   await expect(page.getByText(FIRST_LINE)).toBeVisible();
   await expect(page.getByText("Xin mời quý khách.")).toBeVisible();
   await expect(page.getByRole("heading", { name: "Từ vựng trong bài" })).toBeVisible();
 
-  await page.getByRole("button", { name: "Ẩn lời thoại" }).click();
+  await page.getByRole("button", { name: "Lời thoại" }).click();
   await expect(page.getByText(FIRST_LINE)).toHaveCount(0);
   await page.reload();
-  await expect(page.getByRole("button", { name: "Hiện lời thoại" })).toBeVisible();
+  await expect(page.getByRole("button", { name: "Lời thoại" })).toHaveAttribute("aria-pressed", "false");
   await expect(page.getByText(FIRST_LINE)).toHaveCount(0);
   await expect(page.getByRole("heading", { name: "Từ vựng trong bài" })).toHaveCount(0);
 });
@@ -374,7 +376,7 @@ test("câu đang phát được tô nền khi lời thoại hiện", async ({ pa
   await mockListening(page);
   await loginViaForm(page);
   await page.goto("/nghe/nghe-n5-a");
-  await page.getByRole("button", { name: "Hiện lời thoại" }).click();
+  await page.getByRole("button", { name: "Lời thoại" }).click();
   const cur = page.locator('[data-current="true"]');
   await expect(cur).toHaveCount(0);
 
@@ -401,22 +403,21 @@ test("trả lời: chấm ngay, RPC submit_reading đúng tham số, lời tho�
     await expect(page.getByText(FIRST_LINE)).toHaveCount(0);
 
     const submit = page.getByRole("button", { name: "Nộp bài" });
-    await expect(submit).toBeDisabled();
+    await expect(page.getByRole("button", { name: /^Câu tiếp/ })).toBeDisabled();
     await answerAll(page, ["ベトナム", "ベトナム", "ちゅうごく"]);
     await submit.click();
 
     await expect(page.getByText("Đúng 2/3 câu")).toBeVisible();
     await expect(page.getByText("Giải thích câu 2.")).toBeVisible();
-    await expect(page.getByText("Đã lưu kết quả.")).toBeVisible();
     await expect(page.getByText(FIRST_LINE)).toBeVisible();
-    expect(ctl.bodies).toHaveLength(1);
+    await expect.poll(() => ctl.bodies.length).toBe(1);
     expect(ctl.bodies[0].p_passage_id).toBe("nghe-n5-a");
     expect(ctl.bodies[0].p_study_date).toMatch(/^\d{4}-\d{2}-\d{2}$/);
     expect(ctl.bodies[0].p_answers).toEqual([0, 0, 2]);
 
     // Tự mở chỉ trong lượt này.
     await page.reload();
-    await expect(page.getByRole("button", { name: "Hiện lời thoại" })).toBeVisible();
+    await expect(page.getByRole("button", { name: "Lời thoại" })).toHaveAttribute("aria-pressed", "false");
     await expect(page.getByText(FIRST_LINE)).toHaveCount(0);
   });
 });
@@ -433,13 +434,13 @@ test("không có giọng ja-JP: báo rõ, không có trình phát, lời thoại
   await page.goto("/nghe/nghe-n5-a");
   await expect(page.getByText(/Thiết bị chưa có giọng tiếng Nhật/)).toBeVisible();
   await expect(page.getByRole("button", { name: "Phát hội thoại" })).toHaveCount(0);
-  await expect(page.getByRole("button", { name: /Hiện lời thoại|Ẩn lời thoại/ })).toHaveCount(0);
+  await expect(page.getByRole("button", { name: "Lời thoại" })).toHaveCount(0);
   await expect(page.getByText(FIRST_LINE)).toBeVisible();
   await expect(page.getByRole("button", { name: /Phát âm/ })).toHaveCount(0);
 
   await answerAll(page, ["ベトナム", "にほん", "ちゅうごく"]);
   await page.getByRole("button", { name: "Nộp bài" }).click();
-  await expect(page.getByText("Đã lưu kết quả.")).toBeVisible();
+  await expect.poll(() => ctl.bodies.length).toBe(1);
   expect(ctl.bodies[0].p_answers).toEqual([0, 1, 2]);
 });
 
@@ -481,7 +482,7 @@ for (const [w, h] of [
     await axe(page);
     expect(await overflow(page)).toBeLessThanOrEqual(0);
 
-    await page.getByRole("button", { name: "Hiện lời thoại" }).click();
+    await page.getByRole("button", { name: "Lời thoại" }).click();
     await page.getByRole("button", { name: /Bản dịch/ }).click();
     await page.getByRole("button", { name: "Phát hội thoại" }).click();
     await expect(page.getByText(/Đang nói:/)).toBeVisible();

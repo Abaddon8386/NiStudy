@@ -115,7 +115,8 @@ for (const [w, h] of [
     await expect(items.nth(2)).toContainText("〜ですか");
     await expect(items.nth(0)).toContainText("Đã học");
     await expect(items.nth(1)).not.toContainText("Đã học");
-    await expect(items.nth(0)).toContainText("N1 は N2 です");
+    await expect(items.nth(0)).toContainText("A は B です");
+    await expect(items.nth(0)).not.toContainText("N1");
     await expect(items.nth(0)).toContainText("Nghĩa của AはBです");
     const box = (await items.nth(0).getByRole("link").boundingBox())!;
     expect(box.height).toBeGreaterThanOrEqual(44);
@@ -179,6 +180,9 @@ for (const [w, h] of [
     await expect(page.getByRole("heading", { level: 1 })).toContainText("AはBです");
     await expect(page.getByText("Nghĩa của AはBです")).toBeVisible();
     await expect(page.getByRole("heading", { name: "Cách dùng" })).toBeVisible();
+    // Ghi nhớ nhanh là mục gập: mở ra mới thấy.
+    await expect(page.getByText("Trợ từ は đọc là wa.")).toBeHidden();
+    await page.getByRole("heading", { name: /Ghi nhớ nhanh/ }).click();
     await expect(page.getByText("Trợ từ は đọc là wa.")).toBeVisible();
     await expect(page.getByText("Tôi là sinh viên.").first()).toBeVisible();
 
@@ -278,7 +282,7 @@ test("phiên ôn: thẻ đã học là câu điền, thẻ mới có bài học 
   await page.keyboard.press("Space");
   await expect(page.getByTestId("grammar-answer")).toContainText("私は学生です。");
   await expect(page.getByTestId("grammar-answer").locator(".ui-mark")).toHaveText("は");
-  await expect(page.getByText("N1 は N2 です").last()).toBeVisible();
+  await expect(page.getByText("A は B です").last()).toBeVisible();
   await expect(page.getByRole("link", { name: "Xem bài" })).toHaveAttribute("href", "/ngu-phap/wa-desu");
   await axe(page);
   await page.keyboard.press("3");

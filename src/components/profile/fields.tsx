@@ -42,6 +42,21 @@ function Below({
   );
 }
 
+/** "2026-12-06" -> "Chủ nhật, 06/12/2026" (luôn dd/mm/yyyy dù trình duyệt hiển thị ô ngày theo vùng khác). */
+export function viDateLong(iso: string): string | undefined {
+  if (!/^\d{4}-\d{2}-\d{2}$/.test(iso)) return undefined;
+  const d = new Date(`${iso}T00:00:00Z`);
+  if (Number.isNaN(d.getTime())) return undefined;
+  const text = new Intl.DateTimeFormat("vi-VN", {
+    timeZone: "UTC",
+    weekday: "long",
+    day: "2-digit",
+    month: "2-digit",
+    year: "numeric",
+  }).format(d);
+  return text.charAt(0).toUpperCase() + text.slice(1);
+}
+
 function describedBy(id: string, hint?: string, error?: string) {
   return [error ? `${id}-err` : "", hint ? `${id}-hint` : ""].filter(Boolean).join(" ") || undefined;
 }
@@ -135,6 +150,7 @@ export function NumberRow({ label, value, onChange, onBlur, error, hint, status 
 /** Dòng ngày thi: nhãn, ô ngày và nút xóa (children) cùng hàng, tự xuống dòng khi hẹp. */
 export function DateRow({ label, value, onChange, onBlur, error, hint, status, children }: RowProps) {
   const id = useId();
+  const shown = hint ?? viDateLong(value);
   return (
     <div className="py-4">
       <div className="flex flex-wrap items-center justify-between gap-x-4 gap-y-2">
@@ -149,13 +165,14 @@ export function DateRow({ label, value, onChange, onBlur, error, hint, status, c
             onChange={(e) => onChange(e.target.value)}
             onBlur={onBlur}
             aria-invalid={error ? true : undefined}
-            aria-describedby={describedBy(id, hint, error)}
+            aria-describedby={describedBy(id, shown, error)}
+            lang="vi"
             className={`${smallInput} w-[11rem]`}
           />
           {children}
         </div>
       </div>
-      <Below id={id} hint={hint} error={error} status={status} />
+      <Below id={id} hint={shown} error={error} status={status} />
     </div>
   );
 }

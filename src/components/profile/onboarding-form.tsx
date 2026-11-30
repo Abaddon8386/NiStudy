@@ -6,7 +6,6 @@ import {
   fetchProfile,
   localDateString,
   parseNumberInput,
-  REVIEW_LIMIT_DEFAULT,
   updateProfile,
   validateSettings,
   type Level,
@@ -19,11 +18,11 @@ import { Seal } from "@/ui/Seal";
 import { TextField } from "@/ui/TextField";
 import { Reveal } from "@/ui/motion/Reveal";
 import { ChoiceCards } from "./choice-cards";
+import { viDateLong } from "./fields";
 
 export function OnboardingForm() {
   const router = useRouter();
   const [checked, setChecked] = useState(false);
-  const [reviewLimit, setReviewLimit] = useState(REVIEW_LIMIT_DEFAULT);
   const [level, setLevel] = useState<Level>("N5");
   const [knowsKana, setKnowsKana] = useState(false);
   const [newPerDay, setNewPerDay] = useState("10");
@@ -40,7 +39,6 @@ export function OnboardingForm() {
         router.replace("/");
         return;
       }
-      if (r.ok) setReviewLimit(r.data.profile.reviewLimit);
       setChecked(true); // lỗi tải (offline): vẫn cho nhập, lỗi lưu sẽ báo sau
     });
     return () => {
@@ -84,8 +82,8 @@ export function OnboardingForm() {
             value={level}
             onChange={setLevel}
             options={[
-              { value: "N5", label: "N5", big: true, description: "Nền tảng: kana, từ và mẫu câu hằng ngày." },
-              { value: "N4", label: "N4", big: true, description: "Nâng lên: hội thoại đơn giản, nhiều kanji hơn." },
+              { value: "N5", label: "N5", big: true, description: "Kana, từ và mẫu câu hằng ngày." },
+              { value: "N4", label: "N4", big: true, description: "Hội thoại đơn giản, nhiều kanji hơn." },
             ]}
           />
         </Card>
@@ -94,7 +92,7 @@ export function OnboardingForm() {
         <Card tone="outlined">
           <ChoiceCards
             seal="二"
-            legend="Bạn đã biết kana chưa?"
+            legend="Bạn đã thuộc bảng chữ kana?"
             name="knows-kana"
             value={knowsKana ? "yes" : "no"}
             onChange={(v) => setKnowsKana(v === "yes")}
@@ -103,13 +101,13 @@ export function OnboardingForm() {
                 value: "no",
                 label: "Chưa biết",
                 glyph: "あ",
-                description: "Bắt đầu với 46 hiragana cơ bản, rồi xen kanji và từ vựng.",
+                description: "Học 46 hiragana trước.",
               },
               {
                 value: "yes",
                 label: "Đã biết",
                 glyph: "ア",
-                description: "Vào thẳng kanji và từ vựng, không có thẻ kana mới.",
+                description: "Vào thẳng kanji và từ vựng.",
               },
             ]}
           />
@@ -128,7 +126,7 @@ export function OnboardingForm() {
             value={newPerDay}
             onChange={setNewPerDay}
             error={errors.newPerDay}
-            hint={`Từ 5 đến 30 thẻ. Giới hạn ôn: ${reviewLimit} lượt mỗi ngày, đổi trong Cài đặt.`}
+            hint="Từ 5 đến 30 thẻ."
           />
           <TextField
             className="mt-5"
@@ -137,6 +135,8 @@ export function OnboardingForm() {
             value={examDate}
             onChange={setExamDate}
             error={errors.examDate}
+            hint={viDateLong(examDate)}
+            lang="vi"
           />
         </Card>
       </Reveal>
@@ -144,6 +144,7 @@ export function OnboardingForm() {
         <Button type="submit" size="lg" loading={pending} className="w-full">
           Bắt đầu học
         </Button>
+        <p className="mt-3 text-center text-[14px] leading-[1.4] text-ink-2">Đổi lại bất cứ lúc nào trong Cài đặt.</p>
         {saveError && (
           <Notice tone="error" className="mt-4">
             Chưa lưu được. Kiểm tra kết nối rồi thử lại. Dữ liệu bạn nhập vẫn còn.

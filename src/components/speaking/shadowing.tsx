@@ -7,7 +7,10 @@ import { Button } from "@/ui/Button";
 import { Card } from "@/ui/Card";
 import { EmptyState } from "@/ui/EmptyState";
 import { Notice } from "@/ui/Notice";
+import { LessonHero } from "@/ui/LessonHero";
 import { Ruby } from "@/ui/Ruby";
+import { SpeedChips } from "@/ui/SpeedChips";
+import { ToggleChip } from "@/ui/ToggleChip";
 import { speak, stopSpeaking, useJapaneseVoice } from "@/lib/speech";
 import { SPEED_RATE, flattenSentences, pitchFor, speakerIndex, type ListeningSpeed } from "@/lib/learning/listening";
 import { getReading, listReading, type ReadingListItem, type ReadingPassage } from "@/lib/learning/reading";
@@ -35,11 +38,6 @@ function writeSpeed(v: ListeningSpeed) {
     /* chỉ đổi trong phiên */
   }
 }
-const SPEEDS: { value: ListeningSpeed; label: string }[] = [
-  { value: "slow", label: `Chậm (${SPEED_RATE.slow})` },
-  { value: "normal", label: `Thường (${SPEED_RATE.normal})` },
-];
-
 function Body({ passage, prev, next }: { passage: ReadingPassage; prev: ReadingListItem | null; next: ReadingListItem | null }) {
   const userId = useRecordingUserId();
   const { status, voice } = useJapaneseVoice();
@@ -116,54 +114,40 @@ function Body({ passage, prev, next }: { passage: ReadingPassage; prev: ReadingL
         Về danh sách
       </Button>
       <div className="mx-auto w-full lg:max-w-[760px]">
-        <div className="rounded-[28px] bg-teal p-6 text-white lg:p-8">
-          <p className="text-[14px] font-bold tracking-wide">
-            Nói theo · {passage.level} · Bài {passage.sort}
-          </p>
-          <h1 className="mt-3 text-[32px] leading-[1.8] font-extrabold [overflow-wrap:anywhere] lg:text-[40px]">
-            <Ruby text={passage.titleRuby || passage.titleJa} hide={!showRuby} />
-          </h1>
-          <p className="mt-2 text-[20px] leading-[1.35] font-semibold">{passage.title}</p>
-        </div>
+        <LessonHero
+          skill="noi"
+          ruby
+          eyebrow={`Nói theo · ${passage.level} · Bài ${passage.sort}`}
+          title={<Ruby text={passage.titleRuby || passage.titleJa} hide={!showRuby} />}
+          subtitle={passage.title}
+        />
 
-        <div role="group" aria-label="Tùy chọn hiển thị" className="mt-5 flex flex-wrap gap-3">
-          <Button
-            variant="secondary"
-            aria-pressed={showRuby}
-            onClick={() => {
+        <div role="group" aria-label="Tùy chọn hiển thị" className="mt-5 flex flex-wrap items-center gap-3">
+          <ToggleChip
+            label="Furigana"
+            pressed={showRuby}
+            onToggle={() => {
               writeFlag(FURIGANA_KEY, !showRuby);
               setShowRuby(!showRuby);
             }}
-          >
-            Furigana: {showRuby ? "Bật" : "Tắt"}
-          </Button>
-          <Button
-            variant="secondary"
-            aria-pressed={showVi}
-            onClick={() => {
+          />
+          <ToggleChip
+            label="Bản dịch"
+            pressed={showVi}
+            onToggle={() => {
               writeFlag(TRANSLATION_KEY, !showVi);
               setShowVi(!showVi);
             }}
-          >
-            Bản dịch: {showVi ? "Bật" : "Tắt"}
-          </Button>
+          />
           {!noVoice ? (
-            <div role="group" aria-label="Tốc độ mẫu" className="flex flex-wrap gap-2">
-              {SPEEDS.map((o) => (
-                <Button
-                  key={o.value}
-                  variant="secondary"
-                  aria-pressed={speed === o.value}
-                  className={speed === o.value ? "!bg-marker" : undefined}
-                  onClick={() => {
-                    writeSpeed(o.value);
-                    setSpeed(o.value);
-                  }}
-                >
-                  {o.label}
-                </Button>
-              ))}
-            </div>
+            <SpeedChips
+              label="Tốc độ mẫu"
+              value={speed}
+              onChange={(v) => {
+                writeSpeed(v);
+                setSpeed(v);
+              }}
+            />
           ) : null}
         </div>
 

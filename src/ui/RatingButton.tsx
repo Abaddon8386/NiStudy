@@ -8,8 +8,8 @@ const TONE: Record<FsrsRating, string> = {
 };
 
 /**
- * Nút chấm thẻ (Lại/Khó/Được/Dễ). Nhãn 18px không bị cắt dấu, khoảng ôn kế tiếp dưới nhãn 14px,
- * số phím ở góc chỉ hiện khi có bàn phím (hover:hover và pointer:fine). Vùng bấm ≥72px.
+ * Nút chấm thẻ (Quên / Khó nhớ / Nhớ / Dễ). Nhãn 18px, dòng phụ 14px "ôn lại sau 10 phút",
+ * số phím ở góc (14px) chỉ hiện khi có bàn phím (hover:hover và pointer:fine). Vùng bấm ≥64px.
  */
 export function RatingButton({
   rating,
@@ -28,11 +28,11 @@ export function RatingButton({
       type="button"
       onClick={onClick}
       aria-keyshortcuts={String(rating)}
-      className={`press relative flex min-h-[76px] flex-col items-center justify-center rounded-[20px] border-2 px-1 pt-5 pb-2 ${TONE[rating]}`}
+      className={`press relative flex min-h-[68px] flex-col items-center justify-center rounded-[20px] border-2 px-2 pt-3 pb-2 ${TONE[rating]}`}
     >
       <span
         aria-hidden="true"
-        className="absolute top-1 left-2 hidden text-[14px] leading-none font-medium opacity-80 [@media(hover:hover)_and_(pointer:fine)]:block"
+        className="absolute top-1.5 left-2.5 hidden text-[14px] leading-none font-bold opacity-80 [@media(hover:hover)_and_(pointer:fine)]:block"
       >
         {rating}
       </span>
@@ -40,8 +40,8 @@ export function RatingButton({
       <span className="min-h-[18px] text-[14px] leading-[1.3]">
         {interval ? (
           <>
-            <span className="sr-only">, sau </span>
-            {interval}
+            <span className="sr-only">, ôn lại sau {interval}</span>
+            <span aria-hidden="true">ôn lại sau {interval}</span>
           </>
         ) : null}
       </span>

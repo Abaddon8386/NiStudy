@@ -8,11 +8,15 @@ import { EmptyState } from "@/ui/EmptyState";
 import { Notice } from "@/ui/Notice";
 import { Ruby } from "@/ui/Ruby";
 import { SectionTitle } from "@/ui/SectionTitle";
+import { Fold } from "@/ui/Fold";
+import { LessonHero, heroButtonVariant } from "@/ui/LessonHero";
+import { ToggleChip } from "@/ui/ToggleChip";
 import { SpeakButton } from "@/ui/SpeakButton";
 import { Cloze } from "./cloze";
 import type { GrammarExercise } from "@/lib/domain/queue";
 import { getGrammar, listGrammar, type GrammarDetails, type GrammarListItem } from "@/lib/learning/grammar";
 import { fillCloze, shuffleChoices } from "./pick-exercise";
+import { displayPattern } from "./pattern-display";
 
 const wrap = "flex flex-col px-4 pt-4 pb-8 lg:px-10 lg:pt-10";
 
@@ -102,6 +106,7 @@ function Practice({ pointId, exercises }: { pointId: string; exercises: GrammarE
 
 function Body({ point, prev, next }: { point: GrammarDetails; prev: GrammarListItem | null; next: GrammarListItem | null }) {
   const [hideRuby, setHideRuby] = useState(false);
+  const hasPractice = point.exercises.length > 0;
   return (
     <main id="noi-dung" tabIndex={-1} className={wrap}>
       <Button href="/ngu-phap" variant="ghost" className="-ml-4 mb-1 self-start">
@@ -109,67 +114,73 @@ function Body({ point, prev, next }: { point: GrammarDetails; prev: GrammarListI
         Về danh sách
       </Button>
       <div className="mx-auto w-full lg:max-w-[760px]">
-        <div className="rounded-[28px] bg-teal p-6 text-white lg:p-8">
-          <p className="text-[14px] font-bold tracking-wide">
-            {point.level} · Bài {point.sort}
-          </p>
-          <h1 lang="ja" className="font-jp mt-1 text-[32px] leading-[1.25] font-extrabold [overflow-wrap:anywhere] lg:text-[40px]">
-            {point.title}
-          </h1>
-          <p
-            lang="ja"
-            className="font-kanji mt-3 inline-block rounded-2xl bg-white/15 px-4 py-2 text-[24px] leading-[1.4] font-semibold [overflow-wrap:anywhere]"
-          >
-            {point.pattern}
-          </p>
-          <p className="mt-3 text-[20px] leading-[1.35] font-semibold">{point.meaning_vi}</p>
+        <LessonHero
+          skill="ngu-phap"
+          eyebrow={`${point.level} · Bài ${point.sort}`}
+          title={point.title}
+          titleLang="ja"
+        >
+          <div className="flex w-full flex-col gap-3">
+            <p
+              lang="ja"
+              className="font-kanji inline-block self-start rounded-2xl bg-white/15 px-4 py-2 text-[24px] leading-[1.4] font-semibold [overflow-wrap:anywhere]"
+            >
+              {displayPattern(point.pattern)}
+            </p>
+            <p className="text-[20px] leading-[1.35] font-semibold">{displayPattern(point.meaning_vi)}</p>
+            {hasPractice ? (
+              <div>
+                <Button href="#g-practice" variant={heroButtonVariant("ngu-phap")} size="lg">
+                  Làm bài tập
+                  <span aria-hidden="true">↓</span>
+                </Button>
+              </div>
+            ) : null}
+          </div>
+        </LessonHero>
+
+        <div className="mt-6 flex flex-col">
+          {point.explanation.map((s, i) => (
+            <Fold key={i} id={`g-exp-${i}`} title={s.heading ?? (i === 0 ? "Giải thích" : "Giải thích thêm")} defaultOpen={i === 0}>
+              <p className="pt-1 pb-3 text-base leading-[1.6] whitespace-pre-line">{s.body}</p>
+            </Fold>
+          ))}
+
+          {point.notes.length > 0 ? (
+            <Fold id="g-notes" title="Ghi nhớ nhanh" hint={`${point.notes.length} ý`}>
+              <ul className="mt-1 mb-3 list-disc space-y-2 pl-5 text-base leading-[1.6]">
+                {point.notes.map((n, i) => (
+                  <li key={i}>{n}</li>
+                ))}
+              </ul>
+            </Fold>
+          ) : null}
+
+          {point.examples.length > 0 ? (
+            <Fold id="g-ex" title="Ví dụ" hint={`${point.examples.length} câu`} defaultOpen>
+              <div className="pt-1 pb-3">
+                <ToggleChip label="Furigana" pressed={!hideRuby} onToggle={() => setHideRuby((v) => !v)} />
+                <ul className="m-0 mt-4 flex list-none flex-col gap-3 p-0">
+                  {point.examples.map((e, i) => (
+                    <li key={i}>
+                      <Card tone="sand">
+                        <div className="flex items-start justify-between gap-3">
+                          <p className="min-w-0 text-[22px] leading-[2.1] [overflow-wrap:anywhere]">
+                            <Ruby text={e.ruby || e.ja} hide={hideRuby} />
+                          </p>
+                          <SpeakButton text={rubyToReading(e.ruby || e.ja)} label={e.ja} />
+                        </div>
+                        <p className="mt-1 text-base text-ink-2">{e.vi}</p>
+                      </Card>
+                    </li>
+                  ))}
+                </ul>
+              </div>
+            </Fold>
+          ) : null}
         </div>
 
-        {point.explanation.map((s, i) => (
-          <section key={i} className="mt-8" aria-labelledby={`g-exp-${i}`}>
-            <SectionTitle id={`g-exp-${i}`}>{s.heading ?? (i === 0 ? "Giải thích" : "Thêm")}</SectionTitle>
-            <p className="mt-3 text-base leading-[1.6] whitespace-pre-line">{s.body}</p>
-          </section>
-        ))}
-
-        {point.notes.length > 0 ? (
-          <section className="mt-8" aria-labelledby="g-notes">
-            <SectionTitle id="g-notes">Lưu ý</SectionTitle>
-            <ul className="mt-3 list-disc space-y-2 pl-5 text-base leading-[1.6]">
-              {point.notes.map((n, i) => (
-                <li key={i}>{n}</li>
-              ))}
-            </ul>
-          </section>
-        ) : null}
-
-        {point.examples.length > 0 ? (
-          <section className="mt-8" aria-labelledby="g-ex">
-            <SectionTitle id="g-ex">Ví dụ</SectionTitle>
-            <div className="mt-3">
-              <Button variant="secondary" aria-pressed={!hideRuby} onClick={() => setHideRuby((v) => !v)}>
-                Furigana: {hideRuby ? "Tắt" : "Bật"}
-              </Button>
-            </div>
-            <ul className="m-0 mt-4 flex list-none flex-col gap-3 p-0">
-              {point.examples.map((e, i) => (
-                <li key={i}>
-                  <Card tone="sand">
-                    <div className="flex items-start justify-between gap-3">
-                      <p className="min-w-0 text-[22px] leading-[2.1] [overflow-wrap:anywhere]">
-                        <Ruby text={e.ruby || e.ja} hide={hideRuby} />
-                      </p>
-                      <SpeakButton text={rubyToReading(e.ruby || e.ja)} label={e.ja} />
-                    </div>
-                    <p className="mt-1 text-base text-ink-2">{e.vi}</p>
-                  </Card>
-                </li>
-              ))}
-            </ul>
-          </section>
-        ) : null}
-
-        {point.exercises.length > 0 ? <Practice key={point.pointId} pointId={point.pointId} exercises={point.exercises} /> : null}
+        {hasPractice ? <Practice key={point.pointId} pointId={point.pointId} exercises={point.exercises} /> : null}
 
         <nav aria-label="Chuyển bài" className="mt-10 flex flex-wrap items-center justify-between gap-3">
           {prev ? (

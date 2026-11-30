@@ -233,7 +233,7 @@ for (const [w, h] of [
     await expect(items.nth(0)).toContainText("Bài nghe A");
     await expect(items.nth(1)).toContainText("Bài nghe B");
     await expect(page.getByText("Bài đọc A")).toHaveCount(0);
-    const kaiwa = page.getByRole("link", { name: /Vào Kaiwa/ });
+    const kaiwa = page.getByRole("main").getByRole("link", { name: /^Kaiwa/ });
     await expect(kaiwa).toHaveAttribute("href", "/kaiwa");
     expect((await items.nth(0).getByRole("link").boundingBox())!.height).toBeGreaterThanOrEqual(44);
     await axe(page);
@@ -269,7 +269,9 @@ test("thanh bên có mục Nói sau Nghe và đang chọn ở /noi", async ({ pa
   await page.goto("/noi");
   const nav = page.getByRole("navigation", { name: "Điều hướng chính" }).first();
   const labels = await nav.getByRole("link").allTextContents();
-  expect(labels.indexOf("Nói")).toBe(labels.indexOf("Nghe") + 1);
+  const at = (n: string) => labels.findIndex((l) => l.trim().endsWith(n));
+  expect(at("Nói")).toBeGreaterThan(-1);
+  expect(at("Nói")).toBe(at("Nghe") + 1);
   await expect(page.getByRole("link", { name: "Nói", exact: true })).toHaveAttribute("aria-current", "page");
 });
 
@@ -281,7 +283,7 @@ test("trang chính có ô Luyện nói dẫn tới /noi", async ({ page }) => {
     }),
   );
   await loginViaForm(page);
-  await page.getByRole("link", { name: /Luyện nói/ }).click();
+  await page.getByRole("main").getByRole("link", { name: /^Nói/ }).click();
   await expect(page).toHaveURL(/\/noi$/);
 });
 
@@ -308,7 +310,7 @@ test("ghi, dừng, nghe lại, so sánh; còn sau khi tải lại; xóa bản gh
   await fakeSpeech(page);
   await fakeMedia(page);
   await openLine(page);
-  await expect(page.getByText("Bản ghi chỉ lưu trên máy này, không tải lên.")).toBeVisible();
+  await expect(page.getByText("Chỉ lưu trên máy này")).toBeVisible();
   expect(await win(page, "__gum")).toBe(0); // chưa xin micro khi chưa bấm
   await record(page);
   expect(await win(page, "__gum")).toBe(1);

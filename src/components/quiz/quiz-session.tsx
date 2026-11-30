@@ -9,6 +9,7 @@ import { BigKanji } from "@/ui/BigKanji";
 import { buttonClasses } from "@/ui/button-styles";
 import { EmptyState } from "@/ui/EmptyState";
 import { Notice } from "@/ui/Notice";
+import { skillById, toneClass } from "@/ui/skills";
 import { QuizResult, type SaveState } from "./quiz-result";
 
 type Phase =
@@ -33,6 +34,8 @@ function writeMode(m: QuizMode) {
     /* không ghi được thì bỏ qua */
   }
 }
+
+const quizSkill = skillById("trac-nghiem");
 
 const shell =
   "mx-auto flex min-h-dvh w-full max-w-[440px] flex-col bg-ground px-4 pt-3 pb-6 lg:max-w-[640px] lg:px-0 lg:pt-6";
@@ -247,9 +250,9 @@ export function QuizSession() {
   }
 
   if (phase.kind === "menu") {
-    const modes: { value: QuizMode; title: string; hint: string; locked: boolean }[] = [
-      { value: "read", title: "Đọc", hint: "Xem chữ, chọn nghĩa hoặc âm Hán Việt", locked: false },
-      { value: "listen", title: "Nghe", hint: "Nghe từ, chọn nghĩa tiếng Việt", locked: !listenOk },
+    const modes: { value: QuizMode; title: string; glyph: string; hint: string; locked: boolean }[] = [
+      { value: "read", title: "Đọc", glyph: "読", hint: "Xem chữ, chọn nghĩa", locked: false },
+      { value: "listen", title: "Nghe", glyph: "聞", hint: "Nghe từ, chọn nghĩa", locked: !listenOk },
     ];
     const noVoice = voiceStatus === "unsupported" || voiceStatus === "no-voice";
     return (
@@ -259,17 +262,27 @@ export function QuizSession() {
             Thoát
           </Link>
         </header>
-        <div className="my-auto flex flex-col gap-5 py-6">
-          <h1 className="text-[40px] leading-[1.15] font-extrabold">Trắc nghiệm</h1>
+        <div className="my-auto flex flex-col gap-4 py-4">
+          <section className={`relative overflow-hidden rounded-[32px] p-6 lg:p-8 ${toneClass[quizSkill.tone]}`}>
+            <span
+              aria-hidden="true"
+              lang="ja"
+              className="font-jp pointer-events-none absolute -right-3 -bottom-8 text-[190px] leading-none font-extrabold opacity-20 select-none"
+            >
+              {quizSkill.glyph}
+            </span>
+            <h1 className="relative text-[40px] leading-[1.15] font-extrabold">Trắc nghiệm</h1>
+            <p className="relative mt-1 text-[18px]">10 câu nhanh, mỗi câu đúng +1 XP.</p>
+          </section>
           <fieldset className="m-0 border-0 p-0">
             <legend className="text-base font-bold text-ink-2">Chọn chế độ</legend>
-            <div className="mt-3 grid gap-3">
+            <div className="mt-3 grid grid-cols-2 gap-3">
               {modes.map((m) => {
                 const checked = m.value === mode;
                 return (
                   <label
                     key={m.value}
-                    className={`press flex min-h-16 items-center gap-3 rounded-[20px] border-2 px-4 py-2 has-[:focus-visible]:outline-2 has-[:focus-visible]:outline-offset-2 ${
+                    className={`press relative flex min-h-[132px] flex-col items-start justify-between gap-2 rounded-[24px] border-2 p-4 has-[:focus-visible]:outline-2 has-[:focus-visible]:outline-offset-2 ${
                       m.locked
                         ? "cursor-not-allowed border-ring bg-hair text-ink-2"
                         : checked
@@ -287,11 +300,21 @@ export function QuizSession() {
                         setPickedMode(m.value);
                         writeMode(m.value);
                       }}
-                      className="size-5 flex-none accent-[var(--ink)]"
+                      className="absolute inset-0 size-full cursor-[inherit] opacity-0"
                     />
-                    <span className="min-w-0 flex-1">
-                      <span className="block text-[20px] leading-tight font-bold">{m.title}</span>
-                      <span className="block text-base">{m.hint}</span>
+                    <span aria-hidden="true" lang="ja" className="font-jp text-[44px] leading-none font-bold">
+                      {m.glyph}
+                    </span>
+                    <span className="min-w-0">
+                      <span className="flex items-center gap-2 text-[20px] leading-tight font-bold">
+                        {m.title}
+                        {checked && !m.locked ? (
+                          <span aria-hidden="true" className="flex size-6 items-center justify-center rounded-full bg-ink text-[14px] text-paper">
+                            ✓
+                          </span>
+                        ) : null}
+                      </span>
+                      <span className="block text-[14px] leading-snug">{m.hint}</span>
                     </span>
                   </label>
                 );
@@ -410,16 +433,16 @@ export function QuizSession() {
         </Notice>
       ) : null}
 
-      <div className="my-4 flex flex-1 flex-col justify-center gap-5">
+      <div className="my-3 flex flex-1 flex-col justify-start gap-3 sm:justify-center sm:gap-5">
         <div
           key={index}
           ref={promptRef}
           tabIndex={-1}
           role="group"
           aria-label={`Câu ${index + 1} trên ${total}`}
-          className="card-in flex flex-col items-center px-2 py-4 text-center focus:outline-none"
+          className="card-in flex flex-col items-center rounded-[24px] border-2 border-ink bg-paper px-3 py-4 text-center focus-visible:outline-none! lg:py-6"
         >
-          <p className="text-base font-bold text-ink-2">
+          <p className="text-[15px] font-bold text-ink-2">
             {listen
               ? "Nghe và chọn nghĩa đúng"
               : q.type === "vocab-meaning"
@@ -541,7 +564,7 @@ export function QuizSession() {
           </button>
         ) : null}
       </div>
-      <p className="mt-3 hidden text-center text-sm text-ink-2 lg:block" data-testid="shortcut-hint">
+      <p className="mt-3 hidden text-center text-[14px] text-ink-2 md:block" data-testid="shortcut-hint">
         Phím tắt: <kbd className="font-sans font-bold">1</kbd> đến <kbd className="font-sans font-bold">4</kbd> chọn đáp án ·{" "}
         <kbd className="font-sans font-bold">Enter</kbd> câu tiếp
         {listen ? (

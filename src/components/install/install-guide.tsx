@@ -14,6 +14,35 @@ import { Card } from "@/ui/Card";
 
 const noopSubscribe = () => () => {};
 
+/** Hình điện thoại có biểu tượng Nihongo trên màn hình chính (trang trí). */
+function PhoneArt() {
+  return (
+    <svg aria-hidden="true" viewBox="0 0 72 112" className="h-[112px] w-[72px] shrink-0 lg:h-32 lg:w-[82px]">
+      <rect x="2" y="2" width="68" height="108" rx="14" fill="#fff" />
+      <rect x="8" y="14" width="56" height="88" rx="8" fill="#f3f1ec" />
+      <rect x="28" y="6" width="16" height="3" rx="1.5" fill="#1f201d" opacity=".25" />
+      {[0, 1, 2].map((r) =>
+        [0, 1, 2].map((c) => {
+          const hero = r === 1 && c === 1;
+          return (
+            <rect
+              key={`${r}${c}`}
+              x={14 + c * 16}
+              y={22 + r * 18}
+              width="12"
+              height="12"
+              rx="4"
+              fill={hero ? "#d13b2e" : "#c9c4b8"}
+            />
+          );
+        }),
+      )}
+      <circle cx="36" cy="64" r="2.4" fill="#fff" />
+      <rect x="14" y="88" width="44" height="8" rx="4" fill="#c9c4b8" opacity=".6" />
+    </svg>
+  );
+}
+
 function Steps({ items }: { items: string[] }) {
   return (
     <ol className="mt-3 flex list-none flex-col gap-3 p-0 text-base">
@@ -71,8 +100,10 @@ export function InstallGuide() {
   const standalone = env === "standalone" || store.installed;
 
   return (
-    <div className="mt-8 max-w-[640px]">
-      <Card tone="outlined" role="status" aria-live="polite">
+    <div className="mt-6 max-w-[640px]">
+      <Card tone="hero" role="status" aria-live="polite" className="flex items-center gap-5 lg:p-8">
+        <PhoneArt />
+        <div className="min-w-0 flex-1">
         {env === "unknown" ? (
           <p className="text-base">Đang kiểm tra trình duyệt của bạn…</p>
         ) : standalone ? (
@@ -81,8 +112,8 @@ export function InstallGuide() {
           </p>
         ) : store.deferred ? (
           <>
-            <p className="text-base">Trình duyệt này cho phép cài Nihongo lên máy, mở như một ứng dụng.</p>
-            <Button className="mt-4" onClick={onInstall}>
+            <p className="text-base">Cài Nihongo lên máy, mở như một ứng dụng.</p>
+            <Button variant="onHero" className="mt-4" onClick={onInstall}>
               Cài ứng dụng
             </Button>
           </>
@@ -98,8 +129,7 @@ export function InstallGuide() {
               ]}
             />
             <p className="mt-3 text-base">
-              Trên iPhone, nên cài ứng dụng ra màn hình chính: Safari có thể xóa dữ liệu lưu tạm của trang web sau
-              khoảng 7 ngày không mở.
+              Nên cài ra màn hình chính: Safari có thể xóa dữ liệu lưu tạm của trang sau khoảng 7 ngày không mở.
             </p>
           </>
         ) : (
@@ -109,9 +139,10 @@ export function InstallGuide() {
           </p>
         )}
         {message ? <p className="mt-3 text-base">{message}</p> : null}
+        </div>
       </Card>
 
-      <h2 className="mt-10 border-t-2 border-ink pt-4 text-[20px] leading-[1.25] font-bold">Hướng dẫn theo thiết bị</h2>
+      <h2 className="mt-8 border-t-2 border-ink pt-4 text-[20px] leading-[1.25] font-bold">Hướng dẫn theo thiết bị</h2>
       <div className="mt-4 flex flex-col gap-3">
         <Guide
           title="Chrome trên Android"
