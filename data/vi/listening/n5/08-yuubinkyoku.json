@@ -1,0 +1,69 @@
+{
+  "id": "nghe-n5-yuubinkyoku",
+  "level": "N5",
+  "order": 8,
+  "title": "Gửi thư về Việt Nam ở bưu điện",
+  "title_ja": "ゆうびんきょくで",
+  "title_ruby": "ゆうびんきょくで",
+  "topic": "dịch vụ",
+  "scene_vi": "Minh đến quầy bưu điện để gửi đồ về quê.",
+  "speakers": [
+    { "id": "a", "name": "ミン", "name_vi": "Minh" },
+    { "id": "b", "name": "きょくいん", "name_vi": "Nhân viên bưu điện" }
+  ],
+  "paragraphs": [
+    [
+      { "speaker": "a", "ja": "すみません、ベトナムに てがみを おくりたいです。", "ruby": "すみません、ベトナムに てがみを おくりたいです。", "vi": "Xin lỗi, tôi muốn gửi thư đến Việt Nam." },
+      { "speaker": "b", "ja": "はい。ちょっと おもさを はかりますね。", "ruby": "はい。ちょっと おもさを はかりますね。", "vi": "Vâng. Để tôi cân một chút." },
+      { "speaker": "b", "ja": "二十グラムですね。ひこうきで おくりますか、ふねで おくりますか。", "ruby": "二十[にじゅう]グラムですね。ひこうきで おくりますか、ふねで おくりますか。", "vi": "20 gam nhé. Bạn gửi bằng máy bay hay bằng tàu thủy?" },
+      { "speaker": "a", "ja": "ひこうきは いくらですか。", "ruby": "ひこうきは いくらですか。", "vi": "Gửi máy bay thì bao nhiêu tiền?" },
+      { "speaker": "b", "ja": "ひこうきは 二百円です。ふねは 百円です。", "ruby": "ひこうきは 二百[にひゃく]円[えん]です。ふねは 百[ひゃく]円[えん]です。", "vi": "Máy bay là 200 yên. Tàu thủy là 100 yên." },
+      { "speaker": "a", "ja": "ふねだと どのくらい かかりますか。", "ruby": "ふねだと どのくらい かかりますか。", "vi": "Nếu gửi tàu thủy thì mất bao lâu?" },
+      { "speaker": "b", "ja": "ふねは 二か月ぐらいです。ひこうきは 一しゅうかんぐらいです。", "ruby": "ふねは 二[に]か月[げつ]ぐらいです。ひこうきは 一[いっ]しゅうかんぐらいです。", "vi": "Tàu thủy khoảng hai tháng. Máy bay khoảng một tuần." },
+      { "speaker": "a", "ja": "ははの たんじょうびが 来月なので、はやい ほうが いいです。", "ruby": "ははの たんじょうびが 来月[らいげつ]なので、はやい ほうが いいです。", "vi": "Sinh nhật mẹ tôi là tháng sau nên nhanh thì tốt hơn." },
+      { "speaker": "a", "ja": "じゃあ、ひこうきで おねがいします。", "ruby": "じゃあ、ひこうきで おねがいします。", "vi": "Vậy cho tôi gửi bằng máy bay." },
+      { "speaker": "b", "ja": "はい、二百円です。", "ruby": "はい、二百[にひゃく]円[えん]です。", "vi": "Vâng, 200 yên ạ." },
+      { "speaker": "a", "ja": "はい、どうぞ。", "ruby": "はい、どうぞ。", "vi": "Vâng, đây ạ." },
+      { "speaker": "b", "ja": "ありがとうございました。", "ruby": "ありがとうございました。", "vi": "Cảm ơn bạn." }
+    ]
+  ],
+  "glossary": [
+    { "word": "円", "reading": "えん", "vi": "yên (tiền Nhật)" },
+    { "word": "来月", "reading": "らいげつ", "vi": "tháng sau" },
+    { "word": "二十", "reading": "にじゅう", "vi": "hai mươi" },
+    { "word": "てがみ", "reading": "てがみ", "vi": "thư" },
+    { "word": "ひこうき", "reading": "ひこうき", "vi": "máy bay" },
+    { "word": "ふね", "reading": "ふね", "vi": "tàu thủy" }
+  ],
+  "questions": [
+    {
+      "prompt_ja": "ミンさんは 何を おくりたいですか。",
+      "prompt_ruby": "ミンさんは 何[なに]を おくりたいですか。",
+      "prompt_vi": "Minh muốn gửi gì?",
+      "choices": ["てがみ", "にもつ", "おかね", "しゃしん"],
+      "choices_vi": ["Thư", "Hành lý, bưu kiện", "Tiền", "Ảnh"],
+      "answer": 0,
+      "explain_vi": "Câu đầu: ベトナムに てがみを おくりたいです."
+    },
+    {
+      "prompt_ja": "ひこうきで おくると いくらですか。",
+      "prompt_ruby": "ひこうきで おくると いくらですか。",
+      "prompt_vi": "Gửi bằng máy bay thì bao nhiêu tiền?",
+      "choices": ["ひゃくえん", "にひゃくえん", "さんびゃくえん", "ごひゃくえん"],
+      "choices_vi": ["100 yên", "200 yên", "300 yên", "500 yên"],
+      "answer": 1,
+      "explain_vi": "ひこうきは 二百円. 100 yên là giá gửi tàu thủy."
+    },
+    {
+      "prompt_ja": "ミンさんは どうして ひこうきに しましたか。",
+      "prompt_ruby": "ミンさんは どうして ひこうきに しましたか。",
+      "prompt_vi": "Vì sao Minh chọn gửi bằng máy bay?",
+      "choices": ["ふねが すきだから", "ひこうきが やすいから", "てがみが おもいから", "ははの たんじょうびが ちかいから"],
+      "choices_vi": ["Vì thích tàu thủy", "Vì máy bay rẻ hơn", "Vì thư nặng", "Vì sinh nhật mẹ sắp đến"],
+      "answer": 3,
+      "explain_vi": "Minh nói ははの たんじょうびが 来月なので、はやい ほうが いいです."
+    }
+  ],
+  "trang_thai": "nhap",
+  "nguoi_bien_soan": "nháp tự động, chờ tác giả duyệt"
+}

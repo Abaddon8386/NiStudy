@@ -1,0 +1,71 @@
+{
+  "id": "nghe-n5-restaurant",
+  "level": "N5",
+  "order": 5,
+  "title": "Gọi món ở quán ăn",
+  "title_ja": "レストランで ちゅうもん",
+  "title_ruby": "レストランで ちゅうもん",
+  "topic": "ăn uống",
+  "scene_vi": "Minh và Yuki vào một quán ăn để ăn trưa.",
+  "speakers": [
+    { "id": "a", "name": "てんいん", "name_vi": "Nhân viên quán" },
+    { "id": "b", "name": "ミン", "name_vi": "Minh" },
+    { "id": "c", "name": "ゆき", "name_vi": "Yuki" }
+  ],
+  "paragraphs": [
+    [
+      { "speaker": "a", "ja": "いらっしゃいませ。おふたりですか。", "ruby": "いらっしゃいませ。おふたりですか。", "vi": "Xin mời quý khách. Hai người ạ?" },
+      { "speaker": "b", "ja": "はい、ふたりです。", "ruby": "はい、ふたりです。", "vi": "Vâng, hai người." },
+      { "speaker": "a", "ja": "こちらへ どうぞ。ごちゅうもんは おきまりですか。", "ruby": "こちらへ どうぞ。ごちゅうもんは おきまりですか。", "vi": "Mời đi lối này. Quý khách đã chọn món chưa ạ?" },
+      { "speaker": "b", "ja": "ゆきさんは なにに しますか。", "ruby": "ゆきさんは なにに しますか。", "vi": "Yuki ăn món gì?" },
+      { "speaker": "c", "ja": "わたしは ラーメンを おねがいします。ミンさんは？", "ruby": "わたしは ラーメンを おねがいします。ミンさんは？", "vi": "Tôi gọi mì ramen. Còn Minh thì sao?" },
+      { "speaker": "b", "ja": "わたしは カレーを ください。", "ruby": "わたしは カレーを ください。", "vi": "Cho tôi món cà ri." },
+      { "speaker": "a", "ja": "のみものは どうしますか。", "ruby": "のみものは どうしますか。", "vi": "Đồ uống quý khách dùng gì ạ?" },
+      { "speaker": "c", "ja": "おちゃを ください。", "ruby": "おちゃを ください。", "vi": "Cho tôi trà." },
+      { "speaker": "b", "ja": "わたしは 水で いいです。", "ruby": "わたしは 水[みず]で いいです。", "vi": "Tôi dùng nước lọc là được." },
+      { "speaker": "a", "ja": "ラーメンと カレーと おちゃと 水ですね。", "ruby": "ラーメンと カレーと おちゃと 水[みず]ですね。", "vi": "Mì ramen, cà ri, trà và nước lọc nhé." },
+      { "speaker": "c", "ja": "あ、すみません。わたしは からい りょうりが ちょっと にがてです。ラーメンは からいですか。", "ruby": "あ、すみません。わたしは からい りょうりが ちょっと にがてです。ラーメンは からいですか。", "vi": "À, xin lỗi. Tôi hơi kém khoản món cay. Mì ramen có cay không ạ?" },
+      { "speaker": "a", "ja": "いいえ、からくないですよ。", "ruby": "いいえ、からくないですよ。", "vi": "Không, không cay đâu ạ." },
+      { "speaker": "c", "ja": "じゃあ、だいじょうぶです。おねがいします。", "ruby": "じゃあ、だいじょうぶです。おねがいします。", "vi": "Vậy thì không sao. Làm ơn cho tôi món đó." }
+    ]
+  ],
+  "glossary": [
+    { "word": "水", "reading": "みず", "vi": "nước" },
+    { "word": "のみもの", "reading": "のみもの", "vi": "đồ uống" },
+    { "word": "からい", "reading": "からい", "vi": "cay" },
+    { "word": "にがて", "reading": "にがて", "vi": "kém, không giỏi, không ưa" },
+    { "word": "おちゃ", "reading": "おちゃ", "vi": "trà" },
+    { "word": "ちゅうもん", "reading": "ちゅうもん", "vi": "gọi món" }
+  ],
+  "questions": [
+    {
+      "prompt_ja": "ミンさんは 何を たのみましたか。",
+      "prompt_ruby": "ミンさんは 何[なに]を たのみましたか。",
+      "prompt_vi": "Minh đã gọi gì?",
+      "choices": ["ラーメンと おちゃ", "カレーと みず", "ラーメンと みず", "カレーと おちゃ"],
+      "choices_vi": ["Mì ramen và trà", "Cà ri và nước lọc", "Mì ramen và nước lọc", "Cà ri và trà"],
+      "answer": 1,
+      "explain_vi": "Yuki hỏi ミンさんは？ rồi Minh nói カレーを ください; sau đó Minh chọn 水. Ramen và trà là của Yuki."
+    },
+    {
+      "prompt_ja": "ゆきさんの のみものは 何ですか。",
+      "prompt_ruby": "ゆきさんの のみものは 何[なん]ですか。",
+      "prompt_vi": "Đồ uống của Yuki là gì?",
+      "choices": ["みず", "コーヒー", "ジュース", "おちゃ"],
+      "choices_vi": ["Nước lọc", "Cà phê", "Nước ép", "Trà"],
+      "answer": 3,
+      "explain_vi": "Sau khi nhân viên hỏi đồ uống, Yuki nói おちゃを ください."
+    },
+    {
+      "prompt_ja": "ゆきさんは どうして ラーメンの ことを ききましたか。",
+      "prompt_ruby": "ゆきさんは どうして ラーメンの ことを ききましたか。",
+      "prompt_vi": "Vì sao Yuki hỏi về món mì ramen?",
+      "choices": ["からい りょうりが にがてだから", "おなかが いっぱいだから", "ねだんが たかいから", "ラーメンが きらいだから"],
+      "choices_vi": ["Vì cô ấy không ưa món cay", "Vì cô ấy đã no", "Vì giá đắt", "Vì cô ấy ghét mì ramen"],
+      "answer": 0,
+      "explain_vi": "Yuki nói からい りょうりが ちょっと にがてです rồi hỏi ラーメンは からいですか."
+    }
+  ],
+  "trang_thai": "nhap",
+  "nguoi_bien_soan": "nháp tự động, chờ tác giả duyệt"
+}

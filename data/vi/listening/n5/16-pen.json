@@ -1,0 +1,65 @@
+{
+  "id": "nghe-n5-pen",
+  "level": "N5",
+  "order": 16,
+  "title": "Mượn bút của bạn",
+  "title_ja": "ペンを かりる",
+  "title_ruby": "ペンを かりる",
+  "topic": "trường học",
+  "scene_vi": "Linh nói chuyện với một người bạn cùng lớp trong giờ học.",
+  "speakers": [
+    { "id": "a", "name": "リン", "name_vi": "Linh" },
+    { "id": "b", "name": "たろう", "name_vi": "Tarou" }
+  ],
+  "paragraphs": [
+    [
+      { "speaker": "a", "ja": "たろうさん、 ペンを 一本 かして ください。", "ruby": "たろうさん、 ペンを 一本[いっぽん] かして ください。", "vi": "Tarou, cho mình mượn một cây bút nhé." },
+      { "speaker": "b", "ja": "いいですよ。 あかと くろと あおが あります。", "ruby": "いいですよ。 あかと くろと あおが あります。", "vi": "Được chứ. Mình có bút đỏ, đen và xanh." },
+      { "speaker": "a", "ja": "くろを おねがいします。", "ruby": "くろを おねがいします。", "vi": "Cho mình cây đen nhé." },
+      { "speaker": "b", "ja": "はい、 どうぞ。 リンさんの ペンは どうしましたか。", "ruby": "はい、 どうぞ。 リンさんの ペンは どうしましたか。", "vi": "Đây. Bút của bạn đâu rồi?" },
+      { "speaker": "a", "ja": "うちに わすれました。", "ruby": "うちに わすれました。", "vi": "Mình để quên ở nhà." },
+      { "speaker": "b", "ja": "そうですか。 いつ かえしますか。", "ruby": "そうですか。 いつ かえしますか。", "vi": "Vậy à. Khi nào bạn trả?" },
+      { "speaker": "a", "ja": "あさって かえしますね。", "ruby": "あさって かえしますね。", "vi": "Ngày kia mình trả nhé." },
+      { "speaker": "b", "ja": "はい、 いつでも いいですよ。", "ruby": "はい、 いつでも いいですよ。", "vi": "Ừ, lúc nào cũng được." }
+    ]
+  ],
+  "glossary": [
+    { "word": "ペン", "reading": "ペン", "vi": "cây bút" },
+    { "word": "一本", "reading": "いっぽん", "vi": "một cây (vật dài)" },
+    { "word": "かします", "reading": "かします", "vi": "cho mượn" },
+    { "word": "かえします", "reading": "かえします", "vi": "trả lại" },
+    { "word": "わすれます", "reading": "わすれます", "vi": "quên" },
+    { "word": "あさって", "reading": "あさって", "vi": "ngày kia" }
+  ],
+  "questions": [
+    {
+      "prompt_ja": "リンさんは どの いろの ペンを かりましたか。",
+      "prompt_ruby": "リンさんは どの いろの ペンを かりましたか。",
+      "prompt_vi": "Linh mượn cây bút màu nào?",
+      "choices": ["あか", "あお", "くろ", "みどり"],
+      "choices_vi": ["Đỏ", "Xanh dương", "Đen", "Xanh lá"],
+      "answer": 2,
+      "explain_vi": "Linh nói くろを おねがいします."
+    },
+    {
+      "prompt_ja": "リンさんは いつ ペンを かえしますか。",
+      "prompt_ruby": "リンさんは いつ ペンを かえしますか。",
+      "prompt_vi": "Khi nào Linh trả bút?",
+      "choices": ["きょう", "あした", "あさって", "らいしゅう"],
+      "choices_vi": ["Hôm nay", "Ngày mai", "Ngày kia", "Tuần sau"],
+      "answer": 2,
+      "explain_vi": "Linh nói あさって かえしますね."
+    },
+    {
+      "prompt_ja": "リンさんは どうして ペンを かりましたか。",
+      "prompt_ruby": "リンさんは どうして ペンを かりましたか。",
+      "prompt_vi": "Vì sao Linh mượn bút?",
+      "choices": ["ペンが こわれたから", "ペンを うちに わすれたから", "ペンを かう おかねが ないから", "たろうさんが すきだから"],
+      "choices_vi": ["Vì bút bị hỏng", "Vì để quên bút ở nhà", "Vì không có tiền mua bút", "Vì thích Tarou"],
+      "answer": 1,
+      "explain_vi": "Tarou hỏi bút của Linh đâu, Linh đáp うちに わすれました."
+    }
+  ],
+  "trang_thai": "nhap",
+  "nguoi_bien_soan": "nháp tự động, chờ tác giả duyệt"
+}

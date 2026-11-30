@@ -1,0 +1,65 @@
+{
+  "id": "nghe-n5-tenki",
+  "level": "N5",
+  "order": 14,
+  "title": "Nói chuyện thời tiết hôm nay",
+  "title_ja": "今日の 天気",
+  "title_ruby": "今日[きょう]の 天気[てんき]",
+  "topic": "thời tiết",
+  "scene_vi": "Minh và Takashi nói chuyện với nhau vào buổi sáng.",
+  "speakers": [
+    { "id": "a", "name": "たかし", "name_vi": "Takashi" },
+    { "id": "b", "name": "ミン", "name_vi": "Minh" }
+  ],
+  "paragraphs": [
+    [
+      { "speaker": "b", "ja": "今日は いい 天気ですね。", "ruby": "今日[きょう]は いい 天気[てんき]ですね。", "vi": "Hôm nay trời đẹp nhỉ." },
+      { "speaker": "a", "ja": "そうですね。 でも 午後は 雨ですよ。", "ruby": "そうですね。 でも 午後[ごご]は 雨[あめ]ですよ。", "vi": "Ừ nhỉ. Nhưng buổi chiều trời mưa đấy." },
+      { "speaker": "b", "ja": "えっ、 ほんとうですか。", "ruby": "えっ、 ほんとうですか。", "vi": "Hả, thật à?" },
+      { "speaker": "a", "ja": "はい。 テレビで いって いました。", "ruby": "はい。 テレビで いって いました。", "vi": "Ừ. Trên tivi nói vậy." },
+      { "speaker": "b", "ja": "わたしは かさを もって いません。", "ruby": "わたしは かさを もって いません。", "vi": "Tôi không mang ô." },
+      { "speaker": "a", "ja": "わたしの かさを かしましょう。 わたしは かさを ふたつ もって います。", "ruby": "わたしの かさを かしましょう。 わたしは かさを ふたつ もって います。", "vi": "Để tôi cho bạn mượn ô. Tôi có hai cái." },
+      { "speaker": "b", "ja": "ありがとう。 じゃあ、 かりて いきます。", "ruby": "ありがとう。 じゃあ、 かりて いきます。", "vi": "Cảm ơn. Vậy tôi mượn rồi đi nhé." },
+      { "speaker": "a", "ja": "あしたは はれですよ。", "ruby": "あしたは はれですよ。", "vi": "Ngày mai trời nắng đấy." }
+    ]
+  ],
+  "glossary": [
+    { "word": "天気", "reading": "てんき", "vi": "thời tiết" },
+    { "word": "午後", "reading": "ごご", "vi": "buổi chiều" },
+    { "word": "雨", "reading": "あめ", "vi": "mưa" },
+    { "word": "かさ", "reading": "かさ", "vi": "cái ô" },
+    { "word": "はれ", "reading": "はれ", "vi": "trời nắng" },
+    { "word": "かします", "reading": "かします", "vi": "cho mượn" }
+  ],
+  "questions": [
+    {
+      "prompt_ja": "午後の 天気は どうですか。",
+      "prompt_ruby": "午後[ごご]の 天気[てんき]は どうですか。",
+      "prompt_vi": "Thời tiết buổi chiều thế nào?",
+      "choices": ["はれ", "くもり", "あめ", "ゆき"],
+      "choices_vi": ["Nắng", "Nhiều mây", "Mưa", "Tuyết"],
+      "answer": 2,
+      "explain_vi": "Takashi nói 午後は 雨ですよ."
+    },
+    {
+      "prompt_ja": "かさを いくつ もって いますか。",
+      "prompt_ruby": "かさを いくつ もって いますか。",
+      "prompt_vi": "Takashi có mấy cái ô?",
+      "choices": ["ひとつ", "ふたつ", "みっつ", "もって いない"],
+      "choices_vi": ["1 cái", "2 cái", "3 cái", "Không có cái nào"],
+      "answer": 1,
+      "explain_vi": "Takashi nói かさを ふたつ もって います."
+    },
+    {
+      "prompt_ja": "ミンさんは 午後 どう しますか。",
+      "prompt_ruby": "ミンさんは 午後[ごご] どう しますか。",
+      "prompt_vi": "Buổi chiều Minh sẽ làm thế nào?",
+      "choices": ["かさを かりて いく", "うちに いる", "かさを かう", "あめの なかを あるく"],
+      "choices_vi": ["Mượn ô rồi đi", "Ở nhà", "Mua ô", "Đi bộ dưới mưa"],
+      "answer": 0,
+      "explain_vi": "Minh không có ô, Takashi nói かさを かしましょう và Minh nói かりて いきます, nên Minh sẽ mượn ô."
+    }
+  ],
+  "trang_thai": "nhap",
+  "nguoi_bien_soan": "nháp tự động, chờ tác giả duyệt"
+}

@@ -1,0 +1,67 @@
+{
+  "id": "nghe-n5-byouin-denwa",
+  "level": "N5",
+  "order": 9,
+  "title": "Hỏi giờ mở cửa bệnh viện qua điện thoại",
+  "title_ja": "びょういんに 電話",
+  "title_ruby": "びょういんに 電話[でんわ]",
+  "topic": "sức khỏe",
+  "scene_vi": "Minh không khỏe nên gọi điện đến bệnh viện để hỏi giờ khám.",
+  "speakers": [
+    { "id": "a", "name": "うけつけ", "name_vi": "Nhân viên lễ tân" },
+    { "id": "b", "name": "ミン", "name_vi": "Minh" }
+  ],
+  "paragraphs": [
+    [
+      { "speaker": "a", "ja": "はい、さくらびょういんです。", "ruby": "はい、さくらびょういんです。", "vi": "Vâng, bệnh viện Sakura xin nghe." },
+      { "speaker": "b", "ja": "もしもし、すみません。しんさつは 何時からですか。", "ruby": "もしもし、すみません。しんさつは 何時[なんじ]からですか。", "vi": "A lô, xin lỗi. Bệnh viện khám từ mấy giờ ạ?" },
+      { "speaker": "a", "ja": "しんさつは 午前九時からです。", "ruby": "しんさつは 午前[ごぜん]九時[くじ]からです。", "vi": "Khám bệnh từ chín giờ sáng." },
+      { "speaker": "b", "ja": "何時までですか。", "ruby": "何時[なんじ]までですか。", "vi": "Đến mấy giờ ạ?" },
+      { "speaker": "a", "ja": "午後五時までです。でも、どようびは 午前だけです。十二時までです。", "ruby": "午後[ごご]五時[ごじ]までです。でも、どようびは 午前[ごぜん]だけです。十二時[じゅうにじ]までです。", "vi": "Đến năm giờ chiều. Nhưng thứ Bảy chỉ khám buổi sáng, đến mười hai giờ." },
+      { "speaker": "b", "ja": "にちようびは あいて いますか。", "ruby": "にちようびは あいて いますか。", "vi": "Chủ nhật có mở cửa không ạ?" },
+      { "speaker": "a", "ja": "にちようびは 休みです。", "ruby": "にちようびは 休[やす]みです。", "vi": "Chủ nhật nghỉ ạ." },
+      { "speaker": "b", "ja": "わかりました。じゃあ、どようびの 十時ごろに 行っても いいですか。", "ruby": "わかりました。じゃあ、どようびの 十時[じゅうじ]ごろに 行[い]っても いいですか。", "vi": "Tôi hiểu rồi. Vậy thứ Bảy khoảng mười giờ tôi đến có được không ạ?" },
+      { "speaker": "a", "ja": "はい、だいじょうぶです。ほけんしょうを わすれないで くださいね。", "ruby": "はい、だいじょうぶです。ほけんしょうを わすれないで くださいね。", "vi": "Vâng, được ạ. Nhớ mang theo thẻ bảo hiểm nhé." },
+      { "speaker": "b", "ja": "はい。ありがとうございます。", "ruby": "はい。ありがとうございます。", "vi": "Vâng. Cảm ơn chị." }
+    ]
+  ],
+  "glossary": [
+    { "word": "ごろ", "reading": "ごろ", "vi": "khoảng (thời gian)" },
+    { "word": "午前", "reading": "ごぜん", "vi": "buổi sáng" },
+    { "word": "午後", "reading": "ごご", "vi": "buổi chiều" },
+    { "word": "休み", "reading": "やすみ", "vi": "ngày nghỉ" },
+    { "word": "しんさつ", "reading": "しんさつ", "vi": "khám bệnh" },
+    { "word": "ほけんしょう", "reading": "ほけんしょう", "vi": "thẻ bảo hiểm" }
+  ],
+  "questions": [
+    {
+      "prompt_ja": "しんさつは 何時からですか。",
+      "prompt_ruby": "しんさつは 何時[なんじ]からですか。",
+      "prompt_vi": "Khám bệnh bắt đầu từ mấy giờ?",
+      "choices": ["はちじ", "はちじはん", "くじ", "じゅうじ"],
+      "choices_vi": ["8 giờ", "8 giờ rưỡi", "9 giờ", "10 giờ"],
+      "answer": 2,
+      "explain_vi": "Lễ tân nói しんさつは 午前九時からです."
+    },
+    {
+      "prompt_ja": "どようびは 何時までですか。",
+      "prompt_ruby": "どようびは 何時[なんじ]までですか。",
+      "prompt_vi": "Thứ Bảy khám đến mấy giờ?",
+      "choices": ["ごじまで", "じゅうにじまで", "いちじまで", "さんじまで"],
+      "choices_vi": ["Đến 5 giờ", "Đến 12 giờ", "Đến 1 giờ", "Đến 3 giờ"],
+      "answer": 1,
+      "explain_vi": "Thứ Bảy chỉ khám buổi sáng, 十二時までです. 5 giờ là các ngày thường."
+    },
+    {
+      "prompt_ja": "ミンさんは いつ びょういんへ 行きますか。",
+      "prompt_ruby": "ミンさんは いつ びょういんへ 行[い]きますか。",
+      "prompt_vi": "Khi nào Minh sẽ đến bệnh viện?",
+      "choices": ["にちようびの ごぜん", "きんようびの ごご", "どようびの ごご", "どようびの ごぜん"],
+      "choices_vi": ["Sáng Chủ nhật", "Chiều thứ Sáu", "Chiều thứ Bảy", "Sáng thứ Bảy"],
+      "answer": 3,
+      "explain_vi": "Minh hỏi 行っても いいですか về どようびの 十時ごろ, lễ tân đồng ý."
+    }
+  ],
+  "trang_thai": "nhap",
+  "nguoi_bien_soan": "nháp tự động, chờ tác giả duyệt"
+}

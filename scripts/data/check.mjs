@@ -1,9 +1,10 @@
-// Kiểm tra data/build/*.json. Dùng: node scripts/data/check.mjs [--dir <thư mục build>] [--include-drafts] [--grammar-dir <nguồn ngữ pháp>] [--reading-dir <nguồn đọc hiểu>]
+// Kiểm tra data/build/*.json. Dùng: node scripts/data/check.mjs [--dir <thư mục build>] [--include-drafts] [--grammar-dir <nguồn ngữ pháp>] [--reading-dir <nguồn đọc hiểu>] [--listening-dir <nguồn nghe>]
 // Thoát với mã 1 nếu có lỗi. --include-drafts: kiểm bản build có bao gồm nghĩa nháp.
 import { existsSync, readFileSync } from 'node:fs';
 import { dirname, join, resolve } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { readCsvObjects } from './lib/csv.mjs';
+import { buildListening, loadListeningFiles, validateListeningSet } from './lib/listening.mjs';
 import { buildReading, loadKanjiLevels, loadReadingFiles, validateReadingSet } from './lib/reading.mjs';
 import { BLANK, loadGrammarFiles, nfcDeep, rubyMatches, validateGrammarSet } from './lib/grammar.mjs';
 
@@ -13,6 +14,8 @@ const di = args.indexOf('--dir');
 const dir = resolve(di >= 0 ? args[di + 1] : join(root, 'data', 'build'));
 const ri = args.indexOf('--reading-dir');
 const readingDir = resolve(ri >= 0 ? args[ri + 1] : join(root, 'data', 'vi', 'reading'));
+const li = args.indexOf('--listening-dir');
+const listeningDir = resolve(li >= 0 ? args[li + 1] : join(root, 'data', 'vi', 'listening'));
 const gi = args.indexOf('--grammar-dir');
 const grammarDir = resolve(gi >= 0 ? args[gi + 1] : join(root, 'data', 'vi', 'grammar'));
 const includeDrafts = args.includes('--include-drafts');
@@ -190,13 +193,16 @@ check('reading_passages.json tồn tại', reading !== null);
 const rFiles = loadReadingFiles(readingDir);
 const rErrors = validateReadingSet(rFiles, loadKanjiLevels(join(root, 'data', 'vi', 'kanji.csv')));
 check(`reading nguồn (${rFiles.length} file): định dạng hợp lệ`, rErrors.length === 0, sample(rErrors));
-if (reading && rErrors.length === 0) {
-  const want = buildReading(rFiles, includeDrafts);
-  check('reading: build khớp nguồn 1-1', reading.length === want.length && want.every((w, i) => reading[i]?.id === w.id),
+const lFiles = loadListeningFiles(listeningDir);
+const lErrors = validateListeningSet(lFiles, loadKanjiLevels(join(root, 'data', 'vi', 'kanji.csv')), rErrors.length === 0 ? buildReading(rFiles, true).map((r) => r.id) : []);
+check(`listening nguồn (${lFiles.length} file): định dạng hợp lệ`, lErrors.length === 0, sample(lErrors));
+if (reading && rErrors.length === 0 && lErrors.length === 0) {
+  const want = [...buildReading(rFiles, includeDrafts), ...buildListening(lFiles, includeDrafts)].sort((a, b) => (a.id < b.id ? -1 : a.id > b.id ? 1 : 0));
+  check('reading+listening: build khớp nguồn 1-1', reading.length === want.length && want.every((w, i) => reading[i]?.id === w.id),
     `nguồn ${want.length}, build ${reading.length}`);
-  check(`reading: published nhất quán với trang_thai (${includeDrafts ? 'có' : 'không'} nháp)`,
+  check(`reading+listening: published nhất quán với trang_thai (${includeDrafts ? 'có' : 'không'} nháp)`,
     want.every((w, i) => reading[i]?.published === w.published));
-  check('reading: nội dung build khớp nguồn', JSON.stringify(reading) === JSON.stringify(want));
+  check('reading+listening: nội dung build khớp nguồn', JSON.stringify(reading) === JSON.stringify(want));
 }
 
 console.log(`\n${fails.length ? 'FAIL' : 'OK'}: ${passes} đạt, ${fails.length} lỗi`);

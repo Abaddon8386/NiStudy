@@ -1,0 +1,69 @@
+{
+  "id": "nghe-n5-ichiba",
+  "level": "N5",
+  "order": 4,
+  "title": "Hỏi giá ở chợ",
+  "title_ja": "いちばで",
+  "title_ruby": "いちばで",
+  "topic": "mua sắm",
+  "scene_vi": "Linh đi chợ buổi sáng và dừng lại ở một quầy trái cây.",
+  "speakers": [
+    { "id": "a", "name": "おみせの ひと", "name_vi": "Người bán hàng" },
+    { "id": "b", "name": "リン", "name_vi": "Linh" }
+  ],
+  "paragraphs": [
+    [
+      { "speaker": "a", "ja": "いらっしゃい、いらっしゃい。", "ruby": "いらっしゃい、いらっしゃい。", "vi": "Mời vào, mời vào!" },
+      { "speaker": "b", "ja": "この りんごは いくらですか。", "ruby": "この りんごは いくらですか。", "vi": "Táo này bao nhiêu tiền ạ?" },
+      { "speaker": "a", "ja": "三つで 三百円です。", "ruby": "三[みっ]つで 三百[さんびゃく]円[えん]です。", "vi": "Ba quả 300 yên." },
+      { "speaker": "b", "ja": "ちょっと たかいですね。", "ruby": "ちょっと たかいですね。", "vi": "Hơi đắt nhỉ." },
+      { "speaker": "a", "ja": "じゃあ、五つで 四百円に します。", "ruby": "じゃあ、五[いつ]つで 四百[よんひゃく]円[えん]に します。", "vi": "Vậy năm quả tôi tính 400 yên." },
+      { "speaker": "b", "ja": "五つで 四百円ですか。それなら、やすいですね。", "ruby": "五[いつ]つで 四百[よんひゃく]円[えん]ですか。それなら、やすいですね。", "vi": "Năm quả 400 yên à? Vậy thì rẻ nhỉ." },
+      { "speaker": "b", "ja": "この バナナは いくらですか。", "ruby": "この バナナは いくらですか。", "vi": "Chuối này bao nhiêu tiền ạ?" },
+      { "speaker": "a", "ja": "バナナは ひとふさ 二百円です。", "ruby": "バナナは ひとふさ 二百[にひゃく]円[えん]です。", "vi": "Chuối một nải 200 yên." },
+      { "speaker": "b", "ja": "じゃあ、りんごを 五つと、バナナを ひとふさ ください。", "ruby": "じゃあ、りんごを 五[いつ]つと、バナナを ひとふさ ください。", "vi": "Vậy cho tôi năm quả táo và một nải chuối." },
+      { "speaker": "a", "ja": "はい、ぜんぶで 六百円です。", "ruby": "はい、ぜんぶで 六百[ろっぴゃく]円[えん]です。", "vi": "Vâng, tổng cộng 600 yên." },
+      { "speaker": "b", "ja": "千円で おねがいします。", "ruby": "千[せん]円[えん]で おねがいします。", "vi": "Tôi trả bằng 1.000 yên." },
+      { "speaker": "a", "ja": "四百円の おつりです。ありがとう。", "ruby": "四百[よんひゃく]円[えん]の おつりです。ありがとう。", "vi": "Tiền thối 400 yên. Cảm ơn nhé." }
+    ]
+  ],
+  "glossary": [
+    { "word": "円", "reading": "えん", "vi": "yên (tiền Nhật)" },
+    { "word": "三百", "reading": "さんびゃく", "vi": "ba trăm" },
+    { "word": "六百", "reading": "ろっぴゃく", "vi": "sáu trăm" },
+    { "word": "りんご", "reading": "りんご", "vi": "quả táo" },
+    { "word": "バナナ", "reading": "バナナ", "vi": "chuối" },
+    { "word": "ひとふさ", "reading": "ひとふさ", "vi": "một nải" }
+  ],
+  "questions": [
+    {
+      "prompt_ja": "バナナは ひとふさ いくらですか。",
+      "prompt_ruby": "バナナは ひとふさ いくらですか。",
+      "prompt_vi": "Một nải chuối giá bao nhiêu?",
+      "choices": ["ひゃくえん", "にひゃくえん", "さんびゃくえん", "ごひゃくえん"],
+      "choices_vi": ["100 yên", "200 yên", "300 yên", "500 yên"],
+      "answer": 1,
+      "explain_vi": "Người bán nói バナナは ひとふさ 二百円です."
+    },
+    {
+      "prompt_ja": "リンさんは りんごを いくつ かいましたか。",
+      "prompt_ruby": "リンさんは りんごを いくつ かいましたか。",
+      "prompt_vi": "Linh đã mua mấy quả táo?",
+      "choices": ["みっつ", "よっつ", "いつつ", "むっつ"],
+      "choices_vi": ["3 quả", "4 quả", "5 quả", "6 quả"],
+      "answer": 2,
+      "explain_vi": "Linh nói りんごを 五つ ください (五つ đọc là いつつ)."
+    },
+    {
+      "prompt_ja": "リンさんは どうして りんごを 五つ かいましたか。",
+      "prompt_ruby": "リンさんは どうして りんごを 五[いつ]つ かいましたか。",
+      "prompt_vi": "Vì sao Linh mua năm quả táo?",
+      "choices": ["りんごが すきだから", "やすく なったから", "てんいんが すすめたから", "バナナが たかいから"],
+      "choices_vi": ["Vì thích táo", "Vì giá đã rẻ hơn", "Vì người bán khuyên", "Vì chuối đắt"],
+      "answer": 1,
+      "explain_vi": "Linh nói それなら、やすいですね sau khi người bán giảm giá khi mua năm quả."
+    }
+  ],
+  "trang_thai": "nhap",
+  "nguoi_bien_soan": "nháp tự động, chờ tác giả duyệt"
+}

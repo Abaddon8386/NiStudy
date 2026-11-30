@@ -1,0 +1,70 @@
+{
+  "id": "nghe-n4-souji-touban",
+  "level": "N4",
+  "order": 17,
+  "title": "Bàn chuyện dọn dẹp nhà",
+  "title_ja": "そうじのとうばん",
+  "title_ruby": "そうじのとうばん",
+  "topic": "sinh hoạt",
+  "scene_vi": "Hai bạn cùng phòng nói chuyện với nhau ở nhà vào buổi tối.",
+  "speakers": [
+    { "id": "a", "name": "ジュン", "name_vi": "Jun" },
+    { "id": "b", "name": "ハナ", "name_vi": "Hana" }
+  ],
+  "paragraphs": [
+    [
+      { "speaker": "a", "ja": "ねえ、ハナ。今週のそうじのとうばん、だれだっけ？", "ruby": "ねえ、ハナ。今週[こんしゅう]のそうじのとうばん、だれだっけ？", "vi": "Này Hana, lượt dọn dẹp tuần này là của ai nhỉ?" },
+      { "speaker": "b", "ja": "たしかジュンだよ。わたしは先週、トイレとおふろをやったから。", "ruby": "たしかジュンだよ。わたしは先週[せんしゅう]、トイレとおふろをやったから。", "vi": "Hình như là Jun đấy. Tuần trước mình đã làm nhà vệ sinh và phòng tắm rồi." },
+      { "speaker": "a", "ja": "あ、そうか。わすれてた。いつやろうかな。", "ruby": "あ、そうか。わすれてた。いつやろうかな。", "vi": "À ra vậy. Mình quên mất. Làm lúc nào nhỉ." },
+      { "speaker": "b", "ja": "明日は雨がふるようだから、そとに出られないし、明日にしたら？", "ruby": "明日[あした]は雨[あめ]がふるようだから、そとに出[で]られないし、明日[あした]にしたら？", "vi": "Ngày mai có vẻ mưa, không ra ngoài được nên làm ngày mai đi?" },
+      { "speaker": "a", "ja": "そうだね。じゃあ、明日やろう。ハナもてつだってくれる？", "ruby": "そうだね。じゃあ、明日[あした]やろう。ハナもてつだってくれる？", "vi": "Ừ nhỉ. Vậy làm ngày mai. Hana giúp mình nhé?" },
+      { "speaker": "b", "ja": "いいよ。でも、午前中はバイトがあるから、午後ならだいじょうぶ。", "ruby": "いいよ。でも、午前中[ごぜんちゅう]はバイトがあるから、午後[ごご]ならだいじょうぶ。", "vi": "Được. Nhưng buổi sáng mình đi làm thêm, buổi chiều thì ổn." },
+      { "speaker": "a", "ja": "ありがとう。じゃあ、一時ごろからはじめよう。", "ruby": "ありがとう。じゃあ、一時[いちじ]ごろからはじめよう。", "vi": "Cảm ơn. Vậy bắt đầu từ khoảng một giờ nhé." },
+      { "speaker": "a", "ja": "ぼくはそうじきをかけるから、ハナはまどをふいてくれる？", "ruby": "ぼくはそうじきをかけるから、ハナはまどをふいてくれる？", "vi": "Mình hút bụi, Hana lau cửa sổ giúp mình nhé?" },
+      { "speaker": "b", "ja": "うん。あ、そうじきのふくろがいっぱいになっていたよ。", "ruby": "うん。あ、そうじきのふくろがいっぱいになっていたよ。", "vi": "Ừ. À, túi của máy hút bụi đã đầy rồi đấy." },
+      { "speaker": "a", "ja": "ほんとう？ じゃあ、先に新しいふくろを買いに行ってくるね。", "ruby": "ほんとう？ じゃあ、先[さき]に新[あたら]しいふくろを買[か]いに行[い]ってくるね。", "vi": "Thật à? Vậy mình đi mua túi mới trước nhé." },
+      { "speaker": "b", "ja": "わたしが買っておくよ。バイトの帰りに、ドラッグストアによれるから。", "ruby": "わたしが買[か]っておくよ。バイトの帰[かえ]りに、ドラッグストアによれるから。", "vi": "Để mình mua sẵn. Trên đường đi làm thêm về mình ghé được tiệm thuốc." },
+      { "speaker": "a", "ja": "たすかる。じゃあ、おねがい。", "ruby": "たすかる。じゃあ、おねがい。", "vi": "Đỡ quá. Vậy nhờ cậu." },
+      { "speaker": "b", "ja": "まかせて。", "ruby": "まかせて。", "vi": "Cứ để đó cho mình." }
+    ]
+  ],
+  "glossary": [
+    { "word": "今週", "reading": "こんしゅう", "vi": "tuần này" },
+    { "word": "先週", "reading": "せんしゅう", "vi": "tuần trước" },
+    { "word": "とうばん", "reading": "とうばん", "vi": "lượt, phiên trực" },
+    { "word": "午前中", "reading": "ごぜんちゅう", "vi": "trong buổi sáng" },
+    { "word": "新しい", "reading": "あたらしい", "vi": "mới" },
+    { "word": "帰り", "reading": "かえり", "vi": "lúc về, trên đường về" }
+  ],
+  "questions": [
+    {
+      "prompt_ja": "あしたの午前中、ハナさんは何をしますか。",
+      "prompt_ruby": "あしたの午前中[ごぜんちゅう]、ハナさんは何[なに]をしますか。",
+      "prompt_vi": "Sáng mai Hana làm gì?",
+      "choices": ["そうじを てつだう", "バイトに いく", "かいものに いく", "ジュンと りょうりを する"],
+      "choices_vi": ["Giúp dọn dẹp", "Đi làm thêm", "Đi mua sắm", "Nấu ăn cùng Jun"],
+      "answer": 1,
+      "explain_vi": "Hana nói 午前中はバイトがあるから、午後ならだいじょうぶ. Việc dọn dẹp chỉ giúp được vào buổi chiều."
+    },
+    {
+      "prompt_ja": "二人はいつそうじをはじめますか。",
+      "prompt_ruby": "二人[ふたり]はいつそうじをはじめますか。",
+      "prompt_vi": "Khi nào hai người bắt đầu dọn dẹp?",
+      "choices": ["きょうの よる", "あしたの ごぜんちゅう", "あしたの ごごいちじごろ", "あさっての ごご"],
+      "choices_vi": ["Tối nay", "Sáng mai", "Khoảng một giờ chiều mai", "Chiều ngày kia"],
+      "answer": 2,
+      "explain_vi": "Hana bận buổi sáng (午前中はバイト) nên làm buổi chiều, bắt đầu 一時ごろ."
+    },
+    {
+      "prompt_ja": "新しいふくろはだれが買いますか。",
+      "prompt_ruby": "新[あたら]しいふくろはだれが買[か]いますか。",
+      "prompt_vi": "Ai sẽ mua túi mới?",
+      "choices": ["ジュン", "ハナ", "ふたりで いっしょに", "ジュンの ともだち"],
+      "choices_vi": ["Jun", "Hana", "Cả hai cùng đi", "Bạn của Jun"],
+      "answer": 1,
+      "explain_vi": "Jun định đi mua nhưng Hana nói わたしが買っておくよ."
+    }
+  ],
+  "trang_thai": "nhap",
+  "nguoi_bien_soan": "nháp tự động, chờ tác giả duyệt"
+}

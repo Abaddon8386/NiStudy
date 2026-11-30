@@ -1,0 +1,67 @@
+{
+  "id": "nghe-n5-hoteru",
+  "level": "N5",
+  "order": 18,
+  "title": "Nhận phòng khách sạn",
+  "title_ja": "ホテルで",
+  "title_ruby": "ホテルで",
+  "topic": "du lịch",
+  "scene_vi": "Minh đến quầy lễ tân khách sạn vào buổi tối.",
+  "speakers": [
+    { "id": "a", "name": "フロント", "name_vi": "Lễ tân" },
+    { "id": "b", "name": "ミン", "name_vi": "Minh" }
+  ],
+  "paragraphs": [
+    [
+      { "speaker": "a", "ja": "いらっしゃいませ。", "ruby": "いらっしゃいませ。", "vi": "Xin mời quý khách." },
+      { "speaker": "b", "ja": "こんばんは。 よやくした ミンです。", "ruby": "こんばんは。 よやくした ミンです。", "vi": "Chào buổi tối. Tôi là Minh, đã đặt phòng." },
+      { "speaker": "a", "ja": "ミンさんですね。 にはくの よやくですね。", "ruby": "ミンさんですね。 にはくの よやくですね。", "vi": "Anh Minh phải không. Anh đặt hai đêm nhỉ." },
+      { "speaker": "b", "ja": "はい。 へやは 何かいですか。", "ruby": "はい。 へやは 何[なん]かいですか。", "vi": "Vâng. Phòng ở tầng mấy ạ?" },
+      { "speaker": "a", "ja": "五かいです。", "ruby": "五[ご]かいです。", "vi": "Tầng năm ạ." },
+      { "speaker": "b", "ja": "あさごはんは 何時からですか。", "ruby": "あさごはんは 何時[なんじ]からですか。", "vi": "Bữa sáng từ mấy giờ ạ?" },
+      { "speaker": "a", "ja": "六時半から 九時までです。", "ruby": "六時半[ろくじはん]から 九時[くじ]までです。", "vi": "Từ sáu giờ rưỡi đến chín giờ ạ." },
+      { "speaker": "b", "ja": "わかりました。 エレベーターは どこですか。", "ruby": "わかりました。 エレベーターは どこですか。", "vi": "Tôi hiểu rồi. Thang máy ở đâu ạ?" },
+      { "speaker": "a", "ja": "あちらの 右に あります。", "ruby": "あちらの 右[みぎ]に あります。", "vi": "Ở phía bên phải đằng kia ạ." },
+      { "speaker": "b", "ja": "ありがとうございます。", "ruby": "ありがとうございます。", "vi": "Cảm ơn ạ." }
+    ]
+  ],
+  "glossary": [
+    { "word": "ホテル", "reading": "ホテル", "vi": "khách sạn" },
+    { "word": "よやく", "reading": "よやく", "vi": "đặt trước" },
+    { "word": "へや", "reading": "へや", "vi": "căn phòng" },
+    { "word": "あさごはん", "reading": "あさごはん", "vi": "bữa sáng" },
+    { "word": "エレベーター", "reading": "エレベーター", "vi": "thang máy" },
+    { "word": "右", "reading": "みぎ", "vi": "bên phải" }
+  ],
+  "questions": [
+    {
+      "prompt_ja": "ミンさんは 何はく とまりますか。",
+      "prompt_ruby": "ミンさんは 何[なん]はく とまりますか。",
+      "prompt_vi": "Minh sẽ ở mấy đêm?",
+      "choices": ["いっぱく", "にはく", "さんぱく", "よんはく"],
+      "choices_vi": ["1 đêm", "2 đêm", "3 đêm", "4 đêm"],
+      "answer": 1,
+      "explain_vi": "Lễ tân nói にはくの よやくですね, Minh đáp はい."
+    },
+    {
+      "prompt_ja": "あさごはんは 何時からですか。",
+      "prompt_ruby": "あさごはんは 何時[なんじ]からですか。",
+      "prompt_vi": "Bữa sáng bắt đầu từ mấy giờ?",
+      "choices": ["ろくじ", "ろくじはん", "しちじ", "くじ"],
+      "choices_vi": ["6 giờ", "6 giờ rưỡi", "7 giờ", "9 giờ"],
+      "answer": 1,
+      "explain_vi": "Lễ tân nói 六時半から 九時までです."
+    },
+    {
+      "prompt_ja": "エレベーターは どこに ありますか。",
+      "prompt_ruby": "エレベーターは どこに ありますか。",
+      "prompt_vi": "Thang máy ở đâu?",
+      "choices": ["みぎ", "ひだり", "まえ", "うしろ"],
+      "choices_vi": ["Bên phải", "Bên trái", "Phía trước", "Phía sau"],
+      "answer": 0,
+      "explain_vi": "Lễ tân nói あちらの 右に あります."
+    }
+  ],
+  "trang_thai": "nhap",
+  "nguoi_bien_soan": "nháp tự động, chờ tác giả duyệt"
+}

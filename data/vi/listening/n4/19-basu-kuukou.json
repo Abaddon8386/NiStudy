@@ -1,0 +1,70 @@
+{
+  "id": "nghe-n4-basu-kuukou",
+  "level": "N4",
+  "order": 19,
+  "title": "Hỏi đường đi xe buýt ra sân bay",
+  "title_ja": "くうこうバス",
+  "title_ruby": "くうこうバス",
+  "topic": "giao thông",
+  "scene_vi": "Lisa hỏi một nhân viên ở nhà ga vào buổi sáng.",
+  "speakers": [
+    { "id": "a", "name": "リサ", "name_vi": "Lisa" },
+    { "id": "b", "name": "えきいん", "name_vi": "Nhân viên nhà ga" }
+  ],
+  "paragraphs": [
+    [
+      { "speaker": "a", "ja": "すみません。くうこうへ行くバスは、どこから出ますか。", "ruby": "すみません。くうこうへ行[い]くバスは、どこから出[で]ますか。", "vi": "Xin lỗi. Xe buýt đi sân bay khởi hành từ đâu ạ?" },
+      { "speaker": "b", "ja": "くうこうへ行くバスですね。バスのりばは、駅の西口にありますよ。", "ruby": "くうこうへ行[い]くバスですね。バスのりばは、駅[えき]の西口[にしぐち]にありますよ。", "vi": "Xe buýt đi sân bay nhỉ. Bến xe buýt ở cửa tây của nhà ga." },
+      { "speaker": "a", "ja": "東口ですか。", "ruby": "東口[ひがしぐち]ですか。", "vi": "Cửa đông ạ?" },
+      { "speaker": "b", "ja": "いいえ、西口です。この道をまっすぐ行って、二つ目のかどを右にまがると、見えますよ。", "ruby": "いいえ、西口[にしぐち]です。この道[みち]をまっすぐ行[い]って、二[ふた]つ目[め]のかどを右[みぎ]にまがると、見[み]えますよ。", "vi": "Không, cửa tây. Đi thẳng con đường này, rẽ phải ở góc thứ hai là thấy." },
+      { "speaker": "a", "ja": "ありがとうございます。バスは、どのぐらいで来ますか。", "ruby": "ありがとうございます。バスは、どのぐらいで来[き]ますか。", "vi": "Cảm ơn anh. Bao lâu thì có một chuyến xe ạ?" },
+      { "speaker": "b", "ja": "さんじゅっぷんに一本です。", "ruby": "さんじゅっぷんに一本[いっぽん]です。", "vi": "Ba mươi phút một chuyến." },
+      { "speaker": "a", "ja": "くうこうまで、どのくらいかかりますか。", "ruby": "くうこうまで、どのくらいかかりますか。", "vi": "Đến sân bay mất khoảng bao lâu ạ?" },
+      { "speaker": "b", "ja": "道がすいていれば、よんじゅっぷんです。でも、こむ時間は、一時間ぐらいかかることもあります。", "ruby": "道[みち]がすいていれば、よんじゅっぷんです。でも、こむ時間[じかん]は、一時間[いちじかん]ぐらいかかることもあります。", "vi": "Nếu đường vắng thì 40 phút. Nhưng vào giờ đông thì có khi mất khoảng một tiếng." },
+      { "speaker": "a", "ja": "わたしのひこうきは、午後三時です。今、十一時ですから、まだだいじょうぶですね。", "ruby": "わたしのひこうきは、午後[ごご]三時[さんじ]です。今[いま]、十一時[じゅういちじ]ですから、まだだいじょうぶですね。", "vi": "Chuyến bay của tôi là ba giờ chiều. Bây giờ là mười một giờ nên vẫn còn kịp nhỉ." },
+      { "speaker": "b", "ja": "ひこうきの二時間前までに、つくようにしてください。", "ruby": "ひこうきの二時間前[にじかんまえ]までに、つくようにしてください。", "vi": "Xin hãy cố đến sân bay trước giờ bay hai tiếng." },
+      { "speaker": "a", "ja": "じゃあ、一時までにつけばいいんですね。", "ruby": "じゃあ、一時[いちじ]までにつけばいいんですね。", "vi": "Vậy chỉ cần đến trước một giờ là được nhỉ." },
+      { "speaker": "b", "ja": "ええ。十二時のバスにのれば、ちょうどいいですよ。", "ruby": "ええ。十二時[じゅうにじ]のバスにのれば、ちょうどいいですよ。", "vi": "Vâng. Đi chuyến xe mười hai giờ là vừa đẹp." },
+      { "speaker": "a", "ja": "ありがとうございました。", "ruby": "ありがとうございました。", "vi": "Cảm ơn anh nhiều." }
+    ]
+  ],
+  "glossary": [
+    { "word": "くうこう", "reading": "くうこう", "vi": "sân bay" },
+    { "word": "西口", "reading": "にしぐち", "vi": "cửa tây" },
+    { "word": "東口", "reading": "ひがしぐち", "vi": "cửa đông" },
+    { "word": "道", "reading": "みち", "vi": "đường" },
+    { "word": "午後", "reading": "ごご", "vi": "buổi chiều" },
+    { "word": "すく", "reading": "すく", "vi": "vắng, thưa" }
+  ],
+  "questions": [
+    {
+      "prompt_ja": "バスのりばはどこにありますか。",
+      "prompt_ruby": "バスのりばはどこにありますか。",
+      "prompt_vi": "Bến xe buýt nằm ở đâu?",
+      "choices": ["えきの ひがしぐち", "えきの にしぐち", "くうこうの なか", "ホテルの まえ"],
+      "choices_vi": ["Cửa đông nhà ga", "Cửa tây nhà ga", "Bên trong sân bay", "Trước khách sạn"],
+      "answer": 1,
+      "explain_vi": "Lisa hỏi cửa đông, nhân viên trả lời いいえ、西口です."
+    },
+    {
+      "prompt_ja": "バスはどのぐらいごとに来ますか。",
+      "prompt_ruby": "バスはどのぐらいごとに来[き]ますか。",
+      "prompt_vi": "Xe buýt cứ khoảng bao lâu có một chuyến?",
+      "choices": ["じゅっぷんに いっぽん", "にじゅっぷんに いっぽん", "いちじかんに いっぽん", "さんじゅっぷんに いっぽん"],
+      "choices_vi": ["10 phút một chuyến", "20 phút một chuyến", "1 tiếng một chuyến", "30 phút một chuyến"],
+      "answer": 3,
+      "explain_vi": "Nhân viên nói さんじゅっぷんに一本です."
+    },
+    {
+      "prompt_ja": "リサさんは、何時までにくうこうにつけばいいですか。",
+      "prompt_ruby": "リサさんは、何時[なんじ]までにくうこうにつけばいいですか。",
+      "prompt_vi": "Lisa cần đến sân bay muộn nhất lúc mấy giờ?",
+      "choices": ["さんじ", "にじ", "いちじ", "じゅういちじ"],
+      "choices_vi": ["3 giờ", "2 giờ", "1 giờ", "11 giờ"],
+      "answer": 2,
+      "explain_vi": "Chuyến bay 3 giờ chiều, cần đến trước 2 tiếng, tức là 1 giờ."
+    }
+  ],
+  "trang_thai": "nhap",
+  "nguoi_bien_soan": "nháp tự động, chờ tác giả duyệt"
+}

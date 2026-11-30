@@ -1,0 +1,65 @@
+{
+  "id": "nghe-n5-kippu",
+  "level": "N5",
+  "order": 11,
+  "title": "Mua vé tàu",
+  "title_ja": "きっぷを かいます",
+  "title_ruby": "きっぷを かいます",
+  "topic": "đi lại",
+  "scene_vi": "Minh đến quầy bán vé ở nhà ga để mua vé.",
+  "speakers": [
+    { "id": "a", "name": "えきいん", "name_vi": "Nhân viên ga" },
+    { "id": "b", "name": "ミン", "name_vi": "Minh" }
+  ],
+  "paragraphs": [
+    [
+      { "speaker": "a", "ja": "いらっしゃいませ。", "ruby": "いらっしゃいませ。", "vi": "Xin mời quý khách." },
+      { "speaker": "b", "ja": "おおさかまで きっぷを 二まい ください。", "ruby": "おおさかまで きっぷを 二[に]まい ください。", "vi": "Cho tôi hai vé đến Osaka." },
+      { "speaker": "a", "ja": "はい。 ぜんぶで 六千円です。", "ruby": "はい。 ぜんぶで 六千円[ろくせんえん]です。", "vi": "Vâng. Tổng cộng sáu nghìn yên." },
+      { "speaker": "b", "ja": "電車は 何時に 出ますか。", "ruby": "電車[でんしゃ]は 何時[なんじ]に 出[で]ますか。", "vi": "Mấy giờ tàu chạy?" },
+      { "speaker": "a", "ja": "つぎの 電車は 十時半に 出ます。", "ruby": "つぎの 電車[でんしゃ]は 十時半[じゅうじはん]に 出[で]ます。", "vi": "Chuyến tiếp theo chạy lúc mười giờ rưỡi." },
+      { "speaker": "b", "ja": "何ばんせんですか。", "ruby": "何[なん]ばんせんですか。", "vi": "Là đường ray số mấy ạ?" },
+      { "speaker": "a", "ja": "三ばんせんです。", "ruby": "三[さん]ばんせんです。", "vi": "Đường ray số ba." },
+      { "speaker": "b", "ja": "わかりました。 ありがとうございます。", "ruby": "わかりました。 ありがとうございます。", "vi": "Tôi hiểu rồi. Cảm ơn ạ." }
+    ]
+  ],
+  "glossary": [
+    { "word": "きっぷ", "reading": "きっぷ", "vi": "vé" },
+    { "word": "電車", "reading": "でんしゃ", "vi": "tàu điện" },
+    { "word": "出ます", "reading": "でます", "vi": "(tàu) chạy, xuất phát" },
+    { "word": "二まい", "reading": "にまい", "vi": "hai tờ (vé)" },
+    { "word": "ぜんぶ", "reading": "ぜんぶ", "vi": "tất cả, tổng cộng" },
+    { "word": "ばんせん", "reading": "ばんせん", "vi": "đường ray số..." }
+  ],
+  "questions": [
+    {
+      "prompt_ja": "ミンさんは どこまでの きっぷを かいますか。",
+      "prompt_ruby": "ミンさんは どこまでの きっぷを かいますか。",
+      "prompt_vi": "Minh mua vé đi đến đâu?",
+      "choices": ["きょうと", "おおさか", "なごや", "ひろしま"],
+      "choices_vi": ["Kyoto", "Osaka", "Nagoya", "Hiroshima"],
+      "answer": 1,
+      "explain_vi": "Minh nói おおさかまで きっぷを 二まい ください."
+    },
+    {
+      "prompt_ja": "電車は 何時に 出ますか。",
+      "prompt_ruby": "電車[でんしゃ]は 何時[なんじ]に 出[で]ますか。",
+      "prompt_vi": "Tàu chạy lúc mấy giờ?",
+      "choices": ["じゅうじ", "じゅうじはん", "じゅういちじ", "くじはん"],
+      "choices_vi": ["10 giờ", "10 giờ rưỡi", "11 giờ", "9 giờ rưỡi"],
+      "answer": 1,
+      "explain_vi": "Nhân viên nói 十時半に 出ます (10 giờ rưỡi)."
+    },
+    {
+      "prompt_ja": "何ばんせんから 出ますか。",
+      "prompt_ruby": "何[なん]ばんせんから 出[で]ますか。",
+      "prompt_vi": "Tàu chạy từ đường ray số mấy?",
+      "choices": ["にばんせん", "さんばんせん", "よんばんせん", "ごばんせん"],
+      "choices_vi": ["Đường ray số 2", "Đường ray số 3", "Đường ray số 4", "Đường ray số 5"],
+      "answer": 1,
+      "explain_vi": "Nhân viên nói 三ばんせんです"
+    }
+  ],
+  "trang_thai": "nhap",
+  "nguoi_bien_soan": "nháp tự động, chờ tác giả duyệt"
+}

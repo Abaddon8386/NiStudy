@@ -1,0 +1,73 @@
+{
+  "id": "nghe-n4-sayonara-homestay",
+  "level": "N4",
+  "order": 20,
+  "title": "Lời cảm ơn trước khi về nước",
+  "title_ja": "さようなら、ありがとう",
+  "title_ruby": "さようなら、ありがとう",
+  "topic": "gia đình",
+  "scene_vi": "Minh nói chuyện với gia đình chủ nhà vào buổi tối.",
+  "speakers": [
+    { "id": "a", "name": "おかあさん", "name_vi": "Mẹ chủ nhà" },
+    { "id": "b", "name": "ミン", "name_vi": "Minh" },
+    { "id": "c", "name": "おとうさん", "name_vi": "Bố chủ nhà" }
+  ],
+  "paragraphs": [
+    [
+      { "speaker": "a", "ja": "ミンくん、いよいよ明日はベトナムに帰るのね。", "ruby": "ミンくん、いよいよ明日[あした]はベトナムに帰[かえ]るのね。", "vi": "Minh à, cuối cùng ngày mai con về Việt Nam rồi nhỉ." },
+      { "speaker": "b", "ja": "はい。一年間、ほんとうにおせわになりました。", "ruby": "はい。一年間[いちねんかん]、ほんとうにおせわになりました。", "vi": "Vâng. Một năm qua con thật sự đã được cô chú giúp đỡ nhiều." },
+      { "speaker": "c", "ja": "こちらこそ。ミンくんが来てから、家がにぎやかになったよ。", "ruby": "こちらこそ。ミンくんが来[き]てから、家[いえ]がにぎやかになったよ。", "vi": "Chú cũng vậy. Từ khi con đến, nhà vui hẳn lên." },
+      { "speaker": "b", "ja": "日本語が話せなかったときも、やさしく教えてくださって、ありがとうございました。", "ruby": "日本語[にほんご]が話[はな]せなかったときも、やさしく教[おし]えてくださって、ありがとうございました。", "vi": "Cả lúc con chưa nói được tiếng Nhật, cô chú vẫn dạy con thật dịu dàng. Con cảm ơn." },
+      { "speaker": "a", "ja": "はじめは、おはしもうまく使えなかったのにね。", "ruby": "はじめは、おはしもうまく使[つか]えなかったのにね。", "vi": "Lúc đầu con còn chưa dùng đũa giỏi cơ mà." },
+      { "speaker": "b", "ja": "はい。今はラーメンも、ひとりで食べに行けます。", "ruby": "はい。今[いま]はラーメンも、ひとりで食[た]べに行[い]けます。", "vi": "Vâng. Bây giờ con còn tự đi ăn ramen một mình được." },
+      { "speaker": "c", "ja": "たいしたものだ。ところで、にもつはもうじゅんびできた？", "ruby": "たいしたものだ。ところで、にもつはもうじゅんびできた？", "vi": "Giỏi thật. Mà hành lý con chuẩn bị xong chưa?" },
+      { "speaker": "b", "ja": "ほとんどできました。でも、おみやげが多くて、かばんに入らないかもしれません。", "ruby": "ほとんどできました。でも、おみやげが多[おお]くて、かばんに入[はい]らないかもしれません。", "vi": "Gần xong rồi ạ. Nhưng quà nhiều quá, có thể không nhét vừa túi." },
+      { "speaker": "a", "ja": "じゃあ、この大きいかばんを持っていきなさい。むかし、わたしが使っていたものよ。", "ruby": "じゃあ、この大[おお]きいかばんを持[も]っていきなさい。むかし、わたしが使[つか]っていたものよ。", "vi": "Vậy con mang chiếc túi lớn này đi. Ngày xưa cô từng dùng đấy." },
+      { "speaker": "b", "ja": "いいんですか。ありがとうございます。", "ruby": "いいんですか。ありがとうございます。", "vi": "Được ạ? Con cảm ơn cô." },
+      { "speaker": "c", "ja": "くうこうまで送っていくよ。ひこうきは何時？", "ruby": "くうこうまで送[おく]っていくよ。ひこうきは何時[なんじ]？", "vi": "Chú đưa con ra sân bay nhé. Máy bay mấy giờ?" },
+      { "speaker": "b", "ja": "朝の九時です。でも、ひとりで行けますから、だいじょうぶです。", "ruby": "朝[あさ]の九時[くじ]です。でも、ひとりで行[い]けますから、だいじょうぶです。", "vi": "Chín giờ sáng ạ. Nhưng con tự đi được nên không sao ạ." },
+      { "speaker": "c", "ja": "いや、えんりょしないで。六時に家を出よう。", "ruby": "いや、えんりょしないで。六時[ろくじ]に家[いえ]を出[で]よう。", "vi": "Không, đừng ngại. Sáu giờ mình ra khỏi nhà nhé." },
+      { "speaker": "b", "ja": "では、おねがいします。また、日本に来ます。", "ruby": "では、おねがいします。また、日本[にほん]に来[き]ます。", "vi": "Vậy nhờ chú. Con sẽ lại đến Nhật." },
+      { "speaker": "a", "ja": "まっているわ。げんきでね。", "ruby": "まっているわ。げんきでね。", "vi": "Cô sẽ đợi con. Giữ gìn sức khỏe nhé." }
+    ]
+  ],
+  "glossary": [
+    { "word": "帰る", "reading": "かえる", "vi": "về" },
+    { "word": "一年間", "reading": "いちねんかん", "vi": "một năm (khoảng thời gian)" },
+    { "word": "教える", "reading": "おしえる", "vi": "dạy" },
+    { "word": "送る", "reading": "おくる", "vi": "đưa, tiễn; gửi" },
+    { "word": "おみやげ", "reading": "おみやげ", "vi": "quà mang về" },
+    { "word": "えんりょ", "reading": "えんりょ", "vi": "khách sáo, ngại" }
+  ],
+  "questions": [
+    {
+      "prompt_ja": "ミンさんは、このうちにどのぐらいいましたか。",
+      "prompt_ruby": "ミンさんは、このうちにどのぐらいいましたか。",
+      "prompt_vi": "Minh đã ở nhà này khoảng bao lâu?",
+      "choices": ["ろくかげつ", "いちねんかん", "にねんかん", "いっかげつ"],
+      "choices_vi": ["6 tháng", "1 năm", "2 năm", "1 tháng"],
+      "answer": 1,
+      "explain_vi": "Minh nói 一年間、ほんとうにおせわになりました (một năm qua được giúp đỡ nhiều)."
+    },
+    {
+      "prompt_ja": "おかあさんは、ミンさんに何を持っていくように言いましたか。",
+      "prompt_ruby": "おかあさんは、ミンさんに何[なに]を持[も]っていくように言[い]いましたか。",
+      "prompt_vi": "Mẹ chủ nhà bảo Minh mang theo thứ gì?",
+      "choices": ["おべんとう", "ラーメン", "おおきい かばん", "おみやげ"],
+      "choices_vi": ["Cơm hộp", "Ramen", "Chiếc túi lớn", "Quà lưu niệm"],
+      "answer": 2,
+      "explain_vi": "Vì quà nhiều, bà bảo この大きいかばんを持っていきなさい."
+    },
+    {
+      "prompt_ja": "あした、家を出るのは何時ですか。",
+      "prompt_ruby": "あした、家[いえ]を出[で]るのは何時[なんじ]ですか。",
+      "prompt_vi": "Ngày mai mấy giờ rời khỏi nhà?",
+      "choices": ["くじ", "しちじ", "はちじ", "ろくじ"],
+      "choices_vi": ["9 giờ", "7 giờ", "8 giờ", "6 giờ"],
+      "answer": 3,
+      "explain_vi": "Máy bay 9 giờ sáng là giờ bay; bố chủ nhà nói 六時に家を出よう."
+    }
+  ],
+  "trang_thai": "nhap",
+  "nguoi_bien_soan": "nháp tự động, chờ tác giả duyệt"
+}

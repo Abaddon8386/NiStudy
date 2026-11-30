@@ -1,0 +1,66 @@
+{
+  "id": "nghe-n5-natsuyasumi",
+  "level": "N5",
+  "order": 19,
+  "title": "Kế hoạch nghỉ hè",
+  "title_ja": "なつやすみの よてい",
+  "title_ruby": "なつやすみの よてい",
+  "topic": "kế hoạch",
+  "scene_vi": "Hai người bạn bàn về kỳ nghỉ sắp tới.",
+  "speakers": [
+    { "id": "a", "name": "ゆき", "name_vi": "Yuki" },
+    { "id": "b", "name": "ミン", "name_vi": "Minh" }
+  ],
+  "paragraphs": [
+    [
+      { "speaker": "a", "ja": "ミンさん、 なつやすみは 何を しますか。", "ruby": "ミンさん、 なつやすみは 何[なに]を しますか。", "vi": "Minh, kỳ nghỉ hè bạn định làm gì?" },
+      { "speaker": "b", "ja": "八月に ベトナムへ かえります。", "ruby": "八月[はちがつ]に ベトナムへ かえります。", "vi": "Tháng tám tôi về Việt Nam." },
+      { "speaker": "a", "ja": "いいですね。 どのくらい いますか。", "ruby": "いいですね。 どのくらい いますか。", "vi": "Hay quá. Bạn ở lại khoảng bao lâu?" },
+      { "speaker": "b", "ja": "二しゅうかんぐらいです。 ゆきさんは?", "ruby": "二[に]しゅうかんぐらいです。 ゆきさんは?", "vi": "Khoảng hai tuần. Còn Yuki?" },
+      { "speaker": "a", "ja": "わたしは ほっかいどうへ 行きます。", "ruby": "わたしは ほっかいどうへ 行[い]きます。", "vi": "Tôi sẽ đi Hokkaido." },
+      { "speaker": "a", "ja": "ともだちと 山に のぼります。", "ruby": "ともだちと 山[やま]に のぼります。", "vi": "Tôi sẽ cùng bạn leo núi." },
+      { "speaker": "b", "ja": "いつ 行きますか。", "ruby": "いつ 行[い]きますか。", "vi": "Bạn đi khi nào?" },
+      { "speaker": "a", "ja": "七月の おわりです。", "ruby": "七月[しちがつ]の おわりです。", "vi": "Cuối tháng bảy." }
+    ]
+  ],
+  "glossary": [
+    { "word": "なつやすみ", "reading": "なつやすみ", "vi": "kỳ nghỉ hè" },
+    { "word": "よてい", "reading": "よてい", "vi": "dự định, kế hoạch" },
+    { "word": "八月", "reading": "はちがつ", "vi": "tháng tám" },
+    { "word": "七月", "reading": "しちがつ", "vi": "tháng bảy" },
+    { "word": "山", "reading": "やま", "vi": "núi" },
+    { "word": "ぐらい", "reading": "ぐらい", "vi": "khoảng" },
+    { "word": "二しゅうかん", "reading": "にしゅうかん", "vi": "hai tuần" }
+  ],
+  "questions": [
+    {
+      "prompt_ja": "ミンさんは なつやすみに どこへ かえりますか。",
+      "prompt_ruby": "ミンさんは なつやすみに どこへ かえりますか。",
+      "prompt_vi": "Kỳ nghỉ hè Minh về đâu?",
+      "choices": ["にほんの うち", "ベトナム", "ほっかいどう", "ちゅうごく"],
+      "choices_vi": ["Nhà ở Nhật", "Việt Nam", "Hokkaido", "Trung Quốc"],
+      "answer": 1,
+      "explain_vi": "Minh nói 八月に ベトナムへ かえります."
+    },
+    {
+      "prompt_ja": "ミンさんは どのくらい いますか。",
+      "prompt_ruby": "ミンさんは どのくらい いますか。",
+      "prompt_vi": "Minh ở lại khoảng bao lâu?",
+      "choices": ["いっしゅうかん", "にしゅうかん", "さんしゅうかん", "いっかげつ"],
+      "choices_vi": ["1 tuần", "2 tuần", "3 tuần", "1 tháng"],
+      "answer": 1,
+      "explain_vi": "Minh nói 二しゅうかんぐらいです."
+    },
+    {
+      "prompt_ja": "ゆきさんは ほっかいどうで 何を しますか。",
+      "prompt_ruby": "ゆきさんは ほっかいどうで 何[なに]を しますか。",
+      "prompt_vi": "Yuki sẽ làm gì ở Hokkaido?",
+      "choices": ["うみで およぐ", "やまに のぼる", "スキーを する", "おんせんに はいる"],
+      "choices_vi": ["Bơi ở biển", "Leo núi", "Trượt tuyết", "Tắm suối nước nóng"],
+      "answer": 1,
+      "explain_vi": "Yuki nói ともだちと 山に のぼります."
+    }
+  ],
+  "trang_thai": "nhap",
+  "nguoi_bien_soan": "nháp tự động, chờ tác giả duyệt"
+}

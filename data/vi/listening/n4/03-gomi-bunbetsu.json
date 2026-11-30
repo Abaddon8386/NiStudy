@@ -1,0 +1,72 @@
+{
+  "id": "nghe-n4-gomi-bunbetsu",
+  "level": "N4",
+  "order": 3,
+  "title": "Hỏi bạn cách phân loại rác",
+  "title_ja": "ごみの出し方",
+  "title_ruby": "ごみの出[だ]し方[かた]",
+  "topic": "cuộc sống",
+  "scene_vi": "Minh và Yuki nói chuyện với nhau ở nhà trọ.",
+  "speakers": [
+    { "id": "a", "name": "ミン", "name_vi": "Minh" },
+    { "id": "b", "name": "ゆき", "name_vi": "Yuki" }
+  ],
+  "paragraphs": [
+    [
+      { "speaker": "a", "ja": "ゆきさん、ちょっと聞いてもいい？", "ruby": "ゆきさん、ちょっと聞[き]いてもいい？", "vi": "Yuki, mình hỏi chút được không?" },
+      { "speaker": "b", "ja": "いいよ。どうしたの？", "ruby": "いいよ。どうしたの？", "vi": "Được chứ. Sao thế?" },
+      { "speaker": "a", "ja": "ごみの出し方がよくわからないんだ。これはどこにすてるの？", "ruby": "ごみの出[だ]し方[かた]がよくわからないんだ。これはどこにすてるの？", "vi": "Mình không rõ cách đổ rác. Cái này vứt ở đâu?" },
+      { "speaker": "b", "ja": "どれ？ああ、ペットボトルね。ペットボトルは水曜日だよ。", "ruby": "どれ？ああ、ペットボトルね。ペットボトルは水曜日[すいようび]だよ。", "vi": "Cái nào? À, chai nhựa. Chai nhựa đổ vào thứ Tư đấy." },
+      { "speaker": "a", "ja": "え、もえるごみといっしょじゃないの？", "ruby": "え、もえるごみといっしょじゃないの？", "vi": "Ơ, không đổ chung với rác cháy được à?" },
+      { "speaker": "b", "ja": "ちがうよ。もえるごみは月曜日と木曜日。ペットボトルは水曜日。", "ruby": "ちがうよ。もえるごみは月曜日[げつようび]と木曜日[もくようび]。ペットボトルは水曜日[すいようび]。", "vi": "Không phải. Rác cháy được là thứ Hai và thứ Năm. Chai nhựa là thứ Tư." },
+      { "speaker": "a", "ja": "キャップとラベルは？", "ruby": "キャップとラベルは？", "vi": "Còn nắp và nhãn thì sao?" },
+      { "speaker": "b", "ja": "キャップとラベルははずして、もえるごみに入れるの。中は水であらってね。", "ruby": "キャップとラベルははずして、もえるごみに入[い]れるの。中[なか]は水[みず]であらってね。", "vi": "Tháo nắp và nhãn ra rồi bỏ vào rác cháy được. Bên trong thì rửa bằng nước nhé." },
+      { "speaker": "a", "ja": "なるほど。びんとかんは？", "ruby": "なるほど。びんとかんは？", "vi": "Ra vậy. Còn chai thủy tinh và lon?" },
+      { "speaker": "b", "ja": "びんとかんは土曜日だよ。", "ruby": "びんとかんは土曜日[どようび]だよ。", "vi": "Chai thủy tinh và lon là thứ Bảy." },
+      { "speaker": "a", "ja": "水曜日がペットボトル、土曜日がびんとかんだね。", "ruby": "水曜日[すいようび]がペットボトル、土曜日[どようび]がびんとかんだね。", "vi": "Thứ Tư là chai nhựa, thứ Bảy là chai thủy tinh và lon nhỉ." },
+      { "speaker": "b", "ja": "そう。朝八時までに出さないとだめだよ。", "ruby": "そう。朝[あさ]八時[はちじ]までに出[だ]さないとだめだよ。", "vi": "Đúng. Phải đổ trước 8 giờ sáng, không thì không được đâu." },
+      { "speaker": "a", "ja": "八時までか。朝おきるのがたいへんだな。", "ruby": "八時[はちじ]までか。朝[あさ]おきるのがたいへんだな。", "vi": "Đến 8 giờ à. Dậy sáng vất vả đây." },
+      { "speaker": "b", "ja": "前の日の夜はだめだから、ちゃんと朝に出してね。", "ruby": "前[まえ]の日[ひ]の夜[よる]はだめだから、ちゃんと朝[あさ]に出[だ]してね。", "vi": "Tối hôm trước không được đâu, nên nhớ đổ vào buổi sáng đấy." },
+      { "speaker": "a", "ja": "わかった。ありがとう！", "ruby": "わかった。ありがとう！", "vi": "Mình hiểu rồi. Cảm ơn nhé!" }
+    ]
+  ],
+  "glossary": [
+    { "word": "聞く", "reading": "きく", "vi": "hỏi; nghe" },
+    { "word": "出す", "reading": "だす", "vi": "đưa ra, đổ (rác)" },
+    { "word": "水", "reading": "みず", "vi": "nước" },
+    { "word": "朝", "reading": "あさ", "vi": "buổi sáng" },
+    { "word": "あらう", "reading": "あらう", "vi": "rửa" },
+    { "word": "ごみ", "reading": "ごみ", "vi": "rác" }
+  ],
+  "questions": [
+    {
+      "prompt_ja": "ミンさんがさいしょにきいたごみは、どれですか。",
+      "prompt_ruby": "ミンさんがさいしょにきいたごみは、どれですか。",
+      "prompt_vi": "Loại rác Minh hỏi đầu tiên là loại nào?",
+      "choices": ["もえるごみ", "びんと かん", "ペットボトル", "ふるい ふく"],
+      "choices_vi": ["Rác cháy được", "Chai thủy tinh và lon", "Chai nhựa", "Quần áo cũ"],
+      "answer": 2,
+      "explain_vi": "Minh hỏi これはどこにすてるの？ và Yuki trả lời ああ、ペットボトルね. Rác cháy được chỉ xuất hiện sau đó, khi Minh hỏi lại."
+    },
+    {
+      "prompt_ja": "ペットボトルは何曜日に出しますか。",
+      "prompt_ruby": "ペットボトルは何曜日[なんようび]に出[だ]しますか。",
+      "prompt_vi": "Chai nhựa đổ vào thứ mấy?",
+      "choices": ["げつようび", "もくようび", "どようび", "すいようび"],
+      "choices_vi": ["Thứ Hai", "Thứ Năm", "Thứ Bảy", "Thứ Tư"],
+      "answer": 3,
+      "explain_vi": "Yuki nói ペットボトルは水曜日. Thứ Hai và thứ Năm là rác cháy được, thứ Bảy là chai thủy tinh và lon."
+    },
+    {
+      "prompt_ja": "ミンさんはさいしょ、ペットボトルについてどう思っていましたか。",
+      "prompt_ruby": "ミンさんはさいしょ、ペットボトルについてどう思[おも]っていましたか。",
+      "prompt_vi": "Lúc đầu Minh nghĩ thế nào về chai nhựa?",
+      "choices": ["もえるごみと いっしょに だすと おもっていた", "かんと いっしょに だすと おもっていた", "ごみは ぜんぶ おなじ ひに だすと おもっていた", "ごみは ゆきさんが だしてくれると おもっていた"],
+      "choices_vi": ["Nghĩ là đổ chung với rác cháy được", "Nghĩ là đổ chung với lon", "Nghĩ là mọi loại rác đổ cùng một ngày", "Nghĩ là Yuki sẽ đổ giúp"],
+      "answer": 0,
+      "explain_vi": "Minh hỏi え、もえるごみといっしょじゃないの？ nên em tưởng đổ chung với rác cháy được."
+    }
+  ],
+  "trang_thai": "nhap",
+  "nguoi_bien_soan": "nháp tự động, chờ tác giả duyệt"
+}

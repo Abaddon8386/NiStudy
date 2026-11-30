@@ -1,0 +1,71 @@
+{
+  "id": "nghe-n4-shiken-hanashi",
+  "level": "N4",
+  "order": 10,
+  "title": "Nói chuyện về kỳ thi sắp tới",
+  "title_ja": "しけんのまえに",
+  "title_ruby": "しけんのまえに",
+  "topic": "trường học",
+  "scene_vi": "Hai người bạn đang nói chuyện với nhau.",
+  "speakers": [
+    { "id": "a", "name": "ミン", "name_vi": "Minh" },
+    { "id": "b", "name": "ゆき", "name_vi": "Yuki" }
+  ],
+  "paragraphs": [
+    [
+      { "speaker": "a", "ja": "ゆきさん、来週の日曜日に、日本語のしけんだね。", "ruby": "ゆきさん、来週[らいしゅう]の日曜日[にちようび]に、日本語[にほんご]のしけんだね。", "vi": "Yuki, Chủ nhật tuần sau là kỳ thi tiếng Nhật nhỉ." },
+      { "speaker": "b", "ja": "うん。ミンさんは、もうじゅんびできた？", "ruby": "うん。ミンさんは、もうじゅんびできた？", "vi": "Ừ. Minh đã chuẩn bị xong chưa?" },
+      { "speaker": "a", "ja": "ううん、まだなんだ。ぶんぽうがむずかしくて、よくわからないんだ。", "ruby": "ううん、まだなんだ。ぶんぽうがむずかしくて、よくわからないんだ。", "vi": "Chưa, vẫn chưa. Ngữ pháp khó quá, mình không hiểu rõ." },
+      { "speaker": "b", "ja": "きのうは図書館で三時間べんきょうしたよ。", "ruby": "きのうは図書館[としょかん]で三時間[さんじかん]べんきょうしたよ。", "vi": "Hôm qua mình học ở thư viện 3 tiếng." },
+      { "speaker": "a", "ja": "えらいね。わたしは毎日ゲームをしてしまって…。", "ruby": "えらいね。わたしは毎日[まいにち]ゲームをしてしまって…。", "vi": "Giỏi quá. Còn mình ngày nào cũng lỡ chơi game mất..." },
+      { "speaker": "b", "ja": "いっしょにべんきょうしない？あしたの午後、図書館で。", "ruby": "いっしょにべんきょうしない？あしたの午後[ごご]、図書館[としょかん]で。", "vi": "Mình học cùng nhau không? Chiều mai ở thư viện." },
+      { "speaker": "a", "ja": "いいの？あしたは土曜日だから、午前中はバイトがあるんだ。", "ruby": "いいの？あしたは土曜日[どようび]だから、午前中[ごぜんちゅう]はバイトがあるんだ。", "vi": "Được hả? Mai là thứ Bảy, buổi sáng mình có đi làm thêm." },
+      { "speaker": "b", "ja": "じゃあ、午後一時に、図書館の前で会おう。", "ruby": "じゃあ、午後[ごご]一時[いちじ]に、図書館[としょかん]の前[まえ]で会[あ]おう。", "vi": "Vậy 1 giờ chiều, gặp nhau trước thư viện nhé." },
+      { "speaker": "a", "ja": "うん。でも、もし雨がふったら、どうする？", "ruby": "うん。でも、もし雨[あめ]がふったら、どうする？", "vi": "Ừ. Nhưng nếu trời mưa thì làm sao?" },
+      { "speaker": "b", "ja": "雨がふったら、駅の近くのカフェでべんきょうしよう。", "ruby": "雨[あめ]がふったら、駅[えき]の近[ちか]くのカフェでべんきょうしよう。", "vi": "Nếu mưa thì mình học ở quán cà phê gần ga." },
+      { "speaker": "a", "ja": "わかった。しけんまで、がんばろうね。", "ruby": "わかった。しけんまで、がんばろうね。", "vi": "Mình hiểu rồi. Cùng cố gắng đến kỳ thi nhé." },
+      { "speaker": "b", "ja": "うん。しけんがおわったら、いっしょに映画を見に行こう。", "ruby": "うん。しけんがおわったら、いっしょに映画[えいが]を見[み]に行[い]こう。", "vi": "Ừ. Thi xong thì cùng đi xem phim nhé." },
+      { "speaker": "a", "ja": "いいね！たのしみ。", "ruby": "いいね！たのしみ。", "vi": "Hay quá! Mong chờ ghê." }
+    ]
+  ],
+  "glossary": [
+    { "word": "来週", "reading": "らいしゅう", "vi": "tuần sau" },
+    { "word": "図書館", "reading": "としょかん", "vi": "thư viện" },
+    { "word": "毎日", "reading": "まいにち", "vi": "mỗi ngày" },
+    { "word": "午前中", "reading": "ごぜんちゅう", "vi": "trong buổi sáng" },
+    { "word": "雨", "reading": "あめ", "vi": "mưa" },
+    { "word": "映画", "reading": "えいが", "vi": "phim" },
+    { "word": "ぶんぽう", "reading": "ぶんぽう", "vi": "ngữ pháp" }
+  ],
+  "questions": [
+    {
+      "prompt_ja": "あしたの午前中、ミンさんは何がありますか。",
+      "prompt_ruby": "あしたの午前中[ごぜんちゅう]、ミンさんは何[なに]がありますか。",
+      "prompt_vi": "Sáng mai Minh có việc gì?",
+      "choices": ["しけん", "びょういんの よやく", "アルバイト", "ゆきさんとの べんきょう"],
+      "choices_vi": ["Kỳ thi", "Lịch hẹn ở bệnh viện", "Việc làm thêm", "Học cùng Yuki"],
+      "answer": 2,
+      "explain_vi": "Minh nói あしたは土曜日だから、午前中はバイトがあるんだ. Học cùng Yuki là buổi chiều."
+    },
+    {
+      "prompt_ja": "ふたりはいつ、どこで会いますか。",
+      "prompt_ruby": "ふたりはいつ、どこで会[あ]いますか。",
+      "prompt_vi": "Hai người gặp nhau khi nào, ở đâu?",
+      "choices": ["あしたの ごぜんちゅう としょかんの まえ", "あしたの ごご いちじ としょかんの まえ", "あしたの ごご いちじ えきの ちかくの カフェ", "きょうの ごご いちじ としょかんの まえ"],
+      "choices_vi": ["Sáng mai, trước thư viện", "1 giờ chiều mai, trước thư viện", "1 giờ chiều mai, quán cà phê gần ga", "1 giờ chiều nay, trước thư viện"],
+      "answer": 1,
+      "explain_vi": "Minh có việc làm thêm buổi sáng nên hẹn 午後一時, 図書館の前. Quán cà phê chỉ dùng khi trời mưa."
+    },
+    {
+      "prompt_ja": "あした雨がふったら、どうしますか。",
+      "prompt_ruby": "あした雨[あめ]がふったら、どうしますか。",
+      "prompt_vi": "Nếu ngày mai trời mưa thì họ làm gì?",
+      "choices": ["えいがを みに いく", "うちで ゲームを する", "べんきょうを やめる", "えきの ちかくの カフェで べんきょうする"],
+      "choices_vi": ["Đi xem phim", "Ở nhà chơi game", "Thôi không học", "Học ở quán cà phê gần ga"],
+      "answer": 3,
+      "explain_vi": "Yuki nói 雨がふったら、駅の近くのカフェでべんきょうしよう. Xem phim là kế hoạch sau khi thi xong."
+    }
+  ],
+  "trang_thai": "nhap",
+  "nguoi_bien_soan": "nháp tự động, chờ tác giả duyệt"
+}

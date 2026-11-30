@@ -1,0 +1,69 @@
+{
+  "id": "nghe-n5-yakusoku",
+  "level": "N5",
+  "order": 3,
+  "title": "Hẹn giờ gặp bạn",
+  "title_ja": "あう やくそく",
+  "title_ruby": "あう やくそく",
+  "topic": "hẹn gặp",
+  "scene_vi": "Minh gọi điện cho một người bạn để hẹn đi chơi.",
+  "speakers": [
+    { "id": "a", "name": "ゆき", "name_vi": "Yuki" },
+    { "id": "b", "name": "ミン", "name_vi": "Minh" }
+  ],
+  "paragraphs": [
+    [
+      { "speaker": "b", "ja": "もしもし、ゆきさん。ミンです。", "ruby": "もしもし、ゆきさん。ミンです。", "vi": "A lô, Yuki à. Minh đây." },
+      { "speaker": "a", "ja": "あ、ミンさん。どうしましたか。", "ruby": "あ、ミンさん。どうしましたか。", "vi": "À, Minh. Có chuyện gì vậy?" },
+      { "speaker": "b", "ja": "こんどの どようび、あいませんか。", "ruby": "こんどの どようび、あいませんか。", "vi": "Thứ Bảy tuần này, mình gặp nhau nhé?" },
+      { "speaker": "a", "ja": "どようびですね。いいですよ。", "ruby": "どようびですね。いいですよ。", "vi": "Thứ Bảy nhỉ. Được chứ." },
+      { "speaker": "b", "ja": "何時が いいですか。", "ruby": "何時[なんじ]が いいですか。", "vi": "Mấy giờ thì được?" },
+      { "speaker": "a", "ja": "午前は アルバイトが あります。午後二時は どうですか。", "ruby": "午前[ごぜん]は アルバイトが あります。午後[ごご]二時[にじ]は どうですか。", "vi": "Buổi sáng mình có việc làm thêm. Hai giờ chiều thì sao?" },
+      { "speaker": "b", "ja": "二時ですか。すみません、二時は ちょっと…。三時は どうですか。", "ruby": "二時[にじ]ですか。すみません、二時[にじ]は ちょっと…。三時[さんじ]は どうですか。", "vi": "Hai giờ à? Xin lỗi, hai giờ thì hơi... Ba giờ được không?" },
+      { "speaker": "a", "ja": "三時ですね。いいですよ。どこで あいますか。", "ruby": "三時[さんじ]ですね。いいですよ。どこで あいますか。", "vi": "Ba giờ nhé. Được. Gặp ở đâu?" },
+      { "speaker": "b", "ja": "えいがかんの 前は どうですか。", "ruby": "えいがかんの 前[まえ]は どうですか。", "vi": "Trước rạp chiếu phim thì sao?" },
+      { "speaker": "a", "ja": "いいですよ。えいがかんの 前で あいましょう。", "ruby": "いいですよ。えいがかんの 前[まえ]で あいましょう。", "vi": "Được. Mình gặp nhau trước rạp chiếu phim nhé." },
+      { "speaker": "b", "ja": "わかりました。じゃあ、どようびの 三時に。", "ruby": "わかりました。じゃあ、どようびの 三時[さんじ]に。", "vi": "Hiểu rồi. Vậy thứ Bảy, lúc ba giờ nhé." },
+      { "speaker": "a", "ja": "はい。じゃあ、また。", "ruby": "はい。じゃあ、また。", "vi": "Ừ. Hẹn gặp lại." }
+    ]
+  ],
+  "glossary": [
+    { "word": "何時", "reading": "なんじ", "vi": "mấy giờ" },
+    { "word": "午前", "reading": "ごぜん", "vi": "buổi sáng (trước 12 giờ trưa)" },
+    { "word": "午後", "reading": "ごご", "vi": "buổi chiều (sau 12 giờ trưa)" },
+    { "word": "前", "reading": "まえ", "vi": "phía trước" },
+    { "word": "どようび", "reading": "どようび", "vi": "thứ Bảy" },
+    { "word": "あいます", "reading": "あいます", "vi": "gặp" }
+  ],
+  "questions": [
+    {
+      "prompt_ja": "二人は なんようびに あいますか。",
+      "prompt_ruby": "二人[ふたり]は なんようびに あいますか。",
+      "prompt_vi": "Hai người gặp nhau vào thứ mấy?",
+      "choices": ["にちようび", "どようび", "きんようび", "もくようび"],
+      "choices_vi": ["Chủ nhật", "Thứ Bảy", "Thứ Sáu", "Thứ Năm"],
+      "answer": 1,
+      "explain_vi": "Minh rủ こんどの どようび và hai bạn chốt どようびの 三時."
+    },
+    {
+      "prompt_ja": "何時に あいますか。",
+      "prompt_ruby": "何時[なんじ]に あいますか。",
+      "prompt_vi": "Họ gặp nhau lúc mấy giờ?",
+      "choices": ["ごぜん じゅうじ", "ごご にじ", "ごご さんじ", "ごご よじ"],
+      "choices_vi": ["10 giờ sáng", "2 giờ chiều", "3 giờ chiều", "4 giờ chiều"],
+      "answer": 2,
+      "explain_vi": "2 giờ bị từ chối (二時は ちょっと), nên chốt 3 giờ chiều."
+    },
+    {
+      "prompt_ja": "どこで あいますか。",
+      "prompt_ruby": "どこで あいますか。",
+      "prompt_vi": "Họ gặp nhau ở đâu?",
+      "choices": ["えきの まえ", "がっこうの まえ", "こうえんの まえ", "えいがかんの まえ"],
+      "choices_vi": ["Trước nhà ga", "Trước trường", "Trước công viên", "Trước rạp chiếu phim"],
+      "answer": 3,
+      "explain_vi": "Hai người nói えいがかんの 前で あいましょう."
+    }
+  ],
+  "trang_thai": "nhap",
+  "nguoi_bien_soan": "nháp tự động, chờ tác giả duyệt"
+}

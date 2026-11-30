@@ -1,0 +1,65 @@
+{
+  "id": "nghe-n5-honya",
+  "level": "N5",
+  "order": 12,
+  "title": "Tìm từ điển ở tiệm sách",
+  "title_ja": "本の みせで",
+  "title_ruby": "本[ほん]の みせで",
+  "topic": "mua sắm",
+  "scene_vi": "Linh đang ở một tiệm sách và hỏi nhân viên.",
+  "speakers": [
+    { "id": "a", "name": "てんいん", "name_vi": "Nhân viên" },
+    { "id": "b", "name": "リン", "name_vi": "Linh" }
+  ],
+  "paragraphs": [
+    [
+      { "speaker": "a", "ja": "いらっしゃいませ。", "ruby": "いらっしゃいませ。", "vi": "Xin mời quý khách." },
+      { "speaker": "b", "ja": "すみません。 日本語の じしょは ありますか。", "ruby": "すみません。 日本語[にほんご]の じしょは ありますか。", "vi": "Xin lỗi. Có từ điển tiếng Nhật không ạ?" },
+      { "speaker": "a", "ja": "はい。 あちらの たなに あります。", "ruby": "はい。 あちらの たなに あります。", "vi": "Có ạ. Ở cái kệ đằng kia." },
+      { "speaker": "b", "ja": "これは いくらですか。", "ruby": "これは いくらですか。", "vi": "Quyển này giá bao nhiêu?" },
+      { "speaker": "a", "ja": "二千円です。", "ruby": "二千円[にせんえん]です。", "vi": "Hai nghìn yên." },
+      { "speaker": "b", "ja": "ちょっと 高いですね。", "ruby": "ちょっと 高[たか]いですね。", "vi": "Hơi đắt nhỉ." },
+      { "speaker": "a", "ja": "では、 こちらは どうですか。 千五百円です。", "ruby": "では、 こちらは どうですか。 千五百円[せんごひゃくえん]です。", "vi": "Vậy quyển này thì sao? Một nghìn năm trăm yên." },
+      { "speaker": "b", "ja": "小さくて いいですね。 これを ください。", "ruby": "小[ちい]さくて いいですね。 これを ください。", "vi": "Nhỏ gọn, tốt quá. Cho tôi quyển này." }
+    ]
+  ],
+  "glossary": [
+    { "word": "日本語", "reading": "にほんご", "vi": "tiếng Nhật" },
+    { "word": "じしょ", "reading": "じしょ", "vi": "từ điển" },
+    { "word": "たな", "reading": "たな", "vi": "cái kệ" },
+    { "word": "いくら", "reading": "いくら", "vi": "bao nhiêu (tiền)" },
+    { "word": "高い", "reading": "たかい", "vi": "đắt; cao" },
+    { "word": "小さい", "reading": "ちいさい", "vi": "nhỏ" }
+  ],
+  "questions": [
+    {
+      "prompt_ja": "リンさんは 何を さがして いますか。",
+      "prompt_ruby": "リンさんは 何[なに]を さがして いますか。",
+      "prompt_vi": "Linh đang tìm cái gì?",
+      "choices": ["えいごの ほん", "にほんごの じしょ", "ちずの ほん", "りょうりの ほん"],
+      "choices_vi": ["Sách tiếng Anh", "Từ điển tiếng Nhật", "Sách bản đồ", "Sách nấu ăn"],
+      "answer": 1,
+      "explain_vi": "Linh hỏi 日本語の じしょは ありますか."
+    },
+    {
+      "prompt_ja": "はじめに 見た じしょは いくらでしたか。",
+      "prompt_ruby": "はじめに 見[み]た じしょは いくらでしたか。",
+      "prompt_vi": "Quyển từ điển xem đầu tiên giá bao nhiêu?",
+      "choices": ["せんえん", "せんごひゃくえん", "にせんえん", "さんぜんえん"],
+      "choices_vi": ["1.000 yên", "1.500 yên", "2.000 yên", "3.000 yên"],
+      "answer": 2,
+      "explain_vi": "Quyển đầu là 二千円 (2.000 yên); 1.500 yên là quyển thứ hai."
+    },
+    {
+      "prompt_ja": "リンさんは どちらの じしょを かいますか。",
+      "prompt_ruby": "リンさんは どちらの じしょを かいますか。",
+      "prompt_vi": "Linh sẽ mua quyển từ điển nào?",
+      "choices": ["たかい じしょ", "ちいさい じしょ", "おおきい じしょ", "ふるい じしょ"],
+      "choices_vi": ["Quyển đắt", "Quyển nhỏ", "Quyển lớn", "Quyển cũ"],
+      "answer": 1,
+      "explain_vi": "Linh nói 小さくて いいですね, rồi これを ください, tức mua quyển nhỏ giá 1.500 yên."
+    }
+  ],
+  "trang_thai": "nhap",
+  "nguoi_bien_soan": "nháp tự động, chờ tác giả duyệt"
+}

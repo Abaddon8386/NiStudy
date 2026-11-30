@@ -1,0 +1,75 @@
+{
+  "id": "nghe-n4-michi-mayoi",
+  "level": "N4",
+  "order": 8,
+  "title": "Hỏi đường khi bị lạc",
+  "title_ja": "みちをきく",
+  "title_ruby": "みちをきく",
+  "topic": "đi lại",
+  "scene_vi": "Minh dừng một người đi đường lại để hỏi chuyện.",
+  "speakers": [
+    { "id": "a", "name": "ミン", "name_vi": "Minh" },
+    { "id": "b", "name": "おばさん", "name_vi": "Người đi đường (một bà)" }
+  ],
+  "paragraphs": [
+    [
+      { "speaker": "a", "ja": "あの、すみません。みちにまよってしまったんですが。", "ruby": "あの、すみません。みちにまよってしまったんですが。", "vi": "Xin lỗi bà. Cháu bị lạc đường mất rồi ạ." },
+      { "speaker": "b", "ja": "どこへ行きたいんですか。", "ruby": "どこへ行[い]きたいんですか。", "vi": "Cháu muốn đi đâu?" },
+      { "speaker": "a", "ja": "さくら病院へ行きたいんです。", "ruby": "さくら病院[びょういん]へ行[い]きたいんです。", "vi": "Cháu muốn đến bệnh viện Sakura ạ." },
+      { "speaker": "b", "ja": "ああ、さくら病院ですね。ここからちょっととおいですよ。", "ruby": "ああ、さくら病院[びょういん]ですね。ここからちょっととおいですよ。", "vi": "À, bệnh viện Sakura. Từ đây hơi xa đấy." },
+      { "speaker": "a", "ja": "えっ、歩いて行けませんか。", "ruby": "えっ、歩[ある]いて行[い]けませんか。", "vi": "Ơ, đi bộ không được ạ?" },
+      { "speaker": "b", "ja": "歩くとにじゅっぷんぐらいかかります。バスのほうが早いですよ。", "ruby": "歩[ある]くとにじゅっぷんぐらいかかります。バスのほうが早[はや]いですよ。", "vi": "Đi bộ mất khoảng 20 phút. Đi xe buýt nhanh hơn đấy." },
+      { "speaker": "a", "ja": "バスですか。バスていはどこですか。", "ruby": "バスですか。バスていはどこですか。", "vi": "Xe buýt ạ. Trạm xe buýt ở đâu ạ?" },
+      { "speaker": "b", "ja": "この道をまっすぐ行って、二つ目のしんごうを右にまがると、バスていがあります。", "ruby": "この道[みち]をまっすぐ行[い]って、二[ふた]つ目[め]のしんごうを右[みぎ]にまがると、バスていがあります。", "vi": "Cháu đi thẳng đường này, đến đèn giao thông thứ hai thì rẽ phải, sẽ có trạm xe buýt." },
+      { "speaker": "a", "ja": "二つ目のしんごうを右ですね。", "ruby": "二[ふた]つ目[め]のしんごうを右[みぎ]ですね。", "vi": "Đèn thứ hai thì rẽ phải nhỉ." },
+      { "speaker": "b", "ja": "そう。でも、まちがえて左にまがらないでね。左には駅があるから。", "ruby": "そう。でも、まちがえて左[ひだり]にまがらないでね。左[ひだり]には駅[えき]があるから。", "vi": "Đúng. Nhưng đừng rẽ nhầm sang trái nhé. Bên trái là nhà ga." },
+      { "speaker": "a", "ja": "右ですね。バスはなんばんですか。", "ruby": "右[みぎ]ですね。バスはなんばんですか。", "vi": "Rẽ phải ạ. Xe buýt số mấy ạ?" },
+      { "speaker": "b", "ja": "ばんごうはわからないけど、さくら病院へ行くバスにのってくださいね。", "ruby": "ばんごうはわからないけど、さくら病院[びょういん]へ行[い]くバスにのってくださいね。", "vi": "Bà không biết số, nhưng cháu cứ lên xe buýt đi bệnh viện Sakura nhé." },
+      { "speaker": "a", "ja": "じゃあ、バスで行きます。", "ruby": "じゃあ、バスで行[い]きます。", "vi": "Vậy cháu đi xe buýt ạ." },
+      { "speaker": "a", "ja": "バスにのって、どのぐらいかかりますか。", "ruby": "バスにのって、どのぐらいかかりますか。", "vi": "Lên xe buýt thì mất khoảng bao lâu ạ?" },
+      { "speaker": "b", "ja": "ごふんぐらいですよ。", "ruby": "ごふんぐらいですよ。", "vi": "Khoảng 5 phút thôi." },
+      { "speaker": "a", "ja": "ありがとうございます。たすかりました。", "ruby": "ありがとうございます。たすかりました。", "vi": "Cháu cảm ơn bà. Giúp cháu nhiều quá." },
+      { "speaker": "b", "ja": "どういたしまして。気をつけて。", "ruby": "どういたしまして。気[き]をつけて。", "vi": "Không có gì. Đi cẩn thận nhé." }
+    ]
+  ],
+  "glossary": [
+    { "word": "病院", "reading": "びょういん", "vi": "bệnh viện" },
+    { "word": "歩く", "reading": "あるく", "vi": "đi bộ" },
+    { "word": "道", "reading": "みち", "vi": "đường" },
+    { "word": "右", "reading": "みぎ", "vi": "bên phải" },
+    { "word": "左", "reading": "ひだり", "vi": "bên trái" },
+    { "word": "駅", "reading": "えき", "vi": "nhà ga" },
+    { "word": "まよう", "reading": "まよう", "vi": "lạc, phân vân" }
+  ],
+  "questions": [
+    {
+      "prompt_ja": "ミンさんはどこへ行きたいですか。",
+      "prompt_ruby": "ミンさんはどこへ行[い]きたいですか。",
+      "prompt_vi": "Minh muốn đi đến đâu?",
+      "choices": ["えき", "びょういん", "ぎんこう", "としょかん"],
+      "choices_vi": ["Nhà ga", "Bệnh viện", "Ngân hàng", "Thư viện"],
+      "answer": 1,
+      "explain_vi": "Minh nói さくら病院へ行きたいんです (muốn đến bệnh viện Sakura). Nhà ga chỉ là chỗ bà nhắc ở bên trái."
+    },
+    {
+      "prompt_ja": "バスていはどこにありますか。",
+      "prompt_ruby": "バスていはどこにありますか。",
+      "prompt_vi": "Trạm xe buýt ở đâu?",
+      "choices": ["ひとつめの しんごうを みぎ", "ふたつめの しんごうを ひだり", "えきの まえ", "ふたつめの しんごうを みぎ"],
+      "choices_vi": ["Đèn thứ nhất rẽ phải", "Đèn thứ hai rẽ trái", "Trước nhà ga", "Đèn thứ hai rẽ phải"],
+      "answer": 3,
+      "explain_vi": "Bà nói 二つ目のしんごうを右にまがると、バスていがあります. Bên trái là nhà ga, không phải trạm xe buýt."
+    },
+    {
+      "prompt_ja": "ミンさんはこのあとどうしますか。",
+      "prompt_ruby": "ミンさんはこのあとどうしますか。",
+      "prompt_vi": "Sau đó Minh sẽ làm gì?",
+      "choices": ["あるいて びょういんへ いく", "バスに のって びょういんへ いく", "えきから でんしゃに のる", "タクシーを よぶ"],
+      "choices_vi": ["Đi bộ đến bệnh viện", "Đi xe buýt đến bệnh viện", "Lên tàu điện ở ga", "Gọi taxi"],
+      "answer": 1,
+      "explain_vi": "Đi bộ mất khoảng 20 phút, xe buýt nhanh hơn (khoảng 5 phút), Minh chọn đi theo hướng dẫn tìm trạm xe buýt."
+    }
+  ],
+  "trang_thai": "nhap",
+  "nguoi_bien_soan": "nháp tự động, chờ tác giả duyệt"
+}

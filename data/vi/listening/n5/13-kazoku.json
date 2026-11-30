@@ -1,0 +1,67 @@
+{
+  "id": "nghe-n5-kazoku",
+  "level": "N5",
+  "order": 13,
+  "title": "Hỏi về gia đình bạn",
+  "title_ja": "かぞくの はなし",
+  "title_ruby": "かぞくの はなし",
+  "topic": "gia đình",
+  "scene_vi": "Hai người bạn nói chuyện với nhau sau giờ học.",
+  "speakers": [
+    { "id": "a", "name": "ゆき", "name_vi": "Yuki" },
+    { "id": "b", "name": "ミン", "name_vi": "Minh" }
+  ],
+  "paragraphs": [
+    [
+      { "speaker": "a", "ja": "ミンさんの かぞくは 何人ですか。", "ruby": "ミンさんの かぞくは 何人[なんにん]ですか。", "vi": "Gia đình Minh có mấy người?" },
+      { "speaker": "b", "ja": "五人です。 父と 母と あねと いもうとと わたしです。", "ruby": "五人[ごにん]です。 父[ちち]と 母[はは]と あねと いもうとと わたしです。", "vi": "Năm người. Bố, mẹ, chị gái, em gái và tôi." },
+      { "speaker": "a", "ja": "おねえさんは 何を して いますか。", "ruby": "おねえさんは 何[なに]を して いますか。", "vi": "Chị bạn làm nghề gì?" },
+      { "speaker": "b", "ja": "あねは ぎんこうで はたらいて います。", "ruby": "あねは ぎんこうで はたらいて います。", "vi": "Chị tôi làm việc ở ngân hàng." },
+      { "speaker": "a", "ja": "いもうとさんは?", "ruby": "いもうとさんは?", "vi": "Còn em gái bạn?" },
+      { "speaker": "b", "ja": "いもうとは 十五さいです。 学生です。", "ruby": "いもうとは 十五[じゅうご]さいです。 学生[がくせい]です。", "vi": "Em gái tôi mười lăm tuổi. Em là học sinh." },
+      { "speaker": "b", "ja": "ゆきさんは きょうだいが いますか。", "ruby": "ゆきさんは きょうだいが いますか。", "vi": "Yuki có anh chị em không?" },
+      { "speaker": "a", "ja": "はい、 あにが 一人 います。 きょうだいは あにだけです。", "ruby": "はい、 あにが 一人[ひとり] います。 きょうだいは あにだけです。", "vi": "Có, tôi có một anh trai. Anh chị em chỉ có anh ấy." }
+    ]
+  ],
+  "glossary": [
+    { "word": "かぞく", "reading": "かぞく", "vi": "gia đình" },
+    { "word": "父", "reading": "ちち", "vi": "bố (của mình)" },
+    { "word": "母", "reading": "はは", "vi": "mẹ (của mình)" },
+    { "word": "あね", "reading": "あね", "vi": "chị gái (của mình)" },
+    { "word": "あに", "reading": "あに", "vi": "anh trai (của mình)" },
+    { "word": "いもうと", "reading": "いもうと", "vi": "em gái (của mình)" },
+    { "word": "学生", "reading": "がくせい", "vi": "học sinh, sinh viên" },
+    { "word": "きょうだい", "reading": "きょうだい", "vi": "anh chị em" }
+  ],
+  "questions": [
+    {
+      "prompt_ja": "ミンさんの かぞくは 何人ですか。",
+      "prompt_ruby": "ミンさんの かぞくは 何人[なんにん]ですか。",
+      "prompt_vi": "Gia đình Minh có mấy người?",
+      "choices": ["よにん", "ごにん", "ろくにん", "さんにん"],
+      "choices_vi": ["4 người", "5 người", "6 người", "3 người"],
+      "answer": 1,
+      "explain_vi": "Minh nói 五人です (5 người, đã tính cả Minh)."
+    },
+    {
+      "prompt_ja": "ミンさんの いもうとは 何さいですか。",
+      "prompt_ruby": "ミンさんの いもうとは 何[なん]さいですか。",
+      "prompt_vi": "Em gái của Minh bao nhiêu tuổi?",
+      "choices": ["じゅうさんさい", "じゅうごさい", "じゅうろくさい", "じゅうななさい"],
+      "choices_vi": ["13 tuổi", "15 tuổi", "16 tuổi", "17 tuổi"],
+      "answer": 1,
+      "explain_vi": "Minh nói いもうとは 十五さいです."
+    },
+    {
+      "prompt_ja": "ゆきさんの きょうだいは だれですか。",
+      "prompt_ruby": "ゆきさんの きょうだいは だれですか。",
+      "prompt_vi": "Anh chị em của Yuki là ai?",
+      "choices": ["あに", "あね", "いもうと", "おとうと"],
+      "choices_vi": ["Anh trai", "Chị gái", "Em gái", "Em trai"],
+      "answer": 0,
+      "explain_vi": "Yuki nói あにが 一人 います, きょうだいは あにだけです."
+    }
+  ],
+  "trang_thai": "nhap",
+  "nguoi_bien_soan": "nháp tự động, chờ tác giả duyệt"
+}

@@ -1,0 +1,73 @@
+{
+  "id": "nghe-n4-kujou-shouhin",
+  "level": "N4",
+  "order": 9,
+  "title": "Khiếu nại món hàng bị hỏng",
+  "title_ja": "こわれたドライヤー",
+  "title_ruby": "こわれたドライヤー",
+  "topic": "mua sắm",
+  "scene_vi": "Minh quay lại một cửa hàng mà em đã ghé hai hôm trước.",
+  "speakers": [
+    { "id": "a", "name": "てんいん", "name_vi": "Nhân viên" },
+    { "id": "b", "name": "ミン", "name_vi": "Minh" }
+  ],
+  "paragraphs": [
+    [
+      { "speaker": "a", "ja": "いらっしゃいませ。", "ruby": "いらっしゃいませ。", "vi": "Xin mời quý khách." },
+      { "speaker": "b", "ja": "すみません、おとといここで買ったドライヤーのことなんですが。", "ruby": "すみません、おとといここで買[か]ったドライヤーのことなんですが。", "vi": "Xin lỗi, tôi muốn hỏi về cái máy sấy tóc mua ở đây hôm kia." },
+      { "speaker": "a", "ja": "はい、どうなさいましたか。", "ruby": "はい、どうなさいましたか。", "vi": "Vâng, có chuyện gì ạ?" },
+      { "speaker": "b", "ja": "うちで使ってみたら、スイッチを入れても動かないんです。", "ruby": "うちで使[つか]ってみたら、スイッチを入[い]れても動[うご]かないんです。", "vi": "Tôi về nhà dùng thử thì bật công tắc cũng không chạy." },
+      { "speaker": "a", "ja": "もうしわけございません。見せていただけますか。", "ruby": "もうしわけございません。見[み]せていただけますか。", "vi": "Thành thật xin lỗi. Quý khách cho tôi xem được không ạ?" },
+      { "speaker": "b", "ja": "はい、これです。", "ruby": "はい、これです。", "vi": "Vâng, đây ạ." },
+      { "speaker": "a", "ja": "たしかに、動きませんね。かったときから、ぐあいがわるかったのかもしれません。", "ruby": "たしかに、動[うご]きませんね。かったときから、ぐあいがわるかったのかもしれません。", "vi": "Đúng là không chạy thật. Có thể nó đã bị trục trặc ngay từ lúc mua." },
+      { "speaker": "b", "ja": "そうだと思います。使ったのは、きのうがはじめてです。", "ruby": "そうだと思[おも]います。使[つか]ったのは、きのうがはじめてです。", "vi": "Tôi cũng nghĩ vậy. Hôm qua là lần đầu tôi dùng." },
+      { "speaker": "a", "ja": "では、新しいものとこうかんいたしましょうか。", "ruby": "では、新[あたら]しいものとこうかんいたしましょうか。", "vi": "Vậy chúng tôi đổi cho quý khách cái mới nhé?" },
+      { "speaker": "b", "ja": "できれば、おかねをかえしてもらいたいんです。ほかの店で買いたいので。", "ruby": "できれば、おかねをかえしてもらいたいんです。ほかの店[みせ]で買[か]いたいので。", "vi": "Nếu được, tôi muốn được hoàn tiền. Vì tôi muốn mua ở cửa hàng khác." },
+      { "speaker": "a", "ja": "かしこまりました。レシートはお持ちですか。", "ruby": "かしこまりました。レシートはお持[も]ちですか。", "vi": "Vâng ạ. Quý khách có mang hóa đơn không ạ?" },
+      { "speaker": "b", "ja": "あ、レシート…家にわすれてきてしまいました。", "ruby": "あ、レシート…家[いえ]にわすれてきてしまいました。", "vi": "À, hóa đơn... tôi để quên ở nhà mất rồi." },
+      { "speaker": "a", "ja": "レシートがないと、おかねはおかえしできません。でも、こうかんならできますよ。", "ruby": "レシートがないと、おかねはおかえしできません。でも、こうかんならできますよ。", "vi": "Không có hóa đơn thì chúng tôi không hoàn tiền được. Nhưng đổi hàng thì được ạ." },
+      { "speaker": "b", "ja": "そうですか。じゃあ、あした、レシートを持ってまた来ます。", "ruby": "そうですか。じゃあ、あした、レシートを持[も]ってまた来[き]ます。", "vi": "Vậy à. Thế ngày mai tôi sẽ mang hóa đơn đến lại." },
+      { "speaker": "a", "ja": "おまちしております。", "ruby": "おまちしております。", "vi": "Chúng tôi xin đợi quý khách." }
+    ]
+  ],
+  "glossary": [
+    { "word": "買う", "reading": "かう", "vi": "mua" },
+    { "word": "使う", "reading": "つかう", "vi": "dùng" },
+    { "word": "動く", "reading": "うごく", "vi": "chạy, hoạt động" },
+    { "word": "新しい", "reading": "あたらしい", "vi": "mới" },
+    { "word": "持つ", "reading": "もつ", "vi": "mang, cầm" },
+    { "word": "こうかん", "reading": "こうかん", "vi": "đổi hàng" },
+    { "word": "レシート", "reading": "レシート", "vi": "hóa đơn" }
+  ],
+  "questions": [
+    {
+      "prompt_ja": "ミンさんがドライヤーをはじめて使ったのは、いつですか。",
+      "prompt_ruby": "ミンさんがドライヤーをはじめて使[つか]ったのは、いつですか。",
+      "prompt_vi": "Lần đầu Minh dùng máy sấy tóc là khi nào?",
+      "choices": ["おととい", "けさ", "きのう", "いま"],
+      "choices_vi": ["Hôm kia", "Sáng nay", "Hôm qua", "Ngay bây giờ"],
+      "answer": 2,
+      "explain_vi": "Minh nói 使ったのは、きのうがはじめてです. おととい là hôm mua máy, chưa phải hôm dùng."
+    },
+    {
+      "prompt_ja": "ミンさんははじめ、何をしてほしいと言いましたか。",
+      "prompt_ruby": "ミンさんははじめ、何[なに]をしてほしいと言[い]いましたか。",
+      "prompt_vi": "Lúc đầu Minh muốn cửa hàng làm gì?",
+      "choices": ["あたらしい ものと こうかんすること", "おかねを かえすこと", "しゅうりすること", "ねだんを やすくすること"],
+      "choices_vi": ["Đổi cái mới", "Hoàn tiền", "Sửa chữa", "Giảm giá"],
+      "answer": 1,
+      "explain_vi": "Nhân viên đề nghị đổi hàng nhưng Minh nói おかねをかえしてもらいたい (muốn hoàn tiền)."
+    },
+    {
+      "prompt_ja": "ミンさんはあしたどうしますか。",
+      "prompt_ruby": "ミンさんはあしたどうしますか。",
+      "prompt_vi": "Ngày mai Minh sẽ làm gì?",
+      "choices": ["レシートを もって また くる", "ほかの みせで ドライヤーを かう", "でんわで れんらくする", "あたらしい ドライヤーを とりに くる"],
+      "choices_vi": ["Mang hóa đơn đến lại", "Mua máy sấy ở cửa hàng khác", "Gọi điện liên lạc", "Đến lấy máy sấy mới"],
+      "answer": 0,
+      "explain_vi": "Vì để quên レシート ở nhà, không được hoàn tiền, nên Minh nói レシートを持ってまた来ます."
+    }
+  ],
+  "trang_thai": "nhap",
+  "nguoi_bien_soan": "nháp tự động, chờ tác giả duyệt"
+}

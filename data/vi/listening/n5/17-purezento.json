@@ -1,0 +1,71 @@
+{
+  "id": "nghe-n5-purezento",
+  "level": "N5",
+  "order": 17,
+  "title": "Chọn quà sinh nhật",
+  "title_ja": "母への プレゼント",
+  "title_ruby": "母[はは]への プレゼント",
+  "topic": "mua sắm",
+  "scene_vi": "Minh nhờ bạn góp ý để chọn quà sinh nhật.",
+  "speakers": [
+    { "id": "a", "name": "ミン", "name_vi": "Minh" },
+    { "id": "b", "name": "ゆき", "name_vi": "Yuki" },
+    { "id": "c", "name": "てんいん", "name_vi": "Nhân viên" }
+  ],
+  "paragraphs": [
+    [
+      { "speaker": "a", "ja": "あしたは 母の たんじょうびです。", "ruby": "あしたは 母[はは]の たんじょうびです。", "vi": "Ngày mai là sinh nhật mẹ tôi." },
+      { "speaker": "b", "ja": "プレゼントは もう かいましたか。", "ruby": "プレゼントは もう かいましたか。", "vi": "Bạn mua quà chưa?" },
+      { "speaker": "a", "ja": "いいえ、 まだです。 何が いいですか。", "ruby": "いいえ、 まだです。 何[なに]が いいですか。", "vi": "Chưa. Nên mua gì nhỉ?" },
+      { "speaker": "b", "ja": "スカーフは どうですか。", "ruby": "スカーフは どうですか。", "vi": "Khăn quàng thì sao?" },
+      { "speaker": "a", "ja": "スカーフは きょねん あげました。", "ruby": "スカーフは きょねん あげました。", "vi": "Khăn quàng thì năm ngoái tôi tặng rồi." },
+      { "speaker": "b", "ja": "じゃあ、 はなは どうですか。", "ruby": "じゃあ、 はなは どうですか。", "vi": "Vậy hoa thì sao?" },
+      { "speaker": "a", "ja": "いいですね。 はなやへ 行きましょう。", "ruby": "いいですね。 はなやへ 行[い]きましょう。", "vi": "Hay đấy. Mình đến tiệm hoa nhé." },
+      { "speaker": "c", "ja": "いらっしゃいませ。", "ruby": "いらっしゃいませ。", "vi": "Xin mời quý khách." },
+      { "speaker": "a", "ja": "この はなは いくらですか。", "ruby": "この はなは いくらですか。", "vi": "Bó hoa này giá bao nhiêu?" },
+      { "speaker": "c", "ja": "三千円です。", "ruby": "三千円[さんぜんえん]です。", "vi": "Ba nghìn yên." },
+      { "speaker": "a", "ja": "じゃあ、 それを ください。", "ruby": "じゃあ、 それを ください。", "vi": "Vậy cho tôi bó đó." }
+    ]
+  ],
+  "glossary": [
+    { "word": "母", "reading": "はは", "vi": "mẹ (của mình)" },
+    { "word": "たんじょうび", "reading": "たんじょうび", "vi": "sinh nhật" },
+    { "word": "プレゼント", "reading": "プレゼント", "vi": "quà tặng" },
+    { "word": "スカーフ", "reading": "スカーフ", "vi": "khăn quàng" },
+    { "word": "はな", "reading": "はな", "vi": "hoa" },
+    { "word": "あげます", "reading": "あげます", "vi": "tặng" },
+    { "word": "きょねん", "reading": "きょねん", "vi": "năm ngoái" },
+    { "word": "三千円", "reading": "さんぜんえん", "vi": "ba nghìn yên" }
+  ],
+  "questions": [
+    {
+      "prompt_ja": "ミンさんは 何を かいますか。",
+      "prompt_ruby": "ミンさんは 何[なに]を かいますか。",
+      "prompt_vi": "Minh mua gì?",
+      "choices": ["スカーフ", "はな", "ケーキ", "ほん"],
+      "choices_vi": ["Khăn quàng", "Hoa", "Bánh kem", "Sách"],
+      "answer": 1,
+      "explain_vi": "Minh nói はなやへ 行きましょう rồi mua はな."
+    },
+    {
+      "prompt_ja": "はなは いくらですか。",
+      "prompt_ruby": "はなは いくらですか。",
+      "prompt_vi": "Hoa giá bao nhiêu?",
+      "choices": ["せんえん", "にせんえん", "さんぜんえん", "ごせんえん"],
+      "choices_vi": ["1.000 yên", "2.000 yên", "3.000 yên", "5.000 yên"],
+      "answer": 2,
+      "explain_vi": "Nhân viên nói 三千円です."
+    },
+    {
+      "prompt_ja": "ミンさんは どうして スカーフを かいませんか。",
+      "prompt_ruby": "ミンさんは どうして スカーフを かいませんか。",
+      "prompt_vi": "Vì sao Minh không mua khăn quàng?",
+      "choices": ["たかいから", "きょねん あげたから", "ははが きらいだから", "みせに ないから"],
+      "choices_vi": ["Vì đắt", "Vì năm ngoái đã tặng rồi", "Vì mẹ không thích", "Vì cửa hàng không có"],
+      "answer": 1,
+      "explain_vi": "Minh nói スカーフは きょねん あげました"
+    }
+  ],
+  "trang_thai": "nhap",
+  "nguoi_bien_soan": "nháp tự động, chờ tác giả duyệt"
+}

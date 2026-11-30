@@ -1,0 +1,72 @@
+{
+  "id": "nghe-n4-byouin-shoujou",
+  "level": "N4",
+  "order": 14,
+  "title": "Nói triệu chứng với bác sĩ",
+  "title_ja": "病院で",
+  "title_ruby": "病院[びょういん]で",
+  "topic": "sức khỏe",
+  "scene_vi": "Hải đến bệnh viện vào buổi sáng vì thấy trong người không khỏe.",
+  "speakers": [
+    { "id": "a", "name": "せんせい", "name_vi": "Bác sĩ" },
+    { "id": "b", "name": "ハイ", "name_vi": "Hải" }
+  ],
+  "paragraphs": [
+    [
+      { "speaker": "a", "ja": "どうしましたか。", "ruby": "どうしましたか。", "vi": "Anh bị sao vậy?" },
+      { "speaker": "b", "ja": "きのうの夜から、のどがいたくて、せきも出ます。", "ruby": "きのうの夜[よる]から、のどがいたくて、せきも出[で]ます。", "vi": "Từ tối hôm qua tôi đau họng và còn ho." },
+      { "speaker": "a", "ja": "ねつはありますか。", "ruby": "ねつはありますか。", "vi": "Anh có sốt không?" },
+      { "speaker": "b", "ja": "今朝はかったら、三十八度ありました。", "ruby": "今朝[けさ]はかったら、三十八度[さんじゅうはちど]ありました。", "vi": "Sáng nay đo thì được 38 độ." },
+      { "speaker": "a", "ja": "そうですか。口を大きく開けてください。あ、のどがかなり赤くなっていますね。", "ruby": "そうですか。口[くち]を大[おお]きく開[あ]けてください。あ、のどがかなり赤[あか]くなっていますね。", "vi": "Vậy à. Anh há miệng to ra. À, họng đỏ khá nhiều rồi." },
+      { "speaker": "a", "ja": "ごはんは食べられますか。", "ruby": "ごはんは食[た]べられますか。", "vi": "Anh ăn cơm được không?" },
+      { "speaker": "b", "ja": "あまり食べたくありません。水は飲めます。", "ruby": "あまり食[た]べたくありません。水[みず]は飲[の]めます。", "vi": "Tôi không muốn ăn lắm. Nước thì uống được." },
+      { "speaker": "a", "ja": "かぜのようですね。くすりを出しますね。", "ruby": "かぜのようですね。くすりを出[だ]しますね。", "vi": "Có vẻ là cảm. Tôi kê thuốc cho anh nhé." },
+      { "speaker": "a", "ja": "朝と夜、ごはんのあとに飲んでください。", "ruby": "朝[あさ]と夜[よる]、ごはんのあとに飲[の]んでください。", "vi": "Anh uống sáng và tối sau bữa ăn." },
+      { "speaker": "b", "ja": "おふろには入ってもいいですか。", "ruby": "おふろには入[はい]ってもいいですか。", "vi": "Tôi tắm được không ạ?" },
+      { "speaker": "a", "ja": "おふろは、やめたほうがいいですよ。ねつが下がるまで、入らないでください。", "ruby": "おふろは、やめたほうがいいですよ。ねつが下[さ]がるまで、入[はい]らないでください。", "vi": "Tắm thì nên thôi. Đến khi hết sốt thì đừng tắm." },
+      { "speaker": "a", "ja": "あたたかくして、早くねてください。", "ruby": "あたたかくして、早[はや]くねてください。", "vi": "Hãy giữ ấm và đi ngủ sớm." },
+      { "speaker": "b", "ja": "わかりました。しごとは、休んだほうがいいですか。", "ruby": "わかりました。しごとは、休[やす]んだほうがいいですか。", "vi": "Tôi hiểu rồi. Công việc thì nên nghỉ không ạ?" },
+      { "speaker": "a", "ja": "ええ、あさってまで休んでください。", "ruby": "ええ、あさってまで休[やす]んでください。", "vi": "Vâng, hãy nghỉ đến ngày kia." },
+      { "speaker": "b", "ja": "はい。ありがとうございました。", "ruby": "はい。ありがとうございました。", "vi": "Vâng. Cảm ơn bác sĩ." }
+    ]
+  ],
+  "glossary": [
+    { "word": "病院", "reading": "びょういん", "vi": "bệnh viện" },
+    { "word": "のど", "reading": "のど", "vi": "họng, cổ họng" },
+    { "word": "ねつ", "reading": "ねつ", "vi": "sốt; nhiệt độ cơ thể" },
+    { "word": "赤い", "reading": "あかい", "vi": "đỏ" },
+    { "word": "飲む", "reading": "のむ", "vi": "uống" },
+    { "word": "休む", "reading": "やすむ", "vi": "nghỉ" }
+  ],
+  "questions": [
+    {
+      "prompt_ja": "この人はどうして病院に来ましたか。",
+      "prompt_ruby": "この人[ひと]はどうして病院[びょういん]に来[き]ましたか。",
+      "prompt_vi": "Vì sao người này đến bệnh viện?",
+      "choices": ["あしが いたいから", "おなかが いたいから", "あたまが いたいから", "のどが いたくて、せきが でるから"],
+      "choices_vi": ["Vì đau chân", "Vì đau bụng", "Vì đau đầu", "Vì đau họng và bị ho"],
+      "answer": 3,
+      "explain_vi": "Hải nói のどがいたくて、せきも出ます."
+    },
+    {
+      "prompt_ja": "くすりはいつ飲みますか。",
+      "prompt_ruby": "くすりはいつ飲[の]みますか。",
+      "prompt_vi": "Khi nào thì uống thuốc?",
+      "choices": ["ひるの ごはんの まえ", "あさと よるの ごはんの あと", "ねる まえだけ", "ごはんが たべられない ときだけ"],
+      "choices_vi": ["Trước bữa trưa", "Sau bữa ăn sáng và tối", "Chỉ trước khi ngủ", "Chỉ khi không ăn được cơm"],
+      "answer": 1,
+      "explain_vi": "Bác sĩ nói 朝と夜、ごはんのあとに飲んでください."
+    },
+    {
+      "prompt_ja": "お医者さんは、何をしないほうがいいと言いましたか。",
+      "prompt_ruby": "お医者[いしゃ]さんは、何[なに]をしないほうがいいと言[い]いましたか。",
+      "prompt_vi": "Bác sĩ khuyên không nên làm gì?",
+      "choices": ["おふろに はいること", "みずを のむこと", "ごはんを たべること", "あたたかくして ねること"],
+      "choices_vi": ["Tắm", "Uống nước", "Ăn cơm", "Giữ ấm rồi đi ngủ"],
+      "answer": 0,
+      "explain_vi": "Hải hỏi tắm được không; bác sĩ đáp おふろは、やめたほうがいいですよ."
+    }
+  ],
+  "trang_thai": "nhap",
+  "nguoi_bien_soan": "nháp tự động, chờ tác giả duyệt"
+}

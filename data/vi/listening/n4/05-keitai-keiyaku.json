@@ -1,0 +1,72 @@
+{
+  "id": "nghe-n4-keitai-keiyaku",
+  "level": "N4",
+  "order": 5,
+  "title": "Ở tiệm điện thoại làm hợp đồng",
+  "title_ja": "けいたい電話のけいやく",
+  "title_ruby": "けいたい電話[でんわ]のけいやく",
+  "topic": "mua sắm",
+  "scene_vi": "Minh vào một cửa hàng và nói chuyện với nhân viên.",
+  "speakers": [
+    { "id": "a", "name": "てんいん", "name_vi": "Nhân viên" },
+    { "id": "b", "name": "ミン", "name_vi": "Minh" }
+  ],
+  "paragraphs": [
+    [
+      { "speaker": "a", "ja": "いらっしゃいませ。今日はどんなご用でしょうか。", "ruby": "いらっしゃいませ。今日[きょう]はどんなご用[よう]でしょうか。", "vi": "Xin mời quý khách. Hôm nay quý khách cần việc gì ạ?" },
+      { "speaker": "b", "ja": "新しいけいたい電話がほしいんです。今の電話は古くなってしまって。", "ruby": "新[あたら]しいけいたい電話[でんわ]がほしいんです。今[いま]の電話[でんわ]は古[ふる]くなってしまって。", "vi": "Tôi muốn một chiếc điện thoại di động mới. Cái hiện giờ cũ mất rồi." },
+      { "speaker": "a", "ja": "かしこまりました。こちらの二つはいかがですか。", "ruby": "かしこまりました。こちらの二[ふた]つはいかがですか。", "vi": "Vâng ạ. Hai chiếc này thì quý khách thấy sao?" },
+      { "speaker": "b", "ja": "大きいほうと小さいほうは、どちらが安いですか。", "ruby": "大[おお]きいほうと小[ちい]さいほうは、どちらが安[やす]いですか。", "vi": "Chiếc to và chiếc nhỏ, chiếc nào rẻ hơn?" },
+      { "speaker": "a", "ja": "小さいほうは一か月三千円で、大きいほうは一か月五千円です。", "ruby": "小[ちい]さいほうは一[いっ]か月[げつ]三千円[さんぜんえん]で、大[おお]きいほうは一[いっ]か月[げつ]五千円[ごせんえん]です。", "vi": "Chiếc nhỏ là 3000 yên một tháng, chiếc to là 5000 yên một tháng." },
+      { "speaker": "b", "ja": "小さいほうにします。色は何色がありますか。", "ruby": "小[ちい]さいほうにします。色[いろ]は何色[なにいろ]がありますか。", "vi": "Tôi lấy chiếc nhỏ. Có những màu nào vậy?" },
+      { "speaker": "a", "ja": "赤と黒と青があります。", "ruby": "赤[あか]と黒[くろ]と青[あお]があります。", "vi": "Có màu đỏ, đen và xanh dương." },
+      { "speaker": "b", "ja": "うーん、赤もいいですが、黒をおねがいします。", "ruby": "うーん、赤[あか]もいいですが、黒[くろ]をおねがいします。", "vi": "Ừm, màu đỏ cũng đẹp, nhưng cho tôi màu đen." },
+      { "speaker": "a", "ja": "かしこまりました。では、けいやくのてつづきをします。パスポートをお見せください。", "ruby": "かしこまりました。では、けいやくのてつづきをします。パスポートをお見[み]せください。", "vi": "Vâng ạ. Bây giờ tôi làm thủ tục hợp đồng. Xin cho tôi xem hộ chiếu." },
+      { "speaker": "b", "ja": "はい、これです。", "ruby": "はい、これです。", "vi": "Vâng, đây ạ." },
+      { "speaker": "a", "ja": "ありがとうございます。こちらの紙にお名前をお書きください。", "ruby": "ありがとうございます。こちらの紙[かみ]にお名前[なまえ]をお書[か]きください。", "vi": "Cảm ơn quý khách. Xin viết tên vào tờ giấy này." },
+      { "speaker": "b", "ja": "ここですね。書きました。", "ruby": "ここですね。書[か]きました。", "vi": "Chỗ này nhỉ. Tôi viết xong rồi." },
+      { "speaker": "a", "ja": "電話は、あさって、お店にとどきます。とどいたら、れんらくします。", "ruby": "電話[でんわ]は、あさって、お店[みせ]にとどきます。とどいたら、れんらくします。", "vi": "Điện thoại ngày kia sẽ về đến cửa hàng. Khi về đến, chúng tôi sẽ liên lạc." },
+      { "speaker": "b", "ja": "わかりました。ありがとうございました。", "ruby": "わかりました。ありがとうございました。", "vi": "Tôi hiểu rồi. Cảm ơn chị." }
+    ]
+  ],
+  "glossary": [
+    { "word": "新しい", "reading": "あたらしい", "vi": "mới" },
+    { "word": "古い", "reading": "ふるい", "vi": "cũ" },
+    { "word": "安い", "reading": "やすい", "vi": "rẻ" },
+    { "word": "色", "reading": "いろ", "vi": "màu sắc" },
+    { "word": "見せる", "reading": "みせる", "vi": "cho xem" },
+    { "word": "書く", "reading": "かく", "vi": "viết" },
+    { "word": "けいやく", "reading": "けいやく", "vi": "hợp đồng" }
+  ],
+  "questions": [
+    {
+      "prompt_ja": "ミンさんは、どうして新しいでんわがほしいのですか。",
+      "prompt_ruby": "ミンさんは、どうして新[あたら]しいでんわがほしいのですか。",
+      "prompt_vi": "Vì sao Minh muốn một chiếc điện thoại mới?",
+      "choices": ["いまの でんわが こわれたから", "いまの でんわが ふるく なったから", "いまの でんわを なくしたから", "ともだちと おなじ でんわが いいから"],
+      "choices_vi": ["Vì điện thoại hiện tại bị hỏng", "Vì điện thoại hiện tại đã cũ", "Vì làm mất điện thoại hiện tại", "Vì muốn dùng giống bạn"],
+      "answer": 1,
+      "explain_vi": "Minh nói 今の電話は古くなってしまって (điện thoại hiện giờ cũ mất rồi), không nói là hỏng hay mất."
+    },
+    {
+      "prompt_ja": "ミンさんはどの色をえらびましたか。",
+      "prompt_ruby": "ミンさんはどの色[いろ]をえらびましたか。",
+      "prompt_vi": "Minh đã chọn màu nào?",
+      "choices": ["あか", "くろ", "あお", "しろ"],
+      "choices_vi": ["Màu đỏ", "Màu đen", "Màu xanh dương", "Màu trắng"],
+      "answer": 1,
+      "explain_vi": "Minh nói 赤もいいですが、黒をおねがいします. Màu đỏ chỉ được khen rồi bỏ qua."
+    },
+    {
+      "prompt_ja": "ミンさんは月にいくらはらいますか。",
+      "prompt_ruby": "ミンさんは月[つき]にいくらはらいますか。",
+      "prompt_vi": "Mỗi tháng Minh sẽ trả bao nhiêu?",
+      "choices": ["3000えん", "5000えん", "8000えん", "2000えん"],
+      "choices_vi": ["3000 yên", "5000 yên", "8000 yên", "2000 yên"],
+      "answer": 0,
+      "explain_vi": "Minh chọn chiếc nhỏ (小さいほう), giá 月三千円. 5000 yên là giá chiếc to."
+    }
+  ],
+  "trang_thai": "nhap",
+  "nguoi_bien_soan": "nháp tự động, chờ tác giả duyệt"
+}

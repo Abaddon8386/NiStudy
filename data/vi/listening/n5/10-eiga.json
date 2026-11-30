@@ -1,0 +1,68 @@
+{
+  "id": "nghe-n5-eiga",
+  "level": "N5",
+  "order": 10,
+  "title": "Rủ bạn đi xem phim",
+  "title_ja": "えいがに 行きませんか",
+  "title_ruby": "えいがに 行[い]きませんか",
+  "topic": "giải trí",
+  "scene_vi": "Yuki rủ Minh đi chơi vào cuối tuần.",
+  "speakers": [
+    { "id": "a", "name": "ゆき", "name_vi": "Yuki" },
+    { "id": "b", "name": "ミン", "name_vi": "Minh" }
+  ],
+  "paragraphs": [
+    [
+      { "speaker": "a", "ja": "ミンさん、こんどの にちようび、ひまですか。", "ruby": "ミンさん、こんどの にちようび、ひまですか。", "vi": "Minh à, Chủ nhật tuần này bạn rảnh không?" },
+      { "speaker": "b", "ja": "にちようびですか。ええ、ひまです。どうしてですか。", "ruby": "にちようびですか。ええ、ひまです。どうしてですか。", "vi": "Chủ nhật à? Ừ, mình rảnh. Sao vậy?" },
+      { "speaker": "a", "ja": "えいがの チケットが 二まい あります。いっしょに 行きませんか。", "ruby": "えいがの チケットが 二[に]まい あります。いっしょに 行[い]きませんか。", "vi": "Mình có hai vé xem phim. Cùng đi không?" },
+      { "speaker": "b", "ja": "いいですね。何の えいがですか。", "ruby": "いいですね。何[なん]の えいがですか。", "vi": "Hay đấy. Phim gì vậy?" },
+      { "speaker": "a", "ja": "どうぶつの えいがです。かわいい ねこが 出ます。", "ruby": "どうぶつの えいがです。かわいい ねこが 出[で]ます。", "vi": "Phim về động vật. Có một chú mèo dễ thương xuất hiện." },
+      { "speaker": "b", "ja": "ねこですか。わたしは ねこが 大すきです。", "ruby": "ねこですか。わたしは ねこが 大[だい]すきです。", "vi": "Mèo à? Mình rất thích mèo." },
+      { "speaker": "a", "ja": "よかった。えいがは 午後三時からです。", "ruby": "よかった。えいがは 午後[ごご]三時[さんじ]からです。", "vi": "May quá. Phim bắt đầu lúc ba giờ chiều." },
+      { "speaker": "b", "ja": "じゃあ、一時に えきで あいましょう。", "ruby": "じゃあ、一時[いちじ]に えきで あいましょう。", "vi": "Vậy một giờ gặp nhau ở ga nhé." },
+      { "speaker": "a", "ja": "えいがの 前に ひるごはんを たべませんか。", "ruby": "えいがの 前[まえ]に ひるごはんを たべませんか。", "vi": "Trước khi xem phim, mình ăn trưa cùng nhau nhé?" },
+      { "speaker": "b", "ja": "いいですね。ラーメンが たべたいです。", "ruby": "いいですね。ラーメンが たべたいです。", "vi": "Hay đấy. Mình muốn ăn ramen." },
+      { "speaker": "a", "ja": "じゃあ、そうしましょう。", "ruby": "じゃあ、そうしましょう。", "vi": "Vậy làm thế nhé." }
+    ]
+  ],
+  "glossary": [
+    { "word": "行きます", "reading": "いきます", "vi": "đi" },
+    { "word": "出ます", "reading": "でます", "vi": "xuất hiện, đi ra" },
+    { "word": "前", "reading": "まえ", "vi": "trước" },
+    { "word": "えいが", "reading": "えいが", "vi": "phim" },
+    { "word": "ひま", "reading": "ひま", "vi": "rảnh rỗi" },
+    { "word": "ひるごはん", "reading": "ひるごはん", "vi": "bữa trưa" }
+  ],
+  "questions": [
+    {
+      "prompt_ja": "どんな えいがですか。",
+      "prompt_ruby": "どんな えいがですか。",
+      "prompt_vi": "Đó là phim như thế nào?",
+      "choices": ["こいの えいが", "スポーツの えいが", "どうぶつの えいが", "こわい えいが"],
+      "choices_vi": ["Phim tình cảm", "Phim thể thao", "Phim về động vật", "Phim kinh dị"],
+      "answer": 2,
+      "explain_vi": "Yuki nói どうぶつの えいがです, có một chú mèo."
+    },
+    {
+      "prompt_ja": "えいがは 何時からですか。",
+      "prompt_ruby": "えいがは 何時[なんじ]からですか。",
+      "prompt_vi": "Phim bắt đầu lúc mấy giờ?",
+      "choices": ["さんじ", "にじ", "いちじ", "よじ"],
+      "choices_vi": ["3 giờ", "2 giờ", "1 giờ", "4 giờ"],
+      "answer": 0,
+      "explain_vi": "えいがは 午後三時からです. 1 giờ là giờ hẹn gặp ở ga."
+    },
+    {
+      "prompt_ja": "二人は えいがの 前に 何を しますか。",
+      "prompt_ruby": "二人[ふたり]は えいがの 前[まえ]に 何[なに]を しますか。",
+      "prompt_vi": "Trước khi xem phim hai người sẽ làm gì?",
+      "choices": ["かいものを する", "ひるごはんを たべる", "としょかんへ いく", "うちへ かえる"],
+      "choices_vi": ["Đi mua sắm", "Ăn trưa", "Đến thư viện", "Về nhà"],
+      "answer": 1,
+      "explain_vi": "Yuki rủ えいがの 前に ひるごはんを たべませんか và Minh đồng ý."
+    }
+  ],
+  "trang_thai": "nhap",
+  "nguoi_bien_soan": "nháp tự động, chờ tác giả duyệt"
+}

@@ -1,0 +1,69 @@
+{
+  "id": "nghe-n4-eiga-kansou",
+  "level": "N4",
+  "order": 13,
+  "title": "Bộ phim hôm qua",
+  "title_ja": "きのうの映画",
+  "title_ruby": "きのうの映画[えいが]",
+  "topic": "giải trí",
+  "scene_vi": "Hai người bạn trò chuyện ở trường vào giờ nghỉ.",
+  "speakers": [
+    { "id": "a", "name": "ミン", "name_vi": "Minh" },
+    { "id": "b", "name": "さくら", "name_vi": "Sakura" }
+  ],
+  "paragraphs": [
+    [
+      { "speaker": "b", "ja": "ねえ、きのう見に行った映画、どうだった？", "ruby": "ねえ、きのう見[み]に行[い]った映画[えいが]、どうだった？", "vi": "Này, bộ phim hôm qua cậu đi xem thế nào?" },
+      { "speaker": "a", "ja": "うん、すごくよかったよ。さいごは、なみだが出ちゃった。", "ruby": "うん、すごくよかったよ。さいごは、なみだが出[で]ちゃった。", "vi": "Ừ, rất hay. Đoạn cuối mình rơi nước mắt mất rồi." },
+      { "speaker": "b", "ja": "へえ。わたしも見ようと思ってたんだ。", "ruby": "へえ。わたしも見[み]ようと思[おも]ってたんだ。", "vi": "Ồ. Mình cũng định đi xem đây." },
+      { "speaker": "a", "ja": "ぜひ見たほうがいいよ。でも、時間が長いから、先にトイレに行っておいたら？", "ruby": "ぜひ見[み]たほうがいいよ。でも、時間[じかん]が長[なが]いから、先[さき]にトイレに行[い]っておいたら？", "vi": "Nên xem đấy. Nhưng phim dài nên cậu đi vệ sinh trước đi?" },
+      { "speaker": "b", "ja": "長いって、どのくらい？", "ruby": "長[なが]いって、どのくらい？", "vi": "Dài là khoảng bao lâu?" },
+      { "speaker": "a", "ja": "三時間ぐらい。でも、ぜんぜん長くかんじなかったよ。", "ruby": "三時間[さんじかん]ぐらい。でも、ぜんぜん長[なが]くかんじなかったよ。", "vi": "Khoảng ba tiếng. Nhưng mình chẳng thấy dài chút nào." },
+      { "speaker": "b", "ja": "すごいね。だれと見に行ったの？", "ruby": "すごいね。だれと見[み]に行[い]ったの？", "vi": "Giỏi thật. Cậu đi xem với ai vậy?" },
+      { "speaker": "a", "ja": "ひとりで行ったんだ。友だちをさそったけど、いそがしいって言われたから。", "ruby": "ひとりで行[い]ったんだ。友[とも]だちをさそったけど、いそがしいって言[い]われたから。", "vi": "Mình đi một mình. Mình có rủ bạn nhưng bị bảo là bận." },
+      { "speaker": "b", "ja": "じゃあ、今度の日曜日、いっしょに行かない？", "ruby": "じゃあ、今度[こんど]の日曜日[にちようび]、いっしょに行[い]かない？", "vi": "Vậy chủ nhật này, đi cùng nhau nhé?" },
+      { "speaker": "a", "ja": "いいよ。もう一度見ても、きっとおもしろいと思うし。", "ruby": "いいよ。もう一度[いちど]見[み]ても、きっとおもしろいと思[おも]うし。", "vi": "Được thôi. Xem lại lần nữa chắc chắn vẫn thú vị." },
+      { "speaker": "b", "ja": "やった！ チケットは、わたしが買っておくね。", "ruby": "やった！ チケットは、わたしが買[か]っておくね。", "vi": "Hoan hô! Vé để mình mua sẵn nhé." },
+      { "speaker": "a", "ja": "ありがとう。じゃあ、一時に駅の前で会おう。", "ruby": "ありがとう。じゃあ、一時[いちじ]に駅[えき]の前[まえ]で会[あ]おう。", "vi": "Cảm ơn. Vậy một giờ gặp trước ga nhé." }
+    ]
+  ],
+  "glossary": [
+    { "word": "映画", "reading": "えいが", "vi": "phim" },
+    { "word": "長い", "reading": "ながい", "vi": "dài" },
+    { "word": "今度", "reading": "こんど", "vi": "lần tới; lần này" },
+    { "word": "一度", "reading": "いちど", "vi": "một lần" },
+    { "word": "さそう", "reading": "さそう", "vi": "rủ, mời" },
+    { "word": "買う", "reading": "かう", "vi": "mua" }
+  ],
+  "questions": [
+    {
+      "prompt_ja": "ミンさんは映画を見て、どう思いましたか。",
+      "prompt_ruby": "ミンさんは映画[えいが]を見[み]て、どう思[おも]いましたか。",
+      "prompt_vi": "Minh thấy bộ phim thế nào?",
+      "choices": ["つまらなかった", "こわかった", "よかった", "ながくて つかれた"],
+      "choices_vi": ["Chán", "Đáng sợ", "Hay", "Dài nên mệt"],
+      "answer": 2,
+      "explain_vi": "Minh nói すごくよかったよ và còn rơi nước mắt; cậu ấy không thấy dài."
+    },
+    {
+      "prompt_ja": "映画は、どのくらいの長さですか。",
+      "prompt_ruby": "映画[えいが]は、どのくらいの長[なが]さですか。",
+      "prompt_vi": "Bộ phim dài khoảng bao lâu?",
+      "choices": ["にじかん", "さんじかん", "よじかん", "いちじかんはん"],
+      "choices_vi": ["2 tiếng", "3 tiếng", "4 tiếng", "1 tiếng rưỡi"],
+      "answer": 1,
+      "explain_vi": "Minh nói 三時間ぐらい (khoảng ba tiếng)."
+    },
+    {
+      "prompt_ja": "日曜日に、二人は何をしますか。",
+      "prompt_ruby": "日曜日[にちようび]に、二人[ふたり]は何[なに]をしますか。",
+      "prompt_vi": "Chủ nhật hai người sẽ làm gì?",
+      "choices": ["ミンさんと さくらさんが いっしょに えいがを みる", "さくらさんが ひとりで えいがを みる", "ミンさんが ともだちと えいがを みる", "ふたりで チケットを うる"],
+      "choices_vi": ["Minh và Sakura cùng đi xem phim", "Sakura đi xem phim một mình", "Minh đi xem phim với bạn", "Hai người đi bán vé"],
+      "answer": 0,
+      "explain_vi": "Sakura rủ いっしょに行かない？ và Minh đồng ý; bạn của Minh đã từ chối vì bận."
+    }
+  ],
+  "trang_thai": "nhap",
+  "nguoi_bien_soan": "nháp tự động, chờ tác giả duyệt"
+}

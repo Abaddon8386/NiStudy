@@ -1,0 +1,74 @@
+{
+  "id": "nghe-n4-sayonara-kai",
+  "level": "N4",
+  "order": 7,
+  "title": "Bàn kế hoạch tiệc chia tay",
+  "title_ja": "さよならパーティーのそうだん",
+  "title_ruby": "さよならパーティーのそうだん",
+  "topic": "bạn bè",
+  "scene_vi": "Ba người bạn đang bàn một kế hoạch cho tháng sau.",
+  "speakers": [
+    { "id": "a", "name": "ゆき", "name_vi": "Yuki" },
+    { "id": "b", "name": "ミン", "name_vi": "Minh" },
+    { "id": "c", "name": "けん", "name_vi": "Ken" }
+  ],
+  "paragraphs": [
+    [
+      { "speaker": "a", "ja": "来月、たなかさんが国に帰るから、さよならパーティーをしない？", "ruby": "来月[らいげつ]、たなかさんが国[くに]に帰[かえ]るから、さよならパーティーをしない？", "vi": "Tháng sau anh Tanaka về nước, mình tổ chức tiệc chia tay nhé?" },
+      { "speaker": "b", "ja": "いいね！いつにする？", "ruby": "いいね！いつにする？", "vi": "Hay đấy! Chọn ngày nào?" },
+      { "speaker": "c", "ja": "はつかの金曜日は？", "ruby": "はつかの金曜日[きんようび]は？", "vi": "Thứ Sáu ngày 20 thì sao?" },
+      { "speaker": "a", "ja": "はつかはだめ。その日はたなかさんがしごとだって言ってたよ。", "ruby": "はつかはだめ。その日[ひ]はたなかさんがしごとだって言[い]ってたよ。", "vi": "Ngày 20 không được. Hôm đó anh Tanaka nói bận việc rồi." },
+      { "speaker": "c", "ja": "じゃあ、二十一日の土曜日は？", "ruby": "じゃあ、二十一日[にじゅういちにち]の土曜日[どようび]は？", "vi": "Vậy thứ Bảy ngày 21 thì sao?" },
+      { "speaker": "b", "ja": "土曜日ならだいじょうぶ。どこでやる？", "ruby": "土曜日[どようび]ならだいじょうぶ。どこでやる？", "vi": "Thứ Bảy thì ổn. Tổ chức ở đâu?" },
+      { "speaker": "a", "ja": "わたしのうちはせまいから、レストランがいいんじゃない？", "ruby": "わたしのうちはせまいから、レストランがいいんじゃない？", "vi": "Nhà mình chật nên nhà hàng được không?" },
+      { "speaker": "c", "ja": "駅の近くの、あのイタリア料理の店はどう？", "ruby": "駅[えき]の近[ちか]くの、あのイタリア料理[りょうり]の店[みせ]はどう？", "vi": "Quán đồ Ý gần ga kia thì sao?" },
+      { "speaker": "b", "ja": "あそこはちょっと高いよ。ひとり五千円ぐらいするって。", "ruby": "あそこはちょっと高[たか]いよ。ひとり五千円[ごせんえん]ぐらいするって。", "vi": "Chỗ đó hơi đắt. Nghe nói mỗi người khoảng 5000 yên." },
+      { "speaker": "a", "ja": "高いね。いざかやなら、三千円ぐらいで食べたり飲んだりできるよ。", "ruby": "高[たか]いね。いざかやなら、三千円[さんぜんえん]ぐらいで食[た]べたり飲[の]んだりできるよ。", "vi": "Đắt nhỉ. Quán nhậu kiểu Nhật thì khoảng 3000 yên là vừa ăn vừa uống được." },
+      { "speaker": "c", "ja": "いざかやにしよう。プレゼントはどうする？", "ruby": "いざかやにしよう。プレゼントはどうする？", "vi": "Chọn quán nhậu đi. Còn quà thì sao?" },
+      { "speaker": "b", "ja": "みんなでお金を出して、何か買おうよ。", "ruby": "みんなでお金[かね]を出[だ]して、何[なに]か買[か]おうよ。", "vi": "Cả nhóm góp tiền rồi mua gì đó đi." },
+      { "speaker": "a", "ja": "いいね。たなかさんは本を読むのがすきだから、本はどう？", "ruby": "いいね。たなかさんは本[ほん]を読[よ]むのがすきだから、本[ほん]はどう？", "vi": "Hay đấy. Anh Tanaka thích đọc sách nên tặng sách thì sao?" },
+      { "speaker": "c", "ja": "さんせい。わたしがさがしておくよ。", "ruby": "さんせい。わたしがさがしておくよ。", "vi": "Mình đồng ý. Mình sẽ tìm sẵn." },
+      { "speaker": "b", "ja": "ありがとう。じゃあ、わたしはお店のよやくをしておく。", "ruby": "ありがとう。じゃあ、わたしはお店[みせ]のよやくをしておく。", "vi": "Cảm ơn. Vậy mình sẽ đặt chỗ ở quán." }
+    ]
+  ],
+  "glossary": [
+    { "word": "来月", "reading": "らいげつ", "vi": "tháng sau" },
+    { "word": "国", "reading": "くに", "vi": "đất nước, quê hương" },
+    { "word": "帰る", "reading": "かえる", "vi": "trở về" },
+    { "word": "料理", "reading": "りょうり", "vi": "món ăn; nấu ăn" },
+    { "word": "高い", "reading": "たかい", "vi": "đắt; cao" },
+    { "word": "お金", "reading": "おかね", "vi": "tiền" },
+    { "word": "買う", "reading": "かう", "vi": "mua" }
+  ],
+  "questions": [
+    {
+      "prompt_ja": "三人はなんのためにパーティーをしますか。",
+      "prompt_ruby": "三人[さんにん]はなんのためにパーティーをしますか。",
+      "prompt_vi": "Ba người tổ chức tiệc để làm gì?",
+      "choices": ["たなかさんの たんじょうびを いわうため", "たなかさんに おわかれを いうため", "あたらしい しごとを さがすため", "いっしょに りょこうするため"],
+      "choices_vi": ["Mừng sinh nhật anh Tanaka", "Chia tay anh Tanaka", "Tìm việc mới", "Cùng đi du lịch"],
+      "answer": 1,
+      "explain_vi": "Vì たなかさんが国に帰る nên họ muốn tổ chức さよならパーティー."
+    },
+    {
+      "prompt_ja": "パーティーはいつにしましたか。",
+      "prompt_ruby": "パーティーはいつにしましたか。",
+      "prompt_vi": "Họ chốt tiệc vào lúc nào?",
+      "choices": ["はつかの きんようび", "はつかの どようび", "にじゅういちにちの どようび", "にじゅういちにちの にちようび"],
+      "choices_vi": ["Thứ Sáu ngày 20", "Thứ Bảy ngày 20", "Thứ Bảy ngày 21", "Chủ nhật ngày 21"],
+      "answer": 2,
+      "explain_vi": "Ngày 20 anh Tanaka bận việc, nên chọn 二十一日の土曜日."
+    },
+    {
+      "prompt_ja": "パーティーはどこでしますか。",
+      "prompt_ruby": "パーティーはどこでしますか。",
+      "prompt_vi": "Tiệc sẽ tổ chức ở đâu?",
+      "choices": ["ゆきさんの うち", "えきの ちかくの イタリアりょうりの みせ", "いざかや", "ミンさんの うち"],
+      "choices_vi": ["Nhà Yuki", "Quán đồ Ý gần ga", "Quán nhậu kiểu Nhật", "Nhà Minh"],
+      "answer": 2,
+      "explain_vi": "Quán đồ Ý quá đắt (5000 yên), nên họ chọn いざかや (khoảng 3000 yên)."
+    }
+  ],
+  "trang_thai": "nhap",
+  "nguoi_bien_soan": "nháp tự động, chờ tác giả duyệt"
+}

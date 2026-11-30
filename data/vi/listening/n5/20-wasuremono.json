@@ -1,0 +1,68 @@
+{
+  "id": "nghe-n5-wasuremono",
+  "level": "N5",
+  "order": 20,
+  "title": "Tìm đồ bị mất ở ga",
+  "title_ja": "えきで わすれもの",
+  "title_ruby": "えきで わすれもの",
+  "topic": "đi lại",
+  "scene_vi": "Minh hỏi nhân viên ở nhà ga về đồ đạc của mình.",
+  "speakers": [
+    { "id": "a", "name": "ミン", "name_vi": "Minh" },
+    { "id": "b", "name": "えきいん", "name_vi": "Nhân viên ga" }
+  ],
+  "paragraphs": [
+    [
+      { "speaker": "a", "ja": "すみません。 かさを わすれました。", "ruby": "すみません。 かさを わすれました。", "vi": "Xin lỗi. Tôi bị quên ô." },
+      { "speaker": "b", "ja": "どんな かさですか。", "ruby": "どんな かさですか。", "vi": "Ô như thế nào ạ?" },
+      { "speaker": "a", "ja": "あおくて 大きい かさです。", "ruby": "あおくて 大[おお]きい かさです。", "vi": "Ô màu xanh và to." },
+      { "speaker": "b", "ja": "何時ごろの 電車ですか。", "ruby": "何時[なんじ]ごろの 電車[でんしゃ]ですか。", "vi": "Chuyến tàu khoảng mấy giờ ạ?" },
+      { "speaker": "a", "ja": "九時ごろの 電車です。", "ruby": "九時[くじ]ごろの 電車[でんしゃ]です。", "vi": "Chuyến tàu khoảng chín giờ." },
+      { "speaker": "b", "ja": "ちょっと まって ください。", "ruby": "ちょっと まって ください。", "vi": "Xin đợi một chút." },
+      { "speaker": "b", "ja": "ありました。 これですか。", "ruby": "ありました。 これですか。", "vi": "Có rồi. Là cái này phải không?" },
+      { "speaker": "a", "ja": "はい、 それです。 ありがとうございます。", "ruby": "はい、 それです。 ありがとうございます。", "vi": "Vâng, chính là nó. Cảm ơn anh." },
+      { "speaker": "b", "ja": "では、 あちらの まどぐちで 名前を 書いて ください。", "ruby": "では、 あちらの まどぐちで 名前[なまえ]を 書[か]いて ください。", "vi": "Vậy anh hãy viết tên ở quầy đằng kia." },
+      { "speaker": "a", "ja": "はい、わかりました。書きます。", "ruby": "はい、わかりました。書[か]きます。", "vi": "Vâng, tôi hiểu rồi. Tôi sẽ viết." }
+    ]
+  ],
+  "glossary": [
+    { "word": "かさ", "reading": "かさ", "vi": "cái ô" },
+    { "word": "わすれます", "reading": "わすれます", "vi": "quên" },
+    { "word": "大きい", "reading": "おおきい", "vi": "to, lớn" },
+    { "word": "電車", "reading": "でんしゃ", "vi": "tàu điện" },
+    { "word": "まどぐち", "reading": "まどぐち", "vi": "quầy (có cửa sổ)" },
+    { "word": "名前", "reading": "なまえ", "vi": "tên" },
+    { "word": "書く", "reading": "かく", "vi": "viết" }
+  ],
+  "questions": [
+    {
+      "prompt_ja": "ミンさんは 何を わすれましたか。",
+      "prompt_ruby": "ミンさんは 何[なに]を わすれましたか。",
+      "prompt_vi": "Minh đã bỏ quên cái gì?",
+      "choices": ["さいふ", "かさ", "かばん", "けいたい"],
+      "choices_vi": ["Ví", "Ô", "Cặp", "Điện thoại"],
+      "answer": 1,
+      "explain_vi": "Minh nói かさを わすれました."
+    },
+    {
+      "prompt_ja": "ミンさんは 何時ごろの 電車に のりましたか。",
+      "prompt_ruby": "ミンさんは 何時[なんじ]ごろの 電車[でんしゃ]に のりましたか。",
+      "prompt_vi": "Minh đã đi chuyến tàu khoảng mấy giờ?",
+      "choices": ["はちじごろ", "くじごろ", "じゅうじごろ", "じゅういちじごろ"],
+      "choices_vi": ["Khoảng 8 giờ", "Khoảng 9 giờ", "Khoảng 10 giờ", "Khoảng 11 giờ"],
+      "answer": 1,
+      "explain_vi": "Minh nói 九時ごろの 電車です."
+    },
+    {
+      "prompt_ja": "ミンさんは この あと 何を しますか。",
+      "prompt_ruby": "ミンさんは この あと 何[なに]を しますか。",
+      "prompt_vi": "Sau đó Minh sẽ làm gì?",
+      "choices": ["なまえを かく", "でんしゃに のる", "かさを かう", "うちへ かえる"],
+      "choices_vi": ["Viết tên", "Lên tàu", "Mua ô", "Về nhà"],
+      "answer": 0,
+      "explain_vi": "Nhân viên bảo あちらの まどぐちで 名前を 書いて ください, nên Minh sẽ viết tên."
+    }
+  ],
+  "trang_thai": "nhap",
+  "nguoi_bien_soan": "nháp tự động, chờ tác giả duyệt"
+}

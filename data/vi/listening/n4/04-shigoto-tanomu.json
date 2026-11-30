@@ -1,0 +1,73 @@
+{
+  "id": "nghe-n4-shigoto-tanomu",
+  "level": "N4",
+  "order": 4,
+  "title": "Nhờ đồng nghiệp làm hộ việc",
+  "title_ja": "しごとをおねがいする",
+  "title_ruby": "しごとをおねがいする",
+  "topic": "công ty",
+  "scene_vi": "Ở văn phòng, Minh có chuyện muốn nhờ anh Tanaka, người làm cùng công ty.",
+  "speakers": [
+    { "id": "a", "name": "たなか", "name_vi": "Anh Tanaka" },
+    { "id": "b", "name": "ミン", "name_vi": "Minh" }
+  ],
+  "paragraphs": [
+    [
+      { "speaker": "a", "ja": "ミンさん、どうしたんですか。いそがしそうですね。", "ruby": "ミンさん、どうしたんですか。いそがしそうですね。", "vi": "Minh, có chuyện gì vậy? Trông em bận nhỉ." },
+      { "speaker": "b", "ja": "たなかさん、すみません。ちょっとおねがいがあるんですが。", "ruby": "たなかさん、すみません。ちょっとおねがいがあるんですが。", "vi": "Anh Tanaka, xin lỗi anh. Em có chút việc muốn nhờ." },
+      { "speaker": "a", "ja": "なんですか。", "ruby": "なんですか。", "vi": "Việc gì vậy?" },
+      { "speaker": "b", "ja": "三時のかいぎまでに、しりょうを二十まいコピーしておいてもらえませんか。", "ruby": "三時[さんじ]のかいぎまでに、しりょうを二十[にじゅう]まいコピーしておいてもらえませんか。", "vi": "Anh photo giúp em 20 bản tài liệu trước cuộc họp lúc 3 giờ được không ạ?" },
+      { "speaker": "a", "ja": "二十まいですか。いいですけど、ミンさんはどこへ行くんですか。", "ruby": "二十[にじゅう]まいですか。いいですけど、ミンさんはどこへ行[い]くんですか。", "vi": "20 bản à. Được thôi, nhưng em đi đâu vậy?" },
+      { "speaker": "b", "ja": "二時におきゃくさんの会社へ行かなければならないんです。", "ruby": "二時[にじ]におきゃくさんの会社[かいしゃ]へ行[い]かなければならないんです。", "vi": "Lúc 2 giờ em phải đến công ty của khách ạ." },
+      { "speaker": "a", "ja": "そうですか。じゃあ、三時までにもどれますか。", "ruby": "そうですか。じゃあ、三時[さんじ]までにもどれますか。", "vi": "Vậy à. Thế em có về kịp trước 3 giờ không?" },
+      { "speaker": "b", "ja": "たぶんもどれますが、おくれるかもしれません。", "ruby": "たぶんもどれますが、おくれるかもしれません。", "vi": "Có lẽ em về kịp, nhưng cũng có thể bị muộn." },
+      { "speaker": "a", "ja": "わかりました。コピーしたあと、かいぎ室においておきますね。", "ruby": "わかりました。コピーしたあと、かいぎ室[しつ]においておきますね。", "vi": "Anh hiểu rồi. Photo xong anh sẽ để sẵn ở phòng họp nhé." },
+      { "speaker": "b", "ja": "ありがとうございます。しりょうはわたしのつくえの上にあります。", "ruby": "ありがとうございます。しりょうはわたしのつくえの上[うえ]にあります。", "vi": "Em cảm ơn. Tài liệu ở trên bàn của em ạ." },
+      { "speaker": "a", "ja": "つくえの上ですね。どれですか。", "ruby": "つくえの上[うえ]ですね。どれですか。", "vi": "Trên bàn nhỉ. Cái nào vậy?" },
+      { "speaker": "b", "ja": "青いファイルです。赤いファイルは、ほかのしごとのですから、さわらないようにおねがいします。", "ruby": "青[あお]いファイルです。赤[あか]いファイルは、ほかのしごとのですから、さわらないようにおねがいします。", "vi": "Là tập hồ sơ màu xanh dương. Tập màu đỏ là của việc khác nên anh vui lòng đừng động vào ạ." },
+      { "speaker": "a", "ja": "青いファイルですね。わかりました。", "ruby": "青[あお]いファイルですね。わかりました。", "vi": "Tập màu xanh dương nhỉ. Anh hiểu rồi." },
+      { "speaker": "b", "ja": "たすかります。おれいに、あした昼ごはんをごちそうします。", "ruby": "たすかります。おれいに、あした昼[ひる]ごはんをごちそうします。", "vi": "Giúp em nhiều quá. Để cảm ơn, ngày mai em mời anh bữa trưa." },
+      { "speaker": "a", "ja": "ほんとうですか。たのしみにしています。", "ruby": "ほんとうですか。たのしみにしています。", "vi": "Thật à? Anh mong chờ đấy." }
+    ]
+  ],
+  "glossary": [
+    { "word": "会社", "reading": "かいしゃ", "vi": "công ty" },
+    { "word": "上", "reading": "うえ", "vi": "trên" },
+    { "word": "青い", "reading": "あおい", "vi": "màu xanh dương" },
+    { "word": "赤い", "reading": "あかい", "vi": "màu đỏ" },
+    { "word": "昼", "reading": "ひる", "vi": "buổi trưa" },
+    { "word": "しりょう", "reading": "しりょう", "vi": "tài liệu" },
+    { "word": "ごちそうする", "reading": "ごちそうする", "vi": "mời (ăn)" }
+  ],
+  "questions": [
+    {
+      "prompt_ja": "ミンさんはたなかさんに何をたのみましたか。",
+      "prompt_ruby": "ミンさんはたなかさんに何[なに]をたのみましたか。",
+      "prompt_vi": "Minh nhờ anh Tanaka làm gì?",
+      "choices": ["おきゃくさんに でんわを すること", "しりょうを コピーすること", "かいぎに でること", "ファイルを かたづけること"],
+      "choices_vi": ["Gọi điện cho khách", "Photo tài liệu", "Dự cuộc họp", "Dọn dẹp hồ sơ"],
+      "answer": 1,
+      "explain_vi": "Minh nhờ しりょうを二十まいコピーしておいてもらえませんか."
+    },
+    {
+      "prompt_ja": "たなかさんがコピーするしりょうは、何色のファイルに入っていますか。",
+      "prompt_ruby": "たなかさんがコピーするしりょうは、何色[なにいろ]のファイルに入[はい]っていますか。",
+      "prompt_vi": "Tài liệu anh Tanaka sẽ photo nằm trong tập hồ sơ màu gì?",
+      "choices": ["あかい ファイル", "しろい ファイル", "くろい ファイル", "あおい ファイル"],
+      "choices_vi": ["Tập màu đỏ", "Tập màu trắng", "Tập màu đen", "Tập màu xanh dương"],
+      "answer": 3,
+      "explain_vi": "Minh nói 青いファイルです. Tập màu đỏ là của việc khác nên không được động vào."
+    },
+    {
+      "prompt_ja": "ミンさんはどうしてたなかさんにたのみましたか。",
+      "prompt_ruby": "ミンさんはどうしてたなかさんにたのみましたか。",
+      "prompt_vi": "Vì sao Minh nhờ anh Tanaka?",
+      "choices": ["ほかの しごとが おわらないから", "びょういんへ いくから", "おきゃくさんの かいしゃへ いくから", "かぜを ひいたから"],
+      "choices_vi": ["Vì việc khác chưa xong", "Vì phải đi bệnh viện", "Vì phải đến công ty của khách", "Vì bị cảm"],
+      "answer": 2,
+      "explain_vi": "Minh nói 二時におきゃくさんの会社へ行かなければならない. 'Việc khác' chỉ là lý do tập màu đỏ không được động vào."
+    }
+  ],
+  "trang_thai": "nhap",
+  "nguoi_bien_soan": "nháp tự động, chờ tác giả duyệt"
+}

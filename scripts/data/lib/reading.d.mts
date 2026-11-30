@@ -3,8 +3,8 @@ export type ReadingFile = { file: string; dirLevel: string; data: unknown; error
 export function loadReadingFiles(dir: string): ReadingFile[];
 export function loadKanjiLevels(csvPath: string): Map<string, string>;
 export function disallowedKanji(text: string, level: string, kanjiLevels: Map<string, string>): string[];
-export function validateReadingPassage(p: unknown, dirLevel: string | undefined, file: string | undefined, kanjiLevels: Map<string, string>): string[];
-export function validateReadingSet(files: ReadingFile[], kanjiLevels: Map<string, string>): string[];
+export function validateReadingPassage(p: unknown, dirLevel: string | undefined, file: string | undefined, kanjiLevels: Map<string, string>, mode?: unknown): string[];
+export function validateReadingSet(files: ReadingFile[], kanjiLevels: Map<string, string>, mode?: unknown): string[];
 export function buildReading(files: ReadingFile[], includeDrafts: boolean): ReadingRow[];
 export type ReadingRow = {
   id: string;
@@ -14,6 +14,9 @@ export type ReadingRow = {
   title_ja: string;
   title_ruby: string;
   topic: string;
+  kind: 'reading' | 'listening';
+  scene_vi: string | null;
+  speakers: unknown[];
   paragraphs: unknown[];
   glossary: unknown[];
   questions: unknown[];

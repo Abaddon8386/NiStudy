@@ -1,0 +1,70 @@
+{
+  "id": "nghe-n4-eigo-kyoushitsu",
+  "level": "N4",
+  "order": 12,
+  "title": "Hỏi về lớp tiếng Anh",
+  "title_ja": "英語のクラス",
+  "title_ruby": "英語[えいご]のクラス",
+  "topic": "học tập",
+  "scene_vi": "Linh đến quầy lễ tân của một trung tâm dạy thêm.",
+  "speakers": [
+    { "id": "a", "name": "うけつけ", "name_vi": "Nhân viên lễ tân" },
+    { "id": "b", "name": "リン", "name_vi": "Linh" }
+  ],
+  "paragraphs": [
+    [
+      { "speaker": "b", "ja": "すみません、えいごのクラスについて、聞きたいんですが。", "ruby": "すみません、えいごのクラスについて、聞[き]きたいんですが。", "vi": "Xin lỗi, tôi muốn hỏi về lớp tiếng Anh." },
+      { "speaker": "a", "ja": "はい。どんなクラスをおさがしですか。", "ruby": "はい。どんなクラスをおさがしですか。", "vi": "Vâng. Chị đang tìm lớp như thế nào ạ?" },
+      { "speaker": "b", "ja": "しごとが終わってから行けるクラスがいいんです。", "ruby": "しごとが終[お]わってから行[い]けるクラスがいいんです。", "vi": "Tôi muốn lớp có thể đi sau khi tan làm." },
+      { "speaker": "a", "ja": "それでしたら、火曜日と木曜日の夜七時からのクラスがありますよ。", "ruby": "それでしたら、火曜日[かようび]と木曜日[もくようび]の夜[よる]七時[しちじ]からのクラスがありますよ。", "vi": "Vậy thì có lớp vào tối thứ ba và thứ năm, từ bảy giờ." },
+      { "speaker": "b", "ja": "いっかいは何時間ですか。", "ruby": "いっかいは何時間[なんじかん]ですか。", "vi": "Một buổi học dài mấy tiếng ạ?" },
+      { "speaker": "a", "ja": "一時間半です。料金は、月に八千円です。", "ruby": "一時間半[いちじかんはん]です。料金[りょうきん]は、月[つき]に八千円[はっせんえん]です。", "vi": "Một tiếng rưỡi. Học phí là 8.000 yên một tháng." },
+      { "speaker": "b", "ja": "ちょっと高いですね。もう少し安いクラスはありませんか。", "ruby": "ちょっと高[たか]いですね。もう少[すこ]し安[やす]いクラスはありませんか。", "vi": "Hơi đắt nhỉ. Có lớp nào rẻ hơn chút không ạ?" },
+      { "speaker": "a", "ja": "土曜日のクラスなら、六千円です。ただ、人が多いので、先生と話す時間は少なくなります。", "ruby": "土曜日[どようび]のクラスなら、六千円[ろくせんえん]です。ただ、人[ひと]が多[おお]いので、先生[せんせい]と話[はな]す時間[じかん]は少[すく]なくなります。", "vi": "Lớp thứ bảy thì 6.000 yên. Có điều đông người nên thời gian nói chuyện với giáo viên sẽ ít đi." },
+      { "speaker": "b", "ja": "うーん。でも、土曜日はアルバイトがあって、行けません。", "ruby": "うーん。でも、土曜日[どようび]はアルバイトがあって、行[い]けません。", "vi": "Ừm. Nhưng thứ bảy tôi có việc làm thêm nên không đi được." },
+      { "speaker": "a", "ja": "そうですか。では、まず、むりょうのたいけんレッスンを、うけてみませんか。", "ruby": "そうですか。では、まず、むりょうのたいけんレッスンを、うけてみませんか。", "vi": "Vậy à. Thế trước hết, chị thử học buổi trải nghiệm miễn phí nhé?" },
+      { "speaker": "b", "ja": "いいですね。いつ、できますか。", "ruby": "いいですね。いつ、できますか。", "vi": "Hay đấy. Khi nào học được ạ?" },
+      { "speaker": "a", "ja": "来週の火曜日にどうぞ。", "ruby": "来週[らいしゅう]の火曜日[かようび]にどうぞ。", "vi": "Mời chị đến thứ ba tuần sau." },
+      { "speaker": "b", "ja": "じゃあ、そうします。ありがとうございます。", "ruby": "じゃあ、そうします。ありがとうございます。", "vi": "Vậy tôi sẽ làm thế. Cảm ơn chị." }
+    ]
+  ],
+  "glossary": [
+    { "word": "料金", "reading": "りょうきん", "vi": "học phí; tiền phí" },
+    { "word": "高い", "reading": "たかい", "vi": "đắt; cao" },
+    { "word": "安い", "reading": "やすい", "vi": "rẻ" },
+    { "word": "少ない", "reading": "すくない", "vi": "ít" },
+    { "word": "体験", "reading": "たいけん", "vi": "trải nghiệm" },
+    { "word": "むりょう", "reading": "むりょう", "vi": "miễn phí" }
+  ],
+  "questions": [
+    {
+      "prompt_ja": "さいしょにしょうかいされたえいごのクラスは、いつありますか。",
+      "prompt_ruby": "さいしょにしょうかいされたえいごのクラスは、いつありますか。",
+      "prompt_vi": "Lớp tiếng Anh được giới thiệu đầu tiên diễn ra khi nào?",
+      "choices": ["どようびの あさ", "げつようびと すいようびの よる", "かようびと もくようびの よる", "まいにちの ひる"],
+      "choices_vi": ["Sáng thứ Bảy", "Tối thứ Hai và thứ Tư", "Tối thứ Ba và thứ Năm", "Buổi trưa mỗi ngày"],
+      "answer": 2,
+      "explain_vi": "Lễ tân nói 火曜日と木曜日の夜七時からのクラスがありますよ. Lớp thứ Bảy là lớp được giới thiệu sau, rẻ hơn."
+    },
+    {
+      "prompt_ja": "土曜日のクラスの料金はいくらですか。",
+      "prompt_ruby": "土曜日[どようび]のクラスの料金[りょうきん]はいくらですか。",
+      "prompt_vi": "Học phí lớp thứ bảy là bao nhiêu?",
+      "choices": ["はっせんえん", "いちまんえん", "ろくせんえん", "よんせんえん"],
+      "choices_vi": ["8.000 yên", "10.000 yên", "6.000 yên", "4.000 yên"],
+      "answer": 2,
+      "explain_vi": "Lớp thứ ba/thứ năm là 8.000 yên, còn 土曜日のクラスなら、六千円です."
+    },
+    {
+      "prompt_ja": "この人はこのあと、何をしますか。",
+      "prompt_ruby": "この人[ひと]はこのあと、何[なに]をしますか。",
+      "prompt_vi": "Sau đó người này sẽ làm gì?",
+      "choices": ["らいしゅうの かようびに たいけんレッスンを うける", "どようびの クラスに もうしこむ", "もっと やすい みせを さがしに いく", "もくようびの クラスに はいる"],
+      "choices_vi": ["Học buổi trải nghiệm vào thứ ba tuần sau", "Đăng ký lớp thứ bảy", "Đi tìm nơi rẻ hơn", "Vào học lớp thứ năm"],
+      "answer": 0,
+      "explain_vi": "Cô ấy không đi được thứ bảy; nhân viên mời 来週の火曜日 học thử và cô ấy đồng ý."
+    }
+  ],
+  "trang_thai": "nhap",
+  "nguoi_bien_soan": "nháp tự động, chờ tác giả duyệt"
+}

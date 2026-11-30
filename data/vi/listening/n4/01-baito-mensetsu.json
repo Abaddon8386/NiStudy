@@ -1,0 +1,70 @@
+{
+  "id": "nghe-n4-baito-mensetsu",
+  "level": "N4",
+  "order": 1,
+  "title": "Phỏng vấn làm thêm",
+  "title_ja": "アルバイトのめんせつ",
+  "title_ruby": "アルバイトのめんせつ",
+  "topic": "việc làm thêm",
+  "scene_vi": "Minh đến một cửa hàng và nói chuyện với cửa hàng trưởng.",
+  "speakers": [
+    { "id": "a", "name": "てんちょう", "name_vi": "Cửa hàng trưởng" },
+    { "id": "b", "name": "ミン", "name_vi": "Minh" }
+  ],
+  "paragraphs": [
+    [
+      { "speaker": "a", "ja": "ミンさん、どうぞすわってください。", "ruby": "ミンさん、どうぞすわってください。", "vi": "Minh, mời em ngồi." },
+      { "speaker": "b", "ja": "はい。ミンです。よろしくおねがいします。", "ruby": "はい。ミンです。よろしくおねがいします。", "vi": "Vâng. Em là Minh. Mong anh giúp đỡ." },
+      { "speaker": "a", "ja": "うちの店ではたらきたいんですね。いつからはたらけますか。", "ruby": "うちの店[みせ]ではたらきたいんですね。いつからはたらけますか。", "vi": "Em muốn làm ở cửa hàng chúng tôi nhỉ. Từ bao giờ em làm được?" },
+      { "speaker": "b", "ja": "来週の月曜日からはたらけます。", "ruby": "来週[らいしゅう]の月曜日[げつようび]からはたらけます。", "vi": "Từ thứ Hai tuần sau em làm được ạ." },
+      { "speaker": "a", "ja": "学校は何時に終わりますか。", "ruby": "学校[がっこう]は何時[なんじ]に終[お]わりますか。", "vi": "Trường em tan lúc mấy giờ?" },
+      { "speaker": "b", "ja": "月曜日と水曜日は三時に終わります。", "ruby": "月曜日[げつようび]と水曜日[すいようび]は三時[さんじ]に終[お]わります。", "vi": "Thứ Hai và thứ Tư em tan lúc 3 giờ." },
+      { "speaker": "a", "ja": "じゃあ、夕方の五時から十時まではたらけますか。", "ruby": "じゃあ、夕方[ゆうがた]の五時[ごじ]から十時[じゅうじ]まではたらけますか。", "vi": "Vậy em làm từ 5 giờ chiều đến 10 giờ được không?" },
+      { "speaker": "b", "ja": "十時はちょっとおそいです。九時までならだいじょうぶです。", "ruby": "十時[じゅうじ]はちょっとおそいです。九時[くじ]までならだいじょうぶです。", "vi": "10 giờ hơi muộn ạ. Nếu đến 9 giờ thì được." },
+      { "speaker": "a", "ja": "わかりました。じゃあ、九時までということにしましょう。", "ruby": "わかりました。じゃあ、九時[くじ]までということにしましょう。", "vi": "Được rồi. Vậy chúng ta chốt đến 9 giờ nhé." },
+      { "speaker": "b", "ja": "ありがとうございます。土曜日は朝からはたらけますよ。", "ruby": "ありがとうございます。土曜日[どようび]は朝[あさ]からはたらけますよ。", "vi": "Em cảm ơn. Thứ Bảy em làm được từ sáng đấy ạ." },
+      { "speaker": "a", "ja": "それはたすかります。アルバイトははじめてですか。", "ruby": "それはたすかります。アルバイトははじめてですか。", "vi": "Thế thì đỡ quá. Em lần đầu đi làm thêm à?" },
+      { "speaker": "b", "ja": "はい、はじめてですが、いっしょうけんめいやります。", "ruby": "はい、はじめてですが、いっしょうけんめいやります。", "vi": "Vâng, lần đầu nhưng em sẽ cố gắng hết sức." },
+      { "speaker": "a", "ja": "いいですね。じゃあ、来週からおねがいします。", "ruby": "いいですね。じゃあ、来週[らいしゅう]からおねがいします。", "vi": "Tốt quá. Vậy từ tuần sau nhờ em nhé." },
+      { "speaker": "b", "ja": "はい、よろしくおねがいします。", "ruby": "はい、よろしくおねがいします。", "vi": "Vâng, mong anh giúp đỡ." }
+    ]
+  ],
+  "glossary": [
+    { "word": "店", "reading": "みせ", "vi": "cửa hàng" },
+    { "word": "夕方", "reading": "ゆうがた", "vi": "chiều tối" },
+    { "word": "終わる", "reading": "おわる", "vi": "kết thúc, tan" },
+    { "word": "朝", "reading": "あさ", "vi": "buổi sáng" },
+    { "word": "たすかる", "reading": "たすかる", "vi": "đỡ quá, được giúp nhiều" }
+  ],
+  "questions": [
+    {
+      "prompt_ja": "土曜日は、ミンさんはいつからはたらけますか。",
+      "prompt_ruby": "土曜日[どようび]は、ミンさんはいつからはたらけますか。",
+      "prompt_vi": "Vào thứ Bảy, Minh làm được từ khi nào?",
+      "choices": ["ごごの さんじから", "ゆうがたの ごじから", "あさから", "よるの くじから"],
+      "choices_vi": ["Từ 3 giờ chiều", "Từ 5 giờ chiều", "Từ buổi sáng", "Từ 9 giờ tối"],
+      "answer": 2,
+      "explain_vi": "Minh nói 土曜日は朝からはたらけますよ (thứ Bảy làm được từ sáng)."
+    },
+    {
+      "prompt_ja": "ミンさんはいつからはたらきますか。",
+      "prompt_ruby": "ミンさんはいつからはたらきますか。",
+      "prompt_vi": "Minh bắt đầu làm từ khi nào?",
+      "choices": ["らいしゅうの すいようび", "らいしゅうの げつようび", "こんしゅうの どようび", "らいげつの ついたち"],
+      "choices_vi": ["Thứ Tư tuần sau", "Thứ Hai tuần sau", "Thứ Bảy tuần này", "Mùng 1 tháng sau"],
+      "answer": 1,
+      "explain_vi": "Minh nói 来週の月曜日からはたらけます. Thứ Hai và thứ Tư đều là ngày em tan học lúc 3 giờ (月曜日と水曜日は三時に終わります), nên thứ Tư không phải ngày bắt đầu."
+    },
+    {
+      "prompt_ja": "ミンさんは何時まではたらくことになりましたか。",
+      "prompt_ruby": "ミンさんは何時[なんじ]まではたらくことになりましたか。",
+      "prompt_vi": "Cuối cùng Minh quyết định làm đến mấy giờ?",
+      "choices": ["じゅうじまで", "ごじまで", "くじまで", "さんじまで"],
+      "choices_vi": ["Đến 10 giờ", "Đến 5 giờ", "Đến 9 giờ", "Đến 3 giờ"],
+      "answer": 2,
+      "explain_vi": "Cửa hàng trưởng đề nghị đến 十時 nhưng Minh nói 九時までならだいじょうぶ, và hai người chốt 九時までにしましょう."
+    }
+  ],
+  "trang_thai": "nhap",
+  "nguoi_bien_soan": "nháp tự động, chờ tác giả duyệt"
+}

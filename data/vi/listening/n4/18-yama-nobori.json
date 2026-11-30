@@ -1,0 +1,70 @@
+{
+  "id": "nghe-n4-yama-nobori",
+  "level": "N4",
+  "order": 18,
+  "title": "Rủ đi leo núi",
+  "title_ja": "山にのぼろう",
+  "title_ruby": "山[やま]にのぼろう",
+  "topic": "du lịch",
+  "scene_vi": "Ken rủ Mai đi chơi vào cuối tuần.",
+  "speakers": [
+    { "id": "a", "name": "ケン", "name_vi": "Ken" },
+    { "id": "b", "name": "マイ", "name_vi": "Mai" }
+  ],
+  "paragraphs": [
+    [
+      { "speaker": "a", "ja": "マイさん、今度の日曜日、山にのぼらない？", "ruby": "マイさん、今度[こんど]の日曜日[にちようび]、山[やま]にのぼらない？", "vi": "Mai ơi, chủ nhật này đi leo núi không?" },
+      { "speaker": "b", "ja": "いいね！ どこの山？", "ruby": "いいね！ どこの山[やま]？", "vi": "Hay đấy! Núi nào vậy?" },
+      { "speaker": "a", "ja": "電車で一時間ぐらいの山だよ。", "ruby": "電車[でんしゃ]で一時間[いちじかん]ぐらいの山[やま]だよ。", "vi": "Ngọn núi đi tàu điện khoảng một tiếng." },
+      { "speaker": "b", "ja": "もし雨がふったらどうする？", "ruby": "もし雨[あめ]がふったらどうする？", "vi": "Nếu trời mưa thì sao?" },
+      { "speaker": "a", "ja": "雨ならやめて、来週にするよ。天気よほうでは、日曜日ははれるようだけどね。", "ruby": "雨[あめ]ならやめて、来週[らいしゅう]にするよ。天気[てんき]よほうでは、日曜日[にちようび]ははれるようだけどね。", "vi": "Mưa thì thôi, dời sang tuần sau. Dự báo thời tiết thì chủ nhật có vẻ nắng." },
+      { "speaker": "b", "ja": "よかった。何を持っていけばいい？", "ruby": "よかった。何[なに]を持[も]っていけばいい？", "vi": "May quá. Mình nên mang gì?" },
+      { "speaker": "a", "ja": "水とおべんとう。それから、歩きやすいくつ。", "ruby": "水[みず]とおべんとう。それから、歩[ある]きやすいくつ。", "vi": "Nước và cơm hộp. Thêm giày dễ đi bộ nữa." },
+      { "speaker": "b", "ja": "おべんとうはわたしが作るよ。おにぎりでいい？", "ruby": "おべんとうはわたしが作[つく]るよ。おにぎりでいい？", "vi": "Cơm hộp để mình làm. Cơm nắm được không?" },
+      { "speaker": "a", "ja": "いいね。じゃあ、ぼくは飲み物とおかしを買っていくよ。", "ruby": "いいね。じゃあ、ぼくは飲[の]み物[もの]とおかしを買[か]っていくよ。", "vi": "Được đấy. Vậy mình sẽ mua đồ uống và bánh kẹo." },
+      { "speaker": "b", "ja": "何時に会う？ 九時ごろはどう？", "ruby": "何時[なんじ]に会[あ]う？ 九時[くじ]ごろはどう？", "vi": "Mấy giờ gặp nhau? Khoảng chín giờ thì sao?" },
+      { "speaker": "a", "ja": "それだとおそいよ。山につくのがおそいと、ゆっくり食べられないから、七時にしよう。", "ruby": "それだとおそいよ。山[やま]につくのがおそいと、ゆっくり食[た]べられないから、七時[しちじ]にしよう。", "vi": "Vậy thì muộn đấy. Đến núi muộn thì không ăn thong thả được, nên chọn bảy giờ." },
+      { "speaker": "b", "ja": "わかった。七時に駅ね。ぼうしも持っていくよ。", "ruby": "わかった。七時[しちじ]に駅[えき]ね。ぼうしも持[も]っていくよ。", "vi": "Được rồi. Bảy giờ ở ga nhé. Mình cũng mang mũ." },
+      { "speaker": "a", "ja": "うん、よろしく。", "ruby": "うん、よろしく。", "vi": "Ừ, hẹn nhé." }
+    ]
+  ],
+  "glossary": [
+    { "word": "山", "reading": "やま", "vi": "núi" },
+    { "word": "天気", "reading": "てんき", "vi": "thời tiết" },
+    { "word": "歩く", "reading": "あるく", "vi": "đi bộ" },
+    { "word": "作る", "reading": "つくる", "vi": "làm, chế biến" },
+    { "word": "飲み物", "reading": "のみもの", "vi": "đồ uống" },
+    { "word": "のぼる", "reading": "のぼる", "vi": "leo, lên" }
+  ],
+  "questions": [
+    {
+      "prompt_ja": "天気よほうでは、日曜日の天気はどうですか。",
+      "prompt_ruby": "天気[てんき]よほうでは、日曜日[にちようび]の天気[てんき]はどうですか。",
+      "prompt_vi": "Theo dự báo thời tiết, thời tiết chủ nhật thế nào?",
+      "choices": ["あめが ふる", "はれる", "くもる", "ゆきが ふる"],
+      "choices_vi": ["Có mưa", "Trời nắng", "Trời nhiều mây", "Có tuyết"],
+      "answer": 1,
+      "explain_vi": "Ken nói 天気よほうでは、日曜日ははれるようだけどね. Mưa chỉ là trường hợp giả định Mai hỏi (もし雨がふったら)."
+    },
+    {
+      "prompt_ja": "二人は何時に会いますか。",
+      "prompt_ruby": "二人[ふたり]は何時[なんじ]に会[あ]いますか。",
+      "prompt_vi": "Hai người gặp nhau lúc mấy giờ?",
+      "choices": ["しちじ", "はちじ", "くじ", "じゅうじ"],
+      "choices_vi": ["7 giờ", "8 giờ", "9 giờ", "10 giờ"],
+      "answer": 0,
+      "explain_vi": "Mai đề nghị 九時 nhưng Ken bảo muộn và chọn 七時."
+    },
+    {
+      "prompt_ja": "もし日曜日に雨がふったら、どうなりますか。",
+      "prompt_ruby": "もし日曜日[にちようび]に雨[あめ]がふったら、どうなりますか。",
+      "prompt_vi": "Nếu chủ nhật trời mưa thì sẽ thế nào?",
+      "choices": ["あしたに する", "らいしゅうに する", "くるまで いく", "ひとりで いく"],
+      "choices_vi": ["Dời sang ngày mai", "Dời sang tuần sau", "Đi bằng ô tô", "Đi một mình"],
+      "answer": 1,
+      "explain_vi": "Ken nói 雨ならやめて、来週にするよ."
+    }
+  ],
+  "trang_thai": "nhap",
+  "nguoi_bien_soan": "nháp tự động, chờ tác giả duyệt"
+}

@@ -1,0 +1,71 @@
+{
+  "id": "nghe-n4-shukudai-wasure",
+  "level": "N4",
+  "order": 6,
+  "title": "Xin lỗi vì quên bài tập",
+  "title_ja": "しゅくだいをわすれました",
+  "title_ruby": "しゅくだいをわすれました",
+  "topic": "trường học",
+  "scene_vi": "Sau giờ học, Minh đến nói chuyện với cô giáo.",
+  "speakers": [
+    { "id": "a", "name": "ミン", "name_vi": "Minh" },
+    { "id": "b", "name": "せんせい", "name_vi": "Cô giáo" }
+  ],
+  "paragraphs": [
+    [
+      { "speaker": "a", "ja": "せんせい、すみません。ちょっといいですか。", "ruby": "せんせい、すみません。ちょっといいですか。", "vi": "Cô ơi, xin lỗi. Em nói chút được không ạ?" },
+      { "speaker": "b", "ja": "ミンさん、どうしましたか。", "ruby": "ミンさん、どうしましたか。", "vi": "Minh, có chuyện gì vậy?" },
+      { "speaker": "a", "ja": "じつは、きのうのしゅくだいを家にわすれてきてしまいました。", "ruby": "じつは、きのうのしゅくだいを家[いえ]にわすれてきてしまいました。", "vi": "Thật ra em để quên bài tập hôm qua ở nhà mất rồi ạ." },
+      { "speaker": "b", "ja": "そうですか。しゅくだいはきょうがしめきりですよ。", "ruby": "そうですか。しゅくだいはきょうがしめきりですよ。", "vi": "Vậy à. Hôm nay là hạn nộp bài tập đấy." },
+      { "speaker": "a", "ja": "はい、すみません。きのうの夜、しゅくだいはおわったんですが、かばんに入れるのをわすれました。", "ruby": "はい、すみません。きのうの夜[よる]、しゅくだいはおわったんですが、かばんに入[い]れるのをわすれました。", "vi": "Vâng, em xin lỗi. Tối qua em làm xong bài rồi nhưng quên bỏ vào cặp." },
+      { "speaker": "b", "ja": "なるほど。でも、きょう出してもらわないと、こまります。", "ruby": "なるほど。でも、きょう出[だ]してもらわないと、こまります。", "vi": "Ra vậy. Nhưng nếu hôm nay em không nộp thì cô khó xử." },
+      { "speaker": "a", "ja": "あしたの朝、早く持ってきてもいいですか。", "ruby": "あしたの朝[あさ]、早[はや]く持[も]ってきてもいいですか。", "vi": "Sáng mai em mang đến sớm có được không ạ?" },
+      { "speaker": "b", "ja": "あしたの朝はわたしはいませんよ。午後ならいます。", "ruby": "あしたの朝[あさ]はわたしはいませんよ。午後[ごご]ならいます。", "vi": "Sáng mai cô không có ở đây đâu. Buổi chiều thì cô có." },
+      { "speaker": "a", "ja": "では、あしたの午後一時にしょくいんしつへ持っていきます。", "ruby": "では、あしたの午後[ごご]一時[いちじ]にしょくいんしつへ持[も]っていきます。", "vi": "Vậy chiều mai lúc 1 giờ em sẽ mang đến phòng giáo viên." },
+      { "speaker": "b", "ja": "一時はちょっと…。お昼ごはんの時間ですから、二時にしてください。", "ruby": "一時[いちじ]はちょっと…。お昼[ひる]ごはんの時間[じかん]ですから、二時[にじ]にしてください。", "vi": "1 giờ thì hơi... Đó là giờ ăn trưa nên em hãy đến lúc 2 giờ." },
+      { "speaker": "a", "ja": "わかりました。二時に持っていきます。", "ruby": "わかりました。二時[にじ]に持[も]っていきます。", "vi": "Em hiểu rồi. Em sẽ mang đến lúc 2 giờ." },
+      { "speaker": "b", "ja": "それなら、今日中にスマホでしゃしんをとって、メールでおくってください。", "ruby": "それなら、今日中[きょうじゅう]にスマホでしゃしんをとって、メールでおくってください。", "vi": "Vậy thì, trong hôm nay em hãy chụp ảnh bằng điện thoại rồi gửi qua email cho cô." },
+      { "speaker": "a", "ja": "はい。すぐやります。ほんとうにすみませんでした。", "ruby": "はい。すぐやります。ほんとうにすみませんでした。", "vi": "Vâng. Em làm ngay ạ. Em thật sự xin lỗi." },
+      { "speaker": "b", "ja": "いいですよ。つぎからは気をつけてくださいね。", "ruby": "いいですよ。つぎからは気[き]をつけてくださいね。", "vi": "Không sao. Từ lần sau em chú ý nhé." }
+    ]
+  ],
+  "glossary": [
+    { "word": "家", "reading": "いえ", "vi": "nhà" },
+    { "word": "持つ", "reading": "もつ", "vi": "cầm, mang" },
+    { "word": "昼", "reading": "ひる", "vi": "buổi trưa" },
+    { "word": "送る", "reading": "おくる", "vi": "gửi" },
+    { "word": "気をつける", "reading": "きをつける", "vi": "chú ý, cẩn thận" },
+    { "word": "しめきり", "reading": "しめきり", "vi": "hạn chót" }
+  ],
+  "questions": [
+    {
+      "prompt_ja": "ミンさんのしゅくだいは、いつおわりましたか。",
+      "prompt_ruby": "ミンさんのしゅくだいは、いつおわりましたか。",
+      "prompt_vi": "Bài tập của Minh làm xong lúc nào?",
+      "choices": ["きのうの あさ", "きのうの ひる", "きのうの よる", "けさ"],
+      "choices_vi": ["Sáng hôm qua", "Trưa hôm qua", "Tối hôm qua", "Sáng nay"],
+      "answer": 2,
+      "explain_vi": "Minh nói きのうの夜、しゅくだいはおわったんですが、かばんに入れるのをわすれました."
+    },
+    {
+      "prompt_ja": "ミンさんはあしたなんじにしょくいんしつへ行きますか。",
+      "prompt_ruby": "ミンさんはあしたなんじにしょくいんしつへ行[い]きますか。",
+      "prompt_vi": "Ngày mai Minh sẽ đến phòng giáo viên lúc mấy giờ?",
+      "choices": ["いちじ", "くじ", "さんじ", "にじ"],
+      "choices_vi": ["1 giờ", "9 giờ", "3 giờ", "2 giờ"],
+      "answer": 3,
+      "explain_vi": "Minh đề nghị 1 giờ nhưng cô nói giờ đó là giờ ăn trưa, nên chốt 二時."
+    },
+    {
+      "prompt_ja": "先生は今日ミンさんに何をしてほしいと言いましたか。",
+      "prompt_ruby": "先生[せんせい]は今日[きょう]ミンさんに何[なに]をしてほしいと言[い]いましたか。",
+      "prompt_vi": "Hôm nay cô giáo muốn Minh làm gì?",
+      "choices": ["いまから うちへ とりに かえること", "ともだちの しゅくだいを うつすこと", "スマホで しゃしんを とって おくること", "しゅくだいを はじめからやりなおすこと"],
+      "choices_vi": ["Bây giờ về nhà lấy", "Chép bài của bạn", "Chụp ảnh bằng điện thoại rồi gửi", "Làm lại bài tập từ đầu"],
+      "answer": 2,
+      "explain_vi": "Cô nói 今日中にスマホでしゃしんをとって、メールでおくってください."
+    }
+  ],
+  "trang_thai": "nhap",
+  "nguoi_bien_soan": "nháp tự động, chờ tác giả duyệt"
+}

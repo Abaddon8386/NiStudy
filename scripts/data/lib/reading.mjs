@@ -65,8 +65,11 @@ function rubyShapeErrors(ruby) {
   return e;
 }
 
+/** Tùy chọn mặc định (bài đọc); bài nghe truyền bản khác (listening.mjs). */
+const READING_MODE = { idPrefix: '', keys: [], sentences: SENTENCES, extra: null };
+
 /** Kiểm một cặp ja/ruby; đẩy lỗi vào `e` với nhãn `w`. */
-function checkRuby(e, w, ja, ruby, level, kanjiLevels) {
+export function checkRuby(e, w, ja, ruby, level, kanjiLevels) {
   if (!str(ja) || !str(ruby)) {
     e.push(`${w}: thiếu ja/ruby`);
     return;
@@ -78,10 +81,10 @@ function checkRuby(e, w, ja, ruby, level, kanjiLevels) {
 }
 
 /** Lỗi của một bài (mảng chuỗi, rỗng nếu hợp lệ). `file` dạng "n5/01-slug.json" để kiểm id/order theo tên file. */
-export function validateReadingPassage(p, dirLevel, file, kanjiLevels) {
+export function validateReadingPassage(p, dirLevel, file, kanjiLevels, mode = READING_MODE) {
   const e = [];
   if (!p || typeof p !== 'object' || Array.isArray(p)) return ['không phải đối tượng JSON'];
-  for (const k of KEYS) if (!(k in p)) e.push(`thiếu khóa "${k}"`);
+  for (const k of [...KEYS, ...mode.keys]) if (!(k in p)) e.push(`thiếu khóa "${k}"`);
   if (e.length) return e;
 
   if (!LEVELS.includes(p.level)) e.push('level phải là N5 hoặc N4');
@@ -95,11 +98,11 @@ export function validateReadingPassage(p, dirLevel, file, kanjiLevels) {
     if (!fm) e.push('tên file phải dạng <NN>-<slug>.json');
     else {
       if (Number.isInteger(p.order) && Number(fm[1]) !== p.order) e.push(`order ${p.order} không khớp tiền tố ${fm[1]} của tên file`);
-      if (p.id !== `${lv}-${fm[2]}`) e.push(`id phải là "${lv}-${fm[2]}" (theo level và tên file)`);
+      if (p.id !== `${mode.idPrefix}${lv}-${fm[2]}`) e.push(`id phải là "${mode.idPrefix}${lv}-${fm[2]}" (theo level và tên file)`);
     }
   }
   if (!(typeof p.id === 'string' && /^[a-z0-9][a-z0-9-]*$/.test(p.id))) e.push('id phải là chữ thường/số/gạch ngang');
-  else if (!p.id.startsWith(`${lv}-`)) e.push(`id phải bắt đầu bằng "${lv}-"`);
+  else if (!p.id.startsWith(`${mode.idPrefix}${lv}-`)) e.push(`id phải bắt đầu bằng "${mode.idPrefix}${lv}-"`);
 
   for (const k of ['title', 'title_ja', 'title_ruby', 'topic', 'nguoi_bien_soan']) if (!str(p[k])) e.push(`${k} rỗng`);
   if (!STATUS.includes(p.trang_thai)) e.push('trang_thai phải là nhap hoặc duyet');
@@ -124,7 +127,7 @@ export function validateReadingPassage(p, dirLevel, file, kanjiLevels) {
         }
       });
     });
-    const [lo, hi] = SENTENCES[level];
+    const [lo, hi] = mode.sentences[level];
     if (total < lo || total > hi) e.push(`tổng số câu ${total} ngoài khoảng ${lo}–${hi} của ${level}`);
   }
 
@@ -160,11 +163,12 @@ export function validateReadingPassage(p, dirLevel, file, kanjiLevels) {
       if (!okArr(q.choices_vi)) e.push(`${w}.choices_vi phải là 4 chuỗi không rỗng`);
       if (!(Number.isInteger(q.answer) && q.answer >= 0 && q.answer <= 3)) e.push(`${w}.answer phải là số nguyên 0..3`);
     });
+  if (mode.extra) mode.extra(e, p, level);
   return e;
 }
 
 /** Lỗi cả bộ: từng file + id duy nhất + order duy nhất mỗi level. Trả mảng "file: lỗi". */
-export function validateReadingSet(files, kanjiLevels) {
+export function validateReadingSet(files, kanjiLevels, mode = READING_MODE) {
   const errs = [];
   const seenId = new Map();
   const seenOrder = new Map();
@@ -173,7 +177,7 @@ export function validateReadingSet(files, kanjiLevels) {
       errs.push(`${f.file}: ${f.error}`);
       continue;
     }
-    for (const m of validateReadingPassage(f.data, f.dirLevel, f.file, kanjiLevels)) errs.push(`${f.file}: ${m}`);
+    for (const m of validateReadingPassage(f.data, f.dirLevel, f.file, kanjiLevels, mode)) errs.push(`${f.file}: ${m}`);
     const { id, level, order } = f.data ?? {};
     if (typeof id === 'string') {
       if (seenId.has(id)) errs.push(`${f.file}: id "${id}" trùng với ${seenId.get(id)}`);
@@ -200,6 +204,9 @@ export function buildReading(files, includeDrafts) {
       title_ja: p.title_ja,
       title_ruby: p.title_ruby,
       topic: p.topic,
+      kind: 'reading',
+      scene_vi: null,
+      speakers: [],
       paragraphs: p.paragraphs,
       glossary: p.glossary,
       questions: p.questions,

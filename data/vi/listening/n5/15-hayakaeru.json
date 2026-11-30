@@ -1,0 +1,66 @@
+{
+  "id": "nghe-n5-hayakaeru",
+  "level": "N5",
+  "order": 15,
+  "title": "Xin phép thầy về sớm",
+  "title_ja": "先生に おねがい",
+  "title_ruby": "先生[せんせい]に おねがい",
+  "topic": "trường học",
+  "scene_vi": "Minh đến nói chuyện với thầy giáo ở trường.",
+  "speakers": [
+    { "id": "a", "name": "せんせい", "name_vi": "Thầy giáo" },
+    { "id": "b", "name": "ミン", "name_vi": "Minh" }
+  ],
+  "paragraphs": [
+    [
+      { "speaker": "b", "ja": "先生、 すみません。", "ruby": "先生[せんせい]、 すみません。", "vi": "Thưa thầy, xin lỗi ạ." },
+      { "speaker": "a", "ja": "はい、 どうしましたか。", "ruby": "はい、 どうしましたか。", "vi": "Ừ, có chuyện gì thế?" },
+      { "speaker": "b", "ja": "あたまが いたいです。", "ruby": "あたまが いたいです。", "vi": "Em bị đau đầu." },
+      { "speaker": "a", "ja": "だいじょうぶですか。", "ruby": "だいじょうぶですか。", "vi": "Em có sao không?" },
+      { "speaker": "b", "ja": "今日は うちへ かえっても いいですか。", "ruby": "今日[きょう]は うちへ かえっても いいですか。", "vi": "Hôm nay em về nhà được không ạ?" },
+      { "speaker": "a", "ja": "はい、 いいですよ。 何時に かえりますか。", "ruby": "はい、 いいですよ。 何時[なんじ]に かえりますか。", "vi": "Được. Mấy giờ em về?" },
+      { "speaker": "b", "ja": "十一時に かえります。", "ruby": "十一時[じゅういちじ]に かえります。", "vi": "Em về lúc mười một giờ ạ." },
+      { "speaker": "a", "ja": "わかりました。 おくすりを のんで、 ゆっくり やすんで ください。", "ruby": "わかりました。 おくすりを のんで、 ゆっくり やすんで ください。", "vi": "Thầy hiểu rồi. Em uống thuốc rồi nghỉ ngơi thong thả nhé." },
+      { "speaker": "b", "ja": "はい。 ありがとうございました。", "ruby": "はい。 ありがとうございました。", "vi": "Vâng. Em cảm ơn thầy." }
+    ]
+  ],
+  "glossary": [
+    { "word": "先生", "reading": "せんせい", "vi": "thầy, cô giáo" },
+    { "word": "あたま", "reading": "あたま", "vi": "cái đầu" },
+    { "word": "いたい", "reading": "いたい", "vi": "đau" },
+    { "word": "かえる", "reading": "かえる", "vi": "về" },
+    { "word": "くすり", "reading": "くすり", "vi": "thuốc" },
+    { "word": "やすむ", "reading": "やすむ", "vi": "nghỉ ngơi" }
+  ],
+  "questions": [
+    {
+      "prompt_ja": "ミンさんは どうして はやく かえりますか。",
+      "prompt_ruby": "ミンさんは どうして はやく かえりますか。",
+      "prompt_vi": "Vì sao Minh về sớm?",
+      "choices": ["あたまが いたいから", "ともだちと あうから", "しごとが あるから", "テストが あるから"],
+      "choices_vi": ["Vì bị đau đầu", "Vì hẹn gặp bạn", "Vì có việc làm", "Vì có bài kiểm tra"],
+      "answer": 0,
+      "explain_vi": "Minh nói あたまが いたいです rồi xin về nhà."
+    },
+    {
+      "prompt_ja": "ミンさんは 何時に かえりますか。",
+      "prompt_ruby": "ミンさんは 何時[なんじ]に かえりますか。",
+      "prompt_vi": "Minh về nhà lúc mấy giờ?",
+      "choices": ["じゅうじ", "じゅういちじ", "じゅうにじ", "いちじ"],
+      "choices_vi": ["10 giờ", "11 giờ", "12 giờ", "1 giờ"],
+      "answer": 1,
+      "explain_vi": "Minh nói 十一時に かえります."
+    },
+    {
+      "prompt_ja": "ミンさんは うちで 何を しますか。",
+      "prompt_ruby": "ミンさんは うちで 何[なに]を しますか。",
+      "prompt_vi": "Minh sẽ làm gì ở nhà?",
+      "choices": ["しゅくだいを する", "そうじを する", "やすむ", "テレビを みる"],
+      "choices_vi": ["Làm bài tập", "Dọn dẹp", "Nghỉ ngơi", "Xem tivi"],
+      "answer": 2,
+      "explain_vi": "Thầy dặn おくすりを のんで、 ゆっくり やすんで ください và Minh đồng ý, nên Minh sẽ nghỉ ngơi."
+    }
+  ],
+  "trang_thai": "nhap",
+  "nguoi_bien_soan": "nháp tự động, chờ tác giả duyệt"
+}

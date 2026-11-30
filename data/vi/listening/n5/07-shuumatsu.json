@@ -1,0 +1,68 @@
+{
+  "id": "nghe-n5-shuumatsu",
+  "level": "N5",
+  "order": 7,
+  "title": "Nói chuyện về cuối tuần",
+  "title_ja": "しゅうまつの はなし",
+  "title_ruby": "しゅうまつの はなし",
+  "topic": "sinh hoạt",
+  "scene_vi": "Sáng thứ Hai, hai người bạn gặp nhau ở trường và hỏi chuyện cuối tuần.",
+  "speakers": [
+    { "id": "a", "name": "ゆき", "name_vi": "Yuki" },
+    { "id": "b", "name": "ミン", "name_vi": "Minh" }
+  ],
+  "paragraphs": [
+    [
+      { "speaker": "a", "ja": "ミンさん、しゅうまつは 何を しましたか。", "ruby": "ミンさん、しゅうまつは 何[なに]を しましたか。", "vi": "Minh à, cuối tuần bạn đã làm gì?" },
+      { "speaker": "b", "ja": "どようびは ともだちと かいものに 行きました。", "ruby": "どようびは ともだちと かいものに 行[い]きました。", "vi": "Thứ Bảy tôi đi mua sắm với bạn." },
+      { "speaker": "a", "ja": "どこへ 行きましたか。", "ruby": "どこへ 行[い]きましたか。", "vi": "Bạn đi đâu?" },
+      { "speaker": "b", "ja": "えきの ちかくの デパートです。くつを かいました。", "ruby": "えきの ちかくの デパートです。くつを かいました。", "vi": "Trung tâm thương mại gần ga. Tôi đã mua giày." },
+      { "speaker": "a", "ja": "いいですね。にちようびは どうでしたか。", "ruby": "いいですね。にちようびは どうでしたか。", "vi": "Thích nhỉ. Chủ nhật thì sao?" },
+      { "speaker": "b", "ja": "にちようびは うちで 日本語の べんきょうを しました。", "ruby": "にちようびは うちで 日本語[にほんご]の べんきょうを しました。", "vi": "Chủ nhật tôi học tiếng Nhật ở nhà." },
+      { "speaker": "b", "ja": "ゆきさんは?", "ruby": "ゆきさんは?", "vi": "Còn Yuki?" },
+      { "speaker": "a", "ja": "わたしは にちようびに 山へ 行きました。", "ruby": "わたしは にちようびに 山[やま]へ 行[い]きました。", "vi": "Tôi đi leo núi vào Chủ nhật." },
+      { "speaker": "b", "ja": "山ですか。天気は どうでしたか。", "ruby": "山[やま]ですか。天気[てんき]は どうでしたか。", "vi": "Núi à? Thời tiết thế nào?" },
+      { "speaker": "a", "ja": "いい 天気でした。でも、ちょっと つかれました。", "ruby": "いい 天気[てんき]でした。でも、ちょっと つかれました。", "vi": "Thời tiết đẹp. Nhưng tôi hơi mệt." },
+      { "speaker": "b", "ja": "そうですか。ゆっくり 休んで くださいね。", "ruby": "そうですか。ゆっくり 休[やす]んで くださいね。", "vi": "Vậy à. Nghỉ ngơi từ từ nhé." }
+    ]
+  ],
+  "glossary": [
+    { "word": "山", "reading": "やま", "vi": "núi" },
+    { "word": "天気", "reading": "てんき", "vi": "thời tiết" },
+    { "word": "日本語", "reading": "にほんご", "vi": "tiếng Nhật" },
+    { "word": "休みます", "reading": "やすみます", "vi": "nghỉ ngơi" },
+    { "word": "かいもの", "reading": "かいもの", "vi": "mua sắm" },
+    { "word": "つかれました", "reading": "つかれました", "vi": "đã mệt" }
+  ],
+  "questions": [
+    {
+      "prompt_ja": "ミンさんは どようびに 何を しましたか。",
+      "prompt_ruby": "ミンさんは どようびに 何[なに]を しましたか。",
+      "prompt_vi": "Thứ Bảy Minh đã làm gì?",
+      "choices": ["えいがを みました", "かいものに いきました", "やまに のぼりました", "うちで ねました"],
+      "choices_vi": ["Xem phim", "Đi mua sắm", "Leo núi", "Ngủ ở nhà"],
+      "answer": 1,
+      "explain_vi": "Minh nói どようびは ともだちと かいものに 行きました."
+    },
+    {
+      "prompt_ja": "ミンさんは 何を かいましたか。",
+      "prompt_ruby": "ミンさんは 何[なに]を かいましたか。",
+      "prompt_vi": "Minh đã mua gì?",
+      "choices": ["かばん", "ふく", "くつ", "ほん"],
+      "choices_vi": ["Cặp", "Quần áo", "Giày", "Sách"],
+      "answer": 2,
+      "explain_vi": "Minh nói くつを かいました."
+    },
+    {
+      "prompt_ja": "ゆきさんは どうして つかれましたか。",
+      "prompt_ruby": "ゆきさんは どうして つかれましたか。",
+      "prompt_vi": "Vì sao Yuki mệt?",
+      "choices": ["やまへ いったから", "べんきょうしたから", "かいものを したから", "ねなかったから"],
+      "choices_vi": ["Vì đã đi núi", "Vì đã học bài", "Vì đã đi mua sắm", "Vì không ngủ"],
+      "answer": 0,
+      "explain_vi": "Yuki đi núi vào Chủ nhật rồi nói でも、ちょっと つかれました."
+    }
+  ],
+  "trang_thai": "nhap",
+  "nguoi_bien_soan": "nháp tự động, chờ tác giả duyệt"
+}

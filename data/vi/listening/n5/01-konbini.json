@@ -1,0 +1,68 @@
+{
+  "id": "nghe-n5-konbini",
+  "level": "N5",
+  "order": 1,
+  "title": "Ở cửa hàng tiện lợi",
+  "title_ja": "コンビニで",
+  "title_ruby": "コンビニで",
+  "topic": "mua sắm",
+  "scene_vi": "Minh vào cửa hàng tiện lợi gần nhà để mua đồ ăn nhẹ.",
+  "speakers": [
+    { "id": "a", "name": "てんいん", "name_vi": "Nhân viên" },
+    { "id": "b", "name": "ミン", "name_vi": "Minh" }
+  ],
+  "paragraphs": [
+    [
+      { "speaker": "a", "ja": "いらっしゃいませ。", "ruby": "いらっしゃいませ。", "vi": "Xin mời quý khách." },
+      { "speaker": "b", "ja": "すみません、おにぎりは どこですか。", "ruby": "すみません、おにぎりは どこですか。", "vi": "Xin lỗi, cơm nắm ở đâu ạ?" },
+      { "speaker": "a", "ja": "おにぎりは あの たなの 右に あります。", "ruby": "おにぎりは あの たなの 右[みぎ]に あります。", "vi": "Cơm nắm ở bên phải cái kệ kia." },
+      { "speaker": "b", "ja": "ありがとうございます。", "ruby": "ありがとうございます。", "vi": "Cảm ơn bạn." },
+      { "speaker": "b", "ja": "この おにぎりを ふたつと、この おちゃを ひとつ ください。", "ruby": "この おにぎりを ふたつと、この おちゃを ひとつ ください。", "vi": "Cho tôi hai cái cơm nắm này và một chai trà này." },
+      { "speaker": "a", "ja": "はい。ぜんぶで 四百円です。", "ruby": "はい。ぜんぶで 四百[よんひゃく]円[えん]です。", "vi": "Vâng. Tổng cộng 400 yên." },
+      { "speaker": "b", "ja": "千円で おねがいします。", "ruby": "千[せん]円[えん]で おねがいします。", "vi": "Tôi trả bằng tờ 1.000 yên." },
+      { "speaker": "a", "ja": "千円ですね。六百円の おつりです。", "ruby": "千[せん]円[えん]ですね。六百[ろっぴゃく]円[えん]の おつりです。", "vi": "1.000 yên nhé. Tiền thối là 600 yên." },
+      { "speaker": "a", "ja": "ふくろは いりますか。", "ruby": "ふくろは いりますか。", "vi": "Bạn có cần túi không?" },
+      { "speaker": "b", "ja": "いいえ、ふくろは いりません。かばんに いれます。", "ruby": "いいえ、ふくろは いりません。かばんに いれます。", "vi": "Không, tôi không cần túi. Tôi bỏ vào cặp." },
+      { "speaker": "a", "ja": "ありがとうございました。", "ruby": "ありがとうございました。", "vi": "Cảm ơn quý khách." }
+    ]
+  ],
+  "glossary": [
+    { "word": "右", "reading": "みぎ", "vi": "bên phải" },
+    { "word": "千", "reading": "せん", "vi": "nghìn" },
+    { "word": "円", "reading": "えん", "vi": "yên (tiền Nhật)" },
+    { "word": "おにぎり", "reading": "おにぎり", "vi": "cơm nắm" },
+    { "word": "おつり", "reading": "おつり", "vi": "tiền thối" },
+    { "word": "ふくろ", "reading": "ふくろ", "vi": "cái túi" }
+  ],
+  "questions": [
+    {
+      "prompt_ja": "ミンさんは 何を かいましたか。",
+      "prompt_ruby": "ミンさんは 何[なに]を かいましたか。",
+      "prompt_vi": "Minh đã mua gì?",
+      "choices": ["おにぎり ふたつと おちゃ", "おにぎり ひとつと パン", "パンと おちゃ", "おにぎり みっつと みず"],
+      "choices_vi": ["Hai cơm nắm và một trà", "Một cơm nắm và một bánh mì", "Bánh mì và trà", "Ba cơm nắm và nước"],
+      "answer": 0,
+      "explain_vi": "Minh nói: おにぎりを ふたつと、おちゃを ひとつ ください."
+    },
+    {
+      "prompt_ja": "おつりは いくらですか。",
+      "prompt_ruby": "おつりは いくらですか。",
+      "prompt_vi": "Tiền thối là bao nhiêu?",
+      "choices": ["よんひゃくえん", "ろっぴゃくえん", "せんえん", "ごひゃくえん"],
+      "choices_vi": ["400 yên", "600 yên", "1.000 yên", "500 yên"],
+      "answer": 1,
+      "explain_vi": "Nhân viên nói 六百円の おつりです. 400 yên là tổng tiền hàng."
+    },
+    {
+      "prompt_ja": "ミンさんは おにぎりと おちゃを どこに いれますか。",
+      "prompt_ruby": "ミンさんは おにぎりと おちゃを どこに いれますか。",
+      "prompt_vi": "Minh sẽ bỏ cơm nắm và trà vào đâu?",
+      "choices": ["ふくろ", "かばん", "ポケット", "はこ"],
+      "choices_vi": ["Túi của cửa hàng", "Cặp", "Túi quần", "Cái hộp"],
+      "answer": 1,
+      "explain_vi": "Minh từ chối túi (ふくろは いりません) và nói かばんに いれます."
+    }
+  ],
+  "trang_thai": "nhap",
+  "nguoi_bien_soan": "nháp tự động, chờ tác giả duyệt"
+}

@@ -1,0 +1,70 @@
+{
+  "id": "nghe-n4-byouin-yoyaku",
+  "level": "N4",
+  "order": 2,
+  "title": "Đổi lịch hẹn với bác sĩ",
+  "title_ja": "びょういんのよやく",
+  "title_ruby": "びょういんのよやく",
+  "topic": "bệnh viện",
+  "scene_vi": "Anh Tanaka gọi điện đến một nơi mà anh đã có hẹn trước.",
+  "speakers": [
+    { "id": "a", "name": "うけつけ", "name_vi": "Lễ tân" },
+    { "id": "b", "name": "たなか", "name_vi": "Anh Tanaka" }
+  ],
+  "paragraphs": [
+    [
+      { "speaker": "a", "ja": "はい、さくら病院です。", "ruby": "はい、さくら病院[びょういん]です。", "vi": "Vâng, bệnh viện Sakura xin nghe." },
+      { "speaker": "b", "ja": "もしもし、たなかです。明日の午後二時によやくしているんですが、日をかえたいんです。", "ruby": "もしもし、たなかです。明日[あした]の午後[ごご]二時[にじ]によやくしているんですが、日[ひ]をかえたいんです。", "vi": "A lô, tôi là Tanaka. Tôi đã đặt hẹn 2 giờ chiều mai, nhưng tôi muốn đổi ngày." },
+      { "speaker": "a", "ja": "たなかさんですね。いつがよろしいですか。", "ruby": "たなかさんですね。いつがよろしいですか。", "vi": "Anh Tanaka phải không ạ. Anh muốn ngày nào?" },
+      { "speaker": "b", "ja": "明日は仕事で行けないんです。あさってはどうですか。", "ruby": "明日[あした]は仕事[しごと]で行[い]けないんです。あさってはどうですか。", "vi": "Ngày mai tôi bận việc nên không đến được. Ngày kia thì sao?" },
+      { "speaker": "a", "ja": "あさっての金曜日は午前中ならあいています。九時と十時半と十一時があります。", "ruby": "あさっての金曜日[きんようび]は午前中[ごぜんちゅう]ならあいています。九時[くじ]と十時半[じゅうじはん]と十一時[じゅういちじ]があります。", "vi": "Thứ Sáu ngày kia thì buổi sáng còn trống. Có 9 giờ, 10 giờ rưỡi và 11 giờ." },
+      { "speaker": "b", "ja": "九時は少し早いです。十一時だと、かいぎにまにあいません。", "ruby": "九時[くじ]は少[すこ]し早[はや]いです。十一時[じゅういちじ]だと、かいぎにまにあいません。", "vi": "9 giờ thì hơi sớm. Nếu 11 giờ thì tôi không kịp cuộc họp." },
+      { "speaker": "a", "ja": "では、十時半はいかがですか。", "ruby": "では、十時半[じゅうじはん]はいかがですか。", "vi": "Vậy 10 giờ rưỡi thì sao ạ?" },
+      { "speaker": "b", "ja": "十時半はだいじょうぶです。", "ruby": "十時半[じゅうじはん]はだいじょうぶです。", "vi": "10 giờ rưỡi thì được." },
+      { "speaker": "a", "ja": "では、金曜日の十時半にかえますね。", "ruby": "では、金曜日[きんようび]の十時半[じゅうじはん]にかえますね。", "vi": "Vậy tôi đổi sang 10 giờ rưỡi thứ Sáu nhé." },
+      { "speaker": "a", "ja": "ほけんしょうをもってきてください。", "ruby": "ほけんしょうをもってきてください。", "vi": "Anh nhớ mang thẻ bảo hiểm theo." },
+      { "speaker": "b", "ja": "はい、わかりました。ありがとうございます。", "ruby": "はい、わかりました。ありがとうございます。", "vi": "Vâng, tôi hiểu rồi. Cảm ơn chị." },
+      { "speaker": "a", "ja": "では、金曜日にお待ちしています。", "ruby": "では、金曜日[きんようび]にお待[ま]ちしています。", "vi": "Vậy chúng tôi đợi anh vào thứ Sáu." },
+      { "speaker": "b", "ja": "よろしくおねがいします。しつれいします。", "ruby": "よろしくおねがいします。しつれいします。", "vi": "Nhờ chị. Tôi xin phép cúp máy." }
+    ]
+  ],
+  "glossary": [
+    { "word": "病院", "reading": "びょういん", "vi": "bệnh viện" },
+    { "word": "午後", "reading": "ごご", "vi": "buổi chiều" },
+    { "word": "午前中", "reading": "ごぜんちゅう", "vi": "trong buổi sáng" },
+    { "word": "仕事", "reading": "しごと", "vi": "công việc" },
+    { "word": "少し", "reading": "すこし", "vi": "một chút" },
+    { "word": "待つ", "reading": "まつ", "vi": "đợi" }
+  ],
+  "questions": [
+    {
+      "prompt_ja": "たなかさんはなぜ電話をしましたか。",
+      "prompt_ruby": "たなかさんはなぜ電話[でんわ]をしましたか。",
+      "prompt_vi": "Vì sao anh Tanaka gọi điện?",
+      "choices": ["よやくの ひを かえたいから", "くすりを もらいたいから", "びょうきが ひどくなったから", "ほけんしょうを なくしたから"],
+      "choices_vi": ["Vì muốn đổi ngày hẹn", "Vì muốn nhận thuốc", "Vì bệnh nặng hơn", "Vì làm mất thẻ bảo hiểm"],
+      "answer": 0,
+      "explain_vi": "Anh nói 日をかえたいんです (muốn đổi ngày)."
+    },
+    {
+      "prompt_ja": "もとのよやくはいつでしたか。",
+      "prompt_ruby": "もとのよやくはいつでしたか。",
+      "prompt_vi": "Lịch hẹn ban đầu là khi nào?",
+      "choices": ["あさっての ごご にじ", "あしたの ごぜん くじ", "あしたの ごご にじ", "きんようびの じゅうじはん"],
+      "choices_vi": ["2 giờ chiều ngày kia", "9 giờ sáng mai", "2 giờ chiều mai", "10 giờ rưỡi thứ Sáu"],
+      "answer": 2,
+      "explain_vi": "Anh nói 明日の午後二時によやくしている. 10 giờ rưỡi thứ Sáu là lịch mới."
+    },
+    {
+      "prompt_ja": "新しいよやくはいつになりましたか。",
+      "prompt_ruby": "新[あたら]しいよやくはいつになりましたか。",
+      "prompt_vi": "Lịch hẹn mới là khi nào?",
+      "choices": ["きんようびの くじ", "きんようびの じゅういちじ", "きんようびの じゅうじはん", "あしたの ごご にじ"],
+      "choices_vi": ["9 giờ thứ Sáu", "11 giờ thứ Sáu", "10 giờ rưỡi thứ Sáu", "2 giờ chiều mai"],
+      "answer": 2,
+      "explain_vi": "9 giờ thì sớm, 11 giờ không kịp họp, nên chọn 十時半, và lễ tân xác nhận 金曜日の十時半にかえます."
+    }
+  ],
+  "trang_thai": "nhap",
+  "nguoi_bien_soan": "nháp tự động, chờ tác giả duyệt"
+}

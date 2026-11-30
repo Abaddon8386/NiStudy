@@ -1,0 +1,67 @@
+{
+  "id": "nghe-n5-eki-michi",
+  "level": "N5",
+  "order": 6,
+  "title": "Hỏi đường tới ga",
+  "title_ja": "えきは どこですか",
+  "title_ruby": "えきは どこですか",
+  "topic": "đi lại",
+  "scene_vi": "Minh đứng trên phố và hỏi đường một người đi đường.",
+  "speakers": [
+    { "id": "a", "name": "ミン", "name_vi": "Minh" },
+    { "id": "b", "name": "おんなのひと", "name_vi": "Người phụ nữ" }
+  ],
+  "paragraphs": [
+    [
+      { "speaker": "a", "ja": "すみません、えきは どこですか。", "ruby": "すみません、えきは どこですか。", "vi": "Xin lỗi, nhà ga ở đâu ạ?" },
+      { "speaker": "b", "ja": "えきですか。この みちを まっすぐ 行って ください。", "ruby": "えきですか。この みちを まっすぐ 行[い]って ください。", "vi": "Nhà ga à? Bạn cứ đi thẳng con đường này." },
+      { "speaker": "a", "ja": "まっすぐですね。", "ruby": "まっすぐですね。", "vi": "Đi thẳng nhỉ." },
+      { "speaker": "b", "ja": "はい。そして、二つめの しんごうを 右に まがって ください。", "ruby": "はい。そして、二[ふた]つめの しんごうを 右[みぎ]に まがって ください。", "vi": "Vâng. Rồi rẽ phải ở đèn giao thông thứ hai." },
+      { "speaker": "a", "ja": "二つめの しんごうを 右ですね。", "ruby": "二[ふた]つめの しんごうを 右[みぎ]ですね。", "vi": "Đèn giao thông thứ hai, rẽ phải nhỉ." },
+      { "speaker": "b", "ja": "ええ。まがって ください。すぐ ゆうびんきょくが あります。えきは その となりです。", "ruby": "ええ。まがって ください。すぐ ゆうびんきょくが あります。えきは その となりです。", "vi": "Đúng. Hãy rẽ. Ngay đó có bưu điện. Nhà ga ở bên cạnh đó." },
+      { "speaker": "a", "ja": "ゆうびんきょくの となりですね。ここから とおいですか。", "ruby": "ゆうびんきょくの となりですね。ここから とおいですか。", "vi": "Bên cạnh bưu điện nhỉ. Từ đây có xa không ạ?" },
+      { "speaker": "b", "ja": "いいえ、ちかいですよ。あるいて ごふんぐらいです。", "ruby": "いいえ、ちかいですよ。あるいて ごふんぐらいです。", "vi": "Không, gần thôi. Đi bộ khoảng năm phút." },
+      { "speaker": "a", "ja": "ありがとうございます。", "ruby": "ありがとうございます。", "vi": "Cảm ơn chị." },
+      { "speaker": "b", "ja": "いいえ。きを つけて。", "ruby": "いいえ。きを つけて。", "vi": "Không có gì. Đi cẩn thận nhé." }
+    ]
+  ],
+  "glossary": [
+    { "word": "行きます", "reading": "いきます", "vi": "đi" },
+    { "word": "右", "reading": "みぎ", "vi": "bên phải" },
+    { "word": "まっすぐ", "reading": "まっすぐ", "vi": "thẳng" },
+    { "word": "しんごう", "reading": "しんごう", "vi": "đèn giao thông" },
+    { "word": "ゆうびんきょく", "reading": "ゆうびんきょく", "vi": "bưu điện" },
+    { "word": "となり", "reading": "となり", "vi": "bên cạnh" }
+  ],
+  "questions": [
+    {
+      "prompt_ja": "えきは どこに ありますか。",
+      "prompt_ruby": "えきは どこに ありますか。",
+      "prompt_vi": "Nhà ga ở đâu?",
+      "choices": ["ぎんこうの まえ", "がっこうの となり", "ゆうびんきょくの となり", "こうえんの うしろ"],
+      "choices_vi": ["Trước ngân hàng", "Cạnh trường học", "Cạnh bưu điện", "Sau công viên"],
+      "answer": 2,
+      "explain_vi": "Người phụ nữ nói えきは ゆうびんきょくの となりです."
+    },
+    {
+      "prompt_ja": "どの しんごうを 右に まがりますか。",
+      "prompt_ruby": "どの しんごうを 右[みぎ]に まがりますか。",
+      "prompt_vi": "Rẽ phải ở đèn giao thông nào?",
+      "choices": ["ふたつめの しんごう", "ひとつめの しんごう", "みっつめの しんごう", "よっつめの しんごう"],
+      "choices_vi": ["Đèn thứ hai", "Đèn thứ nhất", "Đèn thứ ba", "Đèn thứ tư"],
+      "answer": 0,
+      "explain_vi": "Câu hướng dẫn: 二つめの しんごうを 右に まがって ください."
+    },
+    {
+      "prompt_ja": "えきまで あるいて どのくらいですか。",
+      "prompt_ruby": "えきまで あるいて どのくらいですか。",
+      "prompt_vi": "Đi bộ đến ga mất khoảng bao lâu?",
+      "choices": ["ごふん", "じゅっぷん", "じゅうごふん", "さんじゅっぷん"],
+      "choices_vi": ["5 phút", "10 phút", "15 phút", "30 phút"],
+      "answer": 0,
+      "explain_vi": "Ga gần, đi bộ khoảng năm phút (あるいて ごふんぐらい)."
+    }
+  ],
+  "trang_thai": "nhap",
+  "nguoi_bien_soan": "nháp tự động, chờ tác giả duyệt"
+}

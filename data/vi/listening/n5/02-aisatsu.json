@@ -1,0 +1,68 @@
+{
+  "id": "nghe-n5-aisatsu",
+  "level": "N5",
+  "order": 2,
+  "title": "Chào bạn mới ở lớp",
+  "title_ja": "はじめまして",
+  "title_ruby": "はじめまして",
+  "topic": "chào hỏi",
+  "scene_vi": "Đầu giờ học, hai bạn ngồi cạnh nhau nói chuyện lần đầu.",
+  "speakers": [
+    { "id": "a", "name": "あやか", "name_vi": "Ayaka (bạn Nhật)" },
+    { "id": "b", "name": "タオ", "name_vi": "Thảo (bạn Việt Nam)" }
+  ],
+  "paragraphs": [
+    [
+      { "speaker": "a", "ja": "はじめまして。わたしは あやかです。", "ruby": "はじめまして。わたしは あやかです。", "vi": "Xin chào, tôi là Ayaka." },
+      { "speaker": "b", "ja": "はじめまして。タオです。ベトナムから 来ました。", "ruby": "はじめまして。タオです。ベトナムから 来[き]ました。", "vi": "Xin chào, tôi là Thảo. Tôi đến từ Việt Nam." },
+      { "speaker": "a", "ja": "ベトナムですか。いいですね。", "ruby": "ベトナムですか。いいですね。", "vi": "Việt Nam à? Thích nhỉ." },
+      { "speaker": "b", "ja": "あやかさんは にほんじんですか。", "ruby": "あやかさんは にほんじんですか。", "vi": "Ayaka là người Nhật phải không?" },
+      { "speaker": "a", "ja": "はい。きょうとから 来ました。", "ruby": "はい。きょうとから 来[き]ました。", "vi": "Vâng. Tôi đến từ Kyoto." },
+      { "speaker": "b", "ja": "そうですか。わたしは 日本語を 一年 べんきょうして います。", "ruby": "そうですか。わたしは 日本語[にほんご]を 一年[いちねん] べんきょうして います。", "vi": "Vậy à. Tôi học tiếng Nhật được một năm." },
+      { "speaker": "a", "ja": "一年ですか。じょうずですね。", "ruby": "一年[いちねん]ですか。じょうずですね。", "vi": "Một năm à? Giỏi nhỉ." },
+      { "speaker": "b", "ja": "いいえ、まだまだです。あやかさんの しゅみは 何ですか。", "ruby": "いいえ、まだまだです。あやかさんの しゅみは 何[なん]ですか。", "vi": "Không, tôi còn kém lắm. Sở thích của Ayaka là gì?" },
+      { "speaker": "a", "ja": "わたしの しゅみは おんがくです。", "ruby": "わたしの しゅみは おんがくです。", "vi": "Sở thích của tôi là âm nhạc." },
+      { "speaker": "b", "ja": "わたしも おんがくが すきです。", "ruby": "わたしも おんがくが すきです。", "vi": "Tôi cũng thích âm nhạc." },
+      { "speaker": "a", "ja": "じゃあ、いっしょに きょうしつへ 行きましょう。", "ruby": "じゃあ、いっしょに きょうしつへ 行[い]きましょう。", "vi": "Vậy thì, cùng đến lớp học nhé." }
+    ]
+  ],
+  "glossary": [
+    { "word": "来ます", "reading": "きます", "vi": "đến" },
+    { "word": "日本語", "reading": "にほんご", "vi": "tiếng Nhật" },
+    { "word": "一年", "reading": "いちねん", "vi": "một năm" },
+    { "word": "行きます", "reading": "いきます", "vi": "đi" },
+    { "word": "しゅみ", "reading": "しゅみ", "vi": "sở thích" },
+    { "word": "じょうず", "reading": "じょうず", "vi": "giỏi" }
+  ],
+  "questions": [
+    {
+      "prompt_ja": "あやかさんは どこから 来ましたか。",
+      "prompt_ruby": "あやかさんは どこから 来[き]ましたか。",
+      "prompt_vi": "Ayaka đến từ đâu?",
+      "choices": ["とうきょう", "おおさか", "きょうと", "ベトナム"],
+      "choices_vi": ["Tokyo", "Osaka", "Kyoto", "Việt Nam"],
+      "answer": 2,
+      "explain_vi": "Ayaka nói きょうとから 来ました. Việt Nam là quê của Thảo."
+    },
+    {
+      "prompt_ja": "タオさんは 日本語を どのくらい べんきょうして いますか。",
+      "prompt_ruby": "タオさんは 日本語[にほんご]を どのくらい べんきょうして いますか。",
+      "prompt_vi": "Thảo đã học tiếng Nhật được bao lâu?",
+      "choices": ["いちねん", "にねん", "はんとし", "さんねん"],
+      "choices_vi": ["Một năm", "Hai năm", "Nửa năm", "Ba năm"],
+      "answer": 0,
+      "explain_vi": "Thảo nói 日本語を 一年 べんきょうして います."
+    },
+    {
+      "prompt_ja": "二人は このあと どこへ 行きますか。",
+      "prompt_ruby": "二人[ふたり]は このあと どこへ 行[い]きますか。",
+      "prompt_vi": "Sau đó hai người sẽ đi đâu?",
+      "choices": ["としょかん", "しょくどう", "えき", "きょうしつ"],
+      "choices_vi": ["Thư viện", "Căn tin", "Nhà ga", "Lớp học"],
+      "answer": 3,
+      "explain_vi": "Câu cuối: いっしょに きょうしつへ 行きましょう."
+    }
+  ],
+  "trang_thai": "nhap",
+  "nguoi_bien_soan": "nháp tự động, chờ tác giả duyệt"
+}

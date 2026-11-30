@@ -1,0 +1,70 @@
+{
+  "id": "nghe-n4-ginkou-kouza",
+  "level": "N4",
+  "order": 16,
+  "title": "Ở quầy ngân hàng",
+  "title_ja": "銀行で",
+  "title_ruby": "銀行[ぎんこう]で",
+  "topic": "ngân hàng",
+  "scene_vi": "Lý, một du học sinh, đến quầy của một ngân hàng.",
+  "speakers": [
+    { "id": "a", "name": "ぎんこういん", "name_vi": "Nhân viên ngân hàng" },
+    { "id": "b", "name": "リー", "name_vi": "Lý" }
+  ],
+  "paragraphs": [
+    [
+      { "speaker": "b", "ja": "すみません、こうざをつくりたいんですが。", "ruby": "すみません、こうざをつくりたいんですが。", "vi": "Xin lỗi, tôi muốn mở tài khoản." },
+      { "speaker": "a", "ja": "はい。日本に住んでいらっしゃいますか。", "ruby": "はい。日本[にほん]に住[す]んでいらっしゃいますか。", "vi": "Vâng. Anh đang sống ở Nhật phải không ạ?" },
+      { "speaker": "b", "ja": "はい、りゅうがくせいです。", "ruby": "はい、りゅうがくせいです。", "vi": "Vâng, tôi là du học sinh." },
+      { "speaker": "a", "ja": "では、ざいりゅうカードとパスポートをお持ちですか。", "ruby": "では、ざいりゅうカードとパスポートをお持[も]ちですか。", "vi": "Vậy anh có mang thẻ cư trú và hộ chiếu không ạ?" },
+      { "speaker": "b", "ja": "カードはあります。でも、パスポートは家にわすれてきてしまいました。", "ruby": "カードはあります。でも、パスポートは家[いえ]にわすれてきてしまいました。", "vi": "Thẻ thì có. Nhưng hộ chiếu tôi lỡ để quên ở nhà." },
+      { "speaker": "a", "ja": "そうですか。ざいりゅうカードがあれば、パスポートはいりませんよ。", "ruby": "そうですか。ざいりゅうカードがあれば、パスポートはいりませんよ。", "vi": "Vậy à. Nếu có thẻ cư trú thì không cần hộ chiếu đâu ạ." },
+      { "speaker": "b", "ja": "よかった。はんこは持っていません。", "ruby": "よかった。はんこは持[も]っていません。", "vi": "May quá. Tôi không có con dấu." },
+      { "speaker": "a", "ja": "サインでだいじょうぶです。この紙に、名前とじゅうしょを書いてください。", "ruby": "サインでだいじょうぶです。この紙[かみ]に、名前[なまえ]とじゅうしょを書[か]いてください。", "vi": "Ký tên cũng được ạ. Anh hãy viết tên và địa chỉ vào tờ giấy này." },
+      { "speaker": "b", "ja": "はい。書きました。キャッシュカードは、すぐもらえますか。", "ruby": "はい。書[か]きました。キャッシュカードは、すぐもらえますか。", "vi": "Vâng. Tôi viết xong rồi. Thẻ rút tiền có nhận ngay được không ạ?" },
+      { "speaker": "a", "ja": "いいえ、家におくります。一週間ぐらいかかります。", "ruby": "いいえ、家[いえ]におくります。一週間[いっしゅうかん]ぐらいかかります。", "vi": "Không ạ, chúng tôi sẽ gửi về nhà. Mất khoảng một tuần." },
+      { "speaker": "b", "ja": "そうですか。早く使いたかったのに、ざんねんです。", "ruby": "そうですか。早[はや]く使[つか]いたかったのに、ざんねんです。", "vi": "Vậy à. Tôi muốn dùng sớm mà, tiếc quá." },
+      { "speaker": "a", "ja": "もし今日お金を入れたいなら、まどぐちでできますよ。", "ruby": "もし今日[きょう]お金[かね]を入[い]れたいなら、まどぐちでできますよ。", "vi": "Nếu hôm nay anh muốn gửi tiền vào thì làm ở quầy được ạ." },
+      { "speaker": "b", "ja": "じゃあ、そうします。ありがとうございます。", "ruby": "じゃあ、そうします。ありがとうございます。", "vi": "Vậy tôi làm thế. Cảm ơn chị." }
+    ]
+  ],
+  "glossary": [
+    { "word": "銀行", "reading": "ぎんこう", "vi": "ngân hàng" },
+    { "word": "こうざ", "reading": "こうざ", "vi": "tài khoản" },
+    { "word": "住む", "reading": "すむ", "vi": "sống, cư trú" },
+    { "word": "紙", "reading": "かみ", "vi": "giấy" },
+    { "word": "書く", "reading": "かく", "vi": "viết" },
+    { "word": "一週間", "reading": "いっしゅうかん", "vi": "một tuần" }
+  ],
+  "questions": [
+    {
+      "prompt_ja": "この人は何をしに銀行へ来ましたか。",
+      "prompt_ruby": "この人[ひと]は何[なに]をしに銀行[ぎんこう]へ来[き]ましたか。",
+      "prompt_vi": "Người này đến ngân hàng để làm gì?",
+      "choices": ["こうざを つくること", "りょうがえを すること", "おかねを おくること", "ローンを かりること"],
+      "choices_vi": ["Mở tài khoản", "Đổi tiền", "Chuyển tiền", "Vay tiền"],
+      "answer": 0,
+      "explain_vi": "Câu đầu: こうざをつくりたいんですが."
+    },
+    {
+      "prompt_ja": "こうざをつくるのに、この人が使ったものはどれですか。",
+      "prompt_ruby": "こうざをつくるのに、この人[ひと]が使[つか]ったものはどれですか。",
+      "prompt_vi": "Để mở tài khoản, người này đã dùng những thứ nào?",
+      "choices": ["パスポートと はんこ", "はんこだけ", "パスポートだけ", "ざいりゅうカードと サイン"],
+      "choices_vi": ["Hộ chiếu và con dấu", "Chỉ con dấu", "Chỉ hộ chiếu", "Thẻ cư trú và chữ ký"],
+      "answer": 3,
+      "explain_vi": "Lý để quên hộ chiếu, không có con dấu; chỉ cần thẻ cư trú và サインでだいじょうぶ."
+    },
+    {
+      "prompt_ja": "リーさんはどうしてざんねんそうでしたか。",
+      "prompt_ruby": "リーさんはどうしてざんねんそうでしたか。",
+      "prompt_vi": "Vì sao Lý có vẻ tiếc?",
+      "choices": ["パスポートを わすれたから", "キャッシュカードが すぐ もらえないから", "はんこが ないから", "おかねが たりないから"],
+      "choices_vi": ["Vì quên hộ chiếu", "Vì không nhận được thẻ rút tiền ngay", "Vì không có con dấu", "Vì không đủ tiền"],
+      "answer": 1,
+      "explain_vi": "Thẻ sẽ được gửi về nhà sau khoảng một tuần; Lý nói 早く使いたかったのに、ざんねんです."
+    }
+  ],
+  "trang_thai": "nhap",
+  "nguoi_bien_soan": "nháp tự động, chờ tác giả duyệt"
+}

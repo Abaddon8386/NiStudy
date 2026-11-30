@@ -1,0 +1,72 @@
+{
+  "id": "nghe-n4-ibento-junbi",
+  "level": "N4",
+  "order": 15,
+  "title": "Dặn việc cho buổi sự kiện",
+  "title_ja": "イベントのじゅんび",
+  "title_ruby": "イベントのじゅんび",
+  "topic": "công việc",
+  "scene_vi": "Trưởng nhóm họp nhanh với hai thành viên trong nhóm.",
+  "speakers": [
+    { "id": "a", "name": "たなか", "name_vi": "Trưởng nhóm Tanaka" },
+    { "id": "b", "name": "ユイ", "name_vi": "Yui" },
+    { "id": "c", "name": "ナム", "name_vi": "Nam" }
+  ],
+  "paragraphs": [
+    [
+      { "speaker": "a", "ja": "みなさん、集まってください。来週の土曜日のイベントについて、話があります。", "ruby": "みなさん、集[あつ]まってください。来週[らいしゅう]の土曜日[どようび]のイベントについて、話[はなし]があります。", "vi": "Mọi người tập trung lại. Tôi có chuyện cần nói về sự kiện thứ bảy tuần sau." },
+      { "speaker": "a", "ja": "ユイさんは、うけつけをおねがいします。九時までに会場に来てください。", "ruby": "ユイさんは、うけつけをおねがいします。九時[くじ]までに会場[かいじょう]に来[き]てください。", "vi": "Yui phụ trách quầy tiếp tân. Hãy đến hội trường trước chín giờ." },
+      { "speaker": "b", "ja": "九時ですね。わかりました。うけつけのつくえはどこにおきますか。", "ruby": "九時[くじ]ですね。わかりました。うけつけのつくえはどこにおきますか。", "vi": "Chín giờ nhỉ. Em hiểu rồi. Bàn tiếp tân đặt ở đâu ạ?" },
+      { "speaker": "a", "ja": "入口の右がわにおいてください。", "ruby": "入口[いりぐち]の右[みぎ]がわにおいてください。", "vi": "Hãy đặt ở bên phải lối vào." },
+      { "speaker": "a", "ja": "ナムさんは、飲み物のじゅんびをおねがいします。", "ruby": "ナムさんは、飲[の]み物[もの]のじゅんびをおねがいします。", "vi": "Nam lo phần chuẩn bị đồ uống." },
+      { "speaker": "c", "ja": "はい。何人ぐらい来るよていですか。", "ruby": "はい。何人[なんにん]ぐらい来[く]るよていですか。", "vi": "Vâng. Dự kiến khoảng bao nhiêu người đến ạ?" },
+      { "speaker": "a", "ja": "五十人のよていですが、もっと来るかもしれません。多めに買っておいてください。", "ruby": "五十人[ごじゅうにん]のよていですが、もっと来[く]るかもしれません。多[おお]めに買[か]っておいてください。", "vi": "Dự kiến 50 người, nhưng có thể đông hơn. Hãy mua dư ra một chút." },
+      { "speaker": "c", "ja": "じゃあ、六十人ぶん買っておきます。", "ruby": "じゃあ、六十人[ろくじゅうにん]ぶん買[か]っておきます。", "vi": "Vậy em sẽ mua sẵn cho 60 người." },
+      { "speaker": "a", "ja": "おねがいします。それから、ゴミばこもわすれないでください。", "ruby": "おねがいします。それから、ゴミばこもわすれないでください。", "vi": "Nhờ em. Ngoài ra đừng quên thùng rác nhé." },
+      { "speaker": "b", "ja": "あの、雨がふったら、どうしますか。", "ruby": "あの、雨[あめ]がふったら、どうしますか。", "vi": "Dạ, nếu trời mưa thì làm thế nào ạ?" },
+      { "speaker": "a", "ja": "雨のときは、外のステージは使わないで、中のホールでやります。", "ruby": "雨[あめ]のときは、外[そと]のステージは使[つか]わないで、中[なか]のホールでやります。", "vi": "Khi mưa, không dùng sân khấu ngoài trời mà tổ chức trong hội trường." },
+      { "speaker": "a", "ja": "そのときは、朝の八時までに、みんなにメールを送ります。", "ruby": "そのときは、朝[あさ]の八時[はちじ]までに、みんなにメールを送[おく]ります。", "vi": "Lúc đó tôi sẽ gửi email cho mọi người trước tám giờ sáng." },
+      { "speaker": "c", "ja": "わかりました。", "ruby": "わかりました。", "vi": "Em hiểu rồi." },
+      { "speaker": "a", "ja": "では、よろしくおねがいします。", "ruby": "では、よろしくおねがいします。", "vi": "Vậy nhờ mọi người nhé." }
+    ]
+  ],
+  "glossary": [
+    { "word": "集まる", "reading": "あつまる", "vi": "tập hợp, tụ lại" },
+    { "word": "会場", "reading": "かいじょう", "vi": "hội trường; địa điểm tổ chức" },
+    { "word": "入口", "reading": "いりぐち", "vi": "lối vào" },
+    { "word": "飲み物", "reading": "のみもの", "vi": "đồ uống" },
+    { "word": "多め", "reading": "おおめ", "vi": "nhiều hơn một chút" },
+    { "word": "送る", "reading": "おくる", "vi": "gửi" }
+  ],
+  "questions": [
+    {
+      "prompt_ja": "ユイさんは何時までに会場に来ますか。",
+      "prompt_ruby": "ユイさんは何時[なんじ]までに会場[かいじょう]に来[き]ますか。",
+      "prompt_vi": "Yui phải đến hội trường trước mấy giờ?",
+      "choices": ["はちじまで", "くじまで", "じゅうじまで", "ごじまで"],
+      "choices_vi": ["Trước 8 giờ", "Trước 9 giờ", "Trước 10 giờ", "Trước 5 giờ"],
+      "answer": 1,
+      "explain_vi": "Trưởng nhóm nói 九時までに会場に来てください. 八時 chỉ là giờ gửi email khi trời mưa."
+    },
+    {
+      "prompt_ja": "ナムさんは何人ぶんの飲み物を買いますか。",
+      "prompt_ruby": "ナムさんは何人[なんにん]ぶんの飲[の]み物[もの]を買[か]いますか。",
+      "prompt_vi": "Nam sẽ mua đồ uống cho bao nhiêu người?",
+      "choices": ["ごじゅうにんぶん", "よんじゅうにんぶん", "ひゃくにんぶん", "ろくじゅうにんぶん"],
+      "choices_vi": ["Cho 50 người", "Cho 40 người", "Cho 100 người", "Cho 60 người"],
+      "answer": 3,
+      "explain_vi": "Dự kiến 50 người nhưng được dặn mua dư; Nam nói 六十人ぶん買っておきます."
+    },
+    {
+      "prompt_ja": "雨がふったら、イベントはどこでありますか。",
+      "prompt_ruby": "雨[あめ]がふったら、イベントはどこでありますか。",
+      "prompt_vi": "Nếu trời mưa thì sự kiện diễn ra ở đâu?",
+      "choices": ["なかの ホール", "そとの ステージ", "えきの まえ", "ちゅうしに なる"],
+      "choices_vi": ["Hội trường bên trong", "Sân khấu ngoài trời", "Trước nhà ga", "Bị hủy"],
+      "answer": 0,
+      "explain_vi": "Trưởng nhóm nói 雨のときは、外のステージは使わないで、中のホールでやります."
+    }
+  ],
+  "trang_thai": "nhap",
+  "nguoi_bien_soan": "nháp tự động, chờ tác giả duyệt"
+}

@@ -1,0 +1,69 @@
+{
+  "id": "nghe-n4-resutoran-yoyaku",
+  "level": "N4",
+  "order": 11,
+  "title": "Gọi điện đến nhà hàng",
+  "title_ja": "レストランに電話",
+  "title_ruby": "レストランに電話[でんわ]",
+  "topic": "nhà hàng",
+  "scene_vi": "Tân gọi điện đến một nhà hàng vào buổi chiều.",
+  "speakers": [
+    { "id": "a", "name": "てんいん", "name_vi": "Nhân viên nhà hàng" },
+    { "id": "b", "name": "タン", "name_vi": "Tân" }
+  ],
+  "paragraphs": [
+    [
+      { "speaker": "a", "ja": "はい、さくらレストランです。", "ruby": "はい、さくらレストランです。", "vi": "Vâng, nhà hàng Sakura xin nghe." },
+      { "speaker": "b", "ja": "あの、土曜日の夜、よやくをしたいんですが。", "ruby": "あの、土曜日[どようび]の夜[よる]、よやくをしたいんですが。", "vi": "Dạ, tôi muốn đặt chỗ vào tối thứ bảy." },
+      { "speaker": "a", "ja": "ありがとうございます。何名さまですか。", "ruby": "ありがとうございます。何名[なんめい]さまですか。", "vi": "Cảm ơn quý khách. Quý khách đi mấy người ạ?" },
+      { "speaker": "b", "ja": "四人です。七時ごろに行きたいです。", "ruby": "四人[よにん]です。七時[しちじ]ごろに行[い]きたいです。", "vi": "Bốn người. Tôi muốn đến khoảng bảy giờ." },
+      { "speaker": "a", "ja": "七時ですね。すみません、その時間はもういっぱいで、七時半か八時なら、あいています。", "ruby": "七時[しちじ]ですね。すみません、その時間[じかん]はもういっぱいで、七時半[しちじはん]か八時[はちじ]なら、あいています。", "vi": "Bảy giờ nhỉ. Xin lỗi, giờ đó đã kín chỗ, bảy rưỡi hoặc tám giờ thì còn chỗ." },
+      { "speaker": "b", "ja": "じゃあ、八時でおねがいします。", "ruby": "じゃあ、八時[はちじ]でおねがいします。", "vi": "Vậy cho tôi tám giờ." },
+      { "speaker": "a", "ja": "かしこまりました。お名前をおねがいします。", "ruby": "かしこまりました。お名前[なまえ]をおねがいします。", "vi": "Vâng ạ. Xin cho biết tên quý khách." },
+      { "speaker": "b", "ja": "タンです。あと、一人、肉が食べられない人がいるんですが、だいじょうぶですか。", "ruby": "タンです。あと、一人[ひとり]、肉[にく]が食[た]べられない人[ひと]がいるんですが、だいじょうぶですか。", "vi": "Tôi là Tân. Ngoài ra có một người không ăn được thịt, có sao không ạ?" },
+      { "speaker": "a", "ja": "だいじょうぶです。魚の料理もありますよ。", "ruby": "だいじょうぶです。魚[さかな]の料理[りょうり]もありますよ。", "vi": "Không sao ạ. Chúng tôi cũng có món cá." },
+      { "speaker": "b", "ja": "よかった。あ、すみません。やっぱり、四人じゃなくて、五人になりました。", "ruby": "よかった。あ、すみません。やっぱり、四人[よにん]じゃなくて、五人[ごにん]になりました。", "vi": "May quá. À, xin lỗi, rốt cuộc không phải bốn người mà thành năm người." },
+      { "speaker": "a", "ja": "五人ですね。では、八時に五人で、タンさまのお名前でお待ちしております。", "ruby": "五人[ごにん]ですね。では、八時[はちじ]に五人[ごにん]で、タンさまのお名前[なまえ]でお待[ま]ちしております。", "vi": "Năm người nhỉ. Vậy chúng tôi đợi quý khách lúc tám giờ, đặt dưới tên anh Tân." },
+      { "speaker": "b", "ja": "おねがいします。しつれいします。", "ruby": "おねがいします。しつれいします。", "vi": "Vâng, nhờ anh/chị. Xin phép cúp máy." }
+    ]
+  ],
+  "glossary": [
+    { "word": "よやく", "reading": "よやく", "vi": "đặt chỗ trước" },
+    { "word": "いっぱい", "reading": "いっぱい", "vi": "đầy, kín chỗ" },
+    { "word": "料理", "reading": "りょうり", "vi": "món ăn; nấu ăn" },
+    { "word": "肉", "reading": "にく", "vi": "thịt" },
+    { "word": "魚", "reading": "さかな", "vi": "cá" },
+    { "word": "お待ちしております", "reading": "おまちしております", "vi": "chúng tôi xin chờ quý khách (kính ngữ)" }
+  ],
+  "questions": [
+    {
+      "prompt_ja": "土曜日の夜、レストランには、けっきょく何人で行きますか。",
+      "prompt_ruby": "土曜日[どようび]の夜[よる]、レストランには、けっきょく何人[なんにん]で行[い]きますか。",
+      "prompt_vi": "Tối thứ Bảy, rốt cuộc nhóm đi nhà hàng mấy người?",
+      "choices": ["さんにん", "よにん", "ごにん", "ろくにん"],
+      "choices_vi": ["3 người", "4 người", "5 người", "6 người"],
+      "answer": 2,
+      "explain_vi": "Lúc đầu Tân nói 四人, nhưng sau đó nói 四人じゃなくて、五人になりました, và nhân viên xác nhận 五人ですね."
+    },
+    {
+      "prompt_ja": "この人は何時に店へ行きますか。",
+      "prompt_ruby": "この人[ひと]は何時[なんじ]に店[みせ]へ行[い]きますか。",
+      "prompt_vi": "Người này sẽ đến quán lúc mấy giờ?",
+      "choices": ["しちじ", "しちじはん", "はちじ", "くじ"],
+      "choices_vi": ["7 giờ", "7 giờ rưỡi", "8 giờ", "9 giờ"],
+      "answer": 2,
+      "explain_vi": "Lúc đầu muốn 7 giờ nhưng đã kín chỗ, rồi chọn 八時でおねがいします (8 giờ)."
+    },
+    {
+      "prompt_ja": "どうして魚の料理の話になりましたか。",
+      "prompt_ruby": "どうして魚[さかな]の料理[りょうり]の話[はなし]になりましたか。",
+      "prompt_vi": "Vì sao câu chuyện chuyển sang món cá?",
+      "choices": ["さかなが だいすきだから", "にくが たべられない ひとが いるから", "にくが たかいから", "さかなしか ない みせだから"],
+      "choices_vi": ["Vì rất thích cá", "Vì có người không ăn được thịt", "Vì thịt đắt", "Vì quán chỉ có cá"],
+      "answer": 1,
+      "explain_vi": "Tân nói có một người không ăn được thịt, nhân viên đáp rằng có món cá."
+    }
+  ],
+  "trang_thai": "nhap",
+  "nguoi_bien_soan": "nháp tự động, chờ tác giả duyệt"
+}
