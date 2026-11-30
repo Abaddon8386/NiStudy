@@ -1,0 +1,42 @@
+{
+  "id": "kaiwa-n5-shumi",
+  "level": "N5",
+  "order": 14,
+  "title": "Hỏi bạn về sở thích",
+  "title_ja": "しゅみ",
+  "title_ruby": "しゅみ",
+  "scene_vi": "Bạn trò chuyện với một người bạn cùng lớp về sở thích.",
+  "role_vi": "Bạn là bạn cùng lớp.",
+  "speakers": [
+    { "id": "p", "name": "リンさん", "name_vi": "Bạn (Linh)" },
+    { "id": "u", "name": "あなた", "name_vi": "Bạn" }
+  ],
+  "turns": [
+    { "speaker": "p", "ja": "しゅみは なんですか。", "ruby": "しゅみは なんですか。", "vi": "Sở thích của bạn là gì?" },
+    { "speaker": "u", "options": [
+      { "ja": "しゅみは えいがです。", "ruby": "しゅみは えいがです。", "vi": "Sở thích của tôi là phim ảnh.", "correct": true, "feedback_vi": "Đúng: しゅみは N です." },
+      { "ja": "しゅみは えいがを 見るです。", "ruby": "しゅみは えいがを 見[み]るです。", "vi": "Sở thích xem phim (sai cấu trúc).", "correct": false, "feedback_vi": "Động từ không nối thẳng với です. Nói しゅみは N です." },
+      { "ja": "しゅみは えいがを 見ました。", "ruby": "しゅみは えいがを 見[み]ました。", "vi": "Sở thích là đã xem phim.", "correct": false, "feedback_vi": "Sai thì và cấu trúc: sở thích là danh từ, dùng しゅみは N です." }
+    ] },
+    { "speaker": "p", "ja": "いいですね。どんな えいがが すきですか。", "ruby": "いいですね。どんな えいがが すきですか。", "vi": "Hay đấy. Bạn thích phim loại nào?" },
+    { "speaker": "u", "options": [
+      { "ja": "どんな えいがですか。", "ruby": "どんな えいがですか。", "vi": "Phim loại nào vậy?", "correct": false, "feedback_vi": "Lặp lại câu hỏi mà không trả lời." },
+      { "ja": "コメディーを すきです。", "ruby": "コメディーを すきです。", "vi": "Thích phim hài (sai trợ từ).", "correct": false, "feedback_vi": "すき đi với が: コメディーが すきです." },
+      { "ja": "コメディーが すきです。", "ruby": "コメディーが すきです。", "vi": "Tôi thích phim hài.", "correct": true, "feedback_vi": "Đúng: N が すきです." }
+    ] },
+    { "speaker": "p", "ja": "わたしも すきです。よく えいがかんに 行きますか。", "ruby": "わたしも すきです。よく えいがかんに 行[い]きますか。", "vi": "Tôi cũng thích. Bạn có hay đến rạp phim không?" },
+    { "speaker": "u", "options": [
+      { "ja": "はい、ときどき 行きました。", "ruby": "はい、ときどき 行[い]きました。", "vi": "Vâng, thỉnh thoảng đã đi.", "correct": false, "feedback_vi": "Sai thì: hỏi thói quen hiện tại nên dùng 行きます." },
+      { "ja": "はい、えいがかんで ときどき 行きます。", "ruby": "はい、えいがかんで ときどき 行[い]きます。", "vi": "Vâng, thỉnh thoảng đi (sai trợ từ) rạp phim.", "correct": false, "feedback_vi": "で chỉ nơi diễn ra hành động; nơi đến của 行きます dùng に/へ: えいがかんに 行きます." },
+      { "ja": "はい、ときどき 行きます。", "ruby": "はい、ときどき 行[い]きます。", "vi": "Vâng, thỉnh thoảng tôi đi.", "correct": true, "feedback_vi": "Đúng: はい khớp với 行きます." }
+    ] },
+    { "speaker": "p", "ja": "じゃあ、こんど いっしょに 行きましょう。", "ruby": "じゃあ、こんど いっしょに 行[い]きましょう。", "vi": "Vậy lần tới cùng đi nhé." },
+    { "speaker": "u", "options": [
+      { "ja": "はい、ぜひ 行って ください。", "ruby": "はい、ぜひ 行[い]って ください。", "vi": "Vâng, nhất định đi giúp tôi.", "correct": false, "feedback_vi": "〜て ください là nhờ người kia làm. Đáp lời rủ 〜ましょう thì dùng 〜ましょう." },
+      { "ja": "はい、ぜひ 行きました。", "ruby": "はい、ぜひ 行[い]きました。", "vi": "Vâng, nhất định đã đi.", "correct": false, "feedback_vi": "Sai thì: lần tới là tương lai." },
+      { "ja": "はい、ぜひ 行きましょう。", "ruby": "はい、ぜひ 行[い]きましょう。", "vi": "Vâng, nhất định cùng đi nhé.", "correct": true, "feedback_vi": "Đúng: đáp ましょう bằng ましょう." }
+    ] }
+  ],
+  "trang_thai": "nhap",
+  "nguoi_bien_soan": "nháp tự động, chờ tác giả duyệt"
+}

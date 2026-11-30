@@ -1,0 +1,42 @@
+{
+  "id": "kaiwa-n5-wakare",
+  "level": "N5",
+  "order": 15,
+  "title": "Chào tạm biệt bạn trước kỳ nghỉ",
+  "title_ja": "なつ休みの 前に",
+  "title_ruby": "なつ休[やす]みの 前[まえ]に",
+  "scene_vi": "Hôm nay là ngày cuối trước kỳ nghỉ hè. Bạn chào tạm biệt một người bạn.",
+  "role_vi": "Bạn là bạn cùng lớp.",
+  "speakers": [
+    { "id": "p", "name": "たなかさん", "name_vi": "Bạn (Tanaka)" },
+    { "id": "u", "name": "あなた", "name_vi": "Bạn" }
+  ],
+  "turns": [
+    { "speaker": "p", "ja": "あしたから なつ休みですね。", "ruby": "あしたから なつ休[やす]みですね。", "vi": "Từ ngày mai là nghỉ hè rồi nhỉ." },
+    { "speaker": "u", "options": [
+      { "ja": "はい、さようなら。", "ruby": "はい、さようなら。", "vi": "Vâng, tạm biệt.", "correct": false, "feedback_vi": "さようなら là lời chia tay lâu; người kia mới nhắc nghỉ hè, chưa chia tay." },
+      { "ja": "そうですね。たのしいでしたね。", "ruby": "そうですね。たのしいでしたね。", "vi": "Đúng vậy. Đã vui nhỉ (sai thể).", "correct": false, "feedback_vi": "Tính từ い không thêm でした. Và cuộc nói về ngày mai." },
+      { "ja": "そうですね。たのしみですね。", "ruby": "そうですね。たのしみですね。", "vi": "Đúng vậy. Mong quá nhỉ.", "correct": true, "feedback_vi": "Đúng: đồng ý và nói mong chờ." }
+    ] },
+    { "speaker": "p", "ja": "休みに なにを しますか。", "ruby": "休[やす]みに なにを しますか。", "vi": "Kỳ nghỉ bạn định làm gì?" },
+    { "speaker": "u", "options": [
+      { "ja": "ベトナムへ かえりました。", "ruby": "ベトナムへ かえりました。", "vi": "Tôi đã về Việt Nam.", "correct": false, "feedback_vi": "Sai thì: kỳ nghỉ chưa bắt đầu, dùng かえります." },
+      { "ja": "ベトナムを かえります。", "ruby": "ベトナムを かえります。", "vi": "Tôi về Việt Nam (sai trợ từ).", "correct": false, "feedback_vi": "Nơi chốn đích dùng へ hoặc に, không dùng を." },
+      { "ja": "ベトナムへ かえります。", "ruby": "ベトナムへ かえります。", "vi": "Tôi sẽ về Việt Nam.", "correct": true, "feedback_vi": "Đúng: へ chỉ hướng đến, かえります là thì tương lai." }
+    ] },
+    { "speaker": "p", "ja": "いいですね。いつ かえりますか。", "ruby": "いいですね。いつ かえりますか。", "vi": "Hay nhỉ. Bạn về khi nào?" },
+    { "speaker": "u", "options": [
+      { "ja": "あさってを かえります。", "ruby": "あさってを かえります。", "vi": "Về ngày kia (sai trợ từ).", "correct": false, "feedback_vi": "Từ chỉ thời gian đứng một mình, không thêm を." },
+      { "ja": "あさって かえりました。", "ruby": "あさって かえりました。", "vi": "Ngày kia đã về.", "correct": false, "feedback_vi": "Sai thì: あさって là tương lai." },
+      { "ja": "あさって かえります。", "ruby": "あさって かえります。", "vi": "Ngày kia tôi về.", "correct": true, "feedback_vi": "Đúng: thời điểm + động từ ます." }
+    ] },
+    { "speaker": "p", "ja": "じゃあ、おげんきで。また あいましょう。", "ruby": "じゃあ、おげんきで。また あいましょう。", "vi": "Vậy bạn giữ sức khỏe nhé. Hẹn gặp lại." },
+    { "speaker": "u", "options": [
+      { "ja": "はい、また 九月に あって ください。", "ruby": "はい、また 九月[くがつ]に あって ください。", "vi": "Vâng, tháng 9 hãy gặp tôi nhé.", "correct": false, "feedback_vi": "Dùng 〜て ください nghe như ra lệnh với bạn." },
+      { "ja": "はい、また 九月に あいましょう。おげんきで。", "ruby": "はい、また 九月[くがつ]に あいましょう。おげんきで。", "vi": "Vâng, tháng 9 mình gặp lại nhé. Bạn cũng giữ sức khỏe.", "correct": true, "feedback_vi": "Đúng: đáp ましょう bằng ましょう, thêm lời chúc." },
+      { "ja": "はい、また 九月に あいません。", "ruby": "はい、また 九月[くがつ]に あいません。", "vi": "Vâng, tháng 9 không gặp.", "correct": false, "feedback_vi": "Mâu thuẫn: はい mà lại phủ định." }
+    ] }
+  ],
+  "trang_thai": "nhap",
+  "nguoi_bien_soan": "nháp tự động, chờ tác giả duyệt"
+}

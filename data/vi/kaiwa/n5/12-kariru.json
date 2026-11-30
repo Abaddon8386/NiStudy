@@ -1,0 +1,37 @@
+{
+  "id": "kaiwa-n5-kariru",
+  "level": "N5",
+  "order": 12,
+  "title": "Mượn đồ của bạn",
+  "title_ja": "じしょを かりる",
+  "title_ruby": "じしょを かりる",
+  "scene_vi": "Bạn quên từ điển và muốn mượn của một người bạn cùng lớp.",
+  "role_vi": "Bạn là người đi mượn.",
+  "speakers": [
+    { "id": "p", "name": "すずきさん", "name_vi": "Bạn (Suzuki)" },
+    { "id": "u", "name": "あなた", "name_vi": "Bạn" }
+  ],
+  "turns": [
+    { "speaker": "p", "ja": "どうしましたか。", "ruby": "どうしましたか。", "vi": "Có chuyện gì vậy?" },
+    { "speaker": "u", "options": [
+      { "ja": "すみません、じしょを かりて ください。", "ruby": "すみません、じしょを かりて ください。", "vi": "Xin lỗi, hãy mượn từ điển đi.", "correct": false, "feedback_vi": "かりる là đi mượn. Nhờ người khác cho mượn dùng かして ください." },
+      { "ja": "すみません、じしょを かして ください。", "ruby": "すみません、じしょを かして ください。", "vi": "Xin lỗi, cho tôi mượn từ điển với.", "correct": true, "feedback_vi": "Đúng: かして ください là nhờ cho mượn." },
+      { "ja": "すみません、じしょが かして ください。", "ruby": "すみません、じしょが かして ください。", "vi": "Từ điển cho mượn (sai trợ từ).", "correct": false, "feedback_vi": "Đối tượng của かす dùng を, không dùng が." }
+    ] },
+    { "speaker": "p", "ja": "いいですよ。いつまで つかいますか。", "ruby": "いいですよ。いつまで つかいますか。", "vi": "Được chứ. Bạn dùng đến khi nào?" },
+    { "speaker": "u", "options": [
+      { "ja": "きのうまで つかいたいです。", "ruby": "きのうまで つかいたいです。", "vi": "Tôi muốn dùng đến hôm qua.", "correct": false, "feedback_vi": "Vô lý về thời gian: きのう là hôm qua, đã qua." },
+      { "ja": "あしたから つかいたいです。", "ruby": "あしたから つかいたいです。", "vi": "Tôi muốn dùng từ ngày mai.", "correct": false, "feedback_vi": "から chỉ điểm bắt đầu, nhưng câu hỏi là いつまで (đến khi nào)." },
+      { "ja": "あしたまで つかいたいです。", "ruby": "あしたまで つかいたいです。", "vi": "Tôi muốn dùng đến ngày mai.", "correct": true, "feedback_vi": "Đúng: まで khớp いつまで." }
+    ] },
+    { "speaker": "p", "ja": "いいですよ。はい、どうぞ。", "ruby": "いいですよ。はい、どうぞ。", "vi": "Được. Đây, mời bạn." },
+    { "speaker": "u", "options": [
+      { "ja": "ありがとう。あした かえしました。", "ruby": "ありがとう。あした かえしました。", "vi": "Cảm ơn. Ngày mai đã trả.", "correct": false, "feedback_vi": "Sai thì: ngày mai thì dùng かえします." },
+      { "ja": "ありがとう。あした かえしません。", "ruby": "ありがとう。あした かえしません。", "vi": "Cảm ơn. Ngày mai tôi không trả.", "correct": false, "feedback_vi": "Phủ định thành lời hứa không trả, trái ý." },
+      { "ja": "ありがとう。あした かえします。", "ruby": "ありがとう。あした かえします。", "vi": "Cảm ơn. Mai mình trả.", "correct": true, "feedback_vi": "Đúng: hứa trả đúng hạn bằng かえします." }
+    ] },
+    { "speaker": "p", "ja": "はい、おねがいしますね。", "ruby": "はい、おねがいしますね。", "vi": "Vâng, nhớ trả nhé." }
+  ],
+  "trang_thai": "nhap",
+  "nguoi_bien_soan": "nháp tự động, chờ tác giả duyệt"
+}

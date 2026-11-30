@@ -1,0 +1,42 @@
+{
+  "id": "kaiwa-n5-resutoran",
+  "level": "N5",
+  "order": 4,
+  "title": "Gọi món ở quán ăn",
+  "title_ja": "レストランで",
+  "title_ruby": "レストランで",
+  "scene_vi": "Bạn đi ăn với một người bạn ở một quán mì và gọi món.",
+  "role_vi": "Bạn là khách.",
+  "speakers": [
+    { "id": "p", "name": "てんいん", "name_vi": "Nhân viên" },
+    { "id": "u", "name": "あなた", "name_vi": "Bạn" }
+  ],
+  "turns": [
+    { "speaker": "p", "ja": "いらっしゃいませ。何人ですか。", "ruby": "いらっしゃいませ。何[なん]人[にん]ですか。", "vi": "Xin mời. Mấy người ạ?" },
+    { "speaker": "u", "options": [
+      { "ja": "ふたつです。", "ruby": "ふたつです。", "vi": "Hai cái.", "correct": false, "feedback_vi": "Sai cách đếm: người dùng 〜人 (ふたり), ふたつ là đếm đồ vật." },
+      { "ja": "二人でした。", "ruby": "二人[ふたり]でした。", "vi": "Đã là hai người.", "correct": false, "feedback_vi": "Sai thì: nói số người hiện tại, dùng 二人です." },
+      { "ja": "二人です。", "ruby": "二人[ふたり]です。", "vi": "Hai người ạ.", "correct": true, "feedback_vi": "Đúng: 二人 (ふたり) là cách đếm hai người." }
+    ] },
+    { "speaker": "p", "ja": "こちらへ どうぞ。ごちゅうもんは？", "ruby": "こちらへ どうぞ。ごちゅうもんは？", "vi": "Mời đi lối này. Bạn gọi món gì?" },
+    { "speaker": "u", "options": [
+      { "ja": "ラーメンが ひとつと、ぎょうざが ひとつ ください。", "ruby": "ラーメンが ひとつと、ぎょうざが ひとつ ください。", "vi": "Cho tôi một mì ramen và một há cảo (sai trợ từ).", "correct": false, "feedback_vi": "Gọi món dùng N を ください, không dùng が." },
+      { "ja": "ラーメンを いちまいと、ぎょうざを いちまい ください。", "ruby": "ラーメンを いちまいと、ぎょうざを いちまい ください。", "vi": "Cho tôi một tờ ramen và một tờ há cảo.", "correct": false, "feedback_vi": "Sai đếm: まい dùng cho vật mỏng dẹt. Món ăn đếm bằng ひとつ." },
+      { "ja": "ラーメンを ひとつと、ぎょうざを ひとつ ください。", "ruby": "ラーメンを ひとつと、ぎょうざを ひとつ ください。", "vi": "Cho tôi một ramen và một há cảo.", "correct": true, "feedback_vi": "Đúng: N を 〜つ ください với trợ từ を và cách đếm ひとつ." }
+    ] },
+    { "speaker": "p", "ja": "おのみものは？", "ruby": "おのみものは？", "vi": "Bạn dùng đồ uống gì?" },
+    { "speaker": "u", "options": [
+      { "ja": "みずは おいしいです。", "ruby": "みずは おいしいです。", "vi": "Nước ngon.", "correct": false, "feedback_vi": "Lạc ý: bạn cần nói muốn uống gì." },
+      { "ja": "みずを おねがいします。", "ruby": "みずを おねがいします。", "vi": "Cho tôi nước.", "correct": true, "feedback_vi": "Đúng: N を おねがいします để nhờ mang đồ uống." },
+      { "ja": "みずを のみました。", "ruby": "みずを のみました。", "vi": "Tôi đã uống nước.", "correct": false, "feedback_vi": "Sai thì: bạn đang gọi món, không kể việc đã uống." }
+    ] },
+    { "speaker": "p", "ja": "おまたせしました。ごゆっくり どうぞ。", "ruby": "おまたせしました。ごゆっくり どうぞ。", "vi": "Xin lỗi đã để bạn chờ. Mời bạn dùng bữa." },
+    { "speaker": "u", "options": [
+      { "ja": "ごちそうさまでした。", "ruby": "ごちそうさまでした。", "vi": "Cảm ơn vì bữa ăn.", "correct": false, "feedback_vi": "Nói sau khi ăn xong. Trước khi ăn dùng いただきます." },
+      { "ja": "おつかれさまでした。", "ruby": "おつかれさまでした。", "vi": "Anh/chị vất vả rồi.", "correct": false, "feedback_vi": "おつかれさまでした dùng giữa đồng nghiệp khi xong việc, không dùng trước khi ăn." },
+      { "ja": "いただきます。", "ruby": "いただきます。", "vi": "Tôi xin phép dùng bữa.", "correct": true, "feedback_vi": "Đúng: いただきます trước khi ăn." }
+    ] }
+  ],
+  "trang_thai": "nhap",
+  "nguoi_bien_soan": "nháp tự động, chờ tác giả duyệt"
+}

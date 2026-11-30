@@ -1,0 +1,42 @@
+{
+  "id": "kaiwa-n4-ayamaru-kashimono",
+  "level": "N4",
+  "order": 5,
+  "title": "Xin lỗi vì làm hỏng đồ mượn",
+  "title_ja": "かりたものをこわした",
+  "title_ruby": "かりたものをこわした",
+  "scene_vi": "Bạn làm rơi và làm hỏng cuốn từ điển điện tử mượn của bạn Yuki. Hôm nay gặp Yuki ở trường.",
+  "role_vi": "Bạn là người mượn, nói chuyện với bạn thân (dùng thể thường).",
+  "speakers": [
+    { "id": "p", "name": "ゆき", "name_vi": "Bạn Yuki" },
+    { "id": "u", "name": "あなた", "name_vi": "Bạn" }
+  ],
+  "turns": [
+    { "speaker": "p", "ja": "あ、ミンさん。この前貸したでんしじしょ、持ってきてくれた？", "ruby": "あ、ミンさん。この前[まえ]貸[か]したでんしじしょ、持[も]ってきてくれた？", "vi": "A, Minh. Cái từ điển điện tử tớ cho mượn hôm trước, cậu mang đến chưa?" },
+    { "speaker": "u", "options": [
+      { "ja": "ごめん、ゆきさん。じつは、おとしてこわしてしまったんだ。", "ruby": "ごめん、ゆきさん。じつは、おとしてこわしてしまったんだ。", "vi": "Xin lỗi Yuki. Thật ra tớ làm rơi và làm hỏng mất rồi.", "correct": true, "feedback_vi": "Đúng: nhận lỗi thẳng, ～てしまった diễn tả lỡ làm hỏng." },
+      { "ja": "ごめんなさい。こわれました。", "ruby": "ごめんなさい。こわれました。", "vi": "Xin lỗi. Nó bị hỏng rồi.", "correct": false, "feedback_vi": "こわれました (tự hỏng) nghe như không phải lỗi của mình. Nên dùng こわしてしまった." },
+      { "ja": "ごめんね、でもゆきさんのじしょは古かったから…。", "ruby": "ごめんね、でもゆきさんのじしょは古[ふる]かったから…。", "vi": "Xin lỗi nhưng từ điển của Yuki vốn cũ rồi mà...", "correct": false, "feedback_vi": "Đổ lỗi cho món đồ, nghe như viện cớ thay vì xin lỗi." }
+    ] },
+    { "speaker": "p", "ja": "えっ、ほんとう？どうやってこわしたの？", "ruby": "えっ、ほんとう？どうやってこわしたの？", "vi": "Hả, thật à? Cậu làm hỏng kiểu gì?" },
+    { "speaker": "u", "options": [
+      { "ja": "かばんから出すとき、ゆかにおとしちゃったの。", "ruby": "かばんから出[だ]すとき、ゆかにおとしちゃったの。", "vi": "Lúc lấy ra khỏi cặp, tớ lỡ làm rơi xuống sàn.", "correct": true, "feedback_vi": "Đúng: ～ちゃった là dạng rút gọn thân mật của ～てしまった." },
+      { "ja": "かばんから出すとき、ゆかにおとされました。", "ruby": "かばんから出[だ]すとき、ゆかにおとされました。", "vi": "Lúc lấy ra khỏi cặp, nó bị (ai đó) làm rơi xuống sàn.", "correct": false, "feedback_vi": "Dùng thể bị động sai: người làm rơi là bạn nên nói おとしました." },
+      { "ja": "かばんから出すとき、ゆかをおとしました。", "ruby": "かばんから出[だ]すとき、ゆかをおとしました。", "vi": "Lúc lấy ra khỏi cặp, tớ làm rơi cái sàn.", "correct": false, "feedback_vi": "Sai trợ từ: vật bị rơi là じしょ, nơi rơi là ゆかに." }
+    ] },
+    { "speaker": "p", "ja": "そっか…。あれ、まだ新しかったんだよ。", "ruby": "そっか…。あれ、まだ新[あたら]しかったんだよ。", "vi": "Vậy à... Cái đó còn mới lắm đấy." },
+    { "speaker": "u", "options": [
+      { "ja": "ほんとうにごめん。同じのを買って、かえすよ。", "ruby": "ほんとうにごめん。同[おな]じのを買[か]って、かえすよ。", "vi": "Thật sự xin lỗi. Tớ sẽ mua cái giống vậy rồi trả cậu.", "correct": true, "feedback_vi": "Đúng: xin lỗi và đề nghị đền bù cụ thể." },
+      { "ja": "しかたがないよ。もう古かったでしょう。", "ruby": "しかたがないよ。もう古[ふる]かったでしょう。", "vi": "Đành chịu thôi. Nó cũng cũ rồi mà.", "correct": false, "feedback_vi": "Vô trách nhiệm: Yuki vừa nói nó còn mới." },
+      { "ja": "ほんとうにごめんなさい。べんしょうしてさしあげます。", "ruby": "ほんとうにごめんなさい。べんしょうしてさしあげます。", "vi": "Thật sự xin lỗi. Tôi xin phép đền cho bạn.", "correct": false, "feedback_vi": "さしあげる là khiêm nhường rất trang trọng, không hợp với bạn thân." }
+    ] },
+    { "speaker": "p", "ja": "ううん、いいよ。でも、つぎからは気をつけてね。", "ruby": "ううん、いいよ。でも、つぎからは気[き]をつけてね。", "vi": "Thôi, không sao. Nhưng từ lần sau cẩn thận nhé." },
+    { "speaker": "u", "options": [
+      { "ja": "うん、ありがとう。気をつけるよ。", "ruby": "うん、ありがとう。気[き]をつけるよ。", "vi": "Ừ, cảm ơn cậu. Tớ sẽ cẩn thận.", "correct": true, "feedback_vi": "Đúng: hứa về sau bằng thể thường hiện tại." },
+      { "ja": "うん、ありがとう。気をつけたよ。", "ruby": "うん、ありがとう。気[き]をつけたよ。", "vi": "Ừ, cảm ơn. Tớ đã cẩn thận rồi.", "correct": false, "feedback_vi": "Sai thì: lời hứa cho lần sau dùng hiện tại/tương lai, không dùng quá khứ." },
+      { "ja": "うん、ありがとう。じゃあ、ゆきさんもこわさないでね。", "ruby": "うん、ありがとう。じゃあ、ゆきさんもこわさないでね。", "vi": "Ừ, cảm ơn. Vậy Yuki cũng đừng làm hỏng nhé.", "correct": false, "feedback_vi": "Lạc ý: người làm hỏng là bạn, không phải Yuki." }
+    ] }
+  ],
+  "trang_thai": "nhap",
+  "nguoi_bien_soan": "nháp tự động, chờ tác giả duyệt"
+}

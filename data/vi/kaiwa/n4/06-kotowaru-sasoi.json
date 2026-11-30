@@ -1,0 +1,36 @@
+{
+  "id": "kaiwa-n4-kotowaru-sasoi",
+  "level": "N4",
+  "order": 6,
+  "title": "Từ chối lời mời khéo léo",
+  "title_ja": "さそいをことわる",
+  "title_ruby": "さそいをことわる",
+  "scene_vi": "Đồng nghiệp Yamada rủ bạn đi karaoke vào thứ Bảy, nhưng thứ Bảy bạn có ca làm thêm.",
+  "role_vi": "Bạn là bạn đồng nghiệp thân của Yamada (dùng thể thường).",
+  "speakers": [
+    { "id": "p", "name": "やまだ", "name_vi": "Yamada (đồng nghiệp)" },
+    { "id": "u", "name": "あなた", "name_vi": "Bạn" }
+  ],
+  "turns": [
+    { "speaker": "p", "ja": "ミンさん、今度の土曜日、みんなでカラオケに行くんだけど、いっしょに行かない？", "ruby": "ミンさん、今度[こんど]の土曜日[どようび]、みんなでカラオケに行[い]くんだけど、いっしょに行[い]かない？", "vi": "Minh, thứ Bảy tới cả nhóm đi karaoke, cậu đi cùng không?" },
+    { "speaker": "u", "options": [
+      { "ja": "ありがとう。行きたいんだけど、土曜日はバイトがあって…。", "ruby": "ありがとう。行[い]きたいんだけど、土曜日[どようび]はバイトがあって…。", "vi": "Cảm ơn nhé. Tớ muốn đi lắm nhưng thứ Bảy tớ có ca làm thêm...", "correct": true, "feedback_vi": "Đúng: cảm ơn trước, nói muốn đi, rồi nêu lý do để từ chối nhẹ nhàng." },
+      { "ja": "行かない。", "ruby": "行[い]かない。", "vi": "Không đi.", "correct": false, "feedback_vi": "Từ chối cộc lốc, không cảm ơn và không có lý do." },
+      { "ja": "うん、行きたい。でも行けません。", "ruby": "うん、行[い]きたい。でも行[い]けません。", "vi": "Ừ, muốn đi. Nhưng không đi được.", "correct": false, "feedback_vi": "Trộn thể thường và thể lịch sự, và thiếu lý do." }
+    ] },
+    { "speaker": "p", "ja": "そっか、ざんねん。じゃあ、日曜日はどう？", "ruby": "そっか、ざんねん。じゃあ、日曜日[にちようび]はどう？", "vi": "Vậy à, tiếc quá. Thế Chủ nhật thì sao?" },
+    { "speaker": "u", "options": [
+      { "ja": "日曜日は午後ならだいじょうぶだよ。", "ruby": "日曜日[にちようび]は午後[ごご]ならだいじょうぶだよ。", "vi": "Chủ nhật thì buổi chiều tớ được.", "correct": true, "feedback_vi": "Đúng: đề xuất lại thời gian phù hợp bằng ～なら." },
+      { "ja": "日曜日はだめだ。", "ruby": "日曜日[にちようび]はだめだ。", "vi": "Chủ nhật không được.", "correct": false, "feedback_vi": "Từ chối lần hai mà không có lý do hay lựa chọn khác, nghe lạnh lùng." },
+      { "ja": "日曜日はだいじょうぶでしたよ。", "ruby": "日曜日[にちようび]はだいじょうぶでしたよ。", "vi": "Chủ nhật đã được rồi đấy.", "correct": false, "feedback_vi": "Sai thì: hỏi về kế hoạch sắp tới thì không dùng quá khứ でした." }
+    ] },
+    { "speaker": "p", "ja": "じゃあ、日曜日の午後二時に駅で会おう。", "ruby": "じゃあ、日曜日[にちようび]の午後[ごご]二時[にじ]に駅[えき]で会[あ]おう。", "vi": "Vậy 2 giờ chiều Chủ nhật gặp nhau ở ga nhé." },
+    { "speaker": "u", "options": [
+      { "ja": "うん、わかった。二時に駅だね。楽しみにしてるよ。", "ruby": "うん、わかった。二時[にじ]に駅[えき]だね。楽[たの]しみにしてるよ。", "vi": "Ừ, hiểu rồi. 2 giờ ở ga nhé. Tớ mong lắm.", "correct": true, "feedback_vi": "Đúng: xác nhận lại giờ và địa điểm, thêm lời mong chờ." },
+      { "ja": "うん、わかった。二時に駅を会うよ。", "ruby": "うん、わかった。二時[にじ]に駅[えき]を会[あ]うよ。", "vi": "Ừ, hiểu rồi. 2 giờ tớ gặp cái ga.", "correct": false, "feedback_vi": "Sai trợ từ: 会う đi với người (に/と), nơi chốn dùng で." },
+      { "ja": "うん、二時に会おうと思います。駅へは行きません。", "ruby": "うん、二時[にじ]に会[あ]おうと思[おも]います。駅[えき]へは行[い]きません。", "vi": "Ừ, tôi định gặp lúc 2 giờ. Tôi sẽ không đến ga.", "correct": false, "feedback_vi": "Lạc ý: nói không đến ga, mâu thuẫn với lời hẹn." }
+    ] }
+  ],
+  "trang_thai": "nhap",
+  "nguoi_bien_soan": "nháp tự động, chờ tác giả duyệt"
+}

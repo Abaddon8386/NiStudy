@@ -1,0 +1,42 @@
+{
+  "id": "kaiwa-n4-joshi-enkai",
+  "level": "N4",
+  "order": 10,
+  "title": "Mời sếp đi tiệc",
+  "title_ja": "ぶちょうをパーティーにさそう",
+  "title_ruby": "ぶちょうをパーティーにさそう",
+  "scene_vi": "Bạn sắp nghỉ làm thêm ở công ty. Bạn muốn mời trưởng phòng đến tiệc chia tay vào thứ Sáu tuần sau.",
+  "role_vi": "Bạn là nhân viên, nói chuyện với trưởng phòng (dùng kính ngữ).",
+  "speakers": [
+    { "id": "p", "name": "ぶちょう", "name_vi": "Trưởng phòng" },
+    { "id": "u", "name": "あなた", "name_vi": "Bạn" }
+  ],
+  "turns": [
+    { "speaker": "p", "ja": "ミンさん、どうしたの？", "ruby": "ミンさん、どうしたの？", "vi": "Minh, có chuyện gì thế?" },
+    { "speaker": "u", "options": [
+      { "ja": "ぶちょう、今、少しよろしいでしょうか。", "ruby": "ぶちょう、今[いま]、少[すこ]しよろしいでしょうか。", "vi": "Thưa trưởng phòng, bây giờ ngài có rảnh một chút được không ạ?", "correct": true, "feedback_vi": "Đúng: よろしいでしょうか là cách hỏi lịch sự khi muốn xin thời gian của cấp trên." },
+      { "ja": "ぶちょう、今ひまですか。", "ruby": "ぶちょう、今[いま]ひまですか。", "vi": "Trưởng phòng, bây giờ ngài rảnh không?", "correct": false, "feedback_vi": "ひま (rảnh rỗi) nghe như coi cấp trên không bận việc, thiếu tế nhị." },
+      { "ja": "ぶちょう、今ちょっといい？", "ruby": "ぶちょう、今[いま]ちょっといい？", "vi": "Trưởng phòng, giờ được không?", "correct": false, "feedback_vi": "Thể thường quá suồng sã với cấp trên." }
+    ] },
+    { "speaker": "p", "ja": "いいよ。何かな。", "ruby": "いいよ。何[なに]かな。", "vi": "Được. Chuyện gì thế?" },
+    { "speaker": "u", "options": [
+      { "ja": "来週の金曜日に、わかれのパーティーをします。もしよろしければ、ぶちょうもいらっしゃいませんか。", "ruby": "来週[らいしゅう]の金曜日[きんようび]に、わかれのパーティーをします。もしよろしければ、ぶちょうもいらっしゃいませんか。", "vi": "Thứ Sáu tuần sau chúng em tổ chức tiệc chia tay. Nếu được thì trưởng phòng cũng đến dự nhé ạ?", "correct": true, "feedback_vi": "Đúng: いらっしゃる là tôn kính ngữ cho hành động của cấp trên." },
+      { "ja": "来週の金曜日に、パーティーをします。ぶちょうも来てください。", "ruby": "来週[らいしゅう]の金曜日[きんようび]に、パーティーをします。ぶちょうも来[き]てください。", "vi": "Thứ Sáu tuần sau có tiệc. Trưởng phòng cũng đến nhé.", "correct": false, "feedback_vi": "～てください nghe như ra lệnh với cấp trên. Nên mời bằng いらっしゃいませんか." },
+      { "ja": "来週の金曜日に、パーティーをします。ぶちょうもまいりませんか。", "ruby": "来週[らいしゅう]の金曜日[きんようび]に、パーティーをします。ぶちょうもまいりませんか。", "vi": "Thứ Sáu tuần sau có tiệc. Trưởng phòng cũng 'mairu' nhé?", "correct": false, "feedback_vi": "まいる là khiêm nhường ngữ (hạ mình), không dùng cho hành động của cấp trên." }
+    ] },
+    { "speaker": "p", "ja": "金曜日か。何時から？", "ruby": "金曜日[きんようび]か。何時[なんじ]から？", "vi": "Thứ Sáu à. Từ mấy giờ?" },
+    { "speaker": "u", "options": [
+      { "ja": "六時から、駅の近くのレストランで始まります。", "ruby": "六時[ろくじ]から、駅[えき]の近[ちか]くのレストランで始[はじ]まります。", "vi": "Từ 6 giờ ạ, bắt đầu ở nhà hàng gần ga.", "correct": true, "feedback_vi": "Đúng: trả lời giờ và nơi bằng thể lịch sự, 始まります là tự động từ (sự kiện bắt đầu)." },
+      { "ja": "六時から始めるよ。", "ruby": "六時[ろくじ]から始[はじ]めるよ。", "vi": "Bắt đầu từ 6 giờ nhé.", "correct": false, "feedback_vi": "Thể thường với trưởng phòng, và thiếu địa điểm." },
+      { "ja": "六時から、駅の近くのレストランで始まりましたよ。", "ruby": "六時[ろくじ]から、駅[えき]の近[ちか]くのレストランで始[はじ]まりましたよ。", "vi": "Từ 6 giờ, đã bắt đầu ở nhà hàng gần ga rồi.", "correct": false, "feedback_vi": "Sai thì: tiệc chưa diễn ra nên không dùng quá khứ." }
+    ] },
+    { "speaker": "p", "ja": "行きたいけど、その日はおきゃくさんと会うやくそくがあるんだ。", "ruby": "行[い]きたいけど、その日[ひ]はおきゃくさんと会[あ]うやくそくがあるんだ。", "vi": "Tôi muốn đến nhưng hôm đó tôi đã có hẹn gặp khách." },
+    { "speaker": "u", "options": [
+      { "ja": "そうですか。ざんねんです。では、またつぎのときに、ぜひいらっしゃってください。", "ruby": "そうですか。ざんねんです。では、またつぎのときに、ぜひいらっしゃってください。", "vi": "Vậy ạ. Tiếc quá. Lần sau trưởng phòng nhất định đến nhé.", "correct": true, "feedback_vi": "Đúng: thể hiện tiếc nuối và hẹn dịp sau bằng kính ngữ." },
+      { "ja": "そうですか。じゃあ、つぎはぜひ来てください。", "ruby": "そうですか。じゃあ、つぎはぜひ来[き]てください。", "vi": "Vậy ạ. Thế lần sau nhất định đến nhé.", "correct": false, "feedback_vi": "Giọng ra lệnh, thiếu kính ngữ với cấp trên." },
+      { "ja": "そうですか。おきゃくさんに会わなくてもいいですよ。", "ruby": "そうですか。おきゃくさんに会[あ]わなくてもいいですよ。", "vi": "Vậy ạ. Trưởng phòng không cần gặp khách cũng được.", "correct": false, "feedback_vi": "Thiếu tôn trọng: ngụ ý bỏ công việc quan trọng để dự tiệc." }
+    ] }
+  ],
+  "trang_thai": "nhap",
+  "nguoi_bien_soan": "nháp tự động, chờ tác giả duyệt"
+}

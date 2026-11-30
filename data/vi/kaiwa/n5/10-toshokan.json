@@ -1,0 +1,37 @@
+{
+  "id": "kaiwa-n5-toshokan",
+  "level": "N5",
+  "order": 10,
+  "title": "Hỏi giờ mở cửa thư viện",
+  "title_ja": "としょかんで",
+  "title_ruby": "としょかんで",
+  "scene_vi": "Bạn muốn đến thư viện vào cuối tuần nên hỏi nhân viên về giờ mở cửa.",
+  "role_vi": "Bạn là người đến hỏi.",
+  "speakers": [
+    { "id": "p", "name": "かかりの ひと", "name_vi": "Nhân viên thư viện" },
+    { "id": "u", "name": "あなた", "name_vi": "Bạn" }
+  ],
+  "turns": [
+    { "speaker": "p", "ja": "こんにちは。どうしましたか。", "ruby": "こんにちは。どうしましたか。", "vi": "Chào bạn. Bạn cần gì ạ?" },
+    { "speaker": "u", "options": [
+      { "ja": "すみません、としょかんを 何時から 何時までですか。", "ruby": "すみません、としょかんを 何時[なんじ]から 何時[なんじ]までですか。", "vi": "Xin lỗi, thư viện (sai trợ từ) mấy giờ đến mấy giờ?", "correct": false, "feedback_vi": "Chủ đề câu hỏi dùng は: としょかんは ... ですか." },
+      { "ja": "すみません、としょかんは 何時から 何時までですか。", "ruby": "すみません、としょかんは 何時[なんじ]から 何時[なんじ]までですか。", "vi": "Xin lỗi, thư viện mở từ mấy giờ đến mấy giờ ạ?", "correct": true, "feedback_vi": "Đúng: 何時から 何時まで hỏi khoảng giờ mở cửa." },
+      { "ja": "すみません、としょかんは いくらですか。", "ruby": "すみません、としょかんは いくらですか。", "vi": "Xin lỗi, thư viện giá bao nhiêu?", "correct": false, "feedback_vi": "Lạc ý: bạn muốn biết giờ mở cửa, không phải giá." }
+    ] },
+    { "speaker": "p", "ja": "午前 九時から 午後 八時までです。", "ruby": "午前[ごぜん] 九時[くじ]から 午後[ごご] 八時[はちじ]までです。", "vi": "Từ 9 giờ sáng đến 8 giờ tối." },
+    { "speaker": "u", "options": [
+      { "ja": "どようびも あいて いません。", "ruby": "どようびも あいて いません。", "vi": "Thứ Bảy cũng không mở cửa.", "correct": false, "feedback_vi": "Đây là câu khẳng định (phủ định), không phải câu hỏi; cần hỏi: どようびも あいて いますか." },
+      { "ja": "どようびも あいて いましたか。", "ruby": "どようびも あいて いましたか。", "vi": "Thứ bảy đã mở cửa chưa?", "correct": false, "feedback_vi": "Sai thì: bạn muốn biết thứ bảy sắp tới, không phải đã qua." },
+      { "ja": "どようびも あいて いますか。", "ruby": "どようびも あいて いますか。", "vi": "Thứ bảy cũng mở cửa không ạ?", "correct": true, "feedback_vi": "Đúng: 〜て います hỏi trạng thái đang mở, も nghĩa là 'cũng'." }
+    ] },
+    { "speaker": "p", "ja": "どようびは 午後 五時までです。にちようびは 休みです。", "ruby": "どようびは 午後[ごご] 五時[ごじ]までです。にちようびは 休[やす]みです。", "vi": "Thứ bảy mở đến 5 giờ chiều. Chủ nhật nghỉ." },
+    { "speaker": "u", "options": [
+      { "ja": "じゃ、どようびの ごご 六時に 行きます。", "ruby": "じゃ、どようびの ごご 六時[ろくじ]に 行[い]きます。", "vi": "Vậy thứ bảy 6 giờ chiều tôi sẽ đến.", "correct": false, "feedback_vi": "Thư viện đóng lúc 5 giờ nên 6 giờ không vào được." },
+      { "ja": "じゃ、にちようびの ごご 四時に 行きます。", "ruby": "じゃ、にちようびの ごご 四時[よじ]に 行[い]きます。", "vi": "Vậy chủ nhật 4 giờ chiều tôi sẽ đến.", "correct": false, "feedback_vi": "Chủ nhật thư viện nghỉ." },
+      { "ja": "じゃ、どようびの ごご 四時に 行きます。", "ruby": "じゃ、どようびの ごご 四時[よじ]に 行[い]きます。", "vi": "Vậy thứ bảy 4 giờ chiều tôi sẽ đến.", "correct": true, "feedback_vi": "Đúng: thứ bảy, 4 giờ chiều vẫn còn mở." }
+    ] },
+    { "speaker": "p", "ja": "はい、ぜひ 来て ください。", "ruby": "はい、ぜひ 来[き]て ください。", "vi": "Vâng, mời bạn đến nhé." }
+  ],
+  "trang_thai": "nhap",
+  "nguoi_bien_soan": "nháp tự động, chờ tác giả duyệt"
+}

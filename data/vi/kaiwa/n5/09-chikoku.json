@@ -1,0 +1,37 @@
+{
+  "id": "kaiwa-n5-chikoku",
+  "level": "N5",
+  "order": 9,
+  "title": "Nói với thầy giáo khi đến muộn",
+  "title_ja": "ちこく",
+  "title_ruby": "ちこく",
+  "scene_vi": "Sáng nay tàu không đến nên bạn vào lớp muộn. Thầy giáo nói chuyện với bạn.",
+  "role_vi": "Bạn là học sinh.",
+  "speakers": [
+    { "id": "p", "name": "せんせい", "name_vi": "Thầy giáo" },
+    { "id": "u", "name": "あなた", "name_vi": "Bạn" }
+  ],
+  "turns": [
+    { "speaker": "p", "ja": "あ、おそいですね。どうしましたか。", "ruby": "あ、おそいですね。どうしましたか。", "vi": "Ồ, em đến muộn nhỉ. Có chuyện gì vậy?" },
+    { "speaker": "u", "options": [
+      { "ja": "おそく なって ごめん。電車が 来なかった。", "ruby": "おそく なって ごめん。電車[でんしゃ]が 来[こ]なかった。", "vi": "Xin lỗi nhé. Tàu không tới.", "correct": false, "feedback_vi": "Dùng thể thân mật với thầy là thất lễ. Dùng ごめんなさい / すみません và thể ます." },
+      { "ja": "おそく なって ありがとうございます。電車が 来ませんでした。", "ruby": "おそく なって ありがとうございます。電車[でんしゃ]が 来[き]ませんでした。", "vi": "Cảm ơn vì em đến muộn. Tàu không tới.", "correct": false, "feedback_vi": "Nhầm lời xin lỗi với lời cảm ơn. Xin lỗi dùng すみません." },
+      { "ja": "おそく なって すみません。電車が 来ませんでした。", "ruby": "おそく なって すみません。電車[でんしゃ]が 来[き]ませんでした。", "vi": "Em xin lỗi vì đến muộn. Tàu không tới ạ.", "correct": true, "feedback_vi": "Đúng: xin lỗi bằng すみません rồi nêu lý do thể lịch sự, thì quá khứ." }
+    ] },
+    { "speaker": "p", "ja": "そうですか。じゅぎょうは 九時からですよ。", "ruby": "そうですか。じゅぎょうは 九時[くじ]からですよ。", "vi": "Vậy à. Giờ học bắt đầu từ 9 giờ đấy." },
+    { "speaker": "u", "options": [
+      { "ja": "はい、わかりました。きのうは はやく 来ます。", "ruby": "はい、わかりました。きのうは はやく 来[き]ます。", "vi": "Vâng. Hôm qua em sẽ đến sớm.", "correct": false, "feedback_vi": "Sai thì: きのう là hôm qua, không đi với 来ます." },
+      { "ja": "はい、わかりました。あしたは はやく 来ました。", "ruby": "はい、わかりました。あしたは はやく 来[き]ました。", "vi": "Vâng. Ngày mai em đã đến sớm.", "correct": false, "feedback_vi": "Sai thì: あした là ngày mai, dùng 来ます." },
+      { "ja": "はい、わかりました。あしたは はやく 来ます。", "ruby": "はい、わかりました。あしたは はやく 来[き]ます。", "vi": "Vâng. Ngày mai em sẽ đến sớm.", "correct": true, "feedback_vi": "Đúng: あした đi với thì tương lai/hiện tại 来ます." }
+    ] },
+    { "speaker": "p", "ja": "じゃあ、せきに すわって ください。きょうは 二十ページです。", "ruby": "じゃあ、せきに すわって ください。きょうは 二十[にじゅう]ページです。", "vi": "Vậy em ngồi vào chỗ đi. Hôm nay học trang 20." },
+    { "speaker": "u", "options": [
+      { "ja": "いいえ、二十ページです。", "ruby": "いいえ、二十[にじゅう]ページです。", "vi": "Không, là trang 20.", "correct": false, "feedback_vi": "いいえ là phủ định, không hợp khi bạn xác nhận lại." },
+      { "ja": "はい、二十ページでした。", "ruby": "はい、二十[にじゅう]ページでした。", "vi": "Vâng, đã là trang 20.", "correct": false, "feedback_vi": "Sai thì: nói về hôm nay nên dùng です." },
+      { "ja": "はい、二十ページですね。わかりました。", "ruby": "はい、二十[にじゅう]ページですね。わかりました。", "vi": "Vâng, trang 20 ạ. Em hiểu rồi.", "correct": true, "feedback_vi": "Đúng: nhắc lại thông tin bằng ですね để xác nhận." }
+    ] },
+    { "speaker": "p", "ja": "では、はじめましょう。", "ruby": "では、はじめましょう。", "vi": "Vậy chúng ta bắt đầu thôi." }
+  ],
+  "trang_thai": "nhap",
+  "nguoi_bien_soan": "nháp tự động, chờ tác giả duyệt"
+}

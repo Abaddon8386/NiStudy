@@ -1,0 +1,42 @@
+{
+  "id": "kaiwa-n4-gomi-bunbetsu",
+  "level": "N4",
+  "order": 9,
+  "title": "Hỏi bạn cách phân loại rác",
+  "title_ja": "ごみのだしかた",
+  "title_ruby": "ごみのだしかた",
+  "scene_vi": "Bạn mới chuyển đến Nhật. Bạn cầm một chai nhựa rỗng và không biết vứt thế nào, gặp bạn Sato ở sảnh chung cư.",
+  "role_vi": "Bạn là người mới chuyển đến, nói chuyện với bạn thân (dùng thể thường).",
+  "speakers": [
+    { "id": "p", "name": "さとう", "name_vi": "Bạn Sato" },
+    { "id": "u", "name": "あなた", "name_vi": "Bạn" }
+  ],
+  "turns": [
+    { "speaker": "p", "ja": "ミンさん、ごみを持ってどうしたの？", "ruby": "ミンさん、ごみを持[も]ってどうしたの？", "vi": "Minh, cậu cầm rác làm gì thế?" },
+    { "speaker": "u", "options": [
+      { "ja": "このペットボトル、どこにすてたらいいか、わかる？", "ruby": "このペットボトル、どこにすてたらいいか、わかる？", "vi": "Cái chai nhựa này, cậu biết nên vứt ở đâu không?", "correct": true, "feedback_vi": "Đúng: ～たらいいか、わかる？ là cách hỏi xin lời khuyên thân mật." },
+      { "ja": "このペットボトルは、どこをすてるの？", "ruby": "このペットボトルは、どこをすてるの？", "vi": "Cái chai nhựa này, vứt (sai trợ từ) đâu?", "correct": false, "feedback_vi": "Sai trợ từ: hỏi nơi chốn không dùng を. Nên hỏi どこにすてればいいの？" },
+      { "ja": "このペットボトルは、あした、もらうの？", "ruby": "このペットボトルは、あした、もらうの？", "vi": "Cái chai nhựa này, ngày mai cậu nhận à?", "correct": false, "feedback_vi": "Lạc ý: bạn đang hỏi nơi vứt, không phải chuyện nhận đồ." }
+    ] },
+    { "speaker": "p", "ja": "ああ、それはラベルとキャップをはずして、水でちょっとあらってから、青いふくろに入れるんだよ。", "ruby": "ああ、それはラベルとキャップをはずして、水[みず]でちょっとあらってから、青[あお]いふくろに入[い]れるんだよ。", "vi": "À, cái đó thì bóc nhãn và tháo nắp, rửa sơ bằng nước rồi bỏ vào túi màu xanh." },
+    { "speaker": "u", "options": [
+      { "ja": "ラベルもキャップもはずすの？めんどうだね。", "ruby": "ラベルもキャップもはずすの？めんどうだね。", "vi": "Cả nhãn lẫn nắp đều phải tháo à? Phiền thật nhỉ.", "correct": true, "feedback_vi": "Đúng: ～も～も liệt kê hai thứ, hỏi lại để xác nhận." },
+      { "ja": "ラベルもキャップをはずすの？", "ruby": "ラベルもキャップをはずすの？", "vi": "Cả nhãn cũng nắp tháo à?", "correct": false, "feedback_vi": "Sai trợ từ: dùng ～も～も (hoặc ～と～を), không trộn も với を." },
+      { "ja": "ラベルもキャップもはずしたの？めんどうだったね。", "ruby": "ラベルもキャップもはずしたの？めんどうだったね。", "vi": "Cả nhãn lẫn nắp đã tháo rồi à? Phiền thật đấy.", "correct": false, "feedback_vi": "Sai thì: bạn mới nghe hướng dẫn nên hỏi việc phải làm, không phải việc đã làm." }
+    ] },
+    { "speaker": "p", "ja": "うん。キャップはべつの日に、プラスチックのごみとして出すんだ。", "ruby": "うん。キャップはべつの日[ひ]に、プラスチックのごみとして出[だ]すんだ。", "vi": "Ừ. Nắp thì ngày khác bỏ chung với rác nhựa." },
+    { "speaker": "u", "options": [
+      { "ja": "そうなんだ。じゃあ、プラスチックは何曜日に出せばいいの？", "ruby": "そうなんだ。じゃあ、プラスチックは何曜日[なんようび]に出[だ]せばいいの？", "vi": "Ra vậy. Thế rác nhựa thì bỏ vào thứ mấy là được?", "correct": true, "feedback_vi": "Đúng: ～ばいいの？ để hỏi nên làm khi nào." },
+      { "ja": "そうなんだ。じゃあ、プラスチックは何曜日が出せばいいの？", "ruby": "そうなんだ。じゃあ、プラスチックは何曜日[なんようび]が出[だ]せばいいの？", "vi": "Ra vậy. Thế rác nhựa thì thứ mấy bỏ là được?", "correct": false, "feedback_vi": "Sai trợ từ: ngày trong tuần đi với に (何曜日に出す)." },
+      { "ja": "そうなんだ。じゃあ、プラスチックは何曜日に出したの？", "ruby": "そうなんだ。じゃあ、プラスチックは何曜日[なんようび]に出[だ]したの？", "vi": "Ra vậy. Thế rác nhựa cậu đã bỏ vào thứ mấy?", "correct": false, "feedback_vi": "Sai thì: bạn hỏi cách làm từ giờ, không hỏi chuyện đã làm." }
+    ] },
+    { "speaker": "p", "ja": "水曜日だよ。朝八時までに出さないとだめだよ。", "ruby": "水曜日[すいようび]だよ。朝[あさ]八時[はちじ]までに出[だ]さないとだめだよ。", "vi": "Thứ Tư. Phải bỏ trước 8 giờ sáng, không thì không được đâu." },
+    { "speaker": "u", "options": [
+      { "ja": "八時までに出すんだね。わかった。ありがとう、たすかったよ。", "ruby": "八時[はちじ]までに出[だ]すんだね。わかった。ありがとう、たすかったよ。", "vi": "Phải bỏ trước 8 giờ nhỉ. Hiểu rồi. Cảm ơn, cậu giúp tớ nhiều quá.", "correct": true, "feedback_vi": "Đúng: nhắc lại hạn chót để chắc chắn rồi cảm ơn." },
+      { "ja": "八時までに出さなくてもいいんだね。", "ruby": "八時[はちじ]までに出[だ]さなくてもいいんだね。", "vi": "Không cần bỏ trước 8 giờ cũng được nhỉ.", "correct": false, "feedback_vi": "Hiểu ngược: ～ないとだめ nghĩa là bắt buộc phải làm." },
+      { "ja": "八時からだね。わかった。", "ruby": "八時[はちじ]からだね。わかった。", "vi": "Từ 8 giờ nhỉ. Hiểu rồi.", "correct": false, "feedback_vi": "Nhầm: までに là 'trước/chậm nhất', không phải 'bắt đầu từ'." }
+    ] }
+  ],
+  "trang_thai": "nhap",
+  "nguoi_bien_soan": "nháp tự động, chờ tác giả duyệt"
+}

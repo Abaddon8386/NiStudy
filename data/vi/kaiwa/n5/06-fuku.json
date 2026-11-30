@@ -1,0 +1,42 @@
+{
+  "id": "kaiwa-n5-fuku",
+  "level": "N5",
+  "order": 6,
+  "title": "Hỏi giá và mua quần áo",
+  "title_ja": "ようふくを かう",
+  "title_ruby": "ようふくを かう",
+  "scene_vi": "Bạn vào một cửa hàng quần áo để tìm một chiếc áo thun.",
+  "role_vi": "Bạn là khách hàng.",
+  "speakers": [
+    { "id": "p", "name": "てんいん", "name_vi": "Nhân viên" },
+    { "id": "u", "name": "あなた", "name_vi": "Bạn" }
+  ],
+  "turns": [
+    { "speaker": "p", "ja": "いらっしゃいませ。なにか さがして いますか。", "ruby": "いらっしゃいませ。なにか さがして いますか。", "vi": "Xin mời. Bạn đang tìm gì không?" },
+    { "speaker": "u", "options": [
+      { "ja": "白いTシャツを さがして います。", "ruby": "白[しろ]い Tシャツを さがして います。", "vi": "Tôi đang tìm một chiếc áo thun trắng.", "correct": true, "feedback_vi": "Đúng: N を さがして います là đang tìm cái gì." },
+      { "ja": "白いTシャツが さがして います。", "ruby": "白[しろ]い Tシャツが さがして います。", "vi": "Áo thun trắng đang tìm (sai trợ từ).", "correct": false, "feedback_vi": "Đối tượng của さがす dùng を, không dùng が." },
+      { "ja": "白いTシャツは すきです。", "ruby": "白[しろ]い Tシャツは すきです。", "vi": "Tôi thích áo thun trắng.", "correct": false, "feedback_vi": "Lạc ý: nhân viên hỏi bạn đang tìm gì, không hỏi bạn thích gì." }
+    ] },
+    { "speaker": "p", "ja": "これは どうですか。三千円です。", "ruby": "これは どうですか。三千[さんぜん]円[えん]です。", "vi": "Cái này thì sao? 3.000 yên." },
+    { "speaker": "u", "options": [
+      { "ja": "ちょっと 高いですね。もう すこし やすいは ありますか。", "ruby": "ちょっと 高[たか]いですね。もう すこし やすいは ありますか。", "vi": "Hơi đắt. Có cái rẻ hơn một chút không? (thiếu の)", "correct": false, "feedback_vi": "Tính từ đứng một mình không làm danh từ. Cần やすいの (cái rẻ)." },
+      { "ja": "ちょっと 高いですね。もう すこし 高いのは ありますか。", "ruby": "ちょっと 高[たか]いですね。もう すこし 高[たか]いのは ありますか。", "vi": "Hơi đắt. Có cái đắt hơn một chút không?", "correct": false, "feedback_vi": "Ngược ý: bạn vừa nói đắt nên cần hỏi cái rẻ hơn." },
+      { "ja": "ちょっと 高いですね。もう すこし やすいのは ありますか。", "ruby": "ちょっと 高[たか]いですね。もう すこし やすいのは ありますか。", "vi": "Hơi đắt. Có cái rẻ hơn một chút không?", "correct": true, "feedback_vi": "Đúng: tính từ + の thay danh từ, nối ý từ lời nói đắt." }
+    ] },
+    { "speaker": "p", "ja": "こちらは 二千円です。いろは あおも ありますよ。", "ruby": "こちらは 二千[にせん]円[えん]です。いろは あおも ありますよ。", "vi": "Cái này 2.000 yên. Có cả màu xanh nữa." },
+    { "speaker": "u", "options": [
+      { "ja": "あおを 見て ください。", "ruby": "あおを 見[み]て ください。", "vi": "Hãy nhìn màu xanh đi.", "correct": false, "feedback_vi": "見て ください là nhờ họ nhìn. Muốn xem thì nhờ 見せて ください." },
+      { "ja": "あおが 見せて ください。", "ruby": "あおが 見[み]せて ください。", "vi": "Màu xanh cho xem (sai trợ từ).", "correct": false, "feedback_vi": "N を 見せて ください, dùng を không dùng が." },
+      { "ja": "あおを 見せて ください。", "ruby": "あおを 見[み]せて ください。", "vi": "Cho tôi xem màu xanh.", "correct": true, "feedback_vi": "Đúng: 見せて ください là nhờ cho xem." }
+    ] },
+    { "speaker": "p", "ja": "はい、どうぞ。これは どうですか。", "ruby": "はい、どうぞ。これは どうですか。", "vi": "Của bạn đây. Cái này thì sao?" },
+    { "speaker": "u", "options": [
+      { "ja": "いいね。これ ちょうだい。", "ruby": "いいね。これ ちょうだい。", "vi": "Được đấy. Cho mình cái này.", "correct": false, "feedback_vi": "Quá thân mật với nhân viên. Dùng いいですね。これを ください." },
+      { "ja": "いいですね。これは ください。", "ruby": "いいですね。これは ください。", "vi": "Hay đấy. Cái này thì cho tôi.", "correct": false, "feedback_vi": "Chốt mua món này: これを ください." },
+      { "ja": "いいですね。これを ください。", "ruby": "いいですね。これを ください。", "vi": "Hay đấy. Cho tôi cái này.", "correct": true, "feedback_vi": "Đúng: lịch sự và là cách mua hàng chuẩn." }
+    ] }
+  ],
+  "trang_thai": "nhap",
+  "nguoi_bien_soan": "nháp tự động, chờ tác giả duyệt"
+}

@@ -1,0 +1,42 @@
+{
+  "id": "kaiwa-n4-yanushi-eakon",
+  "level": "N4",
+  "order": 11,
+  "title": "Nhờ chủ nhà sửa máy lạnh",
+  "title_ja": "おおやさんにエアコンをなおしてもらう",
+  "title_ruby": "おおやさんにエアコンをなおしてもらう",
+  "scene_vi": "Máy lạnh trong phòng bạn hỏng từ tối hôm kia. Trời nóng nên bạn gọi điện cho chủ nhà.",
+  "role_vi": "Bạn là người thuê nhà, nói chuyện với chủ nhà.",
+  "speakers": [
+    { "id": "p", "name": "おおや", "name_vi": "Chủ nhà" },
+    { "id": "u", "name": "あなた", "name_vi": "Bạn" }
+  ],
+  "turns": [
+    { "speaker": "p", "ja": "はい、おおやです。", "ruby": "はい、おおやです。", "vi": "Vâng, chủ nhà đây." },
+    { "speaker": "u", "options": [
+      { "ja": "もしもし、にかいのミンです。エアコンがうごかなくて、すずしくならないんです。", "ruby": "もしもし、にかいのミンです。エアコンがうごかなくて、すずしくならないんです。", "vi": "A lô, Minh ở tầng hai đây ạ. Máy lạnh không chạy nên phòng không mát được.", "correct": true, "feedback_vi": "Đúng: tự giới thiệu rồi nêu rõ vấn đề." },
+      { "ja": "もしもし、ミンです。エアコンをこわしました。", "ruby": "もしもし、ミンです。エアコンをこわしました。", "vi": "A lô, Minh đây. Tôi đã làm hỏng máy lạnh.", "correct": false, "feedback_vi": "Nghĩa sai: bạn không làm hỏng mà nó tự hỏng. Nên nói うごかない/こわれている." },
+      { "ja": "もしもし、ミンさんです。エアコンがうごきません。なおしてください。", "ruby": "もしもし、ミンさんです。エアコンがうごきません。なおしてください。", "vi": "A lô, tôi là anh Minh. Máy lạnh không chạy. Hãy sửa đi.", "correct": false, "feedback_vi": "Không thêm さん vào tên mình, và ～てください hơi cộc với chủ nhà." }
+    ] },
+    { "speaker": "p", "ja": "ああ、ミンさん。いつからうごかないの？", "ruby": "ああ、ミンさん。いつからうごかないの？", "vi": "À, Minh. Nó không chạy từ khi nào?" },
+    { "speaker": "u", "options": [
+      { "ja": "おとといの夜からなんです。風がぜんぜん出ないんです。", "ruby": "おとといの夜[よる]からなんです。風[かぜ]がぜんぜん出[で]ないんです。", "vi": "Từ tối hôm kia ạ. Hoàn toàn không có gió thổi ra.", "correct": true, "feedback_vi": "Đúng: trả lời đúng câu hỏi 'từ khi nào' bằng ～から." },
+      { "ja": "おとといの夜からうごかないでした。", "ruby": "おとといの夜[よる]からうごかないでした。", "vi": "Từ tối hôm kia nó đã không chạy.", "correct": false, "feedback_vi": "Sai chia thì: quá khứ phủ định là うごきませんでした/うごかなかった. Ở đây máy vẫn đang hỏng." },
+      { "ja": "さっきからずっとうごいていますよ。", "ruby": "さっきからずっとうごいていますよ。", "vi": "Từ nãy đến giờ nó vẫn chạy mà.", "correct": false, "feedback_vi": "Mâu thuẫn: máy hỏng nên không chạy." }
+    ] },
+    { "speaker": "p", "ja": "そうか。あつい日だから、こまるね。あした、しゅうりのひとをよんでおくよ。何時ごろがいい？", "ruby": "そうか。あつい日[ひ]だから、こまるね。あした、しゅうりのひとをよんでおくよ。何時[なんじ]ごろがいい？", "vi": "Vậy à. Trời nóng nên khổ nhỉ. Mai tôi sẽ gọi thợ sửa trước. Khoảng mấy giờ thì tiện?" },
+    { "speaker": "u", "options": [
+      { "ja": "ありがとうございます。午後ならうちにいますので、いつでもだいじょうぶです。", "ruby": "ありがとうございます。午後[ごご]ならうちにいますので、いつでもだいじょうぶです。", "vi": "Em cảm ơn ạ. Buổi chiều em ở nhà nên lúc nào cũng được ạ.", "correct": true, "feedback_vi": "Đúng: cảm ơn, nêu khung giờ và lý do bằng ので." },
+      { "ja": "午後ならうちにいますから、いつでもこいよ。", "ruby": "午後[ごご]ならうちにいますから、いつでもこいよ。", "vi": "Buổi chiều tôi ở nhà nên lúc nào cũng đến đi.", "correct": false, "feedback_vi": "こいよ là lời ra lệnh thân mật, rất bất lịch sự với chủ nhà." },
+      { "ja": "午後ならうちにいないので、いつでもだいじょうぶです。", "ruby": "午後[ごご]ならうちにいないので、いつでもだいじょうぶです。", "vi": "Buổi chiều em không ở nhà nên lúc nào cũng được.", "correct": false, "feedback_vi": "Mâu thuẫn: thợ cần có người ở nhà, nên lý do 'không ở nhà' không khớp." }
+    ] },
+    { "speaker": "p", "ja": "わかった。じゃあ、あしたの午後にしゅうりのひとに行ってもらうね。そのとき、うちにいてくれる？", "ruby": "わかった。じゃあ、あしたの午後[ごご]にしゅうりのひとに行[い]ってもらうね。そのとき、うちにいてくれる？", "vi": "Được rồi. Vậy chiều mai tôi nhờ thợ qua nhé. Lúc đó em ở nhà được không?" },
+    { "speaker": "u", "options": [
+      { "ja": "はい、うちにいますので、おねがいします。", "ruby": "はい、うちにいますので、おねがいします。", "vi": "Vâng, em sẽ ở nhà, xin nhờ ông ạ.", "correct": true, "feedback_vi": "Đúng: xác nhận và nhờ lại lịch sự." },
+      { "ja": "はい、いてくださいます。", "ruby": "はい、いてくださいます。", "vi": "Vâng, (ông) ở lại cho em.", "correct": false, "feedback_vi": "くださる là chủ nhà làm cho bạn. Người ở nhà là bạn nên không dùng." },
+      { "ja": "はい、うちにいてあげます。", "ruby": "はい、うちにいてあげます。", "vi": "Vâng, tôi sẽ ở nhà cho ông.", "correct": false, "feedback_vi": "～てあげる như ban ơn, không hợp với chủ nhà." }
+    ] }
+  ],
+  "trang_thai": "nhap",
+  "nguoi_bien_soan": "nháp tự động, chờ tác giả duyệt"
+}

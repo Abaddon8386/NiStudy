@@ -1,0 +1,37 @@
+{
+  "id": "kaiwa-n5-konbini",
+  "level": "N5",
+  "order": 1,
+  "title": "Mua đồ ở cửa hàng tiện lợi",
+  "title_ja": "コンビニで",
+  "title_ruby": "コンビニで",
+  "scene_vi": "Bạn đã chọn xong cơm hộp và đang thanh toán ở quầy của cửa hàng tiện lợi.",
+  "role_vi": "Bạn là khách hàng.",
+  "speakers": [
+    { "id": "p", "name": "てんいん", "name_vi": "Nhân viên" },
+    { "id": "u", "name": "あなた", "name_vi": "Bạn" }
+  ],
+  "turns": [
+    { "speaker": "p", "ja": "いらっしゃいませ。おはしは いりますか。", "ruby": "いらっしゃいませ。おはしは いりますか。", "vi": "Xin mời quý khách. Bạn có cần đũa không?" },
+    { "speaker": "u", "options": [
+      { "ja": "いいえ、おねがいします。", "ruby": "いいえ、おねがいします。", "vi": "Không, nhờ bạn.", "correct": false, "feedback_vi": "Mâu thuẫn: いいえ là từ chối nhưng おねがいします lại là nhờ làm giúp." },
+      { "ja": "はい、おねがいします。", "ruby": "はい、おねがいします。", "vi": "Vâng, nhờ bạn.", "correct": true, "feedback_vi": "Đúng: はい trả lời câu hỏi có/không, おねがいします là cách nhận lịch sự." },
+      { "ja": "おはしを いります。", "ruby": "おはしを いります。", "vi": "Tôi cần đũa (sai trợ từ).", "correct": false, "feedback_vi": "いる (cần) đi với が/は, không dùng を. Và nên trả lời はい/いいえ trước." }
+    ] },
+    { "speaker": "p", "ja": "はい、どうぞ。ぜんぶで 四百五十円です。", "ruby": "はい、どうぞ。ぜんぶで 四百五十[よんひゃくごじゅう]円[えん]です。", "vi": "Của bạn đây. Tổng cộng 450 yên." },
+    { "speaker": "u", "options": [
+      { "ja": "五百円を ください。", "ruby": "五百[ごひゃく]円[えん]を ください。", "vi": "Cho tôi 500 yên.", "correct": false, "feedback_vi": "N を ください là xin cái gì đó. Ở đây bạn đưa tiền, không phải xin tiền." },
+      { "ja": "五百円で おねがいします。", "ruby": "五百[ごひゃく]円[えん]で おねがいします。", "vi": "Tôi trả bằng 500 yên.", "correct": true, "feedback_vi": "Đúng: で chỉ phương tiện/cách trả, 五百円で おねがいします là câu thanh toán quen thuộc." },
+      { "ja": "五百円は いくらですか。", "ruby": "五百[ごひゃく]円[えん]は いくらですか。", "vi": "500 yên là bao nhiêu?", "correct": false, "feedback_vi": "Lạc ý: nhân viên đã báo giá rồi, lúc này cần nói bạn trả bằng tiền nào." }
+    ] },
+    { "speaker": "p", "ja": "五百円ですね。五十円の おつりです。ふくろは いりますか。", "ruby": "五百[ごひゃく]円[えん]ですね。五十[ごじゅう]円[えん]の おつりです。ふくろは いりますか。", "vi": "500 yên nhé. Tiền thối 50 yên. Bạn có cần túi không?" },
+    { "speaker": "u", "options": [
+      { "ja": "いいえ、ふくろを いりません。", "ruby": "いいえ、ふくろを いりません。", "vi": "Không, tôi không cần túi (sai trợ từ).", "correct": false, "feedback_vi": "いる đi với は/が (ふくろは いりません), không dùng を." },
+      { "ja": "ふくろは いくらですか。", "ruby": "ふくろは いくらですか。", "vi": "Cái túi giá bao nhiêu?", "correct": false, "feedback_vi": "Không trả lời câu hỏi có/không của nhân viên. Cần nói いります hoặc いりません." },
+      { "ja": "いいえ、いりません。", "ruby": "いいえ、いりません。", "vi": "Không, tôi không cần.", "correct": true, "feedback_vi": "Đúng: trả lời ngắn いいえ、いりません là tự nhiên nhất." }
+    ] },
+    { "speaker": "p", "ja": "ありがとうございました。また どうぞ。", "ruby": "ありがとうございました。また どうぞ。", "vi": "Cảm ơn quý khách. Mời quý khách lại ghé." }
+  ],
+  "trang_thai": "nhap",
+  "nguoi_bien_soan": "nháp tự động, chờ tác giả duyệt"
+}

@@ -1,0 +1,37 @@
+{
+  "id": "kaiwa-n5-kippu",
+  "level": "N5",
+  "order": 5,
+  "title": "Mua vé tàu",
+  "title_ja": "きっぷを かう",
+  "title_ruby": "きっぷを かう",
+  "scene_vi": "Bạn mua vé tàu đi Asakusa ở quầy bán vé của ga.",
+  "role_vi": "Bạn là hành khách.",
+  "speakers": [
+    { "id": "p", "name": "えきいん", "name_vi": "Nhân viên ga" },
+    { "id": "u", "name": "あなた", "name_vi": "Bạn" }
+  ],
+  "turns": [
+    { "speaker": "p", "ja": "いらっしゃいませ。どこまで ですか。", "ruby": "いらっしゃいませ。どこまで ですか。", "vi": "Xin mời. Bạn đi đến đâu ạ?" },
+    { "speaker": "u", "options": [
+      { "ja": "あさくさで 一まい ください。", "ruby": "あさくさで 一[いち]まい ください。", "vi": "Cho tôi một vé ở Asakusa.", "correct": false, "feedback_vi": "で chỉ nơi diễn ra hành động. Điểm đến dùng まで." },
+      { "ja": "あさくさまで 一まい ください。", "ruby": "あさくさまで 一[いち]まい ください。", "vi": "Cho tôi một vé đến Asakusa.", "correct": true, "feedback_vi": "Đúng: 地名まで chỉ điểm đến, 一まい là đếm vé." },
+      { "ja": "あさくさから 一まい ください。", "ruby": "あさくさから 一[いち]まい ください。", "vi": "Cho tôi một vé từ Asakusa.", "correct": false, "feedback_vi": "から là điểm xuất phát, nhưng người kia hỏi bạn đi đến đâu." }
+    ] },
+    { "speaker": "p", "ja": "三百六十円です。", "ruby": "三百六十[さんびゃくろくじゅう]円[えん]です。", "vi": "360 yên." },
+    { "speaker": "u", "options": [
+      { "ja": "千円を ください。", "ruby": "千[せん]円[えん]を ください。", "vi": "Cho tôi 1.000 yên.", "correct": false, "feedback_vi": "ください là xin nhận. Bạn đang đưa tiền nên dùng で おねがいします." },
+      { "ja": "千円は いくらですか。", "ruby": "千[せん]円[えん]は いくらですか。", "vi": "1.000 yên là bao nhiêu?", "correct": false, "feedback_vi": "Lạc ý: giá đã được báo rồi, chỉ cần nói bạn trả bằng tiền nào." },
+      { "ja": "千円で おねがいします。", "ruby": "千[せん]円[えん]で おねがいします。", "vi": "Tôi trả bằng tờ 1.000 yên.", "correct": true, "feedback_vi": "Đúng: で chỉ phương tiện trả tiền." }
+    ] },
+    { "speaker": "p", "ja": "六百四十円の おつりです。ごばんせんから でます。", "ruby": "六百四十[ろっぴゃくよんじゅう]円[えん]の おつりです。ごばんせんから でます。", "vi": "Tiền thối 640 yên. Tàu chạy từ sân ga số 5." },
+    { "speaker": "u", "options": [
+      { "ja": "すみません、ごばんせんは いつですか。", "ruby": "すみません、ごばんせんは いつですか。", "vi": "Xin lỗi, sân ga số 5 là khi nào?", "correct": false, "feedback_vi": "いつ hỏi thời điểm. Hỏi vị trí dùng どこ." },
+      { "ja": "すみません、ごばんせんが どこですか。", "ruby": "すみません、ごばんせんが どこですか。", "vi": "Sân ga số 5 (sai trợ từ) ở đâu?", "correct": false, "feedback_vi": "Hỏi vị trí thường dùng N は どこですか." },
+      { "ja": "すみません、ごばんせんは どこですか。", "ruby": "すみません、ごばんせんは どこですか。", "vi": "Xin lỗi, sân ga số 5 ở đâu ạ?", "correct": true, "feedback_vi": "Đúng: N は どこですか để hỏi vị trí." }
+    ] },
+    { "speaker": "p", "ja": "あの かいだんを 上がって、左ですよ。", "ruby": "あの かいだんを 上[あ]がって、左[ひだり]ですよ。", "vi": "Bạn lên cầu thang kia, bên trái nhé." }
+  ],
+  "trang_thai": "nhap",
+  "nguoi_bien_soan": "nháp tự động, chờ tác giả duyệt"
+}

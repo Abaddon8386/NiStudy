@@ -1,0 +1,41 @@
+{
+  "id": "kaiwa-n4-basu-michi",
+  "level": "N4",
+  "order": 12,
+  "title": "Hỏi đường đi bằng xe buýt",
+  "title_ja": "バスでびょういんへ",
+  "title_ruby": "バスでびょういんへ",
+  "scene_vi": "Bạn đứng trước nhà ga và muốn đến bệnh viện Sakura bằng xe buýt. Bạn hỏi một người qua đường.",
+  "role_vi": "Bạn là người hỏi đường.",
+  "speakers": [
+    { "id": "p", "name": "とおりすがりのひと", "name_vi": "Người qua đường" },
+    { "id": "u", "name": "あなた", "name_vi": "Bạn" }
+  ],
+  "turns": [
+    { "speaker": "u", "options": [
+      { "ja": "すみません、ちょっとおたずねしてもいいですか。", "ruby": "すみません、ちょっとおたずねしてもいいですか。", "vi": "Xin lỗi, cho tôi hỏi một chút được không ạ?", "correct": true, "feedback_vi": "Đúng: mở lời lịch sự với người lạ bằng おたずねしてもいいですか." },
+      { "ja": "すみません、おたずねになってもいいですか。", "ruby": "すみません、おたずねになってもいいですか。", "vi": "Xin lỗi, ngài hỏi cũng được ạ?", "correct": false, "feedback_vi": "お～になる là tôn kính ngữ cho người khác; khi mình hỏi phải dùng khiêm nhường お～する." },
+      { "ja": "ちょっと、道をおしえてあげましょうか。", "ruby": "ちょっと、道[みち]をおしえてあげましょうか。", "vi": "Này, để tôi chỉ đường cho nhé?", "correct": false, "feedback_vi": "Sai vai: bạn là người cần hỏi đường, không phải người chỉ." }
+    ] },
+    { "speaker": "p", "ja": "はい、なんですか。", "ruby": "はい、なんですか。", "vi": "Vâng, có chuyện gì ạ?" },
+    { "speaker": "u", "options": [
+      { "ja": "さくら病院に行きたいんですが、バスで行けますか。", "ruby": "さくら病院[びょういん]に行[い]きたいんですが、バスで行[い]けますか。", "vi": "Tôi muốn đến bệnh viện Sakura, đi bằng xe buýt được không ạ?", "correct": true, "feedback_vi": "Đúng: nêu nơi muốn đến rồi hỏi phương tiện." },
+      { "ja": "さくら病院にバスを行きたいんですが、行けますか。", "ruby": "さくら病院[びょういん]にバスを行[い]きたいんですが、行[い]けますか。", "vi": "Tôi muốn đi xe buýt đến bệnh viện Sakura, đi được không?", "correct": false, "feedback_vi": "Sai trợ từ: phương tiện dùng で (バスで行く), không dùng を." },
+      { "ja": "さくら病院はどこにありましたか。", "ruby": "さくら病院[びょういん]はどこにありましたか。", "vi": "Bệnh viện Sakura đã nằm ở đâu?", "correct": false, "feedback_vi": "Sai thì và không hỏi đúng điều cần: bạn muốn biết đi bằng xe buýt." }
+    ] },
+    { "speaker": "p", "ja": "ええ、駅の前の二ばんのバスていから、さくら病院行きのバスにのれますよ。", "ruby": "ええ、駅[えき]の前[まえ]の二[に]ばんのバスていから、さくら病院[びょういん]行[い]きのバスにのれますよ。", "vi": "Được chứ, ở bến số 2 trước ga có xe buýt đi bệnh viện Sakura." },
+    { "speaker": "u", "options": [
+      { "ja": "二ばんのバスていですね。どのくらいかかりますか。", "ruby": "二[に]ばんのバスていですね。どのくらいかかりますか。", "vi": "Bến số 2 nhỉ. Mất khoảng bao lâu ạ?", "correct": true, "feedback_vi": "Đúng: nhắc lại để xác nhận, rồi hỏi thời gian với どのくらいかかりますか." },
+      { "ja": "二ばんのバスていですね。どのくらいかかりましたか。", "ruby": "二[に]ばんのバスていですね。どのくらいかかりましたか。", "vi": "Bến số 2 nhỉ. Đã mất bao lâu?", "correct": false, "feedback_vi": "Sai thì: bạn chưa đi nên hỏi 'sẽ mất bao lâu'." },
+      { "ja": "二ばんのバスていですね。どのくらいありますか。", "ruby": "二[に]ばんのバスていですね。どのくらいありますか。", "vi": "Bến số 2 nhỉ. Có bao nhiêu?", "correct": false, "feedback_vi": "Dùng sai từ: hỏi thời gian dùng かかる, không dùng ある." }
+    ] },
+    { "speaker": "p", "ja": "二十ぷんぐらいです。バスていで「さくら病院まえ」でおりてください。", "ruby": "二十[にじゅっ]ぷんぐらいです。バスていで「さくら病院[びょういん]まえ」でおりてください。", "vi": "Khoảng 20 phút. Hãy xuống ở bến 'Sakura byouin mae'." },
+    { "speaker": "u", "options": [
+      { "ja": "わかりました。ありがとうございます。「さくら病院まえ」でおりるんですね。", "ruby": "わかりました。ありがとうございます。「さくら病院[びょういん]まえ」でおりるんですね。", "vi": "Tôi hiểu rồi. Cảm ơn ạ. Xuống ở 'Sakura byouin mae' đúng không ạ.", "correct": true, "feedback_vi": "Đúng: xác nhận lại nơi xuống (おりる) bằng ～んですね." },
+      { "ja": "わかりました。「さくら病院まえ」でのりますね。", "ruby": "わかりました。「さくら病院[びょういん]まえ」でのりますね。", "vi": "Tôi hiểu rồi. Tôi sẽ lên xe ở 'Sakura byouin mae'.", "correct": false, "feedback_vi": "Nhầm のる (lên xe) với おりる (xuống xe)." },
+      { "ja": "わかりました。じゃあ、タクシーで行きます。", "ruby": "わかりました。じゃあ、タクシーで行[い]きます。", "vi": "Tôi hiểu rồi. Vậy tôi đi taxi.", "correct": false, "feedback_vi": "Lạc ý: người kia vừa chỉ cách đi xe buýt, bạn không cần đổi sang taxi." }
+    ] }
+  ],
+  "trang_thai": "nhap",
+  "nguoi_bien_soan": "nháp tự động, chờ tác giả duyệt"
+}

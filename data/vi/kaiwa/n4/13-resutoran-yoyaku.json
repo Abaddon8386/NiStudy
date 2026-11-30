@@ -1,0 +1,43 @@
+{
+  "id": "kaiwa-n4-resutoran-yoyaku",
+  "level": "N4",
+  "order": 13,
+  "title": "Đặt bàn nhà hàng qua điện thoại",
+  "title_ja": "レストランのよやく",
+  "title_ruby": "レストランのよやく",
+  "scene_vi": "Bạn gọi điện đặt bàn cho 4 người vào tối mai lúc 7 giờ rưỡi.",
+  "role_vi": "Bạn là khách gọi điện đặt bàn.",
+  "speakers": [
+    { "id": "p", "name": "てんいん", "name_vi": "Nhân viên nhà hàng" },
+    { "id": "u", "name": "あなた", "name_vi": "Bạn" }
+  ],
+  "turns": [
+    { "speaker": "p", "ja": "お電話ありがとうございます。レストランさくらです。", "ruby": "お電話[でんわ]ありがとうございます。レストランさくらです。", "vi": "Cảm ơn quý khách đã gọi. Nhà hàng Sakura xin nghe." },
+    { "speaker": "u", "options": [
+      { "ja": "もしもし、あしたの夜、よやくをしたいんですが。", "ruby": "もしもし、あしたの夜[よる]、よやくをしたいんですが。", "vi": "A lô, tôi muốn đặt bàn cho tối mai ạ.", "correct": true, "feedback_vi": "Đúng: nói rõ mục đích và thời điểm." },
+      { "ja": "もしもし、あしたの夜、せきをよやくしました。", "ruby": "もしもし、あしたの夜[よる]、せきをよやくしました。", "vi": "A lô, tối mai tôi đã đặt bàn rồi.", "correct": false, "feedback_vi": "Sai thì: bạn muốn đặt bây giờ nên không dùng quá khứ." },
+      { "ja": "もしもし、あしたの夜に、レストランをしたいんですが。", "ruby": "もしもし、あしたの夜[よる]に、レストランをしたいんですが。", "vi": "A lô, tối mai tôi muốn 'làm nhà hàng'.", "correct": false, "feedback_vi": "Dùng sai từ: đặt chỗ là よやくをする, không phải レストランをする." }
+    ] },
+    { "speaker": "p", "ja": "ありがとうございます。何名さまですか。", "ruby": "ありがとうございます。何名[なんめい]さまですか。", "vi": "Cảm ơn quý khách. Quý khách đi mấy người ạ?" },
+    { "speaker": "u", "options": [
+      { "ja": "四人です。", "ruby": "四人[よにん]です。", "vi": "Bốn người ạ.", "correct": true, "feedback_vi": "Đúng: số người là 四人 (よにん)." },
+      { "ja": "四つです。", "ruby": "四[よっ]つです。", "vi": "Bốn cái ạ.", "correct": false, "feedback_vi": "四つ là đếm đồ vật chung; đếm người dùng 四人 (よにん)." },
+      { "ja": "四人でしたよ。", "ruby": "四人[よにん]でしたよ。", "vi": "Đã là bốn người đấy.", "correct": false, "feedback_vi": "Sai thì: đang đặt chỗ cho tương lai nên dùng です." }
+    ] },
+    { "speaker": "p", "ja": "かしこまりました。何時がよろしいですか。", "ruby": "かしこまりました。何時[なんじ]がよろしいですか。", "vi": "Vâng ạ. Quý khách muốn mấy giờ ạ?" },
+    { "speaker": "u", "options": [
+      { "ja": "七時半におねがいします。", "ruby": "七時半[しちじはん]におねがいします。", "vi": "Cho tôi 7 giờ rưỡi ạ.", "correct": true, "feedback_vi": "Đúng: giờ + に + おねがいします." },
+      { "ja": "七時半にしてあげます。", "ruby": "七時半[しちじはん]にしてあげます。", "vi": "Tôi sẽ chọn 7 giờ rưỡi cho anh.", "correct": false, "feedback_vi": "～てあげる là làm giúp người khác, sai vai khi đặt chỗ." },
+      { "ja": "七時半はどうでしたか。", "ruby": "七時半[しちじはん]はどうでしたか。", "vi": "7 giờ rưỡi thì đã thế nào?", "correct": false, "feedback_vi": "Sai thì và hỏi ngược lại, trong khi người ta đang hỏi ý bạn." }
+    ] },
+    { "speaker": "p", "ja": "七時半ですね。まどのそばのせきと、おくのせきがありますが、どちらがよろしいですか。", "ruby": "七時半[しちじはん]ですね。まどのそばのせきと、おくのせきがありますが、どちらがよろしいですか。", "vi": "7 giờ rưỡi nhé. Có bàn cạnh cửa sổ và bàn phía trong, quý khách chọn bàn nào ạ?" },
+    { "speaker": "u", "options": [
+      { "ja": "まどのそばのせきをおねがいします。", "ruby": "まどのそばのせきをおねがいします。", "vi": "Cho tôi bàn cạnh cửa sổ ạ.", "correct": true, "feedback_vi": "Đúng: chọn rõ ràng bằng ～をおねがいします." },
+      { "ja": "まどのそばのせきでいらっしゃいます。", "ruby": "まどのそばのせきでいらっしゃいます。", "vi": "(Tôi) là bàn cạnh cửa sổ.", "correct": false, "feedback_vi": "いらっしゃる là kính ngữ cho người khác; câu cũng sai nghĩa." },
+      { "ja": "まどのそばのせきでいいよ。", "ruby": "まどのそばのせきでいいよ。", "vi": "Bàn cạnh cửa sổ cũng được.", "correct": false, "feedback_vi": "Thể thường (いいよ) thiếu lịch sự với nhân viên nhà hàng. Nên dùng ～をおねがいします." }
+    ] },
+    { "speaker": "p", "ja": "かしこまりました。明日、七時半にお待ちしております。", "ruby": "かしこまりました。明日[あした]、七時半[しちじはん]にお待[ま]ちしております。", "vi": "Vâng ạ. Chúng tôi xin chờ quý khách lúc 7 giờ rưỡi ngày mai." }
+  ],
+  "trang_thai": "nhap",
+  "nguoi_bien_soan": "nháp tự động, chờ tác giả duyệt"
+}

@@ -1,0 +1,43 @@
+{
+  "id": "kaiwa-n4-shiyakusho-jusho",
+  "level": "N4",
+  "order": 7,
+  "title": "Hỏi thủ tục ở tòa thị chính",
+  "title_ja": "しやくしょでじゅうしょのてつづき",
+  "title_ruby": "しやくしょでじゅうしょのてつづき",
+  "scene_vi": "Bạn vừa chuyển nhà và đến tòa thị chính để đăng ký địa chỉ mới.",
+  "role_vi": "Bạn là người dân cần làm thủ tục.",
+  "speakers": [
+    { "id": "p", "name": "まどぐち", "name_vi": "Nhân viên quầy" },
+    { "id": "u", "name": "あなた", "name_vi": "Bạn" }
+  ],
+  "turns": [
+    { "speaker": "p", "ja": "お待たせしました。どのようなご用ですか。", "ruby": "お待[ま]たせしました。どのようなご用[よう]ですか。", "vi": "Xin lỗi đã để quý khách đợi. Quý khách cần làm thủ tục gì ạ?" },
+    { "speaker": "u", "options": [
+      { "ja": "ひっこしをしたので、じゅうしょのへんこうをしたいんですが。", "ruby": "ひっこしをしたので、じゅうしょのへんこうをしたいんですが。", "vi": "Tôi mới chuyển nhà nên muốn thay đổi địa chỉ ạ.", "correct": true, "feedback_vi": "Đúng: nêu lý do (ので) và mục đích (～たいんですが)." },
+      { "ja": "ひっこしをしたので、じゅうしょのへんこうをしてあげたいんですが。", "ruby": "ひっこしをしたので、じゅうしょのへんこうをしてあげたいんですが。", "vi": "Tôi mới chuyển nhà nên muốn thay đổi địa chỉ giúp (ai đó).", "correct": false, "feedback_vi": "～てあげる là làm giúp người khác, không dùng cho việc của chính mình." },
+      { "ja": "ひっこしをしたのに、じゅうしょのへんこうをしたいんですが。", "ruby": "ひっこしをしたのに、じゅうしょのへんこうをしたいんですが。", "vi": "Mặc dù tôi mới chuyển nhà, tôi muốn thay đổi địa chỉ.", "correct": false, "feedback_vi": "のに diễn tả trái kỳ vọng. Lý do thuận phải dùng ので/から." }
+    ] },
+    { "speaker": "p", "ja": "ありがとうございます。ざいりゅうカードはお持ちですか。", "ruby": "ありがとうございます。ざいりゅうカードはお持[も]ちですか。", "vi": "Cảm ơn quý khách. Quý khách có mang thẻ lưu trú không ạ?" },
+    { "speaker": "u", "options": [
+      { "ja": "はい、持っています。これです。どうぞ。", "ruby": "はい、持[も]っています。これです。どうぞ。", "vi": "Vâng, tôi có. Đây ạ. Xin mời.", "correct": true, "feedback_vi": "Đúng: trả lời rõ và đưa thẻ bằng どうぞ." },
+      { "ja": "はい、これをさしあげます。", "ruby": "はい、これをさしあげます。", "vi": "Vâng, tôi xin biếu cái này.", "correct": false, "feedback_vi": "さしあげる nghĩa là biếu/tặng, không phải đưa ra để kiểm tra." },
+      { "ja": "はい、お持ちになりました。", "ruby": "はい、お持[も]ちになりました。", "vi": "Vâng, (tôi) đã mang theo.", "correct": false, "feedback_vi": "お～になる là kính ngữ cho người khác, không dùng cho hành động của chính mình." }
+    ] },
+    { "speaker": "p", "ja": "ありがとうございます。では、この紙に新しいじゅうしょを書いてください。", "ruby": "ありがとうございます。では、この紙[かみ]に新[あたら]しいじゅうしょを書[か]いてください。", "vi": "Cảm ơn. Vậy xin hãy ghi địa chỉ mới vào tờ giấy này." },
+    { "speaker": "u", "options": [
+      { "ja": "はい。すみません、ボールペンをかしていただけませんか。", "ruby": "はい。すみません、ボールペンをかしていただけませんか。", "vi": "Vâng. Xin lỗi, cho tôi mượn bút bi được không ạ?", "correct": true, "feedback_vi": "Đúng: ～ていただけませんか là cách nhờ lịch sự ở quầy." },
+      { "ja": "はい。ボールペン、かして。", "ruby": "はい。ボールペン、かして。", "vi": "Vâng. Cho tôi mượn bút bi đi.", "correct": false, "feedback_vi": "Thể thường (かして) với nhân viên tòa thị chính là thiếu lịch sự. Nên nhờ lịch sự: ～ていただけませんか." },
+      { "ja": "はい。ボールペンをかしてあげましょうか。", "ruby": "はい。ボールペンをかしてあげましょうか。", "vi": "Vâng. Để tôi cho anh mượn bút bi nhé?", "correct": false, "feedback_vi": "Sai vai: bạn là người cần mượn bút." }
+    ] },
+    { "speaker": "p", "ja": "どうぞ。書けたら、そちらのまどぐちに出してください。", "ruby": "どうぞ。書[か]けたら、そちらのまどぐちに出[だ]してください。", "vi": "Xin mời. Viết xong thì hãy nộp ở quầy bên kia." },
+    { "speaker": "u", "options": [
+      { "ja": "わかりました。どのくらいかかりますか。", "ruby": "わかりました。どのくらいかかりますか。", "vi": "Tôi hiểu rồi. Mất khoảng bao lâu ạ?", "correct": true, "feedback_vi": "Đúng: どのくらいかかりますか hỏi về thời gian xử lý." },
+      { "ja": "わかりました。いつごろかかりますか。", "ruby": "わかりました。いつごろかかりますか。", "vi": "Tôi hiểu rồi. Khoảng khi nào thì mất?", "correct": false, "feedback_vi": "かかる đi với どのくらい (bao lâu); いつごろ dùng với できます (khi nào xong)." },
+      { "ja": "わかりました。どのくらい待ちましたか。", "ruby": "わかりました。どのくらい待[ま]ちましたか。", "vi": "Tôi hiểu rồi. Tôi đã đợi bao lâu?", "correct": false, "feedback_vi": "Sai thì: bạn chưa nộp nên phải hỏi về việc sắp tới." }
+    ] },
+    { "speaker": "p", "ja": "すぐできますよ。そちらでおかけになって、お待ちください。", "ruby": "すぐできますよ。そちらでおかけになって、お待[ま]ちください。", "vi": "Làm ngay được thôi. Mời quý khách ngồi bên đó và đợi một chút." }
+  ],
+  "trang_thai": "nhap",
+  "nguoi_bien_soan": "nháp tự động, chờ tác giả duyệt"
+}

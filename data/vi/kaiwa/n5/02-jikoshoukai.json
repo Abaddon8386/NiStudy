@@ -1,0 +1,43 @@
+{
+  "id": "kaiwa-n5-jikoshoukai",
+  "level": "N5",
+  "order": 2,
+  "title": "Tự giới thiệu ngày đầu ở lớp",
+  "title_ja": "じこしょうかい",
+  "title_ruby": "じこしょうかい",
+  "scene_vi": "Hôm nay là ngày đầu bạn đến lớp tiếng Nhật. Một bạn cùng lớp bắt chuyện với bạn.",
+  "role_vi": "Bạn là học viên mới.",
+  "speakers": [
+    { "id": "p", "name": "たなかさん", "name_vi": "Bạn cùng lớp (Tanaka)" },
+    { "id": "u", "name": "あなた", "name_vi": "Bạn" }
+  ],
+  "turns": [
+    { "speaker": "p", "ja": "はじめまして。たなかです。おなまえは？", "ruby": "はじめまして。たなかです。おなまえは？", "vi": "Rất vui được gặp. Tôi là Tanaka. Tên bạn là gì?" },
+    { "speaker": "u", "options": [
+      { "ja": "はじめまして。グエンさんです。よろしく おねがいします。", "ruby": "はじめまして。グエンさんです。よろしく おねがいします。", "vi": "Rất vui được gặp. Tôi là anh/chị Nguyen.", "correct": false, "feedback_vi": "Không gắn さん vào tên mình. さん chỉ dùng cho người khác." },
+      { "ja": "はじめまして。たなかです。", "ruby": "はじめまして。たなかです。", "vi": "Rất vui được gặp. Tôi là Tanaka.", "correct": false, "feedback_vi": "Lạc ý: đây là tên của bạn kia. Bạn cần nói tên mình." },
+      { "ja": "はじめまして。グエンです。よろしく おねがいします。", "ruby": "はじめまして。グエンです。よろしく おねがいします。", "vi": "Rất vui được gặp. Tôi là Nguyen. Mong được giúp đỡ.", "correct": true, "feedback_vi": "Đúng: tên mình + です, kết bằng よろしく おねがいします." }
+    ] },
+    { "speaker": "p", "ja": "グエンさんは どこから 来ましたか。", "ruby": "グエンさんは どこから 来[き]ましたか。", "vi": "Bạn Nguyen đến từ đâu?" },
+    { "speaker": "u", "options": [
+      { "ja": "ベトナムへ 行きます。", "ruby": "ベトナムへ 行[い]きます。", "vi": "Tôi sẽ đi Việt Nam.", "correct": false, "feedback_vi": "Sai động từ và thì: câu hỏi là đã đến từ đâu, không phải sẽ đi đâu." },
+      { "ja": "ベトナムから 来ました。", "ruby": "ベトナムから 来[き]ました。", "vi": "Tôi đến từ Việt Nam.", "correct": true, "feedback_vi": "Đúng: から chỉ nơi xuất phát, 来ました khớp câu hỏi." },
+      { "ja": "ベトナムで 来ました。", "ruby": "ベトナムで 来[き]ました。", "vi": "Tôi đến ở Việt Nam (sai trợ từ).", "correct": false, "feedback_vi": "で chỉ nơi diễn ra hành động. Nơi xuất phát dùng から." }
+    ] },
+    { "speaker": "p", "ja": "日本語は むずかしいですか。", "ruby": "日本語[にほんご]は むずかしいですか。", "vi": "Tiếng Nhật có khó không?" },
+    { "speaker": "u", "options": [
+      { "ja": "はい、むずかしいでした。", "ruby": "はい、むずかしいでした。", "vi": "Vâng, đã khó (sai thể).", "correct": false, "feedback_vi": "Tính từ い không thêm でした. Quá khứ là むずかしかったです." },
+      { "ja": "いいえ、むずかしいじゃ ありません。", "ruby": "いいえ、むずかしいじゃ ありません。", "vi": "Không, không khó (sai phủ định).", "correct": false, "feedback_vi": "Phủ định của tính từ い là むずかしくないです, không dùng じゃ ありません." },
+      { "ja": "はい、すこし むずかしいです。でも おもしろいです。", "ruby": "はい、すこし むずかしいです。でも おもしろいです。", "vi": "Vâng, hơi khó. Nhưng thú vị.", "correct": true, "feedback_vi": "Đúng: tính từ い + です ở thì hiện tại, khớp câu hỏi." }
+    ] },
+    { "speaker": "p", "ja": "あした、いっしょに ひるごはんを 食べませんか。", "ruby": "あした、いっしょに ひるごはんを 食[た]べませんか。", "vi": "Ngày mai cùng ăn trưa nhé?" },
+    { "speaker": "u", "options": [
+      { "ja": "はい、食べません。", "ruby": "はい、食[た]べません。", "vi": "Vâng, tôi không ăn.", "correct": false, "feedback_vi": "Mâu thuẫn: はい là đồng ý nhưng 食べません là phủ định." },
+      { "ja": "はい、いいですね。いっしょに 食べましょう。", "ruby": "はい、いいですね。いっしょに 食[た]べましょう。", "vi": "Vâng, hay đấy. Cùng ăn nhé.", "correct": true, "feedback_vi": "Đúng: đáp lời mời bằng はい、いいですね rồi ましょう." },
+      { "ja": "はい、食べました。", "ruby": "はい、食[た]べました。", "vi": "Vâng, tôi đã ăn.", "correct": false, "feedback_vi": "Sai thì: lời mời là cho ngày mai, không phải việc đã xảy ra." }
+    ] },
+    { "speaker": "p", "ja": "じゃあ、また あした。", "ruby": "じゃあ、また あした。", "vi": "Vậy hẹn ngày mai nhé." }
+  ],
+  "trang_thai": "nhap",
+  "nguoi_bien_soan": "nháp tự động, chờ tác giả duyệt"
+}

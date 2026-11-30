@@ -1,0 +1,42 @@
+{
+  "id": "kaiwa-n4-homestay-orei",
+  "level": "N4",
+  "order": 15,
+  "title": "Cảm ơn gia đình homestay",
+  "title_ja": "ホームステイのおれい",
+  "title_ruby": "ホームステイのおれい",
+  "scene_vi": "Ngày mai bạn về nước. Tối nay bạn nói lời cảm ơn mẹ của gia đình homestay.",
+  "role_vi": "Bạn là sinh viên ở nhờ, nói chuyện lịch sự với mẹ homestay.",
+  "speakers": [
+    { "id": "p", "name": "ホストマザー", "name_vi": "Mẹ homestay" },
+    { "id": "u", "name": "あなた", "name_vi": "Bạn" }
+  ],
+  "turns": [
+    { "speaker": "p", "ja": "ミンさん、いよいよ明日ですね。さびしくなります。", "ruby": "ミンさん、いよいよ明日[あした]ですね。さびしくなります。", "vi": "Minh, cuối cùng là ngày mai rồi nhỉ. Cô sẽ buồn lắm." },
+    { "speaker": "u", "options": [
+      { "ja": "ありがとうございます。わたしもさびしいです。これまで、ほんとうにありがとうございました。", "ruby": "ありがとうございます。わたしもさびしいです。これまで、ほんとうにありがとうございました。", "vi": "Cháu cảm ơn cô. Cháu cũng buồn ạ. Cảm ơn cô rất nhiều trong thời gian qua.", "correct": true, "feedback_vi": "Đúng: đáp lại tình cảm rồi cảm ơn bằng thể lịch sự." },
+      { "ja": "ありがとう。わたしもさびしいよ。", "ruby": "ありがとう。わたしもさびしいよ。", "vi": "Cảm ơn. Tôi cũng buồn đấy.", "correct": false, "feedback_vi": "Thể thường quá suồng sã với mẹ homestay." },
+      { "ja": "ありがとうございます。わたしはさびしくないです。", "ruby": "ありがとうございます。わたしはさびしくないです。", "vi": "Cháu cảm ơn cô. Cháu không buồn ạ.", "correct": false, "feedback_vi": "Nói thẳng 'không buồn' nghe lạnh lùng, không hợp lúc chia tay." }
+    ] },
+    { "speaker": "p", "ja": "こちらこそ。ミンさんが来てくれて、家族みんなが楽しかったですよ。", "ruby": "こちらこそ。ミンさんが来[き]てくれて、家族[かぞく]みんなが楽[たの]しかったですよ。", "vi": "Cô mới phải cảm ơn. Nhờ Minh đến mà cả nhà đều vui." },
+    { "speaker": "u", "options": [
+      { "ja": "わたしも、みなさんといっしょにごはんを食べたことが、いちばんの思い出です。", "ruby": "わたしも、みなさんといっしょにごはんを食[た]べたことが、いちばんの思[おも]い出[で]です。", "vi": "Cháu cũng vậy, việc được cùng mọi người ăn cơm là kỷ niệm đẹp nhất ạ.", "correct": true, "feedback_vi": "Đúng: ～たことが + danh từ です để nói về kỷ niệm." },
+      { "ja": "わたしも、みなさんといっしょにごはんを食べたいが、いちばんの思い出です。", "ruby": "わたしも、みなさんといっしょにごはんを食[た]べたいが、いちばんの思[おも]い出[で]です。", "vi": "Cháu cũng vậy, muốn ăn cơm cùng mọi người là kỷ niệm đẹp nhất ạ (sai cấu trúc).", "correct": false, "feedback_vi": "～たい không dùng làm danh từ trước が. Muốn nói 'việc đã ăn' dùng ～たこと: 食べたことが…" },
+      { "ja": "わたしも、わたしの家族とごはんを食べたことがありません。", "ruby": "わたしも、わたしの家族[かぞく]とごはんを食[た]べたことがありません。", "vi": "Cháu cũng vậy, cháu chưa từng ăn cơm với gia đình cháu.", "correct": false, "feedback_vi": "Lạc ý: đang nói về kỷ niệm với gia đình homestay." }
+    ] },
+    { "speaker": "p", "ja": "また日本に来たら、いつでもうちに来てくださいね。", "ruby": "また日本[にほん]に来[き]たら、いつでもうちに来[き]てくださいね。", "vi": "Lần sau đến Nhật, cháu cứ đến nhà cô bất cứ lúc nào nhé." },
+    { "speaker": "u", "options": [
+      { "ja": "はい、ぜひまた来たいです。そのときは、おせわになります。", "ruby": "はい、ぜひまた来[き]たいです。そのときは、おせわになります。", "vi": "Vâng, nhất định cháu muốn đến lại. Lúc đó lại phiền cô giúp đỡ ạ.", "correct": true, "feedback_vi": "Đúng: お世話になります là câu lịch sự khi nhờ vả lần sau." },
+      { "ja": "はい、ぜひまた来ますから、ごはんをつくってください。", "ruby": "はい、ぜひまた来[き]ますから、ごはんをつくってください。", "vi": "Vâng, nhất định cháu sẽ đến nên hãy nấu cơm cho cháu.", "correct": false, "feedback_vi": "Yêu cầu quá thẳng, thiếu khiêm tốn với người lớn." },
+      { "ja": "はい、ぜひまた来たいです。そのときは、おせわしてあげます。", "ruby": "はい、ぜひまた来[き]たいです。そのときは、おせわしてあげます。", "vi": "Vâng, cháu muốn đến lại. Lúc đó cháu sẽ chăm sóc cho cô.", "correct": false, "feedback_vi": "～てあげる như ban ơn, không hợp khi nói với người đã giúp mình." }
+    ] },
+    { "speaker": "p", "ja": "これは、わたしからのプレゼントです。ベトナムのおかあさんにもよろしくね。", "ruby": "これは、わたしからのプレゼントです。ベトナムのおかあさんにもよろしくね。", "vi": "Đây là quà của cô. Cho cô gửi lời hỏi thăm mẹ cháu ở Việt Nam nhé." },
+    { "speaker": "u", "options": [
+      { "ja": "ありがとうございます。かならずつたえます。どうぞお元気で。", "ruby": "ありがとうございます。かならずつたえます。どうぞお元気[げんき]で。", "vi": "Cháu cảm ơn cô. Cháu nhất định sẽ chuyển lời. Chúc cô luôn khỏe ạ.", "correct": true, "feedback_vi": "Đúng: cảm ơn, hứa chuyển lời và chúc sức khỏe." },
+      { "ja": "ありがとう。よろしく言っておくね。", "ruby": "ありがとう。よろしく言[い]っておくね。", "vi": "Cảm ơn. Tớ sẽ nói giúp nhé.", "correct": false, "feedback_vi": "Thể thường (ありがとう・おくね) không hợp với mẹ homestay." },
+      { "ja": "ありがとうございます。それをおかあさんにあげます。", "ruby": "ありがとうございます。それをおかあさんにあげます。", "vi": "Cháu cảm ơn cô. Cháu sẽ đưa nó cho mẹ cháu.", "correct": false, "feedback_vi": "Lạc ý: món quà là của cô tặng bạn, còn bạn chỉ cần chuyển lời hỏi thăm. Ngoài ra khi nói với người ngoài về mẹ mình dùng はは." }
+    ] }
+  ],
+  "trang_thai": "nhap",
+  "nguoi_bien_soan": "nháp tự động, chờ tác giả duyệt"
+}

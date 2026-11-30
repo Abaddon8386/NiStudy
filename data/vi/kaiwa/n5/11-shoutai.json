@@ -1,0 +1,42 @@
+{
+  "id": "kaiwa-n5-shoutai",
+  "level": "N5",
+  "order": 11,
+  "title": "Mời bạn ăn cơm ở nhà",
+  "title_ja": "うちへ ようこそ",
+  "title_ruby": "うちへ ようこそ",
+  "scene_vi": "Bạn mời một người bạn đến nhà ăn cơm. Bạn là chủ nhà.",
+  "role_vi": "Bạn là chủ nhà.",
+  "speakers": [
+    { "id": "p", "name": "やまださん", "name_vi": "Bạn (Yamada)" },
+    { "id": "u", "name": "あなた", "name_vi": "Bạn" }
+  ],
+  "turns": [
+    { "speaker": "p", "ja": "おじゃまします。", "ruby": "おじゃまします。", "vi": "Xin phép cho tôi vào nhà." },
+    { "speaker": "u", "options": [
+      { "ja": "いらっしゃいませ。どうぞ。", "ruby": "いらっしゃいませ。どうぞ。", "vi": "Xin mời quý khách.", "correct": false, "feedback_vi": "いらっしゃいませ là câu của cửa hàng. Ở nhà dùng いらっしゃい." },
+      { "ja": "ごめんください。どうぞ。", "ruby": "ごめんください。どうぞ。", "vi": "Có ai ở nhà không ạ? Mời.", "correct": false, "feedback_vi": "ごめんください là lời của khách khi đến nhà người khác, chủ nhà không nói." },
+      { "ja": "いらっしゃい。どうぞ 上がって ください。", "ruby": "いらっしゃい。どうぞ 上[あ]がって ください。", "vi": "Chào mừng bạn. Mời bạn vào.", "correct": true, "feedback_vi": "Đúng: いらっしゃい là lời chào khách ở nhà." }
+    ] },
+    { "speaker": "p", "ja": "これ、おみやげです。どうぞ。", "ruby": "これ、おみやげです。どうぞ。", "vi": "Đây là quà. Xin mời nhận." },
+    { "speaker": "u", "options": [
+      { "ja": "ありがとう。もらいます。", "ruby": "ありがとう。もらいます。", "vi": "Cảm ơn. Tôi nhận nhé.", "correct": false, "feedback_vi": "もらいます nghe thẳng và thân mật quá với người mang quà đến; nên nói ありがとうございます." },
+      { "ja": "ありがとうございます。うれしいです。", "ruby": "ありがとうございます。うれしいです。", "vi": "Cảm ơn bạn. Tôi rất vui.", "correct": true, "feedback_vi": "Đúng: cảm ơn và nói cảm xúc khi nhận quà." },
+      { "ja": "どういたしまして。", "ruby": "どういたしまして。", "vi": "Không có gì.", "correct": false, "feedback_vi": "どういたしまして là đáp lại lời cảm ơn, không phải khi nhận quà." }
+    ] },
+    { "speaker": "p", "ja": "おなかが すきました。", "ruby": "おなかが すきました。", "vi": "Tôi đói bụng rồi." },
+    { "speaker": "u", "options": [
+      { "ja": "たくさん 食べました。", "ruby": "たくさん 食[た]べました。", "vi": "Tôi đã ăn nhiều.", "correct": false, "feedback_vi": "Sai thì: chủ nhà mời bạn ăn, không kể chuyện đã ăn." },
+      { "ja": "おなかが すきましたか。", "ruby": "おなかが すきましたか。", "vi": "Bạn đói bụng hả?", "correct": false, "feedback_vi": "Người kia vừa nói đói; cần mời ăn chứ không hỏi lại." },
+      { "ja": "たくさん 食べて ください。", "ruby": "たくさん 食[た]べて ください。", "vi": "Hãy ăn nhiều nhé.", "correct": true, "feedback_vi": "Đúng: 食べて ください để mời ăn." }
+    ] },
+    { "speaker": "p", "ja": "いただきます。……おいしいです。", "ruby": "いただきます。……おいしいです。", "vi": "Xin phép ăn. ... Ngon quá." },
+    { "speaker": "u", "options": [
+      { "ja": "ごちそうさまでした。", "ruby": "ごちそうさまでした。", "vi": "Cảm ơn vì bữa ăn.", "correct": false, "feedback_vi": "Là câu của người ăn khi ăn xong." },
+      { "ja": "よかった。おかわりを ありますよ。", "ruby": "よかった。おかわりを ありますよ。", "vi": "May quá. Còn thêm suất (sai trợ từ).", "correct": false, "feedback_vi": "あります đi với が: おかわりが ありますよ." },
+      { "ja": "よかった。おかわりが ありますよ。", "ruby": "よかった。おかわりが ありますよ。", "vi": "May quá. Còn suất thêm đấy.", "correct": true, "feedback_vi": "Đúng: đáp lời khen và mời ăn thêm; có đồ vật dùng N が あります." }
+    ] }
+  ],
+  "trang_thai": "nhap",
+  "nguoi_bien_soan": "nháp tự động, chờ tác giả duyệt"
+}

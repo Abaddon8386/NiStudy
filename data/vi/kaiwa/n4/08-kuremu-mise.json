@@ -1,0 +1,42 @@
+{
+  "id": "kaiwa-n4-kuremu-mise",
+  "level": "N4",
+  "order": 8,
+  "title": "Khiếu nại hàng lỗi ở cửa hàng",
+  "title_ja": "こわれたしょうひんのクレーム",
+  "title_ruby": "こわれたしょうひんのクレーム",
+  "scene_vi": "Tuần trước bạn mua một cái máy sấy tóc ở cửa hàng này nhưng bật lên không chạy. Bạn mang nó trở lại.",
+  "role_vi": "Bạn là khách hàng, có mang hóa đơn.",
+  "speakers": [
+    { "id": "p", "name": "てんいん", "name_vi": "Nhân viên" },
+    { "id": "u", "name": "あなた", "name_vi": "Bạn" }
+  ],
+  "turns": [
+    { "speaker": "p", "ja": "いらっしゃいませ。", "ruby": "いらっしゃいませ。", "vi": "Xin chào quý khách." },
+    { "speaker": "u", "options": [
+      { "ja": "すみません、先週ここで買ったドライヤーがつかえないんです。", "ruby": "すみません、先週[せんしゅう]ここで買[か]ったドライヤーがつかえないんです。", "vi": "Xin lỗi, cái máy sấy tóc tôi mua ở đây tuần trước không dùng được ạ.", "correct": true, "feedback_vi": "Đúng: mở đầu bằng すみません, nêu rõ món đồ, thời điểm mua và vấn đề." },
+      { "ja": "このドライヤーはだめです。お金かえしてよ。", "ruby": "このドライヤーはだめです。お金[かね]かえしてよ。", "vi": "Máy sấy này dở quá. Trả tiền lại đi.", "correct": false, "feedback_vi": "Quá gay gắt và dùng thể thường (かえしてよ) với nhân viên." },
+      { "ja": "すみません、このドライヤーを買いたいです。", "ruby": "すみません、このドライヤーを買[か]いたいです。", "vi": "Xin lỗi, tôi muốn mua cái máy sấy này.", "correct": false, "feedback_vi": "Lạc ý: bạn đã mua rồi và đến để khiếu nại." }
+    ] },
+    { "speaker": "p", "ja": "もうしわけありません。スイッチを入れても、うごきませんか。", "ruby": "もうしわけありません。スイッチを入[い]れても、うごきませんか。", "vi": "Thành thật xin lỗi quý khách. Bật công tắc mà vẫn không chạy ạ?" },
+    { "speaker": "u", "options": [
+      { "ja": "はい、スイッチを入れても、ぜんぜんうごかないんです。", "ruby": "はい、スイッチを入[い]れても、ぜんぜんうごかないんです。", "vi": "Vâng, bật công tắc lên mà hoàn toàn không chạy ạ.", "correct": true, "feedback_vi": "Đúng: ～ても diễn tả 'dù làm vậy vẫn...'." },
+      { "ja": "はい、スイッチを入れたら、うごいたんです。", "ruby": "はい、スイッチを入[い]れたら、うごいたんです。", "vi": "Vâng, bật công tắc lên thì nó chạy.", "correct": false, "feedback_vi": "Mâu thuẫn: máy hỏng nên không phải 'chạy được'." },
+      { "ja": "いいえ、スイッチを入れなくても、うごきません。", "ruby": "いいえ、スイッチを入[い]れなくても、うごきません。", "vi": "Không, không bật công tắc cũng không chạy.", "correct": false, "feedback_vi": "Lạc ý: vấn đề là bật rồi mà không chạy." }
+    ] },
+    { "speaker": "p", "ja": "レシートはお持ちですか。", "ruby": "レシートはお持[も]ちですか。", "vi": "Quý khách có mang hóa đơn không ạ?" },
+    { "speaker": "u", "options": [
+      { "ja": "はい、ここにあります。どうぞ。", "ruby": "はい、ここにあります。どうぞ。", "vi": "Vâng, đây ạ. Xin mời.", "correct": true, "feedback_vi": "Đúng: trả lời ngắn gọn và đưa hóa đơn." },
+      { "ja": "はい、レシートをください。", "ruby": "はい、レシートをください。", "vi": "Vâng, hãy cho tôi hóa đơn.", "correct": false, "feedback_vi": "Đảo vai: nhân viên hỏi bạn có hóa đơn không, bạn không phải người xin." },
+      { "ja": "はい、お持ちになっています。", "ruby": "はい、お持[も]ちになっています。", "vi": "Vâng, (tôi) đang mang theo.", "correct": false, "feedback_vi": "お～になる là kính ngữ dành cho người khác, không dùng cho mình." }
+    ] },
+    { "speaker": "p", "ja": "ありがとうございます。同じものとこうかんしますか、お金をおかえししますか。", "ruby": "ありがとうございます。同[おな]じものとこうかんしますか、お金[かね]をおかえししますか。", "vi": "Cảm ơn quý khách. Quý khách muốn đổi cái giống vậy hay nhận lại tiền ạ?" },
+    { "speaker": "u", "options": [
+      { "ja": "新しいのにこうかんしていただけませんか。", "ruby": "新[あたら]しいのにこうかんしていただけませんか。", "vi": "Cho tôi đổi sang cái mới được không ạ?", "correct": true, "feedback_vi": "Đúng: ～ていただけませんか là cách nhờ lịch sự." },
+      { "ja": "じゃあ、新しいのをこうかんしてやります。", "ruby": "じゃあ、新[あたら]しいのをこうかんしてやります。", "vi": "Vậy tôi sẽ đổi cái mới cho (anh).", "correct": false, "feedback_vi": "～てやる là làm cho người dưới, rất bất lịch sự với nhân viên." },
+      { "ja": "じゃあ、お金をおかえしします。", "ruby": "じゃあ、お金[かね]をおかえしします。", "vi": "Vậy tôi sẽ trả tiền lại cho anh.", "correct": false, "feedback_vi": "Đảo vai: người trả tiền là nhân viên, không phải bạn." }
+    ] }
+  ],
+  "trang_thai": "nhap",
+  "nguoi_bien_soan": "nháp tự động, chờ tác giả duyệt"
+}

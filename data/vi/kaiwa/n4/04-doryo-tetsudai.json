@@ -1,0 +1,42 @@
+{
+  "id": "kaiwa-n4-doryo-tetsudai",
+  "level": "N4",
+  "order": 4,
+  "title": "Nhờ đồng nghiệp giúp việc",
+  "title_ja": "どうりょうにたのむ",
+  "title_ruby": "どうりょうにたのむ",
+  "scene_vi": "Bạn là nhân viên mới. Bạn chưa dùng được máy photocopy và chưa làm xong tài liệu cho cuộc họp chiều nay.",
+  "role_vi": "Bạn là nhân viên mới, người nói chuyện là đàn anh Tanaka.",
+  "speakers": [
+    { "id": "p", "name": "たなか", "name_vi": "Anh Tanaka (đàn anh)" },
+    { "id": "u", "name": "あなた", "name_vi": "Bạn" }
+  ],
+  "turns": [
+    { "speaker": "p", "ja": "ミンさん、どうしたの？こまっているみたいだね。", "ruby": "ミンさん、どうしたの？こまっているみたいだね。", "vi": "Minh, sao thế? Trông em có vẻ đang gặp khó." },
+    { "speaker": "u", "options": [
+      { "ja": "たなかさん、すみません。コピーきのつかい方がわからなくて…。おしえていただけませんか。", "ruby": "たなかさん、すみません。コピーきのつかい方[かた]がわからなくて…。おしえていただけませんか。", "vi": "Anh Tanaka, xin lỗi anh. Em không biết cách dùng máy photocopy... Anh chỉ giúp em được không ạ?", "correct": true, "feedback_vi": "Đúng: nêu khó khăn rồi nhờ lịch sự bằng ～ていただけませんか." },
+      { "ja": "たなかさん、コピーきのつかい方がわからないんだ。おしえて。", "ruby": "たなかさん、コピーきのつかい方[かた]がわからないんだ。おしえて。", "vi": "Anh Tanaka, em không biết cách dùng máy photocopy. Chỉ cho em đi.", "correct": false, "feedback_vi": "Thể thường (わからないんだ・おしえて) với đàn anh là suồng sã. Nên dùng ～ていただけませんか." },
+      { "ja": "たなかさん、コピーしてあげましょうか。", "ruby": "たなかさん、コピーしてあげましょうか。", "vi": "Anh Tanaka, để em photo giúp anh nhé?", "correct": false, "feedback_vi": "Sai vai: bạn đang cần được giúp, không phải đề nghị giúp." }
+    ] },
+    { "speaker": "p", "ja": "ああ、いいよ。これはね、このボタンをおすんだよ。", "ruby": "ああ、いいよ。これはね、このボタンをおすんだよ。", "vi": "À, được thôi. Cái này nhé, em ấn nút này." },
+    { "speaker": "u", "options": [
+      { "ja": "ああ、そうですか。ありがとうございます。たすかりました。", "ruby": "ああ、そうですか。ありがとうございます。たすかりました。", "vi": "À, ra vậy. Em cảm ơn anh. Anh giúp em nhiều quá.", "correct": true, "feedback_vi": "Đúng: cảm ơn bằng thể lịch sự với đàn anh." },
+      { "ja": "ああ、わかった。ありがとう。", "ruby": "ああ、わかった。ありがとう。", "vi": "À, hiểu rồi. Cảm ơn.", "correct": false, "feedback_vi": "Thể thường quá suồng sã với đàn anh ở nơi làm việc." },
+      { "ja": "ああ、そうですか。ありがとうございました。さようなら。", "ruby": "ああ、そうですか。ありがとうございました。さようなら。", "vi": "À, ra vậy. Cảm ơn anh. Tạm biệt.", "correct": false, "feedback_vi": "Lạc ý: cuộc nói chuyện chưa kết thúc, không nên chào tạm biệt." }
+    ] },
+    { "speaker": "p", "ja": "ところで、午後のかいぎのしりょう、もうできた？", "ruby": "ところで、午後[ごご]のかいぎのしりょう、もうできた？", "vi": "Nhân tiện, tài liệu cho cuộc họp chiều nay, em làm xong chưa?" },
+    { "speaker": "u", "options": [
+      { "ja": "すみません、まだできていません。あと一時間ぐらいかかると思います。", "ruby": "すみません、まだできていません。あと一時間[いちじかん]ぐらいかかると思[おも]います。", "vi": "Xin lỗi anh, em chưa xong. Em nghĩ còn khoảng một tiếng nữa ạ.", "correct": true, "feedback_vi": "Đúng: xin lỗi, nói trạng thái hiện tại (できていません) và dự kiến thời gian." },
+      { "ja": "すみません、まだできませんでした。", "ruby": "すみません、まだできませんでした。", "vi": "Xin lỗi anh, em đã chưa làm được.", "correct": false, "feedback_vi": "Sai thì: việc vẫn đang dở nên dùng まだできていません, không dùng quá khứ." },
+      { "ja": "ええ、もうできたよ。", "ruby": "ええ、もうできたよ。", "vi": "Ừ, xong rồi.", "correct": false, "feedback_vi": "Trái với thực tế (bạn chưa làm xong) và dùng thể thường với đàn anh." }
+    ] },
+    { "speaker": "p", "ja": "そう。じゃあ、むりしないでね。てつだえることがあったら言って。", "ruby": "そう。じゃあ、むりしないでね。てつだえることがあったら言[い]って。", "vi": "Vậy à. Đừng cố quá nhé. Có gì anh giúp được thì cứ nói." },
+    { "speaker": "u", "options": [
+      { "ja": "ありがとうございます。じゃあ、あとでこのグラフを見ていただけませんか。", "ruby": "ありがとうございます。じゃあ、あとでこのグラフを見[み]ていただけませんか。", "vi": "Em cảm ơn anh. Vậy lát nữa anh xem giúp em biểu đồ này được không ạ?", "correct": true, "feedback_vi": "Đúng: ～ていただけませんか là cách nhờ khiêm nhường, hợp với đàn anh." },
+      { "ja": "じゃあ、あとでこのグラフを見ろよ。", "ruby": "じゃあ、あとでこのグラフを見[み]ろよ。", "vi": "Vậy lát nữa xem biểu đồ này đi.", "correct": false, "feedback_vi": "Thể mệnh lệnh (見ろ) rất thô với đàn anh. Nên dùng ～ていただけませんか." },
+      { "ja": "じゃあ、あとでこのグラフを見せてあげましょうか。", "ruby": "じゃあ、あとでこのグラフを見[み]せてあげましょうか。", "vi": "Vậy lát nữa để em cho anh xem biểu đồ này nhé?", "correct": false, "feedback_vi": "Sai vai: bạn đang nhờ giúp, không phải đề nghị làm giúp anh ấy." }
+    ] }
+  ],
+  "trang_thai": "nhap",
+  "nguoi_bien_soan": "nháp tự động, chờ tác giả duyệt"
+}

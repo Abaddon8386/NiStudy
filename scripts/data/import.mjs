@@ -27,7 +27,7 @@ function loadEnvFile() {
 }
 
 const load = (f) => JSON.parse(readFileSync(join(dir, f), 'utf8'));
-// Bản build cũ chưa có grammar_details.json / reading_passages.json: coi như không có.
+// Bản build cũ chưa có grammar_details.json / reading_passages.json / kaiwa_scripts.json: coi như không có.
 const loadOpt = (f) => (existsSync(join(dir, f)) ? load(f) : []);
 const cards = load('cards.json');
 const tables = [
@@ -37,6 +37,7 @@ const tables = [
   ['kanji_details', load('kanji_details.json'), 'card_id'],
   ['grammar_details', loadOpt('grammar_details.json'), 'card_id'],
   ['reading_passages', loadOpt('reading_passages.json'), 'id'],
+  ['kaiwa_scripts', loadOpt('kaiwa_scripts.json'), 'id'],
 ];
 const sources = load('data_sources.json');
 

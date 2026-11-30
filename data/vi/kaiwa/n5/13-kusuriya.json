@@ -1,0 +1,42 @@
+{
+  "id": "kaiwa-n5-kusuriya",
+  "level": "N5",
+  "order": 13,
+  "title": "Ở hiệu thuốc nói bị đau đầu",
+  "title_ja": "くすりやで",
+  "title_ruby": "くすりやで",
+  "scene_vi": "Bạn bị đau đầu và vào hiệu thuốc để mua thuốc.",
+  "role_vi": "Bạn là khách bị đau đầu.",
+  "speakers": [
+    { "id": "p", "name": "やくざいし", "name_vi": "Dược sĩ" },
+    { "id": "u", "name": "あなた", "name_vi": "Bạn" }
+  ],
+  "turns": [
+    { "speaker": "p", "ja": "いらっしゃいませ。どうしましたか。", "ruby": "いらっしゃいませ。どうしましたか。", "vi": "Xin mời. Bạn bị sao vậy?" },
+    { "speaker": "u", "options": [
+      { "ja": "あたまを いたいです。", "ruby": "あたまを いたいです。", "vi": "Đầu đau (sai trợ từ).", "correct": false, "feedback_vi": "いたい đi với が: あたまが いたいです." },
+      { "ja": "あたまが いたいでした。", "ruby": "あたまが いたいでした。", "vi": "Đầu đã đau (sai thể).", "correct": false, "feedback_vi": "Tính từ い không thêm でした. Quá khứ là いたかったです." },
+      { "ja": "あたまが いたいです。", "ruby": "あたまが いたいです。", "vi": "Tôi bị đau đầu.", "correct": true, "feedback_vi": "Đúng: bộ phận cơ thể + が いたいです." }
+    ] },
+    { "speaker": "p", "ja": "いつから いたいですか。", "ruby": "いつから いたいですか。", "vi": "Bạn đau từ khi nào?" },
+    { "speaker": "u", "options": [
+      { "ja": "きのうまで いたいです。", "ruby": "きのうまで いたいです。", "vi": "Đau đến hôm qua.", "correct": false, "feedback_vi": "まで là đến lúc. Câu hỏi いつから cần から." },
+      { "ja": "きのうに いたいです。", "ruby": "きのうに いたいです。", "vi": "Đau vào hôm qua.", "correct": false, "feedback_vi": "Không trả lời đúng いつから (từ khi nào). Dùng きのうから." },
+      { "ja": "きのうから いたいです。", "ruby": "きのうから いたいです。", "vi": "Tôi đau từ hôm qua.", "correct": true, "feedback_vi": "Đúng: から trả lời いつから." }
+    ] },
+    { "speaker": "p", "ja": "ねつは ありますか。", "ruby": "ねつは ありますか。", "vi": "Bạn có sốt không?" },
+    { "speaker": "u", "options": [
+      { "ja": "いいえ、ねつは いません。", "ruby": "いいえ、ねつは いません。", "vi": "Không, sốt không có (sai động từ).", "correct": false, "feedback_vi": "ねつ là vật, dùng ありません chứ không dùng いません." },
+      { "ja": "はい、ねつは ありません。", "ruby": "はい、ねつは ありません。", "vi": "Vâng, không có sốt.", "correct": false, "feedback_vi": "Mâu thuẫn: はい là có, nhưng ありません là không có." },
+      { "ja": "いいえ、ねつは ありません。", "ruby": "いいえ、ねつは ありません。", "vi": "Không, tôi không sốt.", "correct": true, "feedback_vi": "Đúng: いいえ khớp ありません." }
+    ] },
+    { "speaker": "p", "ja": "じゃ、この くすりを のんで ください。ごはんの 後で のんで ください。", "ruby": "じゃ、この くすりを のんで ください。ごはんの 後[あと]で のんで ください。", "vi": "Vậy hãy uống thuốc này. Uống sau bữa ăn." },
+    { "speaker": "u", "options": [
+      { "ja": "ごはんの 前ですね。わかりました。", "ruby": "ごはんの 前[まえ]ですね。わかりました。", "vi": "Trước bữa ăn nhỉ. Tôi hiểu rồi.", "correct": false, "feedback_vi": "Nghe nhầm: người kia nói 後 (sau), không phải 前 (trước)." },
+      { "ja": "ごはんの 後ですね。わかりました。", "ruby": "ごはんの 後[あと]ですね。わかりました。", "vi": "Sau bữa ăn nhỉ. Tôi hiểu rồi.", "correct": true, "feedback_vi": "Đúng: nhắc lại chính xác 後 để xác nhận." },
+      { "ja": "ごはんの 後でした。わかりました。", "ruby": "ごはんの 後[あと]でした。わかりました。", "vi": "Đã là sau bữa ăn. Tôi hiểu rồi.", "correct": false, "feedback_vi": "Sai thì: hướng dẫn là việc sắp làm, dùng ですね." }
+    ] }
+  ],
+  "trang_thai": "nhap",
+  "nguoi_bien_soan": "nháp tự động, chờ tác giả duyệt"
+}

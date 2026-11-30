@@ -1,0 +1,43 @@
+{
+  "id": "kaiwa-n4-byouin-yoyaku",
+  "level": "N4",
+  "order": 3,
+  "title": "Đặt lịch khám bệnh",
+  "title_ja": "びょういんのよやく",
+  "title_ruby": "びょういんのよやく",
+  "scene_vi": "Bạn bị đau bụng và gọi điện đến bệnh viện để đặt lịch khám.",
+  "role_vi": "Bạn là bệnh nhân.",
+  "speakers": [
+    { "id": "p", "name": "うけつけ", "name_vi": "Lễ tân" },
+    { "id": "u", "name": "あなた", "name_vi": "Bạn" }
+  ],
+  "turns": [
+    { "speaker": "p", "ja": "はい、さくら病院です。", "ruby": "はい、さくら病院[びょういん]です。", "vi": "Vâng, bệnh viện Sakura xin nghe." },
+    { "speaker": "u", "options": [
+      { "ja": "もしもし、よやくをおねがいしたいんですが。", "ruby": "もしもし、よやくをおねがいしたいんですが。", "vi": "A lô, tôi muốn nhờ đặt lịch khám ạ.", "correct": true, "feedback_vi": "Đúng: ～をおねがいしたいんですが là cách nhờ lịch sự." },
+      { "ja": "もしもし、よやくをください。", "ruby": "もしもし、よやくをください。", "vi": "A lô, hãy cho tôi lịch hẹn.", "correct": false, "feedback_vi": "ください dùng khi xin một vật. Muốn đặt lịch thì nói よやくをおねがいします." },
+      { "ja": "もしもし、よやくをしてあげたいんですが。", "ruby": "もしもし、よやくをしてあげたいんですが。", "vi": "A lô, tôi muốn đặt lịch giúp (cho người khác).", "correct": false, "feedback_vi": "～てあげる là làm giúp người khác. Ở đây bạn nhờ bệnh viện nên không dùng." }
+    ] },
+    { "speaker": "p", "ja": "はい。どうなさいましたか。", "ruby": "はい。どうなさいましたか。", "vi": "Vâng. Anh/chị bị làm sao ạ?" },
+    { "speaker": "u", "options": [
+      { "ja": "きのうからおなかがいたくて、ごはんが食べられません。", "ruby": "きのうからおなかがいたくて、ごはんが食[た]べられません。", "vi": "Từ hôm qua tôi đau bụng và không ăn cơm được.", "correct": true, "feedback_vi": "Đúng: nêu triệu chứng rõ ràng, 食べられません là thể khả năng phủ định." },
+      { "ja": "きのうからおなかをいたくて、ごはんが食べられません。", "ruby": "きのうからおなかをいたくて、ごはんが食[た]べられません。", "vi": "Từ hôm qua tôi đau bụng (sai trợ từ).", "correct": false, "feedback_vi": "Sai trợ từ: おなかがいたい, không dùng を." },
+      { "ja": "おなかがすいて、ごはんが食べたいです。", "ruby": "おなかがすいて、ごはんが食[た]べたいです。", "vi": "Tôi đói và muốn ăn cơm.", "correct": false, "feedback_vi": "Lạc ý: おなかがすく là đói, không phải đau bụng." }
+    ] },
+    { "speaker": "p", "ja": "いつがよろしいですか。明日の午前九時か、午後三時があいています。", "ruby": "いつがよろしいですか。明日[あした]の午前[ごぜん]九時[くじ]か、午後[ごご]三時[さんじ]があいています。", "vi": "Anh/chị muốn khi nào? Ngày mai còn trống 9 giờ sáng hoặc 3 giờ chiều." },
+    { "speaker": "u", "options": [
+      { "ja": "午後三時におねがいします。", "ruby": "午後[ごご]三時[さんじ]におねがいします。", "vi": "Cho tôi 3 giờ chiều ạ.", "correct": true, "feedback_vi": "Đúng: chọn một trong hai giờ được đưa ra." },
+      { "ja": "午後三時を行きます。", "ruby": "午後[ごご]三時[さんじ]を行[い]きます。", "vi": "Tôi sẽ đi 3 giờ chiều.", "correct": false, "feedback_vi": "Sai trợ từ: giờ giấc đi với に, không dùng を." },
+      { "ja": "午前九時と午後三時にしたいです。", "ruby": "午前[ごぜん]九時[くじ]と午後[ごご]三時[さんじ]にしたいです。", "vi": "Tôi muốn cả 9 giờ sáng và 3 giờ chiều.", "correct": false, "feedback_vi": "Lạc ý: người ta hỏi chọn một giờ, không phải lấy cả hai." }
+    ] },
+    { "speaker": "p", "ja": "午後三時ですね。お名前と、でんわばんごうをおねがいします。", "ruby": "午後[ごご]三時[さんじ]ですね。お名前[なまえ]と、でんわばんごうをおねがいします。", "vi": "3 giờ chiều nhé. Cho tôi xin tên và số điện thoại." },
+    { "speaker": "u", "options": [
+      { "ja": "ミンです。でんわばんごうは、ぜろきゅうぜろ、いちにさんよん、ごろくななはちです。", "ruby": "ミンです。でんわばんごうは、ぜろきゅうぜろ、いちにさんよん、ごろくななはちです。", "vi": "Tôi là Minh. Số điện thoại là 090-1234-5678.", "correct": true, "feedback_vi": "Đúng: nói tên và số điện thoại như được hỏi." },
+      { "ja": "ミンさんです。でんわばんごうは、ぜろきゅうぜろ、いちにさんよん、ごろくななはちです。", "ruby": "ミンさんです。でんわばんごうは、ぜろきゅうぜろ、いちにさんよん、ごろくななはちです。", "vi": "Tôi là anh Minh. Số điện thoại là 090-1234-5678.", "correct": false, "feedback_vi": "Không thêm さん vào tên của mình." },
+      { "ja": "ミンです。電話はありますが、ばんごうはしりません。", "ruby": "ミンです。電話[でんわ]はありますが、ばんごうはしりません。", "vi": "Tôi là Minh. Tôi có điện thoại nhưng không biết số.", "correct": false, "feedback_vi": "Không trả lời yêu cầu: người ta cần bạn đọc số điện thoại." }
+    ] },
+    { "speaker": "p", "ja": "ミンさんですね。では、明日の午後三時にお待ちしています。", "ruby": "ミンさんですね。では、明日[あした]の午後[ごご]三時[さんじ]にお待[ま]ちしています。", "vi": "Anh Minh nhỉ. Vậy 3 giờ chiều mai chúng tôi đợi anh." }
+  ],
+  "trang_thai": "nhap",
+  "nguoi_bien_soan": "nháp tự động, chờ tác giả duyệt"
+}

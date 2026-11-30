@@ -1,0 +1,42 @@
+{
+  "id": "kaiwa-n4-yasumi-denwa",
+  "level": "N4",
+  "order": 2,
+  "title": "Gọi điện xin nghỉ làm vì ốm",
+  "title_ja": "びょうきでやすむでんわ",
+  "title_ruby": "びょうきでやすむでんわ",
+  "scene_vi": "Sáng nay bạn bị sốt nên gọi điện cho cửa hàng trưởng siêu thị để xin nghỉ làm thêm.",
+  "role_vi": "Bạn là nhân viên làm thêm.",
+  "speakers": [
+    { "id": "p", "name": "てんちょう", "name_vi": "Cửa hàng trưởng" },
+    { "id": "u", "name": "あなた", "name_vi": "Bạn" }
+  ],
+  "turns": [
+    { "speaker": "p", "ja": "はい、さくらスーパーです。", "ruby": "はい、さくらスーパーです。", "vi": "Vâng, siêu thị Sakura xin nghe." },
+    { "speaker": "u", "options": [
+      { "ja": "もしもし、ミンです。今日はねつがあって、仕事を休ませていただきたいんですが…。", "ruby": "もしもし、ミンです。今日[きょう]はねつがあって、仕事[しごと]を休[やす]ませていただきたいんですが…。", "vi": "A lô, em là Minh. Hôm nay em bị sốt nên em xin phép được nghỉ làm ạ...", "correct": true, "feedback_vi": "Đúng: nêu lý do rồi xin phép lịch sự bằng ～させていただきたいんですが." },
+      { "ja": "もしもし、ミン。今日は病気だから休むよ。", "ruby": "もしもし、ミン。今日[きょう]は病気[びょうき]だから休[やす]むよ。", "vi": "A lô, Minh đây. Hôm nay tôi ốm nên nghỉ nhé.", "correct": false, "feedback_vi": "Thể thường (だから・休むよ) quá suồng sã với cấp trên." },
+      { "ja": "ミンです。今日は休みます。さようなら。", "ruby": "ミンです。今日[きょう]は休[やす]みます。さようなら。", "vi": "Em là Minh. Hôm nay em nghỉ. Tạm biệt.", "correct": false, "feedback_vi": "Không nêu lý do và không xin phép; cúp máy quá đột ngột." }
+    ] },
+    { "speaker": "p", "ja": "ミンさん、だいじょうぶですか。ひどいんですか。", "ruby": "ミンさん、だいじょうぶですか。ひどいんですか。", "vi": "Minh, em có sao không? Có nặng không?" },
+    { "speaker": "u", "options": [
+      { "ja": "はい、きのうの夜からあたまがいたくて、ねつもあるんです。", "ruby": "はい、きのうの夜[よる]からあたまがいたくて、ねつもあるんです。", "vi": "Vâng, từ tối qua em đau đầu và còn bị sốt nữa ạ.", "correct": true, "feedback_vi": "Đúng: いたくて là cách nối tính từ い (bỏ い thêm くて)." },
+      { "ja": "はい、きのうの夜からあたまがいたいでした。", "ruby": "はい、きのうの夜[よる]からあたまがいたいでした。", "vi": "Vâng, từ tối qua đầu em đau (quá khứ).", "correct": false, "feedback_vi": "Sai chia thì: tính từ い ở quá khứ là いたかったです, không phải いたいでした." },
+      { "ja": "いいえ、元気です。", "ruby": "いいえ、元気[げんき]です。", "vi": "Không, em khỏe.", "correct": false, "feedback_vi": "Mâu thuẫn: bạn đang xin nghỉ vì ốm." }
+    ] },
+    { "speaker": "p", "ja": "そうですか。今日はゆっくり休んでください。病院には行きましたか。", "ruby": "そうですか。今日[きょう]はゆっくり休[やす]んでください。病院[びょういん]には行[い]きましたか。", "vi": "Vậy à. Hôm nay em nghỉ ngơi cho khỏe. Em đã đi bệnh viện chưa?" },
+    { "speaker": "u", "options": [
+      { "ja": "いいえ、まだです。これから行こうと思っています。", "ruby": "いいえ、まだです。これから行[い]こうと思[おも]っています。", "vi": "Chưa ạ. Em định đi ngay bây giờ.", "correct": true, "feedback_vi": "Đúng: まだです + ～ようと思っています diễn tả dự định." },
+      { "ja": "いいえ、行きませんでした。これから行きました。", "ruby": "いいえ、行[い]きませんでした。これから行[い]きました。", "vi": "Không, em đã không đi. Từ giờ em đã đi.", "correct": false, "feedback_vi": "これから (từ bây giờ) không đi với quá khứ 行きました." },
+      { "ja": "はい、病院を行きました。", "ruby": "はい、病院[びょういん]を行[い]きました。", "vi": "Vâng, em đã đi bệnh viện.", "correct": false, "feedback_vi": "Sai trợ từ: 病院に行く, không dùng を. Ngoài ra bạn chưa đi." }
+    ] },
+    { "speaker": "p", "ja": "お大事に。明日は出られそうですか。", "ruby": "お大事[だいじ]に。明日[あした]は出[で]られそうですか。", "vi": "Em giữ gìn sức khỏe nhé. Ngày mai em đi làm được không?" },
+    { "speaker": "u", "options": [
+      { "ja": "はい、ありがとうございます。明日は出られると思います。", "ruby": "はい、ありがとうございます。明日[あした]は出[で]られると思[おも]います。", "vi": "Vâng, em cảm ơn. Em nghĩ ngày mai em đi làm được ạ.", "correct": true, "feedback_vi": "Đúng: cảm ơn rồi trả lời trực tiếp bằng ～と思います lịch sự." },
+      { "ja": "はい、ありがとう。明日も休むかもしれないから、そのとき電話するね。", "ruby": "はい、ありがとう。明日[あした]も休[やす]むかもしれないから、そのとき電話[でんわ]するね。", "vi": "Ừ, cảm ơn. Ngày mai có thể tôi cũng nghỉ nên lúc đó tôi gọi nhé.", "correct": false, "feedback_vi": "Dùng thể thường (ありがとう・するね) với cấp trên là không phù hợp." },
+      { "ja": "お大事にしてください。", "ruby": "お大事[だいじ]にしてください。", "vi": "Anh hãy giữ gìn sức khỏe nhé.", "correct": false, "feedback_vi": "Lạc ý và sai vai: người ốm là bạn, và không trả lời câu hỏi về ngày mai." }
+    ] }
+  ],
+  "trang_thai": "nhap",
+  "nguoi_bien_soan": "nháp tự động, chờ tác giả duyệt"
+}

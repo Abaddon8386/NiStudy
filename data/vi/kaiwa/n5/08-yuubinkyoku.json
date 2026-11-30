@@ -1,0 +1,37 @@
+{
+  "id": "kaiwa-n5-yuubinkyoku",
+  "level": "N5",
+  "order": 8,
+  "title": "Ở bưu điện",
+  "title_ja": "ゆうびんきょくで",
+  "title_ruby": "ゆうびんきょくで",
+  "scene_vi": "Bạn đến bưu điện để gửi một gói hàng về Việt Nam.",
+  "role_vi": "Bạn là người gửi hàng.",
+  "speakers": [
+    { "id": "p", "name": "きょくいん", "name_vi": "Nhân viên bưu điện" },
+    { "id": "u", "name": "あなた", "name_vi": "Bạn" }
+  ],
+  "turns": [
+    { "speaker": "p", "ja": "いらっしゃいませ。なにを おくりますか。", "ruby": "いらっしゃいませ。なにを おくりますか。", "vi": "Xin mời. Bạn gửi gì ạ?" },
+    { "speaker": "u", "options": [
+      { "ja": "この にもつを ベトナムへ おくりました。", "ruby": "この にもつを ベトナムへ おくりました。", "vi": "Tôi đã gửi gói hàng này về Việt Nam.", "correct": false, "feedback_vi": "Sai thì: bạn đang muốn gửi, chưa gửi. Dùng おくりたいです." },
+      { "ja": "この にもつを ベトナムを おくりたいです。", "ruby": "この にもつを ベトナムを おくりたいです。", "vi": "Tôi muốn gửi gói hàng này (sai trợ từ) Việt Nam.", "correct": false, "feedback_vi": "Nơi đến của おくる dùng へ/に, không dùng を: ベトナムへ おくりたいです." },
+      { "ja": "この にもつを ベトナムへ おくりたいです。", "ruby": "この にもつを ベトナムへ おくりたいです。", "vi": "Tôi muốn gửi gói hàng này về Việt Nam.", "correct": true, "feedback_vi": "Đúng: N を 〜たいです để nói điều muốn làm, へ chỉ hướng." }
+    ] },
+    { "speaker": "p", "ja": "なかに なにが ありますか。", "ruby": "なかに なにが ありますか。", "vi": "Bên trong có gì ạ?" },
+    { "speaker": "u", "options": [
+      { "ja": "本と ふくが います。", "ruby": "本[ほん]と ふくが います。", "vi": "Có sách và quần áo (sai động từ).", "correct": false, "feedback_vi": "います dùng cho người/động vật. Đồ vật dùng あります." },
+      { "ja": "本と ふくを あります。", "ruby": "本[ほん]と ふくを あります。", "vi": "Sách và quần áo (sai trợ từ).", "correct": false, "feedback_vi": "Với あります, vật tồn tại đi với が, không dùng を." },
+      { "ja": "本と ふくが あります。", "ruby": "本[ほん]と ふくが あります。", "vi": "Có sách và quần áo.", "correct": true, "feedback_vi": "Đúng: N が あります để nói có đồ vật." }
+    ] },
+    { "speaker": "p", "ja": "そうですか。ぜんぶで 三千円です。", "ruby": "そうですか。ぜんぶで 三千[さんぜん]円[えん]です。", "vi": "Vâng. Tổng cộng 3.000 yên." },
+    { "speaker": "u", "options": [
+      { "ja": "三千円ですか。はい、いただきます。", "ruby": "三千[さんぜん]円[えん]ですか。はい、いただきます。", "vi": "3.000 yên à? Vâng, tôi xin nhận.", "correct": false, "feedback_vi": "いただきます là câu nói khi ăn hoặc nhận, không phải khi đưa tiền." },
+      { "ja": "三千円ですね。はい、どうぞ。", "ruby": "三千[さんぜん]円[えん]ですね。はい、どうぞ。", "vi": "3.000 yên nhỉ. Đây ạ.", "correct": true, "feedback_vi": "Đúng: xác nhận số tiền rồi đưa bằng はい、どうぞ." },
+      { "ja": "三千円ですね。はい、ください。", "ruby": "三千[さんぜん]円[えん]ですね。はい、ください。", "vi": "3.000 yên nhỉ. Cho tôi.", "correct": false, "feedback_vi": "ください là xin nhận. Khi đưa tiền dùng どうぞ." }
+    ] },
+    { "speaker": "p", "ja": "ありがとうございました。五日ぐらいで つきます。", "ruby": "ありがとうございました。五日[いつか]ぐらいで つきます。", "vi": "Cảm ơn bạn. Khoảng 5 ngày sẽ tới nơi." }
+  ],
+  "trang_thai": "nhap",
+  "nguoi_bien_soan": "nháp tự động, chờ tác giả duyệt"
+}

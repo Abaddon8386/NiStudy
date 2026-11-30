@@ -1,0 +1,43 @@
+{
+  "id": "kaiwa-n4-baito-mensetsu",
+  "level": "N4",
+  "order": 1,
+  "title": "Phỏng vấn làm thêm",
+  "title_ja": "アルバイトのめんせつ",
+  "title_ruby": "アルバイトのめんせつ",
+  "scene_vi": "Bạn đến quán cà phê để phỏng vấn xin việc làm thêm với cửa hàng trưởng.",
+  "role_vi": "Bạn là ứng viên, một du học sinh người Việt.",
+  "speakers": [
+    { "id": "p", "name": "てんちょう", "name_vi": "Cửa hàng trưởng" },
+    { "id": "u", "name": "あなた", "name_vi": "Bạn" }
+  ],
+  "turns": [
+    { "speaker": "p", "ja": "今日はきてくれてありがとうございます。まず、じこしょうかいをおねがいします。", "ruby": "今日[きょう]はきてくれてありがとうございます。まず、じこしょうかいをおねがいします。", "vi": "Hôm nay cảm ơn em đã đến. Trước hết, mời em giới thiệu bản thân." },
+    { "speaker": "u", "options": [
+      { "ja": "はじめまして。ミンです。ベトナムから来ました。よろしくおねがいします。", "ruby": "はじめまして。ミンです。ベトナムから来[き]ました。よろしくおねがいします。", "vi": "Xin chào. Em là Minh. Em đến từ Việt Nam. Mong anh giúp đỡ.", "correct": true, "feedback_vi": "Đúng: thể lịch sự (です・ます) và câu chào chuẩn khi phỏng vấn." },
+      { "ja": "ミンだ。ベトナムから来たよ。よろしく。", "ruby": "ミンだ。ベトナムから来[き]たよ。よろしく。", "vi": "Minh đây. Tôi từ Việt Nam đến. Nhờ nhé.", "correct": false, "feedback_vi": "Thể thường (だ・たよ) quá suồng sã với người phỏng vấn. Cần dùng thể です・ます." },
+      { "ja": "ミンさんです。ベトナムの人です。", "ruby": "ミンさんです。ベトナムの人[ひと]です。", "vi": "Tôi là anh Minh. Tôi là người Việt Nam.", "correct": false, "feedback_vi": "Không thêm さん vào tên của chính mình. さん chỉ dùng cho người khác." }
+    ] },
+    { "speaker": "p", "ja": "日本語はじょうずですね。いつから日本にいますか。", "ruby": "日本語[にほんご]はじょうずですね。いつから日本[にほん]にいますか。", "vi": "Tiếng Nhật em giỏi nhỉ. Em ở Nhật từ khi nào?" },
+    { "speaker": "u", "options": [
+      { "ja": "去年の四月に来ました。", "ruby": "去年[きょねん]の四月[しがつ]に来[き]ました。", "vi": "Em đến vào tháng 4 năm ngoái.", "correct": true, "feedback_vi": "Đúng: mốc thời gian + に + 来ました." },
+      { "ja": "去年の四月から来ました。", "ruby": "去年[きょねん]の四月[しがつ]から来[き]ました。", "vi": "Em đến từ tháng 4 năm ngoái.", "correct": false, "feedback_vi": "Sai trợ từ. 来ました chỉ thời điểm đến thì dùng に, không dùng から." },
+      { "ja": "日本語はまだへたです。", "ruby": "日本語[にほんご]はまだへたです。", "vi": "Tiếng Nhật của em vẫn còn kém.", "correct": false, "feedback_vi": "Trả lời lạc ý: câu hỏi là 'từ khi nào', không phải về trình độ." }
+    ] },
+    { "speaker": "p", "ja": "週に何日はたらけますか。", "ruby": "週[しゅう]に何日[なんにち]はたらけますか。", "vi": "Một tuần em làm được mấy ngày?" },
+    { "speaker": "u", "options": [
+      { "ja": "週に三日、はたらけます。", "ruby": "週[しゅう]に三日[みっか]、はたらけます。", "vi": "Một tuần em làm được ba ngày.", "correct": true, "feedback_vi": "Đúng: trả lời số ngày, dùng thể khả năng はたらけます." },
+      { "ja": "週に三日はたらきました。", "ruby": "週[しゅう]に三日[みっか]はたらきました。", "vi": "Một tuần em đã làm ba ngày.", "correct": false, "feedback_vi": "Sai thì: đây là việc sau này nên không dùng quá khứ. Câu hỏi hỏi khả năng." },
+      { "ja": "はい、はたらけます。", "ruby": "はい、はたらけます。", "vi": "Vâng, em làm được.", "correct": false, "feedback_vi": "Câu hỏi là '何日' (mấy ngày) nên không trả lời 'はい'. Cần nêu số ngày." }
+    ] },
+    { "speaker": "p", "ja": "わかりました。では、土曜日と日曜日はどうですか。", "ruby": "わかりました。では、土曜日[どようび]と日曜日[にちようび]はどうですか。", "vi": "Tôi hiểu rồi. Vậy thứ Bảy và Chủ nhật thì sao?" },
+    { "speaker": "u", "options": [
+      { "ja": "土曜日はだいじょうぶですが、日曜日は学校があるので、ちょっと…。", "ruby": "土曜日[どようび]はだいじょうぶですが、日曜日[にちようび]は学校[がっこう]があるので、ちょっと…。", "vi": "Thứ Bảy thì được, nhưng Chủ nhật em có việc ở trường nên hơi...", "correct": true, "feedback_vi": "Đúng: nêu lý do và nói nhẹ 'ちょっと…' thay vì từ chối thẳng." },
+      { "ja": "日曜日はいやです。", "ruby": "日曜日[にちようび]はいやです。", "vi": "Chủ nhật thì em không thích.", "correct": false, "feedback_vi": "Quá thẳng và thiếu lý do. Khi phỏng vấn cần từ chối khéo kèm lý do." },
+      { "ja": "はい、土曜日と日曜日をはたらけます。", "ruby": "はい、土曜日[どようび]と日曜日[にちようび]をはたらけます。", "vi": "Vâng, em làm được thứ Bảy và Chủ nhật.", "correct": false, "feedback_vi": "Sai trợ từ: ngày trong tuần không đi với を (nên nói 土曜日も日曜日もはたらけます). Ngoài ra nội dung không khớp việc Chủ nhật bạn có lịch học." }
+    ] },
+    { "speaker": "p", "ja": "そうですか。じゃあ、土曜日だけおねがいします。来週から来てください。", "ruby": "そうですか。じゃあ、土曜日[どようび]だけおねがいします。来週[らいしゅう]から来[き]てください。", "vi": "Vậy à. Thế thì nhờ em chỉ làm thứ Bảy thôi. Từ tuần sau em đến nhé." }
+  ],
+  "trang_thai": "nhap",
+  "nguoi_bien_soan": "nháp tự động, chờ tác giả duyệt"
+}

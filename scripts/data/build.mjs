@@ -1,11 +1,12 @@
 // Pipeline dữ liệu nội dung: raw (ngoài repo) + data/vi -> data/build/*.json
-// Dùng: pnpm data:build -- --raw <thư mục raw> [--include-drafts] [--levels N5[,N4]] [--out <dir>] [--report <dir>] [--grammar-dir <dir>] [--reading-dir <dir>] [--listening-dir <dir>] (hoặc đặt NIHONGO_RAW)
+// Dùng: pnpm data:build -- --raw <thư mục raw> [--include-drafts] [--levels N5[,N4]] [--out <dir>] [--report <dir>] [--grammar-dir <dir>] [--reading-dir <dir>] [--listening-dir <dir>] [--kaiwa-dir <dir>] (hoặc đặt NIHONGO_RAW)
 import { readFileSync, writeFileSync, mkdirSync, existsSync } from 'node:fs';
 import { dirname, join, resolve } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { readCsvObjects } from './lib/csv.mjs';
 import { buildKana } from './lib/kana.mjs';
 import { buildGrammar, loadGrammarFiles, validateGrammarSet } from './lib/grammar.mjs';
+import { buildKaiwa, loadKaiwaFiles, validateKaiwaSet } from './lib/kaiwa.mjs';
 import { buildListening, loadListeningFiles, validateListeningSet } from './lib/listening.mjs';
 import { buildReading, loadKanjiLevels, loadReadingFiles, validateReadingSet } from './lib/reading.mjs';
 import { parseKanjidic, parseJmdict, priScore } from './lib/xml.mjs';
@@ -26,7 +27,8 @@ const vocabLevels = opt('--levels', 'N5').split(',').map((s) => s.trim());
 const grammarDir = resolve(opt('--grammar-dir', join(root, 'data', 'vi', 'grammar')));
 const readingDir = resolve(opt('--reading-dir', join(root, 'data', 'vi', 'reading')));
 const listeningDir = resolve(opt('--listening-dir', join(root, 'data', 'vi', 'listening')));
-const outDir = resolve(opt('--out', join(root, 'data', 'build')));
+const kaiwaDir = resolve(opt('--kaiwa-dir', join(root, 'data', 'vi', 'kaiwa')));
+const outDir =resolve(opt('--out', join(root, 'data', 'build')));
 const reportDir = resolve(opt('--report', join(rawDir, '..', 'out')));
 mkdirSync(outDir, { recursive: true });
 mkdirSync(reportDir, { recursive: true });
@@ -277,6 +279,15 @@ if (listeningErrors.length) {
 const listening = buildListening(listeningFiles, includeDrafts);
 const passages = [...reading, ...listening].sort((a, b) => (a.id < b.id ? -1 : a.id > b.id ? 1 : 0));
 
+// ---------- Kaiwa theo kịch bản ----------
+const kaiwaFiles = loadKaiwaFiles(kaiwaDir);
+const kaiwaErrors = validateKaiwaSet(kaiwaFiles, loadKanjiLevels(join(root, 'data', 'vi', 'kanji.csv')));
+if (kaiwaErrors.length) {
+  console.error(['Lỗi kaiwa:', ...kaiwaErrors.map((m) => `  ${m}`)].join('\n'));
+  process.exit(1);
+}
+const kaiwa = buildKaiwa(kaiwaFiles, includeDrafts);
+
 // ---------- Ghi ----------
 const byId = (a, b) => cmp(a.id, b.id);
 const byCard = (a, b) => cmp(a.card_id, b.card_id);
@@ -287,6 +298,7 @@ write('kanji_details.json', kanjiDetails.sort(byCard));
 write('vocab_details.json', vocabDetails.sort(byCard));
 write('grammar_details.json', grammar.details);
 write('reading_passages.json', passages);
+write('kaiwa_scripts.json', kaiwa);
 // Nguồn dữ liệu cho bảng data_sources (khớp data/LICENSE.md). downloaded_on: ngày tải bản gốc.
 const TANOS = 'https://github.com/Bluskyo/JLPT_Vocabulary (commit d29a678, mirror của tanos.co.uk)';
 write('data_sources.json', [
@@ -312,6 +324,7 @@ for (const kind of ['kana', 'vocab', 'kanji', 'grammar']) {
 }
 console.log(`reading: ${reading.length} bài (N5 ${reading.filter((r) => r.level === 'N5').length}, N4 ${reading.filter((r) => r.level === 'N4').length}), published ${reading.filter((r) => r.published).length}`);
 console.log(`listening: ${listening.length} bài (N5 ${listening.filter((r) => r.level === 'N5').length}, N4 ${listening.filter((r) => r.level === 'N4').length}), published ${listening.filter((r) => r.published).length}`);
+console.log(`kaiwa: ${kaiwa.length} kịch bản (N5 ${kaiwa.filter((r) => r.level === 'N5').length}, N4 ${kaiwa.filter((r) => r.level === 'N4').length}), published ${kaiwa.filter((r) => r.published).length}`);
 console.log(`vocab: tanos ${tanosRows.length} dòng, không khớp ${unmatched.length}, mơ hồ ${ambiguous.length}`);
 if (kanjiErrors.length) console.log('Lỗi kanji:', kanjiErrors.join('; '));
 console.log(`Ghi vào ${outDir}; báo cáo ở ${reportDir}`);

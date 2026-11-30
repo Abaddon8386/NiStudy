@@ -1,0 +1,4402 @@
+[
+  {
+    "id": "kaiwa-n4-ayamaru-kashimono",
+    "level": "N4",
+    "sort": 5,
+    "title": "Xin lỗi vì làm hỏng đồ mượn",
+    "title_ja": "かりたものをこわした",
+    "title_ruby": "かりたものをこわした",
+    "scene_vi": "Bạn làm rơi và làm hỏng cuốn từ điển điện tử mượn của bạn Yuki. Hôm nay gặp Yuki ở trường.",
+    "role_vi": "Bạn là người mượn, nói chuyện với bạn thân (dùng thể thường).",
+    "speakers": [
+      {
+        "id": "p",
+        "name": "ゆき",
+        "name_vi": "Bạn Yuki"
+      },
+      {
+        "id": "u",
+        "name": "あなた",
+        "name_vi": "Bạn"
+      }
+    ],
+    "turns": [
+      {
+        "speaker": "p",
+        "ja": "あ、ミンさん。この前貸したでんしじしょ、持ってきてくれた？",
+        "ruby": "あ、ミンさん。この前[まえ]貸[か]したでんしじしょ、持[も]ってきてくれた？",
+        "vi": "A, Minh. Cái từ điển điện tử tớ cho mượn hôm trước, cậu mang đến chưa?"
+      },
+      {
+        "speaker": "u",
+        "options": [
+          {
+            "ja": "ごめん、ゆきさん。じつは、おとしてこわしてしまったんだ。",
+            "ruby": "ごめん、ゆきさん。じつは、おとしてこわしてしまったんだ。",
+            "vi": "Xin lỗi Yuki. Thật ra tớ làm rơi và làm hỏng mất rồi.",
+            "correct": true,
+            "feedback_vi": "Đúng: nhận lỗi thẳng, ～てしまった diễn tả lỡ làm hỏng."
+          },
+          {
+            "ja": "ごめんなさい。こわれました。",
+            "ruby": "ごめんなさい。こわれました。",
+            "vi": "Xin lỗi. Nó bị hỏng rồi.",
+            "correct": false,
+            "feedback_vi": "こわれました (tự hỏng) nghe như không phải lỗi của mình. Nên dùng こわしてしまった."
+          },
+          {
+            "ja": "ごめんね、でもゆきさんのじしょは古かったから…。",
+            "ruby": "ごめんね、でもゆきさんのじしょは古[ふる]かったから…。",
+            "vi": "Xin lỗi nhưng từ điển của Yuki vốn cũ rồi mà...",
+            "correct": false,
+            "feedback_vi": "Đổ lỗi cho món đồ, nghe như viện cớ thay vì xin lỗi."
+          }
+        ]
+      },
+      {
+        "speaker": "p",
+        "ja": "えっ、ほんとう？どうやってこわしたの？",
+        "ruby": "えっ、ほんとう？どうやってこわしたの？",
+        "vi": "Hả, thật à? Cậu làm hỏng kiểu gì?"
+      },
+      {
+        "speaker": "u",
+        "options": [
+          {
+            "ja": "かばんから出すとき、ゆかにおとしちゃったの。",
+            "ruby": "かばんから出[だ]すとき、ゆかにおとしちゃったの。",
+            "vi": "Lúc lấy ra khỏi cặp, tớ lỡ làm rơi xuống sàn.",
+            "correct": true,
+            "feedback_vi": "Đúng: ～ちゃった là dạng rút gọn thân mật của ～てしまった."
+          },
+          {
+            "ja": "かばんから出すとき、ゆかにおとされました。",
+            "ruby": "かばんから出[だ]すとき、ゆかにおとされました。",
+            "vi": "Lúc lấy ra khỏi cặp, nó bị (ai đó) làm rơi xuống sàn.",
+            "correct": false,
+            "feedback_vi": "Dùng thể bị động sai: người làm rơi là bạn nên nói おとしました."
+          },
+          {
+            "ja": "かばんから出すとき、ゆかをおとしました。",
+            "ruby": "かばんから出[だ]すとき、ゆかをおとしました。",
+            "vi": "Lúc lấy ra khỏi cặp, tớ làm rơi cái sàn.",
+            "correct": false,
+            "feedback_vi": "Sai trợ từ: vật bị rơi là じしょ, nơi rơi là ゆかに."
+          }
+        ]
+      },
+      {
+        "speaker": "p",
+        "ja": "そっか…。あれ、まだ新しかったんだよ。",
+        "ruby": "そっか…。あれ、まだ新[あたら]しかったんだよ。",
+        "vi": "Vậy à... Cái đó còn mới lắm đấy."
+      },
+      {
+        "speaker": "u",
+        "options": [
+          {
+            "ja": "ほんとうにごめん。同じのを買って、かえすよ。",
+            "ruby": "ほんとうにごめん。同[おな]じのを買[か]って、かえすよ。",
+            "vi": "Thật sự xin lỗi. Tớ sẽ mua cái giống vậy rồi trả cậu.",
+            "correct": true,
+            "feedback_vi": "Đúng: xin lỗi và đề nghị đền bù cụ thể."
+          },
+          {
+            "ja": "しかたがないよ。もう古かったでしょう。",
+            "ruby": "しかたがないよ。もう古[ふる]かったでしょう。",
+            "vi": "Đành chịu thôi. Nó cũng cũ rồi mà.",
+            "correct": false,
+            "feedback_vi": "Vô trách nhiệm: Yuki vừa nói nó còn mới."
+          },
+          {
+            "ja": "ほんとうにごめんなさい。べんしょうしてさしあげます。",
+            "ruby": "ほんとうにごめんなさい。べんしょうしてさしあげます。",
+            "vi": "Thật sự xin lỗi. Tôi xin phép đền cho bạn.",
+            "correct": false,
+            "feedback_vi": "さしあげる là khiêm nhường rất trang trọng, không hợp với bạn thân."
+          }
+        ]
+      },
+      {
+        "speaker": "p",
+        "ja": "ううん、いいよ。でも、つぎからは気をつけてね。",
+        "ruby": "ううん、いいよ。でも、つぎからは気[き]をつけてね。",
+        "vi": "Thôi, không sao. Nhưng từ lần sau cẩn thận nhé."
+      },
+      {
+        "speaker": "u",
+        "options": [
+          {
+            "ja": "うん、ありがとう。気をつけるよ。",
+            "ruby": "うん、ありがとう。気[き]をつけるよ。",
+            "vi": "Ừ, cảm ơn cậu. Tớ sẽ cẩn thận.",
+            "correct": true,
+            "feedback_vi": "Đúng: hứa về sau bằng thể thường hiện tại."
+          },
+          {
+            "ja": "うん、ありがとう。気をつけたよ。",
+            "ruby": "うん、ありがとう。気[き]をつけたよ。",
+            "vi": "Ừ, cảm ơn. Tớ đã cẩn thận rồi.",
+            "correct": false,
+            "feedback_vi": "Sai thì: lời hứa cho lần sau dùng hiện tại/tương lai, không dùng quá khứ."
+          },
+          {
+            "ja": "うん、ありがとう。じゃあ、ゆきさんもこわさないでね。",
+            "ruby": "うん、ありがとう。じゃあ、ゆきさんもこわさないでね。",
+            "vi": "Ừ, cảm ơn. Vậy Yuki cũng đừng làm hỏng nhé.",
+            "correct": false,
+            "feedback_vi": "Lạc ý: người làm hỏng là bạn, không phải Yuki."
+          }
+        ]
+      }
+    ],
+    "published": false
+  },
+  {
+    "id": "kaiwa-n4-baito-mensetsu",
+    "level": "N4",
+    "sort": 1,
+    "title": "Phỏng vấn làm thêm",
+    "title_ja": "アルバイトのめんせつ",
+    "title_ruby": "アルバイトのめんせつ",
+    "scene_vi": "Bạn đến quán cà phê để phỏng vấn xin việc làm thêm với cửa hàng trưởng.",
+    "role_vi": "Bạn là ứng viên, một du học sinh người Việt.",
+    "speakers": [
+      {
+        "id": "p",
+        "name": "てんちょう",
+        "name_vi": "Cửa hàng trưởng"
+      },
+      {
+        "id": "u",
+        "name": "あなた",
+        "name_vi": "Bạn"
+      }
+    ],
+    "turns": [
+      {
+        "speaker": "p",
+        "ja": "今日はきてくれてありがとうございます。まず、じこしょうかいをおねがいします。",
+        "ruby": "今日[きょう]はきてくれてありがとうございます。まず、じこしょうかいをおねがいします。",
+        "vi": "Hôm nay cảm ơn em đã đến. Trước hết, mời em giới thiệu bản thân."
+      },
+      {
+        "speaker": "u",
+        "options": [
+          {
+            "ja": "はじめまして。ミンです。ベトナムから来ました。よろしくおねがいします。",
+            "ruby": "はじめまして。ミンです。ベトナムから来[き]ました。よろしくおねがいします。",
+            "vi": "Xin chào. Em là Minh. Em đến từ Việt Nam. Mong anh giúp đỡ.",
+            "correct": true,
+            "feedback_vi": "Đúng: thể lịch sự (です・ます) và câu chào chuẩn khi phỏng vấn."
+          },
+          {
+            "ja": "ミンだ。ベトナムから来たよ。よろしく。",
+            "ruby": "ミンだ。ベトナムから来[き]たよ。よろしく。",
+            "vi": "Minh đây. Tôi từ Việt Nam đến. Nhờ nhé.",
+            "correct": false,
+            "feedback_vi": "Thể thường (だ・たよ) quá suồng sã với người phỏng vấn. Cần dùng thể です・ます."
+          },
+          {
+            "ja": "ミンさんです。ベトナムの人です。",
+            "ruby": "ミンさんです。ベトナムの人[ひと]です。",
+            "vi": "Tôi là anh Minh. Tôi là người Việt Nam.",
+            "correct": false,
+            "feedback_vi": "Không thêm さん vào tên của chính mình. さん chỉ dùng cho người khác."
+          }
+        ]
+      },
+      {
+        "speaker": "p",
+        "ja": "日本語はじょうずですね。いつから日本にいますか。",
+        "ruby": "日本語[にほんご]はじょうずですね。いつから日本[にほん]にいますか。",
+        "vi": "Tiếng Nhật em giỏi nhỉ. Em ở Nhật từ khi nào?"
+      },
+      {
+        "speaker": "u",
+        "options": [
+          {
+            "ja": "去年の四月に来ました。",
+            "ruby": "去年[きょねん]の四月[しがつ]に来[き]ました。",
+            "vi": "Em đến vào tháng 4 năm ngoái.",
+            "correct": true,
+            "feedback_vi": "Đúng: mốc thời gian + に + 来ました."
+          },
+          {
+            "ja": "去年の四月から来ました。",
+            "ruby": "去年[きょねん]の四月[しがつ]から来[き]ました。",
+            "vi": "Em đến từ tháng 4 năm ngoái.",
+            "correct": false,
+            "feedback_vi": "Sai trợ từ. 来ました chỉ thời điểm đến thì dùng に, không dùng から."
+          },
+          {
+            "ja": "日本語はまだへたです。",
+            "ruby": "日本語[にほんご]はまだへたです。",
+            "vi": "Tiếng Nhật của em vẫn còn kém.",
+            "correct": false,
+            "feedback_vi": "Trả lời lạc ý: câu hỏi là 'từ khi nào', không phải về trình độ."
+          }
+        ]
+      },
+      {
+        "speaker": "p",
+        "ja": "週に何日はたらけますか。",
+        "ruby": "週[しゅう]に何日[なんにち]はたらけますか。",
+        "vi": "Một tuần em làm được mấy ngày?"
+      },
+      {
+        "speaker": "u",
+        "options": [
+          {
+            "ja": "週に三日、はたらけます。",
+            "ruby": "週[しゅう]に三日[みっか]、はたらけます。",
+            "vi": "Một tuần em làm được ba ngày.",
+            "correct": true,
+            "feedback_vi": "Đúng: trả lời số ngày, dùng thể khả năng はたらけます."
+          },
+          {
+            "ja": "週に三日はたらきました。",
+            "ruby": "週[しゅう]に三日[みっか]はたらきました。",
+            "vi": "Một tuần em đã làm ba ngày.",
+            "correct": false,
+            "feedback_vi": "Sai thì: đây là việc sau này nên không dùng quá khứ. Câu hỏi hỏi khả năng."
+          },
+          {
+            "ja": "はい、はたらけます。",
+            "ruby": "はい、はたらけます。",
+            "vi": "Vâng, em làm được.",
+            "correct": false,
+            "feedback_vi": "Câu hỏi là '何日' (mấy ngày) nên không trả lời 'はい'. Cần nêu số ngày."
+          }
+        ]
+      },
+      {
+        "speaker": "p",
+        "ja": "わかりました。では、土曜日と日曜日はどうですか。",
+        "ruby": "わかりました。では、土曜日[どようび]と日曜日[にちようび]はどうですか。",
+        "vi": "Tôi hiểu rồi. Vậy thứ Bảy và Chủ nhật thì sao?"
+      },
+      {
+        "speaker": "u",
+        "options": [
+          {
+            "ja": "土曜日はだいじょうぶですが、日曜日は学校があるので、ちょっと…。",
+            "ruby": "土曜日[どようび]はだいじょうぶですが、日曜日[にちようび]は学校[がっこう]があるので、ちょっと…。",
+            "vi": "Thứ Bảy thì được, nhưng Chủ nhật em có việc ở trường nên hơi...",
+            "correct": true,
+            "feedback_vi": "Đúng: nêu lý do và nói nhẹ 'ちょっと…' thay vì từ chối thẳng."
+          },
+          {
+            "ja": "日曜日はいやです。",
+            "ruby": "日曜日[にちようび]はいやです。",
+            "vi": "Chủ nhật thì em không thích.",
+            "correct": false,
+            "feedback_vi": "Quá thẳng và thiếu lý do. Khi phỏng vấn cần từ chối khéo kèm lý do."
+          },
+          {
+            "ja": "はい、土曜日と日曜日をはたらけます。",
+            "ruby": "はい、土曜日[どようび]と日曜日[にちようび]をはたらけます。",
+            "vi": "Vâng, em làm được thứ Bảy và Chủ nhật.",
+            "correct": false,
+            "feedback_vi": "Sai trợ từ: ngày trong tuần không đi với を (nên nói 土曜日も日曜日もはたらけます). Ngoài ra nội dung không khớp việc Chủ nhật bạn có lịch học."
+          }
+        ]
+      },
+      {
+        "speaker": "p",
+        "ja": "そうですか。じゃあ、土曜日だけおねがいします。来週から来てください。",
+        "ruby": "そうですか。じゃあ、土曜日[どようび]だけおねがいします。来週[らいしゅう]から来[き]てください。",
+        "vi": "Vậy à. Thế thì nhờ em chỉ làm thứ Bảy thôi. Từ tuần sau em đến nhé."
+      }
+    ],
+    "published": false
+  },
+  {
+    "id": "kaiwa-n4-basu-michi",
+    "level": "N4",
+    "sort": 12,
+    "title": "Hỏi đường đi bằng xe buýt",
+    "title_ja": "バスでびょういんへ",
+    "title_ruby": "バスでびょういんへ",
+    "scene_vi": "Bạn đứng trước nhà ga và muốn đến bệnh viện Sakura bằng xe buýt. Bạn hỏi một người qua đường.",
+    "role_vi": "Bạn là người hỏi đường.",
+    "speakers": [
+      {
+        "id": "p",
+        "name": "とおりすがりのひと",
+        "name_vi": "Người qua đường"
+      },
+      {
+        "id": "u",
+        "name": "あなた",
+        "name_vi": "Bạn"
+      }
+    ],
+    "turns": [
+      {
+        "speaker": "u",
+        "options": [
+          {
+            "ja": "すみません、ちょっとおたずねしてもいいですか。",
+            "ruby": "すみません、ちょっとおたずねしてもいいですか。",
+            "vi": "Xin lỗi, cho tôi hỏi một chút được không ạ?",
+            "correct": true,
+            "feedback_vi": "Đúng: mở lời lịch sự với người lạ bằng おたずねしてもいいですか."
+          },
+          {
+            "ja": "すみません、おたずねになってもいいですか。",
+            "ruby": "すみません、おたずねになってもいいですか。",
+            "vi": "Xin lỗi, ngài hỏi cũng được ạ?",
+            "correct": false,
+            "feedback_vi": "お～になる là tôn kính ngữ cho người khác; khi mình hỏi phải dùng khiêm nhường お～する."
+          },
+          {
+            "ja": "ちょっと、道をおしえてあげましょうか。",
+            "ruby": "ちょっと、道[みち]をおしえてあげましょうか。",
+            "vi": "Này, để tôi chỉ đường cho nhé?",
+            "correct": false,
+            "feedback_vi": "Sai vai: bạn là người cần hỏi đường, không phải người chỉ."
+          }
+        ]
+      },
+      {
+        "speaker": "p",
+        "ja": "はい、なんですか。",
+        "ruby": "はい、なんですか。",
+        "vi": "Vâng, có chuyện gì ạ?"
+      },
+      {
+        "speaker": "u",
+        "options": [
+          {
+            "ja": "さくら病院に行きたいんですが、バスで行けますか。",
+            "ruby": "さくら病院[びょういん]に行[い]きたいんですが、バスで行[い]けますか。",
+            "vi": "Tôi muốn đến bệnh viện Sakura, đi bằng xe buýt được không ạ?",
+            "correct": true,
+            "feedback_vi": "Đúng: nêu nơi muốn đến rồi hỏi phương tiện."
+          },
+          {
+            "ja": "さくら病院にバスを行きたいんですが、行けますか。",
+            "ruby": "さくら病院[びょういん]にバスを行[い]きたいんですが、行[い]けますか。",
+            "vi": "Tôi muốn đi xe buýt đến bệnh viện Sakura, đi được không?",
+            "correct": false,
+            "feedback_vi": "Sai trợ từ: phương tiện dùng で (バスで行く), không dùng を."
+          },
+          {
+            "ja": "さくら病院はどこにありましたか。",
+            "ruby": "さくら病院[びょういん]はどこにありましたか。",
+            "vi": "Bệnh viện Sakura đã nằm ở đâu?",
+            "correct": false,
+            "feedback_vi": "Sai thì và không hỏi đúng điều cần: bạn muốn biết đi bằng xe buýt."
+          }
+        ]
+      },
+      {
+        "speaker": "p",
+        "ja": "ええ、駅の前の二ばんのバスていから、さくら病院行きのバスにのれますよ。",
+        "ruby": "ええ、駅[えき]の前[まえ]の二[に]ばんのバスていから、さくら病院[びょういん]行[い]きのバスにのれますよ。",
+        "vi": "Được chứ, ở bến số 2 trước ga có xe buýt đi bệnh viện Sakura."
+      },
+      {
+        "speaker": "u",
+        "options": [
+          {
+            "ja": "二ばんのバスていですね。どのくらいかかりますか。",
+            "ruby": "二[に]ばんのバスていですね。どのくらいかかりますか。",
+            "vi": "Bến số 2 nhỉ. Mất khoảng bao lâu ạ?",
+            "correct": true,
+            "feedback_vi": "Đúng: nhắc lại để xác nhận, rồi hỏi thời gian với どのくらいかかりますか."
+          },
+          {
+            "ja": "二ばんのバスていですね。どのくらいかかりましたか。",
+            "ruby": "二[に]ばんのバスていですね。どのくらいかかりましたか。",
+            "vi": "Bến số 2 nhỉ. Đã mất bao lâu?",
+            "correct": false,
+            "feedback_vi": "Sai thì: bạn chưa đi nên hỏi 'sẽ mất bao lâu'."
+          },
+          {
+            "ja": "二ばんのバスていですね。どのくらいありますか。",
+            "ruby": "二[に]ばんのバスていですね。どのくらいありますか。",
+            "vi": "Bến số 2 nhỉ. Có bao nhiêu?",
+            "correct": false,
+            "feedback_vi": "Dùng sai từ: hỏi thời gian dùng かかる, không dùng ある."
+          }
+        ]
+      },
+      {
+        "speaker": "p",
+        "ja": "二十ぷんぐらいです。バスていで「さくら病院まえ」でおりてください。",
+        "ruby": "二十[にじゅっ]ぷんぐらいです。バスていで「さくら病院[びょういん]まえ」でおりてください。",
+        "vi": "Khoảng 20 phút. Hãy xuống ở bến 'Sakura byouin mae'."
+      },
+      {
+        "speaker": "u",
+        "options": [
+          {
+            "ja": "わかりました。ありがとうございます。「さくら病院まえ」でおりるんですね。",
+            "ruby": "わかりました。ありがとうございます。「さくら病院[びょういん]まえ」でおりるんですね。",
+            "vi": "Tôi hiểu rồi. Cảm ơn ạ. Xuống ở 'Sakura byouin mae' đúng không ạ.",
+            "correct": true,
+            "feedback_vi": "Đúng: xác nhận lại nơi xuống (おりる) bằng ～んですね."
+          },
+          {
+            "ja": "わかりました。「さくら病院まえ」でのりますね。",
+            "ruby": "わかりました。「さくら病院[びょういん]まえ」でのりますね。",
+            "vi": "Tôi hiểu rồi. Tôi sẽ lên xe ở 'Sakura byouin mae'.",
+            "correct": false,
+            "feedback_vi": "Nhầm のる (lên xe) với おりる (xuống xe)."
+          },
+          {
+            "ja": "わかりました。じゃあ、タクシーで行きます。",
+            "ruby": "わかりました。じゃあ、タクシーで行[い]きます。",
+            "vi": "Tôi hiểu rồi. Vậy tôi đi taxi.",
+            "correct": false,
+            "feedback_vi": "Lạc ý: người kia vừa chỉ cách đi xe buýt, bạn không cần đổi sang taxi."
+          }
+        ]
+      }
+    ],
+    "published": false
+  },
+  {
+    "id": "kaiwa-n4-byouin-yoyaku",
+    "level": "N4",
+    "sort": 3,
+    "title": "Đặt lịch khám bệnh",
+    "title_ja": "びょういんのよやく",
+    "title_ruby": "びょういんのよやく",
+    "scene_vi": "Bạn bị đau bụng và gọi điện đến bệnh viện để đặt lịch khám.",
+    "role_vi": "Bạn là bệnh nhân.",
+    "speakers": [
+      {
+        "id": "p",
+        "name": "うけつけ",
+        "name_vi": "Lễ tân"
+      },
+      {
+        "id": "u",
+        "name": "あなた",
+        "name_vi": "Bạn"
+      }
+    ],
+    "turns": [
+      {
+        "speaker": "p",
+        "ja": "はい、さくら病院です。",
+        "ruby": "はい、さくら病院[びょういん]です。",
+        "vi": "Vâng, bệnh viện Sakura xin nghe."
+      },
+      {
+        "speaker": "u",
+        "options": [
+          {
+            "ja": "もしもし、よやくをおねがいしたいんですが。",
+            "ruby": "もしもし、よやくをおねがいしたいんですが。",
+            "vi": "A lô, tôi muốn nhờ đặt lịch khám ạ.",
+            "correct": true,
+            "feedback_vi": "Đúng: ～をおねがいしたいんですが là cách nhờ lịch sự."
+          },
+          {
+            "ja": "もしもし、よやくをください。",
+            "ruby": "もしもし、よやくをください。",
+            "vi": "A lô, hãy cho tôi lịch hẹn.",
+            "correct": false,
+            "feedback_vi": "ください dùng khi xin một vật. Muốn đặt lịch thì nói よやくをおねがいします."
+          },
+          {
+            "ja": "もしもし、よやくをしてあげたいんですが。",
+            "ruby": "もしもし、よやくをしてあげたいんですが。",
+            "vi": "A lô, tôi muốn đặt lịch giúp (cho người khác).",
+            "correct": false,
+            "feedback_vi": "～てあげる là làm giúp người khác. Ở đây bạn nhờ bệnh viện nên không dùng."
+          }
+        ]
+      },
+      {
+        "speaker": "p",
+        "ja": "はい。どうなさいましたか。",
+        "ruby": "はい。どうなさいましたか。",
+        "vi": "Vâng. Anh/chị bị làm sao ạ?"
+      },
+      {
+        "speaker": "u",
+        "options": [
+          {
+            "ja": "きのうからおなかがいたくて、ごはんが食べられません。",
+            "ruby": "きのうからおなかがいたくて、ごはんが食[た]べられません。",
+            "vi": "Từ hôm qua tôi đau bụng và không ăn cơm được.",
+            "correct": true,
+            "feedback_vi": "Đúng: nêu triệu chứng rõ ràng, 食べられません là thể khả năng phủ định."
+          },
+          {
+            "ja": "きのうからおなかをいたくて、ごはんが食べられません。",
+            "ruby": "きのうからおなかをいたくて、ごはんが食[た]べられません。",
+            "vi": "Từ hôm qua tôi đau bụng (sai trợ từ).",
+            "correct": false,
+            "feedback_vi": "Sai trợ từ: おなかがいたい, không dùng を."
+          },
+          {
+            "ja": "おなかがすいて、ごはんが食べたいです。",
+            "ruby": "おなかがすいて、ごはんが食[た]べたいです。",
+            "vi": "Tôi đói và muốn ăn cơm.",
+            "correct": false,
+            "feedback_vi": "Lạc ý: おなかがすく là đói, không phải đau bụng."
+          }
+        ]
+      },
+      {
+        "speaker": "p",
+        "ja": "いつがよろしいですか。明日の午前九時か、午後三時があいています。",
+        "ruby": "いつがよろしいですか。明日[あした]の午前[ごぜん]九時[くじ]か、午後[ごご]三時[さんじ]があいています。",
+        "vi": "Anh/chị muốn khi nào? Ngày mai còn trống 9 giờ sáng hoặc 3 giờ chiều."
+      },
+      {
+        "speaker": "u",
+        "options": [
+          {
+            "ja": "午後三時におねがいします。",
+            "ruby": "午後[ごご]三時[さんじ]におねがいします。",
+            "vi": "Cho tôi 3 giờ chiều ạ.",
+            "correct": true,
+            "feedback_vi": "Đúng: chọn một trong hai giờ được đưa ra."
+          },
+          {
+            "ja": "午後三時を行きます。",
+            "ruby": "午後[ごご]三時[さんじ]を行[い]きます。",
+            "vi": "Tôi sẽ đi 3 giờ chiều.",
+            "correct": false,
+            "feedback_vi": "Sai trợ từ: giờ giấc đi với に, không dùng を."
+          },
+          {
+            "ja": "午前九時と午後三時にしたいです。",
+            "ruby": "午前[ごぜん]九時[くじ]と午後[ごご]三時[さんじ]にしたいです。",
+            "vi": "Tôi muốn cả 9 giờ sáng và 3 giờ chiều.",
+            "correct": false,
+            "feedback_vi": "Lạc ý: người ta hỏi chọn một giờ, không phải lấy cả hai."
+          }
+        ]
+      },
+      {
+        "speaker": "p",
+        "ja": "午後三時ですね。お名前と、でんわばんごうをおねがいします。",
+        "ruby": "午後[ごご]三時[さんじ]ですね。お名前[なまえ]と、でんわばんごうをおねがいします。",
+        "vi": "3 giờ chiều nhé. Cho tôi xin tên và số điện thoại."
+      },
+      {
+        "speaker": "u",
+        "options": [
+          {
+            "ja": "ミンです。でんわばんごうは、ぜろきゅうぜろ、いちにさんよん、ごろくななはちです。",
+            "ruby": "ミンです。でんわばんごうは、ぜろきゅうぜろ、いちにさんよん、ごろくななはちです。",
+            "vi": "Tôi là Minh. Số điện thoại là 090-1234-5678.",
+            "correct": true,
+            "feedback_vi": "Đúng: nói tên và số điện thoại như được hỏi."
+          },
+          {
+            "ja": "ミンさんです。でんわばんごうは、ぜろきゅうぜろ、いちにさんよん、ごろくななはちです。",
+            "ruby": "ミンさんです。でんわばんごうは、ぜろきゅうぜろ、いちにさんよん、ごろくななはちです。",
+            "vi": "Tôi là anh Minh. Số điện thoại là 090-1234-5678.",
+            "correct": false,
+            "feedback_vi": "Không thêm さん vào tên của mình."
+          },
+          {
+            "ja": "ミンです。電話はありますが、ばんごうはしりません。",
+            "ruby": "ミンです。電話[でんわ]はありますが、ばんごうはしりません。",
+            "vi": "Tôi là Minh. Tôi có điện thoại nhưng không biết số.",
+            "correct": false,
+            "feedback_vi": "Không trả lời yêu cầu: người ta cần bạn đọc số điện thoại."
+          }
+        ]
+      },
+      {
+        "speaker": "p",
+        "ja": "ミンさんですね。では、明日の午後三時にお待ちしています。",
+        "ruby": "ミンさんですね。では、明日[あした]の午後[ごご]三時[さんじ]にお待[ま]ちしています。",
+        "vi": "Anh Minh nhỉ. Vậy 3 giờ chiều mai chúng tôi đợi anh."
+      }
+    ],
+    "published": false
+  },
+  {
+    "id": "kaiwa-n4-doryo-tetsudai",
+    "level": "N4",
+    "sort": 4,
+    "title": "Nhờ đồng nghiệp giúp việc",
+    "title_ja": "どうりょうにたのむ",
+    "title_ruby": "どうりょうにたのむ",
+    "scene_vi": "Bạn là nhân viên mới. Bạn chưa dùng được máy photocopy và chưa làm xong tài liệu cho cuộc họp chiều nay.",
+    "role_vi": "Bạn là nhân viên mới, người nói chuyện là đàn anh Tanaka.",
+    "speakers": [
+      {
+        "id": "p",
+        "name": "たなか",
+        "name_vi": "Anh Tanaka (đàn anh)"
+      },
+      {
+        "id": "u",
+        "name": "あなた",
+        "name_vi": "Bạn"
+      }
+    ],
+    "turns": [
+      {
+        "speaker": "p",
+        "ja": "ミンさん、どうしたの？こまっているみたいだね。",
+        "ruby": "ミンさん、どうしたの？こまっているみたいだね。",
+        "vi": "Minh, sao thế? Trông em có vẻ đang gặp khó."
+      },
+      {
+        "speaker": "u",
+        "options": [
+          {
+            "ja": "たなかさん、すみません。コピーきのつかい方がわからなくて…。おしえていただけませんか。",
+            "ruby": "たなかさん、すみません。コピーきのつかい方[かた]がわからなくて…。おしえていただけませんか。",
+            "vi": "Anh Tanaka, xin lỗi anh. Em không biết cách dùng máy photocopy... Anh chỉ giúp em được không ạ?",
+            "correct": true,
+            "feedback_vi": "Đúng: nêu khó khăn rồi nhờ lịch sự bằng ～ていただけませんか."
+          },
+          {
+            "ja": "たなかさん、コピーきのつかい方がわからないんだ。おしえて。",
+            "ruby": "たなかさん、コピーきのつかい方[かた]がわからないんだ。おしえて。",
+            "vi": "Anh Tanaka, em không biết cách dùng máy photocopy. Chỉ cho em đi.",
+            "correct": false,
+            "feedback_vi": "Thể thường (わからないんだ・おしえて) với đàn anh là suồng sã. Nên dùng ～ていただけませんか."
+          },
+          {
+            "ja": "たなかさん、コピーしてあげましょうか。",
+            "ruby": "たなかさん、コピーしてあげましょうか。",
+            "vi": "Anh Tanaka, để em photo giúp anh nhé?",
+            "correct": false,
+            "feedback_vi": "Sai vai: bạn đang cần được giúp, không phải đề nghị giúp."
+          }
+        ]
+      },
+      {
+        "speaker": "p",
+        "ja": "ああ、いいよ。これはね、このボタンをおすんだよ。",
+        "ruby": "ああ、いいよ。これはね、このボタンをおすんだよ。",
+        "vi": "À, được thôi. Cái này nhé, em ấn nút này."
+      },
+      {
+        "speaker": "u",
+        "options": [
+          {
+            "ja": "ああ、そうですか。ありがとうございます。たすかりました。",
+            "ruby": "ああ、そうですか。ありがとうございます。たすかりました。",
+            "vi": "À, ra vậy. Em cảm ơn anh. Anh giúp em nhiều quá.",
+            "correct": true,
+            "feedback_vi": "Đúng: cảm ơn bằng thể lịch sự với đàn anh."
+          },
+          {
+            "ja": "ああ、わかった。ありがとう。",
+            "ruby": "ああ、わかった。ありがとう。",
+            "vi": "À, hiểu rồi. Cảm ơn.",
+            "correct": false,
+            "feedback_vi": "Thể thường quá suồng sã với đàn anh ở nơi làm việc."
+          },
+          {
+            "ja": "ああ、そうですか。ありがとうございました。さようなら。",
+            "ruby": "ああ、そうですか。ありがとうございました。さようなら。",
+            "vi": "À, ra vậy. Cảm ơn anh. Tạm biệt.",
+            "correct": false,
+            "feedback_vi": "Lạc ý: cuộc nói chuyện chưa kết thúc, không nên chào tạm biệt."
+          }
+        ]
+      },
+      {
+        "speaker": "p",
+        "ja": "ところで、午後のかいぎのしりょう、もうできた？",
+        "ruby": "ところで、午後[ごご]のかいぎのしりょう、もうできた？",
+        "vi": "Nhân tiện, tài liệu cho cuộc họp chiều nay, em làm xong chưa?"
+      },
+      {
+        "speaker": "u",
+        "options": [
+          {
+            "ja": "すみません、まだできていません。あと一時間ぐらいかかると思います。",
+            "ruby": "すみません、まだできていません。あと一時間[いちじかん]ぐらいかかると思[おも]います。",
+            "vi": "Xin lỗi anh, em chưa xong. Em nghĩ còn khoảng một tiếng nữa ạ.",
+            "correct": true,
+            "feedback_vi": "Đúng: xin lỗi, nói trạng thái hiện tại (できていません) và dự kiến thời gian."
+          },
+          {
+            "ja": "すみません、まだできませんでした。",
+            "ruby": "すみません、まだできませんでした。",
+            "vi": "Xin lỗi anh, em đã chưa làm được.",
+            "correct": false,
+            "feedback_vi": "Sai thì: việc vẫn đang dở nên dùng まだできていません, không dùng quá khứ."
+          },
+          {
+            "ja": "ええ、もうできたよ。",
+            "ruby": "ええ、もうできたよ。",
+            "vi": "Ừ, xong rồi.",
+            "correct": false,
+            "feedback_vi": "Trái với thực tế (bạn chưa làm xong) và dùng thể thường với đàn anh."
+          }
+        ]
+      },
+      {
+        "speaker": "p",
+        "ja": "そう。じゃあ、むりしないでね。てつだえることがあったら言って。",
+        "ruby": "そう。じゃあ、むりしないでね。てつだえることがあったら言[い]って。",
+        "vi": "Vậy à. Đừng cố quá nhé. Có gì anh giúp được thì cứ nói."
+      },
+      {
+        "speaker": "u",
+        "options": [
+          {
+            "ja": "ありがとうございます。じゃあ、あとでこのグラフを見ていただけませんか。",
+            "ruby": "ありがとうございます。じゃあ、あとでこのグラフを見[み]ていただけませんか。",
+            "vi": "Em cảm ơn anh. Vậy lát nữa anh xem giúp em biểu đồ này được không ạ?",
+            "correct": true,
+            "feedback_vi": "Đúng: ～ていただけませんか là cách nhờ khiêm nhường, hợp với đàn anh."
+          },
+          {
+            "ja": "じゃあ、あとでこのグラフを見ろよ。",
+            "ruby": "じゃあ、あとでこのグラフを見[み]ろよ。",
+            "vi": "Vậy lát nữa xem biểu đồ này đi.",
+            "correct": false,
+            "feedback_vi": "Thể mệnh lệnh (見ろ) rất thô với đàn anh. Nên dùng ～ていただけませんか."
+          },
+          {
+            "ja": "じゃあ、あとでこのグラフを見せてあげましょうか。",
+            "ruby": "じゃあ、あとでこのグラフを見[み]せてあげましょうか。",
+            "vi": "Vậy lát nữa để em cho anh xem biểu đồ này nhé?",
+            "correct": false,
+            "feedback_vi": "Sai vai: bạn đang nhờ giúp, không phải đề nghị làm giúp anh ấy."
+          }
+        ]
+      }
+    ],
+    "published": false
+  },
+  {
+    "id": "kaiwa-n4-gomi-bunbetsu",
+    "level": "N4",
+    "sort": 9,
+    "title": "Hỏi bạn cách phân loại rác",
+    "title_ja": "ごみのだしかた",
+    "title_ruby": "ごみのだしかた",
+    "scene_vi": "Bạn mới chuyển đến Nhật. Bạn cầm một chai nhựa rỗng và không biết vứt thế nào, gặp bạn Sato ở sảnh chung cư.",
+    "role_vi": "Bạn là người mới chuyển đến, nói chuyện với bạn thân (dùng thể thường).",
+    "speakers": [
+      {
+        "id": "p",
+        "name": "さとう",
+        "name_vi": "Bạn Sato"
+      },
+      {
+        "id": "u",
+        "name": "あなた",
+        "name_vi": "Bạn"
+      }
+    ],
+    "turns": [
+      {
+        "speaker": "p",
+        "ja": "ミンさん、ごみを持ってどうしたの？",
+        "ruby": "ミンさん、ごみを持[も]ってどうしたの？",
+        "vi": "Minh, cậu cầm rác làm gì thế?"
+      },
+      {
+        "speaker": "u",
+        "options": [
+          {
+            "ja": "このペットボトル、どこにすてたらいいか、わかる？",
+            "ruby": "このペットボトル、どこにすてたらいいか、わかる？",
+            "vi": "Cái chai nhựa này, cậu biết nên vứt ở đâu không?",
+            "correct": true,
+            "feedback_vi": "Đúng: ～たらいいか、わかる？ là cách hỏi xin lời khuyên thân mật."
+          },
+          {
+            "ja": "このペットボトルは、どこをすてるの？",
+            "ruby": "このペットボトルは、どこをすてるの？",
+            "vi": "Cái chai nhựa này, vứt (sai trợ từ) đâu?",
+            "correct": false,
+            "feedback_vi": "Sai trợ từ: hỏi nơi chốn không dùng を. Nên hỏi どこにすてればいいの？"
+          },
+          {
+            "ja": "このペットボトルは、あした、もらうの？",
+            "ruby": "このペットボトルは、あした、もらうの？",
+            "vi": "Cái chai nhựa này, ngày mai cậu nhận à?",
+            "correct": false,
+            "feedback_vi": "Lạc ý: bạn đang hỏi nơi vứt, không phải chuyện nhận đồ."
+          }
+        ]
+      },
+      {
+        "speaker": "p",
+        "ja": "ああ、それはラベルとキャップをはずして、水でちょっとあらってから、青いふくろに入れるんだよ。",
+        "ruby": "ああ、それはラベルとキャップをはずして、水[みず]でちょっとあらってから、青[あお]いふくろに入[い]れるんだよ。",
+        "vi": "À, cái đó thì bóc nhãn và tháo nắp, rửa sơ bằng nước rồi bỏ vào túi màu xanh."
+      },
+      {
+        "speaker": "u",
+        "options": [
+          {
+            "ja": "ラベルもキャップもはずすの？めんどうだね。",
+            "ruby": "ラベルもキャップもはずすの？めんどうだね。",
+            "vi": "Cả nhãn lẫn nắp đều phải tháo à? Phiền thật nhỉ.",
+            "correct": true,
+            "feedback_vi": "Đúng: ～も～も liệt kê hai thứ, hỏi lại để xác nhận."
+          },
+          {
+            "ja": "ラベルもキャップをはずすの？",
+            "ruby": "ラベルもキャップをはずすの？",
+            "vi": "Cả nhãn cũng nắp tháo à?",
+            "correct": false,
+            "feedback_vi": "Sai trợ từ: dùng ～も～も (hoặc ～と～を), không trộn も với を."
+          },
+          {
+            "ja": "ラベルもキャップもはずしたの？めんどうだったね。",
+            "ruby": "ラベルもキャップもはずしたの？めんどうだったね。",
+            "vi": "Cả nhãn lẫn nắp đã tháo rồi à? Phiền thật đấy.",
+            "correct": false,
+            "feedback_vi": "Sai thì: bạn mới nghe hướng dẫn nên hỏi việc phải làm, không phải việc đã làm."
+          }
+        ]
+      },
+      {
+        "speaker": "p",
+        "ja": "うん。キャップはべつの日に、プラスチックのごみとして出すんだ。",
+        "ruby": "うん。キャップはべつの日[ひ]に、プラスチックのごみとして出[だ]すんだ。",
+        "vi": "Ừ. Nắp thì ngày khác bỏ chung với rác nhựa."
+      },
+      {
+        "speaker": "u",
+        "options": [
+          {
+            "ja": "そうなんだ。じゃあ、プラスチックは何曜日に出せばいいの？",
+            "ruby": "そうなんだ。じゃあ、プラスチックは何曜日[なんようび]に出[だ]せばいいの？",
+            "vi": "Ra vậy. Thế rác nhựa thì bỏ vào thứ mấy là được?",
+            "correct": true,
+            "feedback_vi": "Đúng: ～ばいいの？ để hỏi nên làm khi nào."
+          },
+          {
+            "ja": "そうなんだ。じゃあ、プラスチックは何曜日が出せばいいの？",
+            "ruby": "そうなんだ。じゃあ、プラスチックは何曜日[なんようび]が出[だ]せばいいの？",
+            "vi": "Ra vậy. Thế rác nhựa thì thứ mấy bỏ là được?",
+            "correct": false,
+            "feedback_vi": "Sai trợ từ: ngày trong tuần đi với に (何曜日に出す)."
+          },
+          {
+            "ja": "そうなんだ。じゃあ、プラスチックは何曜日に出したの？",
+            "ruby": "そうなんだ。じゃあ、プラスチックは何曜日[なんようび]に出[だ]したの？",
+            "vi": "Ra vậy. Thế rác nhựa cậu đã bỏ vào thứ mấy?",
+            "correct": false,
+            "feedback_vi": "Sai thì: bạn hỏi cách làm từ giờ, không hỏi chuyện đã làm."
+          }
+        ]
+      },
+      {
+        "speaker": "p",
+        "ja": "水曜日だよ。朝八時までに出さないとだめだよ。",
+        "ruby": "水曜日[すいようび]だよ。朝[あさ]八時[はちじ]までに出[だ]さないとだめだよ。",
+        "vi": "Thứ Tư. Phải bỏ trước 8 giờ sáng, không thì không được đâu."
+      },
+      {
+        "speaker": "u",
+        "options": [
+          {
+            "ja": "八時までに出すんだね。わかった。ありがとう、たすかったよ。",
+            "ruby": "八時[はちじ]までに出[だ]すんだね。わかった。ありがとう、たすかったよ。",
+            "vi": "Phải bỏ trước 8 giờ nhỉ. Hiểu rồi. Cảm ơn, cậu giúp tớ nhiều quá.",
+            "correct": true,
+            "feedback_vi": "Đúng: nhắc lại hạn chót để chắc chắn rồi cảm ơn."
+          },
+          {
+            "ja": "八時までに出さなくてもいいんだね。",
+            "ruby": "八時[はちじ]までに出[だ]さなくてもいいんだね。",
+            "vi": "Không cần bỏ trước 8 giờ cũng được nhỉ.",
+            "correct": false,
+            "feedback_vi": "Hiểu ngược: ～ないとだめ nghĩa là bắt buộc phải làm."
+          },
+          {
+            "ja": "八時からだね。わかった。",
+            "ruby": "八時[はちじ]からだね。わかった。",
+            "vi": "Từ 8 giờ nhỉ. Hiểu rồi.",
+            "correct": false,
+            "feedback_vi": "Nhầm: までに là 'trước/chậm nhất', không phải 'bắt đầu từ'."
+          }
+        ]
+      }
+    ],
+    "published": false
+  },
+  {
+    "id": "kaiwa-n4-homestay-orei",
+    "level": "N4",
+    "sort": 15,
+    "title": "Cảm ơn gia đình homestay",
+    "title_ja": "ホームステイのおれい",
+    "title_ruby": "ホームステイのおれい",
+    "scene_vi": "Ngày mai bạn về nước. Tối nay bạn nói lời cảm ơn mẹ của gia đình homestay.",
+    "role_vi": "Bạn là sinh viên ở nhờ, nói chuyện lịch sự với mẹ homestay.",
+    "speakers": [
+      {
+        "id": "p",
+        "name": "ホストマザー",
+        "name_vi": "Mẹ homestay"
+      },
+      {
+        "id": "u",
+        "name": "あなた",
+        "name_vi": "Bạn"
+      }
+    ],
+    "turns": [
+      {
+        "speaker": "p",
+        "ja": "ミンさん、いよいよ明日ですね。さびしくなります。",
+        "ruby": "ミンさん、いよいよ明日[あした]ですね。さびしくなります。",
+        "vi": "Minh, cuối cùng là ngày mai rồi nhỉ. Cô sẽ buồn lắm."
+      },
+      {
+        "speaker": "u",
+        "options": [
+          {
+            "ja": "ありがとうございます。わたしもさびしいです。これまで、ほんとうにありがとうございました。",
+            "ruby": "ありがとうございます。わたしもさびしいです。これまで、ほんとうにありがとうございました。",
+            "vi": "Cháu cảm ơn cô. Cháu cũng buồn ạ. Cảm ơn cô rất nhiều trong thời gian qua.",
+            "correct": true,
+            "feedback_vi": "Đúng: đáp lại tình cảm rồi cảm ơn bằng thể lịch sự."
+          },
+          {
+            "ja": "ありがとう。わたしもさびしいよ。",
+            "ruby": "ありがとう。わたしもさびしいよ。",
+            "vi": "Cảm ơn. Tôi cũng buồn đấy.",
+            "correct": false,
+            "feedback_vi": "Thể thường quá suồng sã với mẹ homestay."
+          },
+          {
+            "ja": "ありがとうございます。わたしはさびしくないです。",
+            "ruby": "ありがとうございます。わたしはさびしくないです。",
+            "vi": "Cháu cảm ơn cô. Cháu không buồn ạ.",
+            "correct": false,
+            "feedback_vi": "Nói thẳng 'không buồn' nghe lạnh lùng, không hợp lúc chia tay."
+          }
+        ]
+      },
+      {
+        "speaker": "p",
+        "ja": "こちらこそ。ミンさんが来てくれて、家族みんなが楽しかったですよ。",
+        "ruby": "こちらこそ。ミンさんが来[き]てくれて、家族[かぞく]みんなが楽[たの]しかったですよ。",
+        "vi": "Cô mới phải cảm ơn. Nhờ Minh đến mà cả nhà đều vui."
+      },
+      {
+        "speaker": "u",
+        "options": [
+          {
+            "ja": "わたしも、みなさんといっしょにごはんを食べたことが、いちばんの思い出です。",
+            "ruby": "わたしも、みなさんといっしょにごはんを食[た]べたことが、いちばんの思[おも]い出[で]です。",
+            "vi": "Cháu cũng vậy, việc được cùng mọi người ăn cơm là kỷ niệm đẹp nhất ạ.",
+            "correct": true,
+            "feedback_vi": "Đúng: ～たことが + danh từ です để nói về kỷ niệm."
+          },
+          {
+            "ja": "わたしも、みなさんといっしょにごはんを食べたいが、いちばんの思い出です。",
+            "ruby": "わたしも、みなさんといっしょにごはんを食[た]べたいが、いちばんの思[おも]い出[で]です。",
+            "vi": "Cháu cũng vậy, muốn ăn cơm cùng mọi người là kỷ niệm đẹp nhất ạ (sai cấu trúc).",
+            "correct": false,
+            "feedback_vi": "～たい không dùng làm danh từ trước が. Muốn nói 'việc đã ăn' dùng ～たこと: 食べたことが…"
+          },
+          {
+            "ja": "わたしも、わたしの家族とごはんを食べたことがありません。",
+            "ruby": "わたしも、わたしの家族[かぞく]とごはんを食[た]べたことがありません。",
+            "vi": "Cháu cũng vậy, cháu chưa từng ăn cơm với gia đình cháu.",
+            "correct": false,
+            "feedback_vi": "Lạc ý: đang nói về kỷ niệm với gia đình homestay."
+          }
+        ]
+      },
+      {
+        "speaker": "p",
+        "ja": "また日本に来たら、いつでもうちに来てくださいね。",
+        "ruby": "また日本[にほん]に来[き]たら、いつでもうちに来[き]てくださいね。",
+        "vi": "Lần sau đến Nhật, cháu cứ đến nhà cô bất cứ lúc nào nhé."
+      },
+      {
+        "speaker": "u",
+        "options": [
+          {
+            "ja": "はい、ぜひまた来たいです。そのときは、おせわになります。",
+            "ruby": "はい、ぜひまた来[き]たいです。そのときは、おせわになります。",
+            "vi": "Vâng, nhất định cháu muốn đến lại. Lúc đó lại phiền cô giúp đỡ ạ.",
+            "correct": true,
+            "feedback_vi": "Đúng: お世話になります là câu lịch sự khi nhờ vả lần sau."
+          },
+          {
+            "ja": "はい、ぜひまた来ますから、ごはんをつくってください。",
+            "ruby": "はい、ぜひまた来[き]ますから、ごはんをつくってください。",
+            "vi": "Vâng, nhất định cháu sẽ đến nên hãy nấu cơm cho cháu.",
+            "correct": false,
+            "feedback_vi": "Yêu cầu quá thẳng, thiếu khiêm tốn với người lớn."
+          },
+          {
+            "ja": "はい、ぜひまた来たいです。そのときは、おせわしてあげます。",
+            "ruby": "はい、ぜひまた来[き]たいです。そのときは、おせわしてあげます。",
+            "vi": "Vâng, cháu muốn đến lại. Lúc đó cháu sẽ chăm sóc cho cô.",
+            "correct": false,
+            "feedback_vi": "～てあげる như ban ơn, không hợp khi nói với người đã giúp mình."
+          }
+        ]
+      },
+      {
+        "speaker": "p",
+        "ja": "これは、わたしからのプレゼントです。ベトナムのおかあさんにもよろしくね。",
+        "ruby": "これは、わたしからのプレゼントです。ベトナムのおかあさんにもよろしくね。",
+        "vi": "Đây là quà của cô. Cho cô gửi lời hỏi thăm mẹ cháu ở Việt Nam nhé."
+      },
+      {
+        "speaker": "u",
+        "options": [
+          {
+            "ja": "ありがとうございます。かならずつたえます。どうぞお元気で。",
+            "ruby": "ありがとうございます。かならずつたえます。どうぞお元気[げんき]で。",
+            "vi": "Cháu cảm ơn cô. Cháu nhất định sẽ chuyển lời. Chúc cô luôn khỏe ạ.",
+            "correct": true,
+            "feedback_vi": "Đúng: cảm ơn, hứa chuyển lời và chúc sức khỏe."
+          },
+          {
+            "ja": "ありがとう。よろしく言っておくね。",
+            "ruby": "ありがとう。よろしく言[い]っておくね。",
+            "vi": "Cảm ơn. Tớ sẽ nói giúp nhé.",
+            "correct": false,
+            "feedback_vi": "Thể thường (ありがとう・おくね) không hợp với mẹ homestay."
+          },
+          {
+            "ja": "ありがとうございます。それをおかあさんにあげます。",
+            "ruby": "ありがとうございます。それをおかあさんにあげます。",
+            "vi": "Cháu cảm ơn cô. Cháu sẽ đưa nó cho mẹ cháu.",
+            "correct": false,
+            "feedback_vi": "Lạc ý: món quà là của cô tặng bạn, còn bạn chỉ cần chuyển lời hỏi thăm. Ngoài ra khi nói với người ngoài về mẹ mình dùng はは."
+          }
+        ]
+      }
+    ],
+    "published": false
+  },
+  {
+    "id": "kaiwa-n4-joshi-enkai",
+    "level": "N4",
+    "sort": 10,
+    "title": "Mời sếp đi tiệc",
+    "title_ja": "ぶちょうをパーティーにさそう",
+    "title_ruby": "ぶちょうをパーティーにさそう",
+    "scene_vi": "Bạn sắp nghỉ làm thêm ở công ty. Bạn muốn mời trưởng phòng đến tiệc chia tay vào thứ Sáu tuần sau.",
+    "role_vi": "Bạn là nhân viên, nói chuyện với trưởng phòng (dùng kính ngữ).",
+    "speakers": [
+      {
+        "id": "p",
+        "name": "ぶちょう",
+        "name_vi": "Trưởng phòng"
+      },
+      {
+        "id": "u",
+        "name": "あなた",
+        "name_vi": "Bạn"
+      }
+    ],
+    "turns": [
+      {
+        "speaker": "p",
+        "ja": "ミンさん、どうしたの？",
+        "ruby": "ミンさん、どうしたの？",
+        "vi": "Minh, có chuyện gì thế?"
+      },
+      {
+        "speaker": "u",
+        "options": [
+          {
+            "ja": "ぶちょう、今、少しよろしいでしょうか。",
+            "ruby": "ぶちょう、今[いま]、少[すこ]しよろしいでしょうか。",
+            "vi": "Thưa trưởng phòng, bây giờ ngài có rảnh một chút được không ạ?",
+            "correct": true,
+            "feedback_vi": "Đúng: よろしいでしょうか là cách hỏi lịch sự khi muốn xin thời gian của cấp trên."
+          },
+          {
+            "ja": "ぶちょう、今ひまですか。",
+            "ruby": "ぶちょう、今[いま]ひまですか。",
+            "vi": "Trưởng phòng, bây giờ ngài rảnh không?",
+            "correct": false,
+            "feedback_vi": "ひま (rảnh rỗi) nghe như coi cấp trên không bận việc, thiếu tế nhị."
+          },
+          {
+            "ja": "ぶちょう、今ちょっといい？",
+            "ruby": "ぶちょう、今[いま]ちょっといい？",
+            "vi": "Trưởng phòng, giờ được không?",
+            "correct": false,
+            "feedback_vi": "Thể thường quá suồng sã với cấp trên."
+          }
+        ]
+      },
+      {
+        "speaker": "p",
+        "ja": "いいよ。何かな。",
+        "ruby": "いいよ。何[なに]かな。",
+        "vi": "Được. Chuyện gì thế?"
+      },
+      {
+        "speaker": "u",
+        "options": [
+          {
+            "ja": "来週の金曜日に、わかれのパーティーをします。もしよろしければ、ぶちょうもいらっしゃいませんか。",
+            "ruby": "来週[らいしゅう]の金曜日[きんようび]に、わかれのパーティーをします。もしよろしければ、ぶちょうもいらっしゃいませんか。",
+            "vi": "Thứ Sáu tuần sau chúng em tổ chức tiệc chia tay. Nếu được thì trưởng phòng cũng đến dự nhé ạ?",
+            "correct": true,
+            "feedback_vi": "Đúng: いらっしゃる là tôn kính ngữ cho hành động của cấp trên."
+          },
+          {
+            "ja": "来週の金曜日に、パーティーをします。ぶちょうも来てください。",
+            "ruby": "来週[らいしゅう]の金曜日[きんようび]に、パーティーをします。ぶちょうも来[き]てください。",
+            "vi": "Thứ Sáu tuần sau có tiệc. Trưởng phòng cũng đến nhé.",
+            "correct": false,
+            "feedback_vi": "～てください nghe như ra lệnh với cấp trên. Nên mời bằng いらっしゃいませんか."
+          },
+          {
+            "ja": "来週の金曜日に、パーティーをします。ぶちょうもまいりませんか。",
+            "ruby": "来週[らいしゅう]の金曜日[きんようび]に、パーティーをします。ぶちょうもまいりませんか。",
+            "vi": "Thứ Sáu tuần sau có tiệc. Trưởng phòng cũng 'mairu' nhé?",
+            "correct": false,
+            "feedback_vi": "まいる là khiêm nhường ngữ (hạ mình), không dùng cho hành động của cấp trên."
+          }
+        ]
+      },
+      {
+        "speaker": "p",
+        "ja": "金曜日か。何時から？",
+        "ruby": "金曜日[きんようび]か。何時[なんじ]から？",
+        "vi": "Thứ Sáu à. Từ mấy giờ?"
+      },
+      {
+        "speaker": "u",
+        "options": [
+          {
+            "ja": "六時から、駅の近くのレストランで始まります。",
+            "ruby": "六時[ろくじ]から、駅[えき]の近[ちか]くのレストランで始[はじ]まります。",
+            "vi": "Từ 6 giờ ạ, bắt đầu ở nhà hàng gần ga.",
+            "correct": true,
+            "feedback_vi": "Đúng: trả lời giờ và nơi bằng thể lịch sự, 始まります là tự động từ (sự kiện bắt đầu)."
+          },
+          {
+            "ja": "六時から始めるよ。",
+            "ruby": "六時[ろくじ]から始[はじ]めるよ。",
+            "vi": "Bắt đầu từ 6 giờ nhé.",
+            "correct": false,
+            "feedback_vi": "Thể thường với trưởng phòng, và thiếu địa điểm."
+          },
+          {
+            "ja": "六時から、駅の近くのレストランで始まりましたよ。",
+            "ruby": "六時[ろくじ]から、駅[えき]の近[ちか]くのレストランで始[はじ]まりましたよ。",
+            "vi": "Từ 6 giờ, đã bắt đầu ở nhà hàng gần ga rồi.",
+            "correct": false,
+            "feedback_vi": "Sai thì: tiệc chưa diễn ra nên không dùng quá khứ."
+          }
+        ]
+      },
+      {
+        "speaker": "p",
+        "ja": "行きたいけど、その日はおきゃくさんと会うやくそくがあるんだ。",
+        "ruby": "行[い]きたいけど、その日[ひ]はおきゃくさんと会[あ]うやくそくがあるんだ。",
+        "vi": "Tôi muốn đến nhưng hôm đó tôi đã có hẹn gặp khách."
+      },
+      {
+        "speaker": "u",
+        "options": [
+          {
+            "ja": "そうですか。ざんねんです。では、またつぎのときに、ぜひいらっしゃってください。",
+            "ruby": "そうですか。ざんねんです。では、またつぎのときに、ぜひいらっしゃってください。",
+            "vi": "Vậy ạ. Tiếc quá. Lần sau trưởng phòng nhất định đến nhé.",
+            "correct": true,
+            "feedback_vi": "Đúng: thể hiện tiếc nuối và hẹn dịp sau bằng kính ngữ."
+          },
+          {
+            "ja": "そうですか。じゃあ、つぎはぜひ来てください。",
+            "ruby": "そうですか。じゃあ、つぎはぜひ来[き]てください。",
+            "vi": "Vậy ạ. Thế lần sau nhất định đến nhé.",
+            "correct": false,
+            "feedback_vi": "Giọng ra lệnh, thiếu kính ngữ với cấp trên."
+          },
+          {
+            "ja": "そうですか。おきゃくさんに会わなくてもいいですよ。",
+            "ruby": "そうですか。おきゃくさんに会[あ]わなくてもいいですよ。",
+            "vi": "Vậy ạ. Trưởng phòng không cần gặp khách cũng được.",
+            "correct": false,
+            "feedback_vi": "Thiếu tôn trọng: ngụ ý bỏ công việc quan trọng để dự tiệc."
+          }
+        ]
+      }
+    ],
+    "published": false
+  },
+  {
+    "id": "kaiwa-n4-kotowaru-sasoi",
+    "level": "N4",
+    "sort": 6,
+    "title": "Từ chối lời mời khéo léo",
+    "title_ja": "さそいをことわる",
+    "title_ruby": "さそいをことわる",
+    "scene_vi": "Đồng nghiệp Yamada rủ bạn đi karaoke vào thứ Bảy, nhưng thứ Bảy bạn có ca làm thêm.",
+    "role_vi": "Bạn là bạn đồng nghiệp thân của Yamada (dùng thể thường).",
+    "speakers": [
+      {
+        "id": "p",
+        "name": "やまだ",
+        "name_vi": "Yamada (đồng nghiệp)"
+      },
+      {
+        "id": "u",
+        "name": "あなた",
+        "name_vi": "Bạn"
+      }
+    ],
+    "turns": [
+      {
+        "speaker": "p",
+        "ja": "ミンさん、今度の土曜日、みんなでカラオケに行くんだけど、いっしょに行かない？",
+        "ruby": "ミンさん、今度[こんど]の土曜日[どようび]、みんなでカラオケに行[い]くんだけど、いっしょに行[い]かない？",
+        "vi": "Minh, thứ Bảy tới cả nhóm đi karaoke, cậu đi cùng không?"
+      },
+      {
+        "speaker": "u",
+        "options": [
+          {
+            "ja": "ありがとう。行きたいんだけど、土曜日はバイトがあって…。",
+            "ruby": "ありがとう。行[い]きたいんだけど、土曜日[どようび]はバイトがあって…。",
+            "vi": "Cảm ơn nhé. Tớ muốn đi lắm nhưng thứ Bảy tớ có ca làm thêm...",
+            "correct": true,
+            "feedback_vi": "Đúng: cảm ơn trước, nói muốn đi, rồi nêu lý do để từ chối nhẹ nhàng."
+          },
+          {
+            "ja": "行かない。",
+            "ruby": "行[い]かない。",
+            "vi": "Không đi.",
+            "correct": false,
+            "feedback_vi": "Từ chối cộc lốc, không cảm ơn và không có lý do."
+          },
+          {
+            "ja": "うん、行きたい。でも行けません。",
+            "ruby": "うん、行[い]きたい。でも行[い]けません。",
+            "vi": "Ừ, muốn đi. Nhưng không đi được.",
+            "correct": false,
+            "feedback_vi": "Trộn thể thường và thể lịch sự, và thiếu lý do."
+          }
+        ]
+      },
+      {
+        "speaker": "p",
+        "ja": "そっか、ざんねん。じゃあ、日曜日はどう？",
+        "ruby": "そっか、ざんねん。じゃあ、日曜日[にちようび]はどう？",
+        "vi": "Vậy à, tiếc quá. Thế Chủ nhật thì sao?"
+      },
+      {
+        "speaker": "u",
+        "options": [
+          {
+            "ja": "日曜日は午後ならだいじょうぶだよ。",
+            "ruby": "日曜日[にちようび]は午後[ごご]ならだいじょうぶだよ。",
+            "vi": "Chủ nhật thì buổi chiều tớ được.",
+            "correct": true,
+            "feedback_vi": "Đúng: đề xuất lại thời gian phù hợp bằng ～なら."
+          },
+          {
+            "ja": "日曜日はだめだ。",
+            "ruby": "日曜日[にちようび]はだめだ。",
+            "vi": "Chủ nhật không được.",
+            "correct": false,
+            "feedback_vi": "Từ chối lần hai mà không có lý do hay lựa chọn khác, nghe lạnh lùng."
+          },
+          {
+            "ja": "日曜日はだいじょうぶでしたよ。",
+            "ruby": "日曜日[にちようび]はだいじょうぶでしたよ。",
+            "vi": "Chủ nhật đã được rồi đấy.",
+            "correct": false,
+            "feedback_vi": "Sai thì: hỏi về kế hoạch sắp tới thì không dùng quá khứ でした."
+          }
+        ]
+      },
+      {
+        "speaker": "p",
+        "ja": "じゃあ、日曜日の午後二時に駅で会おう。",
+        "ruby": "じゃあ、日曜日[にちようび]の午後[ごご]二時[にじ]に駅[えき]で会[あ]おう。",
+        "vi": "Vậy 2 giờ chiều Chủ nhật gặp nhau ở ga nhé."
+      },
+      {
+        "speaker": "u",
+        "options": [
+          {
+            "ja": "うん、わかった。二時に駅だね。楽しみにしてるよ。",
+            "ruby": "うん、わかった。二時[にじ]に駅[えき]だね。楽[たの]しみにしてるよ。",
+            "vi": "Ừ, hiểu rồi. 2 giờ ở ga nhé. Tớ mong lắm.",
+            "correct": true,
+            "feedback_vi": "Đúng: xác nhận lại giờ và địa điểm, thêm lời mong chờ."
+          },
+          {
+            "ja": "うん、わかった。二時に駅を会うよ。",
+            "ruby": "うん、わかった。二時[にじ]に駅[えき]を会[あ]うよ。",
+            "vi": "Ừ, hiểu rồi. 2 giờ tớ gặp cái ga.",
+            "correct": false,
+            "feedback_vi": "Sai trợ từ: 会う đi với người (に/と), nơi chốn dùng で."
+          },
+          {
+            "ja": "うん、二時に会おうと思います。駅へは行きません。",
+            "ruby": "うん、二時[にじ]に会[あ]おうと思[おも]います。駅[えき]へは行[い]きません。",
+            "vi": "Ừ, tôi định gặp lúc 2 giờ. Tôi sẽ không đến ga.",
+            "correct": false,
+            "feedback_vi": "Lạc ý: nói không đến ga, mâu thuẫn với lời hẹn."
+          }
+        ]
+      }
+    ],
+    "published": false
+  },
+  {
+    "id": "kaiwa-n4-kuremu-mise",
+    "level": "N4",
+    "sort": 8,
+    "title": "Khiếu nại hàng lỗi ở cửa hàng",
+    "title_ja": "こわれたしょうひんのクレーム",
+    "title_ruby": "こわれたしょうひんのクレーム",
+    "scene_vi": "Tuần trước bạn mua một cái máy sấy tóc ở cửa hàng này nhưng bật lên không chạy. Bạn mang nó trở lại.",
+    "role_vi": "Bạn là khách hàng, có mang hóa đơn.",
+    "speakers": [
+      {
+        "id": "p",
+        "name": "てんいん",
+        "name_vi": "Nhân viên"
+      },
+      {
+        "id": "u",
+        "name": "あなた",
+        "name_vi": "Bạn"
+      }
+    ],
+    "turns": [
+      {
+        "speaker": "p",
+        "ja": "いらっしゃいませ。",
+        "ruby": "いらっしゃいませ。",
+        "vi": "Xin chào quý khách."
+      },
+      {
+        "speaker": "u",
+        "options": [
+          {
+            "ja": "すみません、先週ここで買ったドライヤーがつかえないんです。",
+            "ruby": "すみません、先週[せんしゅう]ここで買[か]ったドライヤーがつかえないんです。",
+            "vi": "Xin lỗi, cái máy sấy tóc tôi mua ở đây tuần trước không dùng được ạ.",
+            "correct": true,
+            "feedback_vi": "Đúng: mở đầu bằng すみません, nêu rõ món đồ, thời điểm mua và vấn đề."
+          },
+          {
+            "ja": "このドライヤーはだめです。お金かえしてよ。",
+            "ruby": "このドライヤーはだめです。お金[かね]かえしてよ。",
+            "vi": "Máy sấy này dở quá. Trả tiền lại đi.",
+            "correct": false,
+            "feedback_vi": "Quá gay gắt và dùng thể thường (かえしてよ) với nhân viên."
+          },
+          {
+            "ja": "すみません、このドライヤーを買いたいです。",
+            "ruby": "すみません、このドライヤーを買[か]いたいです。",
+            "vi": "Xin lỗi, tôi muốn mua cái máy sấy này.",
+            "correct": false,
+            "feedback_vi": "Lạc ý: bạn đã mua rồi và đến để khiếu nại."
+          }
+        ]
+      },
+      {
+        "speaker": "p",
+        "ja": "もうしわけありません。スイッチを入れても、うごきませんか。",
+        "ruby": "もうしわけありません。スイッチを入[い]れても、うごきませんか。",
+        "vi": "Thành thật xin lỗi quý khách. Bật công tắc mà vẫn không chạy ạ?"
+      },
+      {
+        "speaker": "u",
+        "options": [
+          {
+            "ja": "はい、スイッチを入れても、ぜんぜんうごかないんです。",
+            "ruby": "はい、スイッチを入[い]れても、ぜんぜんうごかないんです。",
+            "vi": "Vâng, bật công tắc lên mà hoàn toàn không chạy ạ.",
+            "correct": true,
+            "feedback_vi": "Đúng: ～ても diễn tả 'dù làm vậy vẫn...'."
+          },
+          {
+            "ja": "はい、スイッチを入れたら、うごいたんです。",
+            "ruby": "はい、スイッチを入[い]れたら、うごいたんです。",
+            "vi": "Vâng, bật công tắc lên thì nó chạy.",
+            "correct": false,
+            "feedback_vi": "Mâu thuẫn: máy hỏng nên không phải 'chạy được'."
+          },
+          {
+            "ja": "いいえ、スイッチを入れなくても、うごきません。",
+            "ruby": "いいえ、スイッチを入[い]れなくても、うごきません。",
+            "vi": "Không, không bật công tắc cũng không chạy.",
+            "correct": false,
+            "feedback_vi": "Lạc ý: vấn đề là bật rồi mà không chạy."
+          }
+        ]
+      },
+      {
+        "speaker": "p",
+        "ja": "レシートはお持ちですか。",
+        "ruby": "レシートはお持[も]ちですか。",
+        "vi": "Quý khách có mang hóa đơn không ạ?"
+      },
+      {
+        "speaker": "u",
+        "options": [
+          {
+            "ja": "はい、ここにあります。どうぞ。",
+            "ruby": "はい、ここにあります。どうぞ。",
+            "vi": "Vâng, đây ạ. Xin mời.",
+            "correct": true,
+            "feedback_vi": "Đúng: trả lời ngắn gọn và đưa hóa đơn."
+          },
+          {
+            "ja": "はい、レシートをください。",
+            "ruby": "はい、レシートをください。",
+            "vi": "Vâng, hãy cho tôi hóa đơn.",
+            "correct": false,
+            "feedback_vi": "Đảo vai: nhân viên hỏi bạn có hóa đơn không, bạn không phải người xin."
+          },
+          {
+            "ja": "はい、お持ちになっています。",
+            "ruby": "はい、お持[も]ちになっています。",
+            "vi": "Vâng, (tôi) đang mang theo.",
+            "correct": false,
+            "feedback_vi": "お～になる là kính ngữ dành cho người khác, không dùng cho mình."
+          }
+        ]
+      },
+      {
+        "speaker": "p",
+        "ja": "ありがとうございます。同じものとこうかんしますか、お金をおかえししますか。",
+        "ruby": "ありがとうございます。同[おな]じものとこうかんしますか、お金[かね]をおかえししますか。",
+        "vi": "Cảm ơn quý khách. Quý khách muốn đổi cái giống vậy hay nhận lại tiền ạ?"
+      },
+      {
+        "speaker": "u",
+        "options": [
+          {
+            "ja": "新しいのにこうかんしていただけませんか。",
+            "ruby": "新[あたら]しいのにこうかんしていただけませんか。",
+            "vi": "Cho tôi đổi sang cái mới được không ạ?",
+            "correct": true,
+            "feedback_vi": "Đúng: ～ていただけませんか là cách nhờ lịch sự."
+          },
+          {
+            "ja": "じゃあ、新しいのをこうかんしてやります。",
+            "ruby": "じゃあ、新[あたら]しいのをこうかんしてやります。",
+            "vi": "Vậy tôi sẽ đổi cái mới cho (anh).",
+            "correct": false,
+            "feedback_vi": "～てやる là làm cho người dưới, rất bất lịch sự với nhân viên."
+          },
+          {
+            "ja": "じゃあ、お金をおかえしします。",
+            "ruby": "じゃあ、お金[かね]をおかえしします。",
+            "vi": "Vậy tôi sẽ trả tiền lại cho anh.",
+            "correct": false,
+            "feedback_vi": "Đảo vai: người trả tiền là nhân viên, không phải bạn."
+          }
+        ]
+      }
+    ],
+    "published": false
+  },
+  {
+    "id": "kaiwa-n4-resutoran-yoyaku",
+    "level": "N4",
+    "sort": 13,
+    "title": "Đặt bàn nhà hàng qua điện thoại",
+    "title_ja": "レストランのよやく",
+    "title_ruby": "レストランのよやく",
+    "scene_vi": "Bạn gọi điện đặt bàn cho 4 người vào tối mai lúc 7 giờ rưỡi.",
+    "role_vi": "Bạn là khách gọi điện đặt bàn.",
+    "speakers": [
+      {
+        "id": "p",
+        "name": "てんいん",
+        "name_vi": "Nhân viên nhà hàng"
+      },
+      {
+        "id": "u",
+        "name": "あなた",
+        "name_vi": "Bạn"
+      }
+    ],
+    "turns": [
+      {
+        "speaker": "p",
+        "ja": "お電話ありがとうございます。レストランさくらです。",
+        "ruby": "お電話[でんわ]ありがとうございます。レストランさくらです。",
+        "vi": "Cảm ơn quý khách đã gọi. Nhà hàng Sakura xin nghe."
+      },
+      {
+        "speaker": "u",
+        "options": [
+          {
+            "ja": "もしもし、あしたの夜、よやくをしたいんですが。",
+            "ruby": "もしもし、あしたの夜[よる]、よやくをしたいんですが。",
+            "vi": "A lô, tôi muốn đặt bàn cho tối mai ạ.",
+            "correct": true,
+            "feedback_vi": "Đúng: nói rõ mục đích và thời điểm."
+          },
+          {
+            "ja": "もしもし、あしたの夜、せきをよやくしました。",
+            "ruby": "もしもし、あしたの夜[よる]、せきをよやくしました。",
+            "vi": "A lô, tối mai tôi đã đặt bàn rồi.",
+            "correct": false,
+            "feedback_vi": "Sai thì: bạn muốn đặt bây giờ nên không dùng quá khứ."
+          },
+          {
+            "ja": "もしもし、あしたの夜に、レストランをしたいんですが。",
+            "ruby": "もしもし、あしたの夜[よる]に、レストランをしたいんですが。",
+            "vi": "A lô, tối mai tôi muốn 'làm nhà hàng'.",
+            "correct": false,
+            "feedback_vi": "Dùng sai từ: đặt chỗ là よやくをする, không phải レストランをする."
+          }
+        ]
+      },
+      {
+        "speaker": "p",
+        "ja": "ありがとうございます。何名さまですか。",
+        "ruby": "ありがとうございます。何名[なんめい]さまですか。",
+        "vi": "Cảm ơn quý khách. Quý khách đi mấy người ạ?"
+      },
+      {
+        "speaker": "u",
+        "options": [
+          {
+            "ja": "四人です。",
+            "ruby": "四人[よにん]です。",
+            "vi": "Bốn người ạ.",
+            "correct": true,
+            "feedback_vi": "Đúng: số người là 四人 (よにん)."
+          },
+          {
+            "ja": "四つです。",
+            "ruby": "四[よっ]つです。",
+            "vi": "Bốn cái ạ.",
+            "correct": false,
+            "feedback_vi": "四つ là đếm đồ vật chung; đếm người dùng 四人 (よにん)."
+          },
+          {
+            "ja": "四人でしたよ。",
+            "ruby": "四人[よにん]でしたよ。",
+            "vi": "Đã là bốn người đấy.",
+            "correct": false,
+            "feedback_vi": "Sai thì: đang đặt chỗ cho tương lai nên dùng です."
+          }
+        ]
+      },
+      {
+        "speaker": "p",
+        "ja": "かしこまりました。何時がよろしいですか。",
+        "ruby": "かしこまりました。何時[なんじ]がよろしいですか。",
+        "vi": "Vâng ạ. Quý khách muốn mấy giờ ạ?"
+      },
+      {
+        "speaker": "u",
+        "options": [
+          {
+            "ja": "七時半におねがいします。",
+            "ruby": "七時半[しちじはん]におねがいします。",
+            "vi": "Cho tôi 7 giờ rưỡi ạ.",
+            "correct": true,
+            "feedback_vi": "Đúng: giờ + に + おねがいします."
+          },
+          {
+            "ja": "七時半にしてあげます。",
+            "ruby": "七時半[しちじはん]にしてあげます。",
+            "vi": "Tôi sẽ chọn 7 giờ rưỡi cho anh.",
+            "correct": false,
+            "feedback_vi": "～てあげる là làm giúp người khác, sai vai khi đặt chỗ."
+          },
+          {
+            "ja": "七時半はどうでしたか。",
+            "ruby": "七時半[しちじはん]はどうでしたか。",
+            "vi": "7 giờ rưỡi thì đã thế nào?",
+            "correct": false,
+            "feedback_vi": "Sai thì và hỏi ngược lại, trong khi người ta đang hỏi ý bạn."
+          }
+        ]
+      },
+      {
+        "speaker": "p",
+        "ja": "七時半ですね。まどのそばのせきと、おくのせきがありますが、どちらがよろしいですか。",
+        "ruby": "七時半[しちじはん]ですね。まどのそばのせきと、おくのせきがありますが、どちらがよろしいですか。",
+        "vi": "7 giờ rưỡi nhé. Có bàn cạnh cửa sổ và bàn phía trong, quý khách chọn bàn nào ạ?"
+      },
+      {
+        "speaker": "u",
+        "options": [
+          {
+            "ja": "まどのそばのせきをおねがいします。",
+            "ruby": "まどのそばのせきをおねがいします。",
+            "vi": "Cho tôi bàn cạnh cửa sổ ạ.",
+            "correct": true,
+            "feedback_vi": "Đúng: chọn rõ ràng bằng ～をおねがいします."
+          },
+          {
+            "ja": "まどのそばのせきでいらっしゃいます。",
+            "ruby": "まどのそばのせきでいらっしゃいます。",
+            "vi": "(Tôi) là bàn cạnh cửa sổ.",
+            "correct": false,
+            "feedback_vi": "いらっしゃる là kính ngữ cho người khác; câu cũng sai nghĩa."
+          },
+          {
+            "ja": "まどのそばのせきでいいよ。",
+            "ruby": "まどのそばのせきでいいよ。",
+            "vi": "Bàn cạnh cửa sổ cũng được.",
+            "correct": false,
+            "feedback_vi": "Thể thường (いいよ) thiếu lịch sự với nhân viên nhà hàng. Nên dùng ～をおねがいします."
+          }
+        ]
+      },
+      {
+        "speaker": "p",
+        "ja": "かしこまりました。明日、七時半にお待ちしております。",
+        "ruby": "かしこまりました。明日[あした]、七時半[しちじはん]にお待[ま]ちしております。",
+        "vi": "Vâng ạ. Chúng tôi xin chờ quý khách lúc 7 giờ rưỡi ngày mai."
+      }
+    ],
+    "published": false
+  },
+  {
+    "id": "kaiwa-n4-shiyakusho-jusho",
+    "level": "N4",
+    "sort": 7,
+    "title": "Hỏi thủ tục ở tòa thị chính",
+    "title_ja": "しやくしょでじゅうしょのてつづき",
+    "title_ruby": "しやくしょでじゅうしょのてつづき",
+    "scene_vi": "Bạn vừa chuyển nhà và đến tòa thị chính để đăng ký địa chỉ mới.",
+    "role_vi": "Bạn là người dân cần làm thủ tục.",
+    "speakers": [
+      {
+        "id": "p",
+        "name": "まどぐち",
+        "name_vi": "Nhân viên quầy"
+      },
+      {
+        "id": "u",
+        "name": "あなた",
+        "name_vi": "Bạn"
+      }
+    ],
+    "turns": [
+      {
+        "speaker": "p",
+        "ja": "お待たせしました。どのようなご用ですか。",
+        "ruby": "お待[ま]たせしました。どのようなご用[よう]ですか。",
+        "vi": "Xin lỗi đã để quý khách đợi. Quý khách cần làm thủ tục gì ạ?"
+      },
+      {
+        "speaker": "u",
+        "options": [
+          {
+            "ja": "ひっこしをしたので、じゅうしょのへんこうをしたいんですが。",
+            "ruby": "ひっこしをしたので、じゅうしょのへんこうをしたいんですが。",
+            "vi": "Tôi mới chuyển nhà nên muốn thay đổi địa chỉ ạ.",
+            "correct": true,
+            "feedback_vi": "Đúng: nêu lý do (ので) và mục đích (～たいんですが)."
+          },
+          {
+            "ja": "ひっこしをしたので、じゅうしょのへんこうをしてあげたいんですが。",
+            "ruby": "ひっこしをしたので、じゅうしょのへんこうをしてあげたいんですが。",
+            "vi": "Tôi mới chuyển nhà nên muốn thay đổi địa chỉ giúp (ai đó).",
+            "correct": false,
+            "feedback_vi": "～てあげる là làm giúp người khác, không dùng cho việc của chính mình."
+          },
+          {
+            "ja": "ひっこしをしたのに、じゅうしょのへんこうをしたいんですが。",
+            "ruby": "ひっこしをしたのに、じゅうしょのへんこうをしたいんですが。",
+            "vi": "Mặc dù tôi mới chuyển nhà, tôi muốn thay đổi địa chỉ.",
+            "correct": false,
+            "feedback_vi": "のに diễn tả trái kỳ vọng. Lý do thuận phải dùng ので/から."
+          }
+        ]
+      },
+      {
+        "speaker": "p",
+        "ja": "ありがとうございます。ざいりゅうカードはお持ちですか。",
+        "ruby": "ありがとうございます。ざいりゅうカードはお持[も]ちですか。",
+        "vi": "Cảm ơn quý khách. Quý khách có mang thẻ lưu trú không ạ?"
+      },
+      {
+        "speaker": "u",
+        "options": [
+          {
+            "ja": "はい、持っています。これです。どうぞ。",
+            "ruby": "はい、持[も]っています。これです。どうぞ。",
+            "vi": "Vâng, tôi có. Đây ạ. Xin mời.",
+            "correct": true,
+            "feedback_vi": "Đúng: trả lời rõ và đưa thẻ bằng どうぞ."
+          },
+          {
+            "ja": "はい、これをさしあげます。",
+            "ruby": "はい、これをさしあげます。",
+            "vi": "Vâng, tôi xin biếu cái này.",
+            "correct": false,
+            "feedback_vi": "さしあげる nghĩa là biếu/tặng, không phải đưa ra để kiểm tra."
+          },
+          {
+            "ja": "はい、お持ちになりました。",
+            "ruby": "はい、お持[も]ちになりました。",
+            "vi": "Vâng, (tôi) đã mang theo.",
+            "correct": false,
+            "feedback_vi": "お～になる là kính ngữ cho người khác, không dùng cho hành động của chính mình."
+          }
+        ]
+      },
+      {
+        "speaker": "p",
+        "ja": "ありがとうございます。では、この紙に新しいじゅうしょを書いてください。",
+        "ruby": "ありがとうございます。では、この紙[かみ]に新[あたら]しいじゅうしょを書[か]いてください。",
+        "vi": "Cảm ơn. Vậy xin hãy ghi địa chỉ mới vào tờ giấy này."
+      },
+      {
+        "speaker": "u",
+        "options": [
+          {
+            "ja": "はい。すみません、ボールペンをかしていただけませんか。",
+            "ruby": "はい。すみません、ボールペンをかしていただけませんか。",
+            "vi": "Vâng. Xin lỗi, cho tôi mượn bút bi được không ạ?",
+            "correct": true,
+            "feedback_vi": "Đúng: ～ていただけませんか là cách nhờ lịch sự ở quầy."
+          },
+          {
+            "ja": "はい。ボールペン、かして。",
+            "ruby": "はい。ボールペン、かして。",
+            "vi": "Vâng. Cho tôi mượn bút bi đi.",
+            "correct": false,
+            "feedback_vi": "Thể thường (かして) với nhân viên tòa thị chính là thiếu lịch sự. Nên nhờ lịch sự: ～ていただけませんか."
+          },
+          {
+            "ja": "はい。ボールペンをかしてあげましょうか。",
+            "ruby": "はい。ボールペンをかしてあげましょうか。",
+            "vi": "Vâng. Để tôi cho anh mượn bút bi nhé?",
+            "correct": false,
+            "feedback_vi": "Sai vai: bạn là người cần mượn bút."
+          }
+        ]
+      },
+      {
+        "speaker": "p",
+        "ja": "どうぞ。書けたら、そちらのまどぐちに出してください。",
+        "ruby": "どうぞ。書[か]けたら、そちらのまどぐちに出[だ]してください。",
+        "vi": "Xin mời. Viết xong thì hãy nộp ở quầy bên kia."
+      },
+      {
+        "speaker": "u",
+        "options": [
+          {
+            "ja": "わかりました。どのくらいかかりますか。",
+            "ruby": "わかりました。どのくらいかかりますか。",
+            "vi": "Tôi hiểu rồi. Mất khoảng bao lâu ạ?",
+            "correct": true,
+            "feedback_vi": "Đúng: どのくらいかかりますか hỏi về thời gian xử lý."
+          },
+          {
+            "ja": "わかりました。いつごろかかりますか。",
+            "ruby": "わかりました。いつごろかかりますか。",
+            "vi": "Tôi hiểu rồi. Khoảng khi nào thì mất?",
+            "correct": false,
+            "feedback_vi": "かかる đi với どのくらい (bao lâu); いつごろ dùng với できます (khi nào xong)."
+          },
+          {
+            "ja": "わかりました。どのくらい待ちましたか。",
+            "ruby": "わかりました。どのくらい待[ま]ちましたか。",
+            "vi": "Tôi hiểu rồi. Tôi đã đợi bao lâu?",
+            "correct": false,
+            "feedback_vi": "Sai thì: bạn chưa nộp nên phải hỏi về việc sắp tới."
+          }
+        ]
+      },
+      {
+        "speaker": "p",
+        "ja": "すぐできますよ。そちらでおかけになって、お待ちください。",
+        "ruby": "すぐできますよ。そちらでおかけになって、お待[ま]ちください。",
+        "vi": "Làm ngay được thôi. Mời quý khách ngồi bên đó và đợi một chút."
+      }
+    ],
+    "published": false
+  },
+  {
+    "id": "kaiwa-n4-sotsugyo-keikaku",
+    "level": "N4",
+    "sort": 14,
+    "title": "Kế hoạch sau khi tốt nghiệp",
+    "title_ja": "そつぎょうしたあとのけいかく",
+    "title_ruby": "そつぎょうしたあとのけいかく",
+    "scene_vi": "Bạn nói chuyện với bạn thân Yamamoto ở căng-tin trường về dự định sau khi tốt nghiệp đại học.",
+    "role_vi": "Bạn là sinh viên năm cuối, nói chuyện với bạn thân (dùng thể thường).",
+    "speakers": [
+      {
+        "id": "p",
+        "name": "やまもと",
+        "name_vi": "Bạn Yamamoto"
+      },
+      {
+        "id": "u",
+        "name": "あなた",
+        "name_vi": "Bạn"
+      }
+    ],
+    "turns": [
+      {
+        "speaker": "p",
+        "ja": "ミンさん、もうすぐ大学をそつぎょうだね。そのあと、どうするの？",
+        "ruby": "ミンさん、もうすぐ大学[だいがく]をそつぎょうだね。そのあと、どうするの？",
+        "vi": "Minh, sắp tốt nghiệp đại học rồi nhỉ. Sau đó cậu định làm gì?"
+      },
+      {
+        "speaker": "u",
+        "options": [
+          {
+            "ja": "日本の会社ではたらきたいと思っているんだ。",
+            "ruby": "日本[にほん]の会社[かいしゃ]ではたらきたいと思[おも]っているんだ。",
+            "vi": "Tớ đang nghĩ muốn làm việc ở một công ty Nhật.",
+            "correct": true,
+            "feedback_vi": "Đúng: ～たいと思っている diễn tả ý định đang có."
+          },
+          {
+            "ja": "日本の会社ではたらきたいと言います。",
+            "ruby": "日本[にほん]の会社[かいしゃ]ではたらきたいと言[い]います。",
+            "vi": "Tớ sẽ nói là muốn làm việc ở công ty Nhật.",
+            "correct": false,
+            "feedback_vi": "Nhầm 言う (nói) với 思う (nghĩ)."
+          },
+          {
+            "ja": "日本の会社がすきです。",
+            "ruby": "日本[にほん]の会社[かいしゃ]がすきです。",
+            "vi": "Tớ thích các công ty Nhật.",
+            "correct": false,
+            "feedback_vi": "Lạc ý: được hỏi kế hoạch sau tốt nghiệp, không phải sở thích."
+          }
+        ]
+      },
+      {
+        "speaker": "p",
+        "ja": "へえ、いいね。どんな仕事がしたいの？",
+        "ruby": "へえ、いいね。どんな仕事[しごと]がしたいの？",
+        "vi": "Ồ, hay đấy. Cậu muốn làm công việc kiểu gì?"
+      },
+      {
+        "speaker": "u",
+        "options": [
+          {
+            "ja": "コンピューターの仕事がしてみたいんだ。",
+            "ruby": "コンピューターの仕事[しごと]がしてみたいんだ。",
+            "vi": "Tớ muốn thử làm công việc về máy tính.",
+            "correct": true,
+            "feedback_vi": "Đúng: ～てみたい là muốn thử, và 仕事がしたい dùng が với たい."
+          },
+          {
+            "ja": "コンピューターの仕事にしてみたいんだ。",
+            "ruby": "コンピューターの仕事[しごと]にしてみたいんだ。",
+            "vi": "Tớ muốn thử biến nó thành công việc máy tính.",
+            "correct": false,
+            "feedback_vi": "仕事にする nghĩa là 'biến thành nghề', không trả lời câu hỏi muốn làm công việc kiểu gì. Nên nói 仕事がしたい / 仕事をしてみたい."
+          },
+          {
+            "ja": "コンピューターの仕事がしてみたがっているんだ。",
+            "ruby": "コンピューターの仕事[しごと]がしてみたがっているんだ。",
+            "vi": "Tớ đang muốn thử làm công việc máy tính (dùng sai ngôi).",
+            "correct": false,
+            "feedback_vi": "～たがる dùng cho người thứ ba. Nói mong muốn của chính mình dùng ～たい."
+          }
+        ]
+      },
+      {
+        "speaker": "p",
+        "ja": "ふうん。でも、日本ではたらくには、日本語のテストにごうかくしなくちゃいけないよね。",
+        "ruby": "ふうん。でも、日本[にほん]ではたらくには、日本語[にほんご]のテストにごうかくしなくちゃいけないよね。",
+        "vi": "Ừm. Nhưng muốn làm việc ở Nhật thì phải đậu bài thi tiếng Nhật nhỉ."
+      },
+      {
+        "speaker": "u",
+        "options": [
+          {
+            "ja": "うん。だから、今、毎日べんきょうしているよ。",
+            "ruby": "うん。だから、今[いま]、毎日[まいにち]べんきょうしているよ。",
+            "vi": "Ừ. Nên bây giờ ngày nào tớ cũng học.",
+            "correct": true,
+            "feedback_vi": "Đúng: ～ている diễn tả việc đang làm đều đặn."
+          },
+          {
+            "ja": "うん。だから、毎日べんきょうしたよ。",
+            "ruby": "うん。だから、毎日[まいにち]べんきょうしたよ。",
+            "vi": "Ừ. Nên ngày nào tớ cũng đã học.",
+            "correct": false,
+            "feedback_vi": "Dùng quá khứ nghe như đã thi xong. Việc đang làm đều đặn nên dùng ～ている."
+          },
+          {
+            "ja": "うん。だから、毎日べんきょうしなくてもいいよ。",
+            "ruby": "うん。だから、毎日[まいにち]べんきょうしなくてもいいよ。",
+            "vi": "Ừ. Nên không cần học hằng ngày cũng được.",
+            "correct": false,
+            "feedback_vi": "Ngược nghĩa: vì phải thi nên cần học, không phải 'không cần'."
+          }
+        ]
+      },
+      {
+        "speaker": "p",
+        "ja": "えらいね。わたしもおうえんするよ。がんばってね！",
+        "ruby": "えらいね。わたしもおうえんするよ。がんばってね！",
+        "vi": "Giỏi quá. Tớ cũng cổ vũ cậu. Cố lên nhé!"
+      },
+      {
+        "speaker": "u",
+        "options": [
+          {
+            "ja": "ありがとう。ごうかくしたら、いっしょにごはんを食べに行こうね。",
+            "ruby": "ありがとう。ごうかくしたら、いっしょにごはんを食[た]べに行[い]こうね。",
+            "vi": "Cảm ơn cậu. Nếu đậu thì mình cùng đi ăn nhé.",
+            "correct": true,
+            "feedback_vi": "Đúng: ～たら nêu điều kiện, ～に行こう để rủ nhau."
+          },
+          {
+            "ja": "ありがとうございます。ごうかくしたら、おいわいしてくださいませ。",
+            "ruby": "ありがとうございます。ごうかくしたら、おいわいしてくださいませ。",
+            "vi": "Xin cảm ơn. Nếu đậu xin hãy ăn mừng cho tôi.",
+            "correct": false,
+            "feedback_vi": "Quá trang trọng và đòi hỏi, không hợp với bạn thân."
+          },
+          {
+            "ja": "ありがとう。ごうかくするのに、いっしょにごはんを食べに行こうね。",
+            "ruby": "ありがとう。ごうかくするのに、いっしょにごはんを食[た]べに行[い]こうね。",
+            "vi": "Cảm ơn. Mặc dù đậu, mình cùng đi ăn nhé.",
+            "correct": false,
+            "feedback_vi": "のに diễn tả điều trái kỳ vọng. Muốn nói 'nếu đậu' phải dùng ～たら."
+          }
+        ]
+      }
+    ],
+    "published": false
+  },
+  {
+    "id": "kaiwa-n4-yanushi-eakon",
+    "level": "N4",
+    "sort": 11,
+    "title": "Nhờ chủ nhà sửa máy lạnh",
+    "title_ja": "おおやさんにエアコンをなおしてもらう",
+    "title_ruby": "おおやさんにエアコンをなおしてもらう",
+    "scene_vi": "Máy lạnh trong phòng bạn hỏng từ tối hôm kia. Trời nóng nên bạn gọi điện cho chủ nhà.",
+    "role_vi": "Bạn là người thuê nhà, nói chuyện với chủ nhà.",
+    "speakers": [
+      {
+        "id": "p",
+        "name": "おおや",
+        "name_vi": "Chủ nhà"
+      },
+      {
+        "id": "u",
+        "name": "あなた",
+        "name_vi": "Bạn"
+      }
+    ],
+    "turns": [
+      {
+        "speaker": "p",
+        "ja": "はい、おおやです。",
+        "ruby": "はい、おおやです。",
+        "vi": "Vâng, chủ nhà đây."
+      },
+      {
+        "speaker": "u",
+        "options": [
+          {
+            "ja": "もしもし、にかいのミンです。エアコンがうごかなくて、すずしくならないんです。",
+            "ruby": "もしもし、にかいのミンです。エアコンがうごかなくて、すずしくならないんです。",
+            "vi": "A lô, Minh ở tầng hai đây ạ. Máy lạnh không chạy nên phòng không mát được.",
+            "correct": true,
+            "feedback_vi": "Đúng: tự giới thiệu rồi nêu rõ vấn đề."
+          },
+          {
+            "ja": "もしもし、ミンです。エアコンをこわしました。",
+            "ruby": "もしもし、ミンです。エアコンをこわしました。",
+            "vi": "A lô, Minh đây. Tôi đã làm hỏng máy lạnh.",
+            "correct": false,
+            "feedback_vi": "Nghĩa sai: bạn không làm hỏng mà nó tự hỏng. Nên nói うごかない/こわれている."
+          },
+          {
+            "ja": "もしもし、ミンさんです。エアコンがうごきません。なおしてください。",
+            "ruby": "もしもし、ミンさんです。エアコンがうごきません。なおしてください。",
+            "vi": "A lô, tôi là anh Minh. Máy lạnh không chạy. Hãy sửa đi.",
+            "correct": false,
+            "feedback_vi": "Không thêm さん vào tên mình, và ～てください hơi cộc với chủ nhà."
+          }
+        ]
+      },
+      {
+        "speaker": "p",
+        "ja": "ああ、ミンさん。いつからうごかないの？",
+        "ruby": "ああ、ミンさん。いつからうごかないの？",
+        "vi": "À, Minh. Nó không chạy từ khi nào?"
+      },
+      {
+        "speaker": "u",
+        "options": [
+          {
+            "ja": "おとといの夜からなんです。風がぜんぜん出ないんです。",
+            "ruby": "おとといの夜[よる]からなんです。風[かぜ]がぜんぜん出[で]ないんです。",
+            "vi": "Từ tối hôm kia ạ. Hoàn toàn không có gió thổi ra.",
+            "correct": true,
+            "feedback_vi": "Đúng: trả lời đúng câu hỏi 'từ khi nào' bằng ～から."
+          },
+          {
+            "ja": "おとといの夜からうごかないでした。",
+            "ruby": "おとといの夜[よる]からうごかないでした。",
+            "vi": "Từ tối hôm kia nó đã không chạy.",
+            "correct": false,
+            "feedback_vi": "Sai chia thì: quá khứ phủ định là うごきませんでした/うごかなかった. Ở đây máy vẫn đang hỏng."
+          },
+          {
+            "ja": "さっきからずっとうごいていますよ。",
+            "ruby": "さっきからずっとうごいていますよ。",
+            "vi": "Từ nãy đến giờ nó vẫn chạy mà.",
+            "correct": false,
+            "feedback_vi": "Mâu thuẫn: máy hỏng nên không chạy."
+          }
+        ]
+      },
+      {
+        "speaker": "p",
+        "ja": "そうか。あつい日だから、こまるね。あした、しゅうりのひとをよんでおくよ。何時ごろがいい？",
+        "ruby": "そうか。あつい日[ひ]だから、こまるね。あした、しゅうりのひとをよんでおくよ。何時[なんじ]ごろがいい？",
+        "vi": "Vậy à. Trời nóng nên khổ nhỉ. Mai tôi sẽ gọi thợ sửa trước. Khoảng mấy giờ thì tiện?"
+      },
+      {
+        "speaker": "u",
+        "options": [
+          {
+            "ja": "ありがとうございます。午後ならうちにいますので、いつでもだいじょうぶです。",
+            "ruby": "ありがとうございます。午後[ごご]ならうちにいますので、いつでもだいじょうぶです。",
+            "vi": "Em cảm ơn ạ. Buổi chiều em ở nhà nên lúc nào cũng được ạ.",
+            "correct": true,
+            "feedback_vi": "Đúng: cảm ơn, nêu khung giờ và lý do bằng ので."
+          },
+          {
+            "ja": "午後ならうちにいますから、いつでもこいよ。",
+            "ruby": "午後[ごご]ならうちにいますから、いつでもこいよ。",
+            "vi": "Buổi chiều tôi ở nhà nên lúc nào cũng đến đi.",
+            "correct": false,
+            "feedback_vi": "こいよ là lời ra lệnh thân mật, rất bất lịch sự với chủ nhà."
+          },
+          {
+            "ja": "午後ならうちにいないので、いつでもだいじょうぶです。",
+            "ruby": "午後[ごご]ならうちにいないので、いつでもだいじょうぶです。",
+            "vi": "Buổi chiều em không ở nhà nên lúc nào cũng được.",
+            "correct": false,
+            "feedback_vi": "Mâu thuẫn: thợ cần có người ở nhà, nên lý do 'không ở nhà' không khớp."
+          }
+        ]
+      },
+      {
+        "speaker": "p",
+        "ja": "わかった。じゃあ、あしたの午後にしゅうりのひとに行ってもらうね。そのとき、うちにいてくれる？",
+        "ruby": "わかった。じゃあ、あしたの午後[ごご]にしゅうりのひとに行[い]ってもらうね。そのとき、うちにいてくれる？",
+        "vi": "Được rồi. Vậy chiều mai tôi nhờ thợ qua nhé. Lúc đó em ở nhà được không?"
+      },
+      {
+        "speaker": "u",
+        "options": [
+          {
+            "ja": "はい、うちにいますので、おねがいします。",
+            "ruby": "はい、うちにいますので、おねがいします。",
+            "vi": "Vâng, em sẽ ở nhà, xin nhờ ông ạ.",
+            "correct": true,
+            "feedback_vi": "Đúng: xác nhận và nhờ lại lịch sự."
+          },
+          {
+            "ja": "はい、いてくださいます。",
+            "ruby": "はい、いてくださいます。",
+            "vi": "Vâng, (ông) ở lại cho em.",
+            "correct": false,
+            "feedback_vi": "くださる là chủ nhà làm cho bạn. Người ở nhà là bạn nên không dùng."
+          },
+          {
+            "ja": "はい、うちにいてあげます。",
+            "ruby": "はい、うちにいてあげます。",
+            "vi": "Vâng, tôi sẽ ở nhà cho ông.",
+            "correct": false,
+            "feedback_vi": "～てあげる như ban ơn, không hợp với chủ nhà."
+          }
+        ]
+      }
+    ],
+    "published": false
+  },
+  {
+    "id": "kaiwa-n4-yasumi-denwa",
+    "level": "N4",
+    "sort": 2,
+    "title": "Gọi điện xin nghỉ làm vì ốm",
+    "title_ja": "びょうきでやすむでんわ",
+    "title_ruby": "びょうきでやすむでんわ",
+    "scene_vi": "Sáng nay bạn bị sốt nên gọi điện cho cửa hàng trưởng siêu thị để xin nghỉ làm thêm.",
+    "role_vi": "Bạn là nhân viên làm thêm.",
+    "speakers": [
+      {
+        "id": "p",
+        "name": "てんちょう",
+        "name_vi": "Cửa hàng trưởng"
+      },
+      {
+        "id": "u",
+        "name": "あなた",
+        "name_vi": "Bạn"
+      }
+    ],
+    "turns": [
+      {
+        "speaker": "p",
+        "ja": "はい、さくらスーパーです。",
+        "ruby": "はい、さくらスーパーです。",
+        "vi": "Vâng, siêu thị Sakura xin nghe."
+      },
+      {
+        "speaker": "u",
+        "options": [
+          {
+            "ja": "もしもし、ミンです。今日はねつがあって、仕事を休ませていただきたいんですが…。",
+            "ruby": "もしもし、ミンです。今日[きょう]はねつがあって、仕事[しごと]を休[やす]ませていただきたいんですが…。",
+            "vi": "A lô, em là Minh. Hôm nay em bị sốt nên em xin phép được nghỉ làm ạ...",
+            "correct": true,
+            "feedback_vi": "Đúng: nêu lý do rồi xin phép lịch sự bằng ～させていただきたいんですが."
+          },
+          {
+            "ja": "もしもし、ミン。今日は病気だから休むよ。",
+            "ruby": "もしもし、ミン。今日[きょう]は病気[びょうき]だから休[やす]むよ。",
+            "vi": "A lô, Minh đây. Hôm nay tôi ốm nên nghỉ nhé.",
+            "correct": false,
+            "feedback_vi": "Thể thường (だから・休むよ) quá suồng sã với cấp trên."
+          },
+          {
+            "ja": "ミンです。今日は休みます。さようなら。",
+            "ruby": "ミンです。今日[きょう]は休[やす]みます。さようなら。",
+            "vi": "Em là Minh. Hôm nay em nghỉ. Tạm biệt.",
+            "correct": false,
+            "feedback_vi": "Không nêu lý do và không xin phép; cúp máy quá đột ngột."
+          }
+        ]
+      },
+      {
+        "speaker": "p",
+        "ja": "ミンさん、だいじょうぶですか。ひどいんですか。",
+        "ruby": "ミンさん、だいじょうぶですか。ひどいんですか。",
+        "vi": "Minh, em có sao không? Có nặng không?"
+      },
+      {
+        "speaker": "u",
+        "options": [
+          {
+            "ja": "はい、きのうの夜からあたまがいたくて、ねつもあるんです。",
+            "ruby": "はい、きのうの夜[よる]からあたまがいたくて、ねつもあるんです。",
+            "vi": "Vâng, từ tối qua em đau đầu và còn bị sốt nữa ạ.",
+            "correct": true,
+            "feedback_vi": "Đúng: いたくて là cách nối tính từ い (bỏ い thêm くて)."
+          },
+          {
+            "ja": "はい、きのうの夜からあたまがいたいでした。",
+            "ruby": "はい、きのうの夜[よる]からあたまがいたいでした。",
+            "vi": "Vâng, từ tối qua đầu em đau (quá khứ).",
+            "correct": false,
+            "feedback_vi": "Sai chia thì: tính từ い ở quá khứ là いたかったです, không phải いたいでした."
+          },
+          {
+            "ja": "いいえ、元気です。",
+            "ruby": "いいえ、元気[げんき]です。",
+            "vi": "Không, em khỏe.",
+            "correct": false,
+            "feedback_vi": "Mâu thuẫn: bạn đang xin nghỉ vì ốm."
+          }
+        ]
+      },
+      {
+        "speaker": "p",
+        "ja": "そうですか。今日はゆっくり休んでください。病院には行きましたか。",
+        "ruby": "そうですか。今日[きょう]はゆっくり休[やす]んでください。病院[びょういん]には行[い]きましたか。",
+        "vi": "Vậy à. Hôm nay em nghỉ ngơi cho khỏe. Em đã đi bệnh viện chưa?"
+      },
+      {
+        "speaker": "u",
+        "options": [
+          {
+            "ja": "いいえ、まだです。これから行こうと思っています。",
+            "ruby": "いいえ、まだです。これから行[い]こうと思[おも]っています。",
+            "vi": "Chưa ạ. Em định đi ngay bây giờ.",
+            "correct": true,
+            "feedback_vi": "Đúng: まだです + ～ようと思っています diễn tả dự định."
+          },
+          {
+            "ja": "いいえ、行きませんでした。これから行きました。",
+            "ruby": "いいえ、行[い]きませんでした。これから行[い]きました。",
+            "vi": "Không, em đã không đi. Từ giờ em đã đi.",
+            "correct": false,
+            "feedback_vi": "これから (từ bây giờ) không đi với quá khứ 行きました."
+          },
+          {
+            "ja": "はい、病院を行きました。",
+            "ruby": "はい、病院[びょういん]を行[い]きました。",
+            "vi": "Vâng, em đã đi bệnh viện.",
+            "correct": false,
+            "feedback_vi": "Sai trợ từ: 病院に行く, không dùng を. Ngoài ra bạn chưa đi."
+          }
+        ]
+      },
+      {
+        "speaker": "p",
+        "ja": "お大事に。明日は出られそうですか。",
+        "ruby": "お大事[だいじ]に。明日[あした]は出[で]られそうですか。",
+        "vi": "Em giữ gìn sức khỏe nhé. Ngày mai em đi làm được không?"
+      },
+      {
+        "speaker": "u",
+        "options": [
+          {
+            "ja": "はい、ありがとうございます。明日は出られると思います。",
+            "ruby": "はい、ありがとうございます。明日[あした]は出[で]られると思[おも]います。",
+            "vi": "Vâng, em cảm ơn. Em nghĩ ngày mai em đi làm được ạ.",
+            "correct": true,
+            "feedback_vi": "Đúng: cảm ơn rồi trả lời trực tiếp bằng ～と思います lịch sự."
+          },
+          {
+            "ja": "はい、ありがとう。明日も休むかもしれないから、そのとき電話するね。",
+            "ruby": "はい、ありがとう。明日[あした]も休[やす]むかもしれないから、そのとき電話[でんわ]するね。",
+            "vi": "Ừ, cảm ơn. Ngày mai có thể tôi cũng nghỉ nên lúc đó tôi gọi nhé.",
+            "correct": false,
+            "feedback_vi": "Dùng thể thường (ありがとう・するね) với cấp trên là không phù hợp."
+          },
+          {
+            "ja": "お大事にしてください。",
+            "ruby": "お大事[だいじ]にしてください。",
+            "vi": "Anh hãy giữ gìn sức khỏe nhé.",
+            "correct": false,
+            "feedback_vi": "Lạc ý và sai vai: người ốm là bạn, và không trả lời câu hỏi về ngày mai."
+          }
+        ]
+      }
+    ],
+    "published": false
+  },
+  {
+    "id": "kaiwa-n5-chikoku",
+    "level": "N5",
+    "sort": 9,
+    "title": "Nói với thầy giáo khi đến muộn",
+    "title_ja": "ちこく",
+    "title_ruby": "ちこく",
+    "scene_vi": "Sáng nay tàu không đến nên bạn vào lớp muộn. Thầy giáo nói chuyện với bạn.",
+    "role_vi": "Bạn là học sinh.",
+    "speakers": [
+      {
+        "id": "p",
+        "name": "せんせい",
+        "name_vi": "Thầy giáo"
+      },
+      {
+        "id": "u",
+        "name": "あなた",
+        "name_vi": "Bạn"
+      }
+    ],
+    "turns": [
+      {
+        "speaker": "p",
+        "ja": "あ、おそいですね。どうしましたか。",
+        "ruby": "あ、おそいですね。どうしましたか。",
+        "vi": "Ồ, em đến muộn nhỉ. Có chuyện gì vậy?"
+      },
+      {
+        "speaker": "u",
+        "options": [
+          {
+            "ja": "おそく なって ごめん。電車が 来なかった。",
+            "ruby": "おそく なって ごめん。電車[でんしゃ]が 来[こ]なかった。",
+            "vi": "Xin lỗi nhé. Tàu không tới.",
+            "correct": false,
+            "feedback_vi": "Dùng thể thân mật với thầy là thất lễ. Dùng ごめんなさい / すみません và thể ます."
+          },
+          {
+            "ja": "おそく なって ありがとうございます。電車が 来ませんでした。",
+            "ruby": "おそく なって ありがとうございます。電車[でんしゃ]が 来[き]ませんでした。",
+            "vi": "Cảm ơn vì em đến muộn. Tàu không tới.",
+            "correct": false,
+            "feedback_vi": "Nhầm lời xin lỗi với lời cảm ơn. Xin lỗi dùng すみません."
+          },
+          {
+            "ja": "おそく なって すみません。電車が 来ませんでした。",
+            "ruby": "おそく なって すみません。電車[でんしゃ]が 来[き]ませんでした。",
+            "vi": "Em xin lỗi vì đến muộn. Tàu không tới ạ.",
+            "correct": true,
+            "feedback_vi": "Đúng: xin lỗi bằng すみません rồi nêu lý do thể lịch sự, thì quá khứ."
+          }
+        ]
+      },
+      {
+        "speaker": "p",
+        "ja": "そうですか。じゅぎょうは 九時からですよ。",
+        "ruby": "そうですか。じゅぎょうは 九時[くじ]からですよ。",
+        "vi": "Vậy à. Giờ học bắt đầu từ 9 giờ đấy."
+      },
+      {
+        "speaker": "u",
+        "options": [
+          {
+            "ja": "はい、わかりました。きのうは はやく 来ます。",
+            "ruby": "はい、わかりました。きのうは はやく 来[き]ます。",
+            "vi": "Vâng. Hôm qua em sẽ đến sớm.",
+            "correct": false,
+            "feedback_vi": "Sai thì: きのう là hôm qua, không đi với 来ます."
+          },
+          {
+            "ja": "はい、わかりました。あしたは はやく 来ました。",
+            "ruby": "はい、わかりました。あしたは はやく 来[き]ました。",
+            "vi": "Vâng. Ngày mai em đã đến sớm.",
+            "correct": false,
+            "feedback_vi": "Sai thì: あした là ngày mai, dùng 来ます."
+          },
+          {
+            "ja": "はい、わかりました。あしたは はやく 来ます。",
+            "ruby": "はい、わかりました。あしたは はやく 来[き]ます。",
+            "vi": "Vâng. Ngày mai em sẽ đến sớm.",
+            "correct": true,
+            "feedback_vi": "Đúng: あした đi với thì tương lai/hiện tại 来ます."
+          }
+        ]
+      },
+      {
+        "speaker": "p",
+        "ja": "じゃあ、せきに すわって ください。きょうは 二十ページです。",
+        "ruby": "じゃあ、せきに すわって ください。きょうは 二十[にじゅう]ページです。",
+        "vi": "Vậy em ngồi vào chỗ đi. Hôm nay học trang 20."
+      },
+      {
+        "speaker": "u",
+        "options": [
+          {
+            "ja": "いいえ、二十ページです。",
+            "ruby": "いいえ、二十[にじゅう]ページです。",
+            "vi": "Không, là trang 20.",
+            "correct": false,
+            "feedback_vi": "いいえ là phủ định, không hợp khi bạn xác nhận lại."
+          },
+          {
+            "ja": "はい、二十ページでした。",
+            "ruby": "はい、二十[にじゅう]ページでした。",
+            "vi": "Vâng, đã là trang 20.",
+            "correct": false,
+            "feedback_vi": "Sai thì: nói về hôm nay nên dùng です."
+          },
+          {
+            "ja": "はい、二十ページですね。わかりました。",
+            "ruby": "はい、二十[にじゅう]ページですね。わかりました。",
+            "vi": "Vâng, trang 20 ạ. Em hiểu rồi.",
+            "correct": true,
+            "feedback_vi": "Đúng: nhắc lại thông tin bằng ですね để xác nhận."
+          }
+        ]
+      },
+      {
+        "speaker": "p",
+        "ja": "では、はじめましょう。",
+        "ruby": "では、はじめましょう。",
+        "vi": "Vậy chúng ta bắt đầu thôi."
+      }
+    ],
+    "published": false
+  },
+  {
+    "id": "kaiwa-n5-fuku",
+    "level": "N5",
+    "sort": 6,
+    "title": "Hỏi giá và mua quần áo",
+    "title_ja": "ようふくを かう",
+    "title_ruby": "ようふくを かう",
+    "scene_vi": "Bạn vào một cửa hàng quần áo để tìm một chiếc áo thun.",
+    "role_vi": "Bạn là khách hàng.",
+    "speakers": [
+      {
+        "id": "p",
+        "name": "てんいん",
+        "name_vi": "Nhân viên"
+      },
+      {
+        "id": "u",
+        "name": "あなた",
+        "name_vi": "Bạn"
+      }
+    ],
+    "turns": [
+      {
+        "speaker": "p",
+        "ja": "いらっしゃいませ。なにか さがして いますか。",
+        "ruby": "いらっしゃいませ。なにか さがして いますか。",
+        "vi": "Xin mời. Bạn đang tìm gì không?"
+      },
+      {
+        "speaker": "u",
+        "options": [
+          {
+            "ja": "白いTシャツを さがして います。",
+            "ruby": "白[しろ]い Tシャツを さがして います。",
+            "vi": "Tôi đang tìm một chiếc áo thun trắng.",
+            "correct": true,
+            "feedback_vi": "Đúng: N を さがして います là đang tìm cái gì."
+          },
+          {
+            "ja": "白いTシャツが さがして います。",
+            "ruby": "白[しろ]い Tシャツが さがして います。",
+            "vi": "Áo thun trắng đang tìm (sai trợ từ).",
+            "correct": false,
+            "feedback_vi": "Đối tượng của さがす dùng を, không dùng が."
+          },
+          {
+            "ja": "白いTシャツは すきです。",
+            "ruby": "白[しろ]い Tシャツは すきです。",
+            "vi": "Tôi thích áo thun trắng.",
+            "correct": false,
+            "feedback_vi": "Lạc ý: nhân viên hỏi bạn đang tìm gì, không hỏi bạn thích gì."
+          }
+        ]
+      },
+      {
+        "speaker": "p",
+        "ja": "これは どうですか。三千円です。",
+        "ruby": "これは どうですか。三千[さんぜん]円[えん]です。",
+        "vi": "Cái này thì sao? 3.000 yên."
+      },
+      {
+        "speaker": "u",
+        "options": [
+          {
+            "ja": "ちょっと 高いですね。もう すこし やすいは ありますか。",
+            "ruby": "ちょっと 高[たか]いですね。もう すこし やすいは ありますか。",
+            "vi": "Hơi đắt. Có cái rẻ hơn một chút không? (thiếu の)",
+            "correct": false,
+            "feedback_vi": "Tính từ đứng một mình không làm danh từ. Cần やすいの (cái rẻ)."
+          },
+          {
+            "ja": "ちょっと 高いですね。もう すこし 高いのは ありますか。",
+            "ruby": "ちょっと 高[たか]いですね。もう すこし 高[たか]いのは ありますか。",
+            "vi": "Hơi đắt. Có cái đắt hơn một chút không?",
+            "correct": false,
+            "feedback_vi": "Ngược ý: bạn vừa nói đắt nên cần hỏi cái rẻ hơn."
+          },
+          {
+            "ja": "ちょっと 高いですね。もう すこし やすいのは ありますか。",
+            "ruby": "ちょっと 高[たか]いですね。もう すこし やすいのは ありますか。",
+            "vi": "Hơi đắt. Có cái rẻ hơn một chút không?",
+            "correct": true,
+            "feedback_vi": "Đúng: tính từ + の thay danh từ, nối ý từ lời nói đắt."
+          }
+        ]
+      },
+      {
+        "speaker": "p",
+        "ja": "こちらは 二千円です。いろは あおも ありますよ。",
+        "ruby": "こちらは 二千[にせん]円[えん]です。いろは あおも ありますよ。",
+        "vi": "Cái này 2.000 yên. Có cả màu xanh nữa."
+      },
+      {
+        "speaker": "u",
+        "options": [
+          {
+            "ja": "あおを 見て ください。",
+            "ruby": "あおを 見[み]て ください。",
+            "vi": "Hãy nhìn màu xanh đi.",
+            "correct": false,
+            "feedback_vi": "見て ください là nhờ họ nhìn. Muốn xem thì nhờ 見せて ください."
+          },
+          {
+            "ja": "あおが 見せて ください。",
+            "ruby": "あおが 見[み]せて ください。",
+            "vi": "Màu xanh cho xem (sai trợ từ).",
+            "correct": false,
+            "feedback_vi": "N を 見せて ください, dùng を không dùng が."
+          },
+          {
+            "ja": "あおを 見せて ください。",
+            "ruby": "あおを 見[み]せて ください。",
+            "vi": "Cho tôi xem màu xanh.",
+            "correct": true,
+            "feedback_vi": "Đúng: 見せて ください là nhờ cho xem."
+          }
+        ]
+      },
+      {
+        "speaker": "p",
+        "ja": "はい、どうぞ。これは どうですか。",
+        "ruby": "はい、どうぞ。これは どうですか。",
+        "vi": "Của bạn đây. Cái này thì sao?"
+      },
+      {
+        "speaker": "u",
+        "options": [
+          {
+            "ja": "いいね。これ ちょうだい。",
+            "ruby": "いいね。これ ちょうだい。",
+            "vi": "Được đấy. Cho mình cái này.",
+            "correct": false,
+            "feedback_vi": "Quá thân mật với nhân viên. Dùng いいですね。これを ください."
+          },
+          {
+            "ja": "いいですね。これは ください。",
+            "ruby": "いいですね。これは ください。",
+            "vi": "Hay đấy. Cái này thì cho tôi.",
+            "correct": false,
+            "feedback_vi": "Chốt mua món này: これを ください."
+          },
+          {
+            "ja": "いいですね。これを ください。",
+            "ruby": "いいですね。これを ください。",
+            "vi": "Hay đấy. Cho tôi cái này.",
+            "correct": true,
+            "feedback_vi": "Đúng: lịch sự và là cách mua hàng chuẩn."
+          }
+        ]
+      }
+    ],
+    "published": false
+  },
+  {
+    "id": "kaiwa-n5-jikoshoukai",
+    "level": "N5",
+    "sort": 2,
+    "title": "Tự giới thiệu ngày đầu ở lớp",
+    "title_ja": "じこしょうかい",
+    "title_ruby": "じこしょうかい",
+    "scene_vi": "Hôm nay là ngày đầu bạn đến lớp tiếng Nhật. Một bạn cùng lớp bắt chuyện với bạn.",
+    "role_vi": "Bạn là học viên mới.",
+    "speakers": [
+      {
+        "id": "p",
+        "name": "たなかさん",
+        "name_vi": "Bạn cùng lớp (Tanaka)"
+      },
+      {
+        "id": "u",
+        "name": "あなた",
+        "name_vi": "Bạn"
+      }
+    ],
+    "turns": [
+      {
+        "speaker": "p",
+        "ja": "はじめまして。たなかです。おなまえは？",
+        "ruby": "はじめまして。たなかです。おなまえは？",
+        "vi": "Rất vui được gặp. Tôi là Tanaka. Tên bạn là gì?"
+      },
+      {
+        "speaker": "u",
+        "options": [
+          {
+            "ja": "はじめまして。グエンさんです。よろしく おねがいします。",
+            "ruby": "はじめまして。グエンさんです。よろしく おねがいします。",
+            "vi": "Rất vui được gặp. Tôi là anh/chị Nguyen.",
+            "correct": false,
+            "feedback_vi": "Không gắn さん vào tên mình. さん chỉ dùng cho người khác."
+          },
+          {
+            "ja": "はじめまして。たなかです。",
+            "ruby": "はじめまして。たなかです。",
+            "vi": "Rất vui được gặp. Tôi là Tanaka.",
+            "correct": false,
+            "feedback_vi": "Lạc ý: đây là tên của bạn kia. Bạn cần nói tên mình."
+          },
+          {
+            "ja": "はじめまして。グエンです。よろしく おねがいします。",
+            "ruby": "はじめまして。グエンです。よろしく おねがいします。",
+            "vi": "Rất vui được gặp. Tôi là Nguyen. Mong được giúp đỡ.",
+            "correct": true,
+            "feedback_vi": "Đúng: tên mình + です, kết bằng よろしく おねがいします."
+          }
+        ]
+      },
+      {
+        "speaker": "p",
+        "ja": "グエンさんは どこから 来ましたか。",
+        "ruby": "グエンさんは どこから 来[き]ましたか。",
+        "vi": "Bạn Nguyen đến từ đâu?"
+      },
+      {
+        "speaker": "u",
+        "options": [
+          {
+            "ja": "ベトナムへ 行きます。",
+            "ruby": "ベトナムへ 行[い]きます。",
+            "vi": "Tôi sẽ đi Việt Nam.",
+            "correct": false,
+            "feedback_vi": "Sai động từ và thì: câu hỏi là đã đến từ đâu, không phải sẽ đi đâu."
+          },
+          {
+            "ja": "ベトナムから 来ました。",
+            "ruby": "ベトナムから 来[き]ました。",
+            "vi": "Tôi đến từ Việt Nam.",
+            "correct": true,
+            "feedback_vi": "Đúng: から chỉ nơi xuất phát, 来ました khớp câu hỏi."
+          },
+          {
+            "ja": "ベトナムで 来ました。",
+            "ruby": "ベトナムで 来[き]ました。",
+            "vi": "Tôi đến ở Việt Nam (sai trợ từ).",
+            "correct": false,
+            "feedback_vi": "で chỉ nơi diễn ra hành động. Nơi xuất phát dùng から."
+          }
+        ]
+      },
+      {
+        "speaker": "p",
+        "ja": "日本語は むずかしいですか。",
+        "ruby": "日本語[にほんご]は むずかしいですか。",
+        "vi": "Tiếng Nhật có khó không?"
+      },
+      {
+        "speaker": "u",
+        "options": [
+          {
+            "ja": "はい、むずかしいでした。",
+            "ruby": "はい、むずかしいでした。",
+            "vi": "Vâng, đã khó (sai thể).",
+            "correct": false,
+            "feedback_vi": "Tính từ い không thêm でした. Quá khứ là むずかしかったです."
+          },
+          {
+            "ja": "いいえ、むずかしいじゃ ありません。",
+            "ruby": "いいえ、むずかしいじゃ ありません。",
+            "vi": "Không, không khó (sai phủ định).",
+            "correct": false,
+            "feedback_vi": "Phủ định của tính từ い là むずかしくないです, không dùng じゃ ありません."
+          },
+          {
+            "ja": "はい、すこし むずかしいです。でも おもしろいです。",
+            "ruby": "はい、すこし むずかしいです。でも おもしろいです。",
+            "vi": "Vâng, hơi khó. Nhưng thú vị.",
+            "correct": true,
+            "feedback_vi": "Đúng: tính từ い + です ở thì hiện tại, khớp câu hỏi."
+          }
+        ]
+      },
+      {
+        "speaker": "p",
+        "ja": "あした、いっしょに ひるごはんを 食べませんか。",
+        "ruby": "あした、いっしょに ひるごはんを 食[た]べませんか。",
+        "vi": "Ngày mai cùng ăn trưa nhé?"
+      },
+      {
+        "speaker": "u",
+        "options": [
+          {
+            "ja": "はい、食べません。",
+            "ruby": "はい、食[た]べません。",
+            "vi": "Vâng, tôi không ăn.",
+            "correct": false,
+            "feedback_vi": "Mâu thuẫn: はい là đồng ý nhưng 食べません là phủ định."
+          },
+          {
+            "ja": "はい、いいですね。いっしょに 食べましょう。",
+            "ruby": "はい、いいですね。いっしょに 食[た]べましょう。",
+            "vi": "Vâng, hay đấy. Cùng ăn nhé.",
+            "correct": true,
+            "feedback_vi": "Đúng: đáp lời mời bằng はい、いいですね rồi ましょう."
+          },
+          {
+            "ja": "はい、食べました。",
+            "ruby": "はい、食[た]べました。",
+            "vi": "Vâng, tôi đã ăn.",
+            "correct": false,
+            "feedback_vi": "Sai thì: lời mời là cho ngày mai, không phải việc đã xảy ra."
+          }
+        ]
+      },
+      {
+        "speaker": "p",
+        "ja": "じゃあ、また あした。",
+        "ruby": "じゃあ、また あした。",
+        "vi": "Vậy hẹn ngày mai nhé."
+      }
+    ],
+    "published": false
+  },
+  {
+    "id": "kaiwa-n5-kariru",
+    "level": "N5",
+    "sort": 12,
+    "title": "Mượn đồ của bạn",
+    "title_ja": "じしょを かりる",
+    "title_ruby": "じしょを かりる",
+    "scene_vi": "Bạn quên từ điển và muốn mượn của một người bạn cùng lớp.",
+    "role_vi": "Bạn là người đi mượn.",
+    "speakers": [
+      {
+        "id": "p",
+        "name": "すずきさん",
+        "name_vi": "Bạn (Suzuki)"
+      },
+      {
+        "id": "u",
+        "name": "あなた",
+        "name_vi": "Bạn"
+      }
+    ],
+    "turns": [
+      {
+        "speaker": "p",
+        "ja": "どうしましたか。",
+        "ruby": "どうしましたか。",
+        "vi": "Có chuyện gì vậy?"
+      },
+      {
+        "speaker": "u",
+        "options": [
+          {
+            "ja": "すみません、じしょを かりて ください。",
+            "ruby": "すみません、じしょを かりて ください。",
+            "vi": "Xin lỗi, hãy mượn từ điển đi.",
+            "correct": false,
+            "feedback_vi": "かりる là đi mượn. Nhờ người khác cho mượn dùng かして ください."
+          },
+          {
+            "ja": "すみません、じしょを かして ください。",
+            "ruby": "すみません、じしょを かして ください。",
+            "vi": "Xin lỗi, cho tôi mượn từ điển với.",
+            "correct": true,
+            "feedback_vi": "Đúng: かして ください là nhờ cho mượn."
+          },
+          {
+            "ja": "すみません、じしょが かして ください。",
+            "ruby": "すみません、じしょが かして ください。",
+            "vi": "Từ điển cho mượn (sai trợ từ).",
+            "correct": false,
+            "feedback_vi": "Đối tượng của かす dùng を, không dùng が."
+          }
+        ]
+      },
+      {
+        "speaker": "p",
+        "ja": "いいですよ。いつまで つかいますか。",
+        "ruby": "いいですよ。いつまで つかいますか。",
+        "vi": "Được chứ. Bạn dùng đến khi nào?"
+      },
+      {
+        "speaker": "u",
+        "options": [
+          {
+            "ja": "きのうまで つかいたいです。",
+            "ruby": "きのうまで つかいたいです。",
+            "vi": "Tôi muốn dùng đến hôm qua.",
+            "correct": false,
+            "feedback_vi": "Vô lý về thời gian: きのう là hôm qua, đã qua."
+          },
+          {
+            "ja": "あしたから つかいたいです。",
+            "ruby": "あしたから つかいたいです。",
+            "vi": "Tôi muốn dùng từ ngày mai.",
+            "correct": false,
+            "feedback_vi": "から chỉ điểm bắt đầu, nhưng câu hỏi là いつまで (đến khi nào)."
+          },
+          {
+            "ja": "あしたまで つかいたいです。",
+            "ruby": "あしたまで つかいたいです。",
+            "vi": "Tôi muốn dùng đến ngày mai.",
+            "correct": true,
+            "feedback_vi": "Đúng: まで khớp いつまで."
+          }
+        ]
+      },
+      {
+        "speaker": "p",
+        "ja": "いいですよ。はい、どうぞ。",
+        "ruby": "いいですよ。はい、どうぞ。",
+        "vi": "Được. Đây, mời bạn."
+      },
+      {
+        "speaker": "u",
+        "options": [
+          {
+            "ja": "ありがとう。あした かえしました。",
+            "ruby": "ありがとう。あした かえしました。",
+            "vi": "Cảm ơn. Ngày mai đã trả.",
+            "correct": false,
+            "feedback_vi": "Sai thì: ngày mai thì dùng かえします."
+          },
+          {
+            "ja": "ありがとう。あした かえしません。",
+            "ruby": "ありがとう。あした かえしません。",
+            "vi": "Cảm ơn. Ngày mai tôi không trả.",
+            "correct": false,
+            "feedback_vi": "Phủ định thành lời hứa không trả, trái ý."
+          },
+          {
+            "ja": "ありがとう。あした かえします。",
+            "ruby": "ありがとう。あした かえします。",
+            "vi": "Cảm ơn. Mai mình trả.",
+            "correct": true,
+            "feedback_vi": "Đúng: hứa trả đúng hạn bằng かえします."
+          }
+        ]
+      },
+      {
+        "speaker": "p",
+        "ja": "はい、おねがいしますね。",
+        "ruby": "はい、おねがいしますね。",
+        "vi": "Vâng, nhớ trả nhé."
+      }
+    ],
+    "published": false
+  },
+  {
+    "id": "kaiwa-n5-kippu",
+    "level": "N5",
+    "sort": 5,
+    "title": "Mua vé tàu",
+    "title_ja": "きっぷを かう",
+    "title_ruby": "きっぷを かう",
+    "scene_vi": "Bạn mua vé tàu đi Asakusa ở quầy bán vé của ga.",
+    "role_vi": "Bạn là hành khách.",
+    "speakers": [
+      {
+        "id": "p",
+        "name": "えきいん",
+        "name_vi": "Nhân viên ga"
+      },
+      {
+        "id": "u",
+        "name": "あなた",
+        "name_vi": "Bạn"
+      }
+    ],
+    "turns": [
+      {
+        "speaker": "p",
+        "ja": "いらっしゃいませ。どこまで ですか。",
+        "ruby": "いらっしゃいませ。どこまで ですか。",
+        "vi": "Xin mời. Bạn đi đến đâu ạ?"
+      },
+      {
+        "speaker": "u",
+        "options": [
+          {
+            "ja": "あさくさで 一まい ください。",
+            "ruby": "あさくさで 一[いち]まい ください。",
+            "vi": "Cho tôi một vé ở Asakusa.",
+            "correct": false,
+            "feedback_vi": "で chỉ nơi diễn ra hành động. Điểm đến dùng まで."
+          },
+          {
+            "ja": "あさくさまで 一まい ください。",
+            "ruby": "あさくさまで 一[いち]まい ください。",
+            "vi": "Cho tôi một vé đến Asakusa.",
+            "correct": true,
+            "feedback_vi": "Đúng: 地名まで chỉ điểm đến, 一まい là đếm vé."
+          },
+          {
+            "ja": "あさくさから 一まい ください。",
+            "ruby": "あさくさから 一[いち]まい ください。",
+            "vi": "Cho tôi một vé từ Asakusa.",
+            "correct": false,
+            "feedback_vi": "から là điểm xuất phát, nhưng người kia hỏi bạn đi đến đâu."
+          }
+        ]
+      },
+      {
+        "speaker": "p",
+        "ja": "三百六十円です。",
+        "ruby": "三百六十[さんびゃくろくじゅう]円[えん]です。",
+        "vi": "360 yên."
+      },
+      {
+        "speaker": "u",
+        "options": [
+          {
+            "ja": "千円を ください。",
+            "ruby": "千[せん]円[えん]を ください。",
+            "vi": "Cho tôi 1.000 yên.",
+            "correct": false,
+            "feedback_vi": "ください là xin nhận. Bạn đang đưa tiền nên dùng で おねがいします."
+          },
+          {
+            "ja": "千円は いくらですか。",
+            "ruby": "千[せん]円[えん]は いくらですか。",
+            "vi": "1.000 yên là bao nhiêu?",
+            "correct": false,
+            "feedback_vi": "Lạc ý: giá đã được báo rồi, chỉ cần nói bạn trả bằng tiền nào."
+          },
+          {
+            "ja": "千円で おねがいします。",
+            "ruby": "千[せん]円[えん]で おねがいします。",
+            "vi": "Tôi trả bằng tờ 1.000 yên.",
+            "correct": true,
+            "feedback_vi": "Đúng: で chỉ phương tiện trả tiền."
+          }
+        ]
+      },
+      {
+        "speaker": "p",
+        "ja": "六百四十円の おつりです。ごばんせんから でます。",
+        "ruby": "六百四十[ろっぴゃくよんじゅう]円[えん]の おつりです。ごばんせんから でます。",
+        "vi": "Tiền thối 640 yên. Tàu chạy từ sân ga số 5."
+      },
+      {
+        "speaker": "u",
+        "options": [
+          {
+            "ja": "すみません、ごばんせんは いつですか。",
+            "ruby": "すみません、ごばんせんは いつですか。",
+            "vi": "Xin lỗi, sân ga số 5 là khi nào?",
+            "correct": false,
+            "feedback_vi": "いつ hỏi thời điểm. Hỏi vị trí dùng どこ."
+          },
+          {
+            "ja": "すみません、ごばんせんが どこですか。",
+            "ruby": "すみません、ごばんせんが どこですか。",
+            "vi": "Sân ga số 5 (sai trợ từ) ở đâu?",
+            "correct": false,
+            "feedback_vi": "Hỏi vị trí thường dùng N は どこですか."
+          },
+          {
+            "ja": "すみません、ごばんせんは どこですか。",
+            "ruby": "すみません、ごばんせんは どこですか。",
+            "vi": "Xin lỗi, sân ga số 5 ở đâu ạ?",
+            "correct": true,
+            "feedback_vi": "Đúng: N は どこですか để hỏi vị trí."
+          }
+        ]
+      },
+      {
+        "speaker": "p",
+        "ja": "あの かいだんを 上がって、左ですよ。",
+        "ruby": "あの かいだんを 上[あ]がって、左[ひだり]ですよ。",
+        "vi": "Bạn lên cầu thang kia, bên trái nhé."
+      }
+    ],
+    "published": false
+  },
+  {
+    "id": "kaiwa-n5-konbini",
+    "level": "N5",
+    "sort": 1,
+    "title": "Mua đồ ở cửa hàng tiện lợi",
+    "title_ja": "コンビニで",
+    "title_ruby": "コンビニで",
+    "scene_vi": "Bạn đã chọn xong cơm hộp và đang thanh toán ở quầy của cửa hàng tiện lợi.",
+    "role_vi": "Bạn là khách hàng.",
+    "speakers": [
+      {
+        "id": "p",
+        "name": "てんいん",
+        "name_vi": "Nhân viên"
+      },
+      {
+        "id": "u",
+        "name": "あなた",
+        "name_vi": "Bạn"
+      }
+    ],
+    "turns": [
+      {
+        "speaker": "p",
+        "ja": "いらっしゃいませ。おはしは いりますか。",
+        "ruby": "いらっしゃいませ。おはしは いりますか。",
+        "vi": "Xin mời quý khách. Bạn có cần đũa không?"
+      },
+      {
+        "speaker": "u",
+        "options": [
+          {
+            "ja": "いいえ、おねがいします。",
+            "ruby": "いいえ、おねがいします。",
+            "vi": "Không, nhờ bạn.",
+            "correct": false,
+            "feedback_vi": "Mâu thuẫn: いいえ là từ chối nhưng おねがいします lại là nhờ làm giúp."
+          },
+          {
+            "ja": "はい、おねがいします。",
+            "ruby": "はい、おねがいします。",
+            "vi": "Vâng, nhờ bạn.",
+            "correct": true,
+            "feedback_vi": "Đúng: はい trả lời câu hỏi có/không, おねがいします là cách nhận lịch sự."
+          },
+          {
+            "ja": "おはしを いります。",
+            "ruby": "おはしを いります。",
+            "vi": "Tôi cần đũa (sai trợ từ).",
+            "correct": false,
+            "feedback_vi": "いる (cần) đi với が/は, không dùng を. Và nên trả lời はい/いいえ trước."
+          }
+        ]
+      },
+      {
+        "speaker": "p",
+        "ja": "はい、どうぞ。ぜんぶで 四百五十円です。",
+        "ruby": "はい、どうぞ。ぜんぶで 四百五十[よんひゃくごじゅう]円[えん]です。",
+        "vi": "Của bạn đây. Tổng cộng 450 yên."
+      },
+      {
+        "speaker": "u",
+        "options": [
+          {
+            "ja": "五百円を ください。",
+            "ruby": "五百[ごひゃく]円[えん]を ください。",
+            "vi": "Cho tôi 500 yên.",
+            "correct": false,
+            "feedback_vi": "N を ください là xin cái gì đó. Ở đây bạn đưa tiền, không phải xin tiền."
+          },
+          {
+            "ja": "五百円で おねがいします。",
+            "ruby": "五百[ごひゃく]円[えん]で おねがいします。",
+            "vi": "Tôi trả bằng 500 yên.",
+            "correct": true,
+            "feedback_vi": "Đúng: で chỉ phương tiện/cách trả, 五百円で おねがいします là câu thanh toán quen thuộc."
+          },
+          {
+            "ja": "五百円は いくらですか。",
+            "ruby": "五百[ごひゃく]円[えん]は いくらですか。",
+            "vi": "500 yên là bao nhiêu?",
+            "correct": false,
+            "feedback_vi": "Lạc ý: nhân viên đã báo giá rồi, lúc này cần nói bạn trả bằng tiền nào."
+          }
+        ]
+      },
+      {
+        "speaker": "p",
+        "ja": "五百円ですね。五十円の おつりです。ふくろは いりますか。",
+        "ruby": "五百[ごひゃく]円[えん]ですね。五十[ごじゅう]円[えん]の おつりです。ふくろは いりますか。",
+        "vi": "500 yên nhé. Tiền thối 50 yên. Bạn có cần túi không?"
+      },
+      {
+        "speaker": "u",
+        "options": [
+          {
+            "ja": "いいえ、ふくろを いりません。",
+            "ruby": "いいえ、ふくろを いりません。",
+            "vi": "Không, tôi không cần túi (sai trợ từ).",
+            "correct": false,
+            "feedback_vi": "いる đi với は/が (ふくろは いりません), không dùng を."
+          },
+          {
+            "ja": "ふくろは いくらですか。",
+            "ruby": "ふくろは いくらですか。",
+            "vi": "Cái túi giá bao nhiêu?",
+            "correct": false,
+            "feedback_vi": "Không trả lời câu hỏi có/không của nhân viên. Cần nói いります hoặc いりません."
+          },
+          {
+            "ja": "いいえ、いりません。",
+            "ruby": "いいえ、いりません。",
+            "vi": "Không, tôi không cần.",
+            "correct": true,
+            "feedback_vi": "Đúng: trả lời ngắn いいえ、いりません là tự nhiên nhất."
+          }
+        ]
+      },
+      {
+        "speaker": "p",
+        "ja": "ありがとうございました。また どうぞ。",
+        "ruby": "ありがとうございました。また どうぞ。",
+        "vi": "Cảm ơn quý khách. Mời quý khách lại ghé."
+      }
+    ],
+    "published": false
+  },
+  {
+    "id": "kaiwa-n5-kusuriya",
+    "level": "N5",
+    "sort": 13,
+    "title": "Ở hiệu thuốc nói bị đau đầu",
+    "title_ja": "くすりやで",
+    "title_ruby": "くすりやで",
+    "scene_vi": "Bạn bị đau đầu và vào hiệu thuốc để mua thuốc.",
+    "role_vi": "Bạn là khách bị đau đầu.",
+    "speakers": [
+      {
+        "id": "p",
+        "name": "やくざいし",
+        "name_vi": "Dược sĩ"
+      },
+      {
+        "id": "u",
+        "name": "あなた",
+        "name_vi": "Bạn"
+      }
+    ],
+    "turns": [
+      {
+        "speaker": "p",
+        "ja": "いらっしゃいませ。どうしましたか。",
+        "ruby": "いらっしゃいませ。どうしましたか。",
+        "vi": "Xin mời. Bạn bị sao vậy?"
+      },
+      {
+        "speaker": "u",
+        "options": [
+          {
+            "ja": "あたまを いたいです。",
+            "ruby": "あたまを いたいです。",
+            "vi": "Đầu đau (sai trợ từ).",
+            "correct": false,
+            "feedback_vi": "いたい đi với が: あたまが いたいです."
+          },
+          {
+            "ja": "あたまが いたいでした。",
+            "ruby": "あたまが いたいでした。",
+            "vi": "Đầu đã đau (sai thể).",
+            "correct": false,
+            "feedback_vi": "Tính từ い không thêm でした. Quá khứ là いたかったです."
+          },
+          {
+            "ja": "あたまが いたいです。",
+            "ruby": "あたまが いたいです。",
+            "vi": "Tôi bị đau đầu.",
+            "correct": true,
+            "feedback_vi": "Đúng: bộ phận cơ thể + が いたいです."
+          }
+        ]
+      },
+      {
+        "speaker": "p",
+        "ja": "いつから いたいですか。",
+        "ruby": "いつから いたいですか。",
+        "vi": "Bạn đau từ khi nào?"
+      },
+      {
+        "speaker": "u",
+        "options": [
+          {
+            "ja": "きのうまで いたいです。",
+            "ruby": "きのうまで いたいです。",
+            "vi": "Đau đến hôm qua.",
+            "correct": false,
+            "feedback_vi": "まで là đến lúc. Câu hỏi いつから cần から."
+          },
+          {
+            "ja": "きのうに いたいです。",
+            "ruby": "きのうに いたいです。",
+            "vi": "Đau vào hôm qua.",
+            "correct": false,
+            "feedback_vi": "Không trả lời đúng いつから (từ khi nào). Dùng きのうから."
+          },
+          {
+            "ja": "きのうから いたいです。",
+            "ruby": "きのうから いたいです。",
+            "vi": "Tôi đau từ hôm qua.",
+            "correct": true,
+            "feedback_vi": "Đúng: から trả lời いつから."
+          }
+        ]
+      },
+      {
+        "speaker": "p",
+        "ja": "ねつは ありますか。",
+        "ruby": "ねつは ありますか。",
+        "vi": "Bạn có sốt không?"
+      },
+      {
+        "speaker": "u",
+        "options": [
+          {
+            "ja": "いいえ、ねつは いません。",
+            "ruby": "いいえ、ねつは いません。",
+            "vi": "Không, sốt không có (sai động từ).",
+            "correct": false,
+            "feedback_vi": "ねつ là vật, dùng ありません chứ không dùng いません."
+          },
+          {
+            "ja": "はい、ねつは ありません。",
+            "ruby": "はい、ねつは ありません。",
+            "vi": "Vâng, không có sốt.",
+            "correct": false,
+            "feedback_vi": "Mâu thuẫn: はい là có, nhưng ありません là không có."
+          },
+          {
+            "ja": "いいえ、ねつは ありません。",
+            "ruby": "いいえ、ねつは ありません。",
+            "vi": "Không, tôi không sốt.",
+            "correct": true,
+            "feedback_vi": "Đúng: いいえ khớp ありません."
+          }
+        ]
+      },
+      {
+        "speaker": "p",
+        "ja": "じゃ、この くすりを のんで ください。ごはんの 後で のんで ください。",
+        "ruby": "じゃ、この くすりを のんで ください。ごはんの 後[あと]で のんで ください。",
+        "vi": "Vậy hãy uống thuốc này. Uống sau bữa ăn."
+      },
+      {
+        "speaker": "u",
+        "options": [
+          {
+            "ja": "ごはんの 前ですね。わかりました。",
+            "ruby": "ごはんの 前[まえ]ですね。わかりました。",
+            "vi": "Trước bữa ăn nhỉ. Tôi hiểu rồi.",
+            "correct": false,
+            "feedback_vi": "Nghe nhầm: người kia nói 後 (sau), không phải 前 (trước)."
+          },
+          {
+            "ja": "ごはんの 後ですね。わかりました。",
+            "ruby": "ごはんの 後[あと]ですね。わかりました。",
+            "vi": "Sau bữa ăn nhỉ. Tôi hiểu rồi.",
+            "correct": true,
+            "feedback_vi": "Đúng: nhắc lại chính xác 後 để xác nhận."
+          },
+          {
+            "ja": "ごはんの 後でした。わかりました。",
+            "ruby": "ごはんの 後[あと]でした。わかりました。",
+            "vi": "Đã là sau bữa ăn. Tôi hiểu rồi.",
+            "correct": false,
+            "feedback_vi": "Sai thì: hướng dẫn là việc sắp làm, dùng ですね."
+          }
+        ]
+      }
+    ],
+    "published": false
+  },
+  {
+    "id": "kaiwa-n5-michi",
+    "level": "N5",
+    "sort": 3,
+    "title": "Hỏi đường tới ga",
+    "title_ja": "えきへの みち",
+    "title_ruby": "えきへの みち",
+    "scene_vi": "Bạn bị lạc trên phố và muốn đến ga. Bạn gọi một người qua đường.",
+    "role_vi": "Bạn là người hỏi đường.",
+    "speakers": [
+      {
+        "id": "p",
+        "name": "ひと",
+        "name_vi": "Người qua đường"
+      },
+      {
+        "id": "u",
+        "name": "あなた",
+        "name_vi": "Bạn"
+      }
+    ],
+    "turns": [
+      {
+        "speaker": "p",
+        "ja": "はい、なんですか。",
+        "ruby": "はい、なんですか。",
+        "vi": "Vâng, có chuyện gì ạ?"
+      },
+      {
+        "speaker": "u",
+        "options": [
+          {
+            "ja": "すみません、えきが どこですか。",
+            "ruby": "すみません、えきが どこですか。",
+            "vi": "Xin lỗi, ga (là) ở đâu? (sai trợ từ)",
+            "correct": false,
+            "feedback_vi": "Hỏi vị trí thường dùng は: えきは どこですか."
+          },
+          {
+            "ja": "すみません、えきは なんですか。",
+            "ruby": "すみません、えきは なんですか。",
+            "vi": "Xin lỗi, ga là cái gì?",
+            "correct": false,
+            "feedback_vi": "なん hỏi 'cái gì'. Hỏi nơi chốn phải dùng どこ."
+          },
+          {
+            "ja": "すみません、えきは どこですか。",
+            "ruby": "すみません、えきは どこですか。",
+            "vi": "Xin lỗi, ga ở đâu ạ?",
+            "correct": true,
+            "feedback_vi": "Đúng: すみません để gọi người lạ, N は どこですか để hỏi vị trí."
+          }
+        ]
+      },
+      {
+        "speaker": "p",
+        "ja": "えきですか。この みちを まっすぐ 行って、ふたつめの かどを 右に まがって ください。",
+        "ruby": "えきですか。この みちを まっすぐ 行[い]って、ふたつめの かどを 右[みぎ]に まがって ください。",
+        "vi": "Ga à? Đi thẳng con đường này, rồi rẽ phải ở góc thứ hai."
+      },
+      {
+        "speaker": "u",
+        "options": [
+          {
+            "ja": "まっすぐ 行きました。",
+            "ruby": "まっすぐ 行[い]きました。",
+            "vi": "Tôi đã đi thẳng.",
+            "correct": false,
+            "feedback_vi": "Sai thì và lạc ý: bạn chưa đi, cần xác nhận lại chỉ dẫn."
+          },
+          {
+            "ja": "ふたつめの かどを 左ですね。",
+            "ruby": "ふたつめの かどを 左[ひだり]ですね。",
+            "vi": "Góc thứ hai, rẽ trái nhỉ?",
+            "correct": false,
+            "feedback_vi": "Nghe nhầm hướng: người kia nói 右 (phải), không phải 左 (trái)."
+          },
+          {
+            "ja": "ふたつめの かどを 右ですね。",
+            "ruby": "ふたつめの かどを 右[みぎ]ですね。",
+            "vi": "Góc thứ hai, rẽ phải nhỉ?",
+            "correct": true,
+            "feedback_vi": "Đúng: nhắc lại đúng hướng 右, thêm ですね để xác nhận."
+          }
+        ]
+      },
+      {
+        "speaker": "p",
+        "ja": "はい。まがると、えきが ありますよ。",
+        "ruby": "はい。まがると、えきが ありますよ。",
+        "vi": "Vâng. Rẽ xong là có ga đấy."
+      },
+      {
+        "speaker": "u",
+        "options": [
+          {
+            "ja": "えきまで なんじかん ですか。",
+            "ruby": "えきまで なんじかん ですか。",
+            "vi": "Đến ga là mấy tiếng?",
+            "correct": false,
+            "feedback_vi": "なんじかん hỏi tổng số giờ, nghe lạ với quãng đường ngắn. Hỏi thời gian: どのくらい かかりますか."
+          },
+          {
+            "ja": "えきまで あるいて どのくらい かかりますか。",
+            "ruby": "えきまで あるいて どのくらい かかりますか。",
+            "vi": "Đi bộ đến ga mất khoảng bao lâu?",
+            "correct": true,
+            "feedback_vi": "Đúng: どのくらい かかりますか để hỏi thời gian."
+          },
+          {
+            "ja": "えきまで 何時ですか。",
+            "ruby": "えきまで 何時[なんじ]ですか。",
+            "vi": "Đến ga là mấy giờ?",
+            "correct": false,
+            "feedback_vi": "何時 hỏi giờ trên đồng hồ, không phải khoảng thời gian."
+          }
+        ]
+      },
+      {
+        "speaker": "p",
+        "ja": "あるいて ごふんぐらいです。",
+        "ruby": "あるいて ごふんぐらいです。",
+        "vi": "Đi bộ khoảng 5 phút."
+      },
+      {
+        "speaker": "u",
+        "options": [
+          {
+            "ja": "わかった。ありがとう。",
+            "ruby": "わかった。ありがとう。",
+            "vi": "Hiểu rồi. Cảm ơn.",
+            "correct": false,
+            "feedback_vi": "Quá thân mật với người lạ. Nên dùng わかりました。ありがとうございました."
+          },
+          {
+            "ja": "いいえ、けっこうです。",
+            "ruby": "いいえ、けっこうです。",
+            "vi": "Không, thôi ạ.",
+            "correct": false,
+            "feedback_vi": "Lạc ý: đây là câu từ chối lời đề nghị, không phải lời cảm ơn."
+          },
+          {
+            "ja": "わかりました。どうも ありがとうございました。",
+            "ruby": "わかりました。どうも ありがとうございました。",
+            "vi": "Tôi hiểu rồi. Cảm ơn bạn nhiều.",
+            "correct": true,
+            "feedback_vi": "Đúng: lịch sự với người lạ, báo đã hiểu rồi cảm ơn."
+          }
+        ]
+      }
+    ],
+    "published": false
+  },
+  {
+    "id": "kaiwa-n5-resutoran",
+    "level": "N5",
+    "sort": 4,
+    "title": "Gọi món ở quán ăn",
+    "title_ja": "レストランで",
+    "title_ruby": "レストランで",
+    "scene_vi": "Bạn đi ăn với một người bạn ở một quán mì và gọi món.",
+    "role_vi": "Bạn là khách.",
+    "speakers": [
+      {
+        "id": "p",
+        "name": "てんいん",
+        "name_vi": "Nhân viên"
+      },
+      {
+        "id": "u",
+        "name": "あなた",
+        "name_vi": "Bạn"
+      }
+    ],
+    "turns": [
+      {
+        "speaker": "p",
+        "ja": "いらっしゃいませ。何人ですか。",
+        "ruby": "いらっしゃいませ。何[なん]人[にん]ですか。",
+        "vi": "Xin mời. Mấy người ạ?"
+      },
+      {
+        "speaker": "u",
+        "options": [
+          {
+            "ja": "ふたつです。",
+            "ruby": "ふたつです。",
+            "vi": "Hai cái.",
+            "correct": false,
+            "feedback_vi": "Sai cách đếm: người dùng 〜人 (ふたり), ふたつ là đếm đồ vật."
+          },
+          {
+            "ja": "二人でした。",
+            "ruby": "二人[ふたり]でした。",
+            "vi": "Đã là hai người.",
+            "correct": false,
+            "feedback_vi": "Sai thì: nói số người hiện tại, dùng 二人です."
+          },
+          {
+            "ja": "二人です。",
+            "ruby": "二人[ふたり]です。",
+            "vi": "Hai người ạ.",
+            "correct": true,
+            "feedback_vi": "Đúng: 二人 (ふたり) là cách đếm hai người."
+          }
+        ]
+      },
+      {
+        "speaker": "p",
+        "ja": "こちらへ どうぞ。ごちゅうもんは？",
+        "ruby": "こちらへ どうぞ。ごちゅうもんは？",
+        "vi": "Mời đi lối này. Bạn gọi món gì?"
+      },
+      {
+        "speaker": "u",
+        "options": [
+          {
+            "ja": "ラーメンが ひとつと、ぎょうざが ひとつ ください。",
+            "ruby": "ラーメンが ひとつと、ぎょうざが ひとつ ください。",
+            "vi": "Cho tôi một mì ramen và một há cảo (sai trợ từ).",
+            "correct": false,
+            "feedback_vi": "Gọi món dùng N を ください, không dùng が."
+          },
+          {
+            "ja": "ラーメンを いちまいと、ぎょうざを いちまい ください。",
+            "ruby": "ラーメンを いちまいと、ぎょうざを いちまい ください。",
+            "vi": "Cho tôi một tờ ramen và một tờ há cảo.",
+            "correct": false,
+            "feedback_vi": "Sai đếm: まい dùng cho vật mỏng dẹt. Món ăn đếm bằng ひとつ."
+          },
+          {
+            "ja": "ラーメンを ひとつと、ぎょうざを ひとつ ください。",
+            "ruby": "ラーメンを ひとつと、ぎょうざを ひとつ ください。",
+            "vi": "Cho tôi một ramen và một há cảo.",
+            "correct": true,
+            "feedback_vi": "Đúng: N を 〜つ ください với trợ từ を và cách đếm ひとつ."
+          }
+        ]
+      },
+      {
+        "speaker": "p",
+        "ja": "おのみものは？",
+        "ruby": "おのみものは？",
+        "vi": "Bạn dùng đồ uống gì?"
+      },
+      {
+        "speaker": "u",
+        "options": [
+          {
+            "ja": "みずは おいしいです。",
+            "ruby": "みずは おいしいです。",
+            "vi": "Nước ngon.",
+            "correct": false,
+            "feedback_vi": "Lạc ý: bạn cần nói muốn uống gì."
+          },
+          {
+            "ja": "みずを おねがいします。",
+            "ruby": "みずを おねがいします。",
+            "vi": "Cho tôi nước.",
+            "correct": true,
+            "feedback_vi": "Đúng: N を おねがいします để nhờ mang đồ uống."
+          },
+          {
+            "ja": "みずを のみました。",
+            "ruby": "みずを のみました。",
+            "vi": "Tôi đã uống nước.",
+            "correct": false,
+            "feedback_vi": "Sai thì: bạn đang gọi món, không kể việc đã uống."
+          }
+        ]
+      },
+      {
+        "speaker": "p",
+        "ja": "おまたせしました。ごゆっくり どうぞ。",
+        "ruby": "おまたせしました。ごゆっくり どうぞ。",
+        "vi": "Xin lỗi đã để bạn chờ. Mời bạn dùng bữa."
+      },
+      {
+        "speaker": "u",
+        "options": [
+          {
+            "ja": "ごちそうさまでした。",
+            "ruby": "ごちそうさまでした。",
+            "vi": "Cảm ơn vì bữa ăn.",
+            "correct": false,
+            "feedback_vi": "Nói sau khi ăn xong. Trước khi ăn dùng いただきます."
+          },
+          {
+            "ja": "おつかれさまでした。",
+            "ruby": "おつかれさまでした。",
+            "vi": "Anh/chị vất vả rồi.",
+            "correct": false,
+            "feedback_vi": "おつかれさまでした dùng giữa đồng nghiệp khi xong việc, không dùng trước khi ăn."
+          },
+          {
+            "ja": "いただきます。",
+            "ruby": "いただきます。",
+            "vi": "Tôi xin phép dùng bữa.",
+            "correct": true,
+            "feedback_vi": "Đúng: いただきます trước khi ăn."
+          }
+        ]
+      }
+    ],
+    "published": false
+  },
+  {
+    "id": "kaiwa-n5-shoutai",
+    "level": "N5",
+    "sort": 11,
+    "title": "Mời bạn ăn cơm ở nhà",
+    "title_ja": "うちへ ようこそ",
+    "title_ruby": "うちへ ようこそ",
+    "scene_vi": "Bạn mời một người bạn đến nhà ăn cơm. Bạn là chủ nhà.",
+    "role_vi": "Bạn là chủ nhà.",
+    "speakers": [
+      {
+        "id": "p",
+        "name": "やまださん",
+        "name_vi": "Bạn (Yamada)"
+      },
+      {
+        "id": "u",
+        "name": "あなた",
+        "name_vi": "Bạn"
+      }
+    ],
+    "turns": [
+      {
+        "speaker": "p",
+        "ja": "おじゃまします。",
+        "ruby": "おじゃまします。",
+        "vi": "Xin phép cho tôi vào nhà."
+      },
+      {
+        "speaker": "u",
+        "options": [
+          {
+            "ja": "いらっしゃいませ。どうぞ。",
+            "ruby": "いらっしゃいませ。どうぞ。",
+            "vi": "Xin mời quý khách.",
+            "correct": false,
+            "feedback_vi": "いらっしゃいませ là câu của cửa hàng. Ở nhà dùng いらっしゃい."
+          },
+          {
+            "ja": "ごめんください。どうぞ。",
+            "ruby": "ごめんください。どうぞ。",
+            "vi": "Có ai ở nhà không ạ? Mời.",
+            "correct": false,
+            "feedback_vi": "ごめんください là lời của khách khi đến nhà người khác, chủ nhà không nói."
+          },
+          {
+            "ja": "いらっしゃい。どうぞ 上がって ください。",
+            "ruby": "いらっしゃい。どうぞ 上[あ]がって ください。",
+            "vi": "Chào mừng bạn. Mời bạn vào.",
+            "correct": true,
+            "feedback_vi": "Đúng: いらっしゃい là lời chào khách ở nhà."
+          }
+        ]
+      },
+      {
+        "speaker": "p",
+        "ja": "これ、おみやげです。どうぞ。",
+        "ruby": "これ、おみやげです。どうぞ。",
+        "vi": "Đây là quà. Xin mời nhận."
+      },
+      {
+        "speaker": "u",
+        "options": [
+          {
+            "ja": "ありがとう。もらいます。",
+            "ruby": "ありがとう。もらいます。",
+            "vi": "Cảm ơn. Tôi nhận nhé.",
+            "correct": false,
+            "feedback_vi": "もらいます nghe thẳng và thân mật quá với người mang quà đến; nên nói ありがとうございます."
+          },
+          {
+            "ja": "ありがとうございます。うれしいです。",
+            "ruby": "ありがとうございます。うれしいです。",
+            "vi": "Cảm ơn bạn. Tôi rất vui.",
+            "correct": true,
+            "feedback_vi": "Đúng: cảm ơn và nói cảm xúc khi nhận quà."
+          },
+          {
+            "ja": "どういたしまして。",
+            "ruby": "どういたしまして。",
+            "vi": "Không có gì.",
+            "correct": false,
+            "feedback_vi": "どういたしまして là đáp lại lời cảm ơn, không phải khi nhận quà."
+          }
+        ]
+      },
+      {
+        "speaker": "p",
+        "ja": "おなかが すきました。",
+        "ruby": "おなかが すきました。",
+        "vi": "Tôi đói bụng rồi."
+      },
+      {
+        "speaker": "u",
+        "options": [
+          {
+            "ja": "たくさん 食べました。",
+            "ruby": "たくさん 食[た]べました。",
+            "vi": "Tôi đã ăn nhiều.",
+            "correct": false,
+            "feedback_vi": "Sai thì: chủ nhà mời bạn ăn, không kể chuyện đã ăn."
+          },
+          {
+            "ja": "おなかが すきましたか。",
+            "ruby": "おなかが すきましたか。",
+            "vi": "Bạn đói bụng hả?",
+            "correct": false,
+            "feedback_vi": "Người kia vừa nói đói; cần mời ăn chứ không hỏi lại."
+          },
+          {
+            "ja": "たくさん 食べて ください。",
+            "ruby": "たくさん 食[た]べて ください。",
+            "vi": "Hãy ăn nhiều nhé.",
+            "correct": true,
+            "feedback_vi": "Đúng: 食べて ください để mời ăn."
+          }
+        ]
+      },
+      {
+        "speaker": "p",
+        "ja": "いただきます。……おいしいです。",
+        "ruby": "いただきます。……おいしいです。",
+        "vi": "Xin phép ăn. ... Ngon quá."
+      },
+      {
+        "speaker": "u",
+        "options": [
+          {
+            "ja": "ごちそうさまでした。",
+            "ruby": "ごちそうさまでした。",
+            "vi": "Cảm ơn vì bữa ăn.",
+            "correct": false,
+            "feedback_vi": "Là câu của người ăn khi ăn xong."
+          },
+          {
+            "ja": "よかった。おかわりを ありますよ。",
+            "ruby": "よかった。おかわりを ありますよ。",
+            "vi": "May quá. Còn thêm suất (sai trợ từ).",
+            "correct": false,
+            "feedback_vi": "あります đi với が: おかわりが ありますよ."
+          },
+          {
+            "ja": "よかった。おかわりが ありますよ。",
+            "ruby": "よかった。おかわりが ありますよ。",
+            "vi": "May quá. Còn suất thêm đấy.",
+            "correct": true,
+            "feedback_vi": "Đúng: đáp lời khen và mời ăn thêm; có đồ vật dùng N が あります."
+          }
+        ]
+      }
+    ],
+    "published": false
+  },
+  {
+    "id": "kaiwa-n5-shumi",
+    "level": "N5",
+    "sort": 14,
+    "title": "Hỏi bạn về sở thích",
+    "title_ja": "しゅみ",
+    "title_ruby": "しゅみ",
+    "scene_vi": "Bạn trò chuyện với một người bạn cùng lớp về sở thích.",
+    "role_vi": "Bạn là bạn cùng lớp.",
+    "speakers": [
+      {
+        "id": "p",
+        "name": "リンさん",
+        "name_vi": "Bạn (Linh)"
+      },
+      {
+        "id": "u",
+        "name": "あなた",
+        "name_vi": "Bạn"
+      }
+    ],
+    "turns": [
+      {
+        "speaker": "p",
+        "ja": "しゅみは なんですか。",
+        "ruby": "しゅみは なんですか。",
+        "vi": "Sở thích của bạn là gì?"
+      },
+      {
+        "speaker": "u",
+        "options": [
+          {
+            "ja": "しゅみは えいがです。",
+            "ruby": "しゅみは えいがです。",
+            "vi": "Sở thích của tôi là phim ảnh.",
+            "correct": true,
+            "feedback_vi": "Đúng: しゅみは N です."
+          },
+          {
+            "ja": "しゅみは えいがを 見るです。",
+            "ruby": "しゅみは えいがを 見[み]るです。",
+            "vi": "Sở thích xem phim (sai cấu trúc).",
+            "correct": false,
+            "feedback_vi": "Động từ không nối thẳng với です. Nói しゅみは N です."
+          },
+          {
+            "ja": "しゅみは えいがを 見ました。",
+            "ruby": "しゅみは えいがを 見[み]ました。",
+            "vi": "Sở thích là đã xem phim.",
+            "correct": false,
+            "feedback_vi": "Sai thì và cấu trúc: sở thích là danh từ, dùng しゅみは N です."
+          }
+        ]
+      },
+      {
+        "speaker": "p",
+        "ja": "いいですね。どんな えいがが すきですか。",
+        "ruby": "いいですね。どんな えいがが すきですか。",
+        "vi": "Hay đấy. Bạn thích phim loại nào?"
+      },
+      {
+        "speaker": "u",
+        "options": [
+          {
+            "ja": "どんな えいがですか。",
+            "ruby": "どんな えいがですか。",
+            "vi": "Phim loại nào vậy?",
+            "correct": false,
+            "feedback_vi": "Lặp lại câu hỏi mà không trả lời."
+          },
+          {
+            "ja": "コメディーを すきです。",
+            "ruby": "コメディーを すきです。",
+            "vi": "Thích phim hài (sai trợ từ).",
+            "correct": false,
+            "feedback_vi": "すき đi với が: コメディーが すきです."
+          },
+          {
+            "ja": "コメディーが すきです。",
+            "ruby": "コメディーが すきです。",
+            "vi": "Tôi thích phim hài.",
+            "correct": true,
+            "feedback_vi": "Đúng: N が すきです."
+          }
+        ]
+      },
+      {
+        "speaker": "p",
+        "ja": "わたしも すきです。よく えいがかんに 行きますか。",
+        "ruby": "わたしも すきです。よく えいがかんに 行[い]きますか。",
+        "vi": "Tôi cũng thích. Bạn có hay đến rạp phim không?"
+      },
+      {
+        "speaker": "u",
+        "options": [
+          {
+            "ja": "はい、ときどき 行きました。",
+            "ruby": "はい、ときどき 行[い]きました。",
+            "vi": "Vâng, thỉnh thoảng đã đi.",
+            "correct": false,
+            "feedback_vi": "Sai thì: hỏi thói quen hiện tại nên dùng 行きます."
+          },
+          {
+            "ja": "はい、えいがかんで ときどき 行きます。",
+            "ruby": "はい、えいがかんで ときどき 行[い]きます。",
+            "vi": "Vâng, thỉnh thoảng đi (sai trợ từ) rạp phim.",
+            "correct": false,
+            "feedback_vi": "で chỉ nơi diễn ra hành động; nơi đến của 行きます dùng に/へ: えいがかんに 行きます."
+          },
+          {
+            "ja": "はい、ときどき 行きます。",
+            "ruby": "はい、ときどき 行[い]きます。",
+            "vi": "Vâng, thỉnh thoảng tôi đi.",
+            "correct": true,
+            "feedback_vi": "Đúng: はい khớp với 行きます."
+          }
+        ]
+      },
+      {
+        "speaker": "p",
+        "ja": "じゃあ、こんど いっしょに 行きましょう。",
+        "ruby": "じゃあ、こんど いっしょに 行[い]きましょう。",
+        "vi": "Vậy lần tới cùng đi nhé."
+      },
+      {
+        "speaker": "u",
+        "options": [
+          {
+            "ja": "はい、ぜひ 行って ください。",
+            "ruby": "はい、ぜひ 行[い]って ください。",
+            "vi": "Vâng, nhất định đi giúp tôi.",
+            "correct": false,
+            "feedback_vi": "〜て ください là nhờ người kia làm. Đáp lời rủ 〜ましょう thì dùng 〜ましょう."
+          },
+          {
+            "ja": "はい、ぜひ 行きました。",
+            "ruby": "はい、ぜひ 行[い]きました。",
+            "vi": "Vâng, nhất định đã đi.",
+            "correct": false,
+            "feedback_vi": "Sai thì: lần tới là tương lai."
+          },
+          {
+            "ja": "はい、ぜひ 行きましょう。",
+            "ruby": "はい、ぜひ 行[い]きましょう。",
+            "vi": "Vâng, nhất định cùng đi nhé.",
+            "correct": true,
+            "feedback_vi": "Đúng: đáp ましょう bằng ましょう."
+          }
+        ]
+      }
+    ],
+    "published": false
+  },
+  {
+    "id": "kaiwa-n5-shuumatsu",
+    "level": "N5",
+    "sort": 7,
+    "title": "Hẹn bạn đi chơi cuối tuần",
+    "title_ja": "しゅうまつの やくそく",
+    "title_ruby": "しゅうまつの やくそく",
+    "scene_vi": "Một người bạn rủ bạn đi xem phim vào thứ bảy. Hai bạn hẹn giờ và chỗ gặp.",
+    "role_vi": "Bạn là bạn của Sato.",
+    "speakers": [
+      {
+        "id": "p",
+        "name": "さとうさん",
+        "name_vi": "Bạn (Sato)"
+      },
+      {
+        "id": "u",
+        "name": "あなた",
+        "name_vi": "Bạn"
+      }
+    ],
+    "turns": [
+      {
+        "speaker": "p",
+        "ja": "どようびに えいがを 見に 行きませんか。",
+        "ruby": "どようびに えいがを 見[み]に 行[い]きませんか。",
+        "vi": "Thứ bảy này cùng đi xem phim nhé?"
+      },
+      {
+        "speaker": "u",
+        "options": [
+          {
+            "ja": "いいですね。何で 行きますか。",
+            "ruby": "いいですね。何[なに]で 行[い]きますか。",
+            "vi": "Hay đấy. Đi bằng gì?",
+            "correct": false,
+            "feedback_vi": "Lạc ý: cần hỏi giờ hẹn (何時に), chưa phải phương tiện."
+          },
+          {
+            "ja": "いいですね。何時に 行きますか。",
+            "ruby": "いいですね。何時[なんじ]に 行[い]きますか。",
+            "vi": "Hay đấy. Mấy giờ đi?",
+            "correct": true,
+            "feedback_vi": "Đúng: nhận lời rồi hỏi giờ bằng 何時に."
+          },
+          {
+            "ja": "いいですね。何時に 行きましたか。",
+            "ruby": "いいですね。何時[なんじ]に 行[い]きましたか。",
+            "vi": "Hay đấy. Đã đi lúc mấy giờ?",
+            "correct": false,
+            "feedback_vi": "Sai thì: việc này chưa xảy ra, dùng 行きますか."
+          }
+        ]
+      },
+      {
+        "speaker": "p",
+        "ja": "午後 二時は どうですか。",
+        "ruby": "午後[ごご] 二時[にじ]は どうですか。",
+        "vi": "Hai giờ chiều được không?"
+      },
+      {
+        "speaker": "u",
+        "options": [
+          {
+            "ja": "いいえ、いいです。どこで あいますか。",
+            "ruby": "いいえ、いいです。どこで あいますか。",
+            "vi": "Không, thôi. Gặp ở đâu?",
+            "correct": false,
+            "feedback_vi": "いいえ、いいです nghĩa là 'không cần', mâu thuẫn với việc hỏi chỗ gặp."
+          },
+          {
+            "ja": "はい、いいですよ。いつ あいますか。",
+            "ruby": "はい、いいですよ。いつ あいますか。",
+            "vi": "Vâng, được nhé. Khi nào gặp?",
+            "correct": false,
+            "feedback_vi": "Giờ vừa chốt xong, nên hỏi chỗ gặp, không hỏi lại thời gian."
+          },
+          {
+            "ja": "はい、いいですよ。どこで あいますか。",
+            "ruby": "はい、いいですよ。どこで あいますか。",
+            "vi": "Vâng, được nhé. Gặp ở đâu?",
+            "correct": true,
+            "feedback_vi": "Đúng: đồng ý giờ rồi hỏi nơi gặp."
+          }
+        ]
+      },
+      {
+        "speaker": "p",
+        "ja": "えきの 前は どうですか。",
+        "ruby": "えきの 前[まえ]は どうですか。",
+        "vi": "Trước ga thì sao?"
+      },
+      {
+        "speaker": "u",
+        "options": [
+          {
+            "ja": "はい、えきの 前であいました。",
+            "ruby": "はい、えきの 前[まえ]で あいました。",
+            "vi": "Vâng, đã gặp trước ga.",
+            "correct": false,
+            "feedback_vi": "Sai thì: cuộc hẹn ở tương lai, dùng あいましょう."
+          },
+          {
+            "ja": "はい、えきの 前であいませんか。",
+            "ruby": "はい、えきの 前[まえ]で あいませんか。",
+            "vi": "Vâng, mình gặp nhau trước ga nhé? (rủ lại)",
+            "correct": false,
+            "feedback_vi": "Chính bạn kia vừa đề xuất. Bạn chỉ cần đồng ý."
+          },
+          {
+            "ja": "はい、えきの 前であいましょう。",
+            "ruby": "はい、えきの 前[まえ]で あいましょう。",
+            "vi": "Vâng, gặp nhau trước ga nhé.",
+            "correct": true,
+            "feedback_vi": "Đúng: ましょう để chốt cuộc hẹn."
+          }
+        ]
+      },
+      {
+        "speaker": "p",
+        "ja": "じゃあ、どようびに。たのしみですね。",
+        "ruby": "じゃあ、どようびに。たのしみですね。",
+        "vi": "Vậy hẹn thứ bảy nhé. Mong quá nhỉ."
+      }
+    ],
+    "published": false
+  },
+  {
+    "id": "kaiwa-n5-toshokan",
+    "level": "N5",
+    "sort": 10,
+    "title": "Hỏi giờ mở cửa thư viện",
+    "title_ja": "としょかんで",
+    "title_ruby": "としょかんで",
+    "scene_vi": "Bạn muốn đến thư viện vào cuối tuần nên hỏi nhân viên về giờ mở cửa.",
+    "role_vi": "Bạn là người đến hỏi.",
+    "speakers": [
+      {
+        "id": "p",
+        "name": "かかりの ひと",
+        "name_vi": "Nhân viên thư viện"
+      },
+      {
+        "id": "u",
+        "name": "あなた",
+        "name_vi": "Bạn"
+      }
+    ],
+    "turns": [
+      {
+        "speaker": "p",
+        "ja": "こんにちは。どうしましたか。",
+        "ruby": "こんにちは。どうしましたか。",
+        "vi": "Chào bạn. Bạn cần gì ạ?"
+      },
+      {
+        "speaker": "u",
+        "options": [
+          {
+            "ja": "すみません、としょかんを 何時から 何時までですか。",
+            "ruby": "すみません、としょかんを 何時[なんじ]から 何時[なんじ]までですか。",
+            "vi": "Xin lỗi, thư viện (sai trợ từ) mấy giờ đến mấy giờ?",
+            "correct": false,
+            "feedback_vi": "Chủ đề câu hỏi dùng は: としょかんは ... ですか."
+          },
+          {
+            "ja": "すみません、としょかんは 何時から 何時までですか。",
+            "ruby": "すみません、としょかんは 何時[なんじ]から 何時[なんじ]までですか。",
+            "vi": "Xin lỗi, thư viện mở từ mấy giờ đến mấy giờ ạ?",
+            "correct": true,
+            "feedback_vi": "Đúng: 何時から 何時まで hỏi khoảng giờ mở cửa."
+          },
+          {
+            "ja": "すみません、としょかんは いくらですか。",
+            "ruby": "すみません、としょかんは いくらですか。",
+            "vi": "Xin lỗi, thư viện giá bao nhiêu?",
+            "correct": false,
+            "feedback_vi": "Lạc ý: bạn muốn biết giờ mở cửa, không phải giá."
+          }
+        ]
+      },
+      {
+        "speaker": "p",
+        "ja": "午前 九時から 午後 八時までです。",
+        "ruby": "午前[ごぜん] 九時[くじ]から 午後[ごご] 八時[はちじ]までです。",
+        "vi": "Từ 9 giờ sáng đến 8 giờ tối."
+      },
+      {
+        "speaker": "u",
+        "options": [
+          {
+            "ja": "どようびも あいて いません。",
+            "ruby": "どようびも あいて いません。",
+            "vi": "Thứ Bảy cũng không mở cửa.",
+            "correct": false,
+            "feedback_vi": "Đây là câu khẳng định (phủ định), không phải câu hỏi; cần hỏi: どようびも あいて いますか."
+          },
+          {
+            "ja": "どようびも あいて いましたか。",
+            "ruby": "どようびも あいて いましたか。",
+            "vi": "Thứ bảy đã mở cửa chưa?",
+            "correct": false,
+            "feedback_vi": "Sai thì: bạn muốn biết thứ bảy sắp tới, không phải đã qua."
+          },
+          {
+            "ja": "どようびも あいて いますか。",
+            "ruby": "どようびも あいて いますか。",
+            "vi": "Thứ bảy cũng mở cửa không ạ?",
+            "correct": true,
+            "feedback_vi": "Đúng: 〜て います hỏi trạng thái đang mở, も nghĩa là 'cũng'."
+          }
+        ]
+      },
+      {
+        "speaker": "p",
+        "ja": "どようびは 午後 五時までです。にちようびは 休みです。",
+        "ruby": "どようびは 午後[ごご] 五時[ごじ]までです。にちようびは 休[やす]みです。",
+        "vi": "Thứ bảy mở đến 5 giờ chiều. Chủ nhật nghỉ."
+      },
+      {
+        "speaker": "u",
+        "options": [
+          {
+            "ja": "じゃ、どようびの ごご 六時に 行きます。",
+            "ruby": "じゃ、どようびの ごご 六時[ろくじ]に 行[い]きます。",
+            "vi": "Vậy thứ bảy 6 giờ chiều tôi sẽ đến.",
+            "correct": false,
+            "feedback_vi": "Thư viện đóng lúc 5 giờ nên 6 giờ không vào được."
+          },
+          {
+            "ja": "じゃ、にちようびの ごご 四時に 行きます。",
+            "ruby": "じゃ、にちようびの ごご 四時[よじ]に 行[い]きます。",
+            "vi": "Vậy chủ nhật 4 giờ chiều tôi sẽ đến.",
+            "correct": false,
+            "feedback_vi": "Chủ nhật thư viện nghỉ."
+          },
+          {
+            "ja": "じゃ、どようびの ごご 四時に 行きます。",
+            "ruby": "じゃ、どようびの ごご 四時[よじ]に 行[い]きます。",
+            "vi": "Vậy thứ bảy 4 giờ chiều tôi sẽ đến.",
+            "correct": true,
+            "feedback_vi": "Đúng: thứ bảy, 4 giờ chiều vẫn còn mở."
+          }
+        ]
+      },
+      {
+        "speaker": "p",
+        "ja": "はい、ぜひ 来て ください。",
+        "ruby": "はい、ぜひ 来[き]て ください。",
+        "vi": "Vâng, mời bạn đến nhé."
+      }
+    ],
+    "published": false
+  },
+  {
+    "id": "kaiwa-n5-wakare",
+    "level": "N5",
+    "sort": 15,
+    "title": "Chào tạm biệt bạn trước kỳ nghỉ",
+    "title_ja": "なつ休みの 前に",
+    "title_ruby": "なつ休[やす]みの 前[まえ]に",
+    "scene_vi": "Hôm nay là ngày cuối trước kỳ nghỉ hè. Bạn chào tạm biệt một người bạn.",
+    "role_vi": "Bạn là bạn cùng lớp.",
+    "speakers": [
+      {
+        "id": "p",
+        "name": "たなかさん",
+        "name_vi": "Bạn (Tanaka)"
+      },
+      {
+        "id": "u",
+        "name": "あなた",
+        "name_vi": "Bạn"
+      }
+    ],
+    "turns": [
+      {
+        "speaker": "p",
+        "ja": "あしたから なつ休みですね。",
+        "ruby": "あしたから なつ休[やす]みですね。",
+        "vi": "Từ ngày mai là nghỉ hè rồi nhỉ."
+      },
+      {
+        "speaker": "u",
+        "options": [
+          {
+            "ja": "はい、さようなら。",
+            "ruby": "はい、さようなら。",
+            "vi": "Vâng, tạm biệt.",
+            "correct": false,
+            "feedback_vi": "さようなら là lời chia tay lâu; người kia mới nhắc nghỉ hè, chưa chia tay."
+          },
+          {
+            "ja": "そうですね。たのしいでしたね。",
+            "ruby": "そうですね。たのしいでしたね。",
+            "vi": "Đúng vậy. Đã vui nhỉ (sai thể).",
+            "correct": false,
+            "feedback_vi": "Tính từ い không thêm でした. Và cuộc nói về ngày mai."
+          },
+          {
+            "ja": "そうですね。たのしみですね。",
+            "ruby": "そうですね。たのしみですね。",
+            "vi": "Đúng vậy. Mong quá nhỉ.",
+            "correct": true,
+            "feedback_vi": "Đúng: đồng ý và nói mong chờ."
+          }
+        ]
+      },
+      {
+        "speaker": "p",
+        "ja": "休みに なにを しますか。",
+        "ruby": "休[やす]みに なにを しますか。",
+        "vi": "Kỳ nghỉ bạn định làm gì?"
+      },
+      {
+        "speaker": "u",
+        "options": [
+          {
+            "ja": "ベトナムへ かえりました。",
+            "ruby": "ベトナムへ かえりました。",
+            "vi": "Tôi đã về Việt Nam.",
+            "correct": false,
+            "feedback_vi": "Sai thì: kỳ nghỉ chưa bắt đầu, dùng かえります."
+          },
+          {
+            "ja": "ベトナムを かえります。",
+            "ruby": "ベトナムを かえります。",
+            "vi": "Tôi về Việt Nam (sai trợ từ).",
+            "correct": false,
+            "feedback_vi": "Nơi chốn đích dùng へ hoặc に, không dùng を."
+          },
+          {
+            "ja": "ベトナムへ かえります。",
+            "ruby": "ベトナムへ かえります。",
+            "vi": "Tôi sẽ về Việt Nam.",
+            "correct": true,
+            "feedback_vi": "Đúng: へ chỉ hướng đến, かえります là thì tương lai."
+          }
+        ]
+      },
+      {
+        "speaker": "p",
+        "ja": "いいですね。いつ かえりますか。",
+        "ruby": "いいですね。いつ かえりますか。",
+        "vi": "Hay nhỉ. Bạn về khi nào?"
+      },
+      {
+        "speaker": "u",
+        "options": [
+          {
+            "ja": "あさってを かえります。",
+            "ruby": "あさってを かえります。",
+            "vi": "Về ngày kia (sai trợ từ).",
+            "correct": false,
+            "feedback_vi": "Từ chỉ thời gian đứng một mình, không thêm を."
+          },
+          {
+            "ja": "あさって かえりました。",
+            "ruby": "あさって かえりました。",
+            "vi": "Ngày kia đã về.",
+            "correct": false,
+            "feedback_vi": "Sai thì: あさって là tương lai."
+          },
+          {
+            "ja": "あさって かえります。",
+            "ruby": "あさって かえります。",
+            "vi": "Ngày kia tôi về.",
+            "correct": true,
+            "feedback_vi": "Đúng: thời điểm + động từ ます."
+          }
+        ]
+      },
+      {
+        "speaker": "p",
+        "ja": "じゃあ、おげんきで。また あいましょう。",
+        "ruby": "じゃあ、おげんきで。また あいましょう。",
+        "vi": "Vậy bạn giữ sức khỏe nhé. Hẹn gặp lại."
+      },
+      {
+        "speaker": "u",
+        "options": [
+          {
+            "ja": "はい、また 九月に あって ください。",
+            "ruby": "はい、また 九月[くがつ]に あって ください。",
+            "vi": "Vâng, tháng 9 hãy gặp tôi nhé.",
+            "correct": false,
+            "feedback_vi": "Dùng 〜て ください nghe như ra lệnh với bạn."
+          },
+          {
+            "ja": "はい、また 九月に あいましょう。おげんきで。",
+            "ruby": "はい、また 九月[くがつ]に あいましょう。おげんきで。",
+            "vi": "Vâng, tháng 9 mình gặp lại nhé. Bạn cũng giữ sức khỏe.",
+            "correct": true,
+            "feedback_vi": "Đúng: đáp ましょう bằng ましょう, thêm lời chúc."
+          },
+          {
+            "ja": "はい、また 九月に あいません。",
+            "ruby": "はい、また 九月[くがつ]に あいません。",
+            "vi": "Vâng, tháng 9 không gặp.",
+            "correct": false,
+            "feedback_vi": "Mâu thuẫn: はい mà lại phủ định."
+          }
+        ]
+      }
+    ],
+    "published": false
+  },
+  {
+    "id": "kaiwa-n5-yuubinkyoku",
+    "level": "N5",
+    "sort": 8,
+    "title": "Ở bưu điện",
+    "title_ja": "ゆうびんきょくで",
+    "title_ruby": "ゆうびんきょくで",
+    "scene_vi": "Bạn đến bưu điện để gửi một gói hàng về Việt Nam.",
+    "role_vi": "Bạn là người gửi hàng.",
+    "speakers": [
+      {
+        "id": "p",
+        "name": "きょくいん",
+        "name_vi": "Nhân viên bưu điện"
+      },
+      {
+        "id": "u",
+        "name": "あなた",
+        "name_vi": "Bạn"
+      }
+    ],
+    "turns": [
+      {
+        "speaker": "p",
+        "ja": "いらっしゃいませ。なにを おくりますか。",
+        "ruby": "いらっしゃいませ。なにを おくりますか。",
+        "vi": "Xin mời. Bạn gửi gì ạ?"
+      },
+      {
+        "speaker": "u",
+        "options": [
+          {
+            "ja": "この にもつを ベトナムへ おくりました。",
+            "ruby": "この にもつを ベトナムへ おくりました。",
+            "vi": "Tôi đã gửi gói hàng này về Việt Nam.",
+            "correct": false,
+            "feedback_vi": "Sai thì: bạn đang muốn gửi, chưa gửi. Dùng おくりたいです."
+          },
+          {
+            "ja": "この にもつを ベトナムを おくりたいです。",
+            "ruby": "この にもつを ベトナムを おくりたいです。",
+            "vi": "Tôi muốn gửi gói hàng này (sai trợ từ) Việt Nam.",
+            "correct": false,
+            "feedback_vi": "Nơi đến của おくる dùng へ/に, không dùng を: ベトナムへ おくりたいです."
+          },
+          {
+            "ja": "この にもつを ベトナムへ おくりたいです。",
+            "ruby": "この にもつを ベトナムへ おくりたいです。",
+            "vi": "Tôi muốn gửi gói hàng này về Việt Nam.",
+            "correct": true,
+            "feedback_vi": "Đúng: N を 〜たいです để nói điều muốn làm, へ chỉ hướng."
+          }
+        ]
+      },
+      {
+        "speaker": "p",
+        "ja": "なかに なにが ありますか。",
+        "ruby": "なかに なにが ありますか。",
+        "vi": "Bên trong có gì ạ?"
+      },
+      {
+        "speaker": "u",
+        "options": [
+          {
+            "ja": "本と ふくが います。",
+            "ruby": "本[ほん]と ふくが います。",
+            "vi": "Có sách và quần áo (sai động từ).",
+            "correct": false,
+            "feedback_vi": "います dùng cho người/động vật. Đồ vật dùng あります."
+          },
+          {
+            "ja": "本と ふくを あります。",
+            "ruby": "本[ほん]と ふくを あります。",
+            "vi": "Sách và quần áo (sai trợ từ).",
+            "correct": false,
+            "feedback_vi": "Với あります, vật tồn tại đi với が, không dùng を."
+          },
+          {
+            "ja": "本と ふくが あります。",
+            "ruby": "本[ほん]と ふくが あります。",
+            "vi": "Có sách và quần áo.",
+            "correct": true,
+            "feedback_vi": "Đúng: N が あります để nói có đồ vật."
+          }
+        ]
+      },
+      {
+        "speaker": "p",
+        "ja": "そうですか。ぜんぶで 三千円です。",
+        "ruby": "そうですか。ぜんぶで 三千[さんぜん]円[えん]です。",
+        "vi": "Vâng. Tổng cộng 3.000 yên."
+      },
+      {
+        "speaker": "u",
+        "options": [
+          {
+            "ja": "三千円ですか。はい、いただきます。",
+            "ruby": "三千[さんぜん]円[えん]ですか。はい、いただきます。",
+            "vi": "3.000 yên à? Vâng, tôi xin nhận.",
+            "correct": false,
+            "feedback_vi": "いただきます là câu nói khi ăn hoặc nhận, không phải khi đưa tiền."
+          },
+          {
+            "ja": "三千円ですね。はい、どうぞ。",
+            "ruby": "三千[さんぜん]円[えん]ですね。はい、どうぞ。",
+            "vi": "3.000 yên nhỉ. Đây ạ.",
+            "correct": true,
+            "feedback_vi": "Đúng: xác nhận số tiền rồi đưa bằng はい、どうぞ."
+          },
+          {
+            "ja": "三千円ですね。はい、ください。",
+            "ruby": "三千[さんぜん]円[えん]ですね。はい、ください。",
+            "vi": "3.000 yên nhỉ. Cho tôi.",
+            "correct": false,
+            "feedback_vi": "ください là xin nhận. Khi đưa tiền dùng どうぞ."
+          }
+        ]
+      },
+      {
+        "speaker": "p",
+        "ja": "ありがとうございました。五日ぐらいで つきます。",
+        "ruby": "ありがとうございました。五日[いつか]ぐらいで つきます。",
+        "vi": "Cảm ơn bạn. Khoảng 5 ngày sẽ tới nơi."
+      }
+    ],
+    "published": false
+  }
+]
