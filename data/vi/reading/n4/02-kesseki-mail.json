@@ -1,0 +1,66 @@
+{
+  "id": "n4-kesseki-mail",
+  "level": "N4",
+  "order": 2,
+  "title": "Email xin nghỉ học",
+  "title_ja": "先生へのメール",
+  "title_ruby": "先生[せんせい]へのメール",
+  "topic": "trường học",
+  "paragraphs": [
+    [
+      { "ja": "山田先生へ。", "ruby": "山田[やまだ]先生[せんせい]へ。", "vi": "Gửi thầy Yamada." },
+      { "ja": "おはようございます。日本語クラスのグエンです。", "ruby": "おはようございます。日本語[にほんご]クラスのグエンです。", "vi": "Chào thầy buổi sáng. Em là Nguyễn của lớp tiếng Nhật." },
+      { "ja": "あしたのじゅぎょうを休ませていただきたいのですが。", "ruby": "あしたのじゅぎょうを休[やす]ませていただきたいのですが。", "vi": "Em xin phép được nghỉ buổi học ngày mai ạ." }
+    ],
+    [
+      { "ja": "今朝からねつがあって、おなかも少しいたいです。", "ruby": "今朝[けさ]からねつがあって、おなかも少[すこ]しいたいです。", "vi": "Từ sáng nay em bị sốt, bụng cũng hơi đau." },
+      { "ja": "今から病院に行くつもりです。", "ruby": "今[いま]から病院[びょういん]に行[い]くつもりです。", "vi": "Bây giờ em định đi bệnh viện." },
+      { "ja": "医者に見てもらってから、先生にまたメールします。", "ruby": "医者[いしゃ]に見[み]てもらってから、先生[せんせい]にまたメールします。", "vi": "Sau khi được bác sĩ khám, em sẽ gửi email lại cho thầy." }
+    ],
+    [
+      { "ja": "来週のテストには出られると思います。", "ruby": "来週[らいしゅう]のテストには出[で]られると思[おも]います。", "vi": "Em nghĩ mình sẽ dự được bài kiểm tra tuần sau." },
+      { "ja": "休んだ日のしゅくだいは、あとで送ります。", "ruby": "休[やす]んだ日[ひ]のしゅくだいは、あとで送[おく]ります。", "vi": "Bài tập của ngày nghỉ, em sẽ gửi sau." },
+      { "ja": "ごめいわくをおかけして、すみません。", "ruby": "ごめいわくをおかけして、すみません。", "vi": "Em xin lỗi vì đã làm phiền thầy." },
+      { "ja": "どうぞよろしくおねがいします。", "ruby": "どうぞよろしくおねがいします。", "vi": "Em xin thầy giúp đỡ." }
+    ]
+  ],
+  "glossary": [
+    { "word": "病院", "reading": "びょういん", "vi": "bệnh viện" },
+    { "word": "医者", "reading": "いしゃ", "vi": "bác sĩ" },
+    { "word": "来週", "reading": "らいしゅう", "vi": "tuần sau" },
+    { "word": "休む", "reading": "やすむ", "vi": "nghỉ" },
+    { "word": "送る", "reading": "おくる", "vi": "gửi" },
+    { "word": "今朝", "reading": "けさ", "vi": "sáng nay" }
+  ],
+  "questions": [
+    {
+      "prompt_ja": "このメールを書いた人は、何をおねがいしていますか。",
+      "prompt_ruby": "このメールを書[か]いた人[ひと]は、何[なに]をおねがいしていますか。",
+      "prompt_vi": "Người viết email này đang xin điều gì?",
+      "choices": ["じゅぎょうを やすむこと", "テストを うけること", "いえに くること", "しゅくだいを なおすこと"],
+      "choices_vi": ["Được nghỉ buổi học", "Được thi", "Đến nhà thầy", "Sửa bài tập"],
+      "answer": 0,
+      "explain_vi": "Câu 3: あしたのじゅぎょうを休ませていただきたいのですが (xin phép nghỉ buổi học ngày mai)."
+    },
+    {
+      "prompt_ja": "グエンさんは今から何をしますか。",
+      "prompt_ruby": "グエンさんは今[いま]から何[なに]をしますか。",
+      "prompt_vi": "Bây giờ bạn Nguyễn sẽ làm gì?",
+      "choices": ["びょういんに いく", "がっこうに いく", "せんせいに あう", "しゅくだいを する"],
+      "choices_vi": ["Đi bệnh viện", "Đến trường", "Gặp thầy", "Làm bài tập"],
+      "answer": 0,
+      "explain_vi": "Bài viết: 今から病院に行くつもりです."
+    },
+    {
+      "prompt_ja": "グエンさんはどうして休みますか。",
+      "prompt_ruby": "グエンさんはどうして休[やす]みますか。",
+      "prompt_vi": "Tại sao bạn Nguyễn nghỉ?",
+      "choices": ["ぐあいが わるいから", "いえで しゅくだいを するから", "しごとが あるから", "せんせいが やすみだから"],
+      "choices_vi": ["Vì không khỏe", "Vì ở nhà làm bài tập", "Vì có việc làm", "Vì thầy nghỉ"],
+      "answer": 0,
+      "explain_vi": "Em bị sốt và đau bụng, nên phải đi bệnh viện. Từ đó suy ra em nghỉ vì không khỏe."
+    }
+  ],
+  "trang_thai": "nhap",
+  "nguoi_bien_soan": "nháp tự động, chờ tác giả duyệt"
+}

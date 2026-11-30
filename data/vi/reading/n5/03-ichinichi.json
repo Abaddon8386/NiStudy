@@ -1,0 +1,64 @@
+{
+  "id": "n5-ichinichi",
+  "level": "N5",
+  "order": 3,
+  "title": "Một ngày của tôi",
+  "title_ja": "わたしの 一日",
+  "title_ruby": "わたしの 一日[いちにち]",
+  "topic": "sinh hoạt hằng ngày",
+  "paragraphs": [
+    [
+      { "ja": "毎あさ 六時に おきます。", "ruby": "毎[まい]あさ 六時[ろくじ]に おきます。", "vi": "Mỗi sáng tôi thức dậy lúc 6 giờ." },
+      { "ja": "七時に あさごはんを 食べます。", "ruby": "七時[しちじ]に あさごはんを 食[た]べます。", "vi": "7 giờ tôi ăn sáng." },
+      { "ja": "七時半に うちを 出ます。", "ruby": "七時半[しちじはん]に うちを 出[で]ます。", "vi": "7 giờ rưỡi tôi ra khỏi nhà." }
+    ],
+    [
+      { "ja": "八時から 十二時まで 学校で べんきょうします。", "ruby": "八時[はちじ]から 十二時[じゅうにじ]まで 学校[がっこう]で べんきょうします。", "vi": "Từ 8 giờ đến 12 giờ tôi học ở trường." },
+      { "ja": "十二時に 友だちと ひるごはんを 食べます。", "ruby": "十二時[じゅうにじ]に 友[とも]だちと ひるごはんを 食[た]べます。", "vi": "12 giờ tôi ăn trưa với bạn." },
+      { "ja": "午後は アルバイトを します。", "ruby": "午後[ごご]は アルバイトを します。", "vi": "Buổi chiều tôi đi làm thêm." },
+      { "ja": "アルバイトは 一時から 六時までです。", "ruby": "アルバイトは 一時[いちじ]から 六時[ろくじ]までです。", "vi": "Việc làm thêm kéo dài từ 1 giờ đến 6 giờ." }
+    ],
+    [
+      { "ja": "六時半に うちへ かえります。", "ruby": "六時半[ろくじはん]に うちへ かえります。", "vi": "6 giờ rưỡi tôi về nhà." },
+      { "ja": "十一時に ねます。", "ruby": "十一時[じゅういちじ]に ねます。", "vi": "11 giờ tôi đi ngủ." }
+    ]
+  ],
+  "glossary": [
+    { "word": "毎あさ", "reading": "まいあさ", "vi": "mỗi sáng" },
+    { "word": "学校", "reading": "がっこう", "vi": "trường học" },
+    { "word": "午後", "reading": "ごご", "vi": "buổi chiều, sau 12 giờ trưa" },
+    { "word": "友だち", "reading": "ともだち", "vi": "bạn bè" },
+    { "word": "アルバイト", "reading": "アルバイト", "vi": "việc làm thêm" }
+  ],
+  "questions": [
+    {
+      "prompt_ja": "この 人は 午後 何を しますか。",
+      "prompt_ruby": "この 人[ひと]は 午後[ごご] 何[なに]を しますか。",
+      "prompt_vi": "Buổi chiều người này làm gì?",
+      "choices": ["アルバイトを します", "がっこうで べんきょうします", "うちで ねます", "ともだちと あそびます"],
+      "choices_vi": ["Đi làm thêm", "Học ở trường", "Ngủ ở nhà", "Chơi với bạn"],
+      "answer": 0,
+      "explain_vi": "Bài viết 午後は アルバイトを します."
+    },
+    {
+      "prompt_ja": "学校は 何時までですか。",
+      "prompt_ruby": "学校[がっこう]は 何時[なんじ]までですか。",
+      "prompt_vi": "Giờ học ở trường kéo dài đến mấy giờ?",
+      "choices": ["はちじ", "じゅうじ", "じゅうにじ", "よじ"],
+      "choices_vi": ["8 giờ", "10 giờ", "12 giờ", "4 giờ"],
+      "answer": 2,
+      "explain_vi": "Bài viết 八時から 十二時まで 学校で べんきょうします (đến 12 giờ)."
+    },
+    {
+      "prompt_ja": "アルバイトは 何時間ですか。",
+      "prompt_ruby": "アルバイトは 何時間[なんじかん]ですか。",
+      "prompt_vi": "Việc làm thêm kéo dài mấy tiếng?",
+      "choices": ["さんじかん", "よじかん", "ごじかん", "ろくじかん"],
+      "choices_vi": ["3 tiếng", "4 tiếng", "5 tiếng", "6 tiếng"],
+      "answer": 2,
+      "explain_vi": "アルバイトは 一時から 六時まで: 5 tiếng."
+    }
+  ],
+  "trang_thai": "nhap",
+  "nguoi_bien_soan": "nháp tự động, chờ tác giả duyệt"
+}

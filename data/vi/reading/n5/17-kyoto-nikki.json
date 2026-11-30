@@ -1,0 +1,64 @@
+{
+  "id": "n5-kyoto-nikki",
+  "level": "N5",
+  "order": 17,
+  "title": "Nhật ký chuyến đi Kyoto",
+  "title_ja": "きょうとの にっき",
+  "title_ruby": "きょうとの にっき",
+  "topic": "du lịch",
+  "paragraphs": [
+    [
+      { "ja": "五月三日、はれ。", "ruby": "五月[ごがつ]三日[みっか]、はれ。", "vi": "Ngày 3 tháng 5, trời nắng." },
+      { "ja": "今日は 友だちと きょうとへ 行きました。", "ruby": "今日[きょう]は 友[とも]だちと きょうとへ 行[い]きました。", "vi": "Hôm nay tôi đi Kyoto với bạn." },
+      { "ja": "あさ 七時の しんかんせんに のりました。", "ruby": "あさ 七時[しちじ]の しんかんせんに のりました。", "vi": "Sáng tôi lên tàu Shinkansen lúc bảy giờ." },
+      { "ja": "きょうとで おてらを 見ました。", "ruby": "きょうとで おてらを 見[み]ました。", "vi": "Ở Kyoto tôi đi xem chùa." },
+      { "ja": "おてらの 中は 大きくて、しずかでした。", "ruby": "おてらの 中[なか]は 大[おお]きくて、しずかでした。", "vi": "Bên trong chùa rộng và yên tĩnh." }
+    ],
+    [
+      { "ja": "ひるごはんに ラーメンを 食べました。", "ruby": "ひるごはんに ラーメンを 食[た]べました。", "vi": "Bữa trưa tôi ăn ramen." },
+      { "ja": "おみやげに おかしを かいました。", "ruby": "おみやげに おかしを かいました。", "vi": "Tôi mua bánh kẹo làm quà." },
+      { "ja": "うちに かえったのは よる 九時でした。", "ruby": "うちに かえったのは よる 九時[くじ]でした。", "vi": "Tôi về đến nhà lúc chín giờ tối." },
+      { "ja": "一日 ずっと あるきましたから、つかれましたが、たのしかったです。", "ruby": "一日[いちにち] ずっと あるきましたから、つかれましたが、たのしかったです。", "vi": "Vì đi bộ suốt một ngày nên mệt, nhưng rất vui." }
+    ]
+  ],
+  "glossary": [
+    { "word": "友だち", "reading": "ともだち", "vi": "bạn bè" },
+    { "word": "七時", "reading": "しちじ", "vi": "bảy giờ" },
+    { "word": "見ます", "reading": "みます", "vi": "xem" },
+    { "word": "大きい", "reading": "おおきい", "vi": "to, rộng" },
+    { "word": "中", "reading": "なか", "vi": "bên trong" },
+    { "word": "一日", "reading": "いちにち", "vi": "một ngày" },
+    { "word": "おみやげ", "reading": "おみやげ", "vi": "quà mang về" }
+  ],
+  "questions": [
+    {
+      "prompt_ja": "この 人は どこへ 行きましたか。",
+      "prompt_ruby": "この 人[ひと]は どこへ 行[い]きましたか。",
+      "prompt_vi": "Người này đã đi đâu?",
+      "choices": ["きょうと", "おおさか", "とうきょう", "ほっかいどう"],
+      "choices_vi": ["Kyoto", "Osaka", "Tokyo", "Hokkaido"],
+      "answer": 0,
+      "explain_vi": "Bài nói きょうとへ 行きました."
+    },
+    {
+      "prompt_ja": "ひるごはんに 何を 食べましたか。",
+      "prompt_ruby": "ひるごはんに 何[なに]を 食[た]べましたか。",
+      "prompt_vi": "Bữa trưa người này ăn gì?",
+      "choices": ["ラーメン", "すし", "カレー", "うどん"],
+      "choices_vi": ["Mì ramen", "Sushi", "Cà ri", "Mì udon"],
+      "answer": 0,
+      "explain_vi": "ひるごはんに ラーメンを 食べました."
+    },
+    {
+      "prompt_ja": "どうして つかれましたか。",
+      "prompt_ruby": "どうして つかれましたか。",
+      "prompt_vi": "Vì sao người này mệt?",
+      "choices": ["いちにち ずっと あるいたから", "ねて いないから", "かぜを ひいたから", "しごとが あったから"],
+      "choices_vi": ["Vì đi bộ suốt một ngày", "Vì chưa ngủ", "Vì bị cảm", "Vì có việc làm"],
+      "answer": 0,
+      "explain_vi": "Câu cuối: 一日 ずっと あるきましたから、つかれました."
+    }
+  ],
+  "trang_thai": "nhap",
+  "nguoi_bien_soan": "nháp tự động, chờ tác giả duyệt"
+}

@@ -1,0 +1,68 @@
+{
+  "id": "n4-hikkoshi-tetsudai",
+  "level": "N4",
+  "order": 7,
+  "title": "Nhờ giúp chuyển nhà",
+  "title_ja": "ひっこしのおねがい",
+  "title_ruby": "ひっこしのおねがい",
+  "topic": "bạn bè",
+  "paragraphs": [
+    [
+      { "ja": "リンさん、こんばんは。", "ruby": "リンさん、こんばんは。", "vi": "Chào Linh, buổi tối." },
+      { "ja": "来月の五日に、新しいへやにひっこすことになりました。", "ruby": "来月[らいげつ]の五日[いつか]に、新[あたら]しいへやにひっこすことになりました。", "vi": "Ngày 5 tháng sau, mình sẽ chuyển sang phòng mới." },
+      { "ja": "今のへやは駅からとおくて、ふべんでした。", "ruby": "今[いま]のへやは駅[えき]からとおくて、ふべんでした。", "vi": "Phòng hiện tại xa ga nên bất tiện." },
+      { "ja": "新しいへやは駅から歩いてごふんで、とても近いです。", "ruby": "新[あたら]しいへやは駅[えき]から歩[ある]いてごふんで、とても近[ちか]いです。", "vi": "Phòng mới đi bộ từ ga 5 phút, rất gần." }
+    ],
+    [
+      { "ja": "それで、おねがいがあります。", "ruby": "それで、おねがいがあります。", "vi": "Vì vậy mình có chuyện muốn nhờ." },
+      { "ja": "ひっこしの日に、てつだってもらえませんか。", "ruby": "ひっこしの日[ひ]に、てつだってもらえませんか。", "vi": "Vào ngày chuyển nhà, bạn có thể giúp mình được không?" },
+      { "ja": "午前十時から、午後三時ぐらいまでです。", "ruby": "午前[ごぜん]十時[じゅうじ]から、午後[ごご]三時[さんじ]ぐらいまでです。", "vi": "Từ 10 giờ sáng đến khoảng 3 giờ chiều." },
+      { "ja": "車は、兄が貸してくれることになっています。", "ruby": "車[くるま]は、兄[あに]が貸[か]してくれることになっています。", "vi": "Xe thì anh trai mình đã đồng ý cho mượn." },
+      { "ja": "お昼ごはんは、わたしがごちそうします。", "ruby": "お昼[ひる]ごはんは、わたしがごちそうします。", "vi": "Bữa trưa mình sẽ mời." }
+    ],
+    [
+      { "ja": "もし用事があってむりなら、えんりょしないで言ってください。", "ruby": "もし用事[ようじ]があってむりなら、えんりょしないで言[い]ってください。", "vi": "Nếu bạn bận việc và không được thì đừng ngại, cứ nói nhé." },
+      { "ja": "へんじを待っています。", "ruby": "へんじを待[ま]っています。", "vi": "Mình đợi hồi âm của bạn." }
+    ]
+  ],
+  "glossary": [
+    { "word": "来月", "reading": "らいげつ", "vi": "tháng sau" },
+    { "word": "用事", "reading": "ようじ", "vi": "việc bận" },
+    { "word": "貸す", "reading": "かす", "vi": "cho mượn" },
+    { "word": "新しい", "reading": "あたらしい", "vi": "mới" },
+    { "word": "歩く", "reading": "あるく", "vi": "đi bộ" },
+    { "word": "近い", "reading": "ちかい", "vi": "gần" },
+    { "word": "車", "reading": "くるま", "vi": "xe" }
+  ],
+  "questions": [
+    {
+      "prompt_ja": "この人は友だちに何をおねがいしていますか。",
+      "prompt_ruby": "この人[ひと]は友[とも]だちに何[なに]をおねがいしていますか。",
+      "prompt_vi": "Người này đang nhờ bạn việc gì?",
+      "choices": ["ひっこしを てつだうこと", "くるまを かすこと", "ごはんを つくること", "へやを さがすこと"],
+      "choices_vi": ["Giúp chuyển nhà", "Cho mượn xe", "Nấu cơm", "Tìm phòng"],
+      "answer": 0,
+      "explain_vi": "Bài viết: ひっこしの日に、てつだってもらえませんか."
+    },
+    {
+      "prompt_ja": "車はだれが貸してくれますか。",
+      "prompt_ruby": "車[くるま]はだれが貸[か]してくれますか。",
+      "prompt_vi": "Ai sẽ cho mượn xe?",
+      "choices": ["あに", "ともだち", "かいしゃの ひと", "てんちょう"],
+      "choices_vi": ["Anh trai", "Bạn", "Người ở công ty", "Cửa hàng trưởng"],
+      "answer": 0,
+      "explain_vi": "Bài viết: 車は、兄が貸してくれることになっています. 兄 là anh trai."
+    },
+    {
+      "prompt_ja": "どうして新しいへやにひっこしますか。",
+      "prompt_ruby": "どうして新[あたら]しいへやにひっこしますか。",
+      "prompt_vi": "Tại sao người này chuyển sang phòng mới?",
+      "choices": ["えきに ちかくて べんりだから", "へやが おおきいから", "やちんが やすいから", "かいしゃが ちかいから"],
+      "choices_vi": ["Vì gần ga và tiện", "Vì phòng rộng", "Vì tiền nhà rẻ", "Vì gần công ty"],
+      "answer": 0,
+      "explain_vi": "Phòng cũ xa ga nên bất tiện; phòng mới đi bộ 5 phút từ ga. Bài không nói gì về độ rộng, tiền nhà hay công ty."
+    }
+  ],
+  "trang_thai": "nhap",
+  "nguoi_bien_soan": "nháp tự động, chờ tác giả duyệt"
+}

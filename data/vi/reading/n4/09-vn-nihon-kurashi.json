@@ -1,0 +1,68 @@
+{
+  "id": "n4-vn-nihon-kurashi",
+  "level": "N4",
+  "order": 9,
+  "title": "Cuộc sống ở Việt Nam và Nhật Bản",
+  "title_ja": "ベトナムと日本のくらし",
+  "title_ruby": "ベトナムと日本[にほん]のくらし",
+  "topic": "so sánh văn hóa",
+  "paragraphs": [
+    [
+      { "ja": "わたしは日本に来て、一年になります。", "ruby": "わたしは日本[にほん]に来[き]て、一年[いちねん]になります。", "vi": "Mình đến Nhật được một năm rồi." },
+      { "ja": "ベトナムと日本は、同じところもあれば、ちがうところもあります。", "ruby": "ベトナムと日本[にほん]は、同[おな]じところもあれば、ちがうところもあります。", "vi": "Việt Nam và Nhật Bản có chỗ giống nhau và cũng có chỗ khác nhau." },
+      { "ja": "どちらの国でも、ごはんをよく食べます。", "ruby": "どちらの国[くに]でも、ごはんをよく食[た]べます。", "vi": "Ở cả hai nước, người ta đều ăn cơm nhiều." }
+    ],
+    [
+      { "ja": "ちがうところは、まず、電車です。", "ruby": "ちがうところは、まず、電車[でんしゃ]です。", "vi": "Điểm khác nhau, trước hết là tàu điện." },
+      { "ja": "ベトナムではバイクで行く人が多いですが、日本では電車やバスで行く人が多いです。", "ruby": "ベトナムではバイクで行[い]く人[ひと]が多[おお]いですが、日本[にほん]では電車[でんしゃ]やバスで行[い]く人[ひと]が多[おお]いです。", "vi": "Ở Việt Nam nhiều người đi bằng xe máy, còn ở Nhật nhiều người đi bằng tàu điện hoặc xe buýt." },
+      { "ja": "日本の電車は、時間どおりに来るので、とてもべんりです。", "ruby": "日本[にほん]の電車[でんしゃ]は、時間[じかん]どおりに来[く]るので、とてもべんりです。", "vi": "Tàu điện ở Nhật đến đúng giờ nên rất tiện." },
+      { "ja": "でも、朝は人が多くて、あまり楽ではありません。", "ruby": "でも、朝[あさ]は人[ひと]が多[おお]くて、あまり楽[らく]ではありません。", "vi": "Nhưng buổi sáng đông người nên không thoải mái lắm." }
+    ],
+    [
+      { "ja": "つぎに、食べ物です。", "ruby": "つぎに、食[た]べ物[もの]です。", "vi": "Tiếp theo là đồ ăn." },
+      { "ja": "日本のごはんは、ベトナムより味がうすいと思います。", "ruby": "日本[にほん]のごはんは、ベトナムより味[あじ]がうすいと思[おも]います。", "vi": "Mình nghĩ đồ ăn Nhật nhạt vị hơn Việt Nam." },
+      { "ja": "でも、日本の食べ物はきれいで、体にいいものも多いです。", "ruby": "でも、日本[にほん]の食[た]べ物[もの]はきれいで、体[からだ]にいいものも多[おお]いです。", "vi": "Nhưng đồ ăn Nhật đẹp mắt, và cũng có nhiều món tốt cho cơ thể." },
+      { "ja": "国はちがっても、毎日のくらしを楽しむことが大切だと思います。", "ruby": "国[くに]はちがっても、毎日[まいにち]のくらしを楽[たの]しむことが大切[たいせつ]だと思[おも]います。", "vi": "Dù nước khác nhau, mình nghĩ điều quan trọng là tận hưởng cuộc sống mỗi ngày." }
+    ]
+  ],
+  "glossary": [
+    { "word": "国", "reading": "くに", "vi": "đất nước" },
+    { "word": "同じ", "reading": "おなじ", "vi": "giống nhau" },
+    { "word": "電車", "reading": "でんしゃ", "vi": "tàu điện" },
+    { "word": "味", "reading": "あじ", "vi": "vị" },
+    { "word": "体", "reading": "からだ", "vi": "cơ thể" },
+    { "word": "大切", "reading": "たいせつ", "vi": "quan trọng" },
+    { "word": "毎日", "reading": "まいにち", "vi": "mỗi ngày" }
+  ],
+  "questions": [
+    {
+      "prompt_ja": "この人は、ベトナムと日本について何を書いていますか。",
+      "prompt_ruby": "この人[ひと]は、ベトナムと日本[にほん]について何[なに]を書[か]いていますか。",
+      "prompt_vi": "Người này viết gì về Việt Nam và Nhật Bản?",
+      "choices": ["ふたつの くにの ちがい", "にほんの れきし", "ベトナムの てんき", "にほんの しごと"],
+      "choices_vi": ["Sự khác nhau giữa hai nước", "Lịch sử Nhật Bản", "Thời tiết Việt Nam", "Công việc ở Nhật"],
+      "answer": 0,
+      "explain_vi": "Bài so sánh tàu điện và đồ ăn của hai nước (ちがうところ)."
+    },
+    {
+      "prompt_ja": "日本では、何で行く人が多いですか。",
+      "prompt_ruby": "日本[にほん]では、何[なに]で行[い]く人[ひと]が多[おお]いですか。",
+      "prompt_vi": "Ở Nhật, nhiều người đi bằng gì?",
+      "choices": ["でんしゃや バス", "バイク", "じてんしゃ", "くるま"],
+      "choices_vi": ["Tàu điện hoặc xe buýt", "Xe máy", "Xe đạp", "Ô tô"],
+      "answer": 0,
+      "explain_vi": "Bài viết: 日本では電車やバスで行く人が多いです. Xe máy là của Việt Nam."
+    },
+    {
+      "prompt_ja": "どうして日本の電車はべんりだと言っていますか。",
+      "prompt_ruby": "どうして日本[にほん]の電車[でんしゃ]はべんりだと言[い]っていますか。",
+      "prompt_vi": "Tại sao người này nói tàu điện Nhật tiện lợi?",
+      "choices": ["じかんどおりに くるから", "いつも すいているから", "ただだから", "バイクより はやいから"],
+      "choices_vi": ["Vì đến đúng giờ", "Vì lúc nào cũng vắng", "Vì miễn phí", "Vì nhanh hơn xe máy"],
+      "answer": 0,
+      "explain_vi": "Bài viết: 時間どおりに来るので、とてもべんりです. Buổi sáng thì đông người, nên \"lúc nào cũng vắng\" là sai."
+    }
+  ],
+  "trang_thai": "nhap",
+  "nguoi_bien_soan": "nháp tự động, chờ tác giả duyệt"
+}

@@ -1,0 +1,68 @@
+{
+  "id": "n4-natsuyasumi",
+  "level": "N4",
+  "order": 5,
+  "title": "Kỳ nghỉ hè",
+  "title_ja": "夏休み",
+  "title_ruby": "夏休[なつやす]み",
+  "topic": "du lịch",
+  "paragraphs": [
+    [
+      { "ja": "今年の夏休みは、友だちと海の近くの町へ旅行に行きました。", "ruby": "今年[ことし]の夏休[なつやす]みは、友[とも]だちと海[うみ]の近[ちか]くの町[まち]へ旅行[りょこう]に行[い]きました。", "vi": "Kỳ nghỉ hè năm nay, mình đi du lịch cùng bạn đến một thị trấn gần biển." },
+      { "ja": "電車で三時間ぐらいかかりました。", "ruby": "電車[でんしゃ]で三時間[さんじかん]ぐらいかかりました。", "vi": "Đi tàu mất khoảng 3 tiếng." },
+      { "ja": "駅からホテルまでは、あるいてじゅっぷんぐらいでした。", "ruby": "駅[えき]からホテルまでは、あるいてじゅっぷんぐらいでした。", "vi": "Từ ga đến khách sạn đi bộ khoảng 10 phút." }
+    ],
+    [
+      { "ja": "つぎの日は、朝早く起きて、海でおよぎました。", "ruby": "つぎの日[ひ]は、朝[あさ]早[はや]く起[お]きて、海[うみ]でおよぎました。", "vi": "Hôm sau, mình dậy sớm và bơi ở biển." },
+      { "ja": "水はすこしつめたかったですが、とても気もちがよかったです。", "ruby": "水[みず]はすこしつめたかったですが、とても気[き]もちがよかったです。", "vi": "Nước hơi lạnh nhưng rất dễ chịu." },
+      { "ja": "昼ごはんには、魚のりょうりを食べました。", "ruby": "昼[ひる]ごはんには、魚[さかな]のりょうりを食[た]べました。", "vi": "Bữa trưa mình ăn món cá." },
+      { "ja": "友だちが写真をたくさんとってくれました。", "ruby": "友[とも]だちが写真[しゃしん]をたくさんとってくれました。", "vi": "Bạn mình đã chụp cho mình rất nhiều ảnh." }
+    ],
+    [
+      { "ja": "夜は、花火を見ました。", "ruby": "夜[よる]は、花火[はなび]を見[み]ました。", "vi": "Buổi tối, mình xem pháo hoa." },
+      { "ja": "大きな花火が空に上がると、みんな「わあ」と言いました。", "ruby": "大[おお]きな花火[はなび]が空[そら]に上[あ]がると、みんな「わあ」と言[い]いました。", "vi": "Khi pháo hoa lớn bắn lên trời, mọi người đều reo \"oa\"." },
+      { "ja": "とても楽しい旅行でした。", "ruby": "とても楽[たの]しい旅行[りょこう]でした。", "vi": "Đó là một chuyến đi rất vui." },
+      { "ja": "来年も、また行きたいです。", "ruby": "来年[らいねん]も、また行[い]きたいです。", "vi": "Sang năm mình lại muốn đi nữa." }
+    ]
+  ],
+  "glossary": [
+    { "word": "夏休み", "reading": "なつやすみ", "vi": "kỳ nghỉ hè" },
+    { "word": "旅行", "reading": "りょこう", "vi": "du lịch" },
+    { "word": "海", "reading": "うみ", "vi": "biển" },
+    { "word": "花火", "reading": "はなび", "vi": "pháo hoa" },
+    { "word": "写真", "reading": "しゃしん", "vi": "ảnh" },
+    { "word": "来年", "reading": "らいねん", "vi": "năm sau" },
+    { "word": "電車", "reading": "でんしゃ", "vi": "tàu điện" }
+  ],
+  "questions": [
+    {
+      "prompt_ja": "この人は夏休みに何をしましたか。",
+      "prompt_ruby": "この人[ひと]は夏休[なつやす]みに何[なに]をしましたか。",
+      "prompt_vi": "Người này đã làm gì trong kỳ nghỉ hè?",
+      "choices": ["ともだちと うみの ちかくへ りょこうした", "うちで ずっと ねていた", "かぞくと やまに のぼった", "アルバイトを した"],
+      "choices_vi": ["Đi du lịch gần biển cùng bạn", "Ở nhà ngủ suốt", "Leo núi cùng gia đình", "Đi làm thêm"],
+      "answer": 0,
+      "explain_vi": "Câu đầu: 友だちと海の近くの町へ旅行に行きました."
+    },
+    {
+      "prompt_ja": "駅からホテルまでは、どうやって行きましたか。",
+      "prompt_ruby": "駅[えき]からホテルまでは、どうやって行[い]きましたか。",
+      "prompt_vi": "Từ ga đến khách sạn, họ đi bằng cách nào?",
+      "choices": ["あるいて じゅっぷん", "バスで さんじかん", "でんしゃで じゅっぷん", "タクシーで さんじかん"],
+      "choices_vi": ["Đi bộ 10 phút", "Đi xe buýt 3 tiếng", "Đi tàu 10 phút", "Đi taxi 3 tiếng"],
+      "answer": 0,
+      "explain_vi": "Bài viết: 駅からホテルまでは、あるいてじゅっぷんぐらいでした. 3 tiếng là thời gian đi tàu."
+    },
+    {
+      "prompt_ja": "この人はどうして「また行きたい」と思っていますか。",
+      "prompt_ruby": "この人[ひと]はどうして「また行[い]きたい」と思[おも]っていますか。",
+      "prompt_vi": "Tại sao người này nghĩ \"muốn đi nữa\"?",
+      "choices": ["たのしかったから", "つかれたから", "ホテルが たかかったから", "ともだちが いなかったから"],
+      "choices_vi": ["Vì đã rất vui", "Vì mệt", "Vì khách sạn đắt", "Vì không có bạn"],
+      "answer": 0,
+      "explain_vi": "Câu 10: とても楽しい旅行でした (chuyến đi rất vui), sau đó mới nói 来年も、また行きたいです."
+    }
+  ],
+  "trang_thai": "nhap",
+  "nguoi_bien_soan": "nháp tự động, chờ tác giả duyệt"
+}

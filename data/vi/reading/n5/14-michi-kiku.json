@@ -1,0 +1,62 @@
+{
+  "id": "n5-michi-kiku",
+  "level": "N5",
+  "order": 14,
+  "title": "Hỏi đường",
+  "title_ja": "えきは どこですか",
+  "title_ruby": "えきは どこですか",
+  "topic": "hỏi đường",
+  "paragraphs": [
+    [
+      { "ja": "女の 人が わたしに 「えきは どこですか」と 聞きました。", "ruby": "女[おんな]の 人[ひと]が わたしに 「えきは どこですか」と 聞[き]きました。", "vi": "Một người phụ nữ hỏi tôi: \"Ga ở đâu ạ?\"" },
+      { "ja": "わたしは 「まっすぐ 行って、二つめの かどを 右へ まがって ください」と いいました。", "ruby": "わたしは 「まっすぐ 行[い]って、二[ふた]つめの かどを 右[みぎ]へ まがって ください」と いいました。", "vi": "Tôi nói: \"Hãy đi thẳng, rồi rẽ phải ở góc thứ hai.\"" },
+      { "ja": "えきは 大きい 白い たてものです。", "ruby": "えきは 大[おお]きい 白[しろ]い たてものです。", "vi": "Ga là một tòa nhà lớn màu trắng." },
+      { "ja": "ここから あるいて 五ふんぐらいです。", "ruby": "ここから あるいて 五[ご]ふんぐらいです。", "vi": "Từ đây đi bộ khoảng 5 phút." }
+    ],
+    [
+      { "ja": "女の 人は 「ありがとう ございます」と いいました。", "ruby": "女[おんな]の 人[ひと]は 「ありがとう ございます」と いいました。", "vi": "Người phụ nữ nói: \"Cảm ơn bạn.\"" },
+      { "ja": "でも、わたしも えきへ 行きます。", "ruby": "でも、わたしも えきへ 行[い]きます。", "vi": "Nhưng tôi cũng đi đến ga." },
+      { "ja": "ですから、いっしょに あるいて 行きました。", "ruby": "ですから、いっしょに あるいて 行[い]きました。", "vi": "Vì vậy chúng tôi cùng đi bộ đến đó." },
+      { "ja": "女の 人は 電車で 北の まちへ 行きます。", "ruby": "女[おんな]の 人[ひと]は 電車[でんしゃ]で 北[きた]の まちへ 行[い]きます。", "vi": "Người phụ nữ đi tàu điện đến thị trấn phía bắc." }
+    ]
+  ],
+  "glossary": [
+    { "word": "聞きます", "reading": "ききます", "vi": "hỏi, nghe" },
+    { "word": "右", "reading": "みぎ", "vi": "bên phải" },
+    { "word": "大きい", "reading": "おおきい", "vi": "to, lớn" },
+    { "word": "白い", "reading": "しろい", "vi": "màu trắng" },
+    { "word": "北", "reading": "きた", "vi": "phía bắc" },
+    { "word": "まっすぐ", "reading": "まっすぐ", "vi": "thẳng" }
+  ],
+  "questions": [
+    {
+      "prompt_ja": "女の 人は 何を 聞きましたか。",
+      "prompt_ruby": "女[おんな]の 人[ひと]は 何[なに]を 聞[き]きましたか。",
+      "prompt_vi": "Người phụ nữ hỏi điều gì?",
+      "choices": ["えきの ばしょ", "びょういんの ばしょ", "じかん", "なまえ"],
+      "choices_vi": ["Vị trí nhà ga", "Vị trí bệnh viện", "Thời gian", "Tên"],
+      "answer": 0,
+      "explain_vi": "Cô hỏi 「えきは どこですか」."
+    },
+    {
+      "prompt_ja": "えきまで あるいて どのくらいですか。",
+      "prompt_ruby": "えきまで あるいて どのくらいですか。",
+      "prompt_vi": "Đi bộ đến ga mất khoảng bao lâu?",
+      "choices": ["ごふん", "じゅっぷん", "さんぷん", "ろっぷん"],
+      "choices_vi": ["5 phút", "10 phút", "3 phút", "6 phút"],
+      "answer": 0,
+      "explain_vi": "Bài nói あるいて 五ふんぐらいです."
+    },
+    {
+      "prompt_ja": "どうして 二人は いっしょに あるきましたか。",
+      "prompt_ruby": "どうして 二人[ふたり]は いっしょに あるきましたか。",
+      "prompt_vi": "Vì sao hai người cùng đi bộ?",
+      "choices": ["わたしも えきへ いくから", "わたしの うちが ちかいから", "みちが わるいから", "あめが ふっているから"],
+      "choices_vi": ["Vì tôi cũng đi đến ga", "Vì nhà tôi gần", "Vì đường xấu", "Vì trời đang mưa"],
+      "answer": 0,
+      "explain_vi": "Bài nói でも、わたしも えきへ 行きます. Vì vậy cùng đi."
+    }
+  ],
+  "trang_thai": "nhap",
+  "nguoi_bien_soan": "nháp tự động, chờ tác giả duyệt"
+}

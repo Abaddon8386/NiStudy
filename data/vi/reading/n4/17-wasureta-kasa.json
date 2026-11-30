@@ -1,0 +1,66 @@
+{
+  "id": "n4-wasureta-kasa",
+  "level": "N4",
+  "order": 17,
+  "title": "Chiếc ô bị quên",
+  "title_ja": "わすれたかさ",
+  "title_ruby": "わすれたかさ",
+  "topic": "câu chuyện",
+  "paragraphs": [
+    [
+      { "ja": "先週の金曜日、朝は天気がよかったので、かさを持たないで家を出ました。", "ruby": "先週[せんしゅう]の金曜日[きんようび]、朝[あさ]は天気[てんき]がよかったので、かさを持[も]たないで家[いえ]を出[で]ました。", "vi": "Thứ Sáu tuần trước, sáng trời đẹp nên tôi ra khỏi nhà mà không mang ô." },
+      { "ja": "ところが、夕方になると雨がふってきました。", "ruby": "ところが、夕方[ゆうがた]になると雨[あめ]がふってきました。", "vi": "Thế nhưng đến chiều thì trời đổ mưa." },
+      { "ja": "駅の近くのコンビニにはかさがありましたが、お金が足りませんでした。", "ruby": "駅[えき]の近[ちか]くのコンビニにはかさがありましたが、お金[かね]が足[た]りませんでした。", "vi": "Cửa hàng tiện lợi gần ga có ô, nhưng tôi không đủ tiền." }
+    ],
+    [
+      { "ja": "こまっていると、となりに立っていた女の人が「いっしょに入りませんか」と言ってくれました。", "ruby": "こまっていると、となりに立[た]っていた女[おんな]の人[ひと]が「いっしょに入[はい]りませんか」と言[い]ってくれました。", "vi": "Đang lúng túng thì một người phụ nữ đứng bên cạnh nói với tôi: \"Bạn có muốn đi chung ô không?\"" },
+      { "ja": "私はうれしかったですが、少しはずかしかったです。", "ruby": "私[わたし]はうれしかったですが、少[すこ]しはずかしかったです。", "vi": "Tôi vui nhưng cũng hơi ngại." },
+      { "ja": "家の前まで送ってもらいました。", "ruby": "家[いえ]の前[まえ]まで送[おく]ってもらいました。", "vi": "Tôi được đưa đến tận trước nhà." }
+    ],
+    [
+      { "ja": "家の前で、女の人はかさを私にかしてくれました。", "ruby": "家[いえ]の前[まえ]で、女[おんな]の人[ひと]はかさを私[わたし]にかしてくれました。", "vi": "Trước nhà, người phụ nữ cho tôi mượn chiếc ô." },
+      { "ja": "つぎの日、私は駅でその人に会って、かさをかえしました。", "ruby": "つぎの日[ひ]、私[わたし]は駅[えき]でその人[ひと]に会[あ]って、かさをかえしました。", "vi": "Hôm sau, tôi gặp người ấy ở ga và trả ô." },
+      { "ja": "すると、その人はわらって、「じつは、このかさは私のではないんです。駅にわすれてあったものです」と言いました。", "ruby": "すると、その人[ひと]はわらって、「じつは、このかさは私[わたし]のではないんです。駅[えき]にわすれてあったものです」と言[い]いました。", "vi": "Lúc đó người ấy cười và nói: \"Thật ra chiếc ô này không phải của tôi. Nó là đồ bị quên ở ga.\"" },
+      { "ja": "私たちは、そのかさを駅員にとどけました。", "ruby": "私[わたし]たちは、そのかさを駅員[えきいん]にとどけました。", "vi": "Chúng tôi đã mang chiếc ô đó đến giao cho nhân viên nhà ga." }
+    ]
+  ],
+  "glossary": [
+    { "word": "天気", "reading": "てんき", "vi": "thời tiết" },
+    { "word": "夕方", "reading": "ゆうがた", "vi": "chiều tối" },
+    { "word": "足りる", "reading": "たりる", "vi": "đủ" },
+    { "word": "送る", "reading": "おくる", "vi": "tiễn, đưa" },
+    { "word": "貸す", "reading": "かす", "vi": "cho mượn" },
+    { "word": "駅員", "reading": "えきいん", "vi": "nhân viên nhà ga" }
+  ],
+  "questions": [
+    {
+      "prompt_ja": "この人はなぜかさを持っていませんでしたか。",
+      "prompt_ruby": "この人[ひと]はなぜかさを持[も]っていませんでしたか。",
+      "prompt_vi": "Vì sao người này không mang ô?",
+      "choices": ["かさを なくしたから", "あさ てんきが よかったから", "かさが こわれたから", "かさが きらいだから"],
+      "choices_vi": ["Vì làm mất ô", "Vì sáng trời đẹp", "Vì ô bị hỏng", "Vì ghét ô"],
+      "answer": 1,
+      "explain_vi": "Bài viết 朝は天気がよかったので、かさを持たないで家を出ました."
+    },
+    {
+      "prompt_ja": "女の人がかしてくれたかさは、だれのかさでしたか。",
+      "prompt_ruby": "女[おんな]の人[ひと]がかしてくれたかさは、だれのかさでしたか。",
+      "prompt_vi": "Chiếc ô người phụ nữ cho mượn là ô của ai?",
+      "choices": ["おんなの ひとの かさ", "この ひとの かさ", "えきに わすれて あった かさ", "ともだちの かさ"],
+      "choices_vi": ["Ô của người phụ nữ", "Ô của người kể chuyện", "Ô bị quên ở ga", "Ô của bạn"],
+      "answer": 2,
+      "explain_vi": "Người phụ nữ nói 駅にわすれてあったものです."
+    },
+    {
+      "prompt_ja": "二人はそのあと、かさをどうしましたか。",
+      "prompt_ruby": "二人[ふたり]はそのあと、かさをどうしましたか。",
+      "prompt_vi": "Sau đó hai người đã làm gì với chiếc ô?",
+      "choices": ["えきいんに とどけた", "すてた", "つかいつづけた", "みせに うった"],
+      "choices_vi": ["Đem giao cho nhân viên ga", "Vứt đi", "Tiếp tục dùng", "Bán cho cửa hàng"],
+      "answer": 0,
+      "explain_vi": "Câu cuối: そのかさを駅員にとどけました."
+    }
+  ],
+  "trang_thai": "nhap",
+  "nguoi_bien_soan": "nháp tự động, chờ tác giả duyệt"
+}

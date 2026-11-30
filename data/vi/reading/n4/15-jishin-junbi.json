@@ -1,0 +1,67 @@
+{
+  "id": "n4-jishin-junbi",
+  "level": "N4",
+  "order": 15,
+  "title": "Hãy chuẩn bị cho động đất",
+  "title_ja": "じしんにそなえましょう",
+  "title_ruby": "じしんにそなえましょう",
+  "topic": "thông báo",
+  "paragraphs": [
+    [
+      { "ja": "日本はじしんが多い国です。", "ruby": "日本[にほん]はじしんが多[おお]い国[くに]です。", "vi": "Nhật Bản là nước có nhiều động đất." },
+      { "ja": "じしんは、いつ起こるかわかりません。", "ruby": "じしんは、いつ起[お]こるかわかりません。", "vi": "Không biết động đất sẽ xảy ra khi nào." },
+      { "ja": "だから、ふだんからじゅんびしておくことが大切です。", "ruby": "だから、ふだんからじゅんびしておくことが大切[たいせつ]です。", "vi": "Vì vậy, điều quan trọng là chuẩn bị sẵn từ ngày thường." }
+    ],
+    [
+      { "ja": "まず、家の中を見てください。", "ruby": "まず、家[いえ]の中[なか]を見[み]てください。", "vi": "Trước hết, hãy nhìn quanh trong nhà." },
+      { "ja": "たなの上に重いものがおいてあると、おちてきてあぶないです。", "ruby": "たなの上[うえ]に重[おも]いものがおいてあると、おちてきてあぶないです。", "vi": "Nếu để đồ nặng trên kệ thì nó sẽ rơi xuống rất nguy hiểm." },
+      { "ja": "水や食べ物も用意しておきましょう。", "ruby": "水[みず]や食[た]べ物[もの]も用意[ようい]しておきましょう。", "vi": "Hãy chuẩn bị sẵn cả nước và đồ ăn." },
+      { "ja": "水は、一人が一日に三リットルぐらいひつようだと言われています。", "ruby": "水[みず]は、一人[ひとり]が一日[いちにち]に三[さん]リットルぐらいひつようだと言[い]われています。", "vi": "Người ta nói mỗi người cần khoảng 3 lít nước một ngày." },
+      { "ja": "家族と、にげるばしょを話しておいてください。", "ruby": "家族[かぞく]と、にげるばしょを話[はな]しておいてください。", "vi": "Hãy nói chuyện trước với gia đình về nơi sẽ chạy đến." }
+    ],
+    [
+      { "ja": "ゆれたら、まずつくえの下にかくれて、体をまもってください。", "ruby": "ゆれたら、まずつくえの下[した]にかくれて、体[からだ]をまもってください。", "vi": "Khi rung lắc, trước hết hãy chui xuống dưới bàn để bảo vệ cơ thể." },
+      { "ja": "火を使っているときは、ゆれがおさまってから火をけします。", "ruby": "火[ひ]を使[つか]っているときは、ゆれがおさまってから火[ひ]をけします。", "vi": "Khi đang dùng lửa, hãy đợi hết rung lắc rồi mới tắt lửa." },
+      { "ja": "外に出るときは、あわてないでください。", "ruby": "外[そと]に出[で]るときは、あわてないでください。", "vi": "Khi ra ngoài, xin đừng hoảng hốt." }
+    ]
+  ],
+  "glossary": [
+    { "word": "国", "reading": "くに", "vi": "đất nước" },
+    { "word": "大切", "reading": "たいせつ", "vi": "quan trọng" },
+    { "word": "重い", "reading": "おもい", "vi": "nặng" },
+    { "word": "用意", "reading": "ようい", "vi": "chuẩn bị" },
+    { "word": "家族", "reading": "かぞく", "vi": "gia đình" },
+    { "word": "体", "reading": "からだ", "vi": "cơ thể" }
+  ],
+  "questions": [
+    {
+      "prompt_ja": "このお知らせは、何のためにありますか。",
+      "prompt_ruby": "このお知[し]らせは、何[なん]のためにありますか。",
+      "prompt_vi": "Thông báo này có mục đích gì?",
+      "choices": ["かじを けすため", "じしんに そなえるため", "たいふうを しらせるため", "まちを きれいに するため"],
+      "choices_vi": ["Để dập lửa", "Để chuẩn bị cho động đất", "Để báo bão", "Để làm sạch thành phố"],
+      "answer": 1,
+      "explain_vi": "Cả bài nói về việc chuẩn bị trước khi có じしん."
+    },
+    {
+      "prompt_ja": "水は一人一日どのぐらいひつようだと言われていますか。",
+      "prompt_ruby": "水[みず]は一人[ひとり]一日[いちにち]どのぐらいひつようだと言[い]われていますか。",
+      "prompt_vi": "Người ta nói mỗi người một ngày cần bao nhiêu nước?",
+      "choices": ["いちリットル", "にリットル", "さんリットル", "じゅうリットル"],
+      "choices_vi": ["1 lít", "2 lít", "3 lít", "10 lít"],
+      "answer": 2,
+      "explain_vi": "Bài viết 一日に三リットルぐらい (khoảng 3 lít một ngày)."
+    },
+    {
+      "prompt_ja": "なぜたなの上に重いものをおいてはいけませんか。",
+      "prompt_ruby": "なぜたなの上[うえ]に重[おも]いものをおいてはいけませんか。",
+      "prompt_vi": "Vì sao không nên để đồ nặng trên kệ?",
+      "choices": ["みえなくなるから", "かたづけが たいへんだから", "たなが ふるいから", "じしんで おちてきて あぶないから"],
+      "choices_vi": ["Vì sẽ không nhìn thấy", "Vì dọn dẹp vất vả", "Vì kệ đã cũ", "Vì khi động đất nó rơi xuống rất nguy hiểm"],
+      "answer": 3,
+      "explain_vi": "Bài viết 重いものがおいてあると、おちてきてあぶないです."
+    }
+  ],
+  "trang_thai": "nhap",
+  "nguoi_bien_soan": "nháp tự động, chờ tác giả duyệt"
+}

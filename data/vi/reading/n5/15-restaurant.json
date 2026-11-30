@@ -1,0 +1,62 @@
+{
+  "id": "n5-restaurant",
+  "level": "N5",
+  "order": 15,
+  "title": "Ở nhà hàng",
+  "title_ja": "レストランで",
+  "title_ruby": "レストランで",
+  "topic": "ăn uống",
+  "paragraphs": [
+    [
+      { "ja": "今日は ともだちと レストランに 行きました。", "ruby": "今日[きょう]は ともだちと レストランに 行[い]きました。", "vi": "Hôm nay tôi đi nhà hàng với bạn." },
+      { "ja": "わたしは にくが すきですから、ステーキを たのみました。", "ruby": "わたしは にくが すきですから、ステーキを たのみました。", "vi": "Tôi thích thịt nên đã gọi bít tết." },
+      { "ja": "ともだちは さかなの りょうりを たのみました。", "ruby": "ともだちは さかなの りょうりを たのみました。", "vi": "Bạn tôi gọi món cá." },
+      { "ja": "のみものは、わたしは 水、ともだちは おちゃです。", "ruby": "のみものは、わたしは 水[みず]、ともだちは おちゃです。", "vi": "Đồ uống thì tôi uống nước lọc, bạn uống trà." }
+    ],
+    [
+      { "ja": "ステーキは 二千円でした。", "ruby": "ステーキは 二千[にせん]円[えん]でした。", "vi": "Bít tết giá 2.000 yên." },
+      { "ja": "さかなは 千五百円でした。", "ruby": "さかなは 千[せん]五百[ごひゃく]円[えん]でした。", "vi": "Món cá giá 1.500 yên." },
+      { "ja": "とても おいしかったです。", "ruby": "とても おいしかったです。", "vi": "Rất ngon." },
+      { "ja": "ともだちは アイスクリームも 食べたかったですが、おなかが いっぱいでしたから、食べませんでした。", "ruby": "ともだちは アイスクリームも 食[た]べたかったですが、おなかが いっぱいでしたから、食[た]べませんでした。", "vi": "Bạn tôi cũng muốn ăn kem nhưng vì no bụng nên không ăn." }
+    ]
+  ],
+  "glossary": [
+    { "word": "今日", "reading": "きょう", "vi": "hôm nay" },
+    { "word": "水", "reading": "みず", "vi": "nước" },
+    { "word": "円", "reading": "えん", "vi": "yên (tiền Nhật)" },
+    { "word": "千", "reading": "せん", "vi": "nghìn" },
+    { "word": "食べます", "reading": "たべます", "vi": "ăn" },
+    { "word": "たのみます", "reading": "たのみます", "vi": "gọi (món), nhờ" }
+  ],
+  "questions": [
+    {
+      "prompt_ja": "わたしは 何を たのみましたか。",
+      "prompt_ruby": "わたしは 何[なに]を たのみましたか。",
+      "prompt_vi": "Tôi đã gọi món gì?",
+      "choices": ["ステーキ", "さかな", "ラーメン", "カレー"],
+      "choices_vi": ["Bít tết", "Cá", "Mì ramen", "Cà ri"],
+      "answer": 0,
+      "explain_vi": "Câu hai: ステーキを たのみました. Món cá là của bạn."
+    },
+    {
+      "prompt_ja": "ステーキは いくらでしたか。",
+      "prompt_ruby": "ステーキは いくらでしたか。",
+      "prompt_vi": "Bít tết giá bao nhiêu?",
+      "choices": ["にせんえん", "せんごひゃくえん", "せんえん", "さんぜんえん"],
+      "choices_vi": ["2.000 yên", "1.500 yên", "1.000 yên", "3.000 yên"],
+      "answer": 0,
+      "explain_vi": "Bài nói ステーキは 二千円でした. 1.500 yên là giá món cá."
+    },
+    {
+      "prompt_ja": "ともだちは どうして アイスクリームを 食べませんでしたか。",
+      "prompt_ruby": "ともだちは どうして アイスクリームを 食[た]べませんでしたか。",
+      "prompt_vi": "Vì sao bạn không ăn kem?",
+      "choices": ["おなかが いっぱいだったから", "すきじゃ ないから", "たかかったから", "みせに なかったから"],
+      "choices_vi": ["Vì đã no bụng", "Vì không thích", "Vì đắt", "Vì quán không có"],
+      "answer": 0,
+      "explain_vi": "Bạn muốn ăn (食べたかった) nhưng おなかが いっぱいでした."
+    }
+  ],
+  "trang_thai": "nhap",
+  "nguoi_bien_soan": "nháp tự động, chờ tác giả duyệt"
+}

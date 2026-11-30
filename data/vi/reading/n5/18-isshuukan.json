@@ -1,0 +1,62 @@
+{
+  "id": "n5-isshuukan",
+  "level": "N5",
+  "order": 18,
+  "title": "Một tuần của tôi",
+  "title_ja": "わたしの 一しゅうかん",
+  "title_ruby": "わたしの 一[いっ]しゅうかん",
+  "topic": "thời gian biểu",
+  "paragraphs": [
+    [
+      { "ja": "月ようびと 水ようびは 九時から 十二時まで 日本語の じゅぎょうです。", "ruby": "月[げつ]ようびと 水[すい]ようびは 九時[くじ]から 十二時[じゅうにじ]まで 日本語[にほんご]の じゅぎょうです。", "vi": "Thứ Hai và thứ Tư có giờ tiếng Nhật từ chín giờ đến mười hai giờ." },
+      { "ja": "火ようびと 木ようびは 学校が 休みです。", "ruby": "火[か]ようびと 木[もく]ようびは 学校[がっこう]が 休[やす]みです。", "vi": "Thứ Ba và thứ Năm trường nghỉ." },
+      { "ja": "火ようびと 木ようびの ごごは アルバイトを します。", "ruby": "火[か]ようびと 木[もく]ようびの ごごは アルバイトを します。", "vi": "Chiều thứ Ba và thứ Năm tôi đi làm thêm." },
+      { "ja": "コンビニで 四時から 八時まで はたらきます。", "ruby": "コンビニで 四時[よじ]から 八時[はちじ]まで はたらきます。", "vi": "Tôi làm ở cửa hàng tiện lợi từ bốn giờ đến tám giờ." }
+    ],
+    [
+      { "ja": "金ようびは ともだちと としょかんで べんきょうします。", "ruby": "金[きん]ようびは ともだちと としょかんで べんきょうします。", "vi": "Thứ Sáu tôi học ở thư viện với bạn." },
+      { "ja": "土ようびと 日ようびは アルバイトが ありません。", "ruby": "土[ど]ようびと 日[にち]ようびは アルバイトが ありません。", "vi": "Thứ Bảy và Chủ nhật tôi không đi làm thêm." },
+      { "ja": "土ようびは うちで ゆっくり やすみます。", "ruby": "土[ど]ようびは うちで ゆっくり やすみます。", "vi": "Thứ Bảy tôi nghỉ ngơi thong thả ở nhà." },
+      { "ja": "日ようびは ともだちと かいものに 行きます。", "ruby": "日[にち]ようびは ともだちと かいものに 行[い]きます。", "vi": "Chủ nhật tôi đi mua sắm với bạn." }
+    ]
+  ],
+  "glossary": [
+    { "word": "日本語", "reading": "にほんご", "vi": "tiếng Nhật" },
+    { "word": "学校", "reading": "がっこう", "vi": "trường học" },
+    { "word": "休み", "reading": "やすみ", "vi": "ngày nghỉ" },
+    { "word": "八時", "reading": "はちじ", "vi": "tám giờ" },
+    { "word": "土ようび", "reading": "どようび", "vi": "thứ Bảy" },
+    { "word": "アルバイト", "reading": "アルバイト", "vi": "việc làm thêm" }
+  ],
+  "questions": [
+    {
+      "prompt_ja": "この 人は どんな 人ですか。",
+      "prompt_ruby": "この 人[ひと]は どんな 人[ひと]ですか。",
+      "prompt_vi": "Người này là người như thế nào?",
+      "choices": ["がくせいで、アルバイトも して いる", "かいしゃいんで、がっこうに いく", "せんせいで、コンビニに いく", "なにも して いない"],
+      "choices_vi": ["Là học sinh và có làm thêm", "Là nhân viên công ty và đi học", "Là giáo viên và đến cửa hàng tiện lợi", "Không làm gì cả"],
+      "answer": 0,
+      "explain_vi": "Người này có じゅぎょう ở 学校 và làm アルバイト ở コンビニ."
+    },
+    {
+      "prompt_ja": "コンビニの アルバイトは 何時までですか。",
+      "prompt_ruby": "コンビニの アルバイトは 何時[なんじ]までですか。",
+      "prompt_vi": "Việc làm thêm ở cửa hàng tiện lợi đến mấy giờ?",
+      "choices": ["よじ", "はちじ", "ろくじ", "じゅうじ"],
+      "choices_vi": ["4 giờ", "8 giờ", "6 giờ", "10 giờ"],
+      "answer": 1,
+      "explain_vi": "四時から 八時まで: làm đến 8 giờ. 4 giờ là giờ bắt đầu."
+    },
+    {
+      "prompt_ja": "うちで ゆっくり やすむ 日は 何ようびですか。",
+      "prompt_ruby": "うちで ゆっくり やすむ 日[ひ]は 何[なん]ようびですか。",
+      "prompt_vi": "Ngày nào nghỉ ngơi thong thả ở nhà?",
+      "choices": ["どようび", "にちようび", "きんようび", "すいようび"],
+      "choices_vi": ["Thứ Bảy", "Chủ nhật", "Thứ Sáu", "Thứ Tư"],
+      "answer": 0,
+      "explain_vi": "土ようびは うちで ゆっくり やすみます. Chủ nhật đi mua sắm, thứ Sáu học ở thư viện, thứ Tư có giờ học."
+    }
+  ],
+  "trang_thai": "nhap",
+  "nguoi_bien_soan": "nháp tự động, chờ tác giả duyệt"
+}

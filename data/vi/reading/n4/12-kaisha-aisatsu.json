@@ -1,0 +1,66 @@
+{
+  "id": "n4-kaisha-aisatsu",
+  "level": "N4",
+  "order": 12,
+  "title": "Ở công ty mới",
+  "title_ja": "新しい会社で",
+  "title_ruby": "新[あたら]しい会社[かいしゃ]で",
+  "topic": "công việc",
+  "paragraphs": [
+    [
+      { "ja": "みなさん、おはようございます。", "ruby": "みなさん、おはようございます。", "vi": "Chào buổi sáng mọi người." },
+      { "ja": "今日からこの会社ではたらくことになりました、グエンです。", "ruby": "今日[きょう]からこの会社[かいしゃ]ではたらくことになりました、グエンです。", "vi": "Tôi là Nguyễn, từ hôm nay sẽ làm việc tại công ty này." },
+      { "ja": "ベトナムのハノイから来ました。", "ruby": "ベトナムのハノイから来[き]ました。", "vi": "Tôi đến từ Hà Nội, Việt Nam." }
+    ],
+    [
+      { "ja": "日本には三年前に来ました。", "ruby": "日本[にほん]には三年前[さんねんまえ]に来[き]ました。", "vi": "Tôi đến Nhật Bản cách đây ba năm." },
+      { "ja": "大学で日本語を勉強しました。", "ruby": "大学[だいがく]で日本語[にほんご]を勉強[べんきょう]しました。", "vi": "Tôi đã học tiếng Nhật ở đại học." },
+      { "ja": "仕事はまだよくわかりませんが、早くおぼえたいと思っています。", "ruby": "仕事[しごと]はまだよくわかりませんが、早[はや]くおぼえたいと思[おも]っています。", "vi": "Tôi vẫn chưa hiểu rõ công việc, nhưng muốn sớm nắm được." }
+    ],
+    [
+      { "ja": "わからないことがあったら、すぐに質問してもいいでしょうか。", "ruby": "わからないことがあったら、すぐに質問[しつもん]してもいいでしょうか。", "vi": "Nếu có điều chưa hiểu, tôi có thể hỏi ngay được không ạ?" },
+      { "ja": "しゅみはサッカーで、休みの日にはよく友だちとやっています。", "ruby": "しゅみはサッカーで、休[やす]みの日[ひ]にはよく友[とも]だちとやっています。", "vi": "Sở thích của tôi là bóng đá, ngày nghỉ tôi hay chơi với bạn bè." },
+      { "ja": "せんぱいたちに、いろいろ教えていただきたいです。", "ruby": "せんぱいたちに、いろいろ教[おし]えていただきたいです。", "vi": "Tôi muốn được các anh chị đi trước chỉ dạy nhiều điều." },
+      { "ja": "どうぞよろしくおねがいします。", "ruby": "どうぞよろしくおねがいします。", "vi": "Rất mong được mọi người giúp đỡ." }
+    ]
+  ],
+  "glossary": [
+    { "word": "会社", "reading": "かいしゃ", "vi": "công ty" },
+    { "word": "はたらく", "reading": "はたらく", "vi": "làm việc" },
+    { "word": "勉強", "reading": "べんきょう", "vi": "học tập" },
+    { "word": "仕事", "reading": "しごと", "vi": "công việc" },
+    { "word": "質問", "reading": "しつもん", "vi": "câu hỏi, hỏi" },
+    { "word": "教える", "reading": "おしえる", "vi": "dạy, chỉ bảo" }
+  ],
+  "questions": [
+    {
+      "prompt_ja": "この人はどんな人ですか。",
+      "prompt_ruby": "この人[ひと]はどんな人[ひと]ですか。",
+      "prompt_vi": "Người này là người như thế nào?",
+      "choices": ["あたらしい しゃいん", "ふるい せんせい", "がっこうの がくせい", "おきゃくさん"],
+      "choices_vi": ["Nhân viên mới", "Giáo viên lâu năm", "Học sinh của trường", "Khách hàng"],
+      "answer": 0,
+      "explain_vi": "Người này nói 今日からこの会社ではたらくことになりました (từ hôm nay làm việc ở công ty này)."
+    },
+    {
+      "prompt_ja": "この人は日本に来て、何年ですか。",
+      "prompt_ruby": "この人[ひと]は日本[にほん]に来[き]て、何年[なんねん]ですか。",
+      "prompt_vi": "Người này đến Nhật được mấy năm rồi?",
+      "choices": ["いちねん", "にねん", "さんねん", "よねん"],
+      "choices_vi": ["1 năm", "2 năm", "3 năm", "4 năm"],
+      "answer": 2,
+      "explain_vi": "Bài nói 三年前に来ました (đến cách đây ba năm)."
+    },
+    {
+      "prompt_ja": "この人はなぜ「質問してもいいでしょうか」と言いましたか。",
+      "prompt_ruby": "この人[ひと]はなぜ「質問[しつもん]してもいいでしょうか」と言[い]いましたか。",
+      "prompt_vi": "Vì sao người này nói 「質問してもいいでしょうか」?",
+      "choices": ["しごとが きらいだから", "にほんごが じょうずだから", "しごとが まだ よく わからないから", "もう やめたいから"],
+      "choices_vi": ["Vì ghét công việc", "Vì giỏi tiếng Nhật", "Vì chưa hiểu rõ công việc", "Vì muốn nghỉ việc"],
+      "answer": 2,
+      "explain_vi": "Người này nói 仕事はまだよくわかりません nên muốn hỏi khi có điều chưa hiểu."
+    }
+  ],
+  "trang_thai": "nhap",
+  "nguoi_bien_soan": "nháp tự động, chờ tác giả duyệt"
+}

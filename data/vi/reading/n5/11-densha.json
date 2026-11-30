@@ -1,0 +1,62 @@
+{
+  "id": "n5-densha",
+  "level": "N5",
+  "order": 11,
+  "title": "Đi tàu điện đến trường",
+  "title_ja": "電車で 学校へ",
+  "title_ruby": "電車[でんしゃ]で 学校[がっこう]へ",
+  "topic": "đi lại",
+  "paragraphs": [
+    [
+      { "ja": "わたしは まいあさ 電車で 学校へ 行きます。", "ruby": "わたしは まいあさ 電車[でんしゃ]で 学校[がっこう]へ 行[い]きます。", "vi": "Mỗi sáng tôi đi tàu điện đến trường." },
+      { "ja": "うちから えきまで じゅっぷん あるきます。", "ruby": "うちから えきまで じゅっぷん あるきます。", "vi": "Từ nhà đến ga tôi đi bộ mười phút." },
+      { "ja": "電車は 八時に 来ます。", "ruby": "電車[でんしゃ]は 八時[はちじ]に 来[き]ます。", "vi": "Tàu đến lúc tám giờ." },
+      { "ja": "電車の 中は いつも 人が たくさん います。", "ruby": "電車[でんしゃ]の 中[なか]は いつも 人[ひと]が たくさん います。", "vi": "Trong tàu lúc nào cũng có rất nhiều người." }
+    ],
+    [
+      { "ja": "きのうは 雨でした。", "ruby": "きのうは 雨[あめ]でした。", "vi": "Hôm qua trời mưa." },
+      { "ja": "雨で 電車が おくれました。", "ruby": "雨[あめ]で 電車[でんしゃ]が おくれました。", "vi": "Vì mưa nên tàu bị trễ." },
+      { "ja": "それで 学校に おくれました。", "ruby": "それで 学校[がっこう]に おくれました。", "vi": "Vì thế tôi đến trường trễ." },
+      { "ja": "今日は 電車の 中で 本を 読みました。", "ruby": "今日[きょう]は 電車[でんしゃ]の 中[なか]で 本[ほん]を 読[よ]みました。", "vi": "Hôm nay tôi đọc sách trong tàu." }
+    ]
+  ],
+  "glossary": [
+    { "word": "電車", "reading": "でんしゃ", "vi": "tàu điện" },
+    { "word": "学校", "reading": "がっこう", "vi": "trường học" },
+    { "word": "来ます", "reading": "きます", "vi": "đến" },
+    { "word": "中", "reading": "なか", "vi": "bên trong" },
+    { "word": "雨", "reading": "あめ", "vi": "mưa" },
+    { "word": "おくれます", "reading": "おくれます", "vi": "trễ, muộn" }
+  ],
+  "questions": [
+    {
+      "prompt_ja": "この 人は 何で 学校へ 行きますか。",
+      "prompt_ruby": "この 人[ひと]は 何[なに]で 学校[がっこう]へ 行[い]きますか。",
+      "prompt_vi": "Người này đi đến trường bằng gì?",
+      "choices": ["でんしゃ", "バス", "じてんしゃ", "くるま"],
+      "choices_vi": ["Tàu điện", "Xe buýt", "Xe đạp", "Ô tô"],
+      "answer": 0,
+      "explain_vi": "Câu đầu: 電車で 学校へ 行きます."
+    },
+    {
+      "prompt_ja": "電車は 何時に 来ますか。",
+      "prompt_ruby": "電車[でんしゃ]は 何時[なんじ]に 来[き]ますか。",
+      "prompt_vi": "Tàu đến lúc mấy giờ?",
+      "choices": ["ろくじ", "しちじ", "はちじ", "くじ"],
+      "choices_vi": ["6 giờ", "7 giờ", "8 giờ", "9 giờ"],
+      "answer": 2,
+      "explain_vi": "Bài nói 電車は 八時に 来ます (8 giờ)."
+    },
+    {
+      "prompt_ja": "きのう 学校に おくれたのは なぜですか。",
+      "prompt_ruby": "きのう 学校[がっこう]に おくれたのは なぜですか。",
+      "prompt_vi": "Vì sao hôm qua đến trường trễ?",
+      "choices": ["ねぼうしたから", "でんしゃが おくれたから", "えきが とおいから", "くるまが こわれたから"],
+      "choices_vi": ["Vì ngủ quên", "Vì tàu điện bị trễ", "Vì ga ở xa", "Vì xe hơi hỏng"],
+      "answer": 1,
+      "explain_vi": "Bài nói 雨で 電車が おくれました, nên tôi đến trường trễ."
+    }
+  ],
+  "trang_thai": "nhap",
+  "nguoi_bien_soan": "nháp tự động, chờ tác giả duyệt"
+}

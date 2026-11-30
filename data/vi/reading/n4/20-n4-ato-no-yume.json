@@ -1,0 +1,66 @@
+{
+  "id": "n4-n4-ato-no-yume",
+  "level": "N4",
+  "order": 20,
+  "title": "Điều tôi muốn làm sau khi đỗ N4",
+  "title_ja": "N4のあとで",
+  "title_ruby": "N4のあとで",
+  "topic": "bản thân",
+  "paragraphs": [
+    [
+      { "ja": "十二月に日本語のしけんがあります。", "ruby": "十二月[じゅうにがつ]に日本語[にほんご]のしけんがあります。", "vi": "Tháng 12 có kỳ thi tiếng Nhật." },
+      { "ja": "もしN4にうかったら、したいことがたくさんあります。", "ruby": "もしN4にうかったら、したいことがたくさんあります。", "vi": "Nếu đỗ N4, tôi có nhiều điều muốn làm." }
+    ],
+    [
+      { "ja": "まず、日本人の友だちと、日本語だけで話してみたいです。", "ruby": "まず、日本人[にほんじん]の友[とも]だちと、日本語[にほんご]だけで話[はな]してみたいです。", "vi": "Trước hết, tôi muốn thử chỉ nói tiếng Nhật với bạn người Nhật." },
+      { "ja": "今はよく英語で話してしまうからです。", "ruby": "今[いま]はよく英語[えいご]で話[はな]してしまうからです。", "vi": "Vì hiện giờ tôi hay lỡ nói bằng tiếng Anh." },
+      { "ja": "つぎに、日本語で書かれたやさしい本を一さつ読んでみたいです。", "ruby": "つぎに、日本語[にほんご]で書[か]かれたやさしい本[ほん]を一[いっ]さつ読[よ]んでみたいです。", "vi": "Tiếp theo, tôi muốn thử đọc một cuốn sách dễ viết bằng tiếng Nhật." },
+      { "ja": "そして、アルバイトを始めたいです。", "ruby": "そして、アルバイトを始[はじ]めたいです。", "vi": "Và tôi muốn bắt đầu đi làm thêm." },
+      { "ja": "レストランではたらけば、おきゃくさんと話すれんしゅうができます。", "ruby": "レストランではたらけば、おきゃくさんと話[はな]すれんしゅうができます。", "vi": "Nếu làm ở nhà hàng thì có thể luyện nói chuyện với khách." }
+    ],
+    [
+      { "ja": "来年の七月には、N3のしけんをうけようと思っています。", "ruby": "来年[らいねん]の七月[しちがつ]には、N3のしけんをうけようと思[おも]っています。", "vi": "Tháng 7 năm sau, tôi định thi N3." },
+      { "ja": "いつか、日本の会社で仕事をするのがゆめです。", "ruby": "いつか、日本[にほん]の会社[かいしゃ]で仕事[しごと]をするのがゆめです。", "vi": "Có ngày làm việc ở công ty Nhật là ước mơ của tôi." },
+      { "ja": "そのために、毎日少しずつ勉強をつづけます。", "ruby": "そのために、毎日[まいにち]少[すこ]しずつ勉強[べんきょう]をつづけます。", "vi": "Vì thế, mỗi ngày tôi sẽ tiếp tục học từng chút một." }
+    ]
+  ],
+  "glossary": [
+    { "word": "日本語", "reading": "にほんご", "vi": "tiếng Nhật" },
+    { "word": "英語", "reading": "えいご", "vi": "tiếng Anh" },
+    { "word": "始める", "reading": "はじめる", "vi": "bắt đầu" },
+    { "word": "来年", "reading": "らいねん", "vi": "năm sau" },
+    { "word": "会社", "reading": "かいしゃ", "vi": "công ty" },
+    { "word": "毎日", "reading": "まいにち", "vi": "mỗi ngày" }
+  ],
+  "questions": [
+    {
+      "prompt_ja": "十二月に何がありますか。",
+      "prompt_ruby": "十二月[じゅうにがつ]に何[なに]がありますか。",
+      "prompt_vi": "Tháng 12 có gì?",
+      "choices": ["りょこう", "クリスマスの パーティー", "ひっこし", "にほんごの しけん"],
+      "choices_vi": ["Chuyến du lịch", "Tiệc Giáng sinh", "Chuyển nhà", "Kỳ thi tiếng Nhật"],
+      "answer": 3,
+      "explain_vi": "Câu đầu bài viết 十二月に日本語のしけんがあります (tháng 12 có kỳ thi tiếng Nhật)."
+    },
+    {
+      "prompt_ja": "この人は来年の七月に何をしようと思っていますか。",
+      "prompt_ruby": "この人[ひと]は来年[らいねん]の七月[しちがつ]に何[なに]をしようと思[おも]っていますか。",
+      "prompt_vi": "Tháng 7 năm sau người này định làm gì?",
+      "choices": ["にほんを はなれる", "N3の しけんを うける", "がっこうを やめる", "けっこんする"],
+      "choices_vi": ["Rời Nhật Bản", "Thi N3", "Nghỉ học", "Kết hôn"],
+      "answer": 1,
+      "explain_vi": "Bài viết 来年の七月には、N3のしけんをうけようと思っています."
+    },
+    {
+      "prompt_ja": "この人はなぜ日本人の友だちと日本語だけで話したいですか。",
+      "prompt_ruby": "この人[ひと]はなぜ日本人[にほんじん]の友[とも]だちと日本語[にほんご]だけで話[はな]したいですか。",
+      "prompt_vi": "Vì sao người này muốn chỉ nói tiếng Nhật với bạn người Nhật?",
+      "choices": ["にほんごが きらいだから", "えいごが わからないから", "いま よく えいごで はなして しまうから", "ともだちが おこるから"],
+      "choices_vi": ["Vì ghét tiếng Nhật", "Vì không hiểu tiếng Anh", "Vì hiện giờ hay lỡ nói bằng tiếng Anh", "Vì bạn sẽ giận"],
+      "answer": 2,
+      "explain_vi": "Bài viết 今はよく英語で話してしまうからです."
+    }
+  ],
+  "trang_thai": "nhap",
+  "nguoi_bien_soan": "nháp tự động, chờ tác giả duyệt"
+}

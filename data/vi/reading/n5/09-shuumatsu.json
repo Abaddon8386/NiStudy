@@ -1,0 +1,61 @@
+{
+  "id": "n5-shuumatsu",
+  "level": "N5",
+  "order": 9,
+  "title": "Cuối tuần của tôi",
+  "title_ja": "しゅうまつの にっき",
+  "title_ruby": "しゅうまつの にっき",
+  "topic": "nhật ký",
+  "paragraphs": [
+    [
+      { "ja": "土よう日は 友だちと 山に 行きました。", "ruby": "土[ど]よう日[び]は 友[とも]だちと 山[やま]に 行[い]きました。", "vi": "Thứ Bảy tôi đã đi núi với bạn." },
+      { "ja": "天気は よかったです。", "ruby": "天気[てんき]は よかったです。", "vi": "Thời tiết đã đẹp." },
+      { "ja": "山の 上で おべんとうを 食べました。", "ruby": "山[やま]の 上[うえ]で おべんとうを 食[た]べました。", "vi": "Chúng tôi đã ăn cơm hộp trên đỉnh núi." },
+      { "ja": "しゃしんも たくさん とりました。", "ruby": "しゃしんも たくさん とりました。", "vi": "Chúng tôi cũng đã chụp rất nhiều ảnh." }
+    ],
+    [
+      { "ja": "日よう日は 雨でした。", "ruby": "日[にち]よう日[び]は 雨[あめ]でした。", "vi": "Chủ Nhật trời mưa." },
+      { "ja": "だから、 どこへも 行きませんでした。", "ruby": "だから、 どこへも 行[い]きませんでした。", "vi": "Vì vậy tôi đã không đi đâu cả." },
+      { "ja": "うちで 本を 読みました。", "ruby": "うちで 本[ほん]を 読[よ]みました。", "vi": "Tôi đã đọc sách ở nhà." },
+      { "ja": "そして、 母に 電話を しました。", "ruby": "そして、 母[はは]に 電話[でんわ]を しました。", "vi": "Rồi tôi đã gọi điện cho mẹ." }
+    ]
+  ],
+  "glossary": [
+    { "word": "山", "reading": "やま", "vi": "núi" },
+    { "word": "天気", "reading": "てんき", "vi": "thời tiết" },
+    { "word": "雨", "reading": "あめ", "vi": "mưa" },
+    { "word": "読む", "reading": "よむ", "vi": "đọc" },
+    { "word": "電話", "reading": "でんわ", "vi": "điện thoại, cuộc gọi" }
+  ],
+  "questions": [
+    {
+      "prompt_ja": "この 人は 土よう日に 何を しましたか。",
+      "prompt_ruby": "この 人[ひと]は 土[ど]よう日[び]に 何[なに]を しましたか。",
+      "prompt_vi": "Thứ Bảy người này đã làm gì?",
+      "choices": ["やまに いきました", "うみに いきました", "えいがを みました", "かいものを しました"],
+      "choices_vi": ["Đi núi", "Đi biển", "Xem phim", "Đi mua sắm"],
+      "answer": 0,
+      "explain_vi": "Bài viết 土よう日は 友だちと 山に 行きました."
+    },
+    {
+      "prompt_ja": "山の 上で 何を 食べましたか。",
+      "prompt_ruby": "山[やま]の 上[うえ]で 何[なに]を 食[た]べましたか。",
+      "prompt_vi": "Họ đã ăn gì trên đỉnh núi?",
+      "choices": ["おべんとう", "ラーメン", "すし", "パン"],
+      "choices_vi": ["Cơm hộp", "Ramen", "Sushi", "Bánh mì"],
+      "answer": 0,
+      "explain_vi": "Bài viết 山の 上で おべんとうを 食べました."
+    },
+    {
+      "prompt_ja": "どうして 日よう日は どこへも 行きませんでしたか。",
+      "prompt_ruby": "どうして 日[にち]よう日[び]は どこへも 行[い]きませんでしたか。",
+      "prompt_vi": "Vì sao Chủ Nhật người này không đi đâu cả?",
+      "choices": ["あめだったから", "ひまだったから", "おかねが なかったから", "びょうきだったから"],
+      "choices_vi": ["Vì trời mưa", "Vì rảnh rỗi", "Vì không có tiền", "Vì bị ốm"],
+      "answer": 0,
+      "explain_vi": "Bài viết 日よう日は 雨でした。 だから、 どこへも 行きませんでした."
+    }
+  ],
+  "trang_thai": "nhap",
+  "nguoi_bien_soan": "nháp tự động, chờ tác giả duyệt"
+}

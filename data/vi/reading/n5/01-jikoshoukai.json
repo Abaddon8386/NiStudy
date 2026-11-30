@@ -1,0 +1,61 @@
+{
+  "id": "n5-jikoshoukai",
+  "level": "N5",
+  "order": 1,
+  "title": "Tự giới thiệu",
+  "title_ja": "わたしの 名前",
+  "title_ruby": "わたしの 名前[なまえ]",
+  "topic": "bản thân",
+  "paragraphs": [
+    [
+      { "ja": "はじめまして。", "ruby": "はじめまして。", "vi": "Xin chào (lần đầu gặp)." },
+      { "ja": "わたしは グエン・ミンです。", "ruby": "わたしは グエン・ミンです。", "vi": "Tôi là Nguyễn Minh." },
+      { "ja": "ベトナムの ハノイから 来ました。", "ruby": "ベトナムの ハノイから 来[き]ました。", "vi": "Tôi đến từ Hà Nội, Việt Nam." },
+      { "ja": "十九さいです。", "ruby": "十九[じゅうきゅう]さいです。", "vi": "Tôi 19 tuổi." }
+    ],
+    [
+      { "ja": "今 とうきょうの 大学で 日本語を べんきょうして います。", "ruby": "今[いま] とうきょうの 大学[だいがく]で 日本語[にほんご]を べんきょうして います。", "vi": "Bây giờ tôi đang học tiếng Nhật ở một trường đại học tại Tokyo." },
+      { "ja": "しゅみは サッカーです。", "ruby": "しゅみは サッカーです。", "vi": "Sở thích của tôi là bóng đá." },
+      { "ja": "友だちと サッカーを します。", "ruby": "友[とも]だちと サッカーを します。", "vi": "Tôi chơi bóng đá với bạn bè." },
+      { "ja": "どうぞ よろしく おねがいします。", "ruby": "どうぞ よろしく おねがいします。", "vi": "Rất mong được giúp đỡ." }
+    ]
+  ],
+  "glossary": [
+    { "word": "名前", "reading": "なまえ", "vi": "tên" },
+    { "word": "日本語", "reading": "にほんご", "vi": "tiếng Nhật" },
+    { "word": "大学", "reading": "だいがく", "vi": "đại học" },
+    { "word": "友だち", "reading": "ともだち", "vi": "bạn bè" },
+    { "word": "しゅみ", "reading": "しゅみ", "vi": "sở thích" }
+  ],
+  "questions": [
+    {
+      "prompt_ja": "この 人は どこから 来ましたか。",
+      "prompt_ruby": "この 人[ひと]は どこから 来[き]ましたか。",
+      "prompt_vi": "Người này đến từ đâu?",
+      "choices": ["ベトナム", "にほん", "ちゅうごく", "かんこく"],
+      "choices_vi": ["Việt Nam", "Nhật Bản", "Trung Quốc", "Hàn Quốc"],
+      "answer": 0,
+      "explain_vi": "Câu thứ ba nói ベトナムの ハノイから 来ました (đến từ Hà Nội, Việt Nam)."
+    },
+    {
+      "prompt_ja": "この 人は 何さいですか。",
+      "prompt_ruby": "この 人[ひと]は 何[なん]さいですか。",
+      "prompt_vi": "Người này bao nhiêu tuổi?",
+      "choices": ["じゅうはちさい", "じゅうきゅうさい", "にじゅっさい", "にじゅういっさい"],
+      "choices_vi": ["18 tuổi", "19 tuổi", "20 tuổi", "21 tuổi"],
+      "answer": 1,
+      "explain_vi": "Bài viết 十九さいです (19 tuổi)."
+    },
+    {
+      "prompt_ja": "この 人は 今 何を して いますか。",
+      "prompt_ruby": "この 人[ひと]は 今[いま] 何[なに]を して いますか。",
+      "prompt_vi": "Hiện giờ người này đang làm gì?",
+      "choices": ["だいがくで にほんごを べんきょうして います", "かいしゃで はたらいて います", "うちで ねて います", "サッカーの しあいを して います"],
+      "choices_vi": ["Đang học tiếng Nhật ở đại học", "Đang làm việc ở công ty", "Đang ngủ ở nhà", "Đang thi đấu bóng đá"],
+      "answer": 0,
+      "explain_vi": "Bài viết 大学で 日本語を べんきょうして います. Bóng đá chỉ là sở thích."
+    }
+  ],
+  "trang_thai": "nhap",
+  "nguoi_bien_soan": "nháp tự động, chờ tác giả duyệt"
+}

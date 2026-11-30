@@ -1,0 +1,66 @@
+{
+  "id": "n4-hokkaido-ryokou",
+  "level": "N4",
+  "order": 16,
+  "title": "Kế hoạch du lịch Hokkaido",
+  "title_ja": "北海道の旅行",
+  "title_ruby": "北海道[ほっかいどう]の旅行[りょこう]",
+  "topic": "du lịch",
+  "paragraphs": [
+    [
+      { "ja": "来月、友だちと北海道へ旅行に行きます。", "ruby": "来月[らいげつ]、友[とも]だちと北海道[ほっかいどう]へ旅行[りょこう]に行[い]きます。", "vi": "Tháng sau, tôi sẽ đi du lịch Hokkaido với bạn." },
+      { "ja": "十二月の北海道は、とてもさむいそうです。", "ruby": "十二月[じゅうにがつ]の北海道[ほっかいどう]は、とてもさむいそうです。", "vi": "Nghe nói Hokkaido tháng 12 rất lạnh." },
+      { "ja": "ゆきもたくさんあるらしいので、あたたかい服を買いました。", "ruby": "ゆきもたくさんあるらしいので、あたたかい服[ふく]を買[か]いました。", "vi": "Hình như cũng có nhiều tuyết nên tôi đã mua quần áo ấm." }
+    ],
+    [
+      { "ja": "一日目は、ひこうきでさっぽろに行きます。", "ruby": "一日目[いちにちめ]は、ひこうきでさっぽろに行[い]きます。", "vi": "Ngày đầu, tôi đi máy bay đến Sapporo." },
+      { "ja": "ホテルににもつをおいてから、いちばで海の魚を食べるつもりです。", "ruby": "ホテルににもつをおいてから、いちばで海[うみ]の魚[さかな]を食[た]べるつもりです。", "vi": "Sau khi để hành lý ở khách sạn, tôi định ăn cá biển ở chợ." },
+      { "ja": "二日目は、電車で小さい町に行って、おんせんに入ります。", "ruby": "二日目[ふつかめ]は、電車[でんしゃ]で小[ちい]さい町[まち]に行[い]って、おんせんに入[はい]ります。", "vi": "Ngày thứ hai, tôi đi tàu đến một thị trấn nhỏ rồi ngâm suối nước nóng." },
+      { "ja": "その町には古い駅があって、写真をとるのが楽しみです。", "ruby": "その町[まち]には古[ふる]い駅[えき]があって、写真[しゃしん]をとるのが楽[たの]しみです。", "vi": "Thị trấn đó có một nhà ga cũ, tôi rất mong được chụp ảnh." }
+    ],
+    [
+      { "ja": "三日目は、朝早く起きて、海の見えるレストランで朝ごはんを食べたいです。", "ruby": "三日目[みっかめ]は、朝[あさ]早[はや]く起[お]きて、海[うみ]の見[み]えるレストランで朝[あさ]ごはんを食[た]べたいです。", "vi": "Ngày thứ ba, tôi muốn dậy sớm ăn sáng ở nhà hàng nhìn ra biển." },
+      { "ja": "帰る前に、おみやげを買わなければなりません。", "ruby": "帰[かえ]る前[まえ]に、おみやげを買[か]わなければなりません。", "vi": "Trước khi về, tôi phải mua quà." },
+      { "ja": "母におかしを、父に魚を買ってあげるつもりです。", "ruby": "母[はは]におかしを、父[ちち]に魚[さかな]を買[か]ってあげるつもりです。", "vi": "Tôi định mua bánh kẹo cho mẹ và cá cho bố." }
+    ]
+  ],
+  "glossary": [
+    { "word": "旅行", "reading": "りょこう", "vi": "du lịch" },
+    { "word": "服", "reading": "ふく", "vi": "quần áo" },
+    { "word": "電車", "reading": "でんしゃ", "vi": "tàu điện" },
+    { "word": "町", "reading": "まち", "vi": "thị trấn, phố" },
+    { "word": "楽しみ", "reading": "たのしみ", "vi": "niềm mong đợi" },
+    { "word": "おみやげ", "reading": "おみやげ", "vi": "quà mang về" }
+  ],
+  "questions": [
+    {
+      "prompt_ja": "このぶんしょうは何についてですか。",
+      "prompt_ruby": "このぶんしょうは何[なに]についてですか。",
+      "prompt_vi": "Bài văn này nói về điều gì?",
+      "choices": ["うちでの けいかく", "べんきょうの けいかく", "とうきょうの ふゆの はなし", "りょこうの けいかく"],
+      "choices_vi": ["Kế hoạch ở nhà", "Kế hoạch học", "Chuyện mùa đông ở Tokyo", "Kế hoạch du lịch"],
+      "answer": 3,
+      "explain_vi": "Bài kể kế hoạch từng ngày của chuyến đi Hokkaido."
+    },
+    {
+      "prompt_ja": "二日目に何をしますか。",
+      "prompt_ruby": "二日目[ふつかめ]に何[なに]をしますか。",
+      "prompt_vi": "Ngày thứ hai làm gì?",
+      "choices": ["おんせんに はいる", "さかなを たべに いちばへ いく", "おみやげを かう", "ひこうきに のる"],
+      "choices_vi": ["Ngâm suối nước nóng", "Ra chợ ăn cá", "Mua quà", "Đi máy bay"],
+      "answer": 0,
+      "explain_vi": "Ngày thứ hai: 小さい町に行って、おんせんに入ります. Chợ và máy bay là ngày đầu."
+    },
+    {
+      "prompt_ja": "この人はなぜあたたかい服を買いましたか。",
+      "prompt_ruby": "この人[ひと]はなぜあたたかい服[ふく]を買[か]いましたか。",
+      "prompt_vi": "Vì sao người này mua quần áo ấm?",
+      "choices": ["ふくが やすかったから", "ともだちに もらったから", "さむくて ゆきも あるらしいから", "かいしゃで ひつようだから"],
+      "choices_vi": ["Vì quần áo rẻ", "Vì được bạn tặng", "Vì trời lạnh và hình như có tuyết", "Vì cần cho công ty"],
+      "answer": 2,
+      "explain_vi": "Bài viết とてもさむいそうです và ゆきもたくさんあるらしいので."
+    }
+  ],
+  "trang_thai": "nhap",
+  "nguoi_bien_soan": "nháp tự động, chờ tác giả duyệt"
+}

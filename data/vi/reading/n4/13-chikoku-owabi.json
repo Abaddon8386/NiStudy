@@ -1,0 +1,64 @@
+{
+  "id": "n4-chikoku-owabi",
+  "level": "N4",
+  "order": 13,
+  "title": "Xin lỗi vì đến muộn",
+  "title_ja": "おくれてすみません",
+  "title_ruby": "おくれてすみません",
+  "topic": "tin nhắn",
+  "paragraphs": [
+    [
+      { "ja": "たなかさん、おはようございます。", "ruby": "たなかさん、おはようございます。", "vi": "Chào buổi sáng anh Tanaka." },
+      { "ja": "すみません、今日はやくそくの時間におくれます。", "ruby": "すみません、今日[きょう]はやくそくの時間[じかん]におくれます。", "vi": "Xin lỗi, hôm nay tôi sẽ đến trễ giờ hẹn." },
+      { "ja": "朝、電車が止まってしまいました。", "ruby": "朝[あさ]、電車[でんしゃ]が止[と]まってしまいました。", "vi": "Sáng nay tàu điện bị dừng mất rồi." },
+      { "ja": "駅でじこがあったそうです。", "ruby": "駅[えき]でじこがあったそうです。", "vi": "Nghe nói có tai nạn ở ga." },
+      { "ja": "今、駅の近くでバスを待っています。", "ruby": "今[いま]、駅[えき]の近[ちか]くでバスを待[ま]っています。", "vi": "Bây giờ tôi đang đợi xe buýt gần ga." }
+    ],
+    [
+      { "ja": "たぶん、十時半ごろに着くと思います。", "ruby": "たぶん、十時半[じゅうじはん]ごろに着[つ]くと思[おも]います。", "vi": "Có lẽ khoảng 10 giờ rưỡi tôi sẽ đến nơi." },
+      { "ja": "先に店に入っていてください。", "ruby": "先[さき]に店[みせ]に入[はい]っていてください。", "vi": "Anh cứ vào quán trước nhé." },
+      { "ja": "もし電車が動いたら、もっと早く行けるかもしれません。", "ruby": "もし電車[でんしゃ]が動[うご]いたら、もっと早[はや]く行[い]けるかもしれません。", "vi": "Nếu tàu chạy lại, có thể tôi sẽ đến sớm hơn." },
+      { "ja": "また、れんらくします。", "ruby": "また、れんらくします。", "vi": "Tôi sẽ liên lạc lại." },
+      { "ja": "ほんとうにごめんなさい。", "ruby": "ほんとうにごめんなさい。", "vi": "Thật sự xin lỗi anh." }
+    ]
+  ],
+  "glossary": [
+    { "word": "止まる", "reading": "とまる", "vi": "dừng lại" },
+    { "word": "待つ", "reading": "まつ", "vi": "đợi, chờ" },
+    { "word": "着く", "reading": "つく", "vi": "đến nơi" },
+    { "word": "動く", "reading": "うごく", "vi": "chuyển động, chạy" },
+    { "word": "先に", "reading": "さきに", "vi": "trước" },
+    { "word": "おくれる", "reading": "おくれる", "vi": "trễ, muộn" }
+  ],
+  "questions": [
+    {
+      "prompt_ja": "この人はなぜおくれますか。",
+      "prompt_ruby": "この人[ひと]はなぜおくれますか。",
+      "prompt_vi": "Vì sao người này đến muộn?",
+      "choices": ["でんしゃが とまったから", "ねぼうしたから", "びょうきだから", "みちが わからないから"],
+      "choices_vi": ["Vì tàu điện dừng", "Vì ngủ quên", "Vì bị ốm", "Vì không biết đường"],
+      "answer": 0,
+      "explain_vi": "Bài viết 朝、電車が止まってしまいました."
+    },
+    {
+      "prompt_ja": "この人は何時ごろに着くと言っていますか。",
+      "prompt_ruby": "この人[ひと]は何時[なんじ]ごろに着[つ]くと言[い]っていますか。",
+      "prompt_vi": "Người này nói khoảng mấy giờ sẽ đến?",
+      "choices": ["じゅうじごろ", "くじはんごろ", "じゅういちじごろ", "じゅうじはんごろ"],
+      "choices_vi": ["Khoảng 10 giờ", "Khoảng 9 giờ rưỡi", "Khoảng 11 giờ", "Khoảng 10 giờ rưỡi"],
+      "answer": 3,
+      "explain_vi": "Bài viết 十時半ごろに着く (đến khoảng 10 giờ rưỡi)."
+    },
+    {
+      "prompt_ja": "この人は たなかさんに 何を してほしいですか。",
+      "prompt_ruby": "この人[ひと]は たなかさんに 何[なに]を してほしいですか。",
+      "prompt_vi": "Người này muốn anh Tanaka làm gì?",
+      "choices": ["えきまで むかえに くること", "さきに みせに はいること", "でんわを かけること", "うちに かえること"],
+      "choices_vi": ["Ra ga đón mình", "Vào quán trước", "Gọi điện thoại", "Về nhà"],
+      "answer": 1,
+      "explain_vi": "Người này nhờ 先に店に入っていてください (hãy vào quán trước)."
+    }
+  ],
+  "trang_thai": "nhap",
+  "nguoi_bien_soan": "nháp tự động, chờ tác giả duyệt"
+}

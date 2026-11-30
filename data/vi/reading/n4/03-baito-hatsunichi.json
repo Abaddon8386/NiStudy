@@ -1,0 +1,67 @@
+{
+  "id": "n4-baito-hatsunichi",
+  "level": "N4",
+  "order": 3,
+  "title": "Nhật ký ngày đầu làm thêm",
+  "title_ja": "はじめてのアルバイト",
+  "title_ruby": "はじめてのアルバイト",
+  "topic": "việc làm thêm",
+  "paragraphs": [
+    [
+      { "ja": "十一月十九日、木曜日。", "ruby": "十一月[じゅういちがつ]十九日[じゅうくにち]、木曜日[もくようび]。", "vi": "Ngày 19 tháng 11, thứ Năm." },
+      { "ja": "今日は、はじめてコンビニでアルバイトをした。", "ruby": "今日[きょう]は、はじめてコンビニでアルバイトをした。", "vi": "Hôm nay lần đầu mình đi làm thêm ở cửa hàng tiện lợi." },
+      { "ja": "朝九時に店に行って、店長にあいさつした。", "ruby": "朝[あさ]九時[くじ]に店[みせ]に行[い]って、店長[てんちょう]にあいさつした。", "vi": "9 giờ sáng mình đến cửa hàng và chào cửa hàng trưởng." },
+      { "ja": "店長はやさしい人で、ていねいにしごとを教えてくれた。", "ruby": "店長[てんちょう]はやさしい人[ひと]で、ていねいにしごとを教[おし]えてくれた。", "vi": "Cửa hàng trưởng là người hiền, đã chỉ việc cho mình rất tỉ mỉ." }
+    ],
+    [
+      { "ja": "レジの使い方はむずかしくて、何度もまちがえてしまった。", "ruby": "レジの使[つか]い方[かた]はむずかしくて、何度[なんど]もまちがえてしまった。", "vi": "Cách dùng máy tính tiền khó, mình đã nhầm nhiều lần mất rồi." },
+      { "ja": "おきゃくさんに「おそいですね」と言われて、はずかしかった。", "ruby": "おきゃくさんに「おそいですね」と言[い]われて、はずかしかった。", "vi": "Bị khách nói \"chậm nhỉ\", mình thấy xấu hổ." },
+      { "ja": "でも、いっしょにはたらいている先ぱいが「だいじょうぶ、すぐなれるよ」と言ってくれた。", "ruby": "でも、いっしょにはたらいている先[せん]ぱいが「だいじょうぶ、すぐなれるよ」と言[い]ってくれた。", "vi": "Nhưng anh chị khóa trên cùng làm đã nói với mình: \"Không sao, sẽ quen ngay thôi\"." }
+    ],
+    [
+      { "ja": "四時間はたらいて、五千円もらった。", "ruby": "四時間[よじかん]はたらいて、五千円[ごせんえん]もらった。", "vi": "Làm 4 tiếng, mình nhận được 5000 yên." },
+      { "ja": "つかれたけれど、新しいことをたくさん知ることができて、楽しかった。", "ruby": "つかれたけれど、新[あたら]しいことをたくさん知[し]ることができて、楽[たの]しかった。", "vi": "Tuy mệt nhưng mình biết được nhiều điều mới nên rất vui." },
+      { "ja": "あしたは学校があるので、早くねよう。", "ruby": "あしたは学校[がっこう]があるので、早[はや]くねよう。", "vi": "Ngày mai có học nên đi ngủ sớm thôi." }
+    ]
+  ],
+  "glossary": [
+    { "word": "店長", "reading": "てんちょう", "vi": "cửa hàng trưởng" },
+    { "word": "教える", "reading": "おしえる", "vi": "dạy; chỉ cho" },
+    { "word": "使い方", "reading": "つかいかた", "vi": "cách dùng" },
+    { "word": "何度も", "reading": "なんども", "vi": "nhiều lần" },
+    { "word": "先ぱい", "reading": "せんぱい", "vi": "người đi trước; anh chị khóa trên" },
+    { "word": "楽しい", "reading": "たのしい", "vi": "vui" },
+    { "word": "知る", "reading": "しる", "vi": "biết" }
+  ],
+  "questions": [
+    {
+      "prompt_ja": "この人は今日何をしましたか。",
+      "prompt_ruby": "この人[ひと]は今日[きょう]何[なに]をしましたか。",
+      "prompt_vi": "Hôm nay người này đã làm gì?",
+      "choices": ["はじめて アルバイトを した", "がっこうで テストを うけた", "コンビニで かいものを した", "ともだちと ごはんを たべた"],
+      "choices_vi": ["Lần đầu đi làm thêm", "Thi ở trường", "Mua đồ ở cửa hàng tiện lợi", "Ăn cơm với bạn"],
+      "answer": 0,
+      "explain_vi": "Câu 2: 今日は、はじめてコンビニでアルバイトをした."
+    },
+    {
+      "prompt_ja": "この人は何時間はたらきましたか。",
+      "prompt_ruby": "この人[ひと]は何時間[なんじかん]はたらきましたか。",
+      "prompt_vi": "Người này đã làm mấy tiếng?",
+      "choices": ["2じかん", "3じかん", "4じかん", "5じかん"],
+      "choices_vi": ["2 tiếng", "3 tiếng", "4 tiếng", "5 tiếng"],
+      "answer": 2,
+      "explain_vi": "Bài viết: 四時間はたらいて、五千円もらった. Chú ý: 5 là số tiền (5000 yên), không phải số giờ."
+    },
+    {
+      "prompt_ja": "この人はどうして「はずかしかった」のですか。",
+      "prompt_ruby": "この人[ひと]はどうして「はずかしかった」のですか。",
+      "prompt_vi": "Tại sao người này thấy \"xấu hổ\"?",
+      "choices": ["おきゃくさんに おそいと いわれたから", "てんちょうに しかられたから", "じかんに おくれたから", "おかねを なくしたから"],
+      "choices_vi": ["Vì bị khách nói là chậm", "Vì bị cửa hàng trưởng mắng", "Vì đến trễ giờ", "Vì làm mất tiền"],
+      "answer": 0,
+      "explain_vi": "Bài viết: おきゃくさんに「おそいですね」と言われて、はずかしかった."
+    }
+  ],
+  "trang_thai": "nhap",
+  "nguoi_bien_soan": "nháp tự động, chờ tác giả duyệt"
+}

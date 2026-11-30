@@ -1,0 +1,66 @@
+{
+  "id": "n4-byouin-ni-iku",
+  "level": "N4",
+  "order": 6,
+  "title": "Khi đi khám bệnh",
+  "title_ja": "病院に行くとき",
+  "title_ruby": "病院[びょういん]に行[い]くとき",
+  "topic": "sức khỏe",
+  "paragraphs": [
+    [
+      { "ja": "日本の病院に行くとき、知っておくといいことがあります。", "ruby": "日本[にほん]の病院[びょういん]に行[い]くとき、知[し]っておくといいことがあります。", "vi": "Khi đi bệnh viện ở Nhật, có vài điều nên biết trước." },
+      { "ja": "まず、ほけんしょうをわすれないでください。", "ruby": "まず、ほけんしょうをわすれないでください。", "vi": "Trước hết, xin đừng quên thẻ bảo hiểm." },
+      { "ja": "ほけんしょうがないと、お金がたくさんかかることがあります。", "ruby": "ほけんしょうがないと、お金[かね]がたくさんかかることがあります。", "vi": "Nếu không có thẻ bảo hiểm, có khi sẽ tốn rất nhiều tiền." },
+      { "ja": "小さい病院のほうが、早く見てもらえることが多いです。", "ruby": "小[ちい]さい病院[びょういん]のほうが、早[はや]く見[み]てもらえることが多[おお]いです。", "vi": "Bệnh viện nhỏ thường được khám nhanh hơn." }
+    ],
+    [
+      { "ja": "医者に話すことを、前にメモしておくとあんしんです。", "ruby": "医者[いしゃ]に話[はな]すことを、前[まえ]にメモしておくとあんしんです。", "vi": "Ghi chú trước những điều sẽ nói với bác sĩ thì sẽ yên tâm." },
+      { "ja": "いつから、どこがいたいか、書いておきましょう。", "ruby": "いつから、どこがいたいか、書[か]いておきましょう。", "vi": "Hãy ghi sẵn là đau từ khi nào, đau ở đâu." },
+      { "ja": "日本語が上手でなければ、友だちといっしょに行ってもいいです。", "ruby": "日本語[にほんご]が上手[じょうず]でなければ、友[とも]だちといっしょに行[い]ってもいいです。", "vi": "Nếu tiếng Nhật chưa giỏi, đi cùng bạn cũng được." },
+      { "ja": "先に電話で、ベトナム語がわかる人がいるか聞いてみてもいいです。", "ruby": "先[さき]に電話[でんわ]で、ベトナム語[ご]がわかる人[ひと]がいるか聞[き]いてみてもいいです。", "vi": "Cũng có thể gọi điện trước để hỏi xem có người hiểu tiếng Việt không." }
+    ],
+    [
+      { "ja": "くすりをもらったら、のむ時間となんかいのむか、よく聞いてください。", "ruby": "くすりをもらったら、のむ時間[じかん]となんかいのむか、よく聞[き]いてください。", "vi": "Khi nhận thuốc, hãy hỏi kỹ giờ uống và uống mấy lần." },
+      { "ja": "ぐあいがわるいときは、むりをしないで、早く病院に行きましょう。", "ruby": "ぐあいがわるいときは、むりをしないで、早[はや]く病院[びょういん]に行[い]きましょう。", "vi": "Khi thấy không khỏe, đừng cố quá mà hãy đi bệnh viện sớm." }
+    ]
+  ],
+  "glossary": [
+    { "word": "病院", "reading": "びょういん", "vi": "bệnh viện" },
+    { "word": "医者", "reading": "いしゃ", "vi": "bác sĩ" },
+    { "word": "上手", "reading": "じょうず", "vi": "giỏi" },
+    { "word": "小さい", "reading": "ちいさい", "vi": "nhỏ" },
+    { "word": "早い", "reading": "はやい", "vi": "sớm; nhanh" },
+    { "word": "書く", "reading": "かく", "vi": "viết" }
+  ],
+  "questions": [
+    {
+      "prompt_ja": "この文は何についてのアドバイスですか。",
+      "prompt_ruby": "この文[ぶん]は何[なに]についてのアドバイスですか。",
+      "prompt_vi": "Bài này là lời khuyên về việc gì?",
+      "choices": ["びょういんに いくとき", "うちを かりるとき", "かいしゃに はいるとき", "りょこうに いくとき"],
+      "choices_vi": ["Khi đi bệnh viện", "Khi thuê nhà", "Khi vào công ty", "Khi đi du lịch"],
+      "answer": 0,
+      "explain_vi": "Câu đầu: 日本の病院に行くとき、知っておくといいことがあります."
+    },
+    {
+      "prompt_ja": "病院に行く前に、何をしておくといいですか。",
+      "prompt_ruby": "病院[びょういん]に行[い]く前[まえ]に、何[なに]をしておくといいですか。",
+      "prompt_vi": "Trước khi đến bệnh viện, nên làm sẵn việc gì?",
+      "choices": ["いつから、どこが いたいか かいておく", "ごはんを たくさん たべる", "くすりを じぶんで かう", "かいしゃに れんらくする"],
+      "choices_vi": ["Ghi sẵn đau từ khi nào, đau ở đâu", "Ăn thật nhiều cơm", "Tự mua thuốc", "Liên lạc với công ty"],
+      "answer": 0,
+      "explain_vi": "Bài viết: いつから、どこがいたいか、書いておきましょう."
+    },
+    {
+      "prompt_ja": "どうして小さい病院のほうがいいことがありますか。",
+      "prompt_ruby": "どうして小[ちい]さい病院[びょういん]のほうがいいことがありますか。",
+      "prompt_vi": "Tại sao có khi bệnh viện nhỏ lại tốt hơn?",
+      "choices": ["はやく みてもらえることが おおいから", "くすりが やすいから", "ほけんしょうが いらないから", "せんせいが みんな ベトナムじんだから"],
+      "choices_vi": ["Vì thường được khám nhanh hơn", "Vì thuốc rẻ", "Vì không cần thẻ bảo hiểm", "Vì bác sĩ đều là người Việt"],
+      "answer": 0,
+      "explain_vi": "Bài viết: 小さい病院のほうが、早く見てもらえることが多いです."
+    }
+  ],
+  "trang_thai": "nhap",
+  "nguoi_bien_soan": "nháp tự động, chờ tác giả duyệt"
+}

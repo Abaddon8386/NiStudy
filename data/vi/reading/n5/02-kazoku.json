@@ -1,0 +1,64 @@
+{
+  "id": "n5-kazoku",
+  "level": "N5",
+  "order": 2,
+  "title": "Gia đình tôi",
+  "title_ja": "わたしの かぞく",
+  "title_ruby": "わたしの かぞく",
+  "topic": "gia đình",
+  "paragraphs": [
+    [
+      { "ja": "かぞくを しょうかいします。", "ruby": "かぞくを しょうかいします。", "vi": "Tôi xin giới thiệu gia đình." },
+      { "ja": "かぞくは 五人です。", "ruby": "かぞくは 五人[ごにん]です。", "vi": "Gia đình tôi có năm người." },
+      { "ja": "父と 母と あねと おとうとと わたしです。", "ruby": "父[ちち]と 母[はは]と あねと おとうとと わたしです。", "vi": "Gồm bố, mẹ, chị gái, em trai và tôi." }
+    ],
+    [
+      { "ja": "父は かいしゃいんです。", "ruby": "父[ちち]は かいしゃいんです。", "vi": "Bố tôi là nhân viên công ty." },
+      { "ja": "母は 小学校の 先生です。", "ruby": "母[はは]は 小学校[しょうがっこう]の 先生[せんせい]です。", "vi": "Mẹ tôi là giáo viên tiểu học." },
+      { "ja": "あねは 大学生です。", "ruby": "あねは 大学生[だいがくせい]です。", "vi": "Chị gái tôi là sinh viên đại học." },
+      { "ja": "おとうとは 十五さいで、 サッカーが すきです。", "ruby": "おとうとは 十五[じゅうご]さいで、 サッカーが すきです。", "vi": "Em trai tôi 15 tuổi và thích bóng đá." }
+    ],
+    [
+      { "ja": "わたしは 今 日本に います。", "ruby": "わたしは 今[いま] 日本[にほん]に います。", "vi": "Bây giờ tôi đang ở Nhật Bản." },
+      { "ja": "かぞくは ハノイに います。", "ruby": "かぞくは ハノイに います。", "vi": "Gia đình tôi ở Hà Nội." }
+    ]
+  ],
+  "glossary": [
+    { "word": "かぞく", "reading": "かぞく", "vi": "gia đình" },
+    { "word": "父", "reading": "ちち", "vi": "bố (của mình)" },
+    { "word": "母", "reading": "はは", "vi": "mẹ (của mình)" },
+    { "word": "先生", "reading": "せんせい", "vi": "giáo viên, thầy cô" },
+    { "word": "大学生", "reading": "だいがくせい", "vi": "sinh viên đại học" }
+  ],
+  "questions": [
+    {
+      "prompt_ja": "かぞくは 何人ですか。",
+      "prompt_ruby": "かぞくは 何人[なんにん]ですか。",
+      "prompt_vi": "Gia đình có mấy người?",
+      "choices": ["さんにん", "よにん", "ごにん", "ろくにん"],
+      "choices_vi": ["3 người", "4 người", "5 người", "6 người"],
+      "answer": 2,
+      "explain_vi": "Bài viết かぞくは 五人です (gia đình có năm người)."
+    },
+    {
+      "prompt_ja": "お母さんは どこの 先生ですか。",
+      "prompt_ruby": "お母[かあ]さんは どこの 先生[せんせい]ですか。",
+      "prompt_vi": "Mẹ là giáo viên ở trường nào?",
+      "choices": ["しょうがっこう", "ちゅうがっこう", "だいがく", "こうこう"],
+      "choices_vi": ["Trường tiểu học", "Trường trung học cơ sở", "Đại học", "Trường trung học phổ thông"],
+      "answer": 0,
+      "explain_vi": "Bài viết 母は 小学校の 先生です (mẹ là giáo viên tiểu học)."
+    },
+    {
+      "prompt_ja": "この 人の かぞくは 今 どこに いますか。",
+      "prompt_ruby": "この 人[ひと]の かぞくは 今[いま] どこに いますか。",
+      "prompt_vi": "Hiện giờ gia đình người này ở đâu?",
+      "choices": ["ハノイ", "とうきょう", "おおさか", "ほっかいどう"],
+      "choices_vi": ["Hà Nội", "Tokyo", "Osaka", "Hokkaido"],
+      "answer": 0,
+      "explain_vi": "Bài viết わたしは 日本に います, かぞくは ハノイに います: chỉ người kể ở Nhật, gia đình ở Hà Nội."
+    }
+  ],
+  "trang_thai": "nhap",
+  "nguoi_bien_soan": "nháp tự động, chờ tác giả duyệt"
+}

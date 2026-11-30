@@ -1,0 +1,67 @@
+{
+  "id": "n4-homestay-kansha",
+  "level": "N4",
+  "order": 18,
+  "title": "Thư cảm ơn gia đình homestay",
+  "title_ja": "ホームステイの家族へ",
+  "title_ruby": "ホームステイの家族[かぞく]へ",
+  "topic": "thư",
+  "paragraphs": [
+    [
+      { "ja": "山田さんのご家族へ。", "ruby": "山田[やまだ]さんのご家族[かぞく]へ。", "vi": "Gửi gia đình anh chị Yamada." },
+      { "ja": "先週まで、二週間もお世話になりました。", "ruby": "先週[せんしゅう]まで、二週間[にしゅうかん]もお世話[せわ]になりました。", "vi": "Cho đến tuần trước, suốt hai tuần tôi đã được mọi người chăm sóc." },
+      { "ja": "ほんとうにありがとうございました。", "ruby": "ほんとうにありがとうございました。", "vi": "Thật sự cảm ơn mọi người rất nhiều." }
+    ],
+    [
+      { "ja": "日本の家に住むのははじめてでしたが、みなさんがとても親切にしてくださったので、すぐになれました。", "ruby": "日本[にほん]の家[いえ]に住[す]むのははじめてでしたが、みなさんがとても親切[しんせつ]にしてくださったので、すぐになれました。", "vi": "Đây là lần đầu tôi sống trong nhà người Nhật, nhưng mọi người rất tử tế nên tôi quen ngay." },
+      { "ja": "まいばんいっしょにごはんを食べて、日本語をたくさん話すことができました。", "ruby": "まいばんいっしょにごはんを食[た]べて、日本語[にほんご]をたくさん話[はな]すことができました。", "vi": "Mỗi tối cùng ăn cơm, tôi đã nói được nhiều tiếng Nhật." },
+      { "ja": "特に、お母さんが作ってくださったてんぷらは、今までいちばんおいしかったです。", "ruby": "特[とく]に、お母[かあ]さんが作[つく]ってくださったてんぷらは、今[いま]までいちばんおいしかったです。", "vi": "Đặc biệt, món tempura mẹ nấu cho tôi là món ngon nhất từ trước đến giờ." },
+      { "ja": "日曜日に、みんなで山に行ったこともわすれられません。", "ruby": "日曜日[にちようび]に、みんなで山[やま]に行[い]ったこともわすれられません。", "vi": "Tôi cũng không thể quên lần cả nhà cùng đi núi vào Chủ Nhật." }
+    ],
+    [
+      { "ja": "ベトナムに帰ったら、日本で習った料理を作ってみたいです。", "ruby": "ベトナムに帰[かえ]ったら、日本[にほん]で習[なら]った料理[りょうり]を作[つく]ってみたいです。", "vi": "Khi về Việt Nam, tôi muốn thử nấu các món đã học ở Nhật." },
+      { "ja": "いつか、みなさんをベトナムにまねきたいです。", "ruby": "いつか、みなさんをベトナムにまねきたいです。", "vi": "Một ngày nào đó, tôi muốn mời mọi người đến Việt Nam." },
+      { "ja": "どうぞお体を大切にしてください。", "ruby": "どうぞお体[からだ]を大切[たいせつ]にしてください。", "vi": "Xin mọi người hãy giữ gìn sức khỏe." },
+      { "ja": "また会える日を楽しみにしています。", "ruby": "また会[あ]える日[ひ]を楽[たの]しみにしています。", "vi": "Tôi mong chờ ngày được gặp lại." }
+    ]
+  ],
+  "glossary": [
+    { "word": "お世話になる", "reading": "おせわになる", "vi": "được giúp đỡ, được chăm sóc" },
+    { "word": "住む", "reading": "すむ", "vi": "sống, cư trú" },
+    { "word": "特に", "reading": "とくに", "vi": "đặc biệt là" },
+    { "word": "作る", "reading": "つくる", "vi": "làm, nấu, chế tạo" },
+    { "word": "習う", "reading": "ならう", "vi": "học (từ ai đó)" },
+    { "word": "料理", "reading": "りょうり", "vi": "món ăn, nấu ăn" }
+  ],
+  "questions": [
+    {
+      "prompt_ja": "この手紙はだれが書きましたか。",
+      "prompt_ruby": "この手紙[てがみ]はだれが書[か]きましたか。",
+      "prompt_vi": "Ai đã viết bức thư này?",
+      "choices": ["ホームステイを した ひと", "やまださんの おくさん", "やまださんの こども", "にほんごの せんせい"],
+      "choices_vi": ["Người đã ở homestay", "Vợ của anh Yamada", "Con của anh Yamada", "Giáo viên tiếng Nhật"],
+      "answer": 0,
+      "explain_vi": "Người viết cảm ơn vì 二週間もお世話になりました và sắp về Việt Nam."
+    },
+    {
+      "prompt_ja": "どの料理が今までいちばんおいしかったですか。",
+      "prompt_ruby": "どの料理[りょうり]が今[いま]までいちばんおいしかったですか。",
+      "prompt_vi": "Món nào ngon nhất từ trước đến giờ?",
+      "choices": ["すし", "ラーメン", "てんぷら", "おこのみやき"],
+      "choices_vi": ["Sushi", "Ramen", "Tempura", "Okonomiyaki"],
+      "answer": 2,
+      "explain_vi": "Bài viết お母さんが作ってくださったてんぷらは、今までいちばんおいしかった."
+    },
+    {
+      "prompt_ja": "この人はベトナムに帰ったら何をしたいですか。",
+      "prompt_ruby": "この人[ひと]はベトナムに帰[かえ]ったら何[なに]をしたいですか。",
+      "prompt_vi": "Khi về Việt Nam, người này muốn làm gì?",
+      "choices": ["にほんで しごとを したい", "やまに のぼりたい", "にほんごを おしえたい", "にほんの りょうりを つくりたい"],
+      "choices_vi": ["Muốn làm việc ở Nhật", "Muốn leo núi", "Muốn dạy tiếng Nhật", "Muốn nấu món ăn Nhật"],
+      "answer": 3,
+      "explain_vi": "Bài viết 日本で習った料理を作ってみたいです."
+    }
+  ],
+  "trang_thai": "nhap",
+  "nguoi_bien_soan": "nháp tự động, chờ tác giả duyệt"
+}

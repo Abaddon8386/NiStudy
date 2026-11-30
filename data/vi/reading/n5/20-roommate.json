@@ -1,0 +1,64 @@
+{
+  "id": "n5-roommate",
+  "level": "N5",
+  "order": 20,
+  "title": "Bạn cùng phòng",
+  "title_ja": "ルームメート",
+  "title_ruby": "ルームメート",
+  "topic": "cuộc sống ở Nhật",
+  "paragraphs": [
+    [
+      { "ja": "わたしは 日本の アパートに すんで います。", "ruby": "わたしは 日本[にほん]の アパートに すんで います。", "vi": "Tôi sống trong một căn hộ ở Nhật." },
+      { "ja": "ルームメートは ケンさんです。", "ruby": "ルームメートは ケンさんです。", "vi": "Bạn cùng phòng của tôi là Ken." },
+      { "ja": "ケンさんは 日本人の 大学生です。", "ruby": "ケンさんは 日本人[にほんじん]の 大学生[だいがくせい]です。", "vi": "Ken là sinh viên đại học người Nhật." },
+      { "ja": "ケンさんは あさ はやく おきて、ジョギングを します。", "ruby": "ケンさんは あさ はやく おきて、ジョギングを します。", "vi": "Ken sáng dậy sớm rồi chạy bộ." },
+      { "ja": "わたしは よる おそく ねますから、あさ おきるのが にがてです。", "ruby": "わたしは よる おそく ねますから、あさ おきるのが にがてです。", "vi": "Tôi ngủ muộn vào buổi tối nên rất khó dậy buổi sáng." }
+    ],
+    [
+      { "ja": "土ようびの よるは 二人で りょうりを します。", "ruby": "土[ど]ようびの よるは 二人[ふたり]で りょうりを します。", "vi": "Tối thứ Bảy hai người cùng nấu ăn." },
+      { "ja": "ケンさんが カレーを つくります。", "ruby": "ケンさんが カレーを つくります。", "vi": "Ken nấu cà ri." },
+      { "ja": "わたしは サラダを つくります。", "ruby": "わたしは サラダを つくります。", "vi": "Tôi làm món salad." },
+      { "ja": "そして、いっしょに 食べます。", "ruby": "そして、いっしょに 食[た]べます。", "vi": "Rồi chúng tôi cùng ăn." },
+      { "ja": "ケンさんは とても しんせつです。", "ruby": "ケンさんは とても しんせつです。", "vi": "Ken rất tốt bụng." }
+    ]
+  ],
+  "glossary": [
+    { "word": "日本人", "reading": "にほんじん", "vi": "người Nhật" },
+    { "word": "大学生", "reading": "だいがくせい", "vi": "sinh viên đại học" },
+    { "word": "土ようび", "reading": "どようび", "vi": "thứ Bảy" },
+    { "word": "二人", "reading": "ふたり", "vi": "hai người" },
+    { "word": "食べます", "reading": "たべます", "vi": "ăn" },
+    { "word": "しんせつ", "reading": "しんせつ", "vi": "tốt bụng, tử tế" }
+  ],
+  "questions": [
+    {
+      "prompt_ja": "ケンさんは どんな 人ですか。",
+      "prompt_ruby": "ケンさんは どんな 人[ひと]ですか。",
+      "prompt_vi": "Ken là người thế nào?",
+      "choices": ["しんせつです", "こわいです", "うるさいです", "つめたいです"],
+      "choices_vi": ["Tốt bụng", "Đáng sợ", "Ồn ào", "Lạnh lùng"],
+      "answer": 0,
+      "explain_vi": "Câu cuối: ケンさんは とても しんせつです."
+    },
+    {
+      "prompt_ja": "土ようびの よるは だれが カレーを つくりますか。",
+      "prompt_ruby": "土[ど]ようびの よるは だれが カレーを つくりますか。",
+      "prompt_vi": "Tối thứ Bảy ai nấu cà ri?",
+      "choices": ["ケンさん", "わたし", "ふたりで", "ともだち"],
+      "choices_vi": ["Ken", "Tôi", "Cả hai người", "Bạn bè"],
+      "answer": 0,
+      "explain_vi": "ケンさんが カレーを つくります. Tôi làm salad."
+    },
+    {
+      "prompt_ja": "どうして わたしは あさ おきるのが にがてですか。",
+      "prompt_ruby": "どうして わたしは あさ おきるのが にがてですか。",
+      "prompt_vi": "Vì sao tôi khó dậy buổi sáng?",
+      "choices": ["よる おそく ねるから", "あさが さむいから", "ケンさんが うるさいから", "がっこうが きらいだから"],
+      "choices_vi": ["Vì ngủ muộn vào buổi tối", "Vì buổi sáng lạnh", "Vì Ken ồn ào", "Vì ghét trường học"],
+      "answer": 0,
+      "explain_vi": "Bài nói よる おそく ねますから、あさ おきるのが にがてです."
+    }
+  ],
+  "trang_thai": "nhap",
+  "nguoi_bien_soan": "nháp tự động, chờ tác giả duyệt"
+}

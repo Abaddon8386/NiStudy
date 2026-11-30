@@ -1,0 +1,62 @@
+{
+  "id": "n5-toshokan",
+  "level": "N5",
+  "order": 12,
+  "title": "Thông báo của thư viện",
+  "title_ja": "としょかんの おしらせ",
+  "title_ruby": "としょかんの おしらせ",
+  "topic": "thông báo",
+  "paragraphs": [
+    [
+      { "ja": "としょかんは 月ようびから 金ようびまで あいています。", "ruby": "としょかんは 月[げつ]ようびから 金[きん]ようびまで あいています。", "vi": "Thư viện mở từ thứ Hai đến thứ Sáu." },
+      { "ja": "あさは 九時に あきます。", "ruby": "あさは 九時[くじ]に あきます。", "vi": "Buổi sáng mở cửa lúc chín giờ." },
+      { "ja": "よるは 七時に しまります。", "ruby": "よるは 七時[しちじ]に しまります。", "vi": "Buổi tối đóng cửa lúc bảy giờ." },
+      { "ja": "土ようびと 日ようびは 九時から 五時までです。", "ruby": "土[ど]ようびと 日[にち]ようびは 九時[くじ]から 五時[ごじ]までです。", "vi": "Thứ Bảy và Chủ nhật mở từ chín giờ đến năm giờ." }
+    ],
+    [
+      { "ja": "毎月 一日は 休みです。", "ruby": "毎月[まいつき] 一日[ついたち]は 休[やす]みです。", "vi": "Ngày mùng 1 hằng tháng nghỉ." },
+      { "ja": "本は 一人 五さつ かりる ことが できます。", "ruby": "本[ほん]は 一人[ひとり] 五[ご]さつ かりる ことが できます。", "vi": "Mỗi người có thể mượn 5 cuốn sách." },
+      { "ja": "本は 二しゅうかんで かえして ください。", "ruby": "本[ほん]は 二[に]しゅうかんで かえして ください。", "vi": "Xin hãy trả sách trong hai tuần." },
+      { "ja": "中では 話さないで ください。", "ruby": "中[なか]では 話[はな]さないで ください。", "vi": "Xin đừng nói chuyện bên trong." }
+    ]
+  ],
+  "glossary": [
+    { "word": "毎月", "reading": "まいつき", "vi": "hằng tháng" },
+    { "word": "休み", "reading": "やすみ", "vi": "ngày nghỉ" },
+    { "word": "一人", "reading": "ひとり", "vi": "một người" },
+    { "word": "本", "reading": "ほん", "vi": "sách" },
+    { "word": "話します", "reading": "はなします", "vi": "nói chuyện" },
+    { "word": "かりる", "reading": "かりる", "vi": "mượn" }
+  ],
+  "questions": [
+    {
+      "prompt_ja": "この おしらせは 何の ことですか。",
+      "prompt_ruby": "この おしらせは 何[なん]の ことですか。",
+      "prompt_vi": "Thông báo này nói về việc gì?",
+      "choices": ["としょかん", "えき", "がっこう", "びょういん"],
+      "choices_vi": ["Thư viện", "Nhà ga", "Trường học", "Bệnh viện"],
+      "answer": 0,
+      "explain_vi": "Câu đầu nói về としょかん (thư viện) và giờ mở cửa."
+    },
+    {
+      "prompt_ja": "土ようびは 何時まで あいていますか。",
+      "prompt_ruby": "土[ど]ようびは 何時[なんじ]まで あいていますか。",
+      "prompt_vi": "Thứ Bảy mở cửa đến mấy giờ?",
+      "choices": ["ごじ", "しちじ", "くじ", "じゅうじ"],
+      "choices_vi": ["5 giờ", "7 giờ", "9 giờ", "10 giờ"],
+      "answer": 0,
+      "explain_vi": "Thứ Bảy và Chủ nhật: 九時から 五時まで. Bảy giờ chỉ là giờ đóng cửa các ngày thường."
+    },
+    {
+      "prompt_ja": "一人で 本を 七さつ かりる ことが できますか。",
+      "prompt_ruby": "一人[ひとり]で 本[ほん]を 七[なな]さつ かりる ことが できますか。",
+      "prompt_vi": "Một người có thể mượn 7 cuốn sách không?",
+      "choices": ["はい、できます。", "いいえ、できません。", "どようびだけ できます。", "はじめの ひだけ できます。"],
+      "choices_vi": ["Có, được", "Không, không được", "Chỉ được vào thứ Bảy", "Chỉ được vào ngày đầu tháng"],
+      "answer": 1,
+      "explain_vi": "Mỗi người chỉ mượn được 五さつ (5 cuốn), nên 7 cuốn là không được."
+    }
+  ],
+  "trang_thai": "nhap",
+  "nguoi_bien_soan": "nháp tự động, chờ tác giả duyệt"
+}

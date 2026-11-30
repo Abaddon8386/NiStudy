@@ -1,0 +1,63 @@
+{
+  "id": "n5-supa",
+  "level": "N5",
+  "order": 5,
+  "title": "Mua sắm ở siêu thị",
+  "title_ja": "スーパーで かいもの",
+  "title_ruby": "スーパーで かいもの",
+  "topic": "mua sắm",
+  "paragraphs": [
+    [
+      { "ja": "きょう 友だちと スーパーに 行きました。", "ruby": "きょう 友[とも]だちと スーパーに 行[い]きました。", "vi": "Hôm nay tôi đã đi siêu thị với bạn." },
+      { "ja": "スーパーは 学校の 前に あります。", "ruby": "スーパーは 学校[がっこう]の 前[まえ]に あります。", "vi": "Siêu thị ở trước trường." }
+    ],
+    [
+      { "ja": "りんごは 一つ 百円でした。", "ruby": "りんごは 一[ひと]つ 百円[ひゃくえん]でした。", "vi": "Táo giá 100 yên một quả." },
+      { "ja": "パンは 二百円でした。", "ruby": "パンは 二百円[にひゃくえん]でした。", "vi": "Bánh mì giá 200 yên." },
+      { "ja": "水は 百円でした。", "ruby": "水[みず]は 百円[ひゃくえん]でした。", "vi": "Nước giá 100 yên." },
+      { "ja": "りんごと パンと 水を かいました。", "ruby": "りんごと パンと 水[みず]を かいました。", "vi": "Tôi đã mua táo, bánh mì và nước." }
+    ],
+    [
+      { "ja": "どれも やすかったです。", "ruby": "どれも やすかったです。", "vi": "Thứ nào cũng rẻ." },
+      { "ja": "だから、 うれしかったです。", "ruby": "だから、 うれしかったです。", "vi": "Vì vậy tôi rất vui." }
+    ]
+  ],
+  "glossary": [
+    { "word": "友だち", "reading": "ともだち", "vi": "bạn bè" },
+    { "word": "学校", "reading": "がっこう", "vi": "trường học" },
+    { "word": "百円", "reading": "ひゃくえん", "vi": "100 yên" },
+    { "word": "水", "reading": "みず", "vi": "nước" },
+    { "word": "やすい", "reading": "やすい", "vi": "rẻ" }
+  ],
+  "questions": [
+    {
+      "prompt_ja": "この 人は きょう どこに 行きましたか。",
+      "prompt_ruby": "この 人[ひと]は きょう どこに 行[い]きましたか。",
+      "prompt_vi": "Hôm nay người này đã đi đâu?",
+      "choices": ["スーパー", "びょういん", "がっこう", "えき"],
+      "choices_vi": ["Siêu thị", "Bệnh viện", "Trường học", "Nhà ga"],
+      "answer": 0,
+      "explain_vi": "Bài viết スーパーに 行きました. Trường chỉ là nơi để nói vị trí của siêu thị."
+    },
+    {
+      "prompt_ja": "パンは いくらでしたか。",
+      "prompt_ruby": "パンは いくらでしたか。",
+      "prompt_vi": "Bánh mì giá bao nhiêu?",
+      "choices": ["ひゃくえん", "ひゃくごじゅうえん", "にひゃくえん", "さんびゃくえん"],
+      "choices_vi": ["100 yên", "150 yên", "200 yên", "300 yên"],
+      "answer": 2,
+      "explain_vi": "Bài viết パンは 二百円でした."
+    },
+    {
+      "prompt_ja": "どうして うれしかったですか。",
+      "prompt_ruby": "どうして うれしかったですか。",
+      "prompt_vi": "Vì sao người này vui?",
+      "choices": ["やすかったから", "スーパーが ちかかったから", "ともだちが いたから", "パンが おいしかったから"],
+      "choices_vi": ["Vì đồ rẻ", "Vì siêu thị ở gần", "Vì có bạn đi cùng", "Vì bánh mì ngon"],
+      "answer": 0,
+      "explain_vi": "Bài viết どれも やすかったです。 だから、 うれしかったです (đồ nào cũng rẻ, nên vui)."
+    }
+  ],
+  "trang_thai": "nhap",
+  "nguoi_bien_soan": "nháp tự động, chờ tác giả duyệt"
+}

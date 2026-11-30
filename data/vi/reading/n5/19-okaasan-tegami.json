@@ -1,0 +1,62 @@
+{
+  "id": "n5-okaasan-tegami",
+  "level": "N5",
+  "order": 19,
+  "title": "Thư gửi mẹ",
+  "title_ja": "お母さんへ",
+  "title_ruby": "お母[かあ]さんへ",
+  "topic": "gia đình",
+  "paragraphs": [
+    [
+      { "ja": "お母さん、おげんきですか。", "ruby": "お母[かあ]さん、おげんきですか。", "vi": "Mẹ ơi, mẹ có khỏe không ạ?" },
+      { "ja": "わたしは げんきです。", "ruby": "わたしは げんきです。", "vi": "Con khỏe ạ." },
+      { "ja": "日本の くらしにも なれました。", "ruby": "日本[にほん]の くらしにも なれました。", "vi": "Con cũng đã quen với cuộc sống ở Nhật." },
+      { "ja": "毎日 学校で 日本語を べんきょうして います。", "ruby": "毎日[まいにち] 学校[がっこう]で 日本語[にほんご]を べんきょうして います。", "vi": "Mỗi ngày con học tiếng Nhật ở trường." },
+      { "ja": "先生は やさしい 男の 人です。", "ruby": "先生[せんせい]は やさしい 男[おとこ]の 人[ひと]です。", "vi": "Thầy giáo là một người đàn ông hiền." }
+    ],
+    [
+      { "ja": "日本の ごはんは おいしいですが、お母さんの りょうりが 食べたいです。", "ruby": "日本[にほん]の ごはんは おいしいですが、お母[かあ]さんの りょうりが 食[た]べたいです。", "vi": "Cơm Nhật rất ngon, nhưng con muốn ăn món mẹ nấu." },
+      { "ja": "日ようびに 電話を します。", "ruby": "日[にち]ようびに 電話[でんわ]を します。", "vi": "Chủ nhật con sẽ gọi điện." },
+      { "ja": "からだに 気を つけて ください。", "ruby": "からだに 気[き]を つけて ください。", "vi": "Mẹ nhớ giữ gìn sức khỏe nhé." }
+    ]
+  ],
+  "glossary": [
+    { "word": "お母さん", "reading": "おかあさん", "vi": "mẹ" },
+    { "word": "日本語", "reading": "にほんご", "vi": "tiếng Nhật" },
+    { "word": "先生", "reading": "せんせい", "vi": "thầy, cô giáo" },
+    { "word": "男", "reading": "おとこ", "vi": "nam, đàn ông" },
+    { "word": "電話", "reading": "でんわ", "vi": "điện thoại, cuộc gọi" },
+    { "word": "気を つけます", "reading": "きを つけます", "vi": "chú ý, giữ gìn" }
+  ],
+  "questions": [
+    {
+      "prompt_ja": "この てがみは だれに かきましたか。",
+      "prompt_ruby": "この てがみは だれに かきましたか。",
+      "prompt_vi": "Bức thư này viết cho ai?",
+      "choices": ["はは", "ちち", "せんせい", "ともだち"],
+      "choices_vi": ["Mẹ", "Bố", "Thầy cô", "Bạn bè"],
+      "answer": 0,
+      "explain_vi": "Thư mở đầu bằng お母さん (mẹ)."
+    },
+    {
+      "prompt_ja": "毎日 学校で 何を して いますか。",
+      "prompt_ruby": "毎日[まいにち] 学校[がっこう]で 何[なに]を して いますか。",
+      "prompt_vi": "Mỗi ngày ở trường người viết làm gì?",
+      "choices": ["にほんごを べんきょうする", "りょうりを つくる", "アルバイトを する", "しごとを する"],
+      "choices_vi": ["Học tiếng Nhật", "Nấu ăn", "Làm thêm", "Đi làm"],
+      "answer": 0,
+      "explain_vi": "毎日 学校で 日本語を べんきょうして います."
+    },
+    {
+      "prompt_ja": "この 人は どんな きもちですか。",
+      "prompt_ruby": "この 人[ひと]は どんな きもちですか。",
+      "prompt_vi": "Người viết đang có cảm giác thế nào?",
+      "choices": ["おかあさんの りょうりが たべたい", "にほんの ごはんが きらい", "がっこうを やすみたい", "せんせいが こわい"],
+      "choices_vi": ["Muốn ăn món mẹ nấu", "Ghét cơm Nhật", "Muốn nghỉ học", "Sợ thầy giáo"],
+      "answer": 0,
+      "explain_vi": "Cơm Nhật ngon nhưng người viết muốn ăn món mẹ nấu (お母さんの りょうりが 食べたいです), nên nhớ nhà."
+    }
+  ],
+  "trang_thai": "nhap",
+  "nguoi_bien_soan": "nháp tự động, chờ tác giả duyệt"
+}

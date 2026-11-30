@@ -1,0 +1,67 @@
+{
+  "id": "n4-toshokan-card",
+  "level": "N4",
+  "order": 19,
+  "title": "Cách làm thẻ thư viện",
+  "title_ja": "図書館カードのつくり方",
+  "title_ruby": "図書館[としょかん]カードのつくり方[かた]",
+  "topic": "đời sống",
+  "paragraphs": [
+    [
+      { "ja": "この図書館で本を借りるには、カードがひつようです。", "ruby": "この図書館[としょかん]で本[ほん]を借[か]りるには、カードがひつようです。", "vi": "Muốn mượn sách ở thư viện này thì cần có thẻ." },
+      { "ja": "カードは、だれでもむりょうで作ることができます。", "ruby": "カードは、だれでもむりょうで作[つく]ることができます。", "vi": "Ai cũng có thể làm thẻ miễn phí." }
+    ],
+    [
+      { "ja": "まず、いっかいのうけつけに行きます。", "ruby": "まず、いっかいのうけつけに行[い]きます。", "vi": "Trước hết, đến quầy tiếp tân ở tầng một." },
+      { "ja": "そこで、もうしこみの紙に、名前とじゅうしょを書きます。", "ruby": "そこで、もうしこみの紙[かみ]に、名前[なまえ]とじゅうしょを書[か]きます。", "vi": "Ở đó, điền tên và địa chỉ vào đơn đăng ký." },
+      { "ja": "つぎに、じゅうしょがわかるものを見せなければなりません。", "ruby": "つぎに、じゅうしょがわかるものを見[み]せなければなりません。", "vi": "Tiếp theo, phải đưa xem giấy tờ cho biết địa chỉ." },
+      { "ja": "ざいりゅうカードや運転めんきょしょうなどです。", "ruby": "ざいりゅうカードや運転[うんてん]めんきょしょうなどです。", "vi": "Chẳng hạn thẻ cư trú hay bằng lái xe." },
+      { "ja": "書いたら、うけつけの人にわたします。", "ruby": "書[か]いたら、うけつけの人[ひと]にわたします。", "vi": "Viết xong thì đưa cho nhân viên quầy." }
+    ],
+    [
+      { "ja": "ごふんぐらいで、カードができます。", "ruby": "ごふんぐらいで、カードができます。", "vi": "Khoảng năm phút là có thẻ." },
+      { "ja": "一度に十さつまで、二週間借りることができます。", "ruby": "一度[いちど]に十[じゅっ]さつまで、二週間[にしゅうかん]借[か]りることができます。", "vi": "Mỗi lần mượn được tối đa 10 cuốn, trong hai tuần." },
+      { "ja": "図書館がしまっているときも、入口のよこにあるポストに入れてもいいです。", "ruby": "図書館[としょかん]がしまっているときも、入口[いりぐち]のよこにあるポストに入[い]れてもいいです。", "vi": "Cả khi thư viện đóng cửa, bạn vẫn có thể bỏ sách vào hòm thư cạnh lối vào." },
+      { "ja": "カードをなくしたら、すぐにうけつけに言ってください。", "ruby": "カードをなくしたら、すぐにうけつけに言[い]ってください。", "vi": "Nếu làm mất thẻ, hãy báo ngay cho quầy tiếp tân." }
+    ]
+  ],
+  "glossary": [
+    { "word": "図書館", "reading": "としょかん", "vi": "thư viện" },
+    { "word": "借りる", "reading": "かりる", "vi": "mượn" },
+    { "word": "作る", "reading": "つくる", "vi": "làm, tạo" },
+    { "word": "名前", "reading": "なまえ", "vi": "tên" },
+    { "word": "見せる", "reading": "みせる", "vi": "cho xem" },
+    { "word": "入口", "reading": "いりぐち", "vi": "lối vào" }
+  ],
+  "questions": [
+    {
+      "prompt_ja": "このぶんしょうは何についてですか。",
+      "prompt_ruby": "このぶんしょうは何[なに]についてですか。",
+      "prompt_vi": "Bài văn này nói về điều gì?",
+      "choices": ["としょかんの カードの つくりかた", "ほんの かいかた", "としょかんの はたらきかた", "ほんの つくりかた"],
+      "choices_vi": ["Cách làm thẻ thư viện", "Cách mua sách", "Cách làm việc ở thư viện", "Cách làm sách"],
+      "answer": 0,
+      "explain_vi": "Bài hướng dẫn các bước làm thẻ và cách mượn trả sách."
+    },
+    {
+      "prompt_ja": "カードをつくるとき、何を見せなければなりませんか。",
+      "prompt_ruby": "カードをつくるとき、何[なに]を見[み]せなければなりませんか。",
+      "prompt_vi": "Khi làm thẻ, phải đưa xem gì?",
+      "choices": ["おかね", "じゅうしょが わかる もの", "ほん", "しゃしん"],
+      "choices_vi": ["Tiền", "Giấy tờ cho biết địa chỉ", "Sách", "Ảnh"],
+      "answer": 1,
+      "explain_vi": "Bài viết じゅうしょがわかるものを見せなければなりません."
+    },
+    {
+      "prompt_ja": "図書館がしまっているとき、本をどうやってかえせますか。",
+      "prompt_ruby": "図書館[としょかん]がしまっているとき、本[ほん]をどうやってかえせますか。",
+      "prompt_vi": "Khi thư viện đóng cửa, có thể trả sách bằng cách nào?",
+      "choices": ["つぎの ひまで もっている", "うけつけに でんわする", "いりぐちの ポストに いれる", "ともだちに わたす"],
+      "choices_vi": ["Giữ đến hôm sau", "Gọi điện cho quầy", "Bỏ vào hòm thư ở lối vào", "Đưa cho bạn"],
+      "answer": 2,
+      "explain_vi": "Bài nói 入口のよこにあるポストに入れてもいいです, nên khi đóng cửa vẫn trả được."
+    }
+  ],
+  "trang_thai": "nhap",
+  "nguoi_bien_soan": "nháp tự động, chờ tác giả duyệt"
+}

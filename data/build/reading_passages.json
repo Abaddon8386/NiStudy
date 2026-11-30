@@ -1,0 +1,6198 @@
+[
+  {
+    "id": "n4-baito-hatsunichi",
+    "level": "N4",
+    "sort": 3,
+    "title": "Nhật ký ngày đầu làm thêm",
+    "title_ja": "はじめてのアルバイト",
+    "title_ruby": "はじめてのアルバイト",
+    "topic": "việc làm thêm",
+    "paragraphs": [
+      [
+        {
+          "ja": "十一月十九日、木曜日。",
+          "ruby": "十一月[じゅういちがつ]十九日[じゅうくにち]、木曜日[もくようび]。",
+          "vi": "Ngày 19 tháng 11, thứ Năm."
+        },
+        {
+          "ja": "今日は、はじめてコンビニでアルバイトをした。",
+          "ruby": "今日[きょう]は、はじめてコンビニでアルバイトをした。",
+          "vi": "Hôm nay lần đầu mình đi làm thêm ở cửa hàng tiện lợi."
+        },
+        {
+          "ja": "朝九時に店に行って、店長にあいさつした。",
+          "ruby": "朝[あさ]九時[くじ]に店[みせ]に行[い]って、店長[てんちょう]にあいさつした。",
+          "vi": "9 giờ sáng mình đến cửa hàng và chào cửa hàng trưởng."
+        },
+        {
+          "ja": "店長はやさしい人で、ていねいにしごとを教えてくれた。",
+          "ruby": "店長[てんちょう]はやさしい人[ひと]で、ていねいにしごとを教[おし]えてくれた。",
+          "vi": "Cửa hàng trưởng là người hiền, đã chỉ việc cho mình rất tỉ mỉ."
+        }
+      ],
+      [
+        {
+          "ja": "レジの使い方はむずかしくて、何度もまちがえてしまった。",
+          "ruby": "レジの使[つか]い方[かた]はむずかしくて、何度[なんど]もまちがえてしまった。",
+          "vi": "Cách dùng máy tính tiền khó, mình đã nhầm nhiều lần mất rồi."
+        },
+        {
+          "ja": "おきゃくさんに「おそいですね」と言われて、はずかしかった。",
+          "ruby": "おきゃくさんに「おそいですね」と言[い]われて、はずかしかった。",
+          "vi": "Bị khách nói \"chậm nhỉ\", mình thấy xấu hổ."
+        },
+        {
+          "ja": "でも、いっしょにはたらいている先ぱいが「だいじょうぶ、すぐなれるよ」と言ってくれた。",
+          "ruby": "でも、いっしょにはたらいている先[せん]ぱいが「だいじょうぶ、すぐなれるよ」と言[い]ってくれた。",
+          "vi": "Nhưng anh chị khóa trên cùng làm đã nói với mình: \"Không sao, sẽ quen ngay thôi\"."
+        }
+      ],
+      [
+        {
+          "ja": "四時間はたらいて、五千円もらった。",
+          "ruby": "四時間[よじかん]はたらいて、五千円[ごせんえん]もらった。",
+          "vi": "Làm 4 tiếng, mình nhận được 5000 yên."
+        },
+        {
+          "ja": "つかれたけれど、新しいことをたくさん知ることができて、楽しかった。",
+          "ruby": "つかれたけれど、新[あたら]しいことをたくさん知[し]ることができて、楽[たの]しかった。",
+          "vi": "Tuy mệt nhưng mình biết được nhiều điều mới nên rất vui."
+        },
+        {
+          "ja": "あしたは学校があるので、早くねよう。",
+          "ruby": "あしたは学校[がっこう]があるので、早[はや]くねよう。",
+          "vi": "Ngày mai có học nên đi ngủ sớm thôi."
+        }
+      ]
+    ],
+    "glossary": [
+      {
+        "word": "店長",
+        "reading": "てんちょう",
+        "vi": "cửa hàng trưởng"
+      },
+      {
+        "word": "教える",
+        "reading": "おしえる",
+        "vi": "dạy; chỉ cho"
+      },
+      {
+        "word": "使い方",
+        "reading": "つかいかた",
+        "vi": "cách dùng"
+      },
+      {
+        "word": "何度も",
+        "reading": "なんども",
+        "vi": "nhiều lần"
+      },
+      {
+        "word": "先ぱい",
+        "reading": "せんぱい",
+        "vi": "người đi trước; anh chị khóa trên"
+      },
+      {
+        "word": "楽しい",
+        "reading": "たのしい",
+        "vi": "vui"
+      },
+      {
+        "word": "知る",
+        "reading": "しる",
+        "vi": "biết"
+      }
+    ],
+    "questions": [
+      {
+        "prompt_ja": "この人は今日何をしましたか。",
+        "prompt_ruby": "この人[ひと]は今日[きょう]何[なに]をしましたか。",
+        "prompt_vi": "Hôm nay người này đã làm gì?",
+        "choices": [
+          "はじめて アルバイトを した",
+          "がっこうで テストを うけた",
+          "コンビニで かいものを した",
+          "ともだちと ごはんを たべた"
+        ],
+        "choices_vi": [
+          "Lần đầu đi làm thêm",
+          "Thi ở trường",
+          "Mua đồ ở cửa hàng tiện lợi",
+          "Ăn cơm với bạn"
+        ],
+        "answer": 0,
+        "explain_vi": "Câu 2: 今日は、はじめてコンビニでアルバイトをした."
+      },
+      {
+        "prompt_ja": "この人は何時間はたらきましたか。",
+        "prompt_ruby": "この人[ひと]は何時間[なんじかん]はたらきましたか。",
+        "prompt_vi": "Người này đã làm mấy tiếng?",
+        "choices": [
+          "2じかん",
+          "3じかん",
+          "4じかん",
+          "5じかん"
+        ],
+        "choices_vi": [
+          "2 tiếng",
+          "3 tiếng",
+          "4 tiếng",
+          "5 tiếng"
+        ],
+        "answer": 2,
+        "explain_vi": "Bài viết: 四時間はたらいて、五千円もらった. Chú ý: 5 là số tiền (5000 yên), không phải số giờ."
+      },
+      {
+        "prompt_ja": "この人はどうして「はずかしかった」のですか。",
+        "prompt_ruby": "この人[ひと]はどうして「はずかしかった」のですか。",
+        "prompt_vi": "Tại sao người này thấy \"xấu hổ\"?",
+        "choices": [
+          "おきゃくさんに おそいと いわれたから",
+          "てんちょうに しかられたから",
+          "じかんに おくれたから",
+          "おかねを なくしたから"
+        ],
+        "choices_vi": [
+          "Vì bị khách nói là chậm",
+          "Vì bị cửa hàng trưởng mắng",
+          "Vì đến trễ giờ",
+          "Vì làm mất tiền"
+        ],
+        "answer": 0,
+        "explain_vi": "Bài viết: おきゃくさんに「おそいですね」と言われて、はずかしかった."
+      }
+    ],
+    "published": false
+  },
+  {
+    "id": "n4-byouin-ni-iku",
+    "level": "N4",
+    "sort": 6,
+    "title": "Khi đi khám bệnh",
+    "title_ja": "病院に行くとき",
+    "title_ruby": "病院[びょういん]に行[い]くとき",
+    "topic": "sức khỏe",
+    "paragraphs": [
+      [
+        {
+          "ja": "日本の病院に行くとき、知っておくといいことがあります。",
+          "ruby": "日本[にほん]の病院[びょういん]に行[い]くとき、知[し]っておくといいことがあります。",
+          "vi": "Khi đi bệnh viện ở Nhật, có vài điều nên biết trước."
+        },
+        {
+          "ja": "まず、ほけんしょうをわすれないでください。",
+          "ruby": "まず、ほけんしょうをわすれないでください。",
+          "vi": "Trước hết, xin đừng quên thẻ bảo hiểm."
+        },
+        {
+          "ja": "ほけんしょうがないと、お金がたくさんかかることがあります。",
+          "ruby": "ほけんしょうがないと、お金[かね]がたくさんかかることがあります。",
+          "vi": "Nếu không có thẻ bảo hiểm, có khi sẽ tốn rất nhiều tiền."
+        },
+        {
+          "ja": "小さい病院のほうが、早く見てもらえることが多いです。",
+          "ruby": "小[ちい]さい病院[びょういん]のほうが、早[はや]く見[み]てもらえることが多[おお]いです。",
+          "vi": "Bệnh viện nhỏ thường được khám nhanh hơn."
+        }
+      ],
+      [
+        {
+          "ja": "医者に話すことを、前にメモしておくとあんしんです。",
+          "ruby": "医者[いしゃ]に話[はな]すことを、前[まえ]にメモしておくとあんしんです。",
+          "vi": "Ghi chú trước những điều sẽ nói với bác sĩ thì sẽ yên tâm."
+        },
+        {
+          "ja": "いつから、どこがいたいか、書いておきましょう。",
+          "ruby": "いつから、どこがいたいか、書[か]いておきましょう。",
+          "vi": "Hãy ghi sẵn là đau từ khi nào, đau ở đâu."
+        },
+        {
+          "ja": "日本語が上手でなければ、友だちといっしょに行ってもいいです。",
+          "ruby": "日本語[にほんご]が上手[じょうず]でなければ、友[とも]だちといっしょに行[い]ってもいいです。",
+          "vi": "Nếu tiếng Nhật chưa giỏi, đi cùng bạn cũng được."
+        },
+        {
+          "ja": "先に電話で、ベトナム語がわかる人がいるか聞いてみてもいいです。",
+          "ruby": "先[さき]に電話[でんわ]で、ベトナム語[ご]がわかる人[ひと]がいるか聞[き]いてみてもいいです。",
+          "vi": "Cũng có thể gọi điện trước để hỏi xem có người hiểu tiếng Việt không."
+        }
+      ],
+      [
+        {
+          "ja": "くすりをもらったら、のむ時間となんかいのむか、よく聞いてください。",
+          "ruby": "くすりをもらったら、のむ時間[じかん]となんかいのむか、よく聞[き]いてください。",
+          "vi": "Khi nhận thuốc, hãy hỏi kỹ giờ uống và uống mấy lần."
+        },
+        {
+          "ja": "ぐあいがわるいときは、むりをしないで、早く病院に行きましょう。",
+          "ruby": "ぐあいがわるいときは、むりをしないで、早[はや]く病院[びょういん]に行[い]きましょう。",
+          "vi": "Khi thấy không khỏe, đừng cố quá mà hãy đi bệnh viện sớm."
+        }
+      ]
+    ],
+    "glossary": [
+      {
+        "word": "病院",
+        "reading": "びょういん",
+        "vi": "bệnh viện"
+      },
+      {
+        "word": "医者",
+        "reading": "いしゃ",
+        "vi": "bác sĩ"
+      },
+      {
+        "word": "上手",
+        "reading": "じょうず",
+        "vi": "giỏi"
+      },
+      {
+        "word": "小さい",
+        "reading": "ちいさい",
+        "vi": "nhỏ"
+      },
+      {
+        "word": "早い",
+        "reading": "はやい",
+        "vi": "sớm; nhanh"
+      },
+      {
+        "word": "書く",
+        "reading": "かく",
+        "vi": "viết"
+      }
+    ],
+    "questions": [
+      {
+        "prompt_ja": "この文は何についてのアドバイスですか。",
+        "prompt_ruby": "この文[ぶん]は何[なに]についてのアドバイスですか。",
+        "prompt_vi": "Bài này là lời khuyên về việc gì?",
+        "choices": [
+          "びょういんに いくとき",
+          "うちを かりるとき",
+          "かいしゃに はいるとき",
+          "りょこうに いくとき"
+        ],
+        "choices_vi": [
+          "Khi đi bệnh viện",
+          "Khi thuê nhà",
+          "Khi vào công ty",
+          "Khi đi du lịch"
+        ],
+        "answer": 0,
+        "explain_vi": "Câu đầu: 日本の病院に行くとき、知っておくといいことがあります."
+      },
+      {
+        "prompt_ja": "病院に行く前に、何をしておくといいですか。",
+        "prompt_ruby": "病院[びょういん]に行[い]く前[まえ]に、何[なに]をしておくといいですか。",
+        "prompt_vi": "Trước khi đến bệnh viện, nên làm sẵn việc gì?",
+        "choices": [
+          "いつから、どこが いたいか かいておく",
+          "ごはんを たくさん たべる",
+          "くすりを じぶんで かう",
+          "かいしゃに れんらくする"
+        ],
+        "choices_vi": [
+          "Ghi sẵn đau từ khi nào, đau ở đâu",
+          "Ăn thật nhiều cơm",
+          "Tự mua thuốc",
+          "Liên lạc với công ty"
+        ],
+        "answer": 0,
+        "explain_vi": "Bài viết: いつから、どこがいたいか、書いておきましょう."
+      },
+      {
+        "prompt_ja": "どうして小さい病院のほうがいいことがありますか。",
+        "prompt_ruby": "どうして小[ちい]さい病院[びょういん]のほうがいいことがありますか。",
+        "prompt_vi": "Tại sao có khi bệnh viện nhỏ lại tốt hơn?",
+        "choices": [
+          "はやく みてもらえることが おおいから",
+          "くすりが やすいから",
+          "ほけんしょうが いらないから",
+          "せんせいが みんな ベトナムじんだから"
+        ],
+        "choices_vi": [
+          "Vì thường được khám nhanh hơn",
+          "Vì thuốc rẻ",
+          "Vì không cần thẻ bảo hiểm",
+          "Vì bác sĩ đều là người Việt"
+        ],
+        "answer": 0,
+        "explain_vi": "Bài viết: 小さい病院のほうが、早く見てもらえることが多いです."
+      }
+    ],
+    "published": false
+  },
+  {
+    "id": "n4-chikoku-owabi",
+    "level": "N4",
+    "sort": 13,
+    "title": "Xin lỗi vì đến muộn",
+    "title_ja": "おくれてすみません",
+    "title_ruby": "おくれてすみません",
+    "topic": "tin nhắn",
+    "paragraphs": [
+      [
+        {
+          "ja": "たなかさん、おはようございます。",
+          "ruby": "たなかさん、おはようございます。",
+          "vi": "Chào buổi sáng anh Tanaka."
+        },
+        {
+          "ja": "すみません、今日はやくそくの時間におくれます。",
+          "ruby": "すみません、今日[きょう]はやくそくの時間[じかん]におくれます。",
+          "vi": "Xin lỗi, hôm nay tôi sẽ đến trễ giờ hẹn."
+        },
+        {
+          "ja": "朝、電車が止まってしまいました。",
+          "ruby": "朝[あさ]、電車[でんしゃ]が止[と]まってしまいました。",
+          "vi": "Sáng nay tàu điện bị dừng mất rồi."
+        },
+        {
+          "ja": "駅でじこがあったそうです。",
+          "ruby": "駅[えき]でじこがあったそうです。",
+          "vi": "Nghe nói có tai nạn ở ga."
+        },
+        {
+          "ja": "今、駅の近くでバスを待っています。",
+          "ruby": "今[いま]、駅[えき]の近[ちか]くでバスを待[ま]っています。",
+          "vi": "Bây giờ tôi đang đợi xe buýt gần ga."
+        }
+      ],
+      [
+        {
+          "ja": "たぶん、十時半ごろに着くと思います。",
+          "ruby": "たぶん、十時半[じゅうじはん]ごろに着[つ]くと思[おも]います。",
+          "vi": "Có lẽ khoảng 10 giờ rưỡi tôi sẽ đến nơi."
+        },
+        {
+          "ja": "先に店に入っていてください。",
+          "ruby": "先[さき]に店[みせ]に入[はい]っていてください。",
+          "vi": "Anh cứ vào quán trước nhé."
+        },
+        {
+          "ja": "もし電車が動いたら、もっと早く行けるかもしれません。",
+          "ruby": "もし電車[でんしゃ]が動[うご]いたら、もっと早[はや]く行[い]けるかもしれません。",
+          "vi": "Nếu tàu chạy lại, có thể tôi sẽ đến sớm hơn."
+        },
+        {
+          "ja": "また、れんらくします。",
+          "ruby": "また、れんらくします。",
+          "vi": "Tôi sẽ liên lạc lại."
+        },
+        {
+          "ja": "ほんとうにごめんなさい。",
+          "ruby": "ほんとうにごめんなさい。",
+          "vi": "Thật sự xin lỗi anh."
+        }
+      ]
+    ],
+    "glossary": [
+      {
+        "word": "止まる",
+        "reading": "とまる",
+        "vi": "dừng lại"
+      },
+      {
+        "word": "待つ",
+        "reading": "まつ",
+        "vi": "đợi, chờ"
+      },
+      {
+        "word": "着く",
+        "reading": "つく",
+        "vi": "đến nơi"
+      },
+      {
+        "word": "動く",
+        "reading": "うごく",
+        "vi": "chuyển động, chạy"
+      },
+      {
+        "word": "先に",
+        "reading": "さきに",
+        "vi": "trước"
+      },
+      {
+        "word": "おくれる",
+        "reading": "おくれる",
+        "vi": "trễ, muộn"
+      }
+    ],
+    "questions": [
+      {
+        "prompt_ja": "この人はなぜおくれますか。",
+        "prompt_ruby": "この人[ひと]はなぜおくれますか。",
+        "prompt_vi": "Vì sao người này đến muộn?",
+        "choices": [
+          "でんしゃが とまったから",
+          "ねぼうしたから",
+          "びょうきだから",
+          "みちが わからないから"
+        ],
+        "choices_vi": [
+          "Vì tàu điện dừng",
+          "Vì ngủ quên",
+          "Vì bị ốm",
+          "Vì không biết đường"
+        ],
+        "answer": 0,
+        "explain_vi": "Bài viết 朝、電車が止まってしまいました."
+      },
+      {
+        "prompt_ja": "この人は何時ごろに着くと言っていますか。",
+        "prompt_ruby": "この人[ひと]は何時[なんじ]ごろに着[つ]くと言[い]っていますか。",
+        "prompt_vi": "Người này nói khoảng mấy giờ sẽ đến?",
+        "choices": [
+          "じゅうじごろ",
+          "くじはんごろ",
+          "じゅういちじごろ",
+          "じゅうじはんごろ"
+        ],
+        "choices_vi": [
+          "Khoảng 10 giờ",
+          "Khoảng 9 giờ rưỡi",
+          "Khoảng 11 giờ",
+          "Khoảng 10 giờ rưỡi"
+        ],
+        "answer": 3,
+        "explain_vi": "Bài viết 十時半ごろに着く (đến khoảng 10 giờ rưỡi)."
+      },
+      {
+        "prompt_ja": "この人は たなかさんに 何を してほしいですか。",
+        "prompt_ruby": "この人[ひと]は たなかさんに 何[なに]を してほしいですか。",
+        "prompt_vi": "Người này muốn anh Tanaka làm gì?",
+        "choices": [
+          "えきまで むかえに くること",
+          "さきに みせに はいること",
+          "でんわを かけること",
+          "うちに かえること"
+        ],
+        "choices_vi": [
+          "Ra ga đón mình",
+          "Vào quán trước",
+          "Gọi điện thoại",
+          "Về nhà"
+        ],
+        "answer": 1,
+        "explain_vi": "Người này nhờ 先に店に入っていてください (hãy vào quán trước)."
+      }
+    ],
+    "published": false
+  },
+  {
+    "id": "n4-gomi-rule",
+    "level": "N4",
+    "sort": 4,
+    "title": "Cách đổ rác",
+    "title_ja": "ごみの出し方",
+    "title_ruby": "ごみの出[だ]し方[かた]",
+    "topic": "cuộc sống ở Nhật",
+    "paragraphs": [
+      [
+        {
+          "ja": "このアパートのごみのルールをしらせます。",
+          "ruby": "このアパートのごみのルールをしらせます。",
+          "vi": "Xin thông báo quy định về rác của chung cư này."
+        },
+        {
+          "ja": "ごみは、もえるごみ、もえないごみ、ペットボトルにわけなければなりません。",
+          "ruby": "ごみは、もえるごみ、もえないごみ、ペットボトルにわけなければなりません。",
+          "vi": "Rác phải được chia thành rác cháy được, rác không cháy được và chai nhựa."
+        },
+        {
+          "ja": "もえるごみは、月曜日と木曜日の朝に出してください。",
+          "ruby": "もえるごみは、月曜日[げつようび]と木曜日[もくようび]の朝[あさ]に出[だ]してください。",
+          "vi": "Rác cháy được xin đem ra vào sáng thứ Hai và thứ Năm."
+        },
+        {
+          "ja": "もえないごみは、月に一度、水曜日に出してください。",
+          "ruby": "もえないごみは、月[つき]に一度[いちど]、水曜日[すいようび]に出[だ]してください。",
+          "vi": "Rác không cháy được xin đem ra vào thứ Tư, mỗi tháng một lần."
+        }
+      ],
+      [
+        {
+          "ja": "ごみは、朝八時までに出さなければいけません。",
+          "ruby": "ごみは、朝[あさ]八時[はちじ]までに出[だ]さなければいけません。",
+          "vi": "Rác phải được đem ra trước 8 giờ sáng."
+        },
+        {
+          "ja": "前の日の夜に出すと、カラスがごみを食べてしまうことがあります。",
+          "ruby": "前[まえ]の日[ひ]の夜[よる]に出[だ]すと、カラスがごみを食[た]べてしまうことがあります。",
+          "vi": "Nếu đem ra vào tối hôm trước, có khi quạ sẽ ăn mất rác."
+        },
+        {
+          "ja": "ペットボトルは、中をよく水であらってから出してください。",
+          "ruby": "ペットボトルは、中[なか]をよく水[みず]であらってから出[だ]してください。",
+          "vi": "Chai nhựa xin rửa kỹ bên trong bằng nước rồi hãy đem ra."
+        },
+        {
+          "ja": "ふたとラベルは、はずして、別のふくろに入れます。",
+          "ruby": "ふたとラベルは、はずして、別[べつ]のふくろに入[い]れます。",
+          "vi": "Nắp và nhãn thì tháo ra, bỏ vào túi khác."
+        }
+      ],
+      [
+        {
+          "ja": "大きいものは、まず電話でれんらくして、お金をはらってから出します。",
+          "ruby": "大[おお]きいものは、まず電話[でんわ]でれんらくして、お金[かね]をはらってから出[だ]します。",
+          "vi": "Đồ lớn thì trước hết liên lạc bằng điện thoại, trả tiền rồi mới đem ra."
+        },
+        {
+          "ja": "わからないことがあったら、かんりにんさんに聞いてください。",
+          "ruby": "わからないことがあったら、かんりにんさんに聞[き]いてください。",
+          "vi": "Nếu có điều gì không hiểu, xin hỏi người quản lý."
+        }
+      ]
+    ],
+    "glossary": [
+      {
+        "word": "出す",
+        "reading": "だす",
+        "vi": "đem ra; đưa ra"
+      },
+      {
+        "word": "朝",
+        "reading": "あさ",
+        "vi": "buổi sáng"
+      },
+      {
+        "word": "夜",
+        "reading": "よる",
+        "vi": "buổi tối; đêm"
+      },
+      {
+        "word": "水",
+        "reading": "みず",
+        "vi": "nước"
+      },
+      {
+        "word": "電話",
+        "reading": "でんわ",
+        "vi": "điện thoại"
+      },
+      {
+        "word": "わける",
+        "reading": "わける",
+        "vi": "chia; phân loại"
+      }
+    ],
+    "questions": [
+      {
+        "prompt_ja": "このおしらせは何についてですか。",
+        "prompt_ruby": "このおしらせは何[なに]についてですか。",
+        "prompt_vi": "Thông báo này nói về điều gì?",
+        "choices": [
+          "ごみの だしかた",
+          "あきべやの さがしかた",
+          "やちんの はらいかた",
+          "ひっこしの ほうほう"
+        ],
+        "choices_vi": [
+          "Cách đổ rác",
+          "Cách tìm phòng trống",
+          "Cách trả tiền nhà",
+          "Cách chuyển nhà"
+        ],
+        "answer": 0,
+        "explain_vi": "Toàn bài nói về cách phân loại và thời gian đổ rác."
+      },
+      {
+        "prompt_ja": "もえるごみはいつ出しますか。",
+        "prompt_ruby": "もえるごみはいつ出[だ]しますか。",
+        "prompt_vi": "Rác cháy được đem ra vào lúc nào?",
+        "choices": [
+          "げつようびと もくようび",
+          "かようびと きんようび",
+          "すいようびだけ",
+          "まいにち"
+        ],
+        "choices_vi": [
+          "Thứ Hai và thứ Năm",
+          "Thứ Ba và thứ Sáu",
+          "Chỉ thứ Tư",
+          "Mỗi ngày"
+        ],
+        "answer": 0,
+        "explain_vi": "Bài viết: もえるごみは、月曜日と木曜日の朝に出してください. Thứ Tư là của rác không cháy được."
+      },
+      {
+        "prompt_ja": "どうして前の日の夜にごみを出してはいけませんか。",
+        "prompt_ruby": "どうして前[まえ]の日[ひ]の夜[よる]にごみを出[だ]してはいけませんか。",
+        "prompt_vi": "Tại sao không nên đem rác ra vào tối hôm trước?",
+        "choices": [
+          "カラスが ごみを たべるから",
+          "あさ いそがしいから",
+          "かんりにんが いないから",
+          "ごみが おもくなるから"
+        ],
+        "choices_vi": [
+          "Vì quạ ăn rác",
+          "Vì buổi sáng bận",
+          "Vì không có người quản lý",
+          "Vì rác nặng lên"
+        ],
+        "answer": 0,
+        "explain_vi": "Bài viết: 前の日の夜に出すと、カラスがごみを食べてしまうことがあります."
+      }
+    ],
+    "published": false
+  },
+  {
+    "id": "n4-hikkoshi-tetsudai",
+    "level": "N4",
+    "sort": 7,
+    "title": "Nhờ giúp chuyển nhà",
+    "title_ja": "ひっこしのおねがい",
+    "title_ruby": "ひっこしのおねがい",
+    "topic": "bạn bè",
+    "paragraphs": [
+      [
+        {
+          "ja": "リンさん、こんばんは。",
+          "ruby": "リンさん、こんばんは。",
+          "vi": "Chào Linh, buổi tối."
+        },
+        {
+          "ja": "来月の五日に、新しいへやにひっこすことになりました。",
+          "ruby": "来月[らいげつ]の五日[いつか]に、新[あたら]しいへやにひっこすことになりました。",
+          "vi": "Ngày 5 tháng sau, mình sẽ chuyển sang phòng mới."
+        },
+        {
+          "ja": "今のへやは駅からとおくて、ふべんでした。",
+          "ruby": "今[いま]のへやは駅[えき]からとおくて、ふべんでした。",
+          "vi": "Phòng hiện tại xa ga nên bất tiện."
+        },
+        {
+          "ja": "新しいへやは駅から歩いてごふんで、とても近いです。",
+          "ruby": "新[あたら]しいへやは駅[えき]から歩[ある]いてごふんで、とても近[ちか]いです。",
+          "vi": "Phòng mới đi bộ từ ga 5 phút, rất gần."
+        }
+      ],
+      [
+        {
+          "ja": "それで、おねがいがあります。",
+          "ruby": "それで、おねがいがあります。",
+          "vi": "Vì vậy mình có chuyện muốn nhờ."
+        },
+        {
+          "ja": "ひっこしの日に、てつだってもらえませんか。",
+          "ruby": "ひっこしの日[ひ]に、てつだってもらえませんか。",
+          "vi": "Vào ngày chuyển nhà, bạn có thể giúp mình được không?"
+        },
+        {
+          "ja": "午前十時から、午後三時ぐらいまでです。",
+          "ruby": "午前[ごぜん]十時[じゅうじ]から、午後[ごご]三時[さんじ]ぐらいまでです。",
+          "vi": "Từ 10 giờ sáng đến khoảng 3 giờ chiều."
+        },
+        {
+          "ja": "車は、兄が貸してくれることになっています。",
+          "ruby": "車[くるま]は、兄[あに]が貸[か]してくれることになっています。",
+          "vi": "Xe thì anh trai mình đã đồng ý cho mượn."
+        },
+        {
+          "ja": "お昼ごはんは、わたしがごちそうします。",
+          "ruby": "お昼[ひる]ごはんは、わたしがごちそうします。",
+          "vi": "Bữa trưa mình sẽ mời."
+        }
+      ],
+      [
+        {
+          "ja": "もし用事があってむりなら、えんりょしないで言ってください。",
+          "ruby": "もし用事[ようじ]があってむりなら、えんりょしないで言[い]ってください。",
+          "vi": "Nếu bạn bận việc và không được thì đừng ngại, cứ nói nhé."
+        },
+        {
+          "ja": "へんじを待っています。",
+          "ruby": "へんじを待[ま]っています。",
+          "vi": "Mình đợi hồi âm của bạn."
+        }
+      ]
+    ],
+    "glossary": [
+      {
+        "word": "来月",
+        "reading": "らいげつ",
+        "vi": "tháng sau"
+      },
+      {
+        "word": "用事",
+        "reading": "ようじ",
+        "vi": "việc bận"
+      },
+      {
+        "word": "貸す",
+        "reading": "かす",
+        "vi": "cho mượn"
+      },
+      {
+        "word": "新しい",
+        "reading": "あたらしい",
+        "vi": "mới"
+      },
+      {
+        "word": "歩く",
+        "reading": "あるく",
+        "vi": "đi bộ"
+      },
+      {
+        "word": "近い",
+        "reading": "ちかい",
+        "vi": "gần"
+      },
+      {
+        "word": "車",
+        "reading": "くるま",
+        "vi": "xe"
+      }
+    ],
+    "questions": [
+      {
+        "prompt_ja": "この人は友だちに何をおねがいしていますか。",
+        "prompt_ruby": "この人[ひと]は友[とも]だちに何[なに]をおねがいしていますか。",
+        "prompt_vi": "Người này đang nhờ bạn việc gì?",
+        "choices": [
+          "ひっこしを てつだうこと",
+          "くるまを かすこと",
+          "ごはんを つくること",
+          "へやを さがすこと"
+        ],
+        "choices_vi": [
+          "Giúp chuyển nhà",
+          "Cho mượn xe",
+          "Nấu cơm",
+          "Tìm phòng"
+        ],
+        "answer": 0,
+        "explain_vi": "Bài viết: ひっこしの日に、てつだってもらえませんか."
+      },
+      {
+        "prompt_ja": "車はだれが貸してくれますか。",
+        "prompt_ruby": "車[くるま]はだれが貸[か]してくれますか。",
+        "prompt_vi": "Ai sẽ cho mượn xe?",
+        "choices": [
+          "あに",
+          "ともだち",
+          "かいしゃの ひと",
+          "てんちょう"
+        ],
+        "choices_vi": [
+          "Anh trai",
+          "Bạn",
+          "Người ở công ty",
+          "Cửa hàng trưởng"
+        ],
+        "answer": 0,
+        "explain_vi": "Bài viết: 車は、兄が貸してくれることになっています. 兄 là anh trai."
+      },
+      {
+        "prompt_ja": "どうして新しいへやにひっこしますか。",
+        "prompt_ruby": "どうして新[あたら]しいへやにひっこしますか。",
+        "prompt_vi": "Tại sao người này chuyển sang phòng mới?",
+        "choices": [
+          "えきに ちかくて べんりだから",
+          "へやが おおきいから",
+          "やちんが やすいから",
+          "かいしゃが ちかいから"
+        ],
+        "choices_vi": [
+          "Vì gần ga và tiện",
+          "Vì phòng rộng",
+          "Vì tiền nhà rẻ",
+          "Vì gần công ty"
+        ],
+        "answer": 0,
+        "explain_vi": "Phòng cũ xa ga nên bất tiện; phòng mới đi bộ 5 phút từ ga. Bài không nói gì về độ rộng, tiền nhà hay công ty."
+      }
+    ],
+    "published": false
+  },
+  {
+    "id": "n4-hokkaido-ryokou",
+    "level": "N4",
+    "sort": 16,
+    "title": "Kế hoạch du lịch Hokkaido",
+    "title_ja": "北海道の旅行",
+    "title_ruby": "北海道[ほっかいどう]の旅行[りょこう]",
+    "topic": "du lịch",
+    "paragraphs": [
+      [
+        {
+          "ja": "来月、友だちと北海道へ旅行に行きます。",
+          "ruby": "来月[らいげつ]、友[とも]だちと北海道[ほっかいどう]へ旅行[りょこう]に行[い]きます。",
+          "vi": "Tháng sau, tôi sẽ đi du lịch Hokkaido với bạn."
+        },
+        {
+          "ja": "十二月の北海道は、とてもさむいそうです。",
+          "ruby": "十二月[じゅうにがつ]の北海道[ほっかいどう]は、とてもさむいそうです。",
+          "vi": "Nghe nói Hokkaido tháng 12 rất lạnh."
+        },
+        {
+          "ja": "ゆきもたくさんあるらしいので、あたたかい服を買いました。",
+          "ruby": "ゆきもたくさんあるらしいので、あたたかい服[ふく]を買[か]いました。",
+          "vi": "Hình như cũng có nhiều tuyết nên tôi đã mua quần áo ấm."
+        }
+      ],
+      [
+        {
+          "ja": "一日目は、ひこうきでさっぽろに行きます。",
+          "ruby": "一日目[いちにちめ]は、ひこうきでさっぽろに行[い]きます。",
+          "vi": "Ngày đầu, tôi đi máy bay đến Sapporo."
+        },
+        {
+          "ja": "ホテルににもつをおいてから、いちばで海の魚を食べるつもりです。",
+          "ruby": "ホテルににもつをおいてから、いちばで海[うみ]の魚[さかな]を食[た]べるつもりです。",
+          "vi": "Sau khi để hành lý ở khách sạn, tôi định ăn cá biển ở chợ."
+        },
+        {
+          "ja": "二日目は、電車で小さい町に行って、おんせんに入ります。",
+          "ruby": "二日目[ふつかめ]は、電車[でんしゃ]で小[ちい]さい町[まち]に行[い]って、おんせんに入[はい]ります。",
+          "vi": "Ngày thứ hai, tôi đi tàu đến một thị trấn nhỏ rồi ngâm suối nước nóng."
+        },
+        {
+          "ja": "その町には古い駅があって、写真をとるのが楽しみです。",
+          "ruby": "その町[まち]には古[ふる]い駅[えき]があって、写真[しゃしん]をとるのが楽[たの]しみです。",
+          "vi": "Thị trấn đó có một nhà ga cũ, tôi rất mong được chụp ảnh."
+        }
+      ],
+      [
+        {
+          "ja": "三日目は、朝早く起きて、海の見えるレストランで朝ごはんを食べたいです。",
+          "ruby": "三日目[みっかめ]は、朝[あさ]早[はや]く起[お]きて、海[うみ]の見[み]えるレストランで朝[あさ]ごはんを食[た]べたいです。",
+          "vi": "Ngày thứ ba, tôi muốn dậy sớm ăn sáng ở nhà hàng nhìn ra biển."
+        },
+        {
+          "ja": "帰る前に、おみやげを買わなければなりません。",
+          "ruby": "帰[かえ]る前[まえ]に、おみやげを買[か]わなければなりません。",
+          "vi": "Trước khi về, tôi phải mua quà."
+        },
+        {
+          "ja": "母におかしを、父に魚を買ってあげるつもりです。",
+          "ruby": "母[はは]におかしを、父[ちち]に魚[さかな]を買[か]ってあげるつもりです。",
+          "vi": "Tôi định mua bánh kẹo cho mẹ và cá cho bố."
+        }
+      ]
+    ],
+    "glossary": [
+      {
+        "word": "旅行",
+        "reading": "りょこう",
+        "vi": "du lịch"
+      },
+      {
+        "word": "服",
+        "reading": "ふく",
+        "vi": "quần áo"
+      },
+      {
+        "word": "電車",
+        "reading": "でんしゃ",
+        "vi": "tàu điện"
+      },
+      {
+        "word": "町",
+        "reading": "まち",
+        "vi": "thị trấn, phố"
+      },
+      {
+        "word": "楽しみ",
+        "reading": "たのしみ",
+        "vi": "niềm mong đợi"
+      },
+      {
+        "word": "おみやげ",
+        "reading": "おみやげ",
+        "vi": "quà mang về"
+      }
+    ],
+    "questions": [
+      {
+        "prompt_ja": "このぶんしょうは何についてですか。",
+        "prompt_ruby": "このぶんしょうは何[なに]についてですか。",
+        "prompt_vi": "Bài văn này nói về điều gì?",
+        "choices": [
+          "うちでの けいかく",
+          "べんきょうの けいかく",
+          "とうきょうの ふゆの はなし",
+          "りょこうの けいかく"
+        ],
+        "choices_vi": [
+          "Kế hoạch ở nhà",
+          "Kế hoạch học",
+          "Chuyện mùa đông ở Tokyo",
+          "Kế hoạch du lịch"
+        ],
+        "answer": 3,
+        "explain_vi": "Bài kể kế hoạch từng ngày của chuyến đi Hokkaido."
+      },
+      {
+        "prompt_ja": "二日目に何をしますか。",
+        "prompt_ruby": "二日目[ふつかめ]に何[なに]をしますか。",
+        "prompt_vi": "Ngày thứ hai làm gì?",
+        "choices": [
+          "おんせんに はいる",
+          "さかなを たべに いちばへ いく",
+          "おみやげを かう",
+          "ひこうきに のる"
+        ],
+        "choices_vi": [
+          "Ngâm suối nước nóng",
+          "Ra chợ ăn cá",
+          "Mua quà",
+          "Đi máy bay"
+        ],
+        "answer": 0,
+        "explain_vi": "Ngày thứ hai: 小さい町に行って、おんせんに入ります. Chợ và máy bay là ngày đầu."
+      },
+      {
+        "prompt_ja": "この人はなぜあたたかい服を買いましたか。",
+        "prompt_ruby": "この人[ひと]はなぜあたたかい服[ふく]を買[か]いましたか。",
+        "prompt_vi": "Vì sao người này mua quần áo ấm?",
+        "choices": [
+          "ふくが やすかったから",
+          "ともだちに もらったから",
+          "さむくて ゆきも あるらしいから",
+          "かいしゃで ひつようだから"
+        ],
+        "choices_vi": [
+          "Vì quần áo rẻ",
+          "Vì được bạn tặng",
+          "Vì trời lạnh và hình như có tuyết",
+          "Vì cần cho công ty"
+        ],
+        "answer": 2,
+        "explain_vi": "Bài viết とてもさむいそうです và ゆきもたくさんあるらしいので."
+      }
+    ],
+    "published": false
+  },
+  {
+    "id": "n4-homestay-kansha",
+    "level": "N4",
+    "sort": 18,
+    "title": "Thư cảm ơn gia đình homestay",
+    "title_ja": "ホームステイの家族へ",
+    "title_ruby": "ホームステイの家族[かぞく]へ",
+    "topic": "thư",
+    "paragraphs": [
+      [
+        {
+          "ja": "山田さんのご家族へ。",
+          "ruby": "山田[やまだ]さんのご家族[かぞく]へ。",
+          "vi": "Gửi gia đình anh chị Yamada."
+        },
+        {
+          "ja": "先週まで、二週間もお世話になりました。",
+          "ruby": "先週[せんしゅう]まで、二週間[にしゅうかん]もお世話[せわ]になりました。",
+          "vi": "Cho đến tuần trước, suốt hai tuần tôi đã được mọi người chăm sóc."
+        },
+        {
+          "ja": "ほんとうにありがとうございました。",
+          "ruby": "ほんとうにありがとうございました。",
+          "vi": "Thật sự cảm ơn mọi người rất nhiều."
+        }
+      ],
+      [
+        {
+          "ja": "日本の家に住むのははじめてでしたが、みなさんがとても親切にしてくださったので、すぐになれました。",
+          "ruby": "日本[にほん]の家[いえ]に住[す]むのははじめてでしたが、みなさんがとても親切[しんせつ]にしてくださったので、すぐになれました。",
+          "vi": "Đây là lần đầu tôi sống trong nhà người Nhật, nhưng mọi người rất tử tế nên tôi quen ngay."
+        },
+        {
+          "ja": "まいばんいっしょにごはんを食べて、日本語をたくさん話すことができました。",
+          "ruby": "まいばんいっしょにごはんを食[た]べて、日本語[にほんご]をたくさん話[はな]すことができました。",
+          "vi": "Mỗi tối cùng ăn cơm, tôi đã nói được nhiều tiếng Nhật."
+        },
+        {
+          "ja": "特に、お母さんが作ってくださったてんぷらは、今までいちばんおいしかったです。",
+          "ruby": "特[とく]に、お母[かあ]さんが作[つく]ってくださったてんぷらは、今[いま]までいちばんおいしかったです。",
+          "vi": "Đặc biệt, món tempura mẹ nấu cho tôi là món ngon nhất từ trước đến giờ."
+        },
+        {
+          "ja": "日曜日に、みんなで山に行ったこともわすれられません。",
+          "ruby": "日曜日[にちようび]に、みんなで山[やま]に行[い]ったこともわすれられません。",
+          "vi": "Tôi cũng không thể quên lần cả nhà cùng đi núi vào Chủ Nhật."
+        }
+      ],
+      [
+        {
+          "ja": "ベトナムに帰ったら、日本で習った料理を作ってみたいです。",
+          "ruby": "ベトナムに帰[かえ]ったら、日本[にほん]で習[なら]った料理[りょうり]を作[つく]ってみたいです。",
+          "vi": "Khi về Việt Nam, tôi muốn thử nấu các món đã học ở Nhật."
+        },
+        {
+          "ja": "いつか、みなさんをベトナムにまねきたいです。",
+          "ruby": "いつか、みなさんをベトナムにまねきたいです。",
+          "vi": "Một ngày nào đó, tôi muốn mời mọi người đến Việt Nam."
+        },
+        {
+          "ja": "どうぞお体を大切にしてください。",
+          "ruby": "どうぞお体[からだ]を大切[たいせつ]にしてください。",
+          "vi": "Xin mọi người hãy giữ gìn sức khỏe."
+        },
+        {
+          "ja": "また会える日を楽しみにしています。",
+          "ruby": "また会[あ]える日[ひ]を楽[たの]しみにしています。",
+          "vi": "Tôi mong chờ ngày được gặp lại."
+        }
+      ]
+    ],
+    "glossary": [
+      {
+        "word": "お世話になる",
+        "reading": "おせわになる",
+        "vi": "được giúp đỡ, được chăm sóc"
+      },
+      {
+        "word": "住む",
+        "reading": "すむ",
+        "vi": "sống, cư trú"
+      },
+      {
+        "word": "特に",
+        "reading": "とくに",
+        "vi": "đặc biệt là"
+      },
+      {
+        "word": "作る",
+        "reading": "つくる",
+        "vi": "làm, nấu, chế tạo"
+      },
+      {
+        "word": "習う",
+        "reading": "ならう",
+        "vi": "học (từ ai đó)"
+      },
+      {
+        "word": "料理",
+        "reading": "りょうり",
+        "vi": "món ăn, nấu ăn"
+      }
+    ],
+    "questions": [
+      {
+        "prompt_ja": "この手紙はだれが書きましたか。",
+        "prompt_ruby": "この手紙[てがみ]はだれが書[か]きましたか。",
+        "prompt_vi": "Ai đã viết bức thư này?",
+        "choices": [
+          "ホームステイを した ひと",
+          "やまださんの おくさん",
+          "やまださんの こども",
+          "にほんごの せんせい"
+        ],
+        "choices_vi": [
+          "Người đã ở homestay",
+          "Vợ của anh Yamada",
+          "Con của anh Yamada",
+          "Giáo viên tiếng Nhật"
+        ],
+        "answer": 0,
+        "explain_vi": "Người viết cảm ơn vì 二週間もお世話になりました và sắp về Việt Nam."
+      },
+      {
+        "prompt_ja": "どの料理が今までいちばんおいしかったですか。",
+        "prompt_ruby": "どの料理[りょうり]が今[いま]までいちばんおいしかったですか。",
+        "prompt_vi": "Món nào ngon nhất từ trước đến giờ?",
+        "choices": [
+          "すし",
+          "ラーメン",
+          "てんぷら",
+          "おこのみやき"
+        ],
+        "choices_vi": [
+          "Sushi",
+          "Ramen",
+          "Tempura",
+          "Okonomiyaki"
+        ],
+        "answer": 2,
+        "explain_vi": "Bài viết お母さんが作ってくださったてんぷらは、今までいちばんおいしかった."
+      },
+      {
+        "prompt_ja": "この人はベトナムに帰ったら何をしたいですか。",
+        "prompt_ruby": "この人[ひと]はベトナムに帰[かえ]ったら何[なに]をしたいですか。",
+        "prompt_vi": "Khi về Việt Nam, người này muốn làm gì?",
+        "choices": [
+          "にほんで しごとを したい",
+          "やまに のぼりたい",
+          "にほんごを おしえたい",
+          "にほんの りょうりを つくりたい"
+        ],
+        "choices_vi": [
+          "Muốn làm việc ở Nhật",
+          "Muốn leo núi",
+          "Muốn dạy tiếng Nhật",
+          "Muốn nấu món ăn Nhật"
+        ],
+        "answer": 3,
+        "explain_vi": "Bài viết 日本で習った料理を作ってみたいです."
+      }
+    ],
+    "published": false
+  },
+  {
+    "id": "n4-jishin-junbi",
+    "level": "N4",
+    "sort": 15,
+    "title": "Hãy chuẩn bị cho động đất",
+    "title_ja": "じしんにそなえましょう",
+    "title_ruby": "じしんにそなえましょう",
+    "topic": "thông báo",
+    "paragraphs": [
+      [
+        {
+          "ja": "日本はじしんが多い国です。",
+          "ruby": "日本[にほん]はじしんが多[おお]い国[くに]です。",
+          "vi": "Nhật Bản là nước có nhiều động đất."
+        },
+        {
+          "ja": "じしんは、いつ起こるかわかりません。",
+          "ruby": "じしんは、いつ起[お]こるかわかりません。",
+          "vi": "Không biết động đất sẽ xảy ra khi nào."
+        },
+        {
+          "ja": "だから、ふだんからじゅんびしておくことが大切です。",
+          "ruby": "だから、ふだんからじゅんびしておくことが大切[たいせつ]です。",
+          "vi": "Vì vậy, điều quan trọng là chuẩn bị sẵn từ ngày thường."
+        }
+      ],
+      [
+        {
+          "ja": "まず、家の中を見てください。",
+          "ruby": "まず、家[いえ]の中[なか]を見[み]てください。",
+          "vi": "Trước hết, hãy nhìn quanh trong nhà."
+        },
+        {
+          "ja": "たなの上に重いものがおいてあると、おちてきてあぶないです。",
+          "ruby": "たなの上[うえ]に重[おも]いものがおいてあると、おちてきてあぶないです。",
+          "vi": "Nếu để đồ nặng trên kệ thì nó sẽ rơi xuống rất nguy hiểm."
+        },
+        {
+          "ja": "水や食べ物も用意しておきましょう。",
+          "ruby": "水[みず]や食[た]べ物[もの]も用意[ようい]しておきましょう。",
+          "vi": "Hãy chuẩn bị sẵn cả nước và đồ ăn."
+        },
+        {
+          "ja": "水は、一人が一日に三リットルぐらいひつようだと言われています。",
+          "ruby": "水[みず]は、一人[ひとり]が一日[いちにち]に三[さん]リットルぐらいひつようだと言[い]われています。",
+          "vi": "Người ta nói mỗi người cần khoảng 3 lít nước một ngày."
+        },
+        {
+          "ja": "家族と、にげるばしょを話しておいてください。",
+          "ruby": "家族[かぞく]と、にげるばしょを話[はな]しておいてください。",
+          "vi": "Hãy nói chuyện trước với gia đình về nơi sẽ chạy đến."
+        }
+      ],
+      [
+        {
+          "ja": "ゆれたら、まずつくえの下にかくれて、体をまもってください。",
+          "ruby": "ゆれたら、まずつくえの下[した]にかくれて、体[からだ]をまもってください。",
+          "vi": "Khi rung lắc, trước hết hãy chui xuống dưới bàn để bảo vệ cơ thể."
+        },
+        {
+          "ja": "火を使っているときは、ゆれがおさまってから火をけします。",
+          "ruby": "火[ひ]を使[つか]っているときは、ゆれがおさまってから火[ひ]をけします。",
+          "vi": "Khi đang dùng lửa, hãy đợi hết rung lắc rồi mới tắt lửa."
+        },
+        {
+          "ja": "外に出るときは、あわてないでください。",
+          "ruby": "外[そと]に出[で]るときは、あわてないでください。",
+          "vi": "Khi ra ngoài, xin đừng hoảng hốt."
+        }
+      ]
+    ],
+    "glossary": [
+      {
+        "word": "国",
+        "reading": "くに",
+        "vi": "đất nước"
+      },
+      {
+        "word": "大切",
+        "reading": "たいせつ",
+        "vi": "quan trọng"
+      },
+      {
+        "word": "重い",
+        "reading": "おもい",
+        "vi": "nặng"
+      },
+      {
+        "word": "用意",
+        "reading": "ようい",
+        "vi": "chuẩn bị"
+      },
+      {
+        "word": "家族",
+        "reading": "かぞく",
+        "vi": "gia đình"
+      },
+      {
+        "word": "体",
+        "reading": "からだ",
+        "vi": "cơ thể"
+      }
+    ],
+    "questions": [
+      {
+        "prompt_ja": "このお知らせは、何のためにありますか。",
+        "prompt_ruby": "このお知[し]らせは、何[なん]のためにありますか。",
+        "prompt_vi": "Thông báo này có mục đích gì?",
+        "choices": [
+          "かじを けすため",
+          "じしんに そなえるため",
+          "たいふうを しらせるため",
+          "まちを きれいに するため"
+        ],
+        "choices_vi": [
+          "Để dập lửa",
+          "Để chuẩn bị cho động đất",
+          "Để báo bão",
+          "Để làm sạch thành phố"
+        ],
+        "answer": 1,
+        "explain_vi": "Cả bài nói về việc chuẩn bị trước khi có じしん."
+      },
+      {
+        "prompt_ja": "水は一人一日どのぐらいひつようだと言われていますか。",
+        "prompt_ruby": "水[みず]は一人[ひとり]一日[いちにち]どのぐらいひつようだと言[い]われていますか。",
+        "prompt_vi": "Người ta nói mỗi người một ngày cần bao nhiêu nước?",
+        "choices": [
+          "いちリットル",
+          "にリットル",
+          "さんリットル",
+          "じゅうリットル"
+        ],
+        "choices_vi": [
+          "1 lít",
+          "2 lít",
+          "3 lít",
+          "10 lít"
+        ],
+        "answer": 2,
+        "explain_vi": "Bài viết 一日に三リットルぐらい (khoảng 3 lít một ngày)."
+      },
+      {
+        "prompt_ja": "なぜたなの上に重いものをおいてはいけませんか。",
+        "prompt_ruby": "なぜたなの上[うえ]に重[おも]いものをおいてはいけませんか。",
+        "prompt_vi": "Vì sao không nên để đồ nặng trên kệ?",
+        "choices": [
+          "みえなくなるから",
+          "かたづけが たいへんだから",
+          "たなが ふるいから",
+          "じしんで おちてきて あぶないから"
+        ],
+        "choices_vi": [
+          "Vì sẽ không nhìn thấy",
+          "Vì dọn dẹp vất vả",
+          "Vì kệ đã cũ",
+          "Vì khi động đất nó rơi xuống rất nguy hiểm"
+        ],
+        "answer": 3,
+        "explain_vi": "Bài viết 重いものがおいてあると、おちてきてあぶないです."
+      }
+    ],
+    "published": false
+  },
+  {
+    "id": "n4-kaisha-aisatsu",
+    "level": "N4",
+    "sort": 12,
+    "title": "Ở công ty mới",
+    "title_ja": "新しい会社で",
+    "title_ruby": "新[あたら]しい会社[かいしゃ]で",
+    "topic": "công việc",
+    "paragraphs": [
+      [
+        {
+          "ja": "みなさん、おはようございます。",
+          "ruby": "みなさん、おはようございます。",
+          "vi": "Chào buổi sáng mọi người."
+        },
+        {
+          "ja": "今日からこの会社ではたらくことになりました、グエンです。",
+          "ruby": "今日[きょう]からこの会社[かいしゃ]ではたらくことになりました、グエンです。",
+          "vi": "Tôi là Nguyễn, từ hôm nay sẽ làm việc tại công ty này."
+        },
+        {
+          "ja": "ベトナムのハノイから来ました。",
+          "ruby": "ベトナムのハノイから来[き]ました。",
+          "vi": "Tôi đến từ Hà Nội, Việt Nam."
+        }
+      ],
+      [
+        {
+          "ja": "日本には三年前に来ました。",
+          "ruby": "日本[にほん]には三年前[さんねんまえ]に来[き]ました。",
+          "vi": "Tôi đến Nhật Bản cách đây ba năm."
+        },
+        {
+          "ja": "大学で日本語を勉強しました。",
+          "ruby": "大学[だいがく]で日本語[にほんご]を勉強[べんきょう]しました。",
+          "vi": "Tôi đã học tiếng Nhật ở đại học."
+        },
+        {
+          "ja": "仕事はまだよくわかりませんが、早くおぼえたいと思っています。",
+          "ruby": "仕事[しごと]はまだよくわかりませんが、早[はや]くおぼえたいと思[おも]っています。",
+          "vi": "Tôi vẫn chưa hiểu rõ công việc, nhưng muốn sớm nắm được."
+        }
+      ],
+      [
+        {
+          "ja": "わからないことがあったら、すぐに質問してもいいでしょうか。",
+          "ruby": "わからないことがあったら、すぐに質問[しつもん]してもいいでしょうか。",
+          "vi": "Nếu có điều chưa hiểu, tôi có thể hỏi ngay được không ạ?"
+        },
+        {
+          "ja": "しゅみはサッカーで、休みの日にはよく友だちとやっています。",
+          "ruby": "しゅみはサッカーで、休[やす]みの日[ひ]にはよく友[とも]だちとやっています。",
+          "vi": "Sở thích của tôi là bóng đá, ngày nghỉ tôi hay chơi với bạn bè."
+        },
+        {
+          "ja": "せんぱいたちに、いろいろ教えていただきたいです。",
+          "ruby": "せんぱいたちに、いろいろ教[おし]えていただきたいです。",
+          "vi": "Tôi muốn được các anh chị đi trước chỉ dạy nhiều điều."
+        },
+        {
+          "ja": "どうぞよろしくおねがいします。",
+          "ruby": "どうぞよろしくおねがいします。",
+          "vi": "Rất mong được mọi người giúp đỡ."
+        }
+      ]
+    ],
+    "glossary": [
+      {
+        "word": "会社",
+        "reading": "かいしゃ",
+        "vi": "công ty"
+      },
+      {
+        "word": "はたらく",
+        "reading": "はたらく",
+        "vi": "làm việc"
+      },
+      {
+        "word": "勉強",
+        "reading": "べんきょう",
+        "vi": "học tập"
+      },
+      {
+        "word": "仕事",
+        "reading": "しごと",
+        "vi": "công việc"
+      },
+      {
+        "word": "質問",
+        "reading": "しつもん",
+        "vi": "câu hỏi, hỏi"
+      },
+      {
+        "word": "教える",
+        "reading": "おしえる",
+        "vi": "dạy, chỉ bảo"
+      }
+    ],
+    "questions": [
+      {
+        "prompt_ja": "この人はどんな人ですか。",
+        "prompt_ruby": "この人[ひと]はどんな人[ひと]ですか。",
+        "prompt_vi": "Người này là người như thế nào?",
+        "choices": [
+          "あたらしい しゃいん",
+          "ふるい せんせい",
+          "がっこうの がくせい",
+          "おきゃくさん"
+        ],
+        "choices_vi": [
+          "Nhân viên mới",
+          "Giáo viên lâu năm",
+          "Học sinh của trường",
+          "Khách hàng"
+        ],
+        "answer": 0,
+        "explain_vi": "Người này nói 今日からこの会社ではたらくことになりました (từ hôm nay làm việc ở công ty này)."
+      },
+      {
+        "prompt_ja": "この人は日本に来て、何年ですか。",
+        "prompt_ruby": "この人[ひと]は日本[にほん]に来[き]て、何年[なんねん]ですか。",
+        "prompt_vi": "Người này đến Nhật được mấy năm rồi?",
+        "choices": [
+          "いちねん",
+          "にねん",
+          "さんねん",
+          "よねん"
+        ],
+        "choices_vi": [
+          "1 năm",
+          "2 năm",
+          "3 năm",
+          "4 năm"
+        ],
+        "answer": 2,
+        "explain_vi": "Bài nói 三年前に来ました (đến cách đây ba năm)."
+      },
+      {
+        "prompt_ja": "この人はなぜ「質問してもいいでしょうか」と言いましたか。",
+        "prompt_ruby": "この人[ひと]はなぜ「質問[しつもん]してもいいでしょうか」と言[い]いましたか。",
+        "prompt_vi": "Vì sao người này nói 「質問してもいいでしょうか」?",
+        "choices": [
+          "しごとが きらいだから",
+          "にほんごが じょうずだから",
+          "しごとが まだ よく わからないから",
+          "もう やめたいから"
+        ],
+        "choices_vi": [
+          "Vì ghét công việc",
+          "Vì giỏi tiếng Nhật",
+          "Vì chưa hiểu rõ công việc",
+          "Vì muốn nghỉ việc"
+        ],
+        "answer": 2,
+        "explain_vi": "Người này nói 仕事はまだよくわかりません nên muốn hỏi khi có điều chưa hiểu."
+      }
+    ],
+    "published": false
+  },
+  {
+    "id": "n4-kesseki-mail",
+    "level": "N4",
+    "sort": 2,
+    "title": "Email xin nghỉ học",
+    "title_ja": "先生へのメール",
+    "title_ruby": "先生[せんせい]へのメール",
+    "topic": "trường học",
+    "paragraphs": [
+      [
+        {
+          "ja": "山田先生へ。",
+          "ruby": "山田[やまだ]先生[せんせい]へ。",
+          "vi": "Gửi thầy Yamada."
+        },
+        {
+          "ja": "おはようございます。日本語クラスのグエンです。",
+          "ruby": "おはようございます。日本語[にほんご]クラスのグエンです。",
+          "vi": "Chào thầy buổi sáng. Em là Nguyễn của lớp tiếng Nhật."
+        },
+        {
+          "ja": "あしたのじゅぎょうを休ませていただきたいのですが。",
+          "ruby": "あしたのじゅぎょうを休[やす]ませていただきたいのですが。",
+          "vi": "Em xin phép được nghỉ buổi học ngày mai ạ."
+        }
+      ],
+      [
+        {
+          "ja": "今朝からねつがあって、おなかも少しいたいです。",
+          "ruby": "今朝[けさ]からねつがあって、おなかも少[すこ]しいたいです。",
+          "vi": "Từ sáng nay em bị sốt, bụng cũng hơi đau."
+        },
+        {
+          "ja": "今から病院に行くつもりです。",
+          "ruby": "今[いま]から病院[びょういん]に行[い]くつもりです。",
+          "vi": "Bây giờ em định đi bệnh viện."
+        },
+        {
+          "ja": "医者に見てもらってから、先生にまたメールします。",
+          "ruby": "医者[いしゃ]に見[み]てもらってから、先生[せんせい]にまたメールします。",
+          "vi": "Sau khi được bác sĩ khám, em sẽ gửi email lại cho thầy."
+        }
+      ],
+      [
+        {
+          "ja": "来週のテストには出られると思います。",
+          "ruby": "来週[らいしゅう]のテストには出[で]られると思[おも]います。",
+          "vi": "Em nghĩ mình sẽ dự được bài kiểm tra tuần sau."
+        },
+        {
+          "ja": "休んだ日のしゅくだいは、あとで送ります。",
+          "ruby": "休[やす]んだ日[ひ]のしゅくだいは、あとで送[おく]ります。",
+          "vi": "Bài tập của ngày nghỉ, em sẽ gửi sau."
+        },
+        {
+          "ja": "ごめいわくをおかけして、すみません。",
+          "ruby": "ごめいわくをおかけして、すみません。",
+          "vi": "Em xin lỗi vì đã làm phiền thầy."
+        },
+        {
+          "ja": "どうぞよろしくおねがいします。",
+          "ruby": "どうぞよろしくおねがいします。",
+          "vi": "Em xin thầy giúp đỡ."
+        }
+      ]
+    ],
+    "glossary": [
+      {
+        "word": "病院",
+        "reading": "びょういん",
+        "vi": "bệnh viện"
+      },
+      {
+        "word": "医者",
+        "reading": "いしゃ",
+        "vi": "bác sĩ"
+      },
+      {
+        "word": "来週",
+        "reading": "らいしゅう",
+        "vi": "tuần sau"
+      },
+      {
+        "word": "休む",
+        "reading": "やすむ",
+        "vi": "nghỉ"
+      },
+      {
+        "word": "送る",
+        "reading": "おくる",
+        "vi": "gửi"
+      },
+      {
+        "word": "今朝",
+        "reading": "けさ",
+        "vi": "sáng nay"
+      }
+    ],
+    "questions": [
+      {
+        "prompt_ja": "このメールを書いた人は、何をおねがいしていますか。",
+        "prompt_ruby": "このメールを書[か]いた人[ひと]は、何[なに]をおねがいしていますか。",
+        "prompt_vi": "Người viết email này đang xin điều gì?",
+        "choices": [
+          "じゅぎょうを やすむこと",
+          "テストを うけること",
+          "いえに くること",
+          "しゅくだいを なおすこと"
+        ],
+        "choices_vi": [
+          "Được nghỉ buổi học",
+          "Được thi",
+          "Đến nhà thầy",
+          "Sửa bài tập"
+        ],
+        "answer": 0,
+        "explain_vi": "Câu 3: あしたのじゅぎょうを休ませていただきたいのですが (xin phép nghỉ buổi học ngày mai)."
+      },
+      {
+        "prompt_ja": "グエンさんは今から何をしますか。",
+        "prompt_ruby": "グエンさんは今[いま]から何[なに]をしますか。",
+        "prompt_vi": "Bây giờ bạn Nguyễn sẽ làm gì?",
+        "choices": [
+          "びょういんに いく",
+          "がっこうに いく",
+          "せんせいに あう",
+          "しゅくだいを する"
+        ],
+        "choices_vi": [
+          "Đi bệnh viện",
+          "Đến trường",
+          "Gặp thầy",
+          "Làm bài tập"
+        ],
+        "answer": 0,
+        "explain_vi": "Bài viết: 今から病院に行くつもりです."
+      },
+      {
+        "prompt_ja": "グエンさんはどうして休みますか。",
+        "prompt_ruby": "グエンさんはどうして休[やす]みますか。",
+        "prompt_vi": "Tại sao bạn Nguyễn nghỉ?",
+        "choices": [
+          "ぐあいが わるいから",
+          "いえで しゅくだいを するから",
+          "しごとが あるから",
+          "せんせいが やすみだから"
+        ],
+        "choices_vi": [
+          "Vì không khỏe",
+          "Vì ở nhà làm bài tập",
+          "Vì có việc làm",
+          "Vì thầy nghỉ"
+        ],
+        "answer": 0,
+        "explain_vi": "Em bị sốt và đau bụng, nên phải đi bệnh viện. Từ đó suy ra em nghỉ vì không khỏe."
+      }
+    ],
+    "published": false
+  },
+  {
+    "id": "n4-miitingu-henkou",
+    "level": "N4",
+    "sort": 1,
+    "title": "Thông báo đổi giờ họp",
+    "title_ja": "ミーティングのおしらせ",
+    "title_ruby": "ミーティングのおしらせ",
+    "topic": "việc làm thêm",
+    "paragraphs": [
+      [
+        {
+          "ja": "店ではたらいているみなさんへ。",
+          "ruby": "店[みせ]ではたらいているみなさんへ。",
+          "vi": "Gửi các bạn đang làm việc ở cửa hàng."
+        },
+        {
+          "ja": "今週の木曜日のミーティングは、時間がかわりました。",
+          "ruby": "今週[こんしゅう]の木曜日[もくようび]のミーティングは、時間[じかん]がかわりました。",
+          "vi": "Buổi họp thứ Năm tuần này đã đổi giờ."
+        },
+        {
+          "ja": "前は午後三時からでしたが、午後四時からになりました。",
+          "ruby": "前[まえ]は午後[ごご]三時[さんじ]からでしたが、午後[ごご]四時[よじ]からになりました。",
+          "vi": "Trước đây là từ 3 giờ chiều, nhưng giờ thành từ 4 giờ chiều."
+        },
+        {
+          "ja": "店長が会社の人と話さなければならないからです。",
+          "ruby": "店長[てんちょう]が会社[かいしゃ]の人[ひと]と話[はな]さなければならないからです。",
+          "vi": "Vì cửa hàng trưởng phải nói chuyện với người của công ty."
+        }
+      ],
+      [
+        {
+          "ja": "ミーティングは一時間ぐらいで終わるそうです。",
+          "ruby": "ミーティングは一時間[いちじかん]ぐらいで終[お]わるそうです。",
+          "vi": "Nghe nói buổi họp kết thúc trong khoảng một tiếng."
+        },
+        {
+          "ja": "ばしょはいつもと同じです。",
+          "ruby": "ばしょはいつもと同[おな]じです。",
+          "vi": "Địa điểm giống mọi khi."
+        },
+        {
+          "ja": "へやがせまいので、いすは先に出しておきます。",
+          "ruby": "へやがせまいので、いすは先[さき]に出[だ]しておきます。",
+          "vi": "Vì phòng chật, ghế sẽ được bày ra trước."
+        }
+      ],
+      [
+        {
+          "ja": "四時に来られない人は、水曜日までに店長に言ってください。",
+          "ruby": "四時[よじ]に来[こ]られない人[ひと]は、水曜日[すいようび]までに店長[てんちょう]に言[い]ってください。",
+          "vi": "Ai không đến được lúc 4 giờ thì hãy nói với cửa hàng trưởng trước thứ Tư."
+        },
+        {
+          "ja": "休んだ人は、あとでメモを見てください。",
+          "ruby": "休[やす]んだ人[ひと]は、あとでメモを見[み]てください。",
+          "vi": "Người nghỉ thì sau đó hãy xem ghi chú buổi họp."
+        },
+        {
+          "ja": "メモは店の入口にはってあります。",
+          "ruby": "メモは店[みせ]の入口[いりぐち]にはってあります。",
+          "vi": "Ghi chú được dán sẵn ở lối vào cửa hàng."
+        },
+        {
+          "ja": "よろしくおねがいします。",
+          "ruby": "よろしくおねがいします。",
+          "vi": "Xin nhờ các bạn."
+        }
+      ]
+    ],
+    "glossary": [
+      {
+        "word": "木曜日",
+        "reading": "もくようび",
+        "vi": "thứ Năm"
+      },
+      {
+        "word": "時間",
+        "reading": "じかん",
+        "vi": "thời gian; giờ"
+      },
+      {
+        "word": "店長",
+        "reading": "てんちょう",
+        "vi": "cửa hàng trưởng"
+      },
+      {
+        "word": "終わる",
+        "reading": "おわる",
+        "vi": "kết thúc"
+      },
+      {
+        "word": "同じ",
+        "reading": "おなじ",
+        "vi": "giống nhau"
+      },
+      {
+        "word": "言う",
+        "reading": "いう",
+        "vi": "nói"
+      }
+    ],
+    "questions": [
+      {
+        "prompt_ja": "このおしらせは何についてですか。",
+        "prompt_ruby": "このおしらせは何[なに]についてですか。",
+        "prompt_vi": "Thông báo này nói về điều gì?",
+        "choices": [
+          "ミーティングのじかん",
+          "ミーティングのばしょ",
+          "アルバイトのきゅうりょう",
+          "てんちょうのたんじょうび"
+        ],
+        "choices_vi": [
+          "Giờ họp",
+          "Địa điểm họp",
+          "Tiền lương làm thêm",
+          "Sinh nhật cửa hàng trưởng"
+        ],
+        "answer": 0,
+        "explain_vi": "Bài nói giờ họp thứ Năm đã đổi từ 3 giờ sang 4 giờ chiều. Địa điểm thì \"giống mọi khi\"."
+      },
+      {
+        "prompt_ja": "新しいミーティングは何時からですか。",
+        "prompt_ruby": "新[あたら]しいミーティングは何時[なんじ]からですか。",
+        "prompt_vi": "Buổi họp mới bắt đầu từ mấy giờ?",
+        "choices": [
+          "ごご3じ",
+          "ごご4じ",
+          "ごぜん10じ",
+          "ごご5じ"
+        ],
+        "choices_vi": [
+          "3 giờ chiều",
+          "4 giờ chiều",
+          "10 giờ sáng",
+          "5 giờ chiều"
+        ],
+        "answer": 1,
+        "explain_vi": "Bài viết: 前は午後三時からでしたが、午後四時からになりました (trước là 3 giờ, nay là 4 giờ chiều)."
+      },
+      {
+        "prompt_ja": "どうして時間がかわりましたか。",
+        "prompt_ruby": "どうして時間[じかん]がかわりましたか。",
+        "prompt_vi": "Tại sao giờ họp thay đổi?",
+        "choices": [
+          "てんちょうが かいしゃの ひとと はなすから",
+          "てんちょうが やすむから",
+          "あめが ふるから",
+          "みせが しまるから"
+        ],
+        "choices_vi": [
+          "Vì cửa hàng trưởng nói chuyện với người của công ty",
+          "Vì cửa hàng trưởng nghỉ",
+          "Vì trời mưa",
+          "Vì cửa hàng đóng cửa"
+        ],
+        "answer": 0,
+        "explain_vi": "Câu thứ tư nêu lý do: 店長が会社の人と話さなければならないからです."
+      }
+    ],
+    "published": false
+  },
+  {
+    "id": "n4-n4-ato-no-yume",
+    "level": "N4",
+    "sort": 20,
+    "title": "Điều tôi muốn làm sau khi đỗ N4",
+    "title_ja": "N4のあとで",
+    "title_ruby": "N4のあとで",
+    "topic": "bản thân",
+    "paragraphs": [
+      [
+        {
+          "ja": "十二月に日本語のしけんがあります。",
+          "ruby": "十二月[じゅうにがつ]に日本語[にほんご]のしけんがあります。",
+          "vi": "Tháng 12 có kỳ thi tiếng Nhật."
+        },
+        {
+          "ja": "もしN4にうかったら、したいことがたくさんあります。",
+          "ruby": "もしN4にうかったら、したいことがたくさんあります。",
+          "vi": "Nếu đỗ N4, tôi có nhiều điều muốn làm."
+        }
+      ],
+      [
+        {
+          "ja": "まず、日本人の友だちと、日本語だけで話してみたいです。",
+          "ruby": "まず、日本人[にほんじん]の友[とも]だちと、日本語[にほんご]だけで話[はな]してみたいです。",
+          "vi": "Trước hết, tôi muốn thử chỉ nói tiếng Nhật với bạn người Nhật."
+        },
+        {
+          "ja": "今はよく英語で話してしまうからです。",
+          "ruby": "今[いま]はよく英語[えいご]で話[はな]してしまうからです。",
+          "vi": "Vì hiện giờ tôi hay lỡ nói bằng tiếng Anh."
+        },
+        {
+          "ja": "つぎに、日本語で書かれたやさしい本を一さつ読んでみたいです。",
+          "ruby": "つぎに、日本語[にほんご]で書[か]かれたやさしい本[ほん]を一[いっ]さつ読[よ]んでみたいです。",
+          "vi": "Tiếp theo, tôi muốn thử đọc một cuốn sách dễ viết bằng tiếng Nhật."
+        },
+        {
+          "ja": "そして、アルバイトを始めたいです。",
+          "ruby": "そして、アルバイトを始[はじ]めたいです。",
+          "vi": "Và tôi muốn bắt đầu đi làm thêm."
+        },
+        {
+          "ja": "レストランではたらけば、おきゃくさんと話すれんしゅうができます。",
+          "ruby": "レストランではたらけば、おきゃくさんと話[はな]すれんしゅうができます。",
+          "vi": "Nếu làm ở nhà hàng thì có thể luyện nói chuyện với khách."
+        }
+      ],
+      [
+        {
+          "ja": "来年の七月には、N3のしけんをうけようと思っています。",
+          "ruby": "来年[らいねん]の七月[しちがつ]には、N3のしけんをうけようと思[おも]っています。",
+          "vi": "Tháng 7 năm sau, tôi định thi N3."
+        },
+        {
+          "ja": "いつか、日本の会社で仕事をするのがゆめです。",
+          "ruby": "いつか、日本[にほん]の会社[かいしゃ]で仕事[しごと]をするのがゆめです。",
+          "vi": "Có ngày làm việc ở công ty Nhật là ước mơ của tôi."
+        },
+        {
+          "ja": "そのために、毎日少しずつ勉強をつづけます。",
+          "ruby": "そのために、毎日[まいにち]少[すこ]しずつ勉強[べんきょう]をつづけます。",
+          "vi": "Vì thế, mỗi ngày tôi sẽ tiếp tục học từng chút một."
+        }
+      ]
+    ],
+    "glossary": [
+      {
+        "word": "日本語",
+        "reading": "にほんご",
+        "vi": "tiếng Nhật"
+      },
+      {
+        "word": "英語",
+        "reading": "えいご",
+        "vi": "tiếng Anh"
+      },
+      {
+        "word": "始める",
+        "reading": "はじめる",
+        "vi": "bắt đầu"
+      },
+      {
+        "word": "来年",
+        "reading": "らいねん",
+        "vi": "năm sau"
+      },
+      {
+        "word": "会社",
+        "reading": "かいしゃ",
+        "vi": "công ty"
+      },
+      {
+        "word": "毎日",
+        "reading": "まいにち",
+        "vi": "mỗi ngày"
+      }
+    ],
+    "questions": [
+      {
+        "prompt_ja": "十二月に何がありますか。",
+        "prompt_ruby": "十二月[じゅうにがつ]に何[なに]がありますか。",
+        "prompt_vi": "Tháng 12 có gì?",
+        "choices": [
+          "りょこう",
+          "クリスマスの パーティー",
+          "ひっこし",
+          "にほんごの しけん"
+        ],
+        "choices_vi": [
+          "Chuyến du lịch",
+          "Tiệc Giáng sinh",
+          "Chuyển nhà",
+          "Kỳ thi tiếng Nhật"
+        ],
+        "answer": 3,
+        "explain_vi": "Câu đầu bài viết 十二月に日本語のしけんがあります (tháng 12 có kỳ thi tiếng Nhật)."
+      },
+      {
+        "prompt_ja": "この人は来年の七月に何をしようと思っていますか。",
+        "prompt_ruby": "この人[ひと]は来年[らいねん]の七月[しちがつ]に何[なに]をしようと思[おも]っていますか。",
+        "prompt_vi": "Tháng 7 năm sau người này định làm gì?",
+        "choices": [
+          "にほんを はなれる",
+          "N3の しけんを うける",
+          "がっこうを やめる",
+          "けっこんする"
+        ],
+        "choices_vi": [
+          "Rời Nhật Bản",
+          "Thi N3",
+          "Nghỉ học",
+          "Kết hôn"
+        ],
+        "answer": 1,
+        "explain_vi": "Bài viết 来年の七月には、N3のしけんをうけようと思っています."
+      },
+      {
+        "prompt_ja": "この人はなぜ日本人の友だちと日本語だけで話したいですか。",
+        "prompt_ruby": "この人[ひと]はなぜ日本人[にほんじん]の友[とも]だちと日本語[にほんご]だけで話[はな]したいですか。",
+        "prompt_vi": "Vì sao người này muốn chỉ nói tiếng Nhật với bạn người Nhật?",
+        "choices": [
+          "にほんごが きらいだから",
+          "えいごが わからないから",
+          "いま よく えいごで はなして しまうから",
+          "ともだちが おこるから"
+        ],
+        "choices_vi": [
+          "Vì ghét tiếng Nhật",
+          "Vì không hiểu tiếng Anh",
+          "Vì hiện giờ hay lỡ nói bằng tiếng Anh",
+          "Vì bạn sẽ giận"
+        ],
+        "answer": 2,
+        "explain_vi": "Bài viết 今はよく英語で話してしまうからです."
+      }
+    ],
+    "published": false
+  },
+  {
+    "id": "n4-natsuyasumi",
+    "level": "N4",
+    "sort": 5,
+    "title": "Kỳ nghỉ hè",
+    "title_ja": "夏休み",
+    "title_ruby": "夏休[なつやす]み",
+    "topic": "du lịch",
+    "paragraphs": [
+      [
+        {
+          "ja": "今年の夏休みは、友だちと海の近くの町へ旅行に行きました。",
+          "ruby": "今年[ことし]の夏休[なつやす]みは、友[とも]だちと海[うみ]の近[ちか]くの町[まち]へ旅行[りょこう]に行[い]きました。",
+          "vi": "Kỳ nghỉ hè năm nay, mình đi du lịch cùng bạn đến một thị trấn gần biển."
+        },
+        {
+          "ja": "電車で三時間ぐらいかかりました。",
+          "ruby": "電車[でんしゃ]で三時間[さんじかん]ぐらいかかりました。",
+          "vi": "Đi tàu mất khoảng 3 tiếng."
+        },
+        {
+          "ja": "駅からホテルまでは、あるいてじゅっぷんぐらいでした。",
+          "ruby": "駅[えき]からホテルまでは、あるいてじゅっぷんぐらいでした。",
+          "vi": "Từ ga đến khách sạn đi bộ khoảng 10 phút."
+        }
+      ],
+      [
+        {
+          "ja": "つぎの日は、朝早く起きて、海でおよぎました。",
+          "ruby": "つぎの日[ひ]は、朝[あさ]早[はや]く起[お]きて、海[うみ]でおよぎました。",
+          "vi": "Hôm sau, mình dậy sớm và bơi ở biển."
+        },
+        {
+          "ja": "水はすこしつめたかったですが、とても気もちがよかったです。",
+          "ruby": "水[みず]はすこしつめたかったですが、とても気[き]もちがよかったです。",
+          "vi": "Nước hơi lạnh nhưng rất dễ chịu."
+        },
+        {
+          "ja": "昼ごはんには、魚のりょうりを食べました。",
+          "ruby": "昼[ひる]ごはんには、魚[さかな]のりょうりを食[た]べました。",
+          "vi": "Bữa trưa mình ăn món cá."
+        },
+        {
+          "ja": "友だちが写真をたくさんとってくれました。",
+          "ruby": "友[とも]だちが写真[しゃしん]をたくさんとってくれました。",
+          "vi": "Bạn mình đã chụp cho mình rất nhiều ảnh."
+        }
+      ],
+      [
+        {
+          "ja": "夜は、花火を見ました。",
+          "ruby": "夜[よる]は、花火[はなび]を見[み]ました。",
+          "vi": "Buổi tối, mình xem pháo hoa."
+        },
+        {
+          "ja": "大きな花火が空に上がると、みんな「わあ」と言いました。",
+          "ruby": "大[おお]きな花火[はなび]が空[そら]に上[あ]がると、みんな「わあ」と言[い]いました。",
+          "vi": "Khi pháo hoa lớn bắn lên trời, mọi người đều reo \"oa\"."
+        },
+        {
+          "ja": "とても楽しい旅行でした。",
+          "ruby": "とても楽[たの]しい旅行[りょこう]でした。",
+          "vi": "Đó là một chuyến đi rất vui."
+        },
+        {
+          "ja": "来年も、また行きたいです。",
+          "ruby": "来年[らいねん]も、また行[い]きたいです。",
+          "vi": "Sang năm mình lại muốn đi nữa."
+        }
+      ]
+    ],
+    "glossary": [
+      {
+        "word": "夏休み",
+        "reading": "なつやすみ",
+        "vi": "kỳ nghỉ hè"
+      },
+      {
+        "word": "旅行",
+        "reading": "りょこう",
+        "vi": "du lịch"
+      },
+      {
+        "word": "海",
+        "reading": "うみ",
+        "vi": "biển"
+      },
+      {
+        "word": "花火",
+        "reading": "はなび",
+        "vi": "pháo hoa"
+      },
+      {
+        "word": "写真",
+        "reading": "しゃしん",
+        "vi": "ảnh"
+      },
+      {
+        "word": "来年",
+        "reading": "らいねん",
+        "vi": "năm sau"
+      },
+      {
+        "word": "電車",
+        "reading": "でんしゃ",
+        "vi": "tàu điện"
+      }
+    ],
+    "questions": [
+      {
+        "prompt_ja": "この人は夏休みに何をしましたか。",
+        "prompt_ruby": "この人[ひと]は夏休[なつやす]みに何[なに]をしましたか。",
+        "prompt_vi": "Người này đã làm gì trong kỳ nghỉ hè?",
+        "choices": [
+          "ともだちと うみの ちかくへ りょこうした",
+          "うちで ずっと ねていた",
+          "かぞくと やまに のぼった",
+          "アルバイトを した"
+        ],
+        "choices_vi": [
+          "Đi du lịch gần biển cùng bạn",
+          "Ở nhà ngủ suốt",
+          "Leo núi cùng gia đình",
+          "Đi làm thêm"
+        ],
+        "answer": 0,
+        "explain_vi": "Câu đầu: 友だちと海の近くの町へ旅行に行きました."
+      },
+      {
+        "prompt_ja": "駅からホテルまでは、どうやって行きましたか。",
+        "prompt_ruby": "駅[えき]からホテルまでは、どうやって行[い]きましたか。",
+        "prompt_vi": "Từ ga đến khách sạn, họ đi bằng cách nào?",
+        "choices": [
+          "あるいて じゅっぷん",
+          "バスで さんじかん",
+          "でんしゃで じゅっぷん",
+          "タクシーで さんじかん"
+        ],
+        "choices_vi": [
+          "Đi bộ 10 phút",
+          "Đi xe buýt 3 tiếng",
+          "Đi tàu 10 phút",
+          "Đi taxi 3 tiếng"
+        ],
+        "answer": 0,
+        "explain_vi": "Bài viết: 駅からホテルまでは、あるいてじゅっぷんぐらいでした. 3 tiếng là thời gian đi tàu."
+      },
+      {
+        "prompt_ja": "この人はどうして「また行きたい」と思っていますか。",
+        "prompt_ruby": "この人[ひと]はどうして「また行[い]きたい」と思[おも]っていますか。",
+        "prompt_vi": "Tại sao người này nghĩ \"muốn đi nữa\"?",
+        "choices": [
+          "たのしかったから",
+          "つかれたから",
+          "ホテルが たかかったから",
+          "ともだちが いなかったから"
+        ],
+        "choices_vi": [
+          "Vì đã rất vui",
+          "Vì mệt",
+          "Vì khách sạn đắt",
+          "Vì không có bạn"
+        ],
+        "answer": 0,
+        "explain_vi": "Câu 10: とても楽しい旅行でした (chuyến đi rất vui), sau đó mới nói 来年も、また行きたいです."
+      }
+    ],
+    "published": false
+  },
+  {
+    "id": "n4-ramen-review",
+    "level": "N4",
+    "sort": 14,
+    "title": "Đánh giá một quán ramen",
+    "title_ja": "ラーメン屋のレビュー",
+    "title_ruby": "ラーメン屋[や]のレビュー",
+    "topic": "món ăn",
+    "paragraphs": [
+      [
+        {
+          "ja": "先週の土曜日に、駅の近くのラーメン屋に行きました。",
+          "ruby": "先週[せんしゅう]の土曜日[どようび]に、駅[えき]の近[ちか]くのラーメン屋[や]に行[い]きました。",
+          "vi": "Thứ Bảy tuần trước, tôi đã đến quán ramen gần ga."
+        },
+        {
+          "ja": "この店は人気があって、昼ごろに行ったら二十人ぐらい待っていました。",
+          "ruby": "この店[みせ]は人気[にんき]があって、昼[ひる]ごろに行[い]ったら二十人[にじゅうにん]ぐらい待[ま]っていました。",
+          "vi": "Quán này nổi tiếng, tôi đến khoảng trưa thì đã có chừng hai mươi người đang đợi."
+        },
+        {
+          "ja": "一時間近く待ちました。",
+          "ruby": "一時間[いちじかん]近[ちか]く待[ま]ちました。",
+          "vi": "Tôi đã đợi gần một tiếng."
+        }
+      ],
+      [
+        {
+          "ja": "私はしょうゆラーメンをたのみました。",
+          "ruby": "私[わたし]はしょうゆラーメンをたのみました。",
+          "vi": "Tôi gọi ramen nước tương."
+        },
+        {
+          "ja": "スープはあつくて、少ししょっぱいですが、とてもおいしかったです。",
+          "ruby": "スープはあつくて、少[すこ]ししょっぱいですが、とてもおいしかったです。",
+          "vi": "Nước dùng nóng, hơi mặn một chút nhưng rất ngon."
+        },
+        {
+          "ja": "肉もやわらかくて、めんもちょうどいいかたさでした。",
+          "ruby": "肉[にく]もやわらかくて、めんもちょうどいいかたさでした。",
+          "vi": "Thịt cũng mềm, sợi mì thì độ cứng vừa phải."
+        }
+      ],
+      [
+        {
+          "ja": "でも、ねだんは九百円で、ほかの店より少し高いと思いました。",
+          "ruby": "でも、ねだんは九百円[きゅうひゃくえん]で、ほかの店[みせ]より少[すこ]し高[たか]いと思[おも]いました。",
+          "vi": "Nhưng giá là 900 yên, tôi thấy hơi đắt hơn các quán khác."
+        },
+        {
+          "ja": "店の人はとても親切で、いつもにこにこしていました。",
+          "ruby": "店[みせ]の人[ひと]はとても親切[しんせつ]で、いつもにこにこしていました。",
+          "vi": "Nhân viên quán rất tử tế, lúc nào cũng tươi cười."
+        },
+        {
+          "ja": "もしまた行くなら、待たなくてもいいように早い時間に行きたいです。",
+          "ruby": "もしまた行[い]くなら、待[ま]たなくてもいいように早[はや]い時間[じかん]に行[い]きたいです。",
+          "vi": "Nếu đi lần nữa, tôi muốn đi giờ sớm để khỏi phải đợi."
+        },
+        {
+          "ja": "ラーメンがすきな人にすすめたいです。",
+          "ruby": "ラーメンがすきな人[ひと]にすすめたいです。",
+          "vi": "Tôi muốn giới thiệu cho những người thích ramen."
+        }
+      ]
+    ],
+    "glossary": [
+      {
+        "word": "人気",
+        "reading": "にんき",
+        "vi": "được yêu thích, nổi tiếng"
+      },
+      {
+        "word": "待つ",
+        "reading": "まつ",
+        "vi": "đợi, chờ"
+      },
+      {
+        "word": "肉",
+        "reading": "にく",
+        "vi": "thịt"
+      },
+      {
+        "word": "高い",
+        "reading": "たかい",
+        "vi": "đắt; cao"
+      },
+      {
+        "word": "親切",
+        "reading": "しんせつ",
+        "vi": "tử tế, tốt bụng"
+      },
+      {
+        "word": "ねだん",
+        "reading": "ねだん",
+        "vi": "giá cả"
+      }
+    ],
+    "questions": [
+      {
+        "prompt_ja": "この人はなんのラーメンをたのみましたか。",
+        "prompt_ruby": "この人[ひと]はなんのラーメンをたのみましたか。",
+        "prompt_vi": "Người này gọi loại ramen nào?",
+        "choices": [
+          "みそ",
+          "しょうゆ",
+          "とんこつ",
+          "しお"
+        ],
+        "choices_vi": [
+          "Miso",
+          "Nước tương (shoyu)",
+          "Xương heo (tonkotsu)",
+          "Muối (shio)"
+        ],
+        "answer": 1,
+        "explain_vi": "Bài viết しょうゆラーメンをたのみました."
+      },
+      {
+        "prompt_ja": "この人は、このラーメンについてどう思いましたか。",
+        "prompt_ruby": "この人[ひと]は、このラーメンについてどう思[おも]いましたか。",
+        "prompt_vi": "Người này nghĩ thế nào về món ramen này?",
+        "choices": [
+          "おいしかった",
+          "まずかった",
+          "つめたかった",
+          "からすぎた"
+        ],
+        "choices_vi": [
+          "Ngon",
+          "Dở",
+          "Bị nguội",
+          "Cay quá"
+        ],
+        "answer": 0,
+        "explain_vi": "Bài viết とてもおいしかったです (rất ngon)."
+      },
+      {
+        "prompt_ja": "この人は、なぜ早い時間に行きたいと言っていますか。",
+        "prompt_ruby": "この人[ひと]は、なぜ早[はや]い時間[じかん]に行[い]きたいと言[い]っていますか。",
+        "prompt_vi": "Vì sao người này muốn đi giờ sớm?",
+        "choices": [
+          "ねだんが やすく なるから",
+          "てんいんが しんせつだから",
+          "またなくて すむから",
+          "あさの ラーメンが おいしいから"
+        ],
+        "choices_vi": [
+          "Vì giá rẻ hơn",
+          "Vì nhân viên tử tế",
+          "Vì sẽ khỏi phải đợi",
+          "Vì ramen buổi sáng ngon hơn"
+        ],
+        "answer": 2,
+        "explain_vi": "Bài viết 待たなくてもいいように早い時間に行きたいです (muốn đi sớm để khỏi phải đợi)."
+      }
+    ],
+    "published": false
+  },
+  {
+    "id": "n4-sentakuki",
+    "level": "N4",
+    "sort": 11,
+    "title": "Cách dùng tiệm giặt tự động",
+    "title_ja": "コインランドリーの使い方",
+    "title_ruby": "コインランドリーの使[つか]い方[かた]",
+    "topic": "đời sống",
+    "paragraphs": [
+      [
+        {
+          "ja": "ここはコインランドリーです。",
+          "ruby": "ここはコインランドリーです。",
+          "vi": "Đây là tiệm giặt tự động."
+        },
+        {
+          "ja": "せんたくきを使う前に、まず服のポケットを見てください。",
+          "ruby": "せんたくきを使[つか]う前[まえ]に、まず服[ふく]のポケットを見[み]てください。",
+          "vi": "Trước khi dùng máy giặt, trước hết hãy xem túi quần áo."
+        },
+        {
+          "ja": "ポケットに紙やお金が入っていると、せんたくきがこわれることがあります。",
+          "ruby": "ポケットに紙[かみ]やお金[かね]が入[はい]っていると、せんたくきがこわれることがあります。",
+          "vi": "Nếu trong túi có giấy hay tiền thì máy giặt có thể bị hỏng."
+        }
+      ],
+      [
+        {
+          "ja": "服を入れたら、ドアをしめてください。",
+          "ruby": "服[ふく]を入[い]れたら、ドアをしめてください。",
+          "vi": "Bỏ quần áo vào rồi thì hãy đóng cửa máy."
+        },
+        {
+          "ja": "つぎに、お金を入れます。",
+          "ruby": "つぎに、お金[かね]を入[い]れます。",
+          "vi": "Tiếp theo, bỏ tiền vào."
+        },
+        {
+          "ja": "せんざいは店で買うことができます。",
+          "ruby": "せんざいは店[みせ]で買[か]うことができます。",
+          "vi": "Bột giặt có thể mua ở cửa hàng."
+        },
+        {
+          "ja": "せんたくが終わるまで、一時間ぐらいかかります。",
+          "ruby": "せんたくが終[お]わるまで、一時間[いちじかん]ぐらいかかります。",
+          "vi": "Giặt xong mất khoảng một tiếng."
+        }
+      ],
+      [
+        {
+          "ja": "終わるまで、近くのコンビニで買い物をしていてもいいです。",
+          "ruby": "終[お]わるまで、近[ちか]くのコンビニで買[か]い物[もの]をしていてもいいです。",
+          "vi": "Trong lúc chờ giặt xong, bạn có thể đi mua đồ ở cửa hàng tiện lợi gần đó."
+        },
+        {
+          "ja": "ただし、終わったらすぐ服を出してください。",
+          "ruby": "ただし、終[お]わったらすぐ服[ふく]を出[だ]してください。",
+          "vi": "Có điều, giặt xong thì hãy lấy quần áo ra ngay."
+        },
+        {
+          "ja": "長い間おいておくと、ほかの人がこまります。",
+          "ruby": "長[なが]い間[あいだ]おいておくと、ほかの人[ひと]がこまります。",
+          "vi": "Để lâu thì người khác sẽ gặp khó khăn."
+        },
+        {
+          "ja": "服がぬれていたら、かんそうきを使ってください。",
+          "ruby": "服[ふく]がぬれていたら、かんそうきを使[つか]ってください。",
+          "vi": "Nếu quần áo còn ướt thì hãy dùng máy sấy."
+        }
+      ]
+    ],
+    "glossary": [
+      {
+        "word": "服",
+        "reading": "ふく",
+        "vi": "quần áo"
+      },
+      {
+        "word": "使う",
+        "reading": "つかう",
+        "vi": "dùng, sử dụng"
+      },
+      {
+        "word": "入れる",
+        "reading": "いれる",
+        "vi": "bỏ vào, cho vào"
+      },
+      {
+        "word": "終わる",
+        "reading": "おわる",
+        "vi": "kết thúc, xong"
+      },
+      {
+        "word": "買い物",
+        "reading": "かいもの",
+        "vi": "mua sắm"
+      },
+      {
+        "word": "近く",
+        "reading": "ちかく",
+        "vi": "gần đây, lân cận"
+      }
+    ],
+    "questions": [
+      {
+        "prompt_ja": "このぶんしょうは何についてですか。",
+        "prompt_ruby": "このぶんしょうは何[なに]についてですか。",
+        "prompt_vi": "Bài văn này nói về điều gì?",
+        "choices": [
+          "コインランドリーの つかいかた",
+          "せんたくきの かいかた",
+          "ふくの つくりかた",
+          "コンビニの つかいかた"
+        ],
+        "choices_vi": [
+          "Cách dùng tiệm giặt tự động",
+          "Cách mua máy giặt",
+          "Cách may quần áo",
+          "Cách dùng cửa hàng tiện lợi"
+        ],
+        "answer": 0,
+        "explain_vi": "Cả bài hướng dẫn từng bước cách dùng máy giặt ở コインランドリー."
+      },
+      {
+        "prompt_ja": "せんたくが終わるまで、どのぐらいかかりますか。",
+        "prompt_ruby": "せんたくが終[お]わるまで、どのぐらいかかりますか。",
+        "prompt_vi": "Giặt xong mất khoảng bao lâu?",
+        "choices": [
+          "さんじゅっぷん",
+          "いちじかん",
+          "にじかん",
+          "ごふん"
+        ],
+        "choices_vi": [
+          "30 phút",
+          "1 tiếng",
+          "2 tiếng",
+          "5 phút"
+        ],
+        "answer": 1,
+        "explain_vi": "Bài viết 一時間ぐらいかかります (mất khoảng một tiếng)."
+      },
+      {
+        "prompt_ja": "なぜポケットを見ますか。",
+        "prompt_ruby": "なぜポケットを見[み]ますか。",
+        "prompt_vi": "Vì sao phải xem túi quần áo?",
+        "choices": [
+          "ふくが ちいさく なるから",
+          "おかねが たりないから",
+          "せんたくきが こわれる ことが あるから",
+          "せんざいが ないから"
+        ],
+        "choices_vi": [
+          "Vì quần áo sẽ co nhỏ lại",
+          "Vì thiếu tiền",
+          "Vì máy giặt có thể bị hỏng",
+          "Vì không có bột giặt"
+        ],
+        "answer": 2,
+        "explain_vi": "Nếu có giấy hay tiền trong túi thì せんたくきがこわれることがあります."
+      }
+    ],
+    "published": false
+  },
+  {
+    "id": "n4-shiken-oshirase",
+    "level": "N4",
+    "sort": 10,
+    "title": "Thông báo kỳ thi",
+    "title_ja": "試験のおしらせ",
+    "title_ruby": "試験[しけん]のおしらせ",
+    "topic": "trường học",
+    "paragraphs": [
+      [
+        {
+          "ja": "日本語学校の学生のみなさんへ。",
+          "ruby": "日本語[にほんご]学校[がっこう]の学生[がくせい]のみなさんへ。",
+          "vi": "Gửi các bạn học sinh của trường tiếng Nhật."
+        },
+        {
+          "ja": "十二月の試験について、おしらせします。",
+          "ruby": "十二月[じゅうにがつ]の試験[しけん]について、おしらせします。",
+          "vi": "Xin thông báo về kỳ thi tháng 12."
+        },
+        {
+          "ja": "試験は、十二月十日の木曜日に行います。",
+          "ruby": "試験[しけん]は、十二月[じゅうにがつ]十日[とおか]の木曜日[もくようび]に行[おこな]います。",
+          "vi": "Kỳ thi diễn ra vào thứ Năm, ngày 10 tháng 12."
+        },
+        {
+          "ja": "ばしょは、二かいの大きい教室です。",
+          "ruby": "ばしょは、二[に]かいの大[おお]きい教室[きょうしつ]です。",
+          "vi": "Địa điểm là phòng học lớn ở tầng 2."
+        }
+      ],
+      [
+        {
+          "ja": "朝九時までに、教室に入ってください。",
+          "ruby": "朝[あさ]九時[くじ]までに、教室[きょうしつ]に入[はい]ってください。",
+          "vi": "Xin hãy vào phòng học trước 9 giờ sáng."
+        },
+        {
+          "ja": "おくれると、入ることができません。",
+          "ruby": "おくれると、入[はい]ることができません。",
+          "vi": "Nếu đến trễ thì không được vào."
+        },
+        {
+          "ja": "えんぴつとけしゴムを持ってきてください。",
+          "ruby": "えんぴつとけしゴムを持[も]ってきてください。",
+          "vi": "Xin hãy mang theo bút chì và cục tẩy."
+        },
+        {
+          "ja": "スマホは、かばんの中に入れておいてください。",
+          "ruby": "スマホは、かばんの中[なか]に入[い]れておいてください。",
+          "vi": "Điện thoại xin để sẵn trong cặp."
+        },
+        {
+          "ja": "じしょを使ってはいけません。",
+          "ruby": "じしょを使[つか]ってはいけません。",
+          "vi": "Không được dùng từ điển."
+        }
+      ],
+      [
+        {
+          "ja": "試験は、読むテストと、聞くテストと、書くテストがあります。",
+          "ruby": "試験[しけん]は、読[よ]むテストと、聞[き]くテストと、書[か]くテストがあります。",
+          "vi": "Kỳ thi có bài đọc, bài nghe và bài viết."
+        },
+        {
+          "ja": "ぜんぶで二時間ぐらいかかります。",
+          "ruby": "ぜんぶで二時間[にじかん]ぐらいかかります。",
+          "vi": "Tất cả mất khoảng 2 tiếng."
+        },
+        {
+          "ja": "体のぐあいがわるい人は、前の日までに先生に言ってください。",
+          "ruby": "体[からだ]のぐあいがわるい人[ひと]は、前[まえ]の日[ひ]までに先生[せんせい]に言[い]ってください。",
+          "vi": "Bạn nào không khỏe, xin hãy nói với thầy cô trước ngày thi."
+        }
+      ]
+    ],
+    "glossary": [
+      {
+        "word": "試験",
+        "reading": "しけん",
+        "vi": "kỳ thi"
+      },
+      {
+        "word": "教室",
+        "reading": "きょうしつ",
+        "vi": "phòng học"
+      },
+      {
+        "word": "持つ",
+        "reading": "もつ",
+        "vi": "cầm; mang"
+      },
+      {
+        "word": "使う",
+        "reading": "つかう",
+        "vi": "dùng"
+      },
+      {
+        "word": "読む",
+        "reading": "よむ",
+        "vi": "đọc"
+      },
+      {
+        "word": "学生",
+        "reading": "がくせい",
+        "vi": "học sinh; sinh viên"
+      },
+      {
+        "word": "行う",
+        "reading": "おこなう",
+        "vi": "tiến hành; tổ chức"
+      }
+    ],
+    "questions": [
+      {
+        "prompt_ja": "このおしらせは、何についてですか。",
+        "prompt_ruby": "このおしらせは、何[なに]についてですか。",
+        "prompt_vi": "Thông báo này nói về điều gì?",
+        "choices": [
+          "しけんの ひにちと きまり",
+          "がっこうの やすみ",
+          "あたらしい せんせい",
+          "りょこうの よてい"
+        ],
+        "choices_vi": [
+          "Ngày thi và quy định",
+          "Ngày nghỉ của trường",
+          "Giáo viên mới",
+          "Kế hoạch du lịch"
+        ],
+        "answer": 0,
+        "explain_vi": "Bài thông báo ngày giờ, địa điểm và quy định của kỳ thi tháng 12."
+      },
+      {
+        "prompt_ja": "試験で使ってはいけないものは何ですか。",
+        "prompt_ruby": "試験[しけん]で使[つか]ってはいけないものは何[なん]ですか。",
+        "prompt_vi": "Đồ vật nào không được dùng trong kỳ thi?",
+        "choices": [
+          "じしょ",
+          "えんぴつ",
+          "けしゴム",
+          "かばん"
+        ],
+        "choices_vi": [
+          "Từ điển",
+          "Bút chì",
+          "Cục tẩy",
+          "Cặp"
+        ],
+        "answer": 0,
+        "explain_vi": "Bài viết: じしょを使ってはいけません. Bút chì và cục tẩy là đồ phải mang theo."
+      },
+      {
+        "prompt_ja": "朝九時におくれると、どうなりますか。",
+        "prompt_ruby": "朝[あさ]九時[くじ]におくれると、どうなりますか。",
+        "prompt_vi": "Nếu đến trễ sau 9 giờ sáng thì sẽ ra sao?",
+        "choices": [
+          "きょうしつに はいれない",
+          "てんすうが ひくくなる",
+          "もういちど うける",
+          "おかねを はらう"
+        ],
+        "choices_vi": [
+          "Không được vào phòng học",
+          "Bị điểm thấp",
+          "Phải thi lại lần nữa",
+          "Phải trả tiền"
+        ],
+        "answer": 0,
+        "explain_vi": "Bài viết: おくれると、入ることができません (nếu trễ thì không vào được)."
+      }
+    ],
+    "published": false
+  },
+  {
+    "id": "n4-tanabata",
+    "level": "N4",
+    "sort": 8,
+    "title": "Lễ hội Tanabata",
+    "title_ja": "七夕まつり",
+    "title_ruby": "七夕[たなばた]まつり",
+    "topic": "văn hóa Nhật",
+    "paragraphs": [
+      [
+        {
+          "ja": "七夕は、毎年七月七日にあるまつりです。",
+          "ruby": "七夕[たなばた]は、毎年[まいとし]七月[しちがつ]七日[なのか]にあるまつりです。",
+          "vi": "Tanabata là lễ hội diễn ra vào ngày 7 tháng 7 hằng năm."
+        },
+        {
+          "ja": "むかしのお話からできたと言われています。",
+          "ruby": "むかしのお話[はなし]からできたと言[い]われています。",
+          "vi": "Người ta nói lễ hội bắt nguồn từ một câu chuyện xưa."
+        },
+        {
+          "ja": "空の上に、おりひめとひこぼしという二人がいて、一年に一度だけ会えるそうです。",
+          "ruby": "空[そら]の上[うえ]に、おりひめとひこぼしという二人[ふたり]がいて、一年[いちねん]に一度[いちど]だけ会[あ]えるそうです。",
+          "vi": "Nghe nói trên trời có hai người tên là Orihime và Hikoboshi, mỗi năm chỉ gặp nhau được một lần."
+        }
+      ],
+      [
+        {
+          "ja": "この日、日本の人は、小さい紙にねがいごとを書きます。",
+          "ruby": "この日[ひ]、日本[にほん]の人[ひと]は、小[ちい]さい紙[かみ]にねがいごとを書[か]きます。",
+          "vi": "Vào ngày này, người Nhật viết điều ước lên những tờ giấy nhỏ."
+        },
+        {
+          "ja": "そして、その紙をたけの木につけます。",
+          "ruby": "そして、その紙[かみ]をたけの木[き]につけます。",
+          "vi": "Rồi họ treo tờ giấy đó lên cây tre."
+        },
+        {
+          "ja": "学校や店の前にも、大きいたけがかざってあります。",
+          "ruby": "学校[がっこう]や店[みせ]の前[まえ]にも、大[おお]きいたけがかざってあります。",
+          "vi": "Trước trường học và cửa hàng cũng có cây tre lớn được trang trí sẵn."
+        },
+        {
+          "ja": "子どもたちは「サッカーが上手になりますように」などと書きます。",
+          "ruby": "子[こ]どもたちは「サッカーが上手[じょうず]になりますように」などと書[か]きます。",
+          "vi": "Trẻ em viết những điều như \"mong sao mình đá bóng giỏi\"."
+        }
+      ],
+      [
+        {
+          "ja": "夜まで、まつりをやっている町もあります。",
+          "ruby": "夜[よる]まで、まつりをやっている町[まち]もあります。",
+          "vi": "Cũng có những thị trấn tổ chức lễ hội đến tận tối."
+        },
+        {
+          "ja": "食べ物の店がたくさん出て、みんな楽しそうです。",
+          "ruby": "食[た]べ物[もの]の店[みせ]がたくさん出[で]て、みんな楽[たの]しそうです。",
+          "vi": "Có nhiều quầy đồ ăn mở ra, trông mọi người rất vui."
+        },
+        {
+          "ja": "もし七月に日本にいたら、行ってみたいです。",
+          "ruby": "もし七月[しちがつ]に日本[にほん]にいたら、行[い]ってみたいです。",
+          "vi": "Nếu tháng 7 mà ở Nhật, mình muốn đi thử."
+        }
+      ]
+    ],
+    "glossary": [
+      {
+        "word": "七夕",
+        "reading": "たなばた",
+        "vi": "lễ Tanabata (Thất tịch)"
+      },
+      {
+        "word": "毎年",
+        "reading": "まいとし",
+        "vi": "hằng năm"
+      },
+      {
+        "word": "紙",
+        "reading": "かみ",
+        "vi": "giấy"
+      },
+      {
+        "word": "書く",
+        "reading": "かく",
+        "vi": "viết"
+      },
+      {
+        "word": "二人",
+        "reading": "ふたり",
+        "vi": "hai người"
+      },
+      {
+        "word": "食べ物",
+        "reading": "たべもの",
+        "vi": "đồ ăn"
+      }
+    ],
+    "questions": [
+      {
+        "prompt_ja": "この文は何についてですか。",
+        "prompt_ruby": "この文[ぶん]は何[なに]についてですか。",
+        "prompt_vi": "Bài này nói về điều gì?",
+        "choices": [
+          "にほんの まつり",
+          "ベトナムの おしょうがつ",
+          "スポーツの しあい",
+          "えいがの はなし"
+        ],
+        "choices_vi": [
+          "Một lễ hội ở Nhật",
+          "Tết ở Việt Nam",
+          "Một trận đấu thể thao",
+          "Chuyện về một bộ phim"
+        ],
+        "answer": 0,
+        "explain_vi": "Bài giới thiệu lễ hội Tanabata của Nhật."
+      },
+      {
+        "prompt_ja": "七夕に、日本の人は紙に何を書きますか。",
+        "prompt_ruby": "七夕[たなばた]に、日本[にほん]の人[ひと]は紙[かみ]に何[なに]を書[か]きますか。",
+        "prompt_vi": "Vào Tanabata, người Nhật viết gì lên giấy?",
+        "choices": [
+          "ねがいごと",
+          "なまえ",
+          "てがみ",
+          "しゅくだい"
+        ],
+        "choices_vi": [
+          "Điều ước",
+          "Tên",
+          "Thư",
+          "Bài tập"
+        ],
+        "answer": 0,
+        "explain_vi": "Bài viết: 小さい紙にねがいごとを書きます."
+      },
+      {
+        "prompt_ja": "この人はどうして七夕まつりに行ってみたいと思っていますか。",
+        "prompt_ruby": "この人[ひと]はどうして七夕[たなばた]まつりに行[い]ってみたいと思[おも]っていますか。",
+        "prompt_vi": "Tại sao người này muốn thử đi lễ hội Tanabata?",
+        "choices": [
+          "まつりが たのしそうだから",
+          "しごとが あるから",
+          "うみで およぎたいから",
+          "ひこぼしに あいたいから"
+        ],
+        "choices_vi": [
+          "Vì lễ hội trông có vẻ vui",
+          "Vì có việc làm",
+          "Vì muốn bơi ở biển",
+          "Vì muốn gặp Hikoboshi"
+        ],
+        "answer": 0,
+        "explain_vi": "Câu trước nói みんな楽しそうです (mọi người trông rất vui), rồi mới nói muốn đi thử."
+      }
+    ],
+    "published": false
+  },
+  {
+    "id": "n4-toshokan-card",
+    "level": "N4",
+    "sort": 19,
+    "title": "Cách làm thẻ thư viện",
+    "title_ja": "図書館カードのつくり方",
+    "title_ruby": "図書館[としょかん]カードのつくり方[かた]",
+    "topic": "đời sống",
+    "paragraphs": [
+      [
+        {
+          "ja": "この図書館で本を借りるには、カードがひつようです。",
+          "ruby": "この図書館[としょかん]で本[ほん]を借[か]りるには、カードがひつようです。",
+          "vi": "Muốn mượn sách ở thư viện này thì cần có thẻ."
+        },
+        {
+          "ja": "カードは、だれでもむりょうで作ることができます。",
+          "ruby": "カードは、だれでもむりょうで作[つく]ることができます。",
+          "vi": "Ai cũng có thể làm thẻ miễn phí."
+        }
+      ],
+      [
+        {
+          "ja": "まず、いっかいのうけつけに行きます。",
+          "ruby": "まず、いっかいのうけつけに行[い]きます。",
+          "vi": "Trước hết, đến quầy tiếp tân ở tầng một."
+        },
+        {
+          "ja": "そこで、もうしこみの紙に、名前とじゅうしょを書きます。",
+          "ruby": "そこで、もうしこみの紙[かみ]に、名前[なまえ]とじゅうしょを書[か]きます。",
+          "vi": "Ở đó, điền tên và địa chỉ vào đơn đăng ký."
+        },
+        {
+          "ja": "つぎに、じゅうしょがわかるものを見せなければなりません。",
+          "ruby": "つぎに、じゅうしょがわかるものを見[み]せなければなりません。",
+          "vi": "Tiếp theo, phải đưa xem giấy tờ cho biết địa chỉ."
+        },
+        {
+          "ja": "ざいりゅうカードや運転めんきょしょうなどです。",
+          "ruby": "ざいりゅうカードや運転[うんてん]めんきょしょうなどです。",
+          "vi": "Chẳng hạn thẻ cư trú hay bằng lái xe."
+        },
+        {
+          "ja": "書いたら、うけつけの人にわたします。",
+          "ruby": "書[か]いたら、うけつけの人[ひと]にわたします。",
+          "vi": "Viết xong thì đưa cho nhân viên quầy."
+        }
+      ],
+      [
+        {
+          "ja": "ごふんぐらいで、カードができます。",
+          "ruby": "ごふんぐらいで、カードができます。",
+          "vi": "Khoảng năm phút là có thẻ."
+        },
+        {
+          "ja": "一度に十さつまで、二週間借りることができます。",
+          "ruby": "一度[いちど]に十[じゅっ]さつまで、二週間[にしゅうかん]借[か]りることができます。",
+          "vi": "Mỗi lần mượn được tối đa 10 cuốn, trong hai tuần."
+        },
+        {
+          "ja": "図書館がしまっているときも、入口のよこにあるポストに入れてもいいです。",
+          "ruby": "図書館[としょかん]がしまっているときも、入口[いりぐち]のよこにあるポストに入[い]れてもいいです。",
+          "vi": "Cả khi thư viện đóng cửa, bạn vẫn có thể bỏ sách vào hòm thư cạnh lối vào."
+        },
+        {
+          "ja": "カードをなくしたら、すぐにうけつけに言ってください。",
+          "ruby": "カードをなくしたら、すぐにうけつけに言[い]ってください。",
+          "vi": "Nếu làm mất thẻ, hãy báo ngay cho quầy tiếp tân."
+        }
+      ]
+    ],
+    "glossary": [
+      {
+        "word": "図書館",
+        "reading": "としょかん",
+        "vi": "thư viện"
+      },
+      {
+        "word": "借りる",
+        "reading": "かりる",
+        "vi": "mượn"
+      },
+      {
+        "word": "作る",
+        "reading": "つくる",
+        "vi": "làm, tạo"
+      },
+      {
+        "word": "名前",
+        "reading": "なまえ",
+        "vi": "tên"
+      },
+      {
+        "word": "見せる",
+        "reading": "みせる",
+        "vi": "cho xem"
+      },
+      {
+        "word": "入口",
+        "reading": "いりぐち",
+        "vi": "lối vào"
+      }
+    ],
+    "questions": [
+      {
+        "prompt_ja": "このぶんしょうは何についてですか。",
+        "prompt_ruby": "このぶんしょうは何[なに]についてですか。",
+        "prompt_vi": "Bài văn này nói về điều gì?",
+        "choices": [
+          "としょかんの カードの つくりかた",
+          "ほんの かいかた",
+          "としょかんの はたらきかた",
+          "ほんの つくりかた"
+        ],
+        "choices_vi": [
+          "Cách làm thẻ thư viện",
+          "Cách mua sách",
+          "Cách làm việc ở thư viện",
+          "Cách làm sách"
+        ],
+        "answer": 0,
+        "explain_vi": "Bài hướng dẫn các bước làm thẻ và cách mượn trả sách."
+      },
+      {
+        "prompt_ja": "カードをつくるとき、何を見せなければなりませんか。",
+        "prompt_ruby": "カードをつくるとき、何[なに]を見[み]せなければなりませんか。",
+        "prompt_vi": "Khi làm thẻ, phải đưa xem gì?",
+        "choices": [
+          "おかね",
+          "じゅうしょが わかる もの",
+          "ほん",
+          "しゃしん"
+        ],
+        "choices_vi": [
+          "Tiền",
+          "Giấy tờ cho biết địa chỉ",
+          "Sách",
+          "Ảnh"
+        ],
+        "answer": 1,
+        "explain_vi": "Bài viết じゅうしょがわかるものを見せなければなりません."
+      },
+      {
+        "prompt_ja": "図書館がしまっているとき、本をどうやってかえせますか。",
+        "prompt_ruby": "図書館[としょかん]がしまっているとき、本[ほん]をどうやってかえせますか。",
+        "prompt_vi": "Khi thư viện đóng cửa, có thể trả sách bằng cách nào?",
+        "choices": [
+          "つぎの ひまで もっている",
+          "うけつけに でんわする",
+          "いりぐちの ポストに いれる",
+          "ともだちに わたす"
+        ],
+        "choices_vi": [
+          "Giữ đến hôm sau",
+          "Gọi điện cho quầy",
+          "Bỏ vào hòm thư ở lối vào",
+          "Đưa cho bạn"
+        ],
+        "answer": 2,
+        "explain_vi": "Bài nói 入口のよこにあるポストに入れてもいいです, nên khi đóng cửa vẫn trả được."
+      }
+    ],
+    "published": false
+  },
+  {
+    "id": "n4-vn-nihon-kurashi",
+    "level": "N4",
+    "sort": 9,
+    "title": "Cuộc sống ở Việt Nam và Nhật Bản",
+    "title_ja": "ベトナムと日本のくらし",
+    "title_ruby": "ベトナムと日本[にほん]のくらし",
+    "topic": "so sánh văn hóa",
+    "paragraphs": [
+      [
+        {
+          "ja": "わたしは日本に来て、一年になります。",
+          "ruby": "わたしは日本[にほん]に来[き]て、一年[いちねん]になります。",
+          "vi": "Mình đến Nhật được một năm rồi."
+        },
+        {
+          "ja": "ベトナムと日本は、同じところもあれば、ちがうところもあります。",
+          "ruby": "ベトナムと日本[にほん]は、同[おな]じところもあれば、ちがうところもあります。",
+          "vi": "Việt Nam và Nhật Bản có chỗ giống nhau và cũng có chỗ khác nhau."
+        },
+        {
+          "ja": "どちらの国でも、ごはんをよく食べます。",
+          "ruby": "どちらの国[くに]でも、ごはんをよく食[た]べます。",
+          "vi": "Ở cả hai nước, người ta đều ăn cơm nhiều."
+        }
+      ],
+      [
+        {
+          "ja": "ちがうところは、まず、電車です。",
+          "ruby": "ちがうところは、まず、電車[でんしゃ]です。",
+          "vi": "Điểm khác nhau, trước hết là tàu điện."
+        },
+        {
+          "ja": "ベトナムではバイクで行く人が多いですが、日本では電車やバスで行く人が多いです。",
+          "ruby": "ベトナムではバイクで行[い]く人[ひと]が多[おお]いですが、日本[にほん]では電車[でんしゃ]やバスで行[い]く人[ひと]が多[おお]いです。",
+          "vi": "Ở Việt Nam nhiều người đi bằng xe máy, còn ở Nhật nhiều người đi bằng tàu điện hoặc xe buýt."
+        },
+        {
+          "ja": "日本の電車は、時間どおりに来るので、とてもべんりです。",
+          "ruby": "日本[にほん]の電車[でんしゃ]は、時間[じかん]どおりに来[く]るので、とてもべんりです。",
+          "vi": "Tàu điện ở Nhật đến đúng giờ nên rất tiện."
+        },
+        {
+          "ja": "でも、朝は人が多くて、あまり楽ではありません。",
+          "ruby": "でも、朝[あさ]は人[ひと]が多[おお]くて、あまり楽[らく]ではありません。",
+          "vi": "Nhưng buổi sáng đông người nên không thoải mái lắm."
+        }
+      ],
+      [
+        {
+          "ja": "つぎに、食べ物です。",
+          "ruby": "つぎに、食[た]べ物[もの]です。",
+          "vi": "Tiếp theo là đồ ăn."
+        },
+        {
+          "ja": "日本のごはんは、ベトナムより味がうすいと思います。",
+          "ruby": "日本[にほん]のごはんは、ベトナムより味[あじ]がうすいと思[おも]います。",
+          "vi": "Mình nghĩ đồ ăn Nhật nhạt vị hơn Việt Nam."
+        },
+        {
+          "ja": "でも、日本の食べ物はきれいで、体にいいものも多いです。",
+          "ruby": "でも、日本[にほん]の食[た]べ物[もの]はきれいで、体[からだ]にいいものも多[おお]いです。",
+          "vi": "Nhưng đồ ăn Nhật đẹp mắt, và cũng có nhiều món tốt cho cơ thể."
+        },
+        {
+          "ja": "国はちがっても、毎日のくらしを楽しむことが大切だと思います。",
+          "ruby": "国[くに]はちがっても、毎日[まいにち]のくらしを楽[たの]しむことが大切[たいせつ]だと思[おも]います。",
+          "vi": "Dù nước khác nhau, mình nghĩ điều quan trọng là tận hưởng cuộc sống mỗi ngày."
+        }
+      ]
+    ],
+    "glossary": [
+      {
+        "word": "国",
+        "reading": "くに",
+        "vi": "đất nước"
+      },
+      {
+        "word": "同じ",
+        "reading": "おなじ",
+        "vi": "giống nhau"
+      },
+      {
+        "word": "電車",
+        "reading": "でんしゃ",
+        "vi": "tàu điện"
+      },
+      {
+        "word": "味",
+        "reading": "あじ",
+        "vi": "vị"
+      },
+      {
+        "word": "体",
+        "reading": "からだ",
+        "vi": "cơ thể"
+      },
+      {
+        "word": "大切",
+        "reading": "たいせつ",
+        "vi": "quan trọng"
+      },
+      {
+        "word": "毎日",
+        "reading": "まいにち",
+        "vi": "mỗi ngày"
+      }
+    ],
+    "questions": [
+      {
+        "prompt_ja": "この人は、ベトナムと日本について何を書いていますか。",
+        "prompt_ruby": "この人[ひと]は、ベトナムと日本[にほん]について何[なに]を書[か]いていますか。",
+        "prompt_vi": "Người này viết gì về Việt Nam và Nhật Bản?",
+        "choices": [
+          "ふたつの くにの ちがい",
+          "にほんの れきし",
+          "ベトナムの てんき",
+          "にほんの しごと"
+        ],
+        "choices_vi": [
+          "Sự khác nhau giữa hai nước",
+          "Lịch sử Nhật Bản",
+          "Thời tiết Việt Nam",
+          "Công việc ở Nhật"
+        ],
+        "answer": 0,
+        "explain_vi": "Bài so sánh tàu điện và đồ ăn của hai nước (ちがうところ)."
+      },
+      {
+        "prompt_ja": "日本では、何で行く人が多いですか。",
+        "prompt_ruby": "日本[にほん]では、何[なに]で行[い]く人[ひと]が多[おお]いですか。",
+        "prompt_vi": "Ở Nhật, nhiều người đi bằng gì?",
+        "choices": [
+          "でんしゃや バス",
+          "バイク",
+          "じてんしゃ",
+          "くるま"
+        ],
+        "choices_vi": [
+          "Tàu điện hoặc xe buýt",
+          "Xe máy",
+          "Xe đạp",
+          "Ô tô"
+        ],
+        "answer": 0,
+        "explain_vi": "Bài viết: 日本では電車やバスで行く人が多いです. Xe máy là của Việt Nam."
+      },
+      {
+        "prompt_ja": "どうして日本の電車はべんりだと言っていますか。",
+        "prompt_ruby": "どうして日本[にほん]の電車[でんしゃ]はべんりだと言[い]っていますか。",
+        "prompt_vi": "Tại sao người này nói tàu điện Nhật tiện lợi?",
+        "choices": [
+          "じかんどおりに くるから",
+          "いつも すいているから",
+          "ただだから",
+          "バイクより はやいから"
+        ],
+        "choices_vi": [
+          "Vì đến đúng giờ",
+          "Vì lúc nào cũng vắng",
+          "Vì miễn phí",
+          "Vì nhanh hơn xe máy"
+        ],
+        "answer": 0,
+        "explain_vi": "Bài viết: 時間どおりに来るので、とてもべんりです. Buổi sáng thì đông người, nên \"lúc nào cũng vắng\" là sai."
+      }
+    ],
+    "published": false
+  },
+  {
+    "id": "n4-wasureta-kasa",
+    "level": "N4",
+    "sort": 17,
+    "title": "Chiếc ô bị quên",
+    "title_ja": "わすれたかさ",
+    "title_ruby": "わすれたかさ",
+    "topic": "câu chuyện",
+    "paragraphs": [
+      [
+        {
+          "ja": "先週の金曜日、朝は天気がよかったので、かさを持たないで家を出ました。",
+          "ruby": "先週[せんしゅう]の金曜日[きんようび]、朝[あさ]は天気[てんき]がよかったので、かさを持[も]たないで家[いえ]を出[で]ました。",
+          "vi": "Thứ Sáu tuần trước, sáng trời đẹp nên tôi ra khỏi nhà mà không mang ô."
+        },
+        {
+          "ja": "ところが、夕方になると雨がふってきました。",
+          "ruby": "ところが、夕方[ゆうがた]になると雨[あめ]がふってきました。",
+          "vi": "Thế nhưng đến chiều thì trời đổ mưa."
+        },
+        {
+          "ja": "駅の近くのコンビニにはかさがありましたが、お金が足りませんでした。",
+          "ruby": "駅[えき]の近[ちか]くのコンビニにはかさがありましたが、お金[かね]が足[た]りませんでした。",
+          "vi": "Cửa hàng tiện lợi gần ga có ô, nhưng tôi không đủ tiền."
+        }
+      ],
+      [
+        {
+          "ja": "こまっていると、となりに立っていた女の人が「いっしょに入りませんか」と言ってくれました。",
+          "ruby": "こまっていると、となりに立[た]っていた女[おんな]の人[ひと]が「いっしょに入[はい]りませんか」と言[い]ってくれました。",
+          "vi": "Đang lúng túng thì một người phụ nữ đứng bên cạnh nói với tôi: \"Bạn có muốn đi chung ô không?\""
+        },
+        {
+          "ja": "私はうれしかったですが、少しはずかしかったです。",
+          "ruby": "私[わたし]はうれしかったですが、少[すこ]しはずかしかったです。",
+          "vi": "Tôi vui nhưng cũng hơi ngại."
+        },
+        {
+          "ja": "家の前まで送ってもらいました。",
+          "ruby": "家[いえ]の前[まえ]まで送[おく]ってもらいました。",
+          "vi": "Tôi được đưa đến tận trước nhà."
+        }
+      ],
+      [
+        {
+          "ja": "家の前で、女の人はかさを私にかしてくれました。",
+          "ruby": "家[いえ]の前[まえ]で、女[おんな]の人[ひと]はかさを私[わたし]にかしてくれました。",
+          "vi": "Trước nhà, người phụ nữ cho tôi mượn chiếc ô."
+        },
+        {
+          "ja": "つぎの日、私は駅でその人に会って、かさをかえしました。",
+          "ruby": "つぎの日[ひ]、私[わたし]は駅[えき]でその人[ひと]に会[あ]って、かさをかえしました。",
+          "vi": "Hôm sau, tôi gặp người ấy ở ga và trả ô."
+        },
+        {
+          "ja": "すると、その人はわらって、「じつは、このかさは私のではないんです。駅にわすれてあったものです」と言いました。",
+          "ruby": "すると、その人[ひと]はわらって、「じつは、このかさは私[わたし]のではないんです。駅[えき]にわすれてあったものです」と言[い]いました。",
+          "vi": "Lúc đó người ấy cười và nói: \"Thật ra chiếc ô này không phải của tôi. Nó là đồ bị quên ở ga.\""
+        },
+        {
+          "ja": "私たちは、そのかさを駅員にとどけました。",
+          "ruby": "私[わたし]たちは、そのかさを駅員[えきいん]にとどけました。",
+          "vi": "Chúng tôi đã mang chiếc ô đó đến giao cho nhân viên nhà ga."
+        }
+      ]
+    ],
+    "glossary": [
+      {
+        "word": "天気",
+        "reading": "てんき",
+        "vi": "thời tiết"
+      },
+      {
+        "word": "夕方",
+        "reading": "ゆうがた",
+        "vi": "chiều tối"
+      },
+      {
+        "word": "足りる",
+        "reading": "たりる",
+        "vi": "đủ"
+      },
+      {
+        "word": "送る",
+        "reading": "おくる",
+        "vi": "tiễn, đưa"
+      },
+      {
+        "word": "貸す",
+        "reading": "かす",
+        "vi": "cho mượn"
+      },
+      {
+        "word": "駅員",
+        "reading": "えきいん",
+        "vi": "nhân viên nhà ga"
+      }
+    ],
+    "questions": [
+      {
+        "prompt_ja": "この人はなぜかさを持っていませんでしたか。",
+        "prompt_ruby": "この人[ひと]はなぜかさを持[も]っていませんでしたか。",
+        "prompt_vi": "Vì sao người này không mang ô?",
+        "choices": [
+          "かさを なくしたから",
+          "あさ てんきが よかったから",
+          "かさが こわれたから",
+          "かさが きらいだから"
+        ],
+        "choices_vi": [
+          "Vì làm mất ô",
+          "Vì sáng trời đẹp",
+          "Vì ô bị hỏng",
+          "Vì ghét ô"
+        ],
+        "answer": 1,
+        "explain_vi": "Bài viết 朝は天気がよかったので、かさを持たないで家を出ました."
+      },
+      {
+        "prompt_ja": "女の人がかしてくれたかさは、だれのかさでしたか。",
+        "prompt_ruby": "女[おんな]の人[ひと]がかしてくれたかさは、だれのかさでしたか。",
+        "prompt_vi": "Chiếc ô người phụ nữ cho mượn là ô của ai?",
+        "choices": [
+          "おんなの ひとの かさ",
+          "この ひとの かさ",
+          "えきに わすれて あった かさ",
+          "ともだちの かさ"
+        ],
+        "choices_vi": [
+          "Ô của người phụ nữ",
+          "Ô của người kể chuyện",
+          "Ô bị quên ở ga",
+          "Ô của bạn"
+        ],
+        "answer": 2,
+        "explain_vi": "Người phụ nữ nói 駅にわすれてあったものです."
+      },
+      {
+        "prompt_ja": "二人はそのあと、かさをどうしましたか。",
+        "prompt_ruby": "二人[ふたり]はそのあと、かさをどうしましたか。",
+        "prompt_vi": "Sau đó hai người đã làm gì với chiếc ô?",
+        "choices": [
+          "えきいんに とどけた",
+          "すてた",
+          "つかいつづけた",
+          "みせに うった"
+        ],
+        "choices_vi": [
+          "Đem giao cho nhân viên ga",
+          "Vứt đi",
+          "Tiếp tục dùng",
+          "Bán cho cửa hàng"
+        ],
+        "answer": 0,
+        "explain_vi": "Câu cuối: そのかさを駅員にとどけました."
+      }
+    ],
+    "published": false
+  },
+  {
+    "id": "n5-densha",
+    "level": "N5",
+    "sort": 11,
+    "title": "Đi tàu điện đến trường",
+    "title_ja": "電車で 学校へ",
+    "title_ruby": "電車[でんしゃ]で 学校[がっこう]へ",
+    "topic": "đi lại",
+    "paragraphs": [
+      [
+        {
+          "ja": "わたしは まいあさ 電車で 学校へ 行きます。",
+          "ruby": "わたしは まいあさ 電車[でんしゃ]で 学校[がっこう]へ 行[い]きます。",
+          "vi": "Mỗi sáng tôi đi tàu điện đến trường."
+        },
+        {
+          "ja": "うちから えきまで じゅっぷん あるきます。",
+          "ruby": "うちから えきまで じゅっぷん あるきます。",
+          "vi": "Từ nhà đến ga tôi đi bộ mười phút."
+        },
+        {
+          "ja": "電車は 八時に 来ます。",
+          "ruby": "電車[でんしゃ]は 八時[はちじ]に 来[き]ます。",
+          "vi": "Tàu đến lúc tám giờ."
+        },
+        {
+          "ja": "電車の 中は いつも 人が たくさん います。",
+          "ruby": "電車[でんしゃ]の 中[なか]は いつも 人[ひと]が たくさん います。",
+          "vi": "Trong tàu lúc nào cũng có rất nhiều người."
+        }
+      ],
+      [
+        {
+          "ja": "きのうは 雨でした。",
+          "ruby": "きのうは 雨[あめ]でした。",
+          "vi": "Hôm qua trời mưa."
+        },
+        {
+          "ja": "雨で 電車が おくれました。",
+          "ruby": "雨[あめ]で 電車[でんしゃ]が おくれました。",
+          "vi": "Vì mưa nên tàu bị trễ."
+        },
+        {
+          "ja": "それで 学校に おくれました。",
+          "ruby": "それで 学校[がっこう]に おくれました。",
+          "vi": "Vì thế tôi đến trường trễ."
+        },
+        {
+          "ja": "今日は 電車の 中で 本を 読みました。",
+          "ruby": "今日[きょう]は 電車[でんしゃ]の 中[なか]で 本[ほん]を 読[よ]みました。",
+          "vi": "Hôm nay tôi đọc sách trong tàu."
+        }
+      ]
+    ],
+    "glossary": [
+      {
+        "word": "電車",
+        "reading": "でんしゃ",
+        "vi": "tàu điện"
+      },
+      {
+        "word": "学校",
+        "reading": "がっこう",
+        "vi": "trường học"
+      },
+      {
+        "word": "来ます",
+        "reading": "きます",
+        "vi": "đến"
+      },
+      {
+        "word": "中",
+        "reading": "なか",
+        "vi": "bên trong"
+      },
+      {
+        "word": "雨",
+        "reading": "あめ",
+        "vi": "mưa"
+      },
+      {
+        "word": "おくれます",
+        "reading": "おくれます",
+        "vi": "trễ, muộn"
+      }
+    ],
+    "questions": [
+      {
+        "prompt_ja": "この 人は 何で 学校へ 行きますか。",
+        "prompt_ruby": "この 人[ひと]は 何[なに]で 学校[がっこう]へ 行[い]きますか。",
+        "prompt_vi": "Người này đi đến trường bằng gì?",
+        "choices": [
+          "でんしゃ",
+          "バス",
+          "じてんしゃ",
+          "くるま"
+        ],
+        "choices_vi": [
+          "Tàu điện",
+          "Xe buýt",
+          "Xe đạp",
+          "Ô tô"
+        ],
+        "answer": 0,
+        "explain_vi": "Câu đầu: 電車で 学校へ 行きます."
+      },
+      {
+        "prompt_ja": "電車は 何時に 来ますか。",
+        "prompt_ruby": "電車[でんしゃ]は 何時[なんじ]に 来[き]ますか。",
+        "prompt_vi": "Tàu đến lúc mấy giờ?",
+        "choices": [
+          "ろくじ",
+          "しちじ",
+          "はちじ",
+          "くじ"
+        ],
+        "choices_vi": [
+          "6 giờ",
+          "7 giờ",
+          "8 giờ",
+          "9 giờ"
+        ],
+        "answer": 2,
+        "explain_vi": "Bài nói 電車は 八時に 来ます (8 giờ)."
+      },
+      {
+        "prompt_ja": "きのう 学校に おくれたのは なぜですか。",
+        "prompt_ruby": "きのう 学校[がっこう]に おくれたのは なぜですか。",
+        "prompt_vi": "Vì sao hôm qua đến trường trễ?",
+        "choices": [
+          "ねぼうしたから",
+          "でんしゃが おくれたから",
+          "えきが とおいから",
+          "くるまが こわれたから"
+        ],
+        "choices_vi": [
+          "Vì ngủ quên",
+          "Vì tàu điện bị trễ",
+          "Vì ga ở xa",
+          "Vì xe hơi hỏng"
+        ],
+        "answer": 1,
+        "explain_vi": "Bài nói 雨で 電車が おくれました, nên tôi đến trường trễ."
+      }
+    ],
+    "published": false
+  },
+  {
+    "id": "n5-gakkou",
+    "level": "N5",
+    "sort": 8,
+    "title": "Lớp tiếng Nhật",
+    "title_ja": "日本語の クラス",
+    "title_ruby": "日本語[にほんご]の クラス",
+    "topic": "trường học",
+    "paragraphs": [
+      [
+        {
+          "ja": "わたしは 毎日 日本語の 学校に 行きます。",
+          "ruby": "わたしは 毎日[まいにち] 日本語[にほんご]の 学校[がっこう]に 行[い]きます。",
+          "vi": "Mỗi ngày tôi đến trường học tiếng Nhật."
+        },
+        {
+          "ja": "先生は 女の 人です。",
+          "ruby": "先生[せんせい]は 女[おんな]の 人[ひと]です。",
+          "vi": "Giáo viên là một phụ nữ."
+        }
+      ],
+      [
+        {
+          "ja": "クラスには ベトナムの 人が 五人 います。",
+          "ruby": "クラスには ベトナムの 人[ひと]が 五人[ごにん] います。",
+          "vi": "Trong lớp có năm người Việt Nam."
+        },
+        {
+          "ja": "中国の 人が 三人 います。",
+          "ruby": "中国[ちゅうごく]の 人[ひと]が 三人[さんにん] います。",
+          "vi": "Có ba người Trung Quốc."
+        },
+        {
+          "ja": "ほかの 国の 人は いません。",
+          "ruby": "ほかの 国[くに]の 人[ひと]は いません。",
+          "vi": "Không có người nước khác."
+        },
+        {
+          "ja": "みんな 友だちです。",
+          "ruby": "みんな 友[とも]だちです。",
+          "vi": "Mọi người đều là bạn."
+        }
+      ],
+      [
+        {
+          "ja": "先生は 毎日 しゅくだいを 出します。",
+          "ruby": "先生[せんせい]は 毎日[まいにち] しゅくだいを 出[だ]します。",
+          "vi": "Mỗi ngày cô giáo giao bài tập về nhà."
+        },
+        {
+          "ja": "しゅくだいは むずかしいです。",
+          "ruby": "しゅくだいは むずかしいです。",
+          "vi": "Bài tập khó."
+        },
+        {
+          "ja": "でも、 日本語は おもしろいです。",
+          "ruby": "でも、 日本語[にほんご]は おもしろいです。",
+          "vi": "Nhưng tiếng Nhật thì thú vị."
+        }
+      ]
+    ],
+    "glossary": [
+      {
+        "word": "毎日",
+        "reading": "まいにち",
+        "vi": "mỗi ngày"
+      },
+      {
+        "word": "先生",
+        "reading": "せんせい",
+        "vi": "giáo viên"
+      },
+      {
+        "word": "中国",
+        "reading": "ちゅうごく",
+        "vi": "Trung Quốc"
+      },
+      {
+        "word": "国",
+        "reading": "くに",
+        "vi": "đất nước"
+      },
+      {
+        "word": "しゅくだい",
+        "reading": "しゅくだい",
+        "vi": "bài tập về nhà"
+      }
+    ],
+    "questions": [
+      {
+        "prompt_ja": "この 人は 学校で 何を べんきょうしますか。",
+        "prompt_ruby": "この 人[ひと]は 学校[がっこう]で 何[なに]を べんきょうしますか。",
+        "prompt_vi": "Người này học môn gì ở trường?",
+        "choices": [
+          "にほんご",
+          "えいご",
+          "ちゅうごくご",
+          "すうがく"
+        ],
+        "choices_vi": [
+          "Tiếng Nhật",
+          "Tiếng Anh",
+          "Tiếng Trung",
+          "Toán"
+        ],
+        "answer": 0,
+        "explain_vi": "Bài viết 日本語の 学校に 行きます."
+      },
+      {
+        "prompt_ja": "先生は 毎日 何を 出しますか。",
+        "prompt_ruby": "先生[せんせい]は 毎日[まいにち] 何[なに]を 出[だ]しますか。",
+        "prompt_vi": "Mỗi ngày giáo viên giao gì?",
+        "choices": [
+          "しゅくだい",
+          "テスト",
+          "おかし",
+          "おかね"
+        ],
+        "choices_vi": [
+          "Bài tập về nhà",
+          "Bài kiểm tra",
+          "Bánh kẹo",
+          "Tiền"
+        ],
+        "answer": 0,
+        "explain_vi": "Bài viết 先生は 毎日 しゅくだいを 出します."
+      },
+      {
+        "prompt_ja": "クラスに 学生は 何人 いますか。",
+        "prompt_ruby": "クラスに 学生[がくせい]は 何人[なんにん] いますか。",
+        "prompt_vi": "Lớp có bao nhiêu học viên?",
+        "choices": [
+          "ろくにん",
+          "ななにん",
+          "はちにん",
+          "きゅうにん"
+        ],
+        "choices_vi": [
+          "6 người",
+          "7 người",
+          "8 người",
+          "9 người"
+        ],
+        "answer": 2,
+        "explain_vi": "Có 5 người Việt và 3 người Trung Quốc, không có người nước khác: 5 + 3 = 8 người."
+      }
+    ],
+    "published": false
+  },
+  {
+    "id": "n5-heya",
+    "level": "N5",
+    "sort": 4,
+    "title": "Phòng của tôi",
+    "title_ja": "わたしの へや",
+    "title_ruby": "わたしの へや",
+    "topic": "nhà ở",
+    "paragraphs": [
+      [
+        {
+          "ja": "これは わたしの へやです。",
+          "ruby": "これは わたしの へやです。",
+          "vi": "Đây là phòng của tôi."
+        },
+        {
+          "ja": "小さいですが、 きれいです。",
+          "ruby": "小[ちい]さいですが、 きれいです。",
+          "vi": "Phòng nhỏ nhưng sạch sẽ."
+        },
+        {
+          "ja": "へやの 中に ベッドと つくえが あります。",
+          "ruby": "へやの 中[なか]に ベッドと つくえが あります。",
+          "vi": "Trong phòng có giường và bàn học."
+        },
+        {
+          "ja": "ベッドは 右に あります。",
+          "ruby": "ベッドは 右[みぎ]に あります。",
+          "vi": "Giường ở bên phải."
+        },
+        {
+          "ja": "つくえは 左に あります。",
+          "ruby": "つくえは 左[ひだり]に あります。",
+          "vi": "Bàn học ở bên trái."
+        }
+      ],
+      [
+        {
+          "ja": "つくえの 上に パソコンと 本が あります。",
+          "ruby": "つくえの 上[うえ]に パソコンと 本[ほん]が あります。",
+          "vi": "Trên bàn có máy tính và sách."
+        },
+        {
+          "ja": "つくえの 下に ねこが います。",
+          "ruby": "つくえの 下[した]に ねこが います。",
+          "vi": "Dưới bàn có một con mèo."
+        },
+        {
+          "ja": "まどの 外に 木が あります。",
+          "ruby": "まどの 外[そと]に 木[き]が あります。",
+          "vi": "Bên ngoài cửa sổ có một cái cây."
+        },
+        {
+          "ja": "ねこの 名前は タロです。",
+          "ruby": "ねこの 名前[なまえ]は タロです。",
+          "vi": "Con mèo tên là Taro."
+        }
+      ]
+    ],
+    "glossary": [
+      {
+        "word": "へや",
+        "reading": "へや",
+        "vi": "căn phòng"
+      },
+      {
+        "word": "中",
+        "reading": "なか",
+        "vi": "bên trong"
+      },
+      {
+        "word": "右",
+        "reading": "みぎ",
+        "vi": "bên phải"
+      },
+      {
+        "word": "左",
+        "reading": "ひだり",
+        "vi": "bên trái"
+      },
+      {
+        "word": "上",
+        "reading": "うえ",
+        "vi": "trên"
+      },
+      {
+        "word": "下",
+        "reading": "した",
+        "vi": "dưới"
+      }
+    ],
+    "questions": [
+      {
+        "prompt_ja": "この 人の へやは どんな へやですか。",
+        "prompt_ruby": "この 人[ひと]の へやは どんな へやですか。",
+        "prompt_vi": "Phòng của người này như thế nào?",
+        "choices": [
+          "ちいさいですが きれいです",
+          "おおきいですが きたないです",
+          "ちいさくて きたないです",
+          "おおきくて きれいです"
+        ],
+        "choices_vi": [
+          "Nhỏ nhưng sạch",
+          "Lớn nhưng bẩn",
+          "Nhỏ và bẩn",
+          "Lớn và sạch"
+        ],
+        "answer": 0,
+        "explain_vi": "Bài viết 小さいですが、 きれいです."
+      },
+      {
+        "prompt_ja": "ねこは どこに いますか。",
+        "prompt_ruby": "ねこは どこに いますか。",
+        "prompt_vi": "Con mèo ở đâu?",
+        "choices": [
+          "つくえの うえ",
+          "つくえの した",
+          "ベッドの うえ",
+          "まどの そと"
+        ],
+        "choices_vi": [
+          "Trên bàn",
+          "Dưới bàn",
+          "Trên giường",
+          "Ngoài cửa sổ"
+        ],
+        "answer": 1,
+        "explain_vi": "Bài viết つくえの 下に ねこが います."
+      },
+      {
+        "prompt_ja": "左に あるのは どれですか。",
+        "prompt_ruby": "左[ひだり]に あるのは どれですか。",
+        "prompt_vi": "Cái nào ở bên trái?",
+        "choices": [
+          "ベッド",
+          "つくえ",
+          "テレビ",
+          "いす"
+        ],
+        "choices_vi": [
+          "Giường",
+          "Bàn học",
+          "Ti vi",
+          "Ghế"
+        ],
+        "answer": 1,
+        "explain_vi": "Bài viết ベッドは 右, つくえは 左. Vậy bên trái là bàn học."
+      }
+    ],
+    "published": false
+  },
+  {
+    "id": "n5-ichinichi",
+    "level": "N5",
+    "sort": 3,
+    "title": "Một ngày của tôi",
+    "title_ja": "わたしの 一日",
+    "title_ruby": "わたしの 一日[いちにち]",
+    "topic": "sinh hoạt hằng ngày",
+    "paragraphs": [
+      [
+        {
+          "ja": "毎あさ 六時に おきます。",
+          "ruby": "毎[まい]あさ 六時[ろくじ]に おきます。",
+          "vi": "Mỗi sáng tôi thức dậy lúc 6 giờ."
+        },
+        {
+          "ja": "七時に あさごはんを 食べます。",
+          "ruby": "七時[しちじ]に あさごはんを 食[た]べます。",
+          "vi": "7 giờ tôi ăn sáng."
+        },
+        {
+          "ja": "七時半に うちを 出ます。",
+          "ruby": "七時半[しちじはん]に うちを 出[で]ます。",
+          "vi": "7 giờ rưỡi tôi ra khỏi nhà."
+        }
+      ],
+      [
+        {
+          "ja": "八時から 十二時まで 学校で べんきょうします。",
+          "ruby": "八時[はちじ]から 十二時[じゅうにじ]まで 学校[がっこう]で べんきょうします。",
+          "vi": "Từ 8 giờ đến 12 giờ tôi học ở trường."
+        },
+        {
+          "ja": "十二時に 友だちと ひるごはんを 食べます。",
+          "ruby": "十二時[じゅうにじ]に 友[とも]だちと ひるごはんを 食[た]べます。",
+          "vi": "12 giờ tôi ăn trưa với bạn."
+        },
+        {
+          "ja": "午後は アルバイトを します。",
+          "ruby": "午後[ごご]は アルバイトを します。",
+          "vi": "Buổi chiều tôi đi làm thêm."
+        },
+        {
+          "ja": "アルバイトは 一時から 六時までです。",
+          "ruby": "アルバイトは 一時[いちじ]から 六時[ろくじ]までです。",
+          "vi": "Việc làm thêm kéo dài từ 1 giờ đến 6 giờ."
+        }
+      ],
+      [
+        {
+          "ja": "六時半に うちへ かえります。",
+          "ruby": "六時半[ろくじはん]に うちへ かえります。",
+          "vi": "6 giờ rưỡi tôi về nhà."
+        },
+        {
+          "ja": "十一時に ねます。",
+          "ruby": "十一時[じゅういちじ]に ねます。",
+          "vi": "11 giờ tôi đi ngủ."
+        }
+      ]
+    ],
+    "glossary": [
+      {
+        "word": "毎あさ",
+        "reading": "まいあさ",
+        "vi": "mỗi sáng"
+      },
+      {
+        "word": "学校",
+        "reading": "がっこう",
+        "vi": "trường học"
+      },
+      {
+        "word": "午後",
+        "reading": "ごご",
+        "vi": "buổi chiều, sau 12 giờ trưa"
+      },
+      {
+        "word": "友だち",
+        "reading": "ともだち",
+        "vi": "bạn bè"
+      },
+      {
+        "word": "アルバイト",
+        "reading": "アルバイト",
+        "vi": "việc làm thêm"
+      }
+    ],
+    "questions": [
+      {
+        "prompt_ja": "この 人は 午後 何を しますか。",
+        "prompt_ruby": "この 人[ひと]は 午後[ごご] 何[なに]を しますか。",
+        "prompt_vi": "Buổi chiều người này làm gì?",
+        "choices": [
+          "アルバイトを します",
+          "がっこうで べんきょうします",
+          "うちで ねます",
+          "ともだちと あそびます"
+        ],
+        "choices_vi": [
+          "Đi làm thêm",
+          "Học ở trường",
+          "Ngủ ở nhà",
+          "Chơi với bạn"
+        ],
+        "answer": 0,
+        "explain_vi": "Bài viết 午後は アルバイトを します."
+      },
+      {
+        "prompt_ja": "学校は 何時までですか。",
+        "prompt_ruby": "学校[がっこう]は 何時[なんじ]までですか。",
+        "prompt_vi": "Giờ học ở trường kéo dài đến mấy giờ?",
+        "choices": [
+          "はちじ",
+          "じゅうじ",
+          "じゅうにじ",
+          "よじ"
+        ],
+        "choices_vi": [
+          "8 giờ",
+          "10 giờ",
+          "12 giờ",
+          "4 giờ"
+        ],
+        "answer": 2,
+        "explain_vi": "Bài viết 八時から 十二時まで 学校で べんきょうします (đến 12 giờ)."
+      },
+      {
+        "prompt_ja": "アルバイトは 何時間ですか。",
+        "prompt_ruby": "アルバイトは 何時間[なんじかん]ですか。",
+        "prompt_vi": "Việc làm thêm kéo dài mấy tiếng?",
+        "choices": [
+          "さんじかん",
+          "よじかん",
+          "ごじかん",
+          "ろくじかん"
+        ],
+        "choices_vi": [
+          "3 tiếng",
+          "4 tiếng",
+          "5 tiếng",
+          "6 tiếng"
+        ],
+        "answer": 2,
+        "explain_vi": "アルバイトは 一時から 六時まで: 5 tiếng."
+      }
+    ],
+    "published": false
+  },
+  {
+    "id": "n5-isshuukan",
+    "level": "N5",
+    "sort": 18,
+    "title": "Một tuần của tôi",
+    "title_ja": "わたしの 一しゅうかん",
+    "title_ruby": "わたしの 一[いっ]しゅうかん",
+    "topic": "thời gian biểu",
+    "paragraphs": [
+      [
+        {
+          "ja": "月ようびと 水ようびは 九時から 十二時まで 日本語の じゅぎょうです。",
+          "ruby": "月[げつ]ようびと 水[すい]ようびは 九時[くじ]から 十二時[じゅうにじ]まで 日本語[にほんご]の じゅぎょうです。",
+          "vi": "Thứ Hai và thứ Tư có giờ tiếng Nhật từ chín giờ đến mười hai giờ."
+        },
+        {
+          "ja": "火ようびと 木ようびは 学校が 休みです。",
+          "ruby": "火[か]ようびと 木[もく]ようびは 学校[がっこう]が 休[やす]みです。",
+          "vi": "Thứ Ba và thứ Năm trường nghỉ."
+        },
+        {
+          "ja": "火ようびと 木ようびの ごごは アルバイトを します。",
+          "ruby": "火[か]ようびと 木[もく]ようびの ごごは アルバイトを します。",
+          "vi": "Chiều thứ Ba và thứ Năm tôi đi làm thêm."
+        },
+        {
+          "ja": "コンビニで 四時から 八時まで はたらきます。",
+          "ruby": "コンビニで 四時[よじ]から 八時[はちじ]まで はたらきます。",
+          "vi": "Tôi làm ở cửa hàng tiện lợi từ bốn giờ đến tám giờ."
+        }
+      ],
+      [
+        {
+          "ja": "金ようびは ともだちと としょかんで べんきょうします。",
+          "ruby": "金[きん]ようびは ともだちと としょかんで べんきょうします。",
+          "vi": "Thứ Sáu tôi học ở thư viện với bạn."
+        },
+        {
+          "ja": "土ようびと 日ようびは アルバイトが ありません。",
+          "ruby": "土[ど]ようびと 日[にち]ようびは アルバイトが ありません。",
+          "vi": "Thứ Bảy và Chủ nhật tôi không đi làm thêm."
+        },
+        {
+          "ja": "土ようびは うちで ゆっくり やすみます。",
+          "ruby": "土[ど]ようびは うちで ゆっくり やすみます。",
+          "vi": "Thứ Bảy tôi nghỉ ngơi thong thả ở nhà."
+        },
+        {
+          "ja": "日ようびは ともだちと かいものに 行きます。",
+          "ruby": "日[にち]ようびは ともだちと かいものに 行[い]きます。",
+          "vi": "Chủ nhật tôi đi mua sắm với bạn."
+        }
+      ]
+    ],
+    "glossary": [
+      {
+        "word": "日本語",
+        "reading": "にほんご",
+        "vi": "tiếng Nhật"
+      },
+      {
+        "word": "学校",
+        "reading": "がっこう",
+        "vi": "trường học"
+      },
+      {
+        "word": "休み",
+        "reading": "やすみ",
+        "vi": "ngày nghỉ"
+      },
+      {
+        "word": "八時",
+        "reading": "はちじ",
+        "vi": "tám giờ"
+      },
+      {
+        "word": "土ようび",
+        "reading": "どようび",
+        "vi": "thứ Bảy"
+      },
+      {
+        "word": "アルバイト",
+        "reading": "アルバイト",
+        "vi": "việc làm thêm"
+      }
+    ],
+    "questions": [
+      {
+        "prompt_ja": "この 人は どんな 人ですか。",
+        "prompt_ruby": "この 人[ひと]は どんな 人[ひと]ですか。",
+        "prompt_vi": "Người này là người như thế nào?",
+        "choices": [
+          "がくせいで、アルバイトも して いる",
+          "かいしゃいんで、がっこうに いく",
+          "せんせいで、コンビニに いく",
+          "なにも して いない"
+        ],
+        "choices_vi": [
+          "Là học sinh và có làm thêm",
+          "Là nhân viên công ty và đi học",
+          "Là giáo viên và đến cửa hàng tiện lợi",
+          "Không làm gì cả"
+        ],
+        "answer": 0,
+        "explain_vi": "Người này có じゅぎょう ở 学校 và làm アルバイト ở コンビニ."
+      },
+      {
+        "prompt_ja": "コンビニの アルバイトは 何時までですか。",
+        "prompt_ruby": "コンビニの アルバイトは 何時[なんじ]までですか。",
+        "prompt_vi": "Việc làm thêm ở cửa hàng tiện lợi đến mấy giờ?",
+        "choices": [
+          "よじ",
+          "はちじ",
+          "ろくじ",
+          "じゅうじ"
+        ],
+        "choices_vi": [
+          "4 giờ",
+          "8 giờ",
+          "6 giờ",
+          "10 giờ"
+        ],
+        "answer": 1,
+        "explain_vi": "四時から 八時まで: làm đến 8 giờ. 4 giờ là giờ bắt đầu."
+      },
+      {
+        "prompt_ja": "うちで ゆっくり やすむ 日は 何ようびですか。",
+        "prompt_ruby": "うちで ゆっくり やすむ 日[ひ]は 何[なん]ようびですか。",
+        "prompt_vi": "Ngày nào nghỉ ngơi thong thả ở nhà?",
+        "choices": [
+          "どようび",
+          "にちようび",
+          "きんようび",
+          "すいようび"
+        ],
+        "choices_vi": [
+          "Thứ Bảy",
+          "Chủ nhật",
+          "Thứ Sáu",
+          "Thứ Tư"
+        ],
+        "answer": 0,
+        "explain_vi": "土ようびは うちで ゆっくり やすみます. Chủ nhật đi mua sắm, thứ Sáu học ở thư viện, thứ Tư có giờ học."
+      }
+    ],
+    "published": false
+  },
+  {
+    "id": "n5-jikoshoukai",
+    "level": "N5",
+    "sort": 1,
+    "title": "Tự giới thiệu",
+    "title_ja": "わたしの 名前",
+    "title_ruby": "わたしの 名前[なまえ]",
+    "topic": "bản thân",
+    "paragraphs": [
+      [
+        {
+          "ja": "はじめまして。",
+          "ruby": "はじめまして。",
+          "vi": "Xin chào (lần đầu gặp)."
+        },
+        {
+          "ja": "わたしは グエン・ミンです。",
+          "ruby": "わたしは グエン・ミンです。",
+          "vi": "Tôi là Nguyễn Minh."
+        },
+        {
+          "ja": "ベトナムの ハノイから 来ました。",
+          "ruby": "ベトナムの ハノイから 来[き]ました。",
+          "vi": "Tôi đến từ Hà Nội, Việt Nam."
+        },
+        {
+          "ja": "十九さいです。",
+          "ruby": "十九[じゅうきゅう]さいです。",
+          "vi": "Tôi 19 tuổi."
+        }
+      ],
+      [
+        {
+          "ja": "今 とうきょうの 大学で 日本語を べんきょうして います。",
+          "ruby": "今[いま] とうきょうの 大学[だいがく]で 日本語[にほんご]を べんきょうして います。",
+          "vi": "Bây giờ tôi đang học tiếng Nhật ở một trường đại học tại Tokyo."
+        },
+        {
+          "ja": "しゅみは サッカーです。",
+          "ruby": "しゅみは サッカーです。",
+          "vi": "Sở thích của tôi là bóng đá."
+        },
+        {
+          "ja": "友だちと サッカーを します。",
+          "ruby": "友[とも]だちと サッカーを します。",
+          "vi": "Tôi chơi bóng đá với bạn bè."
+        },
+        {
+          "ja": "どうぞ よろしく おねがいします。",
+          "ruby": "どうぞ よろしく おねがいします。",
+          "vi": "Rất mong được giúp đỡ."
+        }
+      ]
+    ],
+    "glossary": [
+      {
+        "word": "名前",
+        "reading": "なまえ",
+        "vi": "tên"
+      },
+      {
+        "word": "日本語",
+        "reading": "にほんご",
+        "vi": "tiếng Nhật"
+      },
+      {
+        "word": "大学",
+        "reading": "だいがく",
+        "vi": "đại học"
+      },
+      {
+        "word": "友だち",
+        "reading": "ともだち",
+        "vi": "bạn bè"
+      },
+      {
+        "word": "しゅみ",
+        "reading": "しゅみ",
+        "vi": "sở thích"
+      }
+    ],
+    "questions": [
+      {
+        "prompt_ja": "この 人は どこから 来ましたか。",
+        "prompt_ruby": "この 人[ひと]は どこから 来[き]ましたか。",
+        "prompt_vi": "Người này đến từ đâu?",
+        "choices": [
+          "ベトナム",
+          "にほん",
+          "ちゅうごく",
+          "かんこく"
+        ],
+        "choices_vi": [
+          "Việt Nam",
+          "Nhật Bản",
+          "Trung Quốc",
+          "Hàn Quốc"
+        ],
+        "answer": 0,
+        "explain_vi": "Câu thứ ba nói ベトナムの ハノイから 来ました (đến từ Hà Nội, Việt Nam)."
+      },
+      {
+        "prompt_ja": "この 人は 何さいですか。",
+        "prompt_ruby": "この 人[ひと]は 何[なん]さいですか。",
+        "prompt_vi": "Người này bao nhiêu tuổi?",
+        "choices": [
+          "じゅうはちさい",
+          "じゅうきゅうさい",
+          "にじゅっさい",
+          "にじゅういっさい"
+        ],
+        "choices_vi": [
+          "18 tuổi",
+          "19 tuổi",
+          "20 tuổi",
+          "21 tuổi"
+        ],
+        "answer": 1,
+        "explain_vi": "Bài viết 十九さいです (19 tuổi)."
+      },
+      {
+        "prompt_ja": "この 人は 今 何を して いますか。",
+        "prompt_ruby": "この 人[ひと]は 今[いま] 何[なに]を して いますか。",
+        "prompt_vi": "Hiện giờ người này đang làm gì?",
+        "choices": [
+          "だいがくで にほんごを べんきょうして います",
+          "かいしゃで はたらいて います",
+          "うちで ねて います",
+          "サッカーの しあいを して います"
+        ],
+        "choices_vi": [
+          "Đang học tiếng Nhật ở đại học",
+          "Đang làm việc ở công ty",
+          "Đang ngủ ở nhà",
+          "Đang thi đấu bóng đá"
+        ],
+        "answer": 0,
+        "explain_vi": "Bài viết 大学で 日本語を べんきょうして います. Bóng đá chỉ là sở thích."
+      }
+    ],
+    "published": false
+  },
+  {
+    "id": "n5-kazoku",
+    "level": "N5",
+    "sort": 2,
+    "title": "Gia đình tôi",
+    "title_ja": "わたしの かぞく",
+    "title_ruby": "わたしの かぞく",
+    "topic": "gia đình",
+    "paragraphs": [
+      [
+        {
+          "ja": "かぞくを しょうかいします。",
+          "ruby": "かぞくを しょうかいします。",
+          "vi": "Tôi xin giới thiệu gia đình."
+        },
+        {
+          "ja": "かぞくは 五人です。",
+          "ruby": "かぞくは 五人[ごにん]です。",
+          "vi": "Gia đình tôi có năm người."
+        },
+        {
+          "ja": "父と 母と あねと おとうとと わたしです。",
+          "ruby": "父[ちち]と 母[はは]と あねと おとうとと わたしです。",
+          "vi": "Gồm bố, mẹ, chị gái, em trai và tôi."
+        }
+      ],
+      [
+        {
+          "ja": "父は かいしゃいんです。",
+          "ruby": "父[ちち]は かいしゃいんです。",
+          "vi": "Bố tôi là nhân viên công ty."
+        },
+        {
+          "ja": "母は 小学校の 先生です。",
+          "ruby": "母[はは]は 小学校[しょうがっこう]の 先生[せんせい]です。",
+          "vi": "Mẹ tôi là giáo viên tiểu học."
+        },
+        {
+          "ja": "あねは 大学生です。",
+          "ruby": "あねは 大学生[だいがくせい]です。",
+          "vi": "Chị gái tôi là sinh viên đại học."
+        },
+        {
+          "ja": "おとうとは 十五さいで、 サッカーが すきです。",
+          "ruby": "おとうとは 十五[じゅうご]さいで、 サッカーが すきです。",
+          "vi": "Em trai tôi 15 tuổi và thích bóng đá."
+        }
+      ],
+      [
+        {
+          "ja": "わたしは 今 日本に います。",
+          "ruby": "わたしは 今[いま] 日本[にほん]に います。",
+          "vi": "Bây giờ tôi đang ở Nhật Bản."
+        },
+        {
+          "ja": "かぞくは ハノイに います。",
+          "ruby": "かぞくは ハノイに います。",
+          "vi": "Gia đình tôi ở Hà Nội."
+        }
+      ]
+    ],
+    "glossary": [
+      {
+        "word": "かぞく",
+        "reading": "かぞく",
+        "vi": "gia đình"
+      },
+      {
+        "word": "父",
+        "reading": "ちち",
+        "vi": "bố (của mình)"
+      },
+      {
+        "word": "母",
+        "reading": "はは",
+        "vi": "mẹ (của mình)"
+      },
+      {
+        "word": "先生",
+        "reading": "せんせい",
+        "vi": "giáo viên, thầy cô"
+      },
+      {
+        "word": "大学生",
+        "reading": "だいがくせい",
+        "vi": "sinh viên đại học"
+      }
+    ],
+    "questions": [
+      {
+        "prompt_ja": "かぞくは 何人ですか。",
+        "prompt_ruby": "かぞくは 何人[なんにん]ですか。",
+        "prompt_vi": "Gia đình có mấy người?",
+        "choices": [
+          "さんにん",
+          "よにん",
+          "ごにん",
+          "ろくにん"
+        ],
+        "choices_vi": [
+          "3 người",
+          "4 người",
+          "5 người",
+          "6 người"
+        ],
+        "answer": 2,
+        "explain_vi": "Bài viết かぞくは 五人です (gia đình có năm người)."
+      },
+      {
+        "prompt_ja": "お母さんは どこの 先生ですか。",
+        "prompt_ruby": "お母[かあ]さんは どこの 先生[せんせい]ですか。",
+        "prompt_vi": "Mẹ là giáo viên ở trường nào?",
+        "choices": [
+          "しょうがっこう",
+          "ちゅうがっこう",
+          "だいがく",
+          "こうこう"
+        ],
+        "choices_vi": [
+          "Trường tiểu học",
+          "Trường trung học cơ sở",
+          "Đại học",
+          "Trường trung học phổ thông"
+        ],
+        "answer": 0,
+        "explain_vi": "Bài viết 母は 小学校の 先生です (mẹ là giáo viên tiểu học)."
+      },
+      {
+        "prompt_ja": "この 人の かぞくは 今 どこに いますか。",
+        "prompt_ruby": "この 人[ひと]の かぞくは 今[いま] どこに いますか。",
+        "prompt_vi": "Hiện giờ gia đình người này ở đâu?",
+        "choices": [
+          "ハノイ",
+          "とうきょう",
+          "おおさか",
+          "ほっかいどう"
+        ],
+        "choices_vi": [
+          "Hà Nội",
+          "Tokyo",
+          "Osaka",
+          "Hokkaido"
+        ],
+        "answer": 0,
+        "explain_vi": "Bài viết わたしは 日本に います, かぞくは ハノイに います: chỉ người kể ở Nhật, gia đình ở Hà Nội."
+      }
+    ],
+    "published": false
+  },
+  {
+    "id": "n5-kyoto-nikki",
+    "level": "N5",
+    "sort": 17,
+    "title": "Nhật ký chuyến đi Kyoto",
+    "title_ja": "きょうとの にっき",
+    "title_ruby": "きょうとの にっき",
+    "topic": "du lịch",
+    "paragraphs": [
+      [
+        {
+          "ja": "五月三日、はれ。",
+          "ruby": "五月[ごがつ]三日[みっか]、はれ。",
+          "vi": "Ngày 3 tháng 5, trời nắng."
+        },
+        {
+          "ja": "今日は 友だちと きょうとへ 行きました。",
+          "ruby": "今日[きょう]は 友[とも]だちと きょうとへ 行[い]きました。",
+          "vi": "Hôm nay tôi đi Kyoto với bạn."
+        },
+        {
+          "ja": "あさ 七時の しんかんせんに のりました。",
+          "ruby": "あさ 七時[しちじ]の しんかんせんに のりました。",
+          "vi": "Sáng tôi lên tàu Shinkansen lúc bảy giờ."
+        },
+        {
+          "ja": "きょうとで おてらを 見ました。",
+          "ruby": "きょうとで おてらを 見[み]ました。",
+          "vi": "Ở Kyoto tôi đi xem chùa."
+        },
+        {
+          "ja": "おてらの 中は 大きくて、しずかでした。",
+          "ruby": "おてらの 中[なか]は 大[おお]きくて、しずかでした。",
+          "vi": "Bên trong chùa rộng và yên tĩnh."
+        }
+      ],
+      [
+        {
+          "ja": "ひるごはんに ラーメンを 食べました。",
+          "ruby": "ひるごはんに ラーメンを 食[た]べました。",
+          "vi": "Bữa trưa tôi ăn ramen."
+        },
+        {
+          "ja": "おみやげに おかしを かいました。",
+          "ruby": "おみやげに おかしを かいました。",
+          "vi": "Tôi mua bánh kẹo làm quà."
+        },
+        {
+          "ja": "うちに かえったのは よる 九時でした。",
+          "ruby": "うちに かえったのは よる 九時[くじ]でした。",
+          "vi": "Tôi về đến nhà lúc chín giờ tối."
+        },
+        {
+          "ja": "一日 ずっと あるきましたから、つかれましたが、たのしかったです。",
+          "ruby": "一日[いちにち] ずっと あるきましたから、つかれましたが、たのしかったです。",
+          "vi": "Vì đi bộ suốt một ngày nên mệt, nhưng rất vui."
+        }
+      ]
+    ],
+    "glossary": [
+      {
+        "word": "友だち",
+        "reading": "ともだち",
+        "vi": "bạn bè"
+      },
+      {
+        "word": "七時",
+        "reading": "しちじ",
+        "vi": "bảy giờ"
+      },
+      {
+        "word": "見ます",
+        "reading": "みます",
+        "vi": "xem"
+      },
+      {
+        "word": "大きい",
+        "reading": "おおきい",
+        "vi": "to, rộng"
+      },
+      {
+        "word": "中",
+        "reading": "なか",
+        "vi": "bên trong"
+      },
+      {
+        "word": "一日",
+        "reading": "いちにち",
+        "vi": "một ngày"
+      },
+      {
+        "word": "おみやげ",
+        "reading": "おみやげ",
+        "vi": "quà mang về"
+      }
+    ],
+    "questions": [
+      {
+        "prompt_ja": "この 人は どこへ 行きましたか。",
+        "prompt_ruby": "この 人[ひと]は どこへ 行[い]きましたか。",
+        "prompt_vi": "Người này đã đi đâu?",
+        "choices": [
+          "きょうと",
+          "おおさか",
+          "とうきょう",
+          "ほっかいどう"
+        ],
+        "choices_vi": [
+          "Kyoto",
+          "Osaka",
+          "Tokyo",
+          "Hokkaido"
+        ],
+        "answer": 0,
+        "explain_vi": "Bài nói きょうとへ 行きました."
+      },
+      {
+        "prompt_ja": "ひるごはんに 何を 食べましたか。",
+        "prompt_ruby": "ひるごはんに 何[なに]を 食[た]べましたか。",
+        "prompt_vi": "Bữa trưa người này ăn gì?",
+        "choices": [
+          "ラーメン",
+          "すし",
+          "カレー",
+          "うどん"
+        ],
+        "choices_vi": [
+          "Mì ramen",
+          "Sushi",
+          "Cà ri",
+          "Mì udon"
+        ],
+        "answer": 0,
+        "explain_vi": "ひるごはんに ラーメンを 食べました."
+      },
+      {
+        "prompt_ja": "どうして つかれましたか。",
+        "prompt_ruby": "どうして つかれましたか。",
+        "prompt_vi": "Vì sao người này mệt?",
+        "choices": [
+          "いちにち ずっと あるいたから",
+          "ねて いないから",
+          "かぜを ひいたから",
+          "しごとが あったから"
+        ],
+        "choices_vi": [
+          "Vì đi bộ suốt một ngày",
+          "Vì chưa ngủ",
+          "Vì bị cảm",
+          "Vì có việc làm"
+        ],
+        "answer": 0,
+        "explain_vi": "Câu cuối: 一日 ずっと あるきましたから、つかれました."
+      }
+    ],
+    "published": false
+  },
+  {
+    "id": "n5-message",
+    "level": "N5",
+    "sort": 6,
+    "title": "Tin nhắn hẹn đi ăn",
+    "title_ja": "ともだちへの メッセージ",
+    "title_ruby": "ともだちへの メッセージ",
+    "topic": "tin nhắn",
+    "paragraphs": [
+      [
+        {
+          "ja": "リンさん、 こんにちは。",
+          "ruby": "リンさん、 こんにちは。",
+          "vi": "Chào Linh."
+        },
+        {
+          "ja": "あした 学校が 休みです。",
+          "ruby": "あした 学校[がっこう]が 休[やす]みです。",
+          "vi": "Ngày mai trường nghỉ."
+        },
+        {
+          "ja": "いっしょに ひるごはんを 食べませんか。",
+          "ruby": "いっしょに ひるごはんを 食[た]べませんか。",
+          "vi": "Bạn có muốn cùng ăn trưa với mình không?"
+        }
+      ],
+      [
+        {
+          "ja": "学校の 前に ラーメンの みせが あります。",
+          "ruby": "学校[がっこう]の 前[まえ]に ラーメンの みせが あります。",
+          "vi": "Trước trường có một quán ramen."
+        },
+        {
+          "ja": "そこは やすくて おいしいです。",
+          "ruby": "そこは やすくて おいしいです。",
+          "vi": "Quán đó vừa rẻ vừa ngon."
+        },
+        {
+          "ja": "十二時に 学校の 前で あいましょう。",
+          "ruby": "十二時[じゅうにじ]に 学校[がっこう]の 前[まえ]で あいましょう。",
+          "vi": "Mình gặp nhau lúc 12 giờ trước trường nhé."
+        },
+        {
+          "ja": "へんじを ください。",
+          "ruby": "へんじを ください。",
+          "vi": "Hãy trả lời mình nhé."
+        },
+        {
+          "ja": "ミンより",
+          "ruby": "ミンより",
+          "vi": "Minh gửi."
+        }
+      ]
+    ],
+    "glossary": [
+      {
+        "word": "学校",
+        "reading": "がっこう",
+        "vi": "trường học"
+      },
+      {
+        "word": "休み",
+        "reading": "やすみ",
+        "vi": "ngày nghỉ"
+      },
+      {
+        "word": "食べる",
+        "reading": "たべる",
+        "vi": "ăn"
+      },
+      {
+        "word": "前",
+        "reading": "まえ",
+        "vi": "phía trước"
+      },
+      {
+        "word": "へんじ",
+        "reading": "へんじ",
+        "vi": "câu trả lời, hồi âm"
+      }
+    ],
+    "questions": [
+      {
+        "prompt_ja": "ミンさんは リンさんと 何を したいですか。",
+        "prompt_ruby": "ミンさんは リンさんと 何[なに]を したいですか。",
+        "prompt_vi": "Minh muốn làm gì cùng Linh?",
+        "choices": [
+          "ひるごはんを たべたい",
+          "えいがを みたい",
+          "ほんを よみたい",
+          "うみに いきたい"
+        ],
+        "choices_vi": [
+          "Muốn ăn trưa",
+          "Muốn xem phim",
+          "Muốn đọc sách",
+          "Muốn đi biển"
+        ],
+        "answer": 0,
+        "explain_vi": "Tin nhắn rủ いっしょに ひるごはんを 食べませんか."
+      },
+      {
+        "prompt_ja": "どこで あいますか。",
+        "prompt_ruby": "どこで あいますか。",
+        "prompt_vi": "Hai người gặp nhau ở đâu?",
+        "choices": [
+          "がっこうの まえ",
+          "えきの まえ",
+          "ラーメンの みせの なか",
+          "うちの まえ"
+        ],
+        "choices_vi": [
+          "Trước trường",
+          "Trước nhà ga",
+          "Trong quán ramen",
+          "Trước nhà"
+        ],
+        "answer": 0,
+        "explain_vi": "Tin nhắn viết 学校の 前で あいましょう."
+      },
+      {
+        "prompt_ja": "ラーメンの みせは どんな みせですか。",
+        "prompt_ruby": "ラーメンの みせは どんな みせですか。",
+        "prompt_vi": "Quán ramen là quán như thế nào?",
+        "choices": [
+          "やすくて おいしい",
+          "とおくて しずか",
+          "ひろくて きれい",
+          "あたらしい"
+        ],
+        "choices_vi": [
+          "Rẻ và ngon",
+          "Xa và yên tĩnh",
+          "Rộng và sạch",
+          "Mới"
+        ],
+        "answer": 0,
+        "explain_vi": "Tin nhắn viết そこは やすくて おいしいです. Đó cũng là lý do Minh rủ đi quán này."
+      }
+    ],
+    "published": false
+  },
+  {
+    "id": "n5-michi-kiku",
+    "level": "N5",
+    "sort": 14,
+    "title": "Hỏi đường",
+    "title_ja": "えきは どこですか",
+    "title_ruby": "えきは どこですか",
+    "topic": "hỏi đường",
+    "paragraphs": [
+      [
+        {
+          "ja": "女の 人が わたしに 「えきは どこですか」と 聞きました。",
+          "ruby": "女[おんな]の 人[ひと]が わたしに 「えきは どこですか」と 聞[き]きました。",
+          "vi": "Một người phụ nữ hỏi tôi: \"Ga ở đâu ạ?\""
+        },
+        {
+          "ja": "わたしは 「まっすぐ 行って、二つめの かどを 右へ まがって ください」と いいました。",
+          "ruby": "わたしは 「まっすぐ 行[い]って、二[ふた]つめの かどを 右[みぎ]へ まがって ください」と いいました。",
+          "vi": "Tôi nói: \"Hãy đi thẳng, rồi rẽ phải ở góc thứ hai.\""
+        },
+        {
+          "ja": "えきは 大きい 白い たてものです。",
+          "ruby": "えきは 大[おお]きい 白[しろ]い たてものです。",
+          "vi": "Ga là một tòa nhà lớn màu trắng."
+        },
+        {
+          "ja": "ここから あるいて 五ふんぐらいです。",
+          "ruby": "ここから あるいて 五[ご]ふんぐらいです。",
+          "vi": "Từ đây đi bộ khoảng 5 phút."
+        }
+      ],
+      [
+        {
+          "ja": "女の 人は 「ありがとう ございます」と いいました。",
+          "ruby": "女[おんな]の 人[ひと]は 「ありがとう ございます」と いいました。",
+          "vi": "Người phụ nữ nói: \"Cảm ơn bạn.\""
+        },
+        {
+          "ja": "でも、わたしも えきへ 行きます。",
+          "ruby": "でも、わたしも えきへ 行[い]きます。",
+          "vi": "Nhưng tôi cũng đi đến ga."
+        },
+        {
+          "ja": "ですから、いっしょに あるいて 行きました。",
+          "ruby": "ですから、いっしょに あるいて 行[い]きました。",
+          "vi": "Vì vậy chúng tôi cùng đi bộ đến đó."
+        },
+        {
+          "ja": "女の 人は 電車で 北の まちへ 行きます。",
+          "ruby": "女[おんな]の 人[ひと]は 電車[でんしゃ]で 北[きた]の まちへ 行[い]きます。",
+          "vi": "Người phụ nữ đi tàu điện đến thị trấn phía bắc."
+        }
+      ]
+    ],
+    "glossary": [
+      {
+        "word": "聞きます",
+        "reading": "ききます",
+        "vi": "hỏi, nghe"
+      },
+      {
+        "word": "右",
+        "reading": "みぎ",
+        "vi": "bên phải"
+      },
+      {
+        "word": "大きい",
+        "reading": "おおきい",
+        "vi": "to, lớn"
+      },
+      {
+        "word": "白い",
+        "reading": "しろい",
+        "vi": "màu trắng"
+      },
+      {
+        "word": "北",
+        "reading": "きた",
+        "vi": "phía bắc"
+      },
+      {
+        "word": "まっすぐ",
+        "reading": "まっすぐ",
+        "vi": "thẳng"
+      }
+    ],
+    "questions": [
+      {
+        "prompt_ja": "女の 人は 何を 聞きましたか。",
+        "prompt_ruby": "女[おんな]の 人[ひと]は 何[なに]を 聞[き]きましたか。",
+        "prompt_vi": "Người phụ nữ hỏi điều gì?",
+        "choices": [
+          "えきの ばしょ",
+          "びょういんの ばしょ",
+          "じかん",
+          "なまえ"
+        ],
+        "choices_vi": [
+          "Vị trí nhà ga",
+          "Vị trí bệnh viện",
+          "Thời gian",
+          "Tên"
+        ],
+        "answer": 0,
+        "explain_vi": "Cô hỏi 「えきは どこですか」."
+      },
+      {
+        "prompt_ja": "えきまで あるいて どのくらいですか。",
+        "prompt_ruby": "えきまで あるいて どのくらいですか。",
+        "prompt_vi": "Đi bộ đến ga mất khoảng bao lâu?",
+        "choices": [
+          "ごふん",
+          "じゅっぷん",
+          "さんぷん",
+          "ろっぷん"
+        ],
+        "choices_vi": [
+          "5 phút",
+          "10 phút",
+          "3 phút",
+          "6 phút"
+        ],
+        "answer": 0,
+        "explain_vi": "Bài nói あるいて 五ふんぐらいです."
+      },
+      {
+        "prompt_ja": "どうして 二人は いっしょに あるきましたか。",
+        "prompt_ruby": "どうして 二人[ふたり]は いっしょに あるきましたか。",
+        "prompt_vi": "Vì sao hai người cùng đi bộ?",
+        "choices": [
+          "わたしも えきへ いくから",
+          "わたしの うちが ちかいから",
+          "みちが わるいから",
+          "あめが ふっているから"
+        ],
+        "choices_vi": [
+          "Vì tôi cũng đi đến ga",
+          "Vì nhà tôi gần",
+          "Vì đường xấu",
+          "Vì trời đang mưa"
+        ],
+        "answer": 0,
+        "explain_vi": "Bài nói でも、わたしも えきへ 行きます. Vì vậy cùng đi."
+      }
+    ],
+    "published": false
+  },
+  {
+    "id": "n5-okaasan-tegami",
+    "level": "N5",
+    "sort": 19,
+    "title": "Thư gửi mẹ",
+    "title_ja": "お母さんへ",
+    "title_ruby": "お母[かあ]さんへ",
+    "topic": "gia đình",
+    "paragraphs": [
+      [
+        {
+          "ja": "お母さん、おげんきですか。",
+          "ruby": "お母[かあ]さん、おげんきですか。",
+          "vi": "Mẹ ơi, mẹ có khỏe không ạ?"
+        },
+        {
+          "ja": "わたしは げんきです。",
+          "ruby": "わたしは げんきです。",
+          "vi": "Con khỏe ạ."
+        },
+        {
+          "ja": "日本の くらしにも なれました。",
+          "ruby": "日本[にほん]の くらしにも なれました。",
+          "vi": "Con cũng đã quen với cuộc sống ở Nhật."
+        },
+        {
+          "ja": "毎日 学校で 日本語を べんきょうして います。",
+          "ruby": "毎日[まいにち] 学校[がっこう]で 日本語[にほんご]を べんきょうして います。",
+          "vi": "Mỗi ngày con học tiếng Nhật ở trường."
+        },
+        {
+          "ja": "先生は やさしい 男の 人です。",
+          "ruby": "先生[せんせい]は やさしい 男[おとこ]の 人[ひと]です。",
+          "vi": "Thầy giáo là một người đàn ông hiền."
+        }
+      ],
+      [
+        {
+          "ja": "日本の ごはんは おいしいですが、お母さんの りょうりが 食べたいです。",
+          "ruby": "日本[にほん]の ごはんは おいしいですが、お母[かあ]さんの りょうりが 食[た]べたいです。",
+          "vi": "Cơm Nhật rất ngon, nhưng con muốn ăn món mẹ nấu."
+        },
+        {
+          "ja": "日ようびに 電話を します。",
+          "ruby": "日[にち]ようびに 電話[でんわ]を します。",
+          "vi": "Chủ nhật con sẽ gọi điện."
+        },
+        {
+          "ja": "からだに 気を つけて ください。",
+          "ruby": "からだに 気[き]を つけて ください。",
+          "vi": "Mẹ nhớ giữ gìn sức khỏe nhé."
+        }
+      ]
+    ],
+    "glossary": [
+      {
+        "word": "お母さん",
+        "reading": "おかあさん",
+        "vi": "mẹ"
+      },
+      {
+        "word": "日本語",
+        "reading": "にほんご",
+        "vi": "tiếng Nhật"
+      },
+      {
+        "word": "先生",
+        "reading": "せんせい",
+        "vi": "thầy, cô giáo"
+      },
+      {
+        "word": "男",
+        "reading": "おとこ",
+        "vi": "nam, đàn ông"
+      },
+      {
+        "word": "電話",
+        "reading": "でんわ",
+        "vi": "điện thoại, cuộc gọi"
+      },
+      {
+        "word": "気を つけます",
+        "reading": "きを つけます",
+        "vi": "chú ý, giữ gìn"
+      }
+    ],
+    "questions": [
+      {
+        "prompt_ja": "この てがみは だれに かきましたか。",
+        "prompt_ruby": "この てがみは だれに かきましたか。",
+        "prompt_vi": "Bức thư này viết cho ai?",
+        "choices": [
+          "はは",
+          "ちち",
+          "せんせい",
+          "ともだち"
+        ],
+        "choices_vi": [
+          "Mẹ",
+          "Bố",
+          "Thầy cô",
+          "Bạn bè"
+        ],
+        "answer": 0,
+        "explain_vi": "Thư mở đầu bằng お母さん (mẹ)."
+      },
+      {
+        "prompt_ja": "毎日 学校で 何を して いますか。",
+        "prompt_ruby": "毎日[まいにち] 学校[がっこう]で 何[なに]を して いますか。",
+        "prompt_vi": "Mỗi ngày ở trường người viết làm gì?",
+        "choices": [
+          "にほんごを べんきょうする",
+          "りょうりを つくる",
+          "アルバイトを する",
+          "しごとを する"
+        ],
+        "choices_vi": [
+          "Học tiếng Nhật",
+          "Nấu ăn",
+          "Làm thêm",
+          "Đi làm"
+        ],
+        "answer": 0,
+        "explain_vi": "毎日 学校で 日本語を べんきょうして います."
+      },
+      {
+        "prompt_ja": "この 人は どんな きもちですか。",
+        "prompt_ruby": "この 人[ひと]は どんな きもちですか。",
+        "prompt_vi": "Người viết đang có cảm giác thế nào?",
+        "choices": [
+          "おかあさんの りょうりが たべたい",
+          "にほんの ごはんが きらい",
+          "がっこうを やすみたい",
+          "せんせいが こわい"
+        ],
+        "choices_vi": [
+          "Muốn ăn món mẹ nấu",
+          "Ghét cơm Nhật",
+          "Muốn nghỉ học",
+          "Sợ thầy giáo"
+        ],
+        "answer": 0,
+        "explain_vi": "Cơm Nhật ngon nhưng người viết muốn ăn món mẹ nấu (お母さんの りょうりが 食べたいです), nên nhớ nhà."
+      }
+    ],
+    "published": false
+  },
+  {
+    "id": "n5-restaurant",
+    "level": "N5",
+    "sort": 15,
+    "title": "Ở nhà hàng",
+    "title_ja": "レストランで",
+    "title_ruby": "レストランで",
+    "topic": "ăn uống",
+    "paragraphs": [
+      [
+        {
+          "ja": "今日は ともだちと レストランに 行きました。",
+          "ruby": "今日[きょう]は ともだちと レストランに 行[い]きました。",
+          "vi": "Hôm nay tôi đi nhà hàng với bạn."
+        },
+        {
+          "ja": "わたしは にくが すきですから、ステーキを たのみました。",
+          "ruby": "わたしは にくが すきですから、ステーキを たのみました。",
+          "vi": "Tôi thích thịt nên đã gọi bít tết."
+        },
+        {
+          "ja": "ともだちは さかなの りょうりを たのみました。",
+          "ruby": "ともだちは さかなの りょうりを たのみました。",
+          "vi": "Bạn tôi gọi món cá."
+        },
+        {
+          "ja": "のみものは、わたしは 水、ともだちは おちゃです。",
+          "ruby": "のみものは、わたしは 水[みず]、ともだちは おちゃです。",
+          "vi": "Đồ uống thì tôi uống nước lọc, bạn uống trà."
+        }
+      ],
+      [
+        {
+          "ja": "ステーキは 二千円でした。",
+          "ruby": "ステーキは 二千[にせん]円[えん]でした。",
+          "vi": "Bít tết giá 2.000 yên."
+        },
+        {
+          "ja": "さかなは 千五百円でした。",
+          "ruby": "さかなは 千[せん]五百[ごひゃく]円[えん]でした。",
+          "vi": "Món cá giá 1.500 yên."
+        },
+        {
+          "ja": "とても おいしかったです。",
+          "ruby": "とても おいしかったです。",
+          "vi": "Rất ngon."
+        },
+        {
+          "ja": "ともだちは アイスクリームも 食べたかったですが、おなかが いっぱいでしたから、食べませんでした。",
+          "ruby": "ともだちは アイスクリームも 食[た]べたかったですが、おなかが いっぱいでしたから、食[た]べませんでした。",
+          "vi": "Bạn tôi cũng muốn ăn kem nhưng vì no bụng nên không ăn."
+        }
+      ]
+    ],
+    "glossary": [
+      {
+        "word": "今日",
+        "reading": "きょう",
+        "vi": "hôm nay"
+      },
+      {
+        "word": "水",
+        "reading": "みず",
+        "vi": "nước"
+      },
+      {
+        "word": "円",
+        "reading": "えん",
+        "vi": "yên (tiền Nhật)"
+      },
+      {
+        "word": "千",
+        "reading": "せん",
+        "vi": "nghìn"
+      },
+      {
+        "word": "食べます",
+        "reading": "たべます",
+        "vi": "ăn"
+      },
+      {
+        "word": "たのみます",
+        "reading": "たのみます",
+        "vi": "gọi (món), nhờ"
+      }
+    ],
+    "questions": [
+      {
+        "prompt_ja": "わたしは 何を たのみましたか。",
+        "prompt_ruby": "わたしは 何[なに]を たのみましたか。",
+        "prompt_vi": "Tôi đã gọi món gì?",
+        "choices": [
+          "ステーキ",
+          "さかな",
+          "ラーメン",
+          "カレー"
+        ],
+        "choices_vi": [
+          "Bít tết",
+          "Cá",
+          "Mì ramen",
+          "Cà ri"
+        ],
+        "answer": 0,
+        "explain_vi": "Câu hai: ステーキを たのみました. Món cá là của bạn."
+      },
+      {
+        "prompt_ja": "ステーキは いくらでしたか。",
+        "prompt_ruby": "ステーキは いくらでしたか。",
+        "prompt_vi": "Bít tết giá bao nhiêu?",
+        "choices": [
+          "にせんえん",
+          "せんごひゃくえん",
+          "せんえん",
+          "さんぜんえん"
+        ],
+        "choices_vi": [
+          "2.000 yên",
+          "1.500 yên",
+          "1.000 yên",
+          "3.000 yên"
+        ],
+        "answer": 0,
+        "explain_vi": "Bài nói ステーキは 二千円でした. 1.500 yên là giá món cá."
+      },
+      {
+        "prompt_ja": "ともだちは どうして アイスクリームを 食べませんでしたか。",
+        "prompt_ruby": "ともだちは どうして アイスクリームを 食[た]べませんでしたか。",
+        "prompt_vi": "Vì sao bạn không ăn kem?",
+        "choices": [
+          "おなかが いっぱいだったから",
+          "すきじゃ ないから",
+          "たかかったから",
+          "みせに なかったから"
+        ],
+        "choices_vi": [
+          "Vì đã no bụng",
+          "Vì không thích",
+          "Vì đắt",
+          "Vì quán không có"
+        ],
+        "answer": 0,
+        "explain_vi": "Bạn muốn ăn (食べたかった) nhưng おなかが いっぱいでした."
+      }
+    ],
+    "published": false
+  },
+  {
+    "id": "n5-roommate",
+    "level": "N5",
+    "sort": 20,
+    "title": "Bạn cùng phòng",
+    "title_ja": "ルームメート",
+    "title_ruby": "ルームメート",
+    "topic": "cuộc sống ở Nhật",
+    "paragraphs": [
+      [
+        {
+          "ja": "わたしは 日本の アパートに すんで います。",
+          "ruby": "わたしは 日本[にほん]の アパートに すんで います。",
+          "vi": "Tôi sống trong một căn hộ ở Nhật."
+        },
+        {
+          "ja": "ルームメートは ケンさんです。",
+          "ruby": "ルームメートは ケンさんです。",
+          "vi": "Bạn cùng phòng của tôi là Ken."
+        },
+        {
+          "ja": "ケンさんは 日本人の 大学生です。",
+          "ruby": "ケンさんは 日本人[にほんじん]の 大学生[だいがくせい]です。",
+          "vi": "Ken là sinh viên đại học người Nhật."
+        },
+        {
+          "ja": "ケンさんは あさ はやく おきて、ジョギングを します。",
+          "ruby": "ケンさんは あさ はやく おきて、ジョギングを します。",
+          "vi": "Ken sáng dậy sớm rồi chạy bộ."
+        },
+        {
+          "ja": "わたしは よる おそく ねますから、あさ おきるのが にがてです。",
+          "ruby": "わたしは よる おそく ねますから、あさ おきるのが にがてです。",
+          "vi": "Tôi ngủ muộn vào buổi tối nên rất khó dậy buổi sáng."
+        }
+      ],
+      [
+        {
+          "ja": "土ようびの よるは 二人で りょうりを します。",
+          "ruby": "土[ど]ようびの よるは 二人[ふたり]で りょうりを します。",
+          "vi": "Tối thứ Bảy hai người cùng nấu ăn."
+        },
+        {
+          "ja": "ケンさんが カレーを つくります。",
+          "ruby": "ケンさんが カレーを つくります。",
+          "vi": "Ken nấu cà ri."
+        },
+        {
+          "ja": "わたしは サラダを つくります。",
+          "ruby": "わたしは サラダを つくります。",
+          "vi": "Tôi làm món salad."
+        },
+        {
+          "ja": "そして、いっしょに 食べます。",
+          "ruby": "そして、いっしょに 食[た]べます。",
+          "vi": "Rồi chúng tôi cùng ăn."
+        },
+        {
+          "ja": "ケンさんは とても しんせつです。",
+          "ruby": "ケンさんは とても しんせつです。",
+          "vi": "Ken rất tốt bụng."
+        }
+      ]
+    ],
+    "glossary": [
+      {
+        "word": "日本人",
+        "reading": "にほんじん",
+        "vi": "người Nhật"
+      },
+      {
+        "word": "大学生",
+        "reading": "だいがくせい",
+        "vi": "sinh viên đại học"
+      },
+      {
+        "word": "土ようび",
+        "reading": "どようび",
+        "vi": "thứ Bảy"
+      },
+      {
+        "word": "二人",
+        "reading": "ふたり",
+        "vi": "hai người"
+      },
+      {
+        "word": "食べます",
+        "reading": "たべます",
+        "vi": "ăn"
+      },
+      {
+        "word": "しんせつ",
+        "reading": "しんせつ",
+        "vi": "tốt bụng, tử tế"
+      }
+    ],
+    "questions": [
+      {
+        "prompt_ja": "ケンさんは どんな 人ですか。",
+        "prompt_ruby": "ケンさんは どんな 人[ひと]ですか。",
+        "prompt_vi": "Ken là người thế nào?",
+        "choices": [
+          "しんせつです",
+          "こわいです",
+          "うるさいです",
+          "つめたいです"
+        ],
+        "choices_vi": [
+          "Tốt bụng",
+          "Đáng sợ",
+          "Ồn ào",
+          "Lạnh lùng"
+        ],
+        "answer": 0,
+        "explain_vi": "Câu cuối: ケンさんは とても しんせつです."
+      },
+      {
+        "prompt_ja": "土ようびの よるは だれが カレーを つくりますか。",
+        "prompt_ruby": "土[ど]ようびの よるは だれが カレーを つくりますか。",
+        "prompt_vi": "Tối thứ Bảy ai nấu cà ri?",
+        "choices": [
+          "ケンさん",
+          "わたし",
+          "ふたりで",
+          "ともだち"
+        ],
+        "choices_vi": [
+          "Ken",
+          "Tôi",
+          "Cả hai người",
+          "Bạn bè"
+        ],
+        "answer": 0,
+        "explain_vi": "ケンさんが カレーを つくります. Tôi làm salad."
+      },
+      {
+        "prompt_ja": "どうして わたしは あさ おきるのが にがてですか。",
+        "prompt_ruby": "どうして わたしは あさ おきるのが にがてですか。",
+        "prompt_vi": "Vì sao tôi khó dậy buổi sáng?",
+        "choices": [
+          "よる おそく ねるから",
+          "あさが さむいから",
+          "ケンさんが うるさいから",
+          "がっこうが きらいだから"
+        ],
+        "choices_vi": [
+          "Vì ngủ muộn vào buổi tối",
+          "Vì buổi sáng lạnh",
+          "Vì Ken ồn ào",
+          "Vì ghét trường học"
+        ],
+        "answer": 0,
+        "explain_vi": "Bài nói よる おそく ねますから、あさ おきるのが にがてです."
+      }
+    ],
+    "published": false
+  },
+  {
+    "id": "n5-shumi",
+    "level": "N5",
+    "sort": 16,
+    "title": "Sở thích của tôi",
+    "title_ja": "わたしの しゅみ",
+    "title_ruby": "わたしの しゅみ",
+    "topic": "sở thích",
+    "paragraphs": [
+      [
+        {
+          "ja": "わたしの しゅみは 本を 読む ことです。",
+          "ruby": "わたしの しゅみは 本[ほん]を 読[よ]む ことです。",
+          "vi": "Sở thích của tôi là đọc sách."
+        },
+        {
+          "ja": "毎日 ねる 前に 本を 読みます。",
+          "ruby": "毎日[まいにち] ねる 前[まえ]に 本[ほん]を 読[よ]みます。",
+          "vi": "Mỗi ngày trước khi ngủ tôi đọc sách."
+        },
+        {
+          "ja": "ほかに、土ようびには ともだちと サッカーを します。",
+          "ruby": "ほかに、土[ど]ようびには ともだちと サッカーを します。",
+          "vi": "Ngoài ra, thứ Bảy tôi chơi bóng đá với bạn."
+        },
+        {
+          "ja": "サッカーは あまり じょうずじゃ ありませんが、たのしいです。",
+          "ruby": "サッカーは あまり じょうずじゃ ありませんが、たのしいです。",
+          "vi": "Tôi chơi bóng đá không giỏi lắm nhưng rất vui."
+        }
+      ],
+      [
+        {
+          "ja": "日ようびは 日本語の えいがを 見に 行きます。",
+          "ruby": "日[にち]ようびは 日本語[にほんご]の えいがを 見[み]に 行[い]きます。",
+          "vi": "Chủ nhật tôi đi xem phim tiếng Nhật."
+        },
+        {
+          "ja": "日本語の べんきょうに なりますから。",
+          "ruby": "日本語[にほんご]の べんきょうに なりますから。",
+          "vi": "Vì nó giúp ích cho việc học tiếng Nhật."
+        }
+      ]
+    ],
+    "glossary": [
+      {
+        "word": "本",
+        "reading": "ほん",
+        "vi": "sách"
+      },
+      {
+        "word": "読みます",
+        "reading": "よみます",
+        "vi": "đọc"
+      },
+      {
+        "word": "毎日",
+        "reading": "まいにち",
+        "vi": "mỗi ngày"
+      },
+      {
+        "word": "土ようび",
+        "reading": "どようび",
+        "vi": "thứ Bảy"
+      },
+      {
+        "word": "見ます",
+        "reading": "みます",
+        "vi": "xem"
+      },
+      {
+        "word": "日本語",
+        "reading": "にほんご",
+        "vi": "tiếng Nhật"
+      },
+      {
+        "word": "しゅみ",
+        "reading": "しゅみ",
+        "vi": "sở thích"
+      }
+    ],
+    "questions": [
+      {
+        "prompt_ja": "この 人の しゅみは 何ですか。",
+        "prompt_ruby": "この 人[ひと]の しゅみは 何[なん]ですか。",
+        "prompt_vi": "Sở thích của người này là gì?",
+        "choices": [
+          "ほんを よむ こと",
+          "サッカーを する こと",
+          "えいがを みる こと",
+          "りょうりを する こと"
+        ],
+        "choices_vi": [
+          "Đọc sách",
+          "Chơi bóng đá",
+          "Xem phim",
+          "Nấu ăn"
+        ],
+        "answer": 0,
+        "explain_vi": "Câu đầu: しゅみは 本を 読む ことです. Các việc khác là \"ほかに\" (ngoài ra)."
+      },
+      {
+        "prompt_ja": "土ようびに 何を しますか。",
+        "prompt_ruby": "土[ど]ようびに 何[なに]を しますか。",
+        "prompt_vi": "Thứ Bảy người này làm gì?",
+        "choices": [
+          "サッカー",
+          "えいが",
+          "べんきょう",
+          "かいもの"
+        ],
+        "choices_vi": [
+          "Chơi bóng đá",
+          "Xem phim",
+          "Học bài",
+          "Mua sắm"
+        ],
+        "answer": 0,
+        "explain_vi": "土ようびには ともだちと サッカーを します. Xem phim là Chủ nhật."
+      },
+      {
+        "prompt_ja": "どうして 日本語の えいがを 見ますか。",
+        "prompt_ruby": "どうして 日本語[にほんご]の えいがを 見[み]ますか。",
+        "prompt_vi": "Vì sao xem phim tiếng Nhật?",
+        "choices": [
+          "にほんごの べんきょうに なるから",
+          "えいがが やすいから",
+          "ともだちが すきだから",
+          "じかんが あるから"
+        ],
+        "choices_vi": [
+          "Vì giúp ích cho việc học tiếng Nhật",
+          "Vì phim rẻ",
+          "Vì bạn thích",
+          "Vì có thời gian"
+        ],
+        "answer": 0,
+        "explain_vi": "Câu cuối: 日本語の べんきょうに なりますから."
+      }
+    ],
+    "published": false
+  },
+  {
+    "id": "n5-shuumatsu",
+    "level": "N5",
+    "sort": 9,
+    "title": "Cuối tuần của tôi",
+    "title_ja": "しゅうまつの にっき",
+    "title_ruby": "しゅうまつの にっき",
+    "topic": "nhật ký",
+    "paragraphs": [
+      [
+        {
+          "ja": "土よう日は 友だちと 山に 行きました。",
+          "ruby": "土[ど]よう日[び]は 友[とも]だちと 山[やま]に 行[い]きました。",
+          "vi": "Thứ Bảy tôi đã đi núi với bạn."
+        },
+        {
+          "ja": "天気は よかったです。",
+          "ruby": "天気[てんき]は よかったです。",
+          "vi": "Thời tiết đã đẹp."
+        },
+        {
+          "ja": "山の 上で おべんとうを 食べました。",
+          "ruby": "山[やま]の 上[うえ]で おべんとうを 食[た]べました。",
+          "vi": "Chúng tôi đã ăn cơm hộp trên đỉnh núi."
+        },
+        {
+          "ja": "しゃしんも たくさん とりました。",
+          "ruby": "しゃしんも たくさん とりました。",
+          "vi": "Chúng tôi cũng đã chụp rất nhiều ảnh."
+        }
+      ],
+      [
+        {
+          "ja": "日よう日は 雨でした。",
+          "ruby": "日[にち]よう日[び]は 雨[あめ]でした。",
+          "vi": "Chủ Nhật trời mưa."
+        },
+        {
+          "ja": "だから、 どこへも 行きませんでした。",
+          "ruby": "だから、 どこへも 行[い]きませんでした。",
+          "vi": "Vì vậy tôi đã không đi đâu cả."
+        },
+        {
+          "ja": "うちで 本を 読みました。",
+          "ruby": "うちで 本[ほん]を 読[よ]みました。",
+          "vi": "Tôi đã đọc sách ở nhà."
+        },
+        {
+          "ja": "そして、 母に 電話を しました。",
+          "ruby": "そして、 母[はは]に 電話[でんわ]を しました。",
+          "vi": "Rồi tôi đã gọi điện cho mẹ."
+        }
+      ]
+    ],
+    "glossary": [
+      {
+        "word": "山",
+        "reading": "やま",
+        "vi": "núi"
+      },
+      {
+        "word": "天気",
+        "reading": "てんき",
+        "vi": "thời tiết"
+      },
+      {
+        "word": "雨",
+        "reading": "あめ",
+        "vi": "mưa"
+      },
+      {
+        "word": "読む",
+        "reading": "よむ",
+        "vi": "đọc"
+      },
+      {
+        "word": "電話",
+        "reading": "でんわ",
+        "vi": "điện thoại, cuộc gọi"
+      }
+    ],
+    "questions": [
+      {
+        "prompt_ja": "この 人は 土よう日に 何を しましたか。",
+        "prompt_ruby": "この 人[ひと]は 土[ど]よう日[び]に 何[なに]を しましたか。",
+        "prompt_vi": "Thứ Bảy người này đã làm gì?",
+        "choices": [
+          "やまに いきました",
+          "うみに いきました",
+          "えいがを みました",
+          "かいものを しました"
+        ],
+        "choices_vi": [
+          "Đi núi",
+          "Đi biển",
+          "Xem phim",
+          "Đi mua sắm"
+        ],
+        "answer": 0,
+        "explain_vi": "Bài viết 土よう日は 友だちと 山に 行きました."
+      },
+      {
+        "prompt_ja": "山の 上で 何を 食べましたか。",
+        "prompt_ruby": "山[やま]の 上[うえ]で 何[なに]を 食[た]べましたか。",
+        "prompt_vi": "Họ đã ăn gì trên đỉnh núi?",
+        "choices": [
+          "おべんとう",
+          "ラーメン",
+          "すし",
+          "パン"
+        ],
+        "choices_vi": [
+          "Cơm hộp",
+          "Ramen",
+          "Sushi",
+          "Bánh mì"
+        ],
+        "answer": 0,
+        "explain_vi": "Bài viết 山の 上で おべんとうを 食べました."
+      },
+      {
+        "prompt_ja": "どうして 日よう日は どこへも 行きませんでしたか。",
+        "prompt_ruby": "どうして 日[にち]よう日[び]は どこへも 行[い]きませんでしたか。",
+        "prompt_vi": "Vì sao Chủ Nhật người này không đi đâu cả?",
+        "choices": [
+          "あめだったから",
+          "ひまだったから",
+          "おかねが なかったから",
+          "びょうきだったから"
+        ],
+        "choices_vi": [
+          "Vì trời mưa",
+          "Vì rảnh rỗi",
+          "Vì không có tiền",
+          "Vì bị ốm"
+        ],
+        "answer": 0,
+        "explain_vi": "Bài viết 日よう日は 雨でした。 だから、 どこへも 行きませんでした."
+      }
+    ],
+    "published": false
+  },
+  {
+    "id": "n5-suki-na-tabemono",
+    "level": "N5",
+    "sort": 10,
+    "title": "Món ăn yêu thích",
+    "title_ja": "わたしの すきな 食べもの",
+    "title_ruby": "わたしの すきな 食[た]べもの",
+    "topic": "món ăn",
+    "paragraphs": [
+      [
+        {
+          "ja": "わたしは フォーが 大すきです。",
+          "ruby": "わたしは フォーが 大[だい]すきです。",
+          "vi": "Tôi rất thích phở."
+        },
+        {
+          "ja": "フォーは ベトナムの めんりょうりです。",
+          "ruby": "フォーは ベトナムの めんりょうりです。",
+          "vi": "Phở là món mì của Việt Nam."
+        },
+        {
+          "ja": "あさごはんに よく 食べます。",
+          "ruby": "あさごはんに よく 食[た]べます。",
+          "vi": "Tôi hay ăn phở vào bữa sáng."
+        },
+        {
+          "ja": "日本にも フォーの みせが あります。",
+          "ruby": "日本[にほん]にも フォーの みせが あります。",
+          "vi": "Ở Nhật cũng có quán phở."
+        },
+        {
+          "ja": "でも、 ベトナムより 高いです。",
+          "ruby": "でも、 ベトナムより 高[たか]いです。",
+          "vi": "Nhưng đắt hơn so với ở Việt Nam."
+        }
+      ],
+      [
+        {
+          "ja": "日本の 食べものでは すしが すきです。",
+          "ruby": "日本[にほん]の 食[た]べものでは すしが すきです。",
+          "vi": "Trong các món Nhật, tôi thích sushi."
+        },
+        {
+          "ja": "すしも 高いですから、 月に 一どだけ 食べます。",
+          "ruby": "すしも 高[たか]いですから、 月[つき]に 一[いち]どだけ 食[た]べます。",
+          "vi": "Sushi cũng đắt, nên mỗi tháng tôi chỉ ăn một lần."
+        },
+        {
+          "ja": "いつも 友だちと いっしょに 食べます。",
+          "ruby": "いつも 友[とも]だちと いっしょに 食[た]べます。",
+          "vi": "Lúc nào tôi cũng ăn cùng bạn."
+        }
+      ]
+    ],
+    "glossary": [
+      {
+        "word": "大すき",
+        "reading": "だいすき",
+        "vi": "rất thích"
+      },
+      {
+        "word": "食べもの",
+        "reading": "たべもの",
+        "vi": "đồ ăn"
+      },
+      {
+        "word": "高い",
+        "reading": "たかい",
+        "vi": "đắt"
+      },
+      {
+        "word": "月",
+        "reading": "つき",
+        "vi": "tháng"
+      },
+      {
+        "word": "めんりょうり",
+        "reading": "めんりょうり",
+        "vi": "món mì"
+      }
+    ],
+    "questions": [
+      {
+        "prompt_ja": "この 人が 大すきな 食べものは 何ですか。",
+        "prompt_ruby": "この 人[ひと]が 大[だい]すきな 食[た]べものは 何[なん]ですか。",
+        "prompt_vi": "Món ăn người này rất thích là gì?",
+        "choices": [
+          "フォー",
+          "すし",
+          "ラーメン",
+          "カレー"
+        ],
+        "choices_vi": [
+          "Phở",
+          "Sushi",
+          "Ramen",
+          "Cà ri"
+        ],
+        "answer": 0,
+        "explain_vi": "Bài viết わたしは フォーが 大すきです. Sushi chỉ là món \"thích\" (すき)."
+      },
+      {
+        "prompt_ja": "フォーを よく 食べるのは いつですか。",
+        "prompt_ruby": "フォーを よく 食[た]べるのは いつですか。",
+        "prompt_vi": "Người này hay ăn phở vào lúc nào?",
+        "choices": [
+          "あさごはん",
+          "ひるごはん",
+          "ばんごはん",
+          "おやつ"
+        ],
+        "choices_vi": [
+          "Bữa sáng",
+          "Bữa trưa",
+          "Bữa tối",
+          "Bữa ăn nhẹ"
+        ],
+        "answer": 0,
+        "explain_vi": "Bài viết あさごはんに よく 食べます."
+      },
+      {
+        "prompt_ja": "どうして すしを 月に 一どだけ 食べますか。",
+        "prompt_ruby": "どうして すしを 月[つき]に 一[いち]どだけ 食[た]べますか。",
+        "prompt_vi": "Vì sao mỗi tháng người này chỉ ăn sushi một lần?",
+        "choices": [
+          "たかいから",
+          "きらいだから",
+          "みせが とおいから",
+          "からいから"
+        ],
+        "choices_vi": [
+          "Vì đắt",
+          "Vì không thích",
+          "Vì quán ở xa",
+          "Vì cay"
+        ],
+        "answer": 0,
+        "explain_vi": "Bài viết すしも 高いですから、 月に 一どだけ 食べます (vì đắt)."
+      }
+    ],
+    "published": false
+  },
+  {
+    "id": "n5-supa",
+    "level": "N5",
+    "sort": 5,
+    "title": "Mua sắm ở siêu thị",
+    "title_ja": "スーパーで かいもの",
+    "title_ruby": "スーパーで かいもの",
+    "topic": "mua sắm",
+    "paragraphs": [
+      [
+        {
+          "ja": "きょう 友だちと スーパーに 行きました。",
+          "ruby": "きょう 友[とも]だちと スーパーに 行[い]きました。",
+          "vi": "Hôm nay tôi đã đi siêu thị với bạn."
+        },
+        {
+          "ja": "スーパーは 学校の 前に あります。",
+          "ruby": "スーパーは 学校[がっこう]の 前[まえ]に あります。",
+          "vi": "Siêu thị ở trước trường."
+        }
+      ],
+      [
+        {
+          "ja": "りんごは 一つ 百円でした。",
+          "ruby": "りんごは 一[ひと]つ 百円[ひゃくえん]でした。",
+          "vi": "Táo giá 100 yên một quả."
+        },
+        {
+          "ja": "パンは 二百円でした。",
+          "ruby": "パンは 二百円[にひゃくえん]でした。",
+          "vi": "Bánh mì giá 200 yên."
+        },
+        {
+          "ja": "水は 百円でした。",
+          "ruby": "水[みず]は 百円[ひゃくえん]でした。",
+          "vi": "Nước giá 100 yên."
+        },
+        {
+          "ja": "りんごと パンと 水を かいました。",
+          "ruby": "りんごと パンと 水[みず]を かいました。",
+          "vi": "Tôi đã mua táo, bánh mì và nước."
+        }
+      ],
+      [
+        {
+          "ja": "どれも やすかったです。",
+          "ruby": "どれも やすかったです。",
+          "vi": "Thứ nào cũng rẻ."
+        },
+        {
+          "ja": "だから、 うれしかったです。",
+          "ruby": "だから、 うれしかったです。",
+          "vi": "Vì vậy tôi rất vui."
+        }
+      ]
+    ],
+    "glossary": [
+      {
+        "word": "友だち",
+        "reading": "ともだち",
+        "vi": "bạn bè"
+      },
+      {
+        "word": "学校",
+        "reading": "がっこう",
+        "vi": "trường học"
+      },
+      {
+        "word": "百円",
+        "reading": "ひゃくえん",
+        "vi": "100 yên"
+      },
+      {
+        "word": "水",
+        "reading": "みず",
+        "vi": "nước"
+      },
+      {
+        "word": "やすい",
+        "reading": "やすい",
+        "vi": "rẻ"
+      }
+    ],
+    "questions": [
+      {
+        "prompt_ja": "この 人は きょう どこに 行きましたか。",
+        "prompt_ruby": "この 人[ひと]は きょう どこに 行[い]きましたか。",
+        "prompt_vi": "Hôm nay người này đã đi đâu?",
+        "choices": [
+          "スーパー",
+          "びょういん",
+          "がっこう",
+          "えき"
+        ],
+        "choices_vi": [
+          "Siêu thị",
+          "Bệnh viện",
+          "Trường học",
+          "Nhà ga"
+        ],
+        "answer": 0,
+        "explain_vi": "Bài viết スーパーに 行きました. Trường chỉ là nơi để nói vị trí của siêu thị."
+      },
+      {
+        "prompt_ja": "パンは いくらでしたか。",
+        "prompt_ruby": "パンは いくらでしたか。",
+        "prompt_vi": "Bánh mì giá bao nhiêu?",
+        "choices": [
+          "ひゃくえん",
+          "ひゃくごじゅうえん",
+          "にひゃくえん",
+          "さんびゃくえん"
+        ],
+        "choices_vi": [
+          "100 yên",
+          "150 yên",
+          "200 yên",
+          "300 yên"
+        ],
+        "answer": 2,
+        "explain_vi": "Bài viết パンは 二百円でした."
+      },
+      {
+        "prompt_ja": "どうして うれしかったですか。",
+        "prompt_ruby": "どうして うれしかったですか。",
+        "prompt_vi": "Vì sao người này vui?",
+        "choices": [
+          "やすかったから",
+          "スーパーが ちかかったから",
+          "ともだちが いたから",
+          "パンが おいしかったから"
+        ],
+        "choices_vi": [
+          "Vì đồ rẻ",
+          "Vì siêu thị ở gần",
+          "Vì có bạn đi cùng",
+          "Vì bánh mì ngon"
+        ],
+        "answer": 0,
+        "explain_vi": "Bài viết どれも やすかったです。 だから、 うれしかったです (đồ nào cũng rẻ, nên vui)."
+      }
+    ],
+    "published": false
+  },
+  {
+    "id": "n5-tanjoubi-card",
+    "level": "N5",
+    "sort": 13,
+    "title": "Thiệp sinh nhật",
+    "title_ja": "たんじょうびの カード",
+    "title_ruby": "たんじょうびの カード",
+    "topic": "bạn bè",
+    "paragraphs": [
+      [
+        {
+          "ja": "リンさんへ。",
+          "ruby": "リンさんへ。",
+          "vi": "Gửi bạn Linh."
+        },
+        {
+          "ja": "たんじょうび おめでとう ございます。",
+          "ruby": "たんじょうび おめでとう ございます。",
+          "vi": "Chúc mừng sinh nhật."
+        },
+        {
+          "ja": "リンさんは 今日 十九さいですね。",
+          "ruby": "リンさんは 今日[きょう] 十九[じゅうきゅう]さいですね。",
+          "vi": "Hôm nay bạn Linh 19 tuổi nhỉ."
+        },
+        {
+          "ja": "日本に 来て 一年に なりましたね。",
+          "ruby": "日本[にほん]に 来[き]て 一年[いちねん]に なりましたね。",
+          "vi": "Bạn đến Nhật được một năm rồi nhỉ."
+        }
+      ],
+      [
+        {
+          "ja": "学校では いつも 友だちと 話して います。",
+          "ruby": "学校[がっこう]では いつも 友[とも]だちと 話[はな]して います。",
+          "vi": "Ở trường, tôi lúc nào cũng nói chuyện với bạn bè."
+        },
+        {
+          "ja": "今日の ごご、わたしの うちで パーティーを します。",
+          "ruby": "今日[きょう]の ごご、わたしの うちで パーティーを します。",
+          "vi": "Chiều nay tôi tổ chức tiệc ở nhà."
+        },
+        {
+          "ja": "たんじょうびですから、ケーキを かいます。",
+          "ruby": "たんじょうびですから、ケーキを かいます。",
+          "vi": "Vì là sinh nhật nên tôi sẽ mua bánh kem."
+        },
+        {
+          "ja": "ぜひ 来て くださいね。",
+          "ruby": "ぜひ 来[き]て くださいね。",
+          "vi": "Nhất định hãy đến nhé."
+        },
+        {
+          "ja": "さくらより。",
+          "ruby": "さくらより。",
+          "vi": "Từ Sakura."
+        }
+      ]
+    ],
+    "glossary": [
+      {
+        "word": "今日",
+        "reading": "きょう",
+        "vi": "hôm nay"
+      },
+      {
+        "word": "一年",
+        "reading": "いちねん",
+        "vi": "một năm"
+      },
+      {
+        "word": "友だち",
+        "reading": "ともだち",
+        "vi": "bạn bè"
+      },
+      {
+        "word": "話します",
+        "reading": "はなします",
+        "vi": "nói chuyện"
+      },
+      {
+        "word": "来ます",
+        "reading": "きます",
+        "vi": "đến"
+      },
+      {
+        "word": "ぜひ",
+        "reading": "ぜひ",
+        "vi": "nhất định"
+      }
+    ],
+    "questions": [
+      {
+        "prompt_ja": "この カードは 何の カードですか。",
+        "prompt_ruby": "この カードは 何[なん]の カードですか。",
+        "prompt_vi": "Đây là thiệp gì?",
+        "choices": [
+          "たんじょうび",
+          "けっこん",
+          "クリスマス",
+          "おしょうがつ"
+        ],
+        "choices_vi": [
+          "Sinh nhật",
+          "Đám cưới",
+          "Giáng sinh",
+          "Năm mới"
+        ],
+        "answer": 0,
+        "explain_vi": "Thiệp mở đầu bằng たんじょうび おめでとう ございます."
+      },
+      {
+        "prompt_ja": "パーティーは どこで しますか。",
+        "prompt_ruby": "パーティーは どこで しますか。",
+        "prompt_vi": "Tiệc được tổ chức ở đâu?",
+        "choices": [
+          "さくらさんの うち",
+          "リンさんの うち",
+          "がっこう",
+          "レストラン"
+        ],
+        "choices_vi": [
+          "Nhà Sakura",
+          "Nhà Linh",
+          "Trường học",
+          "Nhà hàng"
+        ],
+        "answer": 0,
+        "explain_vi": "Người viết (さくら) nói わたしの うちで パーティーを します."
+      },
+      {
+        "prompt_ja": "さくらさんは なぜ ケーキを かいますか。",
+        "prompt_ruby": "さくらさんは なぜ ケーキを かいますか。",
+        "prompt_vi": "Vì sao Sakura mua bánh kem?",
+        "choices": [
+          "リンさんの たんじょうびだから",
+          "さくらさんの たんじょうびだから",
+          "ケーキが やすいから",
+          "パーティーが ないから"
+        ],
+        "choices_vi": [
+          "Vì là sinh nhật của Linh",
+          "Vì là sinh nhật của Sakura",
+          "Vì bánh kem rẻ",
+          "Vì không có tiệc"
+        ],
+        "answer": 0,
+        "explain_vi": "Bài nói たんじょうびですから、ケーキを かいます; hôm nay là sinh nhật Linh."
+      }
+    ],
+    "published": false
+  },
+  {
+    "id": "n5-tenki-kisetsu",
+    "level": "N5",
+    "sort": 7,
+    "title": "Thời tiết và bốn mùa",
+    "title_ja": "日本の きせつ",
+    "title_ruby": "日本[にほん]の きせつ",
+    "topic": "thời tiết",
+    "paragraphs": [
+      [
+        {
+          "ja": "日本には 四つの きせつが あります。",
+          "ruby": "日本[にほん]には 四[よっ]つの きせつが あります。",
+          "vi": "Nhật Bản có bốn mùa."
+        },
+        {
+          "ja": "はるは あたたかいです。",
+          "ruby": "はるは あたたかいです。",
+          "vi": "Mùa xuân thì ấm áp."
+        },
+        {
+          "ja": "なつは あついです。",
+          "ruby": "なつは あついです。",
+          "vi": "Mùa hè thì nóng."
+        },
+        {
+          "ja": "あきは すずしいです。",
+          "ruby": "あきは すずしいです。",
+          "vi": "Mùa thu thì mát mẻ."
+        },
+        {
+          "ja": "ふゆは さむいです。",
+          "ruby": "ふゆは さむいです。",
+          "vi": "Mùa đông thì lạnh."
+        }
+      ],
+      [
+        {
+          "ja": "日本の ふゆは ハノイより さむいです。",
+          "ruby": "日本[にほん]の ふゆは ハノイより さむいです。",
+          "vi": "Mùa đông ở Nhật lạnh hơn Hà Nội."
+        },
+        {
+          "ja": "わたしは はるが いちばん すきです。",
+          "ruby": "わたしは はるが いちばん すきです。",
+          "vi": "Tôi thích mùa xuân nhất."
+        },
+        {
+          "ja": "さくらが きれいだからです。",
+          "ruby": "さくらが きれいだからです。",
+          "vi": "Vì hoa anh đào rất đẹp."
+        }
+      ]
+    ],
+    "glossary": [
+      {
+        "word": "日本",
+        "reading": "にほん",
+        "vi": "Nhật Bản"
+      },
+      {
+        "word": "きせつ",
+        "reading": "きせつ",
+        "vi": "mùa"
+      },
+      {
+        "word": "あたたかい",
+        "reading": "あたたかい",
+        "vi": "ấm áp"
+      },
+      {
+        "word": "すずしい",
+        "reading": "すずしい",
+        "vi": "mát mẻ"
+      },
+      {
+        "word": "さくら",
+        "reading": "さくら",
+        "vi": "hoa anh đào"
+      }
+    ],
+    "questions": [
+      {
+        "prompt_ja": "この 人は どの きせつが いちばん すきですか。",
+        "prompt_ruby": "この 人[ひと]は どの きせつが いちばん すきですか。",
+        "prompt_vi": "Người này thích mùa nào nhất?",
+        "choices": [
+          "はる",
+          "なつ",
+          "あき",
+          "ふゆ"
+        ],
+        "choices_vi": [
+          "Mùa xuân",
+          "Mùa hè",
+          "Mùa thu",
+          "Mùa đông"
+        ],
+        "answer": 0,
+        "explain_vi": "Bài viết わたしは はるが いちばん すきです."
+      },
+      {
+        "prompt_ja": "日本の ふゆと ハノイの ふゆは どちらが さむいですか。",
+        "prompt_ruby": "日本[にほん]の ふゆと ハノイの ふゆは どちらが さむいですか。",
+        "prompt_vi": "Mùa đông ở Nhật và ở Hà Nội, nơi nào lạnh hơn?",
+        "choices": [
+          "にほん",
+          "ハノイ",
+          "おなじ",
+          "わかりません"
+        ],
+        "choices_vi": [
+          "Nhật Bản",
+          "Hà Nội",
+          "Như nhau",
+          "Không biết"
+        ],
+        "answer": 0,
+        "explain_vi": "Bài viết 日本の ふゆは ハノイより さむいです."
+      },
+      {
+        "prompt_ja": "どうして はるが すきですか。",
+        "prompt_ruby": "どうして はるが すきですか。",
+        "prompt_vi": "Vì sao người này thích mùa xuân?",
+        "choices": [
+          "さくらが きれいだから",
+          "がっこうが やすみだから",
+          "あめが ふるから",
+          "ゆきが ふるから"
+        ],
+        "choices_vi": [
+          "Vì hoa anh đào đẹp",
+          "Vì trường nghỉ",
+          "Vì trời mưa",
+          "Vì tuyết rơi"
+        ],
+        "answer": 0,
+        "explain_vi": "Bài viết さくらが きれいだからです (vì hoa anh đào đẹp)."
+      }
+    ],
+    "published": false
+  },
+  {
+    "id": "n5-toshokan",
+    "level": "N5",
+    "sort": 12,
+    "title": "Thông báo của thư viện",
+    "title_ja": "としょかんの おしらせ",
+    "title_ruby": "としょかんの おしらせ",
+    "topic": "thông báo",
+    "paragraphs": [
+      [
+        {
+          "ja": "としょかんは 月ようびから 金ようびまで あいています。",
+          "ruby": "としょかんは 月[げつ]ようびから 金[きん]ようびまで あいています。",
+          "vi": "Thư viện mở từ thứ Hai đến thứ Sáu."
+        },
+        {
+          "ja": "あさは 九時に あきます。",
+          "ruby": "あさは 九時[くじ]に あきます。",
+          "vi": "Buổi sáng mở cửa lúc chín giờ."
+        },
+        {
+          "ja": "よるは 七時に しまります。",
+          "ruby": "よるは 七時[しちじ]に しまります。",
+          "vi": "Buổi tối đóng cửa lúc bảy giờ."
+        },
+        {
+          "ja": "土ようびと 日ようびは 九時から 五時までです。",
+          "ruby": "土[ど]ようびと 日[にち]ようびは 九時[くじ]から 五時[ごじ]までです。",
+          "vi": "Thứ Bảy và Chủ nhật mở từ chín giờ đến năm giờ."
+        }
+      ],
+      [
+        {
+          "ja": "毎月 一日は 休みです。",
+          "ruby": "毎月[まいつき] 一日[ついたち]は 休[やす]みです。",
+          "vi": "Ngày mùng 1 hằng tháng nghỉ."
+        },
+        {
+          "ja": "本は 一人 五さつ かりる ことが できます。",
+          "ruby": "本[ほん]は 一人[ひとり] 五[ご]さつ かりる ことが できます。",
+          "vi": "Mỗi người có thể mượn 5 cuốn sách."
+        },
+        {
+          "ja": "本は 二しゅうかんで かえして ください。",
+          "ruby": "本[ほん]は 二[に]しゅうかんで かえして ください。",
+          "vi": "Xin hãy trả sách trong hai tuần."
+        },
+        {
+          "ja": "中では 話さないで ください。",
+          "ruby": "中[なか]では 話[はな]さないで ください。",
+          "vi": "Xin đừng nói chuyện bên trong."
+        }
+      ]
+    ],
+    "glossary": [
+      {
+        "word": "毎月",
+        "reading": "まいつき",
+        "vi": "hằng tháng"
+      },
+      {
+        "word": "休み",
+        "reading": "やすみ",
+        "vi": "ngày nghỉ"
+      },
+      {
+        "word": "一人",
+        "reading": "ひとり",
+        "vi": "một người"
+      },
+      {
+        "word": "本",
+        "reading": "ほん",
+        "vi": "sách"
+      },
+      {
+        "word": "話します",
+        "reading": "はなします",
+        "vi": "nói chuyện"
+      },
+      {
+        "word": "かりる",
+        "reading": "かりる",
+        "vi": "mượn"
+      }
+    ],
+    "questions": [
+      {
+        "prompt_ja": "この おしらせは 何の ことですか。",
+        "prompt_ruby": "この おしらせは 何[なん]の ことですか。",
+        "prompt_vi": "Thông báo này nói về việc gì?",
+        "choices": [
+          "としょかん",
+          "えき",
+          "がっこう",
+          "びょういん"
+        ],
+        "choices_vi": [
+          "Thư viện",
+          "Nhà ga",
+          "Trường học",
+          "Bệnh viện"
+        ],
+        "answer": 0,
+        "explain_vi": "Câu đầu nói về としょかん (thư viện) và giờ mở cửa."
+      },
+      {
+        "prompt_ja": "土ようびは 何時まで あいていますか。",
+        "prompt_ruby": "土[ど]ようびは 何時[なんじ]まで あいていますか。",
+        "prompt_vi": "Thứ Bảy mở cửa đến mấy giờ?",
+        "choices": [
+          "ごじ",
+          "しちじ",
+          "くじ",
+          "じゅうじ"
+        ],
+        "choices_vi": [
+          "5 giờ",
+          "7 giờ",
+          "9 giờ",
+          "10 giờ"
+        ],
+        "answer": 0,
+        "explain_vi": "Thứ Bảy và Chủ nhật: 九時から 五時まで. Bảy giờ chỉ là giờ đóng cửa các ngày thường."
+      },
+      {
+        "prompt_ja": "一人で 本を 七さつ かりる ことが できますか。",
+        "prompt_ruby": "一人[ひとり]で 本[ほん]を 七[なな]さつ かりる ことが できますか。",
+        "prompt_vi": "Một người có thể mượn 7 cuốn sách không?",
+        "choices": [
+          "はい、できます。",
+          "いいえ、できません。",
+          "どようびだけ できます。",
+          "はじめの ひだけ できます。"
+        ],
+        "choices_vi": [
+          "Có, được",
+          "Không, không được",
+          "Chỉ được vào thứ Bảy",
+          "Chỉ được vào ngày đầu tháng"
+        ],
+        "answer": 1,
+        "explain_vi": "Mỗi người chỉ mượn được 五さつ (5 cuốn), nên 7 cuốn là không được."
+      }
+    ],
+    "published": false
+  }
+]

@@ -1,0 +1,61 @@
+{
+  "id": "n5-tenki-kisetsu",
+  "level": "N5",
+  "order": 7,
+  "title": "Thời tiết và bốn mùa",
+  "title_ja": "日本の きせつ",
+  "title_ruby": "日本[にほん]の きせつ",
+  "topic": "thời tiết",
+  "paragraphs": [
+    [
+      { "ja": "日本には 四つの きせつが あります。", "ruby": "日本[にほん]には 四[よっ]つの きせつが あります。", "vi": "Nhật Bản có bốn mùa." },
+      { "ja": "はるは あたたかいです。", "ruby": "はるは あたたかいです。", "vi": "Mùa xuân thì ấm áp." },
+      { "ja": "なつは あついです。", "ruby": "なつは あついです。", "vi": "Mùa hè thì nóng." },
+      { "ja": "あきは すずしいです。", "ruby": "あきは すずしいです。", "vi": "Mùa thu thì mát mẻ." },
+      { "ja": "ふゆは さむいです。", "ruby": "ふゆは さむいです。", "vi": "Mùa đông thì lạnh." }
+    ],
+    [
+      { "ja": "日本の ふゆは ハノイより さむいです。", "ruby": "日本[にほん]の ふゆは ハノイより さむいです。", "vi": "Mùa đông ở Nhật lạnh hơn Hà Nội." },
+      { "ja": "わたしは はるが いちばん すきです。", "ruby": "わたしは はるが いちばん すきです。", "vi": "Tôi thích mùa xuân nhất." },
+      { "ja": "さくらが きれいだからです。", "ruby": "さくらが きれいだからです。", "vi": "Vì hoa anh đào rất đẹp." }
+    ]
+  ],
+  "glossary": [
+    { "word": "日本", "reading": "にほん", "vi": "Nhật Bản" },
+    { "word": "きせつ", "reading": "きせつ", "vi": "mùa" },
+    { "word": "あたたかい", "reading": "あたたかい", "vi": "ấm áp" },
+    { "word": "すずしい", "reading": "すずしい", "vi": "mát mẻ" },
+    { "word": "さくら", "reading": "さくら", "vi": "hoa anh đào" }
+  ],
+  "questions": [
+    {
+      "prompt_ja": "この 人は どの きせつが いちばん すきですか。",
+      "prompt_ruby": "この 人[ひと]は どの きせつが いちばん すきですか。",
+      "prompt_vi": "Người này thích mùa nào nhất?",
+      "choices": ["はる", "なつ", "あき", "ふゆ"],
+      "choices_vi": ["Mùa xuân", "Mùa hè", "Mùa thu", "Mùa đông"],
+      "answer": 0,
+      "explain_vi": "Bài viết わたしは はるが いちばん すきです."
+    },
+    {
+      "prompt_ja": "日本の ふゆと ハノイの ふゆは どちらが さむいですか。",
+      "prompt_ruby": "日本[にほん]の ふゆと ハノイの ふゆは どちらが さむいですか。",
+      "prompt_vi": "Mùa đông ở Nhật và ở Hà Nội, nơi nào lạnh hơn?",
+      "choices": ["にほん", "ハノイ", "おなじ", "わかりません"],
+      "choices_vi": ["Nhật Bản", "Hà Nội", "Như nhau", "Không biết"],
+      "answer": 0,
+      "explain_vi": "Bài viết 日本の ふゆは ハノイより さむいです."
+    },
+    {
+      "prompt_ja": "どうして はるが すきですか。",
+      "prompt_ruby": "どうして はるが すきですか。",
+      "prompt_vi": "Vì sao người này thích mùa xuân?",
+      "choices": ["さくらが きれいだから", "がっこうが やすみだから", "あめが ふるから", "ゆきが ふるから"],
+      "choices_vi": ["Vì hoa anh đào đẹp", "Vì trường nghỉ", "Vì trời mưa", "Vì tuyết rơi"],
+      "answer": 0,
+      "explain_vi": "Bài viết さくらが きれいだからです (vì hoa anh đào đẹp)."
+    }
+  ],
+  "trang_thai": "nhap",
+  "nguoi_bien_soan": "nháp tự động, chờ tác giả duyệt"
+}

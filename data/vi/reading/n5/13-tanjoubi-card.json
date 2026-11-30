@@ -1,0 +1,63 @@
+{
+  "id": "n5-tanjoubi-card",
+  "level": "N5",
+  "order": 13,
+  "title": "Thiệp sinh nhật",
+  "title_ja": "たんじょうびの カード",
+  "title_ruby": "たんじょうびの カード",
+  "topic": "bạn bè",
+  "paragraphs": [
+    [
+      { "ja": "リンさんへ。", "ruby": "リンさんへ。", "vi": "Gửi bạn Linh." },
+      { "ja": "たんじょうび おめでとう ございます。", "ruby": "たんじょうび おめでとう ございます。", "vi": "Chúc mừng sinh nhật." },
+      { "ja": "リンさんは 今日 十九さいですね。", "ruby": "リンさんは 今日[きょう] 十九[じゅうきゅう]さいですね。", "vi": "Hôm nay bạn Linh 19 tuổi nhỉ." },
+      { "ja": "日本に 来て 一年に なりましたね。", "ruby": "日本[にほん]に 来[き]て 一年[いちねん]に なりましたね。", "vi": "Bạn đến Nhật được một năm rồi nhỉ." }
+    ],
+    [
+      { "ja": "学校では いつも 友だちと 話して います。", "ruby": "学校[がっこう]では いつも 友[とも]だちと 話[はな]して います。", "vi": "Ở trường, tôi lúc nào cũng nói chuyện với bạn bè." },
+      { "ja": "今日の ごご、わたしの うちで パーティーを します。", "ruby": "今日[きょう]の ごご、わたしの うちで パーティーを します。", "vi": "Chiều nay tôi tổ chức tiệc ở nhà." },
+      { "ja": "たんじょうびですから、ケーキを かいます。", "ruby": "たんじょうびですから、ケーキを かいます。", "vi": "Vì là sinh nhật nên tôi sẽ mua bánh kem." },
+      { "ja": "ぜひ 来て くださいね。", "ruby": "ぜひ 来[き]て くださいね。", "vi": "Nhất định hãy đến nhé." },
+      { "ja": "さくらより。", "ruby": "さくらより。", "vi": "Từ Sakura." }
+    ]
+  ],
+  "glossary": [
+    { "word": "今日", "reading": "きょう", "vi": "hôm nay" },
+    { "word": "一年", "reading": "いちねん", "vi": "một năm" },
+    { "word": "友だち", "reading": "ともだち", "vi": "bạn bè" },
+    { "word": "話します", "reading": "はなします", "vi": "nói chuyện" },
+    { "word": "来ます", "reading": "きます", "vi": "đến" },
+    { "word": "ぜひ", "reading": "ぜひ", "vi": "nhất định" }
+  ],
+  "questions": [
+    {
+      "prompt_ja": "この カードは 何の カードですか。",
+      "prompt_ruby": "この カードは 何[なん]の カードですか。",
+      "prompt_vi": "Đây là thiệp gì?",
+      "choices": ["たんじょうび", "けっこん", "クリスマス", "おしょうがつ"],
+      "choices_vi": ["Sinh nhật", "Đám cưới", "Giáng sinh", "Năm mới"],
+      "answer": 0,
+      "explain_vi": "Thiệp mở đầu bằng たんじょうび おめでとう ございます."
+    },
+    {
+      "prompt_ja": "パーティーは どこで しますか。",
+      "prompt_ruby": "パーティーは どこで しますか。",
+      "prompt_vi": "Tiệc được tổ chức ở đâu?",
+      "choices": ["さくらさんの うち", "リンさんの うち", "がっこう", "レストラン"],
+      "choices_vi": ["Nhà Sakura", "Nhà Linh", "Trường học", "Nhà hàng"],
+      "answer": 0,
+      "explain_vi": "Người viết (さくら) nói わたしの うちで パーティーを します."
+    },
+    {
+      "prompt_ja": "さくらさんは なぜ ケーキを かいますか。",
+      "prompt_ruby": "さくらさんは なぜ ケーキを かいますか。",
+      "prompt_vi": "Vì sao Sakura mua bánh kem?",
+      "choices": ["リンさんの たんじょうびだから", "さくらさんの たんじょうびだから", "ケーキが やすいから", "パーティーが ないから"],
+      "choices_vi": ["Vì là sinh nhật của Linh", "Vì là sinh nhật của Sakura", "Vì bánh kem rẻ", "Vì không có tiệc"],
+      "answer": 0,
+      "explain_vi": "Bài nói たんじょうびですから、ケーキを かいます; hôm nay là sinh nhật Linh."
+    }
+  ],
+  "trang_thai": "nhap",
+  "nguoi_bien_soan": "nháp tự động, chờ tác giả duyệt"
+}

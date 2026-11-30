@@ -1,0 +1,66 @@
+{
+  "id": "n4-tanabata",
+  "level": "N4",
+  "order": 8,
+  "title": "Lễ hội Tanabata",
+  "title_ja": "七夕まつり",
+  "title_ruby": "七夕[たなばた]まつり",
+  "topic": "văn hóa Nhật",
+  "paragraphs": [
+    [
+      { "ja": "七夕は、毎年七月七日にあるまつりです。", "ruby": "七夕[たなばた]は、毎年[まいとし]七月[しちがつ]七日[なのか]にあるまつりです。", "vi": "Tanabata là lễ hội diễn ra vào ngày 7 tháng 7 hằng năm." },
+      { "ja": "むかしのお話からできたと言われています。", "ruby": "むかしのお話[はなし]からできたと言[い]われています。", "vi": "Người ta nói lễ hội bắt nguồn từ một câu chuyện xưa." },
+      { "ja": "空の上に、おりひめとひこぼしという二人がいて、一年に一度だけ会えるそうです。", "ruby": "空[そら]の上[うえ]に、おりひめとひこぼしという二人[ふたり]がいて、一年[いちねん]に一度[いちど]だけ会[あ]えるそうです。", "vi": "Nghe nói trên trời có hai người tên là Orihime và Hikoboshi, mỗi năm chỉ gặp nhau được một lần." }
+    ],
+    [
+      { "ja": "この日、日本の人は、小さい紙にねがいごとを書きます。", "ruby": "この日[ひ]、日本[にほん]の人[ひと]は、小[ちい]さい紙[かみ]にねがいごとを書[か]きます。", "vi": "Vào ngày này, người Nhật viết điều ước lên những tờ giấy nhỏ." },
+      { "ja": "そして、その紙をたけの木につけます。", "ruby": "そして、その紙[かみ]をたけの木[き]につけます。", "vi": "Rồi họ treo tờ giấy đó lên cây tre." },
+      { "ja": "学校や店の前にも、大きいたけがかざってあります。", "ruby": "学校[がっこう]や店[みせ]の前[まえ]にも、大[おお]きいたけがかざってあります。", "vi": "Trước trường học và cửa hàng cũng có cây tre lớn được trang trí sẵn." },
+      { "ja": "子どもたちは「サッカーが上手になりますように」などと書きます。", "ruby": "子[こ]どもたちは「サッカーが上手[じょうず]になりますように」などと書[か]きます。", "vi": "Trẻ em viết những điều như \"mong sao mình đá bóng giỏi\"." }
+    ],
+    [
+      { "ja": "夜まで、まつりをやっている町もあります。", "ruby": "夜[よる]まで、まつりをやっている町[まち]もあります。", "vi": "Cũng có những thị trấn tổ chức lễ hội đến tận tối." },
+      { "ja": "食べ物の店がたくさん出て、みんな楽しそうです。", "ruby": "食[た]べ物[もの]の店[みせ]がたくさん出[で]て、みんな楽[たの]しそうです。", "vi": "Có nhiều quầy đồ ăn mở ra, trông mọi người rất vui." },
+      { "ja": "もし七月に日本にいたら、行ってみたいです。", "ruby": "もし七月[しちがつ]に日本[にほん]にいたら、行[い]ってみたいです。", "vi": "Nếu tháng 7 mà ở Nhật, mình muốn đi thử." }
+    ]
+  ],
+  "glossary": [
+    { "word": "七夕", "reading": "たなばた", "vi": "lễ Tanabata (Thất tịch)" },
+    { "word": "毎年", "reading": "まいとし", "vi": "hằng năm" },
+    { "word": "紙", "reading": "かみ", "vi": "giấy" },
+    { "word": "書く", "reading": "かく", "vi": "viết" },
+    { "word": "二人", "reading": "ふたり", "vi": "hai người" },
+    { "word": "食べ物", "reading": "たべもの", "vi": "đồ ăn" }
+  ],
+  "questions": [
+    {
+      "prompt_ja": "この文は何についてですか。",
+      "prompt_ruby": "この文[ぶん]は何[なに]についてですか。",
+      "prompt_vi": "Bài này nói về điều gì?",
+      "choices": ["にほんの まつり", "ベトナムの おしょうがつ", "スポーツの しあい", "えいがの はなし"],
+      "choices_vi": ["Một lễ hội ở Nhật", "Tết ở Việt Nam", "Một trận đấu thể thao", "Chuyện về một bộ phim"],
+      "answer": 0,
+      "explain_vi": "Bài giới thiệu lễ hội Tanabata của Nhật."
+    },
+    {
+      "prompt_ja": "七夕に、日本の人は紙に何を書きますか。",
+      "prompt_ruby": "七夕[たなばた]に、日本[にほん]の人[ひと]は紙[かみ]に何[なに]を書[か]きますか。",
+      "prompt_vi": "Vào Tanabata, người Nhật viết gì lên giấy?",
+      "choices": ["ねがいごと", "なまえ", "てがみ", "しゅくだい"],
+      "choices_vi": ["Điều ước", "Tên", "Thư", "Bài tập"],
+      "answer": 0,
+      "explain_vi": "Bài viết: 小さい紙にねがいごとを書きます."
+    },
+    {
+      "prompt_ja": "この人はどうして七夕まつりに行ってみたいと思っていますか。",
+      "prompt_ruby": "この人[ひと]はどうして七夕[たなばた]まつりに行[い]ってみたいと思[おも]っていますか。",
+      "prompt_vi": "Tại sao người này muốn thử đi lễ hội Tanabata?",
+      "choices": ["まつりが たのしそうだから", "しごとが あるから", "うみで およぎたいから", "ひこぼしに あいたいから"],
+      "choices_vi": ["Vì lễ hội trông có vẻ vui", "Vì có việc làm", "Vì muốn bơi ở biển", "Vì muốn gặp Hikoboshi"],
+      "answer": 0,
+      "explain_vi": "Câu trước nói みんな楽しそうです (mọi người trông rất vui), rồi mới nói muốn đi thử."
+    }
+  ],
+  "trang_thai": "nhap",
+  "nguoi_bien_soan": "nháp tự động, chờ tác giả duyệt"
+}

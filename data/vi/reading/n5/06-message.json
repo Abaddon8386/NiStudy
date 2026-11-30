@@ -1,0 +1,61 @@
+{
+  "id": "n5-message",
+  "level": "N5",
+  "order": 6,
+  "title": "Tin nhắn hẹn đi ăn",
+  "title_ja": "ともだちへの メッセージ",
+  "title_ruby": "ともだちへの メッセージ",
+  "topic": "tin nhắn",
+  "paragraphs": [
+    [
+      { "ja": "リンさん、 こんにちは。", "ruby": "リンさん、 こんにちは。", "vi": "Chào Linh." },
+      { "ja": "あした 学校が 休みです。", "ruby": "あした 学校[がっこう]が 休[やす]みです。", "vi": "Ngày mai trường nghỉ." },
+      { "ja": "いっしょに ひるごはんを 食べませんか。", "ruby": "いっしょに ひるごはんを 食[た]べませんか。", "vi": "Bạn có muốn cùng ăn trưa với mình không?" }
+    ],
+    [
+      { "ja": "学校の 前に ラーメンの みせが あります。", "ruby": "学校[がっこう]の 前[まえ]に ラーメンの みせが あります。", "vi": "Trước trường có một quán ramen." },
+      { "ja": "そこは やすくて おいしいです。", "ruby": "そこは やすくて おいしいです。", "vi": "Quán đó vừa rẻ vừa ngon." },
+      { "ja": "十二時に 学校の 前で あいましょう。", "ruby": "十二時[じゅうにじ]に 学校[がっこう]の 前[まえ]で あいましょう。", "vi": "Mình gặp nhau lúc 12 giờ trước trường nhé." },
+      { "ja": "へんじを ください。", "ruby": "へんじを ください。", "vi": "Hãy trả lời mình nhé." },
+      { "ja": "ミンより", "ruby": "ミンより", "vi": "Minh gửi." }
+    ]
+  ],
+  "glossary": [
+    { "word": "学校", "reading": "がっこう", "vi": "trường học" },
+    { "word": "休み", "reading": "やすみ", "vi": "ngày nghỉ" },
+    { "word": "食べる", "reading": "たべる", "vi": "ăn" },
+    { "word": "前", "reading": "まえ", "vi": "phía trước" },
+    { "word": "へんじ", "reading": "へんじ", "vi": "câu trả lời, hồi âm" }
+  ],
+  "questions": [
+    {
+      "prompt_ja": "ミンさんは リンさんと 何を したいですか。",
+      "prompt_ruby": "ミンさんは リンさんと 何[なに]を したいですか。",
+      "prompt_vi": "Minh muốn làm gì cùng Linh?",
+      "choices": ["ひるごはんを たべたい", "えいがを みたい", "ほんを よみたい", "うみに いきたい"],
+      "choices_vi": ["Muốn ăn trưa", "Muốn xem phim", "Muốn đọc sách", "Muốn đi biển"],
+      "answer": 0,
+      "explain_vi": "Tin nhắn rủ いっしょに ひるごはんを 食べませんか."
+    },
+    {
+      "prompt_ja": "どこで あいますか。",
+      "prompt_ruby": "どこで あいますか。",
+      "prompt_vi": "Hai người gặp nhau ở đâu?",
+      "choices": ["がっこうの まえ", "えきの まえ", "ラーメンの みせの なか", "うちの まえ"],
+      "choices_vi": ["Trước trường", "Trước nhà ga", "Trong quán ramen", "Trước nhà"],
+      "answer": 0,
+      "explain_vi": "Tin nhắn viết 学校の 前で あいましょう."
+    },
+    {
+      "prompt_ja": "ラーメンの みせは どんな みせですか。",
+      "prompt_ruby": "ラーメンの みせは どんな みせですか。",
+      "prompt_vi": "Quán ramen là quán như thế nào?",
+      "choices": ["やすくて おいしい", "とおくて しずか", "ひろくて きれい", "あたらしい"],
+      "choices_vi": ["Rẻ và ngon", "Xa và yên tĩnh", "Rộng và sạch", "Mới"],
+      "answer": 0,
+      "explain_vi": "Tin nhắn viết そこは やすくて おいしいです. Đó cũng là lý do Minh rủ đi quán này."
+    }
+  ],
+  "trang_thai": "nhap",
+  "nguoi_bien_soan": "nháp tự động, chờ tác giả duyệt"
+}

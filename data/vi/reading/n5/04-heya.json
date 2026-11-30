@@ -1,0 +1,63 @@
+{
+  "id": "n5-heya",
+  "level": "N5",
+  "order": 4,
+  "title": "Phòng của tôi",
+  "title_ja": "わたしの へや",
+  "title_ruby": "わたしの へや",
+  "topic": "nhà ở",
+  "paragraphs": [
+    [
+      { "ja": "これは わたしの へやです。", "ruby": "これは わたしの へやです。", "vi": "Đây là phòng của tôi." },
+      { "ja": "小さいですが、 きれいです。", "ruby": "小[ちい]さいですが、 きれいです。", "vi": "Phòng nhỏ nhưng sạch sẽ." },
+      { "ja": "へやの 中に ベッドと つくえが あります。", "ruby": "へやの 中[なか]に ベッドと つくえが あります。", "vi": "Trong phòng có giường và bàn học." },
+      { "ja": "ベッドは 右に あります。", "ruby": "ベッドは 右[みぎ]に あります。", "vi": "Giường ở bên phải." },
+      { "ja": "つくえは 左に あります。", "ruby": "つくえは 左[ひだり]に あります。", "vi": "Bàn học ở bên trái." }
+    ],
+    [
+      { "ja": "つくえの 上に パソコンと 本が あります。", "ruby": "つくえの 上[うえ]に パソコンと 本[ほん]が あります。", "vi": "Trên bàn có máy tính và sách." },
+      { "ja": "つくえの 下に ねこが います。", "ruby": "つくえの 下[した]に ねこが います。", "vi": "Dưới bàn có một con mèo." },
+      { "ja": "まどの 外に 木が あります。", "ruby": "まどの 外[そと]に 木[き]が あります。", "vi": "Bên ngoài cửa sổ có một cái cây." },
+      { "ja": "ねこの 名前は タロです。", "ruby": "ねこの 名前[なまえ]は タロです。", "vi": "Con mèo tên là Taro." }
+    ]
+  ],
+  "glossary": [
+    { "word": "へや", "reading": "へや", "vi": "căn phòng" },
+    { "word": "中", "reading": "なか", "vi": "bên trong" },
+    { "word": "右", "reading": "みぎ", "vi": "bên phải" },
+    { "word": "左", "reading": "ひだり", "vi": "bên trái" },
+    { "word": "上", "reading": "うえ", "vi": "trên" },
+    { "word": "下", "reading": "した", "vi": "dưới" }
+  ],
+  "questions": [
+    {
+      "prompt_ja": "この 人の へやは どんな へやですか。",
+      "prompt_ruby": "この 人[ひと]の へやは どんな へやですか。",
+      "prompt_vi": "Phòng của người này như thế nào?",
+      "choices": ["ちいさいですが きれいです", "おおきいですが きたないです", "ちいさくて きたないです", "おおきくて きれいです"],
+      "choices_vi": ["Nhỏ nhưng sạch", "Lớn nhưng bẩn", "Nhỏ và bẩn", "Lớn và sạch"],
+      "answer": 0,
+      "explain_vi": "Bài viết 小さいですが、 きれいです."
+    },
+    {
+      "prompt_ja": "ねこは どこに いますか。",
+      "prompt_ruby": "ねこは どこに いますか。",
+      "prompt_vi": "Con mèo ở đâu?",
+      "choices": ["つくえの うえ", "つくえの した", "ベッドの うえ", "まどの そと"],
+      "choices_vi": ["Trên bàn", "Dưới bàn", "Trên giường", "Ngoài cửa sổ"],
+      "answer": 1,
+      "explain_vi": "Bài viết つくえの 下に ねこが います."
+    },
+    {
+      "prompt_ja": "左に あるのは どれですか。",
+      "prompt_ruby": "左[ひだり]に あるのは どれですか。",
+      "prompt_vi": "Cái nào ở bên trái?",
+      "choices": ["ベッド", "つくえ", "テレビ", "いす"],
+      "choices_vi": ["Giường", "Bàn học", "Ti vi", "Ghế"],
+      "answer": 1,
+      "explain_vi": "Bài viết ベッドは 右, つくえは 左. Vậy bên trái là bàn học."
+    }
+  ],
+  "trang_thai": "nhap",
+  "nguoi_bien_soan": "nháp tự động, chờ tác giả duyệt"
+}

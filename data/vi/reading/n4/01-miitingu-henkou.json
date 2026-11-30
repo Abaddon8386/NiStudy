@@ -1,0 +1,67 @@
+{
+  "id": "n4-miitingu-henkou",
+  "level": "N4",
+  "order": 1,
+  "title": "Thông báo đổi giờ họp",
+  "title_ja": "ミーティングのおしらせ",
+  "title_ruby": "ミーティングのおしらせ",
+  "topic": "việc làm thêm",
+  "paragraphs": [
+    [
+      { "ja": "店ではたらいているみなさんへ。", "ruby": "店[みせ]ではたらいているみなさんへ。", "vi": "Gửi các bạn đang làm việc ở cửa hàng." },
+      { "ja": "今週の木曜日のミーティングは、時間がかわりました。", "ruby": "今週[こんしゅう]の木曜日[もくようび]のミーティングは、時間[じかん]がかわりました。", "vi": "Buổi họp thứ Năm tuần này đã đổi giờ." },
+      { "ja": "前は午後三時からでしたが、午後四時からになりました。", "ruby": "前[まえ]は午後[ごご]三時[さんじ]からでしたが、午後[ごご]四時[よじ]からになりました。", "vi": "Trước đây là từ 3 giờ chiều, nhưng giờ thành từ 4 giờ chiều." },
+      { "ja": "店長が会社の人と話さなければならないからです。", "ruby": "店長[てんちょう]が会社[かいしゃ]の人[ひと]と話[はな]さなければならないからです。", "vi": "Vì cửa hàng trưởng phải nói chuyện với người của công ty." }
+    ],
+    [
+      { "ja": "ミーティングは一時間ぐらいで終わるそうです。", "ruby": "ミーティングは一時間[いちじかん]ぐらいで終[お]わるそうです。", "vi": "Nghe nói buổi họp kết thúc trong khoảng một tiếng." },
+      { "ja": "ばしょはいつもと同じです。", "ruby": "ばしょはいつもと同[おな]じです。", "vi": "Địa điểm giống mọi khi." },
+      { "ja": "へやがせまいので、いすは先に出しておきます。", "ruby": "へやがせまいので、いすは先[さき]に出[だ]しておきます。", "vi": "Vì phòng chật, ghế sẽ được bày ra trước." }
+    ],
+    [
+      { "ja": "四時に来られない人は、水曜日までに店長に言ってください。", "ruby": "四時[よじ]に来[こ]られない人[ひと]は、水曜日[すいようび]までに店長[てんちょう]に言[い]ってください。", "vi": "Ai không đến được lúc 4 giờ thì hãy nói với cửa hàng trưởng trước thứ Tư." },
+      { "ja": "休んだ人は、あとでメモを見てください。", "ruby": "休[やす]んだ人[ひと]は、あとでメモを見[み]てください。", "vi": "Người nghỉ thì sau đó hãy xem ghi chú buổi họp." },
+      { "ja": "メモは店の入口にはってあります。", "ruby": "メモは店[みせ]の入口[いりぐち]にはってあります。", "vi": "Ghi chú được dán sẵn ở lối vào cửa hàng." },
+      { "ja": "よろしくおねがいします。", "ruby": "よろしくおねがいします。", "vi": "Xin nhờ các bạn." }
+    ]
+  ],
+  "glossary": [
+    { "word": "木曜日", "reading": "もくようび", "vi": "thứ Năm" },
+    { "word": "時間", "reading": "じかん", "vi": "thời gian; giờ" },
+    { "word": "店長", "reading": "てんちょう", "vi": "cửa hàng trưởng" },
+    { "word": "終わる", "reading": "おわる", "vi": "kết thúc" },
+    { "word": "同じ", "reading": "おなじ", "vi": "giống nhau" },
+    { "word": "言う", "reading": "いう", "vi": "nói" }
+  ],
+  "questions": [
+    {
+      "prompt_ja": "このおしらせは何についてですか。",
+      "prompt_ruby": "このおしらせは何[なに]についてですか。",
+      "prompt_vi": "Thông báo này nói về điều gì?",
+      "choices": ["ミーティングのじかん", "ミーティングのばしょ", "アルバイトのきゅうりょう", "てんちょうのたんじょうび"],
+      "choices_vi": ["Giờ họp", "Địa điểm họp", "Tiền lương làm thêm", "Sinh nhật cửa hàng trưởng"],
+      "answer": 0,
+      "explain_vi": "Bài nói giờ họp thứ Năm đã đổi từ 3 giờ sang 4 giờ chiều. Địa điểm thì \"giống mọi khi\"."
+    },
+    {
+      "prompt_ja": "新しいミーティングは何時からですか。",
+      "prompt_ruby": "新[あたら]しいミーティングは何時[なんじ]からですか。",
+      "prompt_vi": "Buổi họp mới bắt đầu từ mấy giờ?",
+      "choices": ["ごご3じ", "ごご4じ", "ごぜん10じ", "ごご5じ"],
+      "choices_vi": ["3 giờ chiều", "4 giờ chiều", "10 giờ sáng", "5 giờ chiều"],
+      "answer": 1,
+      "explain_vi": "Bài viết: 前は午後三時からでしたが、午後四時からになりました (trước là 3 giờ, nay là 4 giờ chiều)."
+    },
+    {
+      "prompt_ja": "どうして時間がかわりましたか。",
+      "prompt_ruby": "どうして時間[じかん]がかわりましたか。",
+      "prompt_vi": "Tại sao giờ họp thay đổi?",
+      "choices": ["てんちょうが かいしゃの ひとと はなすから", "てんちょうが やすむから", "あめが ふるから", "みせが しまるから"],
+      "choices_vi": ["Vì cửa hàng trưởng nói chuyện với người của công ty", "Vì cửa hàng trưởng nghỉ", "Vì trời mưa", "Vì cửa hàng đóng cửa"],
+      "answer": 0,
+      "explain_vi": "Câu thứ tư nêu lý do: 店長が会社の人と話さなければならないからです."
+    }
+  ],
+  "trang_thai": "nhap",
+  "nguoi_bien_soan": "nháp tự động, chờ tác giả duyệt"
+}

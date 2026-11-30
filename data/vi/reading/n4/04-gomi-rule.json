@@ -1,0 +1,66 @@
+{
+  "id": "n4-gomi-rule",
+  "level": "N4",
+  "order": 4,
+  "title": "Cách đổ rác",
+  "title_ja": "ごみの出し方",
+  "title_ruby": "ごみの出[だ]し方[かた]",
+  "topic": "cuộc sống ở Nhật",
+  "paragraphs": [
+    [
+      { "ja": "このアパートのごみのルールをしらせます。", "ruby": "このアパートのごみのルールをしらせます。", "vi": "Xin thông báo quy định về rác của chung cư này." },
+      { "ja": "ごみは、もえるごみ、もえないごみ、ペットボトルにわけなければなりません。", "ruby": "ごみは、もえるごみ、もえないごみ、ペットボトルにわけなければなりません。", "vi": "Rác phải được chia thành rác cháy được, rác không cháy được và chai nhựa." },
+      { "ja": "もえるごみは、月曜日と木曜日の朝に出してください。", "ruby": "もえるごみは、月曜日[げつようび]と木曜日[もくようび]の朝[あさ]に出[だ]してください。", "vi": "Rác cháy được xin đem ra vào sáng thứ Hai và thứ Năm." },
+      { "ja": "もえないごみは、月に一度、水曜日に出してください。", "ruby": "もえないごみは、月[つき]に一度[いちど]、水曜日[すいようび]に出[だ]してください。", "vi": "Rác không cháy được xin đem ra vào thứ Tư, mỗi tháng một lần." }
+    ],
+    [
+      { "ja": "ごみは、朝八時までに出さなければいけません。", "ruby": "ごみは、朝[あさ]八時[はちじ]までに出[だ]さなければいけません。", "vi": "Rác phải được đem ra trước 8 giờ sáng." },
+      { "ja": "前の日の夜に出すと、カラスがごみを食べてしまうことがあります。", "ruby": "前[まえ]の日[ひ]の夜[よる]に出[だ]すと、カラスがごみを食[た]べてしまうことがあります。", "vi": "Nếu đem ra vào tối hôm trước, có khi quạ sẽ ăn mất rác." },
+      { "ja": "ペットボトルは、中をよく水であらってから出してください。", "ruby": "ペットボトルは、中[なか]をよく水[みず]であらってから出[だ]してください。", "vi": "Chai nhựa xin rửa kỹ bên trong bằng nước rồi hãy đem ra." },
+      { "ja": "ふたとラベルは、はずして、別のふくろに入れます。", "ruby": "ふたとラベルは、はずして、別[べつ]のふくろに入[い]れます。", "vi": "Nắp và nhãn thì tháo ra, bỏ vào túi khác." }
+    ],
+    [
+      { "ja": "大きいものは、まず電話でれんらくして、お金をはらってから出します。", "ruby": "大[おお]きいものは、まず電話[でんわ]でれんらくして、お金[かね]をはらってから出[だ]します。", "vi": "Đồ lớn thì trước hết liên lạc bằng điện thoại, trả tiền rồi mới đem ra." },
+      { "ja": "わからないことがあったら、かんりにんさんに聞いてください。", "ruby": "わからないことがあったら、かんりにんさんに聞[き]いてください。", "vi": "Nếu có điều gì không hiểu, xin hỏi người quản lý." }
+    ]
+  ],
+  "glossary": [
+    { "word": "出す", "reading": "だす", "vi": "đem ra; đưa ra" },
+    { "word": "朝", "reading": "あさ", "vi": "buổi sáng" },
+    { "word": "夜", "reading": "よる", "vi": "buổi tối; đêm" },
+    { "word": "水", "reading": "みず", "vi": "nước" },
+    { "word": "電話", "reading": "でんわ", "vi": "điện thoại" },
+    { "word": "わける", "reading": "わける", "vi": "chia; phân loại" }
+  ],
+  "questions": [
+    {
+      "prompt_ja": "このおしらせは何についてですか。",
+      "prompt_ruby": "このおしらせは何[なに]についてですか。",
+      "prompt_vi": "Thông báo này nói về điều gì?",
+      "choices": ["ごみの だしかた", "あきべやの さがしかた", "やちんの はらいかた", "ひっこしの ほうほう"],
+      "choices_vi": ["Cách đổ rác", "Cách tìm phòng trống", "Cách trả tiền nhà", "Cách chuyển nhà"],
+      "answer": 0,
+      "explain_vi": "Toàn bài nói về cách phân loại và thời gian đổ rác."
+    },
+    {
+      "prompt_ja": "もえるごみはいつ出しますか。",
+      "prompt_ruby": "もえるごみはいつ出[だ]しますか。",
+      "prompt_vi": "Rác cháy được đem ra vào lúc nào?",
+      "choices": ["げつようびと もくようび", "かようびと きんようび", "すいようびだけ", "まいにち"],
+      "choices_vi": ["Thứ Hai và thứ Năm", "Thứ Ba và thứ Sáu", "Chỉ thứ Tư", "Mỗi ngày"],
+      "answer": 0,
+      "explain_vi": "Bài viết: もえるごみは、月曜日と木曜日の朝に出してください. Thứ Tư là của rác không cháy được."
+    },
+    {
+      "prompt_ja": "どうして前の日の夜にごみを出してはいけませんか。",
+      "prompt_ruby": "どうして前[まえ]の日[ひ]の夜[よる]にごみを出[だ]してはいけませんか。",
+      "prompt_vi": "Tại sao không nên đem rác ra vào tối hôm trước?",
+      "choices": ["カラスが ごみを たべるから", "あさ いそがしいから", "かんりにんが いないから", "ごみが おもくなるから"],
+      "choices_vi": ["Vì quạ ăn rác", "Vì buổi sáng bận", "Vì không có người quản lý", "Vì rác nặng lên"],
+      "answer": 0,
+      "explain_vi": "Bài viết: 前の日の夜に出すと、カラスがごみを食べてしまうことがあります."
+    }
+  ],
+  "trang_thai": "nhap",
+  "nguoi_bien_soan": "nháp tự động, chờ tác giả duyệt"
+}

@@ -1,0 +1,64 @@
+{
+  "id": "n5-gakkou",
+  "level": "N5",
+  "order": 8,
+  "title": "Lớp tiếng Nhật",
+  "title_ja": "日本語の クラス",
+  "title_ruby": "日本語[にほんご]の クラス",
+  "topic": "trường học",
+  "paragraphs": [
+    [
+      { "ja": "わたしは 毎日 日本語の 学校に 行きます。", "ruby": "わたしは 毎日[まいにち] 日本語[にほんご]の 学校[がっこう]に 行[い]きます。", "vi": "Mỗi ngày tôi đến trường học tiếng Nhật." },
+      { "ja": "先生は 女の 人です。", "ruby": "先生[せんせい]は 女[おんな]の 人[ひと]です。", "vi": "Giáo viên là một phụ nữ." }
+    ],
+    [
+      { "ja": "クラスには ベトナムの 人が 五人 います。", "ruby": "クラスには ベトナムの 人[ひと]が 五人[ごにん] います。", "vi": "Trong lớp có năm người Việt Nam." },
+      { "ja": "中国の 人が 三人 います。", "ruby": "中国[ちゅうごく]の 人[ひと]が 三人[さんにん] います。", "vi": "Có ba người Trung Quốc." },
+      { "ja": "ほかの 国の 人は いません。", "ruby": "ほかの 国[くに]の 人[ひと]は いません。", "vi": "Không có người nước khác." },
+      { "ja": "みんな 友だちです。", "ruby": "みんな 友[とも]だちです。", "vi": "Mọi người đều là bạn." }
+    ],
+    [
+      { "ja": "先生は 毎日 しゅくだいを 出します。", "ruby": "先生[せんせい]は 毎日[まいにち] しゅくだいを 出[だ]します。", "vi": "Mỗi ngày cô giáo giao bài tập về nhà." },
+      { "ja": "しゅくだいは むずかしいです。", "ruby": "しゅくだいは むずかしいです。", "vi": "Bài tập khó." },
+      { "ja": "でも、 日本語は おもしろいです。", "ruby": "でも、 日本語[にほんご]は おもしろいです。", "vi": "Nhưng tiếng Nhật thì thú vị." }
+    ]
+  ],
+  "glossary": [
+    { "word": "毎日", "reading": "まいにち", "vi": "mỗi ngày" },
+    { "word": "先生", "reading": "せんせい", "vi": "giáo viên" },
+    { "word": "中国", "reading": "ちゅうごく", "vi": "Trung Quốc" },
+    { "word": "国", "reading": "くに", "vi": "đất nước" },
+    { "word": "しゅくだい", "reading": "しゅくだい", "vi": "bài tập về nhà" }
+  ],
+  "questions": [
+    {
+      "prompt_ja": "この 人は 学校で 何を べんきょうしますか。",
+      "prompt_ruby": "この 人[ひと]は 学校[がっこう]で 何[なに]を べんきょうしますか。",
+      "prompt_vi": "Người này học môn gì ở trường?",
+      "choices": ["にほんご", "えいご", "ちゅうごくご", "すうがく"],
+      "choices_vi": ["Tiếng Nhật", "Tiếng Anh", "Tiếng Trung", "Toán"],
+      "answer": 0,
+      "explain_vi": "Bài viết 日本語の 学校に 行きます."
+    },
+    {
+      "prompt_ja": "先生は 毎日 何を 出しますか。",
+      "prompt_ruby": "先生[せんせい]は 毎日[まいにち] 何[なに]を 出[だ]しますか。",
+      "prompt_vi": "Mỗi ngày giáo viên giao gì?",
+      "choices": ["しゅくだい", "テスト", "おかし", "おかね"],
+      "choices_vi": ["Bài tập về nhà", "Bài kiểm tra", "Bánh kẹo", "Tiền"],
+      "answer": 0,
+      "explain_vi": "Bài viết 先生は 毎日 しゅくだいを 出します."
+    },
+    {
+      "prompt_ja": "クラスに 学生は 何人 いますか。",
+      "prompt_ruby": "クラスに 学生[がくせい]は 何人[なんにん] いますか。",
+      "prompt_vi": "Lớp có bao nhiêu học viên?",
+      "choices": ["ろくにん", "ななにん", "はちにん", "きゅうにん"],
+      "choices_vi": ["6 người", "7 người", "8 người", "9 người"],
+      "answer": 2,
+      "explain_vi": "Có 5 người Việt và 3 người Trung Quốc, không có người nước khác: 5 + 3 = 8 người."
+    }
+  ],
+  "trang_thai": "nhap",
+  "nguoi_bien_soan": "nháp tự động, chờ tác giả duyệt"
+}

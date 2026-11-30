@@ -1,0 +1,61 @@
+{
+  "id": "n5-suki-na-tabemono",
+  "level": "N5",
+  "order": 10,
+  "title": "Món ăn yêu thích",
+  "title_ja": "わたしの すきな 食べもの",
+  "title_ruby": "わたしの すきな 食[た]べもの",
+  "topic": "món ăn",
+  "paragraphs": [
+    [
+      { "ja": "わたしは フォーが 大すきです。", "ruby": "わたしは フォーが 大[だい]すきです。", "vi": "Tôi rất thích phở." },
+      { "ja": "フォーは ベトナムの めんりょうりです。", "ruby": "フォーは ベトナムの めんりょうりです。", "vi": "Phở là món mì của Việt Nam." },
+      { "ja": "あさごはんに よく 食べます。", "ruby": "あさごはんに よく 食[た]べます。", "vi": "Tôi hay ăn phở vào bữa sáng." },
+      { "ja": "日本にも フォーの みせが あります。", "ruby": "日本[にほん]にも フォーの みせが あります。", "vi": "Ở Nhật cũng có quán phở." },
+      { "ja": "でも、 ベトナムより 高いです。", "ruby": "でも、 ベトナムより 高[たか]いです。", "vi": "Nhưng đắt hơn so với ở Việt Nam." }
+    ],
+    [
+      { "ja": "日本の 食べものでは すしが すきです。", "ruby": "日本[にほん]の 食[た]べものでは すしが すきです。", "vi": "Trong các món Nhật, tôi thích sushi." },
+      { "ja": "すしも 高いですから、 月に 一どだけ 食べます。", "ruby": "すしも 高[たか]いですから、 月[つき]に 一[いち]どだけ 食[た]べます。", "vi": "Sushi cũng đắt, nên mỗi tháng tôi chỉ ăn một lần." },
+      { "ja": "いつも 友だちと いっしょに 食べます。", "ruby": "いつも 友[とも]だちと いっしょに 食[た]べます。", "vi": "Lúc nào tôi cũng ăn cùng bạn." }
+    ]
+  ],
+  "glossary": [
+    { "word": "大すき", "reading": "だいすき", "vi": "rất thích" },
+    { "word": "食べもの", "reading": "たべもの", "vi": "đồ ăn" },
+    { "word": "高い", "reading": "たかい", "vi": "đắt" },
+    { "word": "月", "reading": "つき", "vi": "tháng" },
+    { "word": "めんりょうり", "reading": "めんりょうり", "vi": "món mì" }
+  ],
+  "questions": [
+    {
+      "prompt_ja": "この 人が 大すきな 食べものは 何ですか。",
+      "prompt_ruby": "この 人[ひと]が 大[だい]すきな 食[た]べものは 何[なん]ですか。",
+      "prompt_vi": "Món ăn người này rất thích là gì?",
+      "choices": ["フォー", "すし", "ラーメン", "カレー"],
+      "choices_vi": ["Phở", "Sushi", "Ramen", "Cà ri"],
+      "answer": 0,
+      "explain_vi": "Bài viết わたしは フォーが 大すきです. Sushi chỉ là món \"thích\" (すき)."
+    },
+    {
+      "prompt_ja": "フォーを よく 食べるのは いつですか。",
+      "prompt_ruby": "フォーを よく 食[た]べるのは いつですか。",
+      "prompt_vi": "Người này hay ăn phở vào lúc nào?",
+      "choices": ["あさごはん", "ひるごはん", "ばんごはん", "おやつ"],
+      "choices_vi": ["Bữa sáng", "Bữa trưa", "Bữa tối", "Bữa ăn nhẹ"],
+      "answer": 0,
+      "explain_vi": "Bài viết あさごはんに よく 食べます."
+    },
+    {
+      "prompt_ja": "どうして すしを 月に 一どだけ 食べますか。",
+      "prompt_ruby": "どうして すしを 月[つき]に 一[いち]どだけ 食[た]べますか。",
+      "prompt_vi": "Vì sao mỗi tháng người này chỉ ăn sushi một lần?",
+      "choices": ["たかいから", "きらいだから", "みせが とおいから", "からいから"],
+      "choices_vi": ["Vì đắt", "Vì không thích", "Vì quán ở xa", "Vì cay"],
+      "answer": 0,
+      "explain_vi": "Bài viết すしも 高いですから、 月に 一どだけ 食べます (vì đắt)."
+    }
+  ],
+  "trang_thai": "nhap",
+  "nguoi_bien_soan": "nháp tự động, chờ tác giả duyệt"
+}

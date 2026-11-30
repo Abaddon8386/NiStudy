@@ -1,0 +1,67 @@
+{
+  "id": "n4-sentakuki",
+  "level": "N4",
+  "order": 11,
+  "title": "Cách dùng tiệm giặt tự động",
+  "title_ja": "コインランドリーの使い方",
+  "title_ruby": "コインランドリーの使[つか]い方[かた]",
+  "topic": "đời sống",
+  "paragraphs": [
+    [
+      { "ja": "ここはコインランドリーです。", "ruby": "ここはコインランドリーです。", "vi": "Đây là tiệm giặt tự động." },
+      { "ja": "せんたくきを使う前に、まず服のポケットを見てください。", "ruby": "せんたくきを使[つか]う前[まえ]に、まず服[ふく]のポケットを見[み]てください。", "vi": "Trước khi dùng máy giặt, trước hết hãy xem túi quần áo." },
+      { "ja": "ポケットに紙やお金が入っていると、せんたくきがこわれることがあります。", "ruby": "ポケットに紙[かみ]やお金[かね]が入[はい]っていると、せんたくきがこわれることがあります。", "vi": "Nếu trong túi có giấy hay tiền thì máy giặt có thể bị hỏng." }
+    ],
+    [
+      { "ja": "服を入れたら、ドアをしめてください。", "ruby": "服[ふく]を入[い]れたら、ドアをしめてください。", "vi": "Bỏ quần áo vào rồi thì hãy đóng cửa máy." },
+      { "ja": "つぎに、お金を入れます。", "ruby": "つぎに、お金[かね]を入[い]れます。", "vi": "Tiếp theo, bỏ tiền vào." },
+      { "ja": "せんざいは店で買うことができます。", "ruby": "せんざいは店[みせ]で買[か]うことができます。", "vi": "Bột giặt có thể mua ở cửa hàng." },
+      { "ja": "せんたくが終わるまで、一時間ぐらいかかります。", "ruby": "せんたくが終[お]わるまで、一時間[いちじかん]ぐらいかかります。", "vi": "Giặt xong mất khoảng một tiếng." }
+    ],
+    [
+      { "ja": "終わるまで、近くのコンビニで買い物をしていてもいいです。", "ruby": "終[お]わるまで、近[ちか]くのコンビニで買[か]い物[もの]をしていてもいいです。", "vi": "Trong lúc chờ giặt xong, bạn có thể đi mua đồ ở cửa hàng tiện lợi gần đó." },
+      { "ja": "ただし、終わったらすぐ服を出してください。", "ruby": "ただし、終[お]わったらすぐ服[ふく]を出[だ]してください。", "vi": "Có điều, giặt xong thì hãy lấy quần áo ra ngay." },
+      { "ja": "長い間おいておくと、ほかの人がこまります。", "ruby": "長[なが]い間[あいだ]おいておくと、ほかの人[ひと]がこまります。", "vi": "Để lâu thì người khác sẽ gặp khó khăn." },
+      { "ja": "服がぬれていたら、かんそうきを使ってください。", "ruby": "服[ふく]がぬれていたら、かんそうきを使[つか]ってください。", "vi": "Nếu quần áo còn ướt thì hãy dùng máy sấy." }
+    ]
+  ],
+  "glossary": [
+    { "word": "服", "reading": "ふく", "vi": "quần áo" },
+    { "word": "使う", "reading": "つかう", "vi": "dùng, sử dụng" },
+    { "word": "入れる", "reading": "いれる", "vi": "bỏ vào, cho vào" },
+    { "word": "終わる", "reading": "おわる", "vi": "kết thúc, xong" },
+    { "word": "買い物", "reading": "かいもの", "vi": "mua sắm" },
+    { "word": "近く", "reading": "ちかく", "vi": "gần đây, lân cận" }
+  ],
+  "questions": [
+    {
+      "prompt_ja": "このぶんしょうは何についてですか。",
+      "prompt_ruby": "このぶんしょうは何[なに]についてですか。",
+      "prompt_vi": "Bài văn này nói về điều gì?",
+      "choices": ["コインランドリーの つかいかた", "せんたくきの かいかた", "ふくの つくりかた", "コンビニの つかいかた"],
+      "choices_vi": ["Cách dùng tiệm giặt tự động", "Cách mua máy giặt", "Cách may quần áo", "Cách dùng cửa hàng tiện lợi"],
+      "answer": 0,
+      "explain_vi": "Cả bài hướng dẫn từng bước cách dùng máy giặt ở コインランドリー."
+    },
+    {
+      "prompt_ja": "せんたくが終わるまで、どのぐらいかかりますか。",
+      "prompt_ruby": "せんたくが終[お]わるまで、どのぐらいかかりますか。",
+      "prompt_vi": "Giặt xong mất khoảng bao lâu?",
+      "choices": ["さんじゅっぷん", "いちじかん", "にじかん", "ごふん"],
+      "choices_vi": ["30 phút", "1 tiếng", "2 tiếng", "5 phút"],
+      "answer": 1,
+      "explain_vi": "Bài viết 一時間ぐらいかかります (mất khoảng một tiếng)."
+    },
+    {
+      "prompt_ja": "なぜポケットを見ますか。",
+      "prompt_ruby": "なぜポケットを見[み]ますか。",
+      "prompt_vi": "Vì sao phải xem túi quần áo?",
+      "choices": ["ふくが ちいさく なるから", "おかねが たりないから", "せんたくきが こわれる ことが あるから", "せんざいが ないから"],
+      "choices_vi": ["Vì quần áo sẽ co nhỏ lại", "Vì thiếu tiền", "Vì máy giặt có thể bị hỏng", "Vì không có bột giặt"],
+      "answer": 2,
+      "explain_vi": "Nếu có giấy hay tiền trong túi thì せんたくきがこわれることがあります."
+    }
+  ],
+  "trang_thai": "nhap",
+  "nguoi_bien_soan": "nháp tự động, chờ tác giả duyệt"
+}

@@ -1,0 +1,61 @@
+{
+  "id": "n5-shumi",
+  "level": "N5",
+  "order": 16,
+  "title": "Sở thích của tôi",
+  "title_ja": "わたしの しゅみ",
+  "title_ruby": "わたしの しゅみ",
+  "topic": "sở thích",
+  "paragraphs": [
+    [
+      { "ja": "わたしの しゅみは 本を 読む ことです。", "ruby": "わたしの しゅみは 本[ほん]を 読[よ]む ことです。", "vi": "Sở thích của tôi là đọc sách." },
+      { "ja": "毎日 ねる 前に 本を 読みます。", "ruby": "毎日[まいにち] ねる 前[まえ]に 本[ほん]を 読[よ]みます。", "vi": "Mỗi ngày trước khi ngủ tôi đọc sách." },
+      { "ja": "ほかに、土ようびには ともだちと サッカーを します。", "ruby": "ほかに、土[ど]ようびには ともだちと サッカーを します。", "vi": "Ngoài ra, thứ Bảy tôi chơi bóng đá với bạn." },
+      { "ja": "サッカーは あまり じょうずじゃ ありませんが、たのしいです。", "ruby": "サッカーは あまり じょうずじゃ ありませんが、たのしいです。", "vi": "Tôi chơi bóng đá không giỏi lắm nhưng rất vui." }
+    ],
+    [
+      { "ja": "日ようびは 日本語の えいがを 見に 行きます。", "ruby": "日[にち]ようびは 日本語[にほんご]の えいがを 見[み]に 行[い]きます。", "vi": "Chủ nhật tôi đi xem phim tiếng Nhật." },
+      { "ja": "日本語の べんきょうに なりますから。", "ruby": "日本語[にほんご]の べんきょうに なりますから。", "vi": "Vì nó giúp ích cho việc học tiếng Nhật." }
+    ]
+  ],
+  "glossary": [
+    { "word": "本", "reading": "ほん", "vi": "sách" },
+    { "word": "読みます", "reading": "よみます", "vi": "đọc" },
+    { "word": "毎日", "reading": "まいにち", "vi": "mỗi ngày" },
+    { "word": "土ようび", "reading": "どようび", "vi": "thứ Bảy" },
+    { "word": "見ます", "reading": "みます", "vi": "xem" },
+    { "word": "日本語", "reading": "にほんご", "vi": "tiếng Nhật" },
+    { "word": "しゅみ", "reading": "しゅみ", "vi": "sở thích" }
+  ],
+  "questions": [
+    {
+      "prompt_ja": "この 人の しゅみは 何ですか。",
+      "prompt_ruby": "この 人[ひと]の しゅみは 何[なん]ですか。",
+      "prompt_vi": "Sở thích của người này là gì?",
+      "choices": ["ほんを よむ こと", "サッカーを する こと", "えいがを みる こと", "りょうりを する こと"],
+      "choices_vi": ["Đọc sách", "Chơi bóng đá", "Xem phim", "Nấu ăn"],
+      "answer": 0,
+      "explain_vi": "Câu đầu: しゅみは 本を 読む ことです. Các việc khác là \"ほかに\" (ngoài ra)."
+    },
+    {
+      "prompt_ja": "土ようびに 何を しますか。",
+      "prompt_ruby": "土[ど]ようびに 何[なに]を しますか。",
+      "prompt_vi": "Thứ Bảy người này làm gì?",
+      "choices": ["サッカー", "えいが", "べんきょう", "かいもの"],
+      "choices_vi": ["Chơi bóng đá", "Xem phim", "Học bài", "Mua sắm"],
+      "answer": 0,
+      "explain_vi": "土ようびには ともだちと サッカーを します. Xem phim là Chủ nhật."
+    },
+    {
+      "prompt_ja": "どうして 日本語の えいがを 見ますか。",
+      "prompt_ruby": "どうして 日本語[にほんご]の えいがを 見[み]ますか。",
+      "prompt_vi": "Vì sao xem phim tiếng Nhật?",
+      "choices": ["にほんごの べんきょうに なるから", "えいがが やすいから", "ともだちが すきだから", "じかんが あるから"],
+      "choices_vi": ["Vì giúp ích cho việc học tiếng Nhật", "Vì phim rẻ", "Vì bạn thích", "Vì có thời gian"],
+      "answer": 0,
+      "explain_vi": "Câu cuối: 日本語の べんきょうに なりますから."
+    }
+  ],
+  "trang_thai": "nhap",
+  "nguoi_bien_soan": "nháp tự động, chờ tác giả duyệt"
+}

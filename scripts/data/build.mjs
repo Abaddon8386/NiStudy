@@ -1,11 +1,12 @@
 // Pipeline dữ liệu nội dung: raw (ngoài repo) + data/vi -> data/build/*.json
-// Dùng: pnpm data:build -- --raw <thư mục raw> [--include-drafts] [--levels N5[,N4]] [--out <dir>] [--report <dir>] [--grammar-dir <dir>] (hoặc đặt NIHONGO_RAW)
+// Dùng: pnpm data:build -- --raw <thư mục raw> [--include-drafts] [--levels N5[,N4]] [--out <dir>] [--report <dir>] [--grammar-dir <dir>] [--reading-dir <dir>] (hoặc đặt NIHONGO_RAW)
 import { readFileSync, writeFileSync, mkdirSync, existsSync } from 'node:fs';
 import { dirname, join, resolve } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { readCsvObjects } from './lib/csv.mjs';
 import { buildKana } from './lib/kana.mjs';
 import { buildGrammar, loadGrammarFiles, validateGrammarSet } from './lib/grammar.mjs';
+import { buildReading, loadKanjiLevels, loadReadingFiles, validateReadingSet } from './lib/reading.mjs';
 import { parseKanjidic, parseJmdict, priScore } from './lib/xml.mjs';
 
 const root = resolve(dirname(fileURLToPath(import.meta.url)), '..', '..');
@@ -22,6 +23,7 @@ if (!rawDir) {
 const includeDrafts = args.includes('--include-drafts');
 const vocabLevels = opt('--levels', 'N5').split(',').map((s) => s.trim());
 const grammarDir = resolve(opt('--grammar-dir', join(root, 'data', 'vi', 'grammar')));
+const readingDir = resolve(opt('--reading-dir', join(root, 'data', 'vi', 'reading')));
 const outDir = resolve(opt('--out', join(root, 'data', 'build')));
 const reportDir = resolve(opt('--report', join(rawDir, '..', 'out')));
 mkdirSync(outDir, { recursive: true });
@@ -250,6 +252,15 @@ if (grammarErrors.length) {
 const grammar = buildGrammar(grammarFiles, includeDrafts);
 cards.push(...grammar.cards);
 
+// ---------- Đọc hiểu ----------
+const readingFiles = loadReadingFiles(readingDir);
+const readingErrors = validateReadingSet(readingFiles, loadKanjiLevels(join(root, 'data', 'vi', 'kanji.csv')));
+if (readingErrors.length) {
+  console.error(['Lỗi đọc hiểu:', ...readingErrors.map((m) => `  ${m}`)].join('\n'));
+  process.exit(1);
+}
+const reading = buildReading(readingFiles, includeDrafts);
+
 // ---------- Ghi ----------
 const byId = (a, b) => cmp(a.id, b.id);
 const byCard = (a, b) => cmp(a.card_id, b.card_id);
@@ -259,6 +270,7 @@ write('kana_details.json', kanaDetails.sort(byCard));
 write('kanji_details.json', kanjiDetails.sort(byCard));
 write('vocab_details.json', vocabDetails.sort(byCard));
 write('grammar_details.json', grammar.details);
+write('reading_passages.json', reading);
 // Nguồn dữ liệu cho bảng data_sources (khớp data/LICENSE.md). downloaded_on: ngày tải bản gốc.
 const TANOS = 'https://github.com/Bluskyo/JLPT_Vocabulary (commit d29a678, mirror của tanos.co.uk)';
 write('data_sources.json', [
@@ -282,6 +294,7 @@ for (const kind of ['kana', 'vocab', 'kanji', 'grammar']) {
     `${kind}: ${count((c) => c.kind === kind)} thẻ (N5 ${lv('N5')}, N4 ${lv('N4')}, null ${lv(null)}), published ${count((c) => c.kind === kind && c.published)}`,
   );
 }
+console.log(`reading: ${reading.length} bài (N5 ${reading.filter((r) => r.level === 'N5').length}, N4 ${reading.filter((r) => r.level === 'N4').length}), published ${reading.filter((r) => r.published).length}`);
 console.log(`vocab: tanos ${tanosRows.length} dòng, không khớp ${unmatched.length}, mơ hồ ${ambiguous.length}`);
 if (kanjiErrors.length) console.log('Lỗi kanji:', kanjiErrors.join('; '));
 console.log(`Ghi vào ${outDir}; báo cáo ở ${reportDir}`);

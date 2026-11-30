@@ -1,0 +1,66 @@
+{
+  "id": "n4-ramen-review",
+  "level": "N4",
+  "order": 14,
+  "title": "Đánh giá một quán ramen",
+  "title_ja": "ラーメン屋のレビュー",
+  "title_ruby": "ラーメン屋[や]のレビュー",
+  "topic": "món ăn",
+  "paragraphs": [
+    [
+      { "ja": "先週の土曜日に、駅の近くのラーメン屋に行きました。", "ruby": "先週[せんしゅう]の土曜日[どようび]に、駅[えき]の近[ちか]くのラーメン屋[や]に行[い]きました。", "vi": "Thứ Bảy tuần trước, tôi đã đến quán ramen gần ga." },
+      { "ja": "この店は人気があって、昼ごろに行ったら二十人ぐらい待っていました。", "ruby": "この店[みせ]は人気[にんき]があって、昼[ひる]ごろに行[い]ったら二十人[にじゅうにん]ぐらい待[ま]っていました。", "vi": "Quán này nổi tiếng, tôi đến khoảng trưa thì đã có chừng hai mươi người đang đợi." },
+      { "ja": "一時間近く待ちました。", "ruby": "一時間[いちじかん]近[ちか]く待[ま]ちました。", "vi": "Tôi đã đợi gần một tiếng." }
+    ],
+    [
+      { "ja": "私はしょうゆラーメンをたのみました。", "ruby": "私[わたし]はしょうゆラーメンをたのみました。", "vi": "Tôi gọi ramen nước tương." },
+      { "ja": "スープはあつくて、少ししょっぱいですが、とてもおいしかったです。", "ruby": "スープはあつくて、少[すこ]ししょっぱいですが、とてもおいしかったです。", "vi": "Nước dùng nóng, hơi mặn một chút nhưng rất ngon." },
+      { "ja": "肉もやわらかくて、めんもちょうどいいかたさでした。", "ruby": "肉[にく]もやわらかくて、めんもちょうどいいかたさでした。", "vi": "Thịt cũng mềm, sợi mì thì độ cứng vừa phải." }
+    ],
+    [
+      { "ja": "でも、ねだんは九百円で、ほかの店より少し高いと思いました。", "ruby": "でも、ねだんは九百円[きゅうひゃくえん]で、ほかの店[みせ]より少[すこ]し高[たか]いと思[おも]いました。", "vi": "Nhưng giá là 900 yên, tôi thấy hơi đắt hơn các quán khác." },
+      { "ja": "店の人はとても親切で、いつもにこにこしていました。", "ruby": "店[みせ]の人[ひと]はとても親切[しんせつ]で、いつもにこにこしていました。", "vi": "Nhân viên quán rất tử tế, lúc nào cũng tươi cười." },
+      { "ja": "もしまた行くなら、待たなくてもいいように早い時間に行きたいです。", "ruby": "もしまた行[い]くなら、待[ま]たなくてもいいように早[はや]い時間[じかん]に行[い]きたいです。", "vi": "Nếu đi lần nữa, tôi muốn đi giờ sớm để khỏi phải đợi." },
+      { "ja": "ラーメンがすきな人にすすめたいです。", "ruby": "ラーメンがすきな人[ひと]にすすめたいです。", "vi": "Tôi muốn giới thiệu cho những người thích ramen." }
+    ]
+  ],
+  "glossary": [
+    { "word": "人気", "reading": "にんき", "vi": "được yêu thích, nổi tiếng" },
+    { "word": "待つ", "reading": "まつ", "vi": "đợi, chờ" },
+    { "word": "肉", "reading": "にく", "vi": "thịt" },
+    { "word": "高い", "reading": "たかい", "vi": "đắt; cao" },
+    { "word": "親切", "reading": "しんせつ", "vi": "tử tế, tốt bụng" },
+    { "word": "ねだん", "reading": "ねだん", "vi": "giá cả" }
+  ],
+  "questions": [
+    {
+      "prompt_ja": "この人はなんのラーメンをたのみましたか。",
+      "prompt_ruby": "この人[ひと]はなんのラーメンをたのみましたか。",
+      "prompt_vi": "Người này gọi loại ramen nào?",
+      "choices": ["みそ", "しょうゆ", "とんこつ", "しお"],
+      "choices_vi": ["Miso", "Nước tương (shoyu)", "Xương heo (tonkotsu)", "Muối (shio)"],
+      "answer": 1,
+      "explain_vi": "Bài viết しょうゆラーメンをたのみました."
+    },
+    {
+      "prompt_ja": "この人は、このラーメンについてどう思いましたか。",
+      "prompt_ruby": "この人[ひと]は、このラーメンについてどう思[おも]いましたか。",
+      "prompt_vi": "Người này nghĩ thế nào về món ramen này?",
+      "choices": ["おいしかった", "まずかった", "つめたかった", "からすぎた"],
+      "choices_vi": ["Ngon", "Dở", "Bị nguội", "Cay quá"],
+      "answer": 0,
+      "explain_vi": "Bài viết とてもおいしかったです (rất ngon)."
+    },
+    {
+      "prompt_ja": "この人は、なぜ早い時間に行きたいと言っていますか。",
+      "prompt_ruby": "この人[ひと]は、なぜ早[はや]い時間[じかん]に行[い]きたいと言[い]っていますか。",
+      "prompt_vi": "Vì sao người này muốn đi giờ sớm?",
+      "choices": ["ねだんが やすく なるから", "てんいんが しんせつだから", "またなくて すむから", "あさの ラーメンが おいしいから"],
+      "choices_vi": ["Vì giá rẻ hơn", "Vì nhân viên tử tế", "Vì sẽ khỏi phải đợi", "Vì ramen buổi sáng ngon hơn"],
+      "answer": 2,
+      "explain_vi": "Bài viết 待たなくてもいいように早い時間に行きたいです (muốn đi sớm để khỏi phải đợi)."
+    }
+  ],
+  "trang_thai": "nhap",
+  "nguoi_bien_soan": "nháp tự động, chờ tác giả duyệt"
+}

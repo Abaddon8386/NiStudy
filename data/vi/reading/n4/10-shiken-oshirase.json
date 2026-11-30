@@ -1,0 +1,69 @@
+{
+  "id": "n4-shiken-oshirase",
+  "level": "N4",
+  "order": 10,
+  "title": "Thông báo kỳ thi",
+  "title_ja": "試験のおしらせ",
+  "title_ruby": "試験[しけん]のおしらせ",
+  "topic": "trường học",
+  "paragraphs": [
+    [
+      { "ja": "日本語学校の学生のみなさんへ。", "ruby": "日本語[にほんご]学校[がっこう]の学生[がくせい]のみなさんへ。", "vi": "Gửi các bạn học sinh của trường tiếng Nhật." },
+      { "ja": "十二月の試験について、おしらせします。", "ruby": "十二月[じゅうにがつ]の試験[しけん]について、おしらせします。", "vi": "Xin thông báo về kỳ thi tháng 12." },
+      { "ja": "試験は、十二月十日の木曜日に行います。", "ruby": "試験[しけん]は、十二月[じゅうにがつ]十日[とおか]の木曜日[もくようび]に行[おこな]います。", "vi": "Kỳ thi diễn ra vào thứ Năm, ngày 10 tháng 12." },
+      { "ja": "ばしょは、二かいの大きい教室です。", "ruby": "ばしょは、二[に]かいの大[おお]きい教室[きょうしつ]です。", "vi": "Địa điểm là phòng học lớn ở tầng 2." }
+    ],
+    [
+      { "ja": "朝九時までに、教室に入ってください。", "ruby": "朝[あさ]九時[くじ]までに、教室[きょうしつ]に入[はい]ってください。", "vi": "Xin hãy vào phòng học trước 9 giờ sáng." },
+      { "ja": "おくれると、入ることができません。", "ruby": "おくれると、入[はい]ることができません。", "vi": "Nếu đến trễ thì không được vào." },
+      { "ja": "えんぴつとけしゴムを持ってきてください。", "ruby": "えんぴつとけしゴムを持[も]ってきてください。", "vi": "Xin hãy mang theo bút chì và cục tẩy." },
+      { "ja": "スマホは、かばんの中に入れておいてください。", "ruby": "スマホは、かばんの中[なか]に入[い]れておいてください。", "vi": "Điện thoại xin để sẵn trong cặp." },
+      { "ja": "じしょを使ってはいけません。", "ruby": "じしょを使[つか]ってはいけません。", "vi": "Không được dùng từ điển." }
+    ],
+    [
+      { "ja": "試験は、読むテストと、聞くテストと、書くテストがあります。", "ruby": "試験[しけん]は、読[よ]むテストと、聞[き]くテストと、書[か]くテストがあります。", "vi": "Kỳ thi có bài đọc, bài nghe và bài viết." },
+      { "ja": "ぜんぶで二時間ぐらいかかります。", "ruby": "ぜんぶで二時間[にじかん]ぐらいかかります。", "vi": "Tất cả mất khoảng 2 tiếng." },
+      { "ja": "体のぐあいがわるい人は、前の日までに先生に言ってください。", "ruby": "体[からだ]のぐあいがわるい人[ひと]は、前[まえ]の日[ひ]までに先生[せんせい]に言[い]ってください。", "vi": "Bạn nào không khỏe, xin hãy nói với thầy cô trước ngày thi." }
+    ]
+  ],
+  "glossary": [
+    { "word": "試験", "reading": "しけん", "vi": "kỳ thi" },
+    { "word": "教室", "reading": "きょうしつ", "vi": "phòng học" },
+    { "word": "持つ", "reading": "もつ", "vi": "cầm; mang" },
+    { "word": "使う", "reading": "つかう", "vi": "dùng" },
+    { "word": "読む", "reading": "よむ", "vi": "đọc" },
+    { "word": "学生", "reading": "がくせい", "vi": "học sinh; sinh viên" },
+    { "word": "行う", "reading": "おこなう", "vi": "tiến hành; tổ chức" }
+  ],
+  "questions": [
+    {
+      "prompt_ja": "このおしらせは、何についてですか。",
+      "prompt_ruby": "このおしらせは、何[なに]についてですか。",
+      "prompt_vi": "Thông báo này nói về điều gì?",
+      "choices": ["しけんの ひにちと きまり", "がっこうの やすみ", "あたらしい せんせい", "りょこうの よてい"],
+      "choices_vi": ["Ngày thi và quy định", "Ngày nghỉ của trường", "Giáo viên mới", "Kế hoạch du lịch"],
+      "answer": 0,
+      "explain_vi": "Bài thông báo ngày giờ, địa điểm và quy định của kỳ thi tháng 12."
+    },
+    {
+      "prompt_ja": "試験で使ってはいけないものは何ですか。",
+      "prompt_ruby": "試験[しけん]で使[つか]ってはいけないものは何[なん]ですか。",
+      "prompt_vi": "Đồ vật nào không được dùng trong kỳ thi?",
+      "choices": ["じしょ", "えんぴつ", "けしゴム", "かばん"],
+      "choices_vi": ["Từ điển", "Bút chì", "Cục tẩy", "Cặp"],
+      "answer": 0,
+      "explain_vi": "Bài viết: じしょを使ってはいけません. Bút chì và cục tẩy là đồ phải mang theo."
+    },
+    {
+      "prompt_ja": "朝九時におくれると、どうなりますか。",
+      "prompt_ruby": "朝[あさ]九時[くじ]におくれると、どうなりますか。",
+      "prompt_vi": "Nếu đến trễ sau 9 giờ sáng thì sẽ ra sao?",
+      "choices": ["きょうしつに はいれない", "てんすうが ひくくなる", "もういちど うける", "おかねを はらう"],
+      "choices_vi": ["Không được vào phòng học", "Bị điểm thấp", "Phải thi lại lần nữa", "Phải trả tiền"],
+      "answer": 0,
+      "explain_vi": "Bài viết: おくれると、入ることができません (nếu trễ thì không vào được)."
+    }
+  ],
+  "trang_thai": "nhap",
+  "nguoi_bien_soan": "nháp tự động, chờ tác giả duyệt"
+}
