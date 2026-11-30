@@ -118,7 +118,7 @@ nihongo/
 ├─ src/
 │  ├─ app/
 │  │  ├─ (public)/             đăng nhập, đăng ký, quên mật khẩu, nguon-du-lieu
-│  │  ├─ (app)/                trang chính, ôn, kana, trắc nghiệm, cài đặt, khởi đầu
+│  │  ├─ (app)/                trang chính, ôn, kana, trắc nghiệm, ngữ pháp, đọc (/doc, /doc/[id]), cài đặt, khởi đầu
 │  │  ├─ auth/confirm/route.ts
 │  │  └─ api/account/delete/route.ts
 │  ├─ lib/
@@ -298,6 +298,8 @@ RLS cho `anon` và `authenticated` chỉ có `SELECT`. Không ai ghi được t�
 
 **`grammar_details`** (thêm 28/11/2026, ADR-0009): `card_id` PK + FK tới `cards`; `point_id` text unique; `level`; `sort` int; `title`; `pattern`; `meaning_vi`; `explanation` jsonb (mảng `{heading?, body}`); `notes` jsonb (mảng chuỗi); `examples` jsonb (mảng `{ja, ruby, vi}`, `ruby` dùng cú pháp `漢字[かな]`); `exercises` jsonb (mảng `{type:'cloze', prompt_ja, answer, choices[4], vi}`). RLS `SELECT` cho `anon` và `authenticated`, `service_role` ghi. Nguồn là file `data/vi/grammar/<level>/<NN>-<slug>.json`, pipeline build ra `data/build/grammar_details.json` và thêm thẻ `kind = 'grammar'`, `card_id = grammar:<id>` vào `cards.json`. Cột `cards.kind` mở rộng thêm `'grammar'`; trạng thái `nhap`/`duyet` ánh xạ vào `cards.published` như vocab và kanji (nháp chỉ import lên dev).
 
+**`reading_passages`** (thêm 29/11/2026, ADR-0010): `id` text PK (bằng `id` trong file nguồn, dạng `n5-jikoshoukai`); `level` text `check in ('N5','N4')`; `sort` int; `title`; `title_ja`; `title_ruby`; `topic`; `paragraphs` jsonb (mảng đoạn, mỗi đoạn là mảng câu `{ja, ruby, vi}`); `glossary` jsonb (mảng `{word, reading, vi}`); `questions` jsonb (đúng 3 câu `{prompt_ja, prompt_ruby, prompt_vi, choices[4], choices_vi[4], answer, explain_vi}`); `published` bool not null default false. Không có dòng `cards` vì bài đọc không vào FSRS. RLS: `SELECT` cho `anon` và `authenticated` với điều kiện `published`; `revoke all` rồi cấp `select` cho `anon`, `authenticated` và toàn quyền bảng cho `service_role` (project tắt tự cấp quyền). Nguồn là file `data/vi/reading/<level>/<NN>-<slug>.json`; pipeline build ra `data/build/reading_passages.json`, `published` = `trang_thai = 'duyet'` (hoặc `--include-drafts` khi import lên dev).
+
 - Từ ví dụ của kanji suy ra bằng truy vấn trên `vocab_details` có chứa chữ đó (FR-14), không lưu riêng.
 - `han_viet_main` null thì giao diện hiện "Đang bổ sung" (FR-14).
 
@@ -344,18 +346,21 @@ Index (`user_id`, `study_date`).
 
 **`quiz_attempts`**: `user_id`, `quiz_id` uuid, `study_date`, `correct` smallint check 0..10, `finished_at`. PK (`user_id`, `quiz_id`).
 
+**`reading_attempts`** (thêm 29/11/2026, ADR-0010): `user_id` uuid FK `auth.users` on delete cascade; `passage_id` text FK `reading_passages` on delete cascade; `study_date` date; `answers` smallint[] not null; `correct` smallint; `total` smallint; `finished_at` timestamptz default `now()`. PK (`user_id`, `passage_id`, `study_date`): mỗi bài tối đa một lượt tính điểm mỗi ngày học. RLS: chỉ SELECT dòng của mình; không ghi trực tiếp.
+
 **`daily_bonus`**: `user_id`, `study_date`. PK (`user_id`, `study_date`). Mốc +5 XP đã nhận (FR-23).
 
 ### 5.4 Quyền ghi
 
-- `card_states`, `review_logs`, `quiz_attempts`, `daily_bonus`: chỉ có policy SELECT theo `user_id = auth.uid()`. KHÔNG cấp INSERT/UPDATE/DELETE cho `authenticated` (dùng `revoke`). Mọi ghi đi qua RPC ở mục 6 (ADR-0003).
+- `card_states`, `review_logs`, `quiz_attempts`, `reading_attempts`, `daily_bonus`: chỉ có policy SELECT theo `user_id = auth.uid()`. KHÔNG cấp INSERT/UPDATE/DELETE cho `authenticated` (dùng `revoke`). Mọi ghi đi qua RPC ở mục 6 (ADR-0003).
 - `profiles`: người dùng đọc và sửa dòng của mình. Không có INSERT/DELETE từ trình duyệt (INSERT do trigger).
 
 ### 5.5 Ghi chú NFR-15 và số tính khi đọc
 
 Các bảng ở mục 5.3 là toàn bộ dữ liệu người dùng (cộng email trong `auth.users`). XP, chuỗi ngày và tổng ngày học được TÍNH khi đọc, không lưu cột riêng, để tránh số lệch nhau:
 
-- XP = số dòng `review_logs` + tổng `correct` của `quiz_attempts` + 5 × số dòng `daily_bonus`.
+- XP = số dòng `review_logs` + tổng `correct` của `quiz_attempts` + tổng `correct` của `reading_attempts` (thêm 29/11/2026, ADR-0010) + 5 × số dòng `daily_bonus`. `get_dashboard` tính cả `xp_total` và `xp_today` theo công thức này (`xp_today` lọc theo `study_date`).
+- Bài đọc không tính vào tổng ngày học và chuỗi: hai số này chỉ lấy từ `review_logs` (giống trắc nghiệm).
 - Tổng ngày học = số `study_date` khác nhau trong `review_logs`.
 - Chuỗi tính theo FR-22 từ các `study_date` khác nhau.
 
@@ -409,6 +414,19 @@ Trả: `due_count`, `new_done_today`, `new_per_day`, `review_limit`, `studied_to
 
 Trả `'accepted'` hoặc `'duplicate'`. `p_correct` trong khoảng 0..10. `p_study_date` lệch không quá 2 ngày so với ngày UTC hiện tại, ngoài khoảng đó bị từ chối. Idempotent theo (`user_id`, `quiz_id`). Không chạm `card_states` hay `review_logs` (FR-20). Trắc nghiệm cần mạng ở MVP: khi offline, màn trắc nghiệm hiện thông báo FR-26 và không mở bài mới.
 
+**`submit_reading(p_passage_id text, p_study_date date, p_answers int[]) returns jsonb`** (thêm 29/11/2026, ADR-0010)
+
+Trả `{status, correct, total}` với `status` là `'accepted'` hoặc `'duplicate'`.
+
+- `auth.uid()` null: lỗi `28000`. Tham số null: `22023`. `p_study_date` lệch quá 2 ngày so với ngày UTC hiện tại: `22023` (như `submit_quiz`).
+- Bài phải tồn tại và `published`, nếu không: `P0002`.
+- `array_length(p_answers)` phải bằng `jsonb_array_length(questions)` và mỗi phần tử trong 0..3, nếu không: `22023`.
+- Chấm ở máy chủ: so từng phần tử với `questions[i].answer`. Insert `reading_attempts` với `on conflict (user_id, passage_id, study_date) do nothing`. Trùng thì `duplicate` và trả điểm đã lưu của lượt đầu.
+- Không chạm `card_states` hay `review_logs`. Cần mạng; client hiện kết quả chấm ở máy trước rồi gọi RPC nền, lỗi thì hiện nút thử lại, không có outbox (ADR-0010).
+- `revoke execute ... from public, anon`; `grant execute ... to authenticated`.
+
+`get_dashboard` đổi hai biểu thức XP như mục 5.5; các phần khác giữ nguyên.
+
 ### 6.3 Route Handler (chạy trên Vercel)
 
 **`GET /auth/confirm`**: xác nhận email và đặt lại mật khẩu. Dùng `verifyOtp` với `token_hash` từ liên kết trong email (mẫu chuẩn của `@supabase/ssr`), rồi chuyển hướng.
@@ -441,7 +459,7 @@ Trả `'accepted'` hoặc `'duplicate'`. `p_correct` trong khoảng 0..10. `p_st
 | FR-19, FR-20 | `quiz.ts`; `submit_quiz` |
 | FR-21 | `get_dashboard`; `estimate.ts` |
 | FR-22 | `get_dashboard`; `streak.ts` |
-| FR-23 | `xp.ts`; `daily_bonus`; `submit_reviews`; `submit_quiz` |
+| FR-23 | `xp.ts`; `daily_bonus`; `submit_reviews`; `submit_quiz`; `submit_reading` |
 | FR-24 | `profiles.exam_date` |
 | FR-25 | Manifest, Serwist, HTTPS của Vercel |
 | FR-26, FR-27, FR-28 | `src/lib/offline/`; `submit_reviews` |
@@ -452,6 +470,11 @@ Trả `'accepted'` hoặc `'duplicate'`. `p_correct` trong khoảng 0..10. `p_st
 | FR-33 | `cards` (`kind='grammar'`) + `card_payload`, `get_today_queue`, `queue.ts` |
 | FR-34 | `cards.published` (nháp chỉ import lên dev) |
 | FR-35 | `data/LICENSE.md`, `data_sources` (trang FR-29) |
+| FR-36 | `reading_passages`, `reading_attempts` (`myReadingResults`); trang `/doc` |
+| FR-37 | `reading_passages`; trang `/doc/[id]`; `src/lib/speech/`; `localStorage` (furigana, bản dịch) |
+| FR-38 | `reading_passages.questions`; client chấm ngay (không ghi `card_states`, `review_logs`) |
+| FR-39 | `reading_attempts`; `submit_reading`; `get_dashboard` (XP) |
+| FR-40 | `data/vi/reading/`; `scripts/data/lib/reading.mjs` (validator); `reading_passages.published` (nháp chỉ import lên dev); `data/LICENSE.md`, `data_sources` |
 
 ## 7. Luồng chính
 
@@ -633,7 +656,7 @@ Bảng kiểm, ánh xạ NFR-12, 13, 14, 24, 25:
 |---|---|---|
 | RLS mọi bảng | Bảng người dùng: theo `user_id = auth.uid()`. Bảng nội dung: chỉ SELECT | NFR-12 |
 | RPC | `SECURITY DEFINER`, `search_path = ''`, từ chối khi `auth.uid()` null, chỉ `authenticated` được gọi | NFR-12, NFR-19 |
-| Ghi trực tiếp | `revoke` INSERT/UPDATE/DELETE trên `card_states`, `review_logs`, `quiz_attempts`, `daily_bonus` | NFR-12 |
+| Ghi trực tiếp | `revoke` INSERT/UPDATE/DELETE trên `card_states`, `review_logs`, `quiz_attempts`, `reading_attempts`, `daily_bonus` | NFR-12 |
 | Service role | Chỉ ở máy chủ (Route Handler, script dữ liệu). CI quét gói build | NFR-13 |
 | Mật khẩu | Do Supabase Auth quản lý, ứng dụng không lưu hay ghi log | NFR-14 |
 | Rate limit | Giới hạn của Supabase Auth cho đăng ký, đăng nhập, gửi lại email, quên mật khẩu, và cho `signInWithPassword` ở bước xóa tài khoản | NFR-24 |
@@ -705,6 +728,7 @@ Các điểm gốc:
    Kết quả 18/11/2026: `nihongo-dev` (vùng Singapore) bật xác nhận email (`mailer_autoconfirm: false`), chỉ bật nhà cung cấp email. Đăng ký thử bằng địa chỉ `@example.com` bị từ chối `email_address_invalid` nên chưa đo được phản hồi email trùng. SMTP mặc định của Supabase chỉ gửi tới địa chỉ thành viên tổ chức và giới hạn số thư mỗi giờ, nên trước khi có người dùng thật cần SMTP riêng. **Chưa kết luận.**
 11. **Tham số `ts-fsrs` và tên cột.** Cột `learning_steps` khớp phiên bản `ts-fsrs` có trường này. Khi ghim phiên bản phải đối chiếu tên trường của đối tượng thẻ với cột `card_states`.
 12. **Lược đồ dữ liệu cho ngữ pháp và bài đọc (thêm 19/11/2026).** Giai đoạn D–F (`docs/00-plan.md` mục "Mở rộng phạm vi") cần bảng/nguồn nội dung cho điểm ngữ pháp, bài tập, đoạn đọc, kịch bản nghe, và loại thẻ mới trong `card_states`/log ôn (hiện thiết kế cho kana, kanji, từ vựng). Chưa thiết kế. Cần quyết định trước giai đoạn D: nội dung nằm trong CSDL hay file tĩnh trong repo, và cách ghi trạng thái "nháp/đã duyệt".
-    - **Đã quyết cho ngữ pháp (giai đoạn D) 28/11/2026, ADR-0009:** nguồn là file JSON tự soạn trong `data/vi/grammar/`, lưu bảng `grammar_details` (mục 5.2), một thẻ FSRS cho mỗi điểm (`cards.kind = 'grammar'`), trạng thái `nhap`/`duyet` như vocab/kanji. Bài đọc (giai đoạn E) và kịch bản nghe (giai đoạn F) vẫn chưa thiết kế.
+    - **Đã quyết cho ngữ pháp (giai đoạn D) 28/11/2026, ADR-0009:** nguồn là file JSON tự soạn trong `data/vi/grammar/`, lưu bảng `grammar_details` (mục 5.2), một thẻ FSRS cho mỗi điểm (`cards.kind = 'grammar'`), trạng thái `nhap`/`duyet` như vocab/kanji. 
+    - **Đã quyết cho bài đọc (giai đoạn E) 29/11/2026, ADR-0010:** nguồn là file JSON tự soạn trong `data/vi/reading/`, lưu bảng `reading_passages` (mục 5.2) và kết quả ở `reading_attempts` (mục 5.3); không phải thẻ FSRS; chấm ở máy chủ bằng `submit_reading` (mục 6.2). Kịch bản nghe (giai đoạn F) vẫn chưa thiết kế.
 13. **Giọng `ja-JP` trên các nền tảng (thêm 19/11/2026).** ADR-0008 dựa vào giọng `ja-JP` có sẵn của hệ điều hành. Chưa kiểm giọng này có sẵn và chất lượng chấp nhận được trên Windows, Android, iOS (Safari), kể cả hành vi phát âm cần thao tác bấm và danh sách giọng nạp chậm. Cần thử trên máy thật trước giai đoạn C.
     - Kết quả 23/11/2026: giai đoạn C đã triển khai (`src/lib/speech/`, `src/ui/SpeakButton.tsx`), có xử lý giọng nạp chậm (chờ `voiceschanged` tối đa 1,5 giây) và giọng không cục bộ (xem ADR-0008, mục "Cập nhật 23/11/2026"). Việc kiểm giọng trên Windows, Android, iOS (Safari) bằng máy thật vẫn còn mở; e2e chỉ dùng `speechSynthesis` giả.

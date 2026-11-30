@@ -1,8 +1,8 @@
 # Đặc tả yêu cầu phần mềm (SRS) — Nihongo MVP
 
-Trạng thái: Đã review, chốt quyết định — 17/11/2026; sửa FR-13 và thêm mục 10 (yêu cầu dự kiến) — 19/11/2026; thêm ngữ pháp (FR-31..FR-35, US-17, sửa FR-13) theo ADR-0009 — 28/11/2026
+Trạng thái: Đã review, chốt quyết định — 17/11/2026; sửa FR-13 và thêm mục 10 (yêu cầu dự kiến) — 19/11/2026; thêm ngữ pháp (FR-31..FR-35, US-17, sửa FR-13) theo ADR-0009 — 28/11/2026; thêm đọc hiểu (FR-36..FR-40, US-18, quyết định 26, sửa NFR-15) theo ADR-0010 — 29/11/2026
 
-Phiên bản: 0.4
+Phiên bản: 0.5
 
 Tài liệu này thuộc giai đoạn 1 (Yêu cầu và SRS) của `docs/00-plan.md`.
 
@@ -201,7 +201,19 @@ Thêm 28/11/2026 theo ADR-0009 (`docs/adr/0009-ngu-phap.md`). Chuyển từ mã 
 | FR-34 | Trạng thái nháp/đã duyệt | (Mã tạm cũ FR-D5.) Mỗi điểm ngữ pháp có trạng thái `nhap` hoặc `duyet`. Môi trường dev hiển thị cả hai; môi trường prod chỉ hiển thị và chỉ đưa vào hàng đợi thẻ mới các điểm `duyet`. | Phải có | `docs/00-plan.md` GĐ D |
 | FR-35 | Nguồn và bản quyền nội dung ngữ pháp | Nội dung ngữ pháp tự soạn, giấy phép CC BY-SA 4.0 như phần `data/` khác; không chép giáo trình có bản quyền (ví dụ Minna no Nihongo) hay đề JLPT thật. Trang FR-29 phải nêu nguồn nội dung ngữ pháp là do dự án tự biên soạn. | Phải có | NFR-23, `docs/01-vision.md` |
 
-Tổng cộng 35 yêu cầu chức năng (30 của MVP cộng 5 của giai đoạn D).
+### 3.12 Đọc hiểu
+
+Thêm 29/11/2026 theo ADR-0010 (`docs/adr/0010-doc-hieu.md`). Chuyển từ mã tạm FR-E1..E4 (mục 10).
+
+| Mã | Tên | Mô tả | Ưu tiên | Nguồn |
+|---|---|---|---|---|
+| FR-36 | Danh sách bài đọc | (Mã tạm cũ FR-E1.) Hệ thống phải có trang `/doc` liệt kê bài đọc theo cấp N5 và N4, mặc định theo cấp trong hồ sơ. Mỗi thẻ bài hiển thị tiêu đề tiếng Nhật (có furigana), tiêu đề tiếng Việt, chủ đề, số câu hỏi và trạng thái của người dùng ("Đã làm 2/3" theo lượt tính điểm tốt nhất, hoặc chưa làm). Nội dung đọc từ CSDL lúc chạy nên cần mạng; khi mất mạng hệ thống báo theo FR-26. | Phải có | `docs/00-plan.md` GĐ E |
+| FR-37 | Trình đọc | (Mã tạm cũ FR-E2.) Trang `/doc/[id]` phải hiển thị bài theo đoạn và câu, với: nút bật/tắt furigana (mặc định bật) và nút bật/tắt bản dịch tiếng Việt (mặc định tắt), cả hai lưu trên thiết bị; chạm một câu để hiện hoặc ẩn bản dịch riêng câu đó; nút phát âm từng câu và "Nghe cả bài" (giai đoạn C; ẩn khi thiết bị không có giọng `ja-JP`); danh sách từ vựng của bài (từ, cách đọc, nghĩa tiếng Việt). | Phải có | `docs/00-plan.md` GĐ E, ADR-0008 |
+| FR-38 | Câu hỏi hiểu bài | (Mã tạm cũ FR-E3.) Cuối mỗi bài có đúng 3 câu hỏi, mỗi câu 4 lựa chọn và đúng 1 đáp án. Câu hỏi tiếng Nhật có furigana theo nút furigana, bản tiếng Việt theo nút bản dịch. Khi người học nộp bài, hệ thống phải chấm ngay trên thiết bị (phản hồi theo NFR-03), cho biết từng câu đúng hay sai, đáp án đúng và lời giải thích bằng tiếng Việt. Người học làm lại được. Bài đọc không đổi trạng thái FSRS và không ghi log ôn. | Phải có | `docs/00-plan.md` GĐ E |
+| FR-39 | Lưu kết quả và XP | Sau khi nộp, hệ thống phải gửi đáp án qua RPC `submit_reading`; máy chủ chấm lại từ đáp án đã lưu và ghi một lượt tính điểm cho mỗi (người dùng, bài, `study_date`). Làm lại trong cùng ngày học không ghi thêm và không cộng thêm XP; hệ thống trả điểm đã lưu. XP cộng +1 cho mỗi câu đúng của lượt tính điểm (FR-23). Bài đọc không tính vào ngày học và chuỗi ngày (FR-22). Khi mất mạng hoặc gửi lỗi, hệ thống vẫn hiện kết quả chấm ở máy, báo rõ "Chưa lưu được kết quả, cần mạng" và có nút thử lại; hệ thống không lưu hàng đợi gửi lại (khác FR-27). Máy chủ lấy `user_id` từ phiên đăng nhập, từ chối bài không tồn tại hoặc chưa duyệt, số đáp án không khớp số câu hỏi, và `study_date` lệch quá 2 ngày so với ngày UTC hiện tại. | Phải có | FR-23, ADR-0003, ADR-0010 |
+| FR-40 | Nội dung bài đọc: nguồn, nháp/duyệt, kanji theo cấp | Bài đọc do tác giả tự soạn, giấy phép CC BY-SA 4.0 như phần `data/` khác; không chép đề JLPT thật hay giáo trình có bản quyền. Trang FR-29 phải nêu nguồn nội dung bài đọc là do dự án tự biên soạn. Mỗi bài có trạng thái `nhap` hoặc `duyet`: dev hiển thị cả hai, prod chỉ hiển thị bài `duyet`. Bài N5 chỉ dùng kanji cấp N5, bài N4 dùng kanji N5 và N4; chữ ngoài danh sách viết bằng kana; công cụ kiểm tra dữ liệu phải báo lỗi khi vi phạm. | Phải có | NFR-23, `docs/01-vision.md`, ADR-0010 |
+
+Tổng cộng 40 yêu cầu chức năng (30 của MVP, 5 của giai đoạn D, 5 của giai đoạn E).
 
 ## 4. Yêu cầu phi chức năng
 
@@ -246,7 +258,7 @@ Mỗi yêu cầu có tiêu chí đo được và cách kiểm.
 
 | Mã | Yêu cầu | Tiêu chí đo | Ưu tiên |
 |---|---|---|---|
-| NFR-15 | Dữ liệu tối thiểu. | Dữ liệu người dùng chỉ gồm: email, trạng thái thẻ FSRS, log ôn (gồm mã lượt ôn, `study_date`, `session_id`), cài đặt (cấp, kana, ngày thi, mục tiêu, giới hạn ôn, thời điểm hoàn tất khởi đầu), số câu đúng của mỗi bài trắc nghiệm và mốc +5 XP đã nhận. XP, chuỗi và tổng ngày học được tính từ các dữ liệu trên. Log ôn có thể lưu kèm trạng thái thẻ trước/sau và thời điểm máy chủ nhận. Kiểm bằng rà soát lược đồ CSDL. | Phải có |
+| NFR-15 | Dữ liệu tối thiểu. | Dữ liệu người dùng chỉ gồm: email, trạng thái thẻ FSRS, log ôn (gồm mã lượt ôn, `study_date`, `session_id`), cài đặt (cấp, kana, ngày thi, mục tiêu, giới hạn ôn, thời điểm hoàn tất khởi đầu), số câu đúng của mỗi bài trắc nghiệm, đáp án đã chọn và số câu đúng của mỗi bài đọc (mỗi bài mỗi ngày học), và mốc +5 XP đã nhận. XP, chuỗi và tổng ngày học được tính từ các dữ liệu trên. Log ôn có thể lưu kèm trạng thái thẻ trước/sau và thời điểm máy chủ nhận. Kiểm bằng rà soát lược đồ CSDL. | Phải có |
 | NFR-16 | Thống kê truy cập. | Chỉ dùng cookie và lưu trữ cần thiết cho đăng nhập; không cookie theo dõi và không có dịch vụ quảng cáo. Kiểm bằng xem cookie, lưu trữ cục bộ và yêu cầu mạng của trang. | Phải có |
 | NFR-17 | Xóa hết dữ liệu. | Sau khi xóa tài khoản, bản ghi trong `auth.users` và mọi bảng dữ liệu theo người dùng đó trả về 0 dòng, và dữ liệu cục bộ trên thiết bị đã bị xóa. Giới hạn: bản sao lưu của Supabase còn giữ dữ liệu đến khi bản sao lưu hết hạn theo chu kỳ của nhà cung cấp. | Phải có |
 | NFR-25 | Giám sát lỗi không lộ dữ liệu cá nhân. | Sentry chỉ dùng để ghi lỗi; không gửi email, nội dung thẻ hay dữ liệu ôn; tắt ghi lại phiên (session replay). Kiểm bằng cấu hình Sentry và xem nội dung gửi đi. | Phải có |
@@ -618,7 +630,26 @@ Tiêu chí chấp nhận:
 
 FR liên quan: FR-31, FR-32, FR-33, FR-34, FR-35, FR-13. Ưu tiên: Phải có.
 
-Tổng cộng 17 user story (16 của MVP cộng US-17 của giai đoạn D).
+### US-18 Đọc đoạn ngắn và trả lời câu hỏi
+
+Là Hùng, tôi muốn đọc đoạn văn ngắn đúng cấp N5 hoặc N4, bật furigana và bản dịch khi cần, rồi trả lời câu hỏi hiểu bài, để luyện đọc hiểu cả đoạn thay vì chỉ từng từ.
+
+Tiêu chí chấp nhận:
+- Given tôi đã đăng nhập và có mạng, When tôi mở `/doc`, Then tôi thấy danh sách bài theo tab N5 và N4 (mặc định theo cấp hồ sơ), mỗi bài có tiêu đề, chủ đề, số câu hỏi và trạng thái làm bài của tôi.
+- Given tôi mở một bài, When trang hiện ra, Then furigana đang bật, bản dịch đang tắt, và tôi thấy từ vựng của bài.
+- Given tôi tắt furigana hoặc bật bản dịch rồi mở lại bài khác trên cùng thiết bị, When trang hiện ra, Then hai lựa chọn đó được giữ nguyên.
+- Given bản dịch đang tắt, When tôi chạm một câu, Then bản dịch của riêng câu đó hiện ra; chạm lần nữa thì ẩn.
+- Given thiết bị có giọng `ja-JP`, When tôi bấm nút phát của một câu hoặc "Nghe cả bài", Then hệ thống đọc câu hoặc cả bài; không có giọng thì các nút phát không hiện.
+- Given tôi đã chọn đáp án cho cả 3 câu, When tôi bấm "Nộp bài", Then hệ thống hiện ngay từng câu đúng hay sai, đáp án đúng và lời giải thích, và tôi làm lại được.
+- Given đây là lần nộp đầu của bài trong ngày học, When có mạng, Then kết quả được lưu, XP của tôi tăng bằng số câu đúng, và "Đã làm x/3" cập nhật ở danh sách.
+- Given tôi nộp lại cùng bài trong cùng ngày học, When có mạng, Then XP không tăng thêm và điểm đã lưu của lượt đầu được giữ.
+- Given tôi vừa nộp bài đọc, When tôi kiểm tra lịch ôn, chuỗi ngày và tổng ngày học, Then số bản ghi log ôn, trạng thái FSRS, chuỗi ngày và tổng ngày học không đổi.
+- Given tôi mất mạng lúc nộp bài, When tôi bấm "Nộp bài", Then hệ thống vẫn hiện kết quả chấm, báo "Chưa lưu được kết quả, cần mạng" và có nút thử lại; có mạng lại bấm thử lại thì kết quả được lưu.
+- Given một bài có trạng thái `nhap`, When tôi dùng bản prod, Then bài đó không xuất hiện ở danh sách và không mở được; trên dev thì xuất hiện.
+
+FR liên quan: FR-36, FR-37, FR-38, FR-39, FR-40, FR-23. Ưu tiên: Phải có.
+
+Tổng cộng 18 user story (16 của MVP, US-17 của giai đoạn D, US-18 của giai đoạn E).
 
 ## 7. Ma trận truy vết
 
@@ -648,7 +679,7 @@ Bảng này nối mỗi yêu cầu chức năng với user story và use case. D
 | FR-20 | US-09 | UC-04 |
 | FR-21 | US-10 | UC-02 |
 | FR-22 | US-07, US-11 | UC-02 |
-| FR-23 | US-09, US-10 | UC-02, UC-03, UC-04 |
+| FR-23 | US-09, US-10, US-18 | UC-02, UC-03, UC-04 |
 | FR-24 | US-12 | — |
 | FR-25 | US-13 | — |
 | FR-26 | US-14 | UC-05 |
@@ -661,6 +692,11 @@ Bảng này nối mỗi yêu cầu chức năng với user story và use case. D
 | FR-33 | US-17 | UC-02, UC-03 |
 | FR-34 | US-17 | — |
 | FR-35 | US-17 | — |
+| FR-36 | US-18 | — |
+| FR-37 | US-18 | — |
+| FR-38 | US-18 | — |
+| FR-39 | US-18 | — |
+| FR-40 | US-18 | — |
 
 Ghi chú: FR-04, FR-24, FR-25 và FR-29 chưa có use case riêng vì luồng đủ đơn giản, được bao bởi user story và tiêu chí chấp nhận. FR-04 có thể thêm thành luồng thay thế của UC-01 khi thiết kế chi tiết.
 
@@ -718,11 +754,13 @@ Các điểm mở khi viết bản nháp đã được chốt và đưa vào yê
 
 25. **Ngữ pháp (28/11/2026, ADR-0009):** nội dung tự soạn trong `data/vi/grammar/`, lưu bảng `grammar_details`; một thẻ FSRS cho mỗi điểm; luyện tập trong trang bài học không vào FSRS và không cộng XP; vòng thẻ mới thêm 1 ngữ pháp (FR-13, FR-31..FR-35, US-17).
 
+26. **Bài đọc (29/11/2026, ADR-0010):** nội dung tự soạn trong `data/vi/reading/`, lưu bảng `reading_passages`; bài đọc không phải thẻ FSRS (đơn vị là bài, ôn lại qua từ vựng và ngữ pháp đã có); chấm lại ở máy chủ bằng RPC `submit_reading`; mỗi bài một lượt tính điểm mỗi ngày học để không cày XP; XP cộng +1 mỗi câu đúng nhưng bài đọc không tính ngày học và chuỗi ngày (như trắc nghiệm); cần mạng ở bản này, không dùng outbox; validator kiểm kanji theo cấp (FR-36..FR-40, US-18).
+
 Không còn điểm CẦN QUYẾT cho phạm vi MVP. Các yêu cầu dự kiến sau MVP nằm ở mục 10, chưa chốt.
 
 ## 10. Yêu cầu dự kiến (chưa chốt)
 
-Thêm 19/11/2026 theo `docs/00-plan.md` mục "Mở rộng phạm vi" và `docs/01-vision.md` mục 10 (quyết định 12–16). Mã `FR-C1`, `FR-D1`… là mã tạm theo giai đoạn. Chưa có tiêu chí chấp nhận, chưa vào ma trận truy vết (mục 7), chưa tính vào 30 FR của MVP. Khi chốt sẽ đánh mã `FR-xx` chính thức. Giai đoạn D đã chốt 28/11/2026 và chuyển thành FR-31..FR-35 (mục 3.11, US-17); bảng FR-D dưới đây giữ để đối chiếu mã cũ.
+Thêm 19/11/2026 theo `docs/00-plan.md` mục "Mở rộng phạm vi" và `docs/01-vision.md` mục 10 (quyết định 12–16). Mã `FR-C1`, `FR-D1`… là mã tạm theo giai đoạn. Chưa có tiêu chí chấp nhận, chưa vào ma trận truy vết (mục 7), chưa tính vào 30 FR của MVP. Khi chốt sẽ đánh mã `FR-xx` chính thức. Giai đoạn D đã chốt 28/11/2026 và chuyển thành FR-31..FR-35 (mục 3.11, US-17); bảng FR-D dưới đây giữ để đối chiếu mã cũ. Giai đoạn E đã chốt 29/11/2026 và chuyển thành FR-36..FR-40 (mục 3.12, US-18); bảng FR-E giữ để đối chiếu.
 
 ### Giai đoạn C: âm thanh
 
@@ -759,10 +797,12 @@ FR-35 (nguồn và bản quyền nội dung) là yêu cầu mới, không có m�
 
 | Mã tạm | Yêu cầu dự kiến |
 |---|---|
-| FR-E1 | Hệ thống có đoạn đọc ngắn tự soạn theo cấp N5/N4. |
-| FR-E2 | Người học bật/tắt furigana trong đoạn đọc. |
-| FR-E3 | Mỗi đoạn có câu hỏi hiểu bài và hệ thống báo đúng/sai. |
-| FR-E4 | Nội dung không chép từ đề JLPT thật. |
+| FR-E1 | Đã chốt 29/11/2026, thành FR-36 (mục 3.12). |
+| FR-E2 | Đã chốt 29/11/2026, thành FR-37 (furigana, bản dịch, phát âm). |
+| FR-E3 | Đã chốt 29/11/2026, thành FR-38 (câu hỏi chấm ngay) và FR-39 (lưu kết quả, XP). |
+| FR-E4 | Đã chốt 29/11/2026, thành FR-40. |
+
+Chi tiết: `docs/adr/0010-doc-hieu.md`.
 
 ### Giai đoạn F: nghe hội thoại
 
