@@ -366,12 +366,28 @@ function ReadingEntry() {
 
 function ListeningEntry() {
   return (
-    <Reveal index={7} className="col-span-2 lg:col-span-4">
+    <Reveal index={7} className="col-span-2 lg:col-span-6">
       <Link
         href="/nghe"
         className="dash-quiz flex min-h-16 w-full items-center justify-between gap-4 rounded-full border-2 border-ink bg-paper px-6 text-[18px] font-bold"
       >
         <span>Nghe hội thoại</span>
+        <span aria-hidden="true" className="text-[24px] leading-none">
+          →
+        </span>
+      </Link>
+    </Reveal>
+  );
+}
+
+function SpeakingEntry() {
+  return (
+    <Reveal index={8} className="col-span-2 lg:col-span-6">
+      <Link
+        href="/noi"
+        className="dash-quiz flex min-h-16 w-full items-center justify-between gap-4 rounded-full border-2 border-ink bg-paper px-6 text-[18px] font-bold"
+      >
+        <span>Luyện nói</span>
         <span aria-hidden="true" className="text-[24px] leading-none">
           →
         </span>
@@ -467,6 +483,7 @@ export function Dashboard() {
           <GrammarEntry />
           <ReadingEntry />
           <ListeningEntry />
+          <SpeakingEntry />
         </div>
       )}
 

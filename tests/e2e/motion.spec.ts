@@ -59,6 +59,11 @@ test.describe("chuyển động (1280px)", () => {
   test("chế độ thường: khối có lớp is-in, opacity 1; số đếm tới giá trị cuối", async ({ page }) => {
     await openHome(page);
     await expect(page.locator("html")).toHaveClass(/motion-ready/);
+    // Trang chính dài hơn khung 800px: cuộn dần để các khối phía dưới vào khung nhìn rồi mới hiện.
+    for (let y = 0; y < 4000; y += 300) {
+      await page.mouse.wheel(0, 300);
+      await page.waitForTimeout(60);
+    }
     await expect.poll(async () => (await motionState(page)).every((s) => s.isIn && s.opacity === "1"), { timeout: 5000 }).toBe(true);
     await expect(page.getByRole("region", { name: "XP" }).locator('[aria-hidden="true"]').first()).toHaveText("1.234");
     await expect(page.getByRole("region", { name: "Ngày học" }).locator('[aria-hidden="true"]').first()).toHaveText("19");

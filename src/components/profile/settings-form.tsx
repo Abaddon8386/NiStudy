@@ -21,6 +21,7 @@ import { Panel } from "@/ui/Panel";
 import { SectionTitle } from "@/ui/SectionTitle";
 import { Switch } from "@/ui/Switch";
 import { SoundSettings } from "./sound-settings";
+import { RecordingSettings } from "@/components/speaking/recording-settings";
 import { ChipRow, DateRow, NumberRow } from "./fields";
 import { SaveStatus, type SaveState } from "./save-status";
 
@@ -213,6 +214,8 @@ export function SettingsForm() {
         </section>
 
         <SoundSettings />
+
+        <RecordingSettings />
 
         <section aria-labelledby="app-h" className="flex flex-col gap-4">
           <SectionTitle id="app-h">Ứng dụng</SectionTitle>

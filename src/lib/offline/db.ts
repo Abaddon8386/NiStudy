@@ -2,20 +2,43 @@ import { deleteDB, openDB, type DBSchema, type IDBPDatabase } from "idb";
 import type { OutboxStore } from "@/lib/domain/review-outbox";
 import type { ReviewPayload } from "@/lib/domain/review";
 import type { SessionSnapshot } from "@/lib/domain/session-resume";
+import { MAX_RECORDINGS, keysToEvict } from "@/lib/recording/limit";
 
 /**
  * Kho IndexedDB `nihongo` (ADR-0004, FR-27, FR-28, FR-30). Mọi bản ghi có `userId`; đọc luôn lọc theo
- * người dùng hiện tại. Không lưu dữ liệu nào khác ngoài lượt ôn chưa gửi và snapshot phiên ôn.
+ * người dùng hiện tại. Lưu lượt ôn chưa gửi, snapshot phiên ôn và (từ v2) bản ghi âm luyện nói chỉ nằm trên máy.
  */
 export const DB_NAME = "nihongo";
-const DB_VERSION = 1;
+export const DB_VERSION = 2;
 
 type OutboxRecord = ReviewPayload & { userId: string };
 type SessionRecord = SessionSnapshot & { savedAt: number };
 
+/** Bản ghi âm luyện nói (v2). `key` = `${userId}|${source}|${itemId}|${lineIndex}`. */
+export interface RecordingRow {
+  key: string;
+  userId: string;
+  blob: Blob;
+  mimeType: string;
+  createdAt: number;
+  durationMs: number;
+}
+
 interface NihongoDB extends DBSchema {
   outbox: { key: string; value: OutboxRecord; indexes: { userId: string } };
   session: { key: string; value: SessionRecord };
+  recordings: { key: string; value: RecordingRow; indexes: { userId: string } };
+}
+
+/** Nâng cấp theo từng phiên bản; DB v1 đang có giữ nguyên outbox/session, chỉ thêm store mới. */
+export function upgradeNihongoDb(db: IDBPDatabase<NihongoDB>, oldVersion: number): void {
+  if (oldVersion < 1) {
+    db.createObjectStore("outbox", { keyPath: "review_id" }).createIndex("userId", "userId");
+    db.createObjectStore("session", { keyPath: "userId" });
+  }
+  if (oldVersion < 2) {
+    db.createObjectStore("recordings", { keyPath: "key" }).createIndex("userId", "userId");
+  }
 }
 
 let dbPromise: Promise<IDBPDatabase<NihongoDB>> | null = null;
@@ -23,9 +46,8 @@ let dbPromise: Promise<IDBPDatabase<NihongoDB>> | null = null;
 function getDb(): Promise<IDBPDatabase<NihongoDB>> {
   if (!dbPromise) {
     const p = openDB<NihongoDB>(DB_NAME, DB_VERSION, {
-      upgrade(db) {
-        db.createObjectStore("outbox", { keyPath: "review_id" }).createIndex("userId", "userId");
-        db.createObjectStore("session", { keyPath: "userId" });
+      upgrade(db, oldVersion) {
+        upgradeNihongoDb(db, oldVersion);
       },
       // Tab khác xóa/nâng cấp DB: đóng kết nối để không chặn.
       blocking() {
@@ -85,6 +107,39 @@ export async function loadSnapshot(userId: string): Promise<SessionSnapshot | nu
 export async function deleteSnapshot(userId: string): Promise<void> {
   const db = await getDb();
   await db.delete("session", userId);
+}
+
+/** Ghi (đè) bản ghi âm; quá `MAX_RECORDINGS` bản của cùng người dùng thì xóa bản cũ nhất. */
+export async function putRecordingRow(row: RecordingRow, max = MAX_RECORDINGS): Promise<void> {
+  const db = await getDb();
+  const tx = db.transaction("recordings", "readwrite");
+  await tx.store.put(row);
+  const rows = await tx.store.index("userId").getAll(row.userId);
+  for (const k of keysToEvict(rows, max)) await tx.store.delete(k);
+  await tx.done;
+}
+
+export async function getRecordingRow(key: string): Promise<RecordingRow | null> {
+  const db = await getDb();
+  return (await db.get("recordings", key)) ?? null;
+}
+
+export async function deleteRecordingRow(key: string): Promise<void> {
+  const db = await getDb();
+  await db.delete("recordings", key);
+}
+
+/** Khóa các bản ghi của một người dùng (không đọc blob nặng thêm lần nữa). */
+export async function listRecordingKeys(userId: string): Promise<string[]> {
+  const db = await getDb();
+  return (await db.getAllKeysFromIndex("recordings", "userId", userId)) as string[];
+}
+
+export async function deleteRecordingsForUser(userId: string): Promise<void> {
+  const db = await getDb();
+  const tx = db.transaction("recordings", "readwrite");
+  const keys = (await tx.store.index("userId").getAllKeys(userId)) as string[];
+  await Promise.all([...keys.map((k) => tx.store.delete(k)), tx.done]);
 }
 
 /** Xóa hẳn DB `nihongo` (đăng xuất, xóa tài khoản). Không treo quá 3 giây nếu tab khác giữ kết nối. */

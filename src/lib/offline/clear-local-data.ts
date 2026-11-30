@@ -4,10 +4,19 @@ import { deleteLocalDb } from "./db";
 /**
  * Xóa dữ liệu cục bộ của ứng dụng khi đăng xuất / xóa tài khoản (FR-03, FR-30).
  * Nơi gọi phải cảnh báo/gửi hàng chờ lượt ôn trước (xem SignOutButton); hàm này xóa hàng chờ trong bộ nhớ,
- * sessionStorage và xóa hẳn DB IndexedDB `nihongo` (lượt chưa gửi, snapshot phiên ôn).
+ * sessionStorage và xóa hẳn DB IndexedDB `nihongo` (lượt chưa gửi, snapshot phiên ôn, bản ghi âm luyện nói).
  */
 export async function clearLocalData(): Promise<void> {
   clearOutbox();
+  try {
+    // Dấu "đã luyện" của /noi (localStorage); bản ghi âm nằm trong DB bị xóa bên dưới.
+    for (let i = localStorage.length - 1; i >= 0; i--) {
+      const k = localStorage.key(i);
+      if (k?.startsWith("nihongo:noi-practiced:")) localStorage.removeItem(k);
+    }
+  } catch {
+    /* bỏ qua */
+  }
   try {
     sessionStorage.clear();
   } catch {
