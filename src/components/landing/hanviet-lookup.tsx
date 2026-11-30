@@ -20,7 +20,7 @@ export function HanVietLookup({ data, initial = "học" }: { data: HanVietData; 
     <div className="lp-lookup" data-ui="">
       <form role="search" onSubmit={(e) => e.preventDefault()} aria-describedby={statusId}>
         <label htmlFor={`${id}-q`} className="block text-[18px] font-bold">
-          Gõ một từ Hán Việt bạn biết
+          Âm Hán Việt bạn biết
         </label>
         <input
           id={`${id}-q`}
@@ -41,12 +41,12 @@ export function HanVietLookup({ data, initial = "học" }: { data: HanVietData; 
           </button>
         ))}
       </div>
-      <p id={statusId} role="status" className="mt-4 text-[14px] text-ink-2">
+      <p id={statusId} role="status" className="lp-lookup-status mt-4 text-[14px]">
         {!trimmed
-          ? "Gõ ví dụ: học, sinh, thời gian."
+          ? "Thử: học, sinh, thời gian."
           : hits.length
-            ? `${hits.length} chữ và từ khớp với “${trimmed}”.`
-            : `Chưa có chữ nào khớp với “${trimmed}” trong kanji N5–N4. Thử một âm khác.`}
+            ? `${hits.length} khớp với “${trimmed}”.`
+            : `Chưa có chữ khớp với “${trimmed}”. Thử âm khác.`}
       </p>
       <ul className="lp-lookup-hits mt-3">
         {hits.map((h) => (

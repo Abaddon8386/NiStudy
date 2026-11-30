@@ -36,9 +36,12 @@ export function SessionCta({
   secondary = "secondary",
   size = "lg",
   showSecondary = true,
-  primaryLabel = "Bắt đầu học miễn phí",
+  primaryLabel = "Học miễn phí",
+  secondarySize,
   className,
 }: {
+  /** Cỡ riêng của nút Đăng nhập (mặc định bằng `size`). */
+  secondarySize?: "lg" | "md";
   /** Nhãn nút chính khi chưa đăng nhập (thanh trên dùng nhãn ngắn). */
   primaryLabel?: string;
   primary?: ButtonVariant;
@@ -60,7 +63,7 @@ export function SessionCta({
             {primaryLabel}
           </Button>
           {showSecondary ? (
-            <Button href="/dang-nhap" variant={secondary} size={size}>
+            <Button href="/dang-nhap" variant={secondary} size={secondarySize ?? size}>
               Đăng nhập
             </Button>
           ) : null}

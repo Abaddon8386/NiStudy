@@ -9,17 +9,44 @@ test.beforeEach(async ({ page }) => {
 });
 
 const AXE_TAGS = ["wcag2a", "wcag2aa", "wcag21a", "wcag21aa"];
-const credits = JSON.parse(readFileSync("public/media/credits.json", "utf8")) as { caption: string; license: string }[];
+const credits = JSON.parse(readFileSync("public/media/credits.json", "utf8")) as {
+  file: string;
+  poster?: string;
+  caption: string;
+  creator: string;
+  license: string;
+}[];
 
-const SECTION_HEADINGS = [
-  "Đủ các mảng, một chỗ học.",
-  "Âm Hán Việt là lối tắt.",
-  "Một ngày học, bốn nhịp.",
-  "Đã có hôm nay, và đang làm tiếp.",
-  "Chữ đầu tiên học hôm nay?",
+/** Các cảnh theo thứ tự: id, câu tiếng Nhật hiển thị (không furigana), cách đọc để phát âm. */
+const SCENES = [
+  { id: "mo-dau", ja: "はじめまして", reading: "はじめまして" },
+  { id: "nghe", ja: "次は 新宿", reading: "つぎは しんじゅく" },
+  { id: "noi", ja: "ラーメンを ください", reading: "ラーメンを ください" },
+  { id: "kanji", ja: "学校", reading: "がっこう" },
+  { id: "doc", ja: "出口", reading: "でぐち" },
+  { id: "muc-tieu", ja: "頑張って", reading: "がんばって" },
+] as const;
+
+// Chuỗi học thuật/số liệu bị cấm trên trang (brief v4).
+const BANNED = [
+  "FSRS",
+  "JLPT",
+  "208",
+  "668",
+  "245",
+  "Lại",
+  "Khó",
+  "Được",
+  "Dễ",
+  "âm đục",
+  "âm ghép",
+  "lịch ôn",
+  "Hiragana",
+  "Katakana",
+  "ôn đúng lúc",
 ];
 
-/** Cuộn hết trang để mọi khối hiện dần và câu tuyên ngôn sáng đủ, rồi về đầu. */
+/** Cuộn hết trang để mọi khối hiện dần, rồi về đầu. */
 async function scrollThrough(page: Page) {
   const h = await page.evaluate(() => document.documentElement.scrollHeight);
   const step = await page.evaluate(() => Math.round(innerHeight * 0.7));
@@ -34,19 +61,54 @@ async function scrollThrough(page: Page) {
 const overflow = (page: Page) =>
   page.evaluate(() => document.documentElement.scrollWidth - document.documentElement.clientWidth);
 
+/** Giả speechSynthesis có một giọng ja-JP (hoặc không giọng): speak ghi `lang|text` vào window.__spoken. */
+async function fakeSpeech(page: Page, withVoice: boolean) {
+  await page.addInitScript((withVoice) => {
+    const w = window as unknown as { __spoken: string[] };
+    w.__spoken = [];
+    const voices = withVoice ? [{ name: "Fake JA", lang: "ja-JP", localService: true, default: false, voiceURI: "Fake JA" }] : [];
+    class FakeUtterance {
+      text: string;
+      lang = "";
+      rate = 1;
+      voice: unknown = null;
+      onend?: () => void;
+      constructor(text: string) {
+        this.text = text;
+      }
+    }
+    Object.defineProperty(window, "SpeechSynthesisUtterance", { configurable: true, value: FakeUtterance });
+    Object.defineProperty(window, "speechSynthesis", {
+      configurable: true,
+      value: {
+        getVoices: () => voices,
+        speak: (u: { text: string; lang: string; onend?: () => void }) => {
+          w.__spoken.push(`${u.lang}|${u.text}`);
+          setTimeout(() => u.onend?.(), 50);
+        },
+        cancel: () => {},
+        addEventListener: () => {},
+        removeEventListener: () => {},
+      },
+    });
+  }, withVoice);
+}
+const spoken = (page: Page) => page.evaluate(() => (window as unknown as { __spoken: string[] }).__spoken);
+
 test.describe("điều hướng", () => {
   test("chưa đăng nhập mở / thì tới /gioi-thieu", async ({ page }) => {
     await page.goto("/");
     await expect(page).toHaveURL(/\/gioi-thieu$/);
-    await expect(page.getByRole("heading", { level: 1, name: "Học tiếng Nhật trọn vẹn." })).toBeVisible();
+    await expect(page.getByRole("heading", { level: 1, name: "Tiếng Nhật, bắt đầu từ hôm nay." })).toBeVisible();
   });
 
   test("CTA chính dẫn tới /dang-ky; có nút Đăng nhập", async ({ page }) => {
     await page.goto("/gioi-thieu");
     const main = page.locator("main");
-    const cta = main.getByRole("link", { name: "Bắt đầu học miễn phí" }).first();
+    const cta = main.getByRole("link", { name: "Học miễn phí" }).first();
     await expect(cta).toHaveAttribute("href", "/dang-ky");
     await expect(main.getByRole("link", { name: "Đăng nhập" }).first()).toHaveAttribute("href", "/dang-nhap");
+    await expect(main.getByRole("link", { name: "Bắt đầu", exact: true })).toHaveAttribute("href", "/dang-ky");
     await cta.click();
     await expect(page).toHaveURL(/\/dang-ky$/);
   });
@@ -60,7 +122,7 @@ test.describe("điều hướng", () => {
     await expect(page).toHaveURL(/\/gioi-thieu$/);
     const go = page.locator("main").getByRole("link", { name: "Vào học" }).first();
     await expect(go).toHaveAttribute("href", "/");
-    await expect(page.locator("main").getByRole("link", { name: "Bắt đầu học miễn phí" })).toHaveCount(0);
+    await expect(page.locator("main").getByRole("link", { name: "Học miễn phí" })).toHaveCount(0);
   });
 
   test("màn đăng nhập và đăng ký có liên kết Tìm hiểu Nihongo", async ({ page }) => {
@@ -72,15 +134,32 @@ test.describe("điều hướng", () => {
 });
 
 test.describe("nội dung và cấu trúc", () => {
-  test("đúng một main, một h1, đủ tiêu đề các phần; chữ Nhật có lang=ja", async ({ page }) => {
+  test("đúng một main, một h1, đủ cảnh; câu Nhật to và có lang=ja; chữ Nhật trần đều trong lang=ja", async ({ page }) => {
     await page.goto("/gioi-thieu");
     await expect(page.locator("main")).toHaveCount(1);
     await expect(page.locator("h1")).toHaveCount(1);
-    for (const name of SECTION_HEADINGS) {
+    for (const name of ["Nghe", "Nói", "Kanji", "Đọc", "Đỗ N5. Rồi N4.", "Nhìn thử app", "Gõ âm Hán Việt", "Chuyến đi bắt đầu ở đây."]) {
       await expect(page.getByRole("heading", { level: 2, name })).toBeAttached();
     }
-    await expect(page.getByText("Sắp có", { exact: true }).first()).toBeAttached();
-    // Mọi chữ kanji/kana hiển thị nằm trong phần tử có lang="ja" (trừ bản sr-only của câu tuyên ngôn).
+    for (const sc of SCENES) {
+      const line = page.locator(`#${sc.id} .sc-ja`);
+      await expect(line).toHaveAttribute("lang", "ja");
+      // Văn bản hiển thị không kể furigana (<rt>) và <rp>.
+      const base = await line.evaluate((el) => {
+        const c = el.cloneNode(true) as HTMLElement;
+        c.querySelectorAll("rt, rp").forEach((n) => n.remove());
+        return (c.textContent ?? "").trim();
+      });
+      expect(base).toBe(sc.ja);
+    }
+    // Câu tiếng Nhật là chữ lớn nhất trang: không nhỏ hơn bất kỳ chữ tiếng Việt nào.
+    const sizes = await page.evaluate(() => {
+      const px = (el: Element) => parseFloat(getComputedStyle(el).fontSize);
+      const ja = Math.min(...[...document.querySelectorAll(".sc-ja")].map(px));
+      const vi = Math.max(...[...document.querySelectorAll("main h1, .sc-h2, .sc-vi, .sc-hv, .app-h, .hv-h")].map(px));
+      return { ja, vi };
+    });
+    expect(sizes.ja).toBeGreaterThanOrEqual(sizes.vi);
     const bare = await page.evaluate(() => {
       const re = /[぀-ヿ一-鿿]/;
       const out: string[] = [];
@@ -95,25 +174,52 @@ test.describe("nội dung và cấu trúc", () => {
     expect(bare).toEqual([]);
   });
 
-  test("ảnh có alt đúng nghĩa; ảnh trang trí alt rỗng; clip không tự tải trước", async ({ page }) => {
+  test("không có chuỗi học thuật bị cấm; chữ tiếng Việt mỗi cảnh <= 12 từ (không tính nút/liên kết/ô tra cứu)", async ({ page }) => {
     await page.goto("/gioi-thieu");
-    // Ảnh trong chuỗi cảnh (.ss) là trang trí, alt rỗng; chú thích là văn bản thật.
-    const deco = await page.locator("main .ss img").evaluateAll((els) => els.map((e) => e.getAttribute("alt")));
-    expect(deco.length).toBeGreaterThanOrEqual(1);
-    expect(deco.every((a) => a === "")).toBe(true);
-    await expect(page.locator("main .ss figcaption").first()).toContainText("Ōmorimachi");
-    const imgs = await page.locator("main img:not(.ss img)").evaluateAll((els) =>
-      els.map((e) => ({ alt: e.getAttribute("alt"), src: e.getAttribute("src") ?? "" })),
+    const text = await page.locator("main").innerText();
+    for (const b of BANNED) expect(text, b).not.toContain(b);
+    const counts = await page.evaluate(() => {
+      const words = (root: Element) => {
+        const c = root.cloneNode(true) as HTMLElement;
+        c.querySelectorAll("a, button, [lang='ja'], .sr-only, rt, rp, .lp-lookup").forEach((n) => n.remove());
+        return (c.textContent ?? "").trim().split(/\s+/).filter(Boolean).length;
+      };
+      return [...document.querySelectorAll("main section")].map((s) => ({ id: s.id || s.className, n: words(s) }));
+    });
+    expect(counts.length).toBe(9);
+    for (const c of counts) expect(c.n, c.id).toBeLessThanOrEqual(12);
+    // Không đoạn văn: không thẻ <p> nào quá 8 từ trong main.
+    const longest = await page.evaluate(() =>
+      Math.max(...[...document.querySelectorAll("main p")].map((p) => (p.textContent ?? "").trim().split(/\s+/).filter(Boolean).length)),
     );
-    expect(imgs.length).toBeGreaterThanOrEqual(6);
-    for (const i of imgs) {
-      expect(i.alt, i.src).not.toBeNull();
-      expect((i.alt ?? "").length, i.src).toBeGreaterThan(10);
+    expect(longest).toBeLessThanOrEqual(8);
+  });
+
+  test("ảnh nền trang trí (alt rỗng); mọi media dùng đều có trong credits.json và được ghi nguồn ở chân trang", async ({ page }) => {
+    const media = new Set<string>();
+    page.on("request", (r) => {
+      const m = /\/media\/([\w-]+\.(?:webp|mp4|webm))/.exec(decodeURIComponent(r.url()));
+      if (m) media.add(m[1]);
+    });
+    await page.goto("/gioi-thieu");
+    const alts = await page.locator("main img").evaluateAll((els) => els.map((e) => e.getAttribute("alt")));
+    expect(alts.length).toBeGreaterThanOrEqual(1);
+    expect(alts.every((a) => a === "")).toBe(true);
+    await scrollThrough(page);
+    const known = new Set(credits.flatMap((c) => [c.file.replace("/media/", ""), c.poster?.replace("/media/", "") ?? ""]));
+    for (const f of media) {
+      expect(known.has(f) || known.has(f.replace(/\.webm$/, ".mp4")), f).toBe(true);
     }
-    const video = page.locator("main .lp-fig video");
-    await expect(video).toHaveAttribute("preload", "none");
-    await expect(video).toHaveAttribute("poster", /\/media\/.+\.webp$/);
-    expect(await video.evaluate((v: HTMLVideoElement) => v.muted)).toBe(true);
+    // Chân trang nêu tác giả và giấy phép của từng ảnh/video đã dùng.
+    const foot = await page.locator(".lp-foot-credit").innerText();
+    const used = credits.filter((c) =>
+      [...media].some((f) => c.file.endsWith(f.replace(/\.webm$/, ".mp4")) || c.poster?.endsWith(f)),
+    );
+    expect(used.length).toBeGreaterThanOrEqual(5);
+    for (const c of used) {
+      expect(foot, c.file).toContain(c.creator.split(",")[0]);
+      expect(foot, c.file).toContain(c.license);
+    }
   });
 
   test("/nguon-du-lieu có mục Hình ảnh và video khớp credits.json", async ({ page }) => {
@@ -129,10 +235,36 @@ test.describe("nội dung và cấu trúc", () => {
   });
 });
 
+test.describe("thứ sống: nút loa mỗi cảnh", () => {
+  test("bấm loa đọc đúng câu kana của từng cảnh", async ({ page }) => {
+    await fakeSpeech(page, true);
+    await page.goto("/gioi-thieu");
+    for (const [i, sc] of SCENES.entries()) {
+      const btn = page.locator(`#${sc.id}`).getByRole("button", { name: `Phát âm: ${sc.reading}` });
+      await btn.scrollIntoViewIfNeeded();
+      expect((await btn.boundingBox())!.width).toBeGreaterThanOrEqual(44);
+      await btn.click();
+      await expect.poll(async () => (await spoken(page)).length).toBe(i + 1);
+      expect((await spoken(page))[i]).toBe(`ja-JP|${sc.reading}`);
+    }
+    // Cảnh cuối (mời đăng ký) cũng nói được.
+    await page.getByRole("button", { name: "Phát âm: いってきます" }).click();
+    await expect.poll(async () => (await spoken(page)).at(-1)).toBe("ja-JP|いってきます");
+  });
+
+  test("không có giọng tiếng Nhật: không hiện nút loa, câu vẫn đọc được", async ({ page }) => {
+    await fakeSpeech(page, false);
+    await page.goto("/gioi-thieu");
+    await expect(page.locator(".sc-ja").first()).toBeVisible();
+    await page.waitForTimeout(500);
+    await expect(page.locator(".sc-listen")).toHaveCount(0);
+  });
+});
+
 test.describe("thứ sống: tra âm Hán Việt", () => {
   test("dùng được hoàn toàn bằng bàn phím", async ({ page }) => {
     await page.goto("/gioi-thieu");
-    const input = page.getByLabel("Gõ một từ Hán Việt bạn biết");
+    const input = page.getByLabel("Âm Hán Việt bạn biết");
     await input.focus();
     await page.keyboard.press("Control+A");
     await page.keyboard.type("thoi gian");
@@ -156,28 +288,28 @@ test.describe("thứ sống: tra âm Hán Việt", () => {
 });
 
 test.describe("chuyển động", () => {
-  test("reduced-motion: không video tự chạy, không dải chữ chạy, nội dung hiện đủ, cảnh không ghim", async ({ browser }) => {
+  test("reduced-motion: ảnh tĩnh, không video, không Ken Burns, không nút dừng, cảnh không ghim, nội dung đủ", async ({ browser }) => {
     const ctx = await browser.newContext({ reducedMotion: "reduce", viewport: { width: 1280, height: 800 } });
     const page = await ctx.newPage();
     await page.goto("/gioi-thieu");
     await expect(page.locator("h1")).toBeVisible();
     await page.waitForTimeout(500);
-    const state = await page.evaluate(() => {
-      const v = document.querySelector("main video") as HTMLVideoElement;
-      return {
-        videoPaused: v.paused,
-        videoSrc: v.currentSrc,
-        sources: v.querySelectorAll("source").length,
-        marquee: getComputedStyle(document.querySelector(".lp-marquee-track")!).animationName,
-        live: document.querySelectorAll("[data-live]").length,
-        lenis: document.documentElement.classList.contains("lenis"),
-        hidden: [...document.querySelectorAll("[data-motion], .lp-step, .lp-step-text p, .lp-clip figcaption")].filter(
-          (e) => Number(getComputedStyle(e).opacity) < 1,
-        ).length,
-      };
-    });
-    expect(state).toEqual({ videoPaused: true, videoSrc: "", sources: 0, marquee: "none", live: 0, lenis: false, hidden: 0 });
-    await expect(page.getByRole("button", { name: "Dừng video" })).toHaveCount(0);
+    const state = await page.evaluate(() => ({
+      videos: document.querySelectorAll("main video").length,
+      fx: document.querySelector(".lp")!.hasAttribute("data-fx"),
+      kb: [...document.querySelectorAll(".sc-img")].map((e) => getComputedStyle(e).animationName),
+      pos: [...document.querySelectorAll(".lp-scenes > .sc")].map((e) => getComputedStyle(e).position),
+      lenis: document.documentElement.classList.contains("lenis"),
+      hidden: [...document.querySelectorAll("[data-motion], .sc-ja, .sc-vi")].filter((e) => Number(getComputedStyle(e).opacity) < 1).length,
+    }));
+    expect(state.videos).toBe(0);
+    expect(state.fx).toBe(false);
+    expect(state.kb.every((k) => k === "none")).toBe(true);
+    expect(state.pos.every((p) => p === "relative")).toBe(true);
+    expect(state.lenis).toBe(false);
+    expect(state.hidden).toBe(0);
+    await expect(page.getByRole("button", { name: /chuyển động/ })).toHaveCount(0);
+    for (const sc of SCENES) await expect(page.locator(`#${sc.id} .sc-ja`)).toBeAttached();
     await ctx.close();
   });
 
@@ -187,99 +319,63 @@ test.describe("chuyển động", () => {
     await page.goto("/gioi-thieu");
     await expect(page.locator("html")).not.toHaveClass(/motion-ready/);
     await expect(page.locator("h1")).toBeVisible();
-    for (const name of SECTION_HEADINGS) {
+    for (const sc of SCENES) {
+      const line = page.locator(`#${sc.id} .sc-ja`);
+      await line.scrollIntoViewIfNeeded();
+      await expect(line).toBeVisible();
+    }
+    for (const name of ["Nhìn thử app", "Gõ âm Hán Việt", "Chuyến đi bắt đầu ở đây."]) {
       const h = page.getByRole("heading", { level: 2, name });
       await h.scrollIntoViewIfNeeded();
       await expect(h).toBeVisible();
     }
     // Kết quả mặc định của ô tra cứu có sẵn trong HTML.
     await expect(page.locator(".lp-lookup-hits li").first()).toContainText("学");
-    // Bốn bước "một ngày học" đều đọc được.
-    for (const verb of ["Mở", "Lật", "Chấm", "Đóng dấu"]) {
-      await expect(page.getByRole("heading", { level: 3, name: verb, exact: true })).toBeVisible();
-    }
-    const opacities = await page
-      .locator("[data-motion], .lp-step-text p, .lp-read [aria-hidden] > span")
-      .evaluateAll((els) => els.map((e) => Number(getComputedStyle(e).opacity)));
+    const opacities = await page.locator("[data-motion], .sc-ja, .sc-vi").evaluateAll((els) => els.map((e) => Number(getComputedStyle(e).opacity)));
     expect(opacities.every((o) => o === 1)).toBe(true);
+    await expect(page.getByRole("button", { name: /chuyển động/ })).toHaveCount(0);
     await ctx.close();
   });
 
-  test("chế độ thường: cảnh ghim chạy theo cuộn (bước đổi, cuộn phim hero đổi tiến độ)", async ({ page }) => {
+  test("chế độ thường 1280px: cảnh ghim chồng nhau, chỉ clip cảnh đầu tải ngay, clip cảnh sau tải khi gần", async ({ page }) => {
+    const clipRequests: string[] = [];
+    page.on("request", (r) => {
+      if (/\/media\/.+\.(mp4|webm)/.test(r.url())) clipRequests.push(r.url());
+    });
     await page.setViewportSize({ width: 1280, height: 800 });
     await page.goto("/gioi-thieu");
-    await expect(page.locator(".lp-hero")).toHaveAttribute("data-live", "");
-    await expect(page.locator(".lp-story")).toHaveAttribute("data-live", "");
-    const track = await page.evaluate(() => {
-      const r = document.querySelector("[data-story-track]")!.getBoundingClientRect();
-      return { top: r.top + scrollY, h: r.height };
-    });
-    await page.evaluate((y) => scrollTo(0, y), track.top + (track.h - 800) * 0.6);
-    await expect(page.locator(".lp-story")).toHaveAttribute("data-step", "2");
-    await page.evaluate(() => scrollTo(0, 600));
-    await expect
-      .poll(() => page.evaluate(() => Number(getComputedStyle(document.querySelector(".lp-hero")!).getPropertyValue("--p"))))
-      .toBeGreaterThan(0.2);
+    await expect(page.locator(".lp")).toHaveAttribute("data-fx", "");
+    const pos = await page.evaluate(() => [...document.querySelectorAll(".lp-scenes > .sc")].map((e) => getComputedStyle(e).position));
+    expect(pos.every((p) => p === "sticky")).toBe(true);
+    // Chỉ clip cảnh đầu có mặt: một <video> với hai nguồn (WebM rồi MP4).
+    const hero = page.locator("#mo-dau video");
+    await expect(hero).toHaveCount(1);
+    await expect(hero.locator("source")).toHaveCount(2);
+    expect(await hero.evaluate((v: HTMLVideoElement) => v.muted)).toBe(true);
+    await expect(page.locator("main video")).toHaveCount(1);
+    expect(clipRequests.every((u) => u.includes("chochin-dem"))).toBe(true);
+    // Cuộn tới cảnh cuối: clip của nó được gắn.
+    await page.evaluate(() => scrollTo(0, document.getElementById("muc-tieu")!.getBoundingClientRect().top + scrollY));
+    await expect(page.locator("#muc-tieu video")).toHaveCount(1);
   });
-});
 
-test.describe("hero: khung phim và tiêu đề", () => {
-  for (const [w, h] of [
-    [1280, 800],
-    [1440, 900],
-    [1920, 1080],
-  ] as const) {
-    test(`${w}px: cửa sổ phim có viền, mỗi nửa câu một dòng không đè khung`, async ({ page }) => {
-      await page.setViewportSize({ width: w, height: h });
-      await page.goto("/gioi-thieu");
-      await expect(page.locator(".lp-hero")).toHaveAttribute("data-live", "");
-      await page.waitForTimeout(1500); // chờ chữ trồi và cửa sổ mở xong
-      const m = await page.evaluate(() => {
-        const rect = (s: string) => document.querySelector(s)!.getBoundingClientRect();
-        const reel = rect(".lp-reel");
-        const a = rect(".lp-hero-a [data-split]");
-        const b = rect(".lp-hero-b");
-        const fs = parseFloat(getComputedStyle(document.querySelector(".lp-hero-title")!).fontSize);
-        return {
-          border: getComputedStyle(document.querySelector(".lp-reel")!).borderTopWidth,
-          lines: Math.round(a.height / (fs * 1.0)),
-          aRight: a.right,
-          bLeft: b.left,
-          reelLeft: reel.left,
-          reelRight: reel.right,
-        };
-      });
-      expect(m.border).toBe("3px");
-      expect(m.lines).toBeLessThanOrEqual(2); // đệm mặt nạ chữ làm cao hơn 1 dòng một chút, nhưng không thể là 2 dòng
-      expect(m.aRight).toBeLessThanOrEqual(m.reelLeft);
-      expect(m.bLeft).toBeGreaterThanOrEqual(m.reelRight);
-    });
-  }
-
-  test("cuộn hero: khung nằm trong cửa sổ, nền sân khấu đổi màu theo khung", async ({ page }) => {
-    await page.setViewportSize({ width: 1440, height: 900 });
+  test("nút dừng chuyển động dừng clip và Ken Burns, bấm lại thì chạy tiếp", async ({ page }) => {
+    await page.setViewportSize({ width: 1280, height: 800 });
     await page.goto("/gioi-thieu");
-    await expect(page.locator(".lp-hero")).toHaveAttribute("data-live", "");
-    const bg = () => page.evaluate(() => getComputedStyle(document.querySelector(".lp-hero")!).backgroundColor);
-    const start = await bg();
-    // Khung giữa (あ) đứng yên ở ~1/4 hero: nền chuyển sang teal, chữ chuyển sang trắng.
-    await page.evaluate(() => {
-      const hero = document.querySelector<HTMLElement>(".lp-hero")!;
-      scrollTo(0, (hero.offsetHeight - innerHeight) * 0.25);
-    });
-    await expect.poll(bg).not.toBe(start);
-    const state = await page.evaluate(() => {
-      const reel = document.querySelector(".lp-reel")!.getBoundingClientRect();
-      const frame = document.querySelectorAll(".lp-frame")[1].getBoundingClientRect();
-      return {
-        inside: frame.top >= reel.top - 1 && frame.bottom <= reel.bottom + 1,
-        text: getComputedStyle(document.querySelector(".lp-hero-title")!).color,
-        away: document.querySelector(".lp-hero")!.hasAttribute("data-away"),
-      };
-    });
-    expect(state.inside).toBe(true);
-    expect(state.text).toBe("rgb(255, 255, 255)");
-    expect(state.away).toBe(true);
+    const pause = page.getByRole("button", { name: "Dừng chuyển động" });
+    await expect(pause).toHaveAttribute("aria-pressed", "false");
+    expect((await pause.boundingBox())!.height).toBeGreaterThanOrEqual(44);
+    await page.evaluate(() => scrollTo(0, document.getElementById("noi")!.getBoundingClientRect().top + scrollY));
+    const kb = () => page.evaluate(() => getComputedStyle(document.querySelector("#noi .sc-img")!).animationPlayState);
+    expect(await kb()).toBe("running");
+    await pause.click();
+    const play = page.getByRole("button", { name: "Phát chuyển động" });
+    await expect(play).toHaveAttribute("aria-pressed", "true");
+    await expect(page.locator(".lp")).toHaveAttribute("data-paused", "");
+    expect(await kb()).toBe("paused");
+    expect(await page.locator("main video").evaluateAll((vs) => vs.every((v) => (v as HTMLVideoElement).paused))).toBe(true);
+    await play.click();
+    expect(await kb()).toBe("running");
   });
 });
 
@@ -287,42 +383,51 @@ for (const [label, viewport] of [
   ["375", { width: 375, height: 812 }],
   ["1280", { width: 1280, height: 800 }],
   ["1440", { width: 1440, height: 900 }],
+  ["1920", { width: 1920, height: 1080 }],
 ] as const) {
-  test(`${label}px: không tràn ngang${label === "1440" ? "" : ", axe A/AA sạch"}`, async ({ page }) => {
+  test(`${label}px: không tràn ngang, chữ Nhật không tràn khung${label === "375" || label === "1280" ? ", axe A/AA sạch" : ""}`, async ({ page }) => {
     await page.setViewportSize(viewport);
     await page.goto("/gioi-thieu");
     await expect(page.locator("h1")).toBeVisible();
     await scrollThrough(page);
     expect(await overflow(page)).toBeLessThanOrEqual(0);
-    if (label !== "1440") {
+    const clipped = await page.evaluate(
+      () => [...document.querySelectorAll(".sc-ja")].filter((e) => e.scrollWidth > (e.parentElement as HTMLElement).clientWidth + 1).length,
+    );
+    expect(clipped).toBe(0);
+    if (label === "375" || label === "1280") {
       const r = await new AxeBuilder({ page }).withTags(AXE_TAGS).analyze();
       expect(r.violations.map((v) => `${v.id}: ${v.nodes.map((n) => n.target).join(" | ")}`)).toEqual([]);
     }
   });
 }
 
-test("hiệu năng sơ bộ: LCP và dung lượng tải lần đầu", async ({ page }) => {
+test("hiệu năng sơ bộ: LCP, poster cảnh đầu ưu tiên, dung lượng tải lần đầu (không tính clip)", async ({ page }) => {
   await page.setViewportSize({ width: 1280, height: 800 });
   await page.goto("/gioi-thieu", { waitUntil: "networkidle" });
   const perf = await page.evaluate(
     () =>
-      new Promise<{ lcp: number; bytes: number; video: boolean }>((resolve) => {
+      new Promise<{ lcp: number; bytes: number; clips: string[] }>((resolve) => {
         let lcp = 0;
         new PerformanceObserver((list) => {
           for (const e of list.getEntries()) lcp = Math.max(lcp, e.startTime);
         }).observe({ type: "largest-contentful-paint", buffered: true });
         setTimeout(() => {
           const res = performance.getEntriesByType("resource") as PerformanceResourceTiming[];
+          const clips = res.filter((r) => /\.(mp4|webm)/.test(r.name));
           const nav = performance.getEntriesByType("navigation")[0] as PerformanceNavigationTiming;
-          const bytes = res.reduce((s, r) => s + (r.transferSize || 0), nav?.transferSize || 0);
-          resolve({ lcp, bytes, video: res.some((r) => r.name.includes(".mp4")) });
+          const bytes = res.filter((r) => !clips.includes(r)).reduce((s, r) => s + (r.transferSize || 0), nav?.transferSize || 0);
+          resolve({ lcp, bytes, clips: clips.map((c) => c.name) });
         }, 500);
       }),
   );
   test.info().annotations.push({ type: "perf", description: `LCP ${Math.round(perf.lcp)}ms, tải ${Math.round(perf.bytes / 1024)} KB` });
-  expect(perf.video).toBe(false); // clip chỉ tải khi gần khung nhìn
+  expect(perf.clips.every((c) => c.includes("chochin-dem"))).toBe(true); // clip khác chỉ tải khi gần khung nhìn
   expect(perf.lcp).toBeLessThan(2500);
   expect(perf.bytes).toBeLessThan(1_500_000);
+  // Ảnh poster cảnh đầu được preload và không tải lười.
+  await expect(page.locator('link[rel="preload"][as="image"][imagesrcset*="chochin-dem-poster"]')).toHaveCount(1);
+  await expect(page.locator("#mo-dau img.sc-img")).not.toHaveAttribute("loading", "lazy");
 });
 
 test.describe("màn auth: nền cảnh toàn trang", () => {
