@@ -1,8 +1,8 @@
 # Đặc tả yêu cầu phần mềm (SRS) — Nihongo MVP
 
-Trạng thái: Đã review, chốt quyết định — 17/11/2026; sửa FR-13 và thêm mục 10 (yêu cầu dự kiến) — 19/11/2026; thêm ngữ pháp (FR-31..FR-35, US-17, sửa FR-13) theo ADR-0009 — 28/11/2026; thêm đọc hiểu (FR-36..FR-40, US-18, quyết định 26, sửa NFR-15) theo ADR-0010 — 29/11/2026
+Trạng thái: Đã review, chốt quyết định — 17/11/2026; sửa FR-13 và thêm mục 10 (yêu cầu dự kiến) — 19/11/2026; thêm ngữ pháp (FR-31..FR-35, US-17, sửa FR-13) theo ADR-0009 — 28/11/2026; thêm đọc hiểu (FR-36..FR-40, US-18, quyết định 26, sửa NFR-15) theo ADR-0010 — 29/11/2026; thêm nghe hội thoại (FR-41..FR-44, US-19, quyết định 27) theo ADR-0011 — 30/11/2026
 
-Phiên bản: 0.5
+Phiên bản: 0.6
 
 Tài liệu này thuộc giai đoạn 1 (Yêu cầu và SRS) của `docs/00-plan.md`.
 
@@ -213,7 +213,20 @@ Thêm 29/11/2026 theo ADR-0010 (`docs/adr/0010-doc-hieu.md`). Chuyển từ mã 
 | FR-39 | Lưu kết quả và XP | Sau khi nộp, hệ thống phải gửi đáp án qua RPC `submit_reading`; máy chủ chấm lại từ đáp án đã lưu và ghi một lượt tính điểm cho mỗi (người dùng, bài, `study_date`). Làm lại trong cùng ngày học không ghi thêm và không cộng thêm XP; hệ thống trả điểm đã lưu. XP cộng +1 cho mỗi câu đúng của lượt tính điểm (FR-23). Bài đọc không tính vào ngày học và chuỗi ngày (FR-22). Khi mất mạng hoặc gửi lỗi, hệ thống vẫn hiện kết quả chấm ở máy, báo rõ "Chưa lưu được kết quả, cần mạng" và có nút thử lại; hệ thống không lưu hàng đợi gửi lại (khác FR-27). Máy chủ lấy `user_id` từ phiên đăng nhập, từ chối bài không tồn tại hoặc chưa duyệt, số đáp án không khớp số câu hỏi, và `study_date` lệch quá 2 ngày so với ngày UTC hiện tại. | Phải có | FR-23, ADR-0003, ADR-0010 |
 | FR-40 | Nội dung bài đọc: nguồn, nháp/duyệt, kanji theo cấp | Bài đọc do tác giả tự soạn, giấy phép CC BY-SA 4.0 như phần `data/` khác; không chép đề JLPT thật hay giáo trình có bản quyền. Trang FR-29 phải nêu nguồn nội dung bài đọc là do dự án tự biên soạn. Mỗi bài có trạng thái `nhap` hoặc `duyet`: dev hiển thị cả hai, prod chỉ hiển thị bài `duyet`. Bài N5 chỉ dùng kanji cấp N5, bài N4 dùng kanji N5 và N4; chữ ngoài danh sách viết bằng kana; công cụ kiểm tra dữ liệu phải báo lỗi khi vi phạm. | Phải có | NFR-23, `docs/01-vision.md`, ADR-0010 |
 
-Tổng cộng 40 yêu cầu chức năng (30 của MVP, 5 của giai đoạn D, 5 của giai đoạn E).
+### 3.13 Nghe hội thoại
+
+Thêm 30/11/2026 theo ADR-0011 (`docs/adr/0011-nghe-hoi-thoai.md`). Chuyển từ mã tạm FR-F1..F3 (mục 10). Bài nghe dùng chung bảng `reading_passages` (cột `kind = 'listening'`), `reading_attempts` và RPC `submit_reading` với bài đọc (mục 3.12).
+
+| Mã | Tên | Mô tả | Ưu tiên | Nguồn |
+|---|---|---|---|---|
+| FR-41 | Danh sách bài nghe | Hệ thống phải có trang `/nghe` liệt kê bài nghe theo cấp N5 và N4, mặc định theo cấp trong hồ sơ. Mỗi thẻ bài hiển thị tiêu đề tiếng Nhật (có furigana), tiêu đề tiếng Việt, chủ đề, số người nói và trạng thái của người dùng ("Đã làm 2/3" theo lượt tính điểm tốt nhất, hoặc chưa làm). `/doc` chỉ liệt kê bài đọc; mở bài sai loại thì chuyển sang route đúng. Nội dung đọc từ CSDL lúc chạy nên cần mạng; khi mất mạng hệ thống báo theo FR-26. | Phải có | `docs/00-plan.md` GĐ F, ADR-0011 |
+| FR-42 | Trình phát hội thoại | (Mã tạm cũ FR-F1.) Trang `/nghe/[id]` phải hiển thị tiêu đề, bối cảnh một câu tiếng Việt và danh sách người nói (tên và vai). Nút "Phát hội thoại" / "Dừng" đọc lần lượt từng câu bằng `speechSynthesis` giọng `ja-JP`; mỗi người nói một cao độ khác nhau (người 1: 1.0, người 2: 1.3, người 3: 0.8). Người học chọn tốc độ "Chậm" (0.75) hoặc "Thường" (0.95), lưu trên thiết bị. Khi đang phát, trang hiện "Đang nói: <tên>" mà không lộ chữ. Lời thoại ẩn mặc định; nút "Hiện lời thoại" (lưu trên thiết bị) hiện lời thoại dạng bong bóng theo người nói, furigana và bản dịch theo nút chung với FR-37, câu đang phát được tô nền, mỗi câu có nút phát riêng. Danh sách từ vựng của bài như FR-37. Hệ thống không thu âm và không gửi văn bản phát ra máy chủ của dự án. | Phải có | `docs/00-plan.md` GĐ F, ADR-0008, ADR-0011 |
+| FR-43 | Câu hỏi nghe | (Mã tạm cũ FR-F2, F3.) Mỗi bài nghe có đúng 3 câu hỏi, mỗi câu 4 lựa chọn, đúng 1 đáp án, trả lời được bằng tai. Hệ thống chấm ngay trên thiết bị (NFR-03), cho biết từng câu đúng hay sai, đáp án đúng và lời giải thích tiếng Việt; người học làm lại được. Sau khi nộp, lời thoại tự mở. Kết quả lưu qua RPC `submit_reading` với cùng quy tắc FR-39: một lượt tính điểm mỗi (người dùng, bài, `study_date`), +1 XP mỗi câu đúng, không tính ngày học và chuỗi ngày, không đổi trạng thái FSRS, mất mạng thì báo "Chưa lưu được kết quả, cần mạng" và có nút thử lại. | Phải có | FR-23, FR-39, ADR-0011 |
+| FR-44 | Thiết bị không có giọng tiếng Nhật | (Mã tạm cũ FR-C2 áp dụng cho bài nghe.) Khi thiết bị không có giọng `ja-JP`, trang `/nghe/[id]` phải báo rõ "Thiết bị chưa có giọng tiếng Nhật" kèm hướng dẫn cài giọng ngắn (như mục Âm thanh trong Cài đặt), ẩn các nút phát và hiện sẵn lời thoại để người học vẫn đọc được. Câu hỏi vẫn làm được. | Phải có | FR-42, ADR-0008, ADR-0011 |
+
+Nội dung bài nghe: do tác giả tự soạn trong `data/vi/listening/`, CC BY-SA 4.0, mỗi bài 2–3 người nói, cùng trạng thái `nhap`/`duyet` và quy tắc kanji theo cấp như FR-40; trang FR-29 nêu nguồn là do dự án tự biên soạn. Các quy tắc này được áp dụng theo FR-40 và validator, không đánh mã riêng.
+
+Tổng cộng 44 yêu cầu chức năng (30 của MVP, 5 của giai đoạn D, 5 của giai đoạn E, 4 của giai đoạn F).
 
 ## 4. Yêu cầu phi chức năng
 
@@ -649,7 +662,27 @@ Tiêu chí chấp nhận:
 
 FR liên quan: FR-36, FR-37, FR-38, FR-39, FR-40, FR-23. Ưu tiên: Phải có.
 
-Tổng cộng 18 user story (16 của MVP, US-17 của giai đoạn D, US-18 của giai đoạn E).
+### US-19 Nghe hội thoại và trả lời câu hỏi
+
+Là Hùng, tôi muốn nghe hội thoại ngắn đúng cấp N5 hoặc N4 giữa vài người nói, chỉ xem lời thoại khi cần, rồi trả lời câu hỏi nghe hiểu, để luyện nghe thay vì chỉ đọc chữ.
+
+Tiêu chí chấp nhận:
+- Given tôi đã đăng nhập và có mạng, When tôi mở `/nghe`, Then tôi thấy danh sách bài nghe theo tab N5 và N4 (mặc định theo cấp hồ sơ), mỗi bài có tiêu đề, chủ đề, số người nói và trạng thái làm bài của tôi; bài đọc không nằm trong danh sách này.
+- Given tôi mở một bài nghe, When trang hiện ra, Then tôi thấy bối cảnh, tên và vai từng người nói, nút "Phát hội thoại", lựa chọn tốc độ, và lời thoại đang ẩn.
+- Given thiết bị có giọng `ja-JP`, When tôi bấm "Phát hội thoại", Then hệ thống đọc lần lượt các câu, mỗi người nói một cao độ riêng, và trang hiện "Đang nói: <tên>" mà không hiện chữ lời thoại.
+- Given hội thoại đang phát, When tôi bấm "Dừng", Then việc phát dừng ngay.
+- Given tôi chọn tốc độ "Chậm" rồi mở bài nghe khác trên cùng thiết bị, When tôi phát, Then tốc độ "Chậm" vẫn được giữ.
+- Given lời thoại đang ẩn, When tôi bấm "Hiện lời thoại", Then tôi thấy bong bóng theo người nói, furigana và bản dịch theo hai nút bật/tắt, câu đang phát được tô nền, và mỗi câu có nút phát riêng.
+- Given tôi đã chọn đáp án cho cả 3 câu, When tôi bấm "Nộp bài", Then hệ thống hiện ngay từng câu đúng hay sai, đáp án đúng và lời giải thích, lời thoại tự mở, và tôi làm lại được.
+- Given đây là lần nộp đầu của bài trong ngày học, When có mạng, Then kết quả được lưu, XP của tôi tăng bằng số câu đúng, và "Đã làm x/3" cập nhật ở danh sách; nộp lại cùng bài trong cùng ngày học thì XP không tăng thêm.
+- Given tôi vừa nộp bài nghe, When tôi kiểm tra lịch ôn, chuỗi ngày và tổng ngày học, Then số bản ghi log ôn, trạng thái FSRS, chuỗi ngày và tổng ngày học không đổi.
+- Given tôi mất mạng lúc nộp bài, When tôi bấm "Nộp bài", Then hệ thống vẫn hiện kết quả chấm, báo "Chưa lưu được kết quả, cần mạng" và có nút thử lại.
+- Given thiết bị không có giọng `ja-JP`, When tôi mở một bài nghe, Then tôi thấy thông báo "Thiết bị chưa có giọng tiếng Nhật" kèm hướng dẫn, các nút phát không hiện, lời thoại hiện sẵn và tôi vẫn làm được câu hỏi.
+- Given một bài có trạng thái `nhap`, When tôi dùng bản prod, Then bài đó không xuất hiện ở danh sách và không mở được; trên dev thì xuất hiện.
+
+FR liên quan: FR-41, FR-42, FR-43, FR-44, FR-40, FR-23. Ưu tiên: Phải có.
+
+Tổng cộng 19 user story (16 của MVP, US-17 của giai đoạn D, US-18 của giai đoạn E, US-19 của giai đoạn F).
 
 ## 7. Ma trận truy vết
 
@@ -679,7 +712,7 @@ Bảng này nối mỗi yêu cầu chức năng với user story và use case. D
 | FR-20 | US-09 | UC-04 |
 | FR-21 | US-10 | UC-02 |
 | FR-22 | US-07, US-11 | UC-02 |
-| FR-23 | US-09, US-10, US-18 | UC-02, UC-03, UC-04 |
+| FR-23 | US-09, US-10, US-18, US-19 | UC-02, UC-03, UC-04 |
 | FR-24 | US-12 | — |
 | FR-25 | US-13 | — |
 | FR-26 | US-14 | UC-05 |
@@ -696,7 +729,11 @@ Bảng này nối mỗi yêu cầu chức năng với user story và use case. D
 | FR-37 | US-18 | — |
 | FR-38 | US-18 | — |
 | FR-39 | US-18 | — |
-| FR-40 | US-18 | — |
+| FR-40 | US-18, US-19 | — |
+| FR-41 | US-19 | — |
+| FR-42 | US-19 | — |
+| FR-43 | US-19 | — |
+| FR-44 | US-19 | — |
 
 Ghi chú: FR-04, FR-24, FR-25 và FR-29 chưa có use case riêng vì luồng đủ đơn giản, được bao bởi user story và tiêu chí chấp nhận. FR-04 có thể thêm thành luồng thay thế của UC-01 khi thiết kế chi tiết.
 
@@ -756,11 +793,13 @@ Các điểm mở khi viết bản nháp đã được chốt và đưa vào yê
 
 26. **Bài đọc (29/11/2026, ADR-0010):** nội dung tự soạn trong `data/vi/reading/`, lưu bảng `reading_passages`; bài đọc không phải thẻ FSRS (đơn vị là bài, ôn lại qua từ vựng và ngữ pháp đã có); chấm lại ở máy chủ bằng RPC `submit_reading`; mỗi bài một lượt tính điểm mỗi ngày học để không cày XP; XP cộng +1 mỗi câu đúng nhưng bài đọc không tính ngày học và chuỗi ngày (như trắc nghiệm); cần mạng ở bản này, không dùng outbox; validator kiểm kanji theo cấp (FR-36..FR-40, US-18).
 
+27. **Nghe hội thoại (30/11/2026, ADR-0011):** nội dung tự soạn trong `data/vi/listening/`; bài nghe là một dòng của `reading_passages` với `kind = 'listening'` (thêm `scene_vi`, `speakers`), dùng chung `reading_attempts`, RPC `submit_reading` và quy tắc XP của quyết định 26, không thêm RPC; âm thanh bằng `speechSynthesis`, phân biệt người nói bằng cao độ (1.0, 1.3, 0.8), tốc độ Chậm 0.75 hoặc Thường 0.95; lời thoại ẩn mặc định và tự mở sau khi nộp; không có giọng `ja-JP` thì báo và hiện lời thoại; không thu âm, không AI, không file audio; chất lượng giọng tùy thiết bị, cần thử Windows, Android, iOS (FR-41..FR-44, US-19).
+
 Không còn điểm CẦN QUYẾT cho phạm vi MVP. Các yêu cầu dự kiến sau MVP nằm ở mục 10, chưa chốt.
 
 ## 10. Yêu cầu dự kiến (chưa chốt)
 
-Thêm 19/11/2026 theo `docs/00-plan.md` mục "Mở rộng phạm vi" và `docs/01-vision.md` mục 10 (quyết định 12–16). Mã `FR-C1`, `FR-D1`… là mã tạm theo giai đoạn. Chưa có tiêu chí chấp nhận, chưa vào ma trận truy vết (mục 7), chưa tính vào 30 FR của MVP. Khi chốt sẽ đánh mã `FR-xx` chính thức. Giai đoạn D đã chốt 28/11/2026 và chuyển thành FR-31..FR-35 (mục 3.11, US-17); bảng FR-D dưới đây giữ để đối chiếu mã cũ. Giai đoạn E đã chốt 29/11/2026 và chuyển thành FR-36..FR-40 (mục 3.12, US-18); bảng FR-E giữ để đối chiếu.
+Thêm 19/11/2026 theo `docs/00-plan.md` mục "Mở rộng phạm vi" và `docs/01-vision.md` mục 10 (quyết định 12–16). Mã `FR-C1`, `FR-D1`… là mã tạm theo giai đoạn. Chưa có tiêu chí chấp nhận, chưa vào ma trận truy vết (mục 7), chưa tính vào 30 FR của MVP. Khi chốt sẽ đánh mã `FR-xx` chính thức. Giai đoạn D đã chốt 28/11/2026 và chuyển thành FR-31..FR-35 (mục 3.11, US-17); bảng FR-D dưới đây giữ để đối chiếu mã cũ. Giai đoạn E đã chốt 29/11/2026 và chuyển thành FR-36..FR-40 (mục 3.12, US-18); bảng FR-E giữ để đối chiếu. Giai đoạn F đã chốt 30/11/2026 và chuyển thành FR-41..FR-44 (mục 3.13, US-19); bảng FR-F giữ để đối chiếu.
 
 ### Giai đoạn C: âm thanh
 
@@ -808,9 +847,11 @@ Chi tiết: `docs/adr/0010-doc-hieu.md`.
 
 | Mã tạm | Yêu cầu dự kiến |
 |---|---|
-| FR-F1 | Hệ thống có kịch bản hội thoại tự soạn, đọc bằng `speechSynthesis`. |
-| FR-F2 | Mỗi hội thoại có câu hỏi nghe hiểu và hệ thống báo đúng/sai. |
-| FR-F3 | Người học xem được kịch bản sau khi trả lời. |
+| FR-F1 | Đã chốt 30/11/2026, thành FR-42 (trình phát, TTS theo người nói). |
+| FR-F2 | Đã chốt 30/11/2026, thành FR-43 (câu hỏi nghe, chấm ngay, lưu qua `submit_reading`). |
+| FR-F3 | Đã chốt 30/11/2026, thành FR-42 (lời thoại ẩn/hiện) và FR-43 (tự mở sau khi nộp). |
+
+FR-41 (danh sách bài nghe) và FR-44 (không có giọng `ja-JP`) là yêu cầu mới. Chi tiết: `docs/adr/0011-nghe-hoi-thoai.md`.
 
 ### Giai đoạn G: nói/kaiwa bản miễn phí
 

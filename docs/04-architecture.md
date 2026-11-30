@@ -118,7 +118,7 @@ nihongo/
 ├─ src/
 │  ├─ app/
 │  │  ├─ (public)/             đăng nhập, đăng ký, quên mật khẩu, nguon-du-lieu
-│  │  ├─ (app)/                trang chính, ôn, kana, trắc nghiệm, ngữ pháp, đọc (/doc, /doc/[id]), cài đặt, khởi đầu
+│  │  ├─ (app)/                trang chính, ôn, kana, trắc nghiệm, ngữ pháp, đọc (/doc, /doc/[id]), nghe (/nghe, /nghe/[id]), cài đặt, khởi đầu
 │  │  ├─ auth/confirm/route.ts
 │  │  └─ api/account/delete/route.ts
 │  ├─ lib/
@@ -300,6 +300,8 @@ RLS cho `anon` và `authenticated` chỉ có `SELECT`. Không ai ghi được t�
 
 **`reading_passages`** (thêm 29/11/2026, ADR-0010): `id` text PK (bằng `id` trong file nguồn, dạng `n5-jikoshoukai`); `level` text `check in ('N5','N4')`; `sort` int; `title`; `title_ja`; `title_ruby`; `topic`; `paragraphs` jsonb (mảng đoạn, mỗi đoạn là mảng câu `{ja, ruby, vi}`); `glossary` jsonb (mảng `{word, reading, vi}`); `questions` jsonb (đúng 3 câu `{prompt_ja, prompt_ruby, prompt_vi, choices[4], choices_vi[4], answer, explain_vi}`); `published` bool not null default false. Không có dòng `cards` vì bài đọc không vào FSRS. RLS: `SELECT` cho `anon` và `authenticated` với điều kiện `published`; `revoke all` rồi cấp `select` cho `anon`, `authenticated` và toàn quyền bảng cho `service_role` (project tắt tự cấp quyền). Nguồn là file `data/vi/reading/<level>/<NN>-<slug>.json`; pipeline build ra `data/build/reading_passages.json`, `published` = `trang_thai = 'duyet'` (hoặc `--include-drafts` khi import lên dev).
 
+**Cột thêm cho bài nghe** (30/11/2026, ADR-0011, migration `20261130000001_listening.sql`): `kind` text not null default `'reading'` `check (kind in ('reading','listening'))`; `scene_vi` text null (bối cảnh một câu, chỉ bài nghe); `speakers` jsonb not null default `'[]'` `check (jsonb_typeof(speakers) = 'array')` (mảng `{id, name, name_vi}`, chỉ bài nghe); chỉ mục `(kind, level, sort)`. Câu trong `paragraphs` của bài nghe có thêm `speaker` (một `id` trong `speakers`). `id` bài nghe dạng `nghe-n5-konbini`, duy nhất chung với bài đọc. Không đổi policy, grant hay RPC. Nguồn `data/vi/listening/<level>/<NN>-<slug>.json`; pipeline (`scripts/data/lib/listening.mjs`, tham số `--listening-dir`) ghi cả hai loại vào `data/build/reading_passages.json`, bài đọc build với `kind:'reading'`, `scene_vi:null`, `speakers:[]`.
+
 - Từ ví dụ của kanji suy ra bằng truy vấn trên `vocab_details` có chứa chữ đó (FR-14), không lưu riêng.
 - `han_viet_main` null thì giao diện hiện "Đang bổ sung" (FR-14).
 
@@ -423,6 +425,7 @@ Trả `{status, correct, total}` với `status` là `'accepted'` hoặc `'duplic
 - `array_length(p_answers)` phải bằng `jsonb_array_length(questions)` và mỗi phần tử trong 0..3, nếu không: `22023`.
 - Chấm ở máy chủ: so từng phần tử với `questions[i].answer`. Insert `reading_attempts` với `on conflict (user_id, passage_id, study_date) do nothing`. Trùng thì `duplicate` và trả điểm đã lưu của lượt đầu.
 - Không chạm `card_states` hay `review_logs`. Cần mạng; client hiện kết quả chấm ở máy trước rồi gọi RPC nền, lỗi thì hiện nút thử lại, không có outbox (ADR-0010).
+- Chạy cho cả bài đọc và bài nghe (`kind`) vì chấm theo `id` (ADR-0011); không thêm RPC cho bài nghe.
 - `revoke execute ... from public, anon`; `grant execute ... to authenticated`.
 
 `get_dashboard` đổi hai biểu thức XP như mục 5.5; các phần khác giữ nguyên.
@@ -474,7 +477,11 @@ Trả `{status, correct, total}` với `status` là `'accepted'` hoặc `'duplic
 | FR-37 | `reading_passages`; trang `/doc/[id]`; `src/lib/speech/`; `localStorage` (furigana, bản dịch) |
 | FR-38 | `reading_passages.questions`; client chấm ngay (không ghi `card_states`, `review_logs`) |
 | FR-39 | `reading_attempts`; `submit_reading`; `get_dashboard` (XP) |
-| FR-40 | `data/vi/reading/`; `scripts/data/lib/reading.mjs` (validator); `reading_passages.published` (nháp chỉ import lên dev); `data/LICENSE.md`, `data_sources` |
+| FR-40 | `data/vi/reading/`, `data/vi/listening/`; `scripts/data/lib/reading.mjs`, `scripts/data/lib/listening.mjs` (validator); `reading_passages.published` (nháp chỉ import lên dev); `data/LICENSE.md`, `data_sources` |
+| FR-41 | `reading_passages` (`kind = 'listening'`), `reading_attempts` (`myReadingResults`); trang `/nghe`; `listReading(level, kind)` |
+| FR-42 | `reading_passages` (`scene_vi`, `speakers`); trang `/nghe/[id]`; `src/lib/speech/` (`speak` có `pitch`, `rate`; `speakSequence`; `stopSpeaking`); `localStorage` (tốc độ, hiện lời thoại, furigana, bản dịch) |
+| FR-43 | `reading_passages.questions`; client chấm ngay; `reading_attempts`; `submit_reading`; `get_dashboard` (XP) |
+| FR-44 | `src/lib/speech/` (trạng thái giọng `ja`); trang `/nghe/[id]` |
 
 ## 7. Luồng chính
 
@@ -729,6 +736,6 @@ Các điểm gốc:
 11. **Tham số `ts-fsrs` và tên cột.** Cột `learning_steps` khớp phiên bản `ts-fsrs` có trường này. Khi ghim phiên bản phải đối chiếu tên trường của đối tượng thẻ với cột `card_states`.
 12. **Lược đồ dữ liệu cho ngữ pháp và bài đọc (thêm 19/11/2026).** Giai đoạn D–F (`docs/00-plan.md` mục "Mở rộng phạm vi") cần bảng/nguồn nội dung cho điểm ngữ pháp, bài tập, đoạn đọc, kịch bản nghe, và loại thẻ mới trong `card_states`/log ôn (hiện thiết kế cho kana, kanji, từ vựng). Chưa thiết kế. Cần quyết định trước giai đoạn D: nội dung nằm trong CSDL hay file tĩnh trong repo, và cách ghi trạng thái "nháp/đã duyệt".
     - **Đã quyết cho ngữ pháp (giai đoạn D) 28/11/2026, ADR-0009:** nguồn là file JSON tự soạn trong `data/vi/grammar/`, lưu bảng `grammar_details` (mục 5.2), một thẻ FSRS cho mỗi điểm (`cards.kind = 'grammar'`), trạng thái `nhap`/`duyet` như vocab/kanji. 
-    - **Đã quyết cho bài đọc (giai đoạn E) 29/11/2026, ADR-0010:** nguồn là file JSON tự soạn trong `data/vi/reading/`, lưu bảng `reading_passages` (mục 5.2) và kết quả ở `reading_attempts` (mục 5.3); không phải thẻ FSRS; chấm ở máy chủ bằng `submit_reading` (mục 6.2). Kịch bản nghe (giai đoạn F) vẫn chưa thiết kế.
+    - **Đã quyết cho bài đọc (giai đoạn E) 29/11/2026, ADR-0010:** nguồn là file JSON tự soạn trong `data/vi/reading/`, lưu bảng `reading_passages` (mục 5.2) và kết quả ở `reading_attempts` (mục 5.3); không phải thẻ FSRS; chấm ở máy chủ bằng `submit_reading` (mục 6.2). **Đã quyết cho bài nghe (giai đoạn F) 30/11/2026, ADR-0011:** bài nghe là dòng của `reading_passages` với `kind = 'listening'` (mục 5.2), dùng chung `reading_attempts` và `submit_reading`; phát bằng `speakSequence` với cao độ theo người nói; không thu âm, không AI.
 13. **Giọng `ja-JP` trên các nền tảng (thêm 19/11/2026).** ADR-0008 dựa vào giọng `ja-JP` có sẵn của hệ điều hành. Chưa kiểm giọng này có sẵn và chất lượng chấp nhận được trên Windows, Android, iOS (Safari), kể cả hành vi phát âm cần thao tác bấm và danh sách giọng nạp chậm. Cần thử trên máy thật trước giai đoạn C.
     - Kết quả 23/11/2026: giai đoạn C đã triển khai (`src/lib/speech/`, `src/ui/SpeakButton.tsx`), có xử lý giọng nạp chậm (chờ `voiceschanged` tối đa 1,5 giây) và giọng không cục bộ (xem ADR-0008, mục "Cập nhật 23/11/2026"). Việc kiểm giọng trên Windows, Android, iOS (Safari) bằng máy thật vẫn còn mở; e2e chỉ dùng `speechSynthesis` giả.
