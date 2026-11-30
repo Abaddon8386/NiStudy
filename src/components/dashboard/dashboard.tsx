@@ -334,12 +334,28 @@ function QuizEntry() {
 
 function GrammarEntry() {
   return (
-    <Reveal index={5} className="col-span-2 lg:col-span-12">
+    <Reveal index={5} className="col-span-2 lg:col-span-6">
       <Link
         href="/ngu-phap"
         className="dash-quiz flex min-h-16 w-full items-center justify-between gap-4 rounded-full border-2 border-ink bg-paper px-6 text-[18px] font-bold"
       >
         <span>Ngữ pháp N5</span>
+        <span aria-hidden="true" className="text-[24px] leading-none">
+          →
+        </span>
+      </Link>
+    </Reveal>
+  );
+}
+
+function ReadingEntry() {
+  return (
+    <Reveal index={6} className="col-span-2 lg:col-span-6">
+      <Link
+        href="/doc"
+        className="dash-quiz flex min-h-16 w-full items-center justify-between gap-4 rounded-full border-2 border-ink bg-paper px-6 text-[18px] font-bold"
+      >
+        <span>Đọc hiểu</span>
         <span aria-hidden="true" className="text-[24px] leading-none">
           →
         </span>
@@ -433,6 +449,7 @@ export function Dashboard() {
           <XpTile d={d} />
           <QuizEntry />
           <GrammarEntry />
+          <ReadingEntry />
         </div>
       )}
 

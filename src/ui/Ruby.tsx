@@ -6,7 +6,7 @@ import { parseRuby } from "./ruby-parse";
  */
 export function Ruby({ text, hide = false, className }: { text: string; hide?: boolean; className?: string }) {
   return (
-    <span lang="ja" className={`font-jp [&_rt]:text-[0.65em] ${className ?? ""}`.trim()}>
+    <span lang="ja" className={`font-jp [&_ruby]:[ruby-align:center] [&_rt]:text-[0.65em] [&_rt]:whitespace-nowrap ${className ?? ""}`.trim()}>
       {parseRuby(text).map((s, i) =>
         "text" in s ? (
           <span key={i}>{s.text}</span>

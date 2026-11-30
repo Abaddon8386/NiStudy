@@ -1,5 +1,5 @@
 import { afterEach, beforeEach, describe, expect, it, vi } from "vitest";
-import { speak } from "./speak";
+import { speak, stopSpeaking } from "./speak";
 
 class FakeUtterance {
   text: string;
@@ -102,5 +102,35 @@ describe("speak", () => {
     const onEnd = vi.fn();
     speak("あ", null, { onEnd });
     expect(onEnd).toHaveBeenCalledTimes(1);
+  });
+});
+
+describe("stopSpeaking", () => {
+  it("báo kết thúc lượt đang phát một lần, gọi cancel, sự kiện muộn bị bỏ", () => {
+    const onEnd = vi.fn();
+    speak("あ", null, { onEnd });
+    const before = cancels;
+    stopSpeaking();
+    expect(onEnd).toHaveBeenCalledTimes(1);
+    expect(cancels).toBe(before + 1);
+    spoken[0].onend?.();
+    expect(onEnd).toHaveBeenCalledTimes(1);
+  });
+
+  it("không có lượt nào: không lỗi, vẫn gọi cancel; không có speechSynthesis: không làm gì", () => {
+    const before = cancels;
+    stopSpeaking();
+    expect(cancels).toBe(before + 1);
+    vi.stubGlobal("window", {});
+    expect(() => stopSpeaking()).not.toThrow();
+  });
+
+  it("speak sau stop vẫn phát bình thường", () => {
+    speak("X", null);
+    stopSpeaking();
+    const y = vi.fn();
+    speak("Y", null, { onEnd: y });
+    spoken[1].onend?.();
+    expect(y).toHaveBeenCalledTimes(1);
   });
 });

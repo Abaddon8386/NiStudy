@@ -46,3 +46,17 @@ export function speak(text: string, voice: SpeechSynthesisVoice | null, options:
     finish(turn);
   }
 }
+
+/**
+ * Dừng phát: báo kết thúc lượt đang phát (đồng bộ, để các nút trở về bình thường) rồi gọi
+ * speechSynthesis.cancel(). Không có lượt hay không có speechSynthesis thì không làm gì thêm.
+ */
+export function stopSpeaking(): void {
+  const synth = typeof window === "undefined" ? undefined : window.speechSynthesis;
+  if (current) finish(current);
+  try {
+    synth?.cancel();
+  } catch {
+    /* bỏ qua */
+  }
+}

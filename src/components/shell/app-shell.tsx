@@ -11,6 +11,7 @@ const SIDE_NAV = [
   { href: "/trac-nghiem", label: "Trắc nghiệm" },
   { href: "/kana", label: "Bảng kana" },
   { href: "/ngu-phap", label: "Ngữ pháp" },
+  { href: "/doc", label: "Đọc" },
   { href: "/cai-dat", label: "Cài đặt" },
 ] as const;
 
