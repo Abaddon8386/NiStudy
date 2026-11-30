@@ -107,6 +107,7 @@ test.describe("trang chính", () => {
     await expect(xp).toContainText("1.234");
     await expect(xp).toContainText("hôm nay +33");
     await expect(page.getByRole("link", { name: "Trắc nghiệm · 10 câu" })).toHaveAttribute("href", "/trac-nghiem");
+    await expect(page.getByRole("link", { name: "Nghe hội thoại" })).toHaveAttribute("href", "/nghe");
   });
 
   test("chưa đặt ngày thi: ô gợi ý dẫn tới Cài đặt", async ({ page }) => {

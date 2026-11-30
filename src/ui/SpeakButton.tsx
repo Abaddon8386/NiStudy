@@ -8,7 +8,20 @@ import { speak, useJapaneseVoice } from "@/lib/speech";
  * Không có giọng (hoặc trình duyệt không hỗ trợ) thì không hiện gì (FR-C2). Vùng bấm 44px.
  * `label` là chữ hiển thị cho tên nút, mặc định lấy `text`.
  */
-export function SpeakButton({ text, label, className }: { text: string; label?: string; className?: string }) {
+export function SpeakButton({
+  text,
+  label,
+  className,
+  pitch,
+  rate,
+}: {
+  text: string;
+  label?: string;
+  className?: string;
+  /** Cao độ riêng (bài nghe: theo người nói). */
+  pitch?: number;
+  rate?: number;
+}) {
   const { status, voice } = useJapaneseVoice();
   const [playing, setPlaying] = useState(false);
   const alive = useRef(true);
@@ -31,6 +44,8 @@ export function SpeakButton({ text, label, className }: { text: string; label?: 
         // và chỉ khi lượt mới chưa kết thúc đồng bộ (không có giọng/lỗi).
         let ended = false;
         speak(text, voice, {
+          pitch,
+          rate,
           onEnd: () => {
             ended = true;
             if (alive.current) setPlaying(false);

@@ -4,7 +4,7 @@ import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { Logo } from "@/ui/Logo";
 
-/** Thanh bên máy tính (≥1024px): đủ 5 mục, nhãn dài. */
+/** Thanh bên máy tính (≥1024px): đủ các mục, nhãn dài. */
 const SIDE_NAV = [
   { href: "/", label: "Trang chính" },
   { href: "/on-tap", label: "Ôn tập" },
@@ -12,6 +12,7 @@ const SIDE_NAV = [
   { href: "/kana", label: "Bảng kana" },
   { href: "/ngu-phap", label: "Ngữ pháp" },
   { href: "/doc", label: "Đọc" },
+  { href: "/nghe", label: "Nghe" },
   { href: "/cai-dat", label: "Cài đặt" },
 ] as const;
 

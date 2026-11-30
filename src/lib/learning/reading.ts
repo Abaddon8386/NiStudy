@@ -3,12 +3,22 @@ import { createClient } from "@/lib/supabase/client";
 import { deviceTimeZone } from "./api";
 
 export type ReadingLevel = "N5" | "N4";
+/** Bài đọc hay bài nghe (cùng bảng `reading_passages`, giai đoạn F). */
+export type ReadingKind = "reading" | "listening";
 
-/** Một câu trong bài đọc; `ruby` dạng `漢字[かな]` (ADR-0009). */
+/** Một câu trong bài đọc; `ruby` dạng `漢字[かな]` (ADR-0009). Bài nghe có thêm `speaker` (id người nói). */
 export interface ReadingSentence {
   ja: string;
   ruby: string;
   vi: string;
+  speaker?: string;
+}
+
+/** Người nói trong bài nghe; `name` viết kana, `name_vi` là vai/tên tiếng Việt. */
+export interface ReadingSpeaker {
+  id: string;
+  name: string;
+  name_vi: string;
 }
 
 export interface ReadingGlossaryItem {
@@ -31,15 +41,20 @@ export interface ReadingQuestion {
 /** Bài đọc trong danh sách (không kèm đoạn văn và câu hỏi). */
 export interface ReadingListItem {
   id: string;
+  kind: ReadingKind;
   level: ReadingLevel;
   sort: number;
   title: string;
   titleJa: string;
   titleRuby: string;
   topic: string;
+  /** Người nói (bài đọc: mảng rỗng). */
+  speakers: ReadingSpeaker[];
 }
 
 export interface ReadingPassage extends ReadingListItem {
+  /** Bối cảnh (bài nghe); bài đọc: null. */
+  sceneVi: string | null;
   paragraphs: ReadingSentence[][];
   glossary: ReadingGlossaryItem[];
   questions: ReadingQuestion[];
@@ -67,6 +82,8 @@ export function scoreReading(questions: Pick<ReadingQuestion, "answer">[], answe
 
 interface ListRow {
   id: string;
+  kind?: ReadingKind;
+  speakers?: ReadingSpeaker[] | null;
   level: ReadingLevel;
   sort: number;
   title: string;
@@ -75,27 +92,30 @@ interface ListRow {
   topic: string;
 }
 interface DetailRow extends ListRow {
+  scene_vi?: string | null;
   paragraphs: ReadingSentence[][];
   glossary: ReadingGlossaryItem[];
   questions: ReadingQuestion[];
 }
 
-const LIST_COLUMNS = "id,level,sort,title,title_ja,title_ruby,topic";
-const DETAIL_COLUMNS = `${LIST_COLUMNS},paragraphs,glossary,questions`;
+const LIST_COLUMNS = "id,kind,level,sort,title,title_ja,title_ruby,topic,speakers";
+const DETAIL_COLUMNS = `${LIST_COLUMNS},scene_vi,paragraphs,glossary,questions`;
 
 const toListItem = (r: ListRow): ReadingListItem => ({
   id: r.id,
+  kind: r.kind ?? "reading",
   level: r.level,
   sort: r.sort,
   title: r.title,
   titleJa: r.title_ja,
   titleRuby: r.title_ruby,
   topic: r.topic,
+  speakers: r.speakers ?? [],
 });
 
-/** Bài đọc đã published (RLS chỉ trả bài published), theo level rồi sort. Lỗi: ném Error. */
-export async function listReading(level?: ReadingLevel): Promise<ReadingListItem[]> {
-  let q = createClient().from("reading_passages").select(LIST_COLUMNS);
+/** Bài đã published (RLS chỉ trả bài published) thuộc loại `kind` (mặc định bài đọc), theo level rồi sort. Lỗi: ném Error. */
+export async function listReading(level?: ReadingLevel, kind: ReadingKind = "reading"): Promise<ReadingListItem[]> {
+  let q = createClient().from("reading_passages").select(LIST_COLUMNS).eq("kind", kind);
   if (level) q = q.eq("level", level);
   const { data, error } = await q.order("level").order("sort").order("id");
   if (error) throw new Error(error.message);
@@ -108,7 +128,7 @@ export async function getReading(id: string): Promise<ReadingPassage | null> {
   if (error) throw new Error(error.message);
   if (!data) return null;
   const r = data as unknown as DetailRow;
-  return { ...toListItem(r), paragraphs: r.paragraphs, glossary: r.glossary, questions: r.questions };
+  return { ...toListItem(r), sceneVi: r.scene_vi ?? null, paragraphs: r.paragraphs, glossary: r.glossary, questions: r.questions };
 }
 
 /** Điểm tốt nhất và ngày làm gần nhất của người dùng cho từng bài (RLS chỉ trả hàng của chính họ). */

@@ -33,4 +33,8 @@ describe("parseRuby", () => {
     expect(rubyToReading(s)).toBe("わたしはがくせいです");
     expect(rubyToBase("学生[がくせい")).toBe("学生[がくせい");
   });
+  it("rubyToReading dùng làm văn bản cho giọng đọc: ngày và số đọc theo kana", () => {
+    expect(rubyToReading("二十日[はつか]の金曜日[きんようび]")).toBe("はつかのきんようび");
+    expect(rubyToReading("月[つき]三千円[さんぜんえん]です。")).toBe("つきさんぜんえんです。");
+  });
 });

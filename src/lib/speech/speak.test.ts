@@ -1,10 +1,11 @@
 import { afterEach, beforeEach, describe, expect, it, vi } from "vitest";
-import { speak, stopSpeaking } from "./speak";
+import { speak, speakSequence, stopSpeaking } from "./speak";
 
 class FakeUtterance {
   text: string;
   lang = "";
   rate = 1;
+  pitch: number | undefined = undefined;
   voice: unknown = null;
   onend?: () => void;
   onerror?: () => void;
@@ -132,5 +133,86 @@ describe("stopSpeaking", () => {
     speak("Y", null, { onEnd: y });
     spoken[1].onend?.();
     expect(y).toHaveBeenCalledTimes(1);
+  });
+});
+
+describe("speak: pitch và rate", () => {
+  it("mặc định rate 0.9 và không đặt pitch; truyền vào thì dùng", () => {
+    speak("あ", null);
+    expect(spoken[0].rate).toBe(0.9);
+    expect(spoken[0].pitch).toBeUndefined();
+    speak("い", null, { pitch: 1.3, rate: 0.75 });
+    expect(spoken[1].rate).toBe(0.75);
+    expect(spoken[1].pitch).toBe(1.3);
+  });
+});
+
+describe("speakSequence", () => {
+  const items = [
+    { text: "A", pitch: 1, rate: 0.95 },
+    { text: "B", pitch: 1.3, rate: 0.95 },
+    { text: "C", pitch: 0.8, rate: 0.95 },
+  ];
+
+  it("phát lần lượt từng câu với pitch/rate riêng, onItem theo thứ tự, onEnd một lần ở cuối", () => {
+    const seen: number[] = [];
+    const onEnd = vi.fn();
+    speakSequence(items, null, { onItem: (i) => seen.push(i), onEnd });
+    expect(spoken.map((u) => u.text)).toEqual(["A"]);
+    expect(seen).toEqual([0]);
+    spoken[0].onend?.();
+    spoken[1].onend?.();
+    expect(spoken.map((u) => [u.text, u.pitch, u.rate, u.lang])).toEqual([
+      ["A", 1, 0.95, "ja-JP"],
+      ["B", 1.3, 0.95, "ja-JP"],
+      ["C", 0.8, 0.95, "ja-JP"],
+    ]);
+    expect(seen).toEqual([0, 1, 2]);
+    expect(onEnd).not.toHaveBeenCalled();
+    spoken[2].onend?.();
+    expect(onEnd).toHaveBeenCalledTimes(1);
+  });
+
+  it("stopSpeaking giữa chừng: onEnd một lần, không phát tiếp dù sự kiện đến muộn", () => {
+    const onEnd = vi.fn();
+    speakSequence(items, null, { onEnd });
+    spoken[0].onend?.();
+    stopSpeaking();
+    expect(onEnd).toHaveBeenCalledTimes(1);
+    spoken[1].onend?.();
+    expect(spoken).toHaveLength(2);
+    expect(onEnd).toHaveBeenCalledTimes(1);
+  });
+
+  it("speak khác thay thế chuỗi: chuỗi kết thúc, không phát tiếp", () => {
+    const onEnd = vi.fn();
+    speakSequence(items, null, { onEnd });
+    speak("X", null);
+    expect(onEnd).toHaveBeenCalledTimes(1);
+    spoken[0].onend?.();
+    expect(spoken.map((u) => u.text)).toEqual(["A", "X"]);
+  });
+
+  it("lỗi ở một câu kết thúc cả chuỗi; câu rỗng bị bỏ, onItem giữ chỉ số gốc", () => {
+    const onEnd = vi.fn();
+    speakSequence(items, null, { onEnd });
+    spoken[0].onerror?.();
+    expect(onEnd).toHaveBeenCalledTimes(1);
+    spoken[0].onend?.();
+    expect(spoken).toHaveLength(1);
+
+    const seen: number[] = [];
+    speakSequence([{ text: "" }, { text: "Z" }], null, { onItem: (i) => seen.push(i) });
+    expect(seen).toEqual([1]);
+  });
+
+  it("không có speechSynthesis hoặc không có câu nào: onEnd ngay", () => {
+    const a = vi.fn();
+    speakSequence([], null, { onEnd: a });
+    expect(a).toHaveBeenCalledTimes(1);
+    vi.stubGlobal("window", {});
+    const b = vi.fn();
+    speakSequence(items, null, { onEnd: b });
+    expect(b).toHaveBeenCalledTimes(1);
   });
 });
