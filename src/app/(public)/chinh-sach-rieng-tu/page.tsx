@@ -85,7 +85,7 @@ export default function PrivacyPage() {
       <LegalSection id="quyen" title="Quyền của bạn và cách xóa dữ liệu">
         <ul className={ul}>
           <li>
-            Xóa tài khoản: vào Cài đặt, chọn xóa tài khoản (cần nhập lại mật khẩu). Thao tác này xóa tài khoản đăng nhập
+            Xóa tài khoản: vào Cài đặt, chọn xóa tài khoản (tài khoản email nhập lại mật khẩu; tài khoản đăng nhập bằng Google gõ XÓA và đăng nhập lại nếu phiên đã quá 10 phút). Thao tác này xóa tài khoản đăng nhập
             cùng hồ sơ và toàn bộ dữ liệu học của bạn ở máy chủ, không khôi phục được.
           </li>
           <li>

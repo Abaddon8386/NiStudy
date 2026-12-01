@@ -129,6 +129,120 @@ test.describe("xóa tài khoản (S-13)", () => {
   }
 });
 
+/** Giả /auth/v1/user: client dùng để biết loại tài khoản (chỉ hiển thị; máy chủ mới quyết định). */
+async function mockUser(page: Page, providers: string[], lastSignInAt: string) {
+  await page.route("**/auth/v1/user", (route) =>
+    route.fulfill({
+      json: {
+        id: "00000000-0000-4000-8000-000000000001",
+        aud: "authenticated",
+        role: "authenticated",
+        email: "hoc@example.test",
+        app_metadata: {},
+        user_metadata: {},
+        created_at: "2026-11-18T00:00:00Z",
+        last_sign_in_at: lastSignInAt,
+        identities: providers.map((provider) => ({ provider, identity_id: provider, id: provider })),
+      },
+    }),
+  );
+}
+
+test.describe("xóa tài khoản Google (không mật khẩu)", () => {
+  const recent = () => new Date(Date.now() - 60_000).toISOString();
+  const old = () => new Date(Date.now() - 30 * 60_000).toISOString();
+
+  test("tài khoản email: vẫn hỏi mật khẩu", async ({ page }) => {
+    await mockLoggedInBackend(page, true);
+    await mockUser(page, ["email"], old());
+    await loginViaForm(page);
+    await page.getByRole("link", { name: "Cài đặt" }).click();
+    await expect(page.getByLabel("Thẻ mới mỗi ngày")).toBeVisible();
+    const dialog = await openDialog(page);
+    await expect(dialog.getByLabel("Nhập lại mật khẩu")).toBeVisible();
+    await expect(dialog.getByLabel("Gõ XÓA để xác nhận")).toHaveCount(0);
+  });
+
+  test("chỉ Google: gõ XÓA mở nút, gửi confirm, xóa xong về đăng nhập", async ({ page }) => {
+    await mockLoggedInBackend(page, true);
+    await mockUser(page, ["google"], recent());
+    await loginViaForm(page);
+    await page.getByRole("link", { name: "Cài đặt" }).click();
+    await expect(page.getByLabel("Thẻ mới mỗi ngày")).toBeVisible();
+    let body = "";
+    await page.route("**/api/account/delete", (route) => {
+      body = route.request().postData() ?? "";
+      return route.fulfill({ status: 200, json: { ok: true } });
+    });
+    const dialog = await openDialog(page);
+    const input = dialog.getByLabel("Gõ XÓA để xác nhận");
+    await expect(input).toBeFocused();
+    await expect(dialog.getByLabel("Nhập lại mật khẩu")).toHaveCount(0);
+    const del = dialog.getByRole("button", { name: "Xóa vĩnh viễn" });
+    await expect(del).toHaveAttribute("aria-disabled", "true");
+    await input.fill("xin");
+    await expect(del).toHaveAttribute("aria-disabled", "true");
+    await input.fill("XÓA");
+    await expect(del).not.toHaveAttribute("aria-disabled", "true");
+    await del.click();
+    await expect(page).toHaveURL(/\/dang-nhap\?da-xoa=1$/);
+    expect(JSON.parse(body)).toEqual({ confirm: "XÓA" });
+  });
+
+  test("máy chủ trả can-dang-nhap-lai: hiện thông báo và nút đăng nhập lại", async ({ page }) => {
+    await mockLoggedInBackend(page, true);
+    await mockUser(page, ["google"], recent());
+    await loginViaForm(page);
+    await page.getByRole("link", { name: "Cài đặt" }).click();
+    await expect(page.getByLabel("Thẻ mới mỗi ngày")).toBeVisible();
+    await page.route("**/api/account/delete", (route) => route.fulfill({ status: 401, json: { error: "can-dang-nhap-lai" } }));
+    const dialog = await openDialog(page);
+    await dialog.getByLabel("Gõ XÓA để xác nhận").fill("XÓA");
+    await dialog.getByRole("button", { name: "Xóa vĩnh viễn" }).click();
+    await expect(dialog.getByText("Để an toàn, hãy đăng nhập lại bằng Google rồi xóa trong vòng 10 phút.")).toBeVisible();
+    await expect(dialog.getByRole("button", { name: "Đăng nhập lại bằng Google" })).toBeVisible();
+  });
+
+  test("đăng nhập quá 10 phút: báo trước, nút đăng nhập lại gọi OAuth với luong=google-xoa", async ({ page }) => {
+    await mockLoggedInBackend(page, true);
+    await mockUser(page, ["google"], old());
+    await loginViaForm(page);
+    await page.getByRole("link", { name: "Cài đặt" }).click();
+    await expect(page.getByLabel("Thẻ mới mỗi ngày")).toBeVisible();
+    let authorize = "";
+    await page.route("**/auth/v1/authorize**", (route) => {
+      authorize = route.request().url();
+      return route.fulfill({ status: 200, contentType: "text/html", body: "<p>google</p>" });
+    });
+    const dialog = await openDialog(page);
+    await expect(dialog.getByText("Để an toàn, hãy đăng nhập lại bằng Google rồi xóa trong vòng 10 phút.")).toBeVisible();
+    await dialog.getByRole("button", { name: "Đăng nhập lại bằng Google" }).click();
+    await expect.poll(() => authorize).toContain("provider=google");
+    expect(decodeURIComponent(authorize)).toContain("/auth/confirm?luong=google-xoa");
+  });
+
+  test("/cai-dat?xoa-tai-khoan=1 mở sẵn hộp xóa; axe 0 vi phạm", async ({ page }) => {
+    await mockLoggedInBackend(page, true);
+    await mockUser(page, ["google"], recent());
+    await loginViaForm(page);
+    await expect(page).toHaveURL(/\/$/);
+    await page.goto("/cai-dat?xoa-tai-khoan=1");
+    const dialog = page.getByRole("dialog", { name: "Xóa tài khoản?" });
+    await expect(dialog).toBeVisible();
+    await expect(dialog.getByLabel("Gõ XÓA để xác nhận")).toBeVisible();
+    const results = await new AxeBuilder({ page }).withTags(["wcag2a", "wcag2aa", "wcag21a", "wcag21aa"]).analyze();
+    expect(results.violations.map((v) => `${v.id}: ${v.nodes.map((n) => n.target).join(" | ")}`)).toEqual([]);
+  });
+
+  test("/cai-dat?loi=google: hiện thông báo lỗi", async ({ page }) => {
+    await mockLoggedInBackend(page, true);
+    await loginViaForm(page);
+    await expect(page).toHaveURL(/\/$/);
+    await page.goto("/cai-dat?loi=google");
+    await expect(page.getByText("Chưa đăng nhập lại được bằng Google. Hãy thử lại.")).toBeVisible();
+  });
+});
+
 test.describe("POST /api/account/delete (route thật)", () => {
   const url = "/api/account/delete";
   const json = { "Content-Type": "application/json" };
@@ -150,6 +264,11 @@ test.describe("POST /api/account/delete (route thật)", () => {
       data: '{"password":"x"}',
     });
     expect(res.status()).toBe(415);
+  });
+
+  test("body chỉ có confirm nhưng không có phiên: 401", async ({ request, baseURL }) => {
+    const res = await request.post(url, { headers: { ...json, Origin: baseURL! }, data: { confirm: "XÓA" } });
+    expect(res.status()).toBe(401);
   });
 
   test("body sai: 400", async ({ request, baseURL }) => {

@@ -19,6 +19,14 @@ FR-05: xóa tài khoản sau một bước xác nhận có nhập lại mật kh
 
 Khóa service role chỉ nằm trong biến môi trường máy chủ của Vercel (`SUPABASE_SERVICE_ROLE_KEY`), không có tiền tố `NEXT_PUBLIC_`.
 
+## Bổ sung 01/12/2026: tài khoản chỉ đăng nhập bằng Google
+
+Người dùng Google không có mật khẩu. Máy chủ (không tin client) tính `hasPassword` từ `user.identities` (có danh tính `email`) sau `getUser()`:
+
+- `hasPassword`: luồng trên giữ nguyên; body bắt buộc có `password`, `confirm` bị bỏ qua.
+- Chỉ OAuth: body phải có `confirm` = "XÓA" (hoặc "XOA"), và `last_sign_in_at` cách hiện tại ≤ 10 phút (`REAUTH_WINDOW_MS`). Sai chữ: `sai-xac-nhan` (400); quá hạn: `can-dang-nhap-lai` (401). Client đưa người dùng đăng nhập lại qua `/auth/confirm?luong=google-xoa`, rồi về `/cai-dat?xoa-tai-khoan=1` (đường cố định) với hộp xóa mở sẵn.
+- Logic nằm ở hàm thuần `decideDeletion` (`src/lib/account/validate.ts`).
+
 ## Hệ quả
 
 - Xóa một lần và nguyên tử ở tầng CSDL; không có trạng thái xóa nửa chừng.

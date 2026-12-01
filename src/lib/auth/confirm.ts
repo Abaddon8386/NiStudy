@@ -11,6 +11,9 @@ export const CONFIRM_GOOGLE_FAILED = "/dang-nhap?loi=google";
 const AFTER_SIGNUP = "/khoi-dau";
 /** Sau OAuth về trang chính: guard phía client chuyển người chưa onboarding sang /khoi-dau. */
 const AFTER_OAUTH = "/";
+/** Đăng nhập lại bằng Google để xác nhận xóa tài khoản: về Cài đặt, mở sẵn hộp xóa. */
+const AFTER_GOOGLE_DELETE = "/cai-dat?xoa-tai-khoan=1";
+export const CONFIRM_GOOGLE_DELETE_FAILED = "/cai-dat?loi=google";
 const AFTER_RECOVERY = "/dat-lai-mat-khau";
 
 const OTP_TARGETS: Partial<Record<EmailOtpType, string>> = {
@@ -35,8 +38,11 @@ export type ConfirmPlan =
 export function planConfirm(params: URLSearchParams): ConfirmPlan {
   const type = params.get("type") as EmailOtpType | null;
   const recovery = params.get("luong") === "dat-lai" || type === "recovery";
+  const googleDelete = params.get("luong") === "google-xoa";
   const google = params.get("luong") === "google";
-  const onFail = google
+  const onFail = googleDelete
+    ? CONFIRM_GOOGLE_DELETE_FAILED
+    : google
     ? params.get("error") === "access_denied"
       ? CONFIRM_GOOGLE_CANCELLED
       : CONFIRM_GOOGLE_FAILED
@@ -57,7 +63,7 @@ export function planConfirm(params: URLSearchParams): ConfirmPlan {
     return {
       kind: "exchange_code",
       code,
-      target: google ? AFTER_OAUTH : params.get("luong") === "dat-lai" ? AFTER_RECOVERY : AFTER_SIGNUP,
+      target: googleDelete ? AFTER_GOOGLE_DELETE : google ? AFTER_OAUTH : params.get("luong") === "dat-lai" ? AFTER_RECOVERY : AFTER_SIGNUP,
       onFail,
     };
   }

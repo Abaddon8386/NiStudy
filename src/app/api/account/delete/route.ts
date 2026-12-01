@@ -3,6 +3,7 @@ import { NextResponse } from "next/server";
 import {
   checkRequestHeaders,
   classifyVerifyError,
+  decideDeletion,
   DELETE_STATUS,
   parseDeleteBody,
   type DeleteErrorCode,
@@ -20,7 +21,7 @@ function fail(code: DeleteErrorCode, detail?: string) {
   return NextResponse.json({ error: code }, { status: DELETE_STATUS[code], headers: { "Cache-Control": "no-store" } });
 }
 
-/** Xóa tài khoản (FR-05, ADR-0006): xác minh lại mật khẩu rồi xóa người dùng bằng service role. */
+/** Xóa tài khoản (FR-05, ADR-0006): xác minh lại (mật khẩu, hoặc gõ XÓA + đăng nhập gần đây với tài khoản OAuth) rồi xóa người dùng bằng service role. */
 export async function POST(request: Request) {
   const headerErr = checkRequestHeaders(
     request.url,
@@ -41,17 +42,22 @@ export async function POST(request: Request) {
   const supabase = await createClient();
   const { data, error: userErr } = await supabase.auth.getUser();
   const user = data.user;
-  if (userErr || !user || !user.email) return fail("chua-dang-nhap");
+  if (userErr || !user) return fail("chua-dang-nhap");
 
-  // Client anon riêng, không cookie: không chạm vào phiên hiện tại.
-  const { url, anonKey } = requireSupabaseEnv();
-  const verifier = createAnonClient(url, anonKey, { auth: { persistSession: false, autoRefreshToken: false } });
-  const { data: signed, error: verifyErr } = await verifier.auth.signInWithPassword({
-    email: user.email,
-    password: body.password,
-  });
-  if (verifyErr) return fail(classifyVerifyError(verifyErr), verifyErr.code ?? String(verifyErr.status ?? ""));
-  if (signed.user?.id !== user.id) return fail("sai-mat-khau");
+  const decision = decideDeletion(user, body, Date.now());
+  if (!decision.ok) return fail(decision.error);
+
+  if (decision.method === "password") {
+    // Client anon riêng, không cookie: không chạm vào phiên hiện tại.
+    const { url, anonKey } = requireSupabaseEnv();
+    const verifier = createAnonClient(url, anonKey, { auth: { persistSession: false, autoRefreshToken: false } });
+    const { data: signed, error: verifyErr } = await verifier.auth.signInWithPassword({
+      email: decision.email,
+      password: decision.password,
+    });
+    if (verifyErr) return fail(classifyVerifyError(verifyErr), verifyErr.code ?? String(verifyErr.status ?? ""));
+    if (signed.user?.id !== user.id) return fail("sai-mat-khau");
+  }
 
   try {
     const { error } = await createAdminClient().auth.admin.deleteUser(user.id);

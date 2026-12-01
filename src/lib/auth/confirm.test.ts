@@ -52,6 +52,20 @@ describe("planConfirm", () => {
     expect(CONFIRM_EMAIL_FAILED).toBe("/dang-nhap?loi=xac-nhan");
   });
 
+  it("luong=google-xoa: code -> /cai-dat?xoa-tai-khoan=1 cố định; lỗi -> /cai-dat?loi=google", () => {
+    expect(plan("code=abc&luong=google-xoa")).toEqual({
+      kind: "exchange_code",
+      code: "abc",
+      target: "/cai-dat?xoa-tai-khoan=1",
+      onFail: "/cai-dat?loi=google",
+    });
+    expect(plan("code=abc&luong=google-xoa&next=https://evil.example&redirect_to=//evil")).toMatchObject({
+      target: "/cai-dat?xoa-tai-khoan=1",
+    });
+    expect(plan("luong=google-xoa&error=access_denied")).toEqual({ kind: "fail", onFail: "/cai-dat?loi=google" });
+    expect(plan("luong=google-xoa")).toEqual({ kind: "fail", onFail: "/cai-dat?loi=google" });
+  });
+
   it("luong=google: code -> trang chính; lỗi -> thông báo Google, không đổi đích theo URL tùy ý", () => {
     expect(plan("code=abc&luong=google")).toEqual({ kind: "exchange_code", code: "abc", target: "/", onFail: CONFIRM_GOOGLE_FAILED });
     expect(plan("code=abc&luong=google&next=https://evil.example")).toMatchObject({ target: "/" });
