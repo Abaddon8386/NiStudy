@@ -37,8 +37,13 @@ function quote(v) {
   return /[",\n\r]|^\s|\s$/.test(s) ? `"${s.replace(/"/g, '""')}"` : s;
 }
 
-export function writeCsv(path, header, objects) {
+/** Dựng nội dung CSV (LF, kết thúc bằng một dòng trống cuối). */
+export function toCsv(header, objects) {
   const lines = [header.join(',')];
   for (const o of objects) lines.push(header.map((h) => quote(o[h])).join(','));
-  writeFileSync(path, lines.join('\n') + '\n', 'utf8');
+  return lines.join('\n') + '\n';
+}
+
+export function writeCsv(path, header, objects) {
+  writeFileSync(path, toCsv(header, objects), 'utf8');
 }
