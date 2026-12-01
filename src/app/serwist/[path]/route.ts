@@ -11,6 +11,8 @@ export const { dynamic, dynamicParams, revalidate, generateStaticParams, GET } =
   additionalPrecacheEntries: [
     { url: "/", revision },
     { url: "/nguon-du-lieu", revision },
+    { url: "/chinh-sach-rieng-tu", revision },
+    { url: "/dieu-khoan", revision },
     // Chỉ HTML trang giới thiệu (khách chưa đăng nhập mở "/" khi offline được đưa tới đây);
     // ảnh/clip trong /media không precache (ADR-0004).
     { url: "/gioi-thieu", revision },

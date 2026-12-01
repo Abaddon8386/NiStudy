@@ -214,6 +214,8 @@ export default function LandingPage() {
           <Logo tone="light" />
           <nav aria-label="Liên kết cuối trang" className="lp-foot-links">
             <Link href="/nguon-du-lieu">Nguồn dữ liệu</Link>
+            <Link href="/chinh-sach-rieng-tu">Chính sách quyền riêng tư</Link>
+            <Link href="/dieu-khoan">Điều khoản</Link>
             <Link href="/dang-ky">Đăng ký</Link>
             <Link href="/dang-nhap">Đăng nhập</Link>
           </nav>

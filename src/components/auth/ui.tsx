@@ -74,12 +74,14 @@ export function AuthLink({ href, strong, children }: { href: string; strong?: bo
   );
 }
 
-/** Liên kết nhỏ ở chân màn đăng nhập/đăng ký: giới thiệu và nguồn dữ liệu. */
+/** Liên kết nhỏ ở chân màn đăng nhập/đăng ký: giới thiệu, nguồn dữ liệu, quyền riêng tư và điều khoản. */
 export function SourceLink() {
   return (
     <p className="mt-2 flex flex-wrap justify-center gap-x-3">
       <AuthLink href="/gioi-thieu">Tìm hiểu Nihongo</AuthLink>
       <AuthLink href="/nguon-du-lieu">Nguồn dữ liệu</AuthLink>
+      <AuthLink href="/chinh-sach-rieng-tu">Chính sách quyền riêng tư</AuthLink>
+      <AuthLink href="/dieu-khoan">Điều khoản</AuthLink>
     </p>
   );
 }

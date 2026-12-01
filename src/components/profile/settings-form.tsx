@@ -230,6 +230,8 @@ export function SettingsForm() {
           <SectionTitle id="info-h">Thông tin</SectionTitle>
           <Panel rows>
             <LinkRow href="/nguon-du-lieu" label="Nguồn dữ liệu" />
+            <LinkRow href="/chinh-sach-rieng-tu" label="Chính sách quyền riêng tư" />
+            <LinkRow href="/dieu-khoan" label="Điều khoản sử dụng" />
           </Panel>
         </section>
 
