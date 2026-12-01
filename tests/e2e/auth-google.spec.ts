@@ -60,3 +60,16 @@ test.describe("đăng nhập nhanh bằng Google", () => {
     await expect(page.locator("main").getByRole("alert")).toContainText("Chưa đăng nhập được bằng Google");
   });
 });
+
+test.describe("đăng nhập nhanh (dev) không có trên bản build", () => {
+  test("/dang-nhap không có nút, POST /api/dev/login trả 404", async ({ page, request, baseURL }) => {
+    await page.goto("/dang-nhap");
+    await expect(page.getByRole("button", { name: "Đăng nhập" }).first()).toBeVisible();
+    await expect(page.getByText("Đăng nhập nhanh")).toHaveCount(0);
+    const res = await request.post("/api/dev/login", {
+      headers: { "Content-Type": "application/json", Origin: baseURL! },
+      data: {},
+    });
+    expect(res.status()).toBe(404);
+  });
+});

@@ -12,6 +12,7 @@ import { Notice } from "@/ui/Notice";
 import { PasswordField } from "@/ui/PasswordField";
 import { TextField } from "@/ui/TextField";
 import { googleErrorMessage } from "@/lib/auth/google";
+import { DevLoginButton } from "./dev-login-button";
 import { GoogleSignIn } from "./google-button";
 import { AuthLink, SourceLink } from "./ui";
 
@@ -76,6 +77,7 @@ export function SignInForm() {
         </Notice>
       )}
       <GoogleSignIn />
+      <DevLoginButton />
       <TextField
         label="Email"
         name="email"
