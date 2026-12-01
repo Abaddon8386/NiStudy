@@ -6,7 +6,8 @@ const q = (s: string) => new URLSearchParams(s);
 describe("googleEnabled", () => {
   it("chỉ bật khi đúng '1'", () => {
     expect(googleEnabled("1")).toBe(true);
-    for (const v of [undefined, "", "0", "true", "yes"]) expect(googleEnabled(v)).toBe(false);
+    // Không truyền undefined: khi đó hàm lấy mặc định từ env (CI đặt NEXT_PUBLIC_AUTH_GOOGLE=1).
+    for (const v of ["", "0", "true", "yes"]) expect(googleEnabled(v)).toBe(false);
   });
 });
 
