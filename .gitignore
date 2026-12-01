@@ -48,4 +48,5 @@ data/raw/
 
 # Cấu hình cá nhân (không ignore cả .claude/, vì .claude/agents/ được commit)
 .claude/settings.local.json
+.claude/launch.json
 CLAUDE.local.md
