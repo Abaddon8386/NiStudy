@@ -640,7 +640,7 @@ test.describe("màn auth: nền cảnh toàn trang", () => {
     await expect(page.locator("canvas.bd-petals")).toHaveAttribute("data-running", "");
   });
 
-  test("375px: nền phủ kín, chỉ tranh vẽ (không clip, không tải mp4/webm), thẻ form gần full ngang", async ({ page }) => {
+  test("375px: nền phủ kín, chỉ tranh vẽ (không clip, không tải mp4/webm), tờ giấy form full ngang", async ({ page }) => {
     const media: string[] = [];
     page.on("request", (r) => {
       if (/\.(mp4|webm)(\?|$)/.test(r.url())) media.push(r.url());
@@ -654,7 +654,7 @@ test.describe("màn auth: nền cảnh toàn trang", () => {
     await expect(page.getByRole("button", { name: "Tạm dừng nền chuyển động" })).toBeVisible();
     const card = (await page.locator(".auth-card").boundingBox())!;
     expect(card.width).toBeGreaterThanOrEqual(355);
-    expect(card.y).toBeGreaterThan(250); // nửa trên để lộ cảnh
+    expect(card.y).toBeGreaterThan(200); // dải tranh ~31svh phía trên
     await expect(page.getByRole("heading", { level: 1, name: "Đăng ký" })).toBeVisible();
     await page.waitForTimeout(1500);
     expect(media).toEqual([]);
@@ -665,13 +665,17 @@ test.describe("màn auth: nền cảnh toàn trang", () => {
     [1280, 800],
     [1440, 900],
   ] as const) {
-    test(`${w}px: thẻ form lệch phải, không tràn ngang ở /dang-nhap và /dang-ky`, async ({ page }) => {
+    test(`${w}px: cột form giấy bên phải (≤560px, cao hết màn), tranh còn thấy, không tràn ngang ở /dang-nhap và /dang-ky`, async ({ page }) => {
       await page.setViewportSize({ width: w, height: h });
       for (const path of ["/dang-nhap", "/dang-ky"]) {
         await page.goto(path);
         const card = (await page.locator(".auth-card").boundingBox())!;
-        expect(card.width).toBeLessThanOrEqual(440);
-        expect(card.x).toBeGreaterThan(w / 2);
+        expect(card.width).toBeLessThanOrEqual(560);
+        expect(card.x).toBeGreaterThan(w / 2 - 1);
+        expect(card.x + card.width).toBeCloseTo(w, 0);
+        expect(card.height).toBeGreaterThanOrEqual(h);
+        // Nửa trái còn trống để thấy tranh, kèm câu Nhật lớn.
+        await expect(page.locator(".auth-tagline")).toBeVisible();
         expect(await overflow(page)).toBeLessThanOrEqual(0);
       }
     });

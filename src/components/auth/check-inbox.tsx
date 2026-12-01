@@ -8,6 +8,7 @@ import { emailProblem } from "@/lib/auth/validate";
 import { Button } from "@/ui/Button";
 import { Notice } from "@/ui/Notice";
 import { TextField } from "@/ui/TextField";
+import { AuthLink } from "./ui";
 
 const subscribeNone = () => () => {};
 
@@ -67,9 +68,11 @@ export function CheckInbox() {
       <Button type="submit" size="lg" loading={pending} className="mt-2 w-full">
         Gửi lại email
       </Button>
-      <Button href="/dang-nhap" variant="ghost" className="self-center">
-        Quay lại đăng nhập
-      </Button>
+      <div className="flex justify-center">
+        <AuthLink href="/dang-nhap" strong>
+          ← Quay lại đăng nhập
+        </AuthLink>
+      </div>
     </form>
   );
 }

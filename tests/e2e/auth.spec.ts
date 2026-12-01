@@ -157,12 +157,35 @@ test.describe("chặn trang cần đăng nhập", () => {
 });
 
 test.describe("accessibility (axe)", () => {
-  for (const path of ["/dang-ky", "/dang-nhap", "/quen-mat-khau", "/kiem-tra-hop-thu"]) {
-    test(`${path} không có vi phạm WCAG A/AA`, async ({ page }) => {
-      await page.goto(path);
-      await expect(page.getByRole("heading", { level: 1 })).toBeVisible();
-      const results = await new AxeBuilder({ page }).withTags(["wcag2a", "wcag2aa", "wcag21a", "wcag21aa"]).analyze();
-      expect(results.violations.map((v) => `${v.id}: ${v.nodes.map((n) => n.target).join(" | ")}`)).toEqual([]);
-    });
+  for (const width of [375, 1280]) {
+    for (const path of ["/dang-ky", "/dang-nhap", "/dang-nhap?loi=google", "/quen-mat-khau", "/kiem-tra-hop-thu"]) {
+      test(`${path} @${width}px: không vi phạm WCAG A/AA, không tràn ngang`, async ({ page }) => {
+        await page.setViewportSize({ width, height: width === 375 ? 812 : 800 });
+        await page.goto(path);
+        await expect(page.getByRole("heading", { level: 1 })).toBeVisible();
+        await page.waitForTimeout(800); // chờ hiệu ứng vào trang (≈550ms) để axe đo tương phản đúng
+        const results = await new AxeBuilder({ page }).withTags(["wcag2a", "wcag2aa", "wcag21a", "wcag21aa"]).analyze();
+        expect(results.violations.map((v) => `${v.id}: ${v.nodes.map((n) => n.target).join(" | ")}`)).toEqual([]);
+        expect(await page.evaluate(() => document.documentElement.scrollWidth - innerWidth)).toBeLessThanOrEqual(0);
+      });
+    }
   }
+});
+
+test.describe("ô mật khẩu", () => {
+  test("nút mắt: nhãn đọc được, vùng bấm 44px, bật/tắt hiện mật khẩu", async ({ page }) => {
+    await page.goto("/dang-nhap");
+    const input = page.getByLabel("Mật khẩu", { exact: true });
+    const eye = page.getByRole("button", { name: "Hiện mật khẩu" });
+    const box = (await eye.boundingBox())!;
+    expect(box.width).toBeGreaterThanOrEqual(44);
+    expect(box.height).toBeGreaterThanOrEqual(44);
+    await input.fill("bi-mat-1234");
+    await expect(input).toHaveAttribute("type", "password");
+    await eye.click();
+    await expect(input).toHaveAttribute("type", "text");
+    await expect(eye).toHaveAttribute("aria-pressed", "true");
+    await eye.click();
+    await expect(input).toHaveAttribute("type", "password");
+  });
 });

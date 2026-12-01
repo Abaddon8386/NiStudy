@@ -1,5 +1,5 @@
 import { describe, expect, it } from "vitest";
-import { CONFIRM_EMAIL_FAILED, CONFIRM_FAILED, planConfirm } from "./confirm";
+import { CONFIRM_EMAIL_FAILED, CONFIRM_FAILED, CONFIRM_GOOGLE_CANCELLED, CONFIRM_GOOGLE_FAILED, planConfirm } from "./confirm";
 
 const plan = (q: string) => planConfirm(new URLSearchParams(q));
 
@@ -50,5 +50,13 @@ describe("planConfirm", () => {
     expect(plan("")).toEqual({ kind: "fail", onFail: CONFIRM_EMAIL_FAILED });
     expect(CONFIRM_FAILED).toBe("/dang-nhap?loi=lien-ket-het-han");
     expect(CONFIRM_EMAIL_FAILED).toBe("/dang-nhap?loi=xac-nhan");
+  });
+
+  it("luong=google: code -> trang chính; lỗi -> thông báo Google, không đổi đích theo URL tùy ý", () => {
+    expect(plan("code=abc&luong=google")).toEqual({ kind: "exchange_code", code: "abc", target: "/", onFail: CONFIRM_GOOGLE_FAILED });
+    expect(plan("code=abc&luong=google&next=https://evil.example")).toMatchObject({ target: "/" });
+    expect(plan("luong=google&error=access_denied&error_description=x")).toEqual({ kind: "fail", onFail: CONFIRM_GOOGLE_CANCELLED });
+    expect(plan("luong=google&error=server_error")).toEqual({ kind: "fail", onFail: CONFIRM_GOOGLE_FAILED });
+    expect(plan("luong=google")).toEqual({ kind: "fail", onFail: CONFIRM_GOOGLE_FAILED });
   });
 });

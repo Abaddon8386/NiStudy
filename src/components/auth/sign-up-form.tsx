@@ -10,7 +10,8 @@ import { Button } from "@/ui/Button";
 import { Notice } from "@/ui/Notice";
 import { PasswordField } from "@/ui/PasswordField";
 import { TextField } from "@/ui/TextField";
-import { SourceLink } from "./ui";
+import { GoogleSignIn } from "./google-button";
+import { AuthLink, SourceLink } from "./ui";
 
 export function SignUpForm() {
   const router = useRouter();
@@ -52,6 +53,7 @@ export function SignUpForm() {
 
   return (
     <form onSubmit={onSubmit} noValidate className="flex flex-col gap-4">
+      <GoogleSignIn />
       <TextField
         label="Email"
         name="email"
@@ -74,9 +76,12 @@ export function SignUpForm() {
       <Button type="submit" size="lg" loading={pending} className="mt-2 w-full">
         Tạo tài khoản
       </Button>
-      <Button href="/dang-nhap" size="lg" variant="secondary" className="w-full">
-        Đã có tài khoản? Đăng nhập
-      </Button>
+      <p className="flex flex-wrap items-center justify-center gap-x-1 text-base text-ink-2">
+        Đã có tài khoản?
+        <AuthLink href="/dang-nhap" strong>
+          Đăng nhập
+        </AuthLink>
+      </p>
       <SourceLink />
     </form>
   );

@@ -7,7 +7,7 @@ export const metadata: Metadata = { title: "Đăng nhập" };
 
 export default function Page() {
   return (
-    <AuthShell title="Đăng nhập" mark="nhập" lead="Học tiếng Nhật trọn vẹn, từ kana đến hội thoại.">
+    <AuthShell title="Đăng nhập" mark="nhập" lead="Vào học tiếp từ chỗ bạn đã dừng.">
       <Suspense>
         <SignInForm />
       </Suspense>

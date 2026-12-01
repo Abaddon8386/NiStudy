@@ -47,7 +47,7 @@ export function TextField({ label, value, onChange, hint, error, labelAside, tra
           onChange={(e) => onChange(e.target.value)}
           aria-invalid={error ? true : undefined}
           aria-describedby={describedBy}
-          className={`${fieldInputClass} ${trailing ? "pr-[84px]" : ""}`}
+          className={`${fieldInputClass} ${trailing ? "pr-14" : ""}`}
         />
         {trailing && <div className="absolute inset-y-0 right-0 flex items-center pr-1">{trailing}</div>}
       </div>

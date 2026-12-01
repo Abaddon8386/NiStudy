@@ -11,14 +11,18 @@ import { Button } from "@/ui/Button";
 import { Notice } from "@/ui/Notice";
 import { PasswordField } from "@/ui/PasswordField";
 import { TextField } from "@/ui/TextField";
-import { SourceLink } from "./ui";
+import { googleErrorMessage } from "@/lib/auth/google";
+import { GoogleSignIn } from "./google-button";
+import { AuthLink, SourceLink } from "./ui";
 
 export function SignInForm() {
   const router = useRouter();
-  const loi = useSearchParams().get("loi");
+  const params = useSearchParams();
+  const loi = params.get("loi");
+  const googleError = googleErrorMessage(params);
   const expired = loi === "lien-ket-het-han";
   const confirmFailed = loi === "xac-nhan";
-  const deleted = useSearchParams().get("da-xoa") === "1";
+  const deleted = params.get("da-xoa") === "1";
   const [email, setEmail] = useState("");
   const [password, setPassword] = useState("");
   const [error, setError] = useState("");
@@ -52,6 +56,7 @@ export function SignInForm() {
 
   return (
     <form onSubmit={onSubmit} noValidate className="flex flex-col gap-4">
+      {googleError && <Notice tone="error">{googleError}</Notice>}
       {deleted && <Notice tone="success">Tài khoản đã được xóa.</Notice>}
       {expired && (
         <Notice tone="error">
@@ -70,6 +75,7 @@ export function SignInForm() {
           </Link>
         </Notice>
       )}
+      <GoogleSignIn />
       <TextField
         label="Email"
         name="email"
@@ -99,12 +105,15 @@ export function SignInForm() {
       <Button type="submit" size="lg" loading={pending} className="mt-2 w-full">
         Đăng nhập
       </Button>
-      <Button href="/dang-ky" size="lg" variant="secondary" className="w-full">
-        Chưa có tài khoản? Đăng ký
-      </Button>
-      <Button href="/kiem-tra-hop-thu" variant="ghost" className="self-center text-[14px]">
-        Chưa nhận email xác nhận?
-      </Button>
+      <p className="flex flex-wrap items-center justify-center gap-x-1 text-base text-ink-2">
+        Chưa có tài khoản?
+        <AuthLink href="/dang-ky" strong>
+          Đăng ký
+        </AuthLink>
+      </p>
+      <div className="flex justify-center">
+        <AuthLink href="/kiem-tra-hop-thu">Chưa nhận email xác nhận?</AuthLink>
+      </div>
       <SourceLink />
     </form>
   );
