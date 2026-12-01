@@ -418,6 +418,9 @@ test.describe("chuyển động", () => {
   });
 
   test("cảnh ghim 1440x900: cuộn từng bước, không bao giờ có chữ/nút bị cắt nửa; media thu 1.15 -> 1", async ({ page }) => {
+    // ~110 bước cuộn, mỗi bước chờ 2 khung hình thật: 7s khi máy rảnh nhưng ~37s khi nhiều worker chạy song song
+    // (vượt mức 30s mặc định). Đây là lỗi hết giờ, không phải lỗi khẳng định; bước sweep vẫn đủ mịn.
+    test.setTimeout(120_000);
     await page.setViewportSize({ width: 1440, height: 900 });
     await page.goto("/gioi-thieu");
     await expect(page.locator(".lp")).toHaveAttribute("data-pin", "");
