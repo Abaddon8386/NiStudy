@@ -1,0 +1,233 @@
+import { splitCloze } from "@/components/grammar/pick-exercise";
+import type { ReadingPassage } from "@/lib/learning/reading";
+import { rngFromSeed, shuffle, type Rng } from "./rng";
+import {
+  MOCK_TARGETS,
+  type GrammarInput,
+  type MockLevel,
+  type MockQuestion,
+  type MockSection,
+  type MockSource,
+  type MockTest,
+  type VocabInput,
+} from "./types";
+
+const OPTION_COUNT = 4;
+const KANJI = /[㐀-䶿一-鿿々]/u;
+
+const nfc = (s: string | null | undefined) => (s ?? "").normalize("NFC").trim();
+const keyOf = (s: string) => nfc(s).toLowerCase();
+const byId = <T extends { id: string }>(a: T, b: T) => (a.id < b.id ? -1 : a.id > b.id ? 1 : 0);
+
+/** Bỏ trùng theo chuỗi đã chuẩn hóa NFC, giữ thứ tự và bản NFC. */
+function uniqueNfc(list: readonly string[]): string[] {
+  const seen = new Set<string>();
+  const out: string[] = [];
+  for (const s of list) {
+    const t = nfc(s);
+    if (!t || seen.has(keyOf(t))) continue;
+    seen.add(keyOf(t));
+    out.push(t);
+  }
+  return out;
+}
+
+/**
+ * Ghép đáp án đúng với nhiễu, trộn, trả chỉ số đáp án đúng sau khi trộn.
+ * Nhiễu trùng đáp án đúng (sau NFC) hoặc trùng nhau bị loại; thiếu `min` lựa chọn thì null.
+ * Đáp án đúng luôn có mặt đúng một lần.
+ */
+export function makeOptions(correct: string, distractors: readonly string[], rng: Rng, min = OPTION_COUNT) {
+  const right = nfc(correct);
+  if (!right) return null;
+  const others = uniqueNfc(distractors).filter((d) => keyOf(d) !== keyOf(right));
+  const picked = others.slice(0, OPTION_COUNT - 1);
+  if (picked.length + 1 < min) return null;
+  const options = shuffle([right, ...picked], rng);
+  return { options, correct: options.indexOf(right) };
+}
+
+function vocabQuestions(vocab: VocabInput[], rng: Rng): MockQuestion[] {
+  const sorted = vocab
+    .map((v) => ({ id: v.id, word: nfc(v.word), reading: nfc(v.reading), meaningVi: nfc(v.meaningVi) }))
+    .filter((v) => v.id && v.word && v.reading && v.meaningVi)
+    .sort(byId);
+  const allReadings = uniqueNfc(sorted.map((v) => v.reading));
+  const allMeanings = uniqueNfc(sorted.map((v) => v.meaningVi));
+  const usedWords = new Set<string>();
+  const used = new Set<string>();
+  const readingQs: MockQuestion[] = [];
+  const meaningQs: MockQuestion[] = [];
+
+  // Cách đọc của từ có kanji: nhiễu là cách đọc của từ khác, ưu tiên cùng độ dài và cùng ký tự đầu.
+  const withKanji = shuffle(
+    sorted.filter((v) => KANJI.test(v.word) && keyOf(v.word) !== keyOf(v.reading)),
+    rng,
+  );
+  for (const v of withKanji) {
+    if (readingQs.length >= MOCK_TARGETS.vocabReading) break;
+    if (usedWords.has(keyOf(v.word))) continue;
+    const pool = shuffle(allReadings, rng).filter((r) => keyOf(r) !== keyOf(v.reading));
+    const score = (r: string) => (r.length === v.reading.length ? 2 : 0) + (r[0] === v.reading[0] ? 1 : 0);
+    const ranked = pool.slice().sort((a, b) => score(b) - score(a));
+    const o = makeOptions(v.reading, ranked, rng);
+    if (!o) continue;
+    usedWords.add(keyOf(v.word));
+    used.add(v.id);
+    readingQs.push({
+      id: `v-r:${v.id}`,
+      section: "vocab",
+      groupId: null,
+      kind: "vocab-reading",
+      instruction: "Chọn cách đọc đúng của từ.",
+      stem: v.word,
+      stemNote: null,
+      options: o.options,
+      optionsLang: "ja",
+      correct: o.correct,
+      explain: `${v.word} đọc là ${v.reading}, nghĩa là ${v.meaningVi}.`,
+      translation: null,
+    });
+  }
+
+  // Nghĩa của từ: hỏi từ kèm cách đọc, chọn nghĩa tiếng Việt.
+  for (const v of shuffle(sorted, rng)) {
+    if (meaningQs.length >= MOCK_TARGETS.vocabMeaning) break;
+    if (used.has(v.id) || usedWords.has(keyOf(v.word))) continue;
+    const pool = shuffle(allMeanings, rng).filter((m) => keyOf(m) !== keyOf(v.meaningVi));
+    const o = makeOptions(v.meaningVi, pool, rng);
+    if (!o) continue;
+    usedWords.add(keyOf(v.word));
+    used.add(v.id);
+    meaningQs.push({
+      id: `v-m:${v.id}`,
+      section: "vocab",
+      groupId: null,
+      kind: "vocab-meaning",
+      instruction: "Chọn nghĩa đúng của từ.",
+      stem: v.word,
+      stemNote: keyOf(v.reading) === keyOf(v.word) ? null : v.reading,
+      options: o.options,
+      optionsLang: "vi",
+      correct: o.correct,
+      explain: `${v.word} (${v.reading}) nghĩa là ${v.meaningVi}.`,
+      translation: null,
+    });
+  }
+  // Câu cách đọc trước, câu nghĩa sau.
+  return [...readingQs, ...meaningQs];
+}
+
+function grammarQuestions(points: GrammarInput[], rng: Rng): MockQuestion[] {
+  const sorted = points.slice().sort((a, b) => (a.pointId < b.pointId ? -1 : a.pointId > b.pointId ? 1 : 0));
+  const out: MockQuestion[] = [];
+  for (const p of shuffle(sorted, rng)) {
+    if (out.length >= MOCK_TARGETS.grammar) break;
+    const order = shuffle(
+      (p.exercises ?? []).map((e, i) => ({ e, i })),
+      rng,
+    );
+    for (const { e, i } of order) {
+      const answer = nfc(e.answer);
+      if (e.type !== "cloze" || !answer || !splitCloze(e.prompt_ja)) continue;
+      const others = shuffle(
+        (e.choices ?? []).filter((c) => keyOf(c) !== keyOf(answer)),
+        rng,
+      );
+      const o = makeOptions(answer, others, rng, 2);
+      if (!o) continue;
+      out.push({
+        id: `g:${p.pointId}:${i}`,
+        section: "grammar",
+        groupId: null,
+        kind: "grammar-cloze",
+        instruction: "Chọn từ điền vào chỗ trống.",
+        stem: e.prompt_ja,
+        stemNote: null,
+        options: o.options,
+        optionsLang: "ja",
+        correct: o.correct,
+        explain: `Điểm ngữ pháp: ${p.title}.`,
+        translation: nfc(e.vi) || null,
+      });
+      break; // mỗi điểm ngữ pháp tối đa một câu
+    }
+  }
+  return out;
+}
+
+function passageSection(id: "reading" | "listening", title: string, list: ReadingPassage[], rng: Rng): MockSection {
+  const target = id === "reading" ? MOCK_TARGETS.reading : MOCK_TARGETS.listening;
+  const sorted = list.slice().sort((a, b) => a.sort - b.sort || (a.id < b.id ? -1 : a.id > b.id ? 1 : 0));
+  const passages: ReadingPassage[] = [];
+  const questions: MockQuestion[] = [];
+  for (const p of shuffle(sorted, rng)) {
+    if (passages.length >= target) break;
+    const qs: MockQuestion[] = [];
+    (p.questions ?? []).forEach((q, qi) => {
+      if (!Number.isInteger(q.answer) || q.answer < 0 || q.answer >= q.choices.length) return;
+      const o = makeOptions(q.choices[q.answer], shuffle(q.choices, rng), rng, 2);
+      if (!o) return;
+      qs.push({
+        id: `p:${p.id}:${qi}`,
+        section: id,
+        groupId: p.id,
+        kind: "passage",
+        instruction: id === "reading" ? "Đọc đoạn văn và chọn đáp án đúng." : "Nghe hội thoại và chọn đáp án đúng.",
+        stem: q.prompt_ruby || q.prompt_ja,
+        stemNote: null,
+        options: o.options,
+        optionsLang: "ja",
+        correct: o.correct,
+        explain: nfc(q.explain_vi) || null,
+        translation: nfc(q.prompt_vi) || null,
+      });
+    });
+    if (qs.length === 0) continue;
+    passages.push(p);
+    questions.push(...qs);
+  }
+  return { id, title, questions, passages, target, actual: passages.length, unit: "bài" };
+}
+
+/** Dựng đề thi thử theo seed: cùng nguồn và cùng seed thì luôn ra cùng đề. Thiếu nội dung thì phần đó ít hơn, không lỗi. */
+export function buildMockTest(level: MockLevel, seed: string, source: MockSource): MockTest {
+  const sub = (name: string) => rngFromSeed(`${seed}|${level}|${name}`);
+  const vocab = vocabQuestions(source.vocab, sub("vocab"));
+  const grammar = grammarQuestions(source.grammar, sub("grammar"));
+  const sections: MockSection[] = [
+    {
+      id: "vocab",
+      title: "Chữ và từ vựng",
+      questions: vocab,
+      passages: [],
+      target: MOCK_TARGETS.vocabReading + MOCK_TARGETS.vocabMeaning,
+      actual: vocab.length,
+      unit: "câu",
+    },
+    {
+      id: "grammar",
+      title: "Ngữ pháp",
+      questions: grammar,
+      passages: [],
+      target: MOCK_TARGETS.grammar,
+      actual: grammar.length,
+      unit: "câu",
+    },
+    passageSection("reading", "Đọc hiểu", source.readings, sub("reading")),
+    passageSection("listening", "Nghe", source.listenings, sub("listening")),
+  ];
+  return { level, seed, sections };
+}
+
+/** Mọi câu theo thứ tự làm bài. */
+export function allQuestions(test: MockTest): MockQuestion[] {
+  return test.sections.flatMap((s) => s.questions);
+}
+
+/** Các phần có ít nội dung hơn mục tiêu, để báo rõ trên màn bắt đầu. */
+export function shortfalls(test: MockTest) {
+  return test.sections
+    .filter((s) => s.actual < s.target)
+    .map((s) => ({ id: s.id, title: s.title, target: s.target, actual: s.actual, unit: s.unit }));
+}

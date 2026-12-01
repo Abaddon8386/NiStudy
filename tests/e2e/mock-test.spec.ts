@@ -1,0 +1,487 @@
+import AxeBuilder from "@axe-core/playwright";
+import { expect, test, type Locator, type Page } from "@playwright/test";
+import { loginViaForm as loginRaw, mockLoggedInBackend } from "./helpers";
+
+const USER_ID = "00000000-0000-4000-8000-000000000001";
+
+async function loginViaForm(page: Page) {
+  await loginRaw(page);
+  await expect(page).toHaveURL(/\/$/);
+}
+
+// ---- Dữ liệu mẫu ----
+const KANJI_WORDS = ["日本", "学生", "先生", "友達", "電話", "会社", "図書館", "天気", "毎日", "今日", "来年", "病院", "駅前", "食堂", "新聞", "果物"];
+const VOCAB = Array.from({ length: 30 }, (_, i) => {
+  const kanji = i < KANJI_WORDS.length;
+  const word = kanji ? KANJI_WORDS[i] : `ことば${String.fromCharCode(65 + (i - KANJI_WORDS.length))}`;
+  return { id: `vocab:${i}`, word, reading: kanji ? `よみ${i}` : word, meaning: `nghĩa ${i}` };
+});
+const CHOICES = ["いち", "に", "さん", "よん"];
+
+const line = (speaker: string, ja: string, ruby: string, vi: string) => ({ speaker, ja, ruby, vi });
+const question = (n: number) => ({
+  prompt_ja: `しつもん${n}`,
+  prompt_ruby: `しつもん${n}`,
+  prompt_vi: `Câu hỏi ${n}?`,
+  choices: CHOICES,
+  choices_vi: ["1", "2", "3", "4"],
+  answer: n % 4,
+  explain_vi: `Giải thích câu ${n}.`,
+});
+const SPEAKERS = [
+  { id: "a", name: "てんいん", name_vi: "Nhân viên" },
+  { id: "b", name: "ミン", name_vi: "Minh" },
+];
+function passage(id: string, kind: "reading" | "listening", level: string, sort: number) {
+  return {
+    id,
+    kind,
+    level,
+    sort,
+    title: `Tiêu đề ${id}`,
+    title_ja: "コンビニで",
+    title_ruby: "コンビニで",
+    topic: "mua sắm",
+    scene_vi: "Bối cảnh bí mật.",
+    speakers: kind === "listening" ? SPEAKERS : [],
+    paragraphs:
+      kind === "listening"
+        ? [[line("a", "いらっしゃいませ。", "いらっしゃいませ。", "Xin mời."), line("b", "パンをください。", "パンをください。", "Cho tôi bánh mì.")]]
+        : [[line("", "私は学生です。", "私[わたし]は学生[がくせい]です。", "Tôi là sinh viên.")]],
+    glossary: [],
+    questions: [question(1), question(2), question(3)],
+  };
+}
+const PASSAGES = [
+  passage("r-a", "reading", "N5", 1),
+  passage("r-b", "reading", "N5", 2),
+  passage("r-c", "reading", "N5", 3),
+  passage("l-a", "listening", "N5", 1),
+  passage("l-b", "listening", "N5", 2),
+  passage("l-c", "listening", "N5", 3),
+  passage("r-n4", "reading", "N4", 1),
+];
+const exercise = (i: number) => ({
+  type: "cloze",
+  prompt_ja: `わたし＿＿がくせいです${i}。`,
+  answer: "は",
+  choices: ["は", "が", "を", "に"],
+  vi: `Tôi là sinh viên ${i}.`,
+});
+const GRAMMAR = [
+  ...Array.from({ length: 10 }, (_, i) => ({ point_id: `n5-${i}`, level: "N5", sort: i, title: `Điểm N5 ${i}`, exercises: [exercise(i), exercise(i + 50)] })),
+  ...Array.from({ length: 3 }, (_, i) => ({ point_id: `n4-${i}`, level: "N4", sort: i, title: `Điểm N4 ${i}`, exercises: [exercise(i)] })),
+];
+
+async function mockContent(page: Page, opts: { profileLevel?: string } = {}) {
+  const backend = await mockLoggedInBackend(page);
+  if (opts.profileLevel) backend.row.level = opts.profileLevel;
+  await page.route("**/rest/v1/card_states**", (r) => r.fulfill({ json: [] }));
+  await page.route("**/rest/v1/cards**", (r) => r.fulfill({ json: VOCAB.map((v) => ({ id: v.id, kind: "vocab", level: "N5" })) }));
+  await page.route("**/rest/v1/vocab_details**", (r) =>
+    r.fulfill({ json: VOCAB.map((v) => ({ card_id: v.id, word: v.word, reading: v.reading, meaning_vi: v.meaning })) }),
+  );
+  await page.route("**/rest/v1/kanji_details**", (r) => r.fulfill({ json: [] }));
+  await page.route("**/rest/v1/grammar_details**", (r) => {
+    const url = new URL(r.request().url());
+    expect(url.searchParams.get("cards.published")).toBe("eq.true");
+    const lv = url.searchParams.get("level");
+    return r.fulfill({ json: GRAMMAR.filter((g) => !lv || `eq.${g.level}` === lv) });
+  });
+  await page.route("**/rest/v1/reading_passages**", (r) => {
+    const url = new URL(r.request().url());
+    const kind = url.searchParams.get("kind");
+    const lv = url.searchParams.get("level");
+    return r.fulfill({
+      json: PASSAGES.filter((p) => (!kind || `eq.${p.kind}` === kind) && (!lv || `eq.${p.level}` === lv)),
+    });
+  });
+}
+
+// ---- Giọng giả ----
+interface SpeechWin {
+  __spoken: { text: string }[];
+}
+async function fakeSpeech(page: Page) {
+  await page.addInitScript(() => {
+    const w = window as unknown as SpeechWin;
+    w.__spoken = [];
+    class FakeUtterance {
+      text: string;
+      lang = "";
+      rate = 1;
+      pitch = 1;
+      voice: unknown = null;
+      onend?: () => void;
+      onerror?: () => void;
+      constructor(text: string) {
+        this.text = text;
+      }
+    }
+    Object.defineProperty(window, "SpeechSynthesisUtterance", { configurable: true, value: FakeUtterance });
+    Object.defineProperty(window, "speechSynthesis", {
+      configurable: true,
+      value: {
+        getVoices: () => [{ name: "Fake", lang: "ja-JP", localService: true, default: false, voiceURI: "Fake" }],
+        speak: (u: FakeUtterance) => {
+          w.__spoken.push({ text: u.text });
+          setTimeout(() => u.onend?.(), 30);
+        },
+        cancel: () => {},
+        addEventListener: () => {},
+        removeEventListener: () => {},
+      },
+    });
+  });
+}
+const spokenCount = (page: Page) => page.evaluate(() => (window as unknown as SpeechWin).__spoken.length);
+
+// ---- Tiện ích ----
+const axe = async (page: Page) => {
+  await page.waitForTimeout(500);
+  const r = await new AxeBuilder({ page }).withTags(["wcag2a", "wcag2aa", "wcag21a", "wcag21aa"]).analyze();
+  expect(r.violations.map((v) => `${v.id}: ${v.nodes.map((n) => n.target).join(" | ")}`)).toEqual([]);
+};
+const overflow = (page: Page) => page.evaluate(() => document.documentElement.scrollWidth - document.documentElement.clientWidth);
+
+/** Đáp án đúng của một câu, suy ra từ nhãn câu hỏi. */
+function correctOf(legend: string): string {
+  if (legend.includes("Chọn từ điền")) return "は";
+  const m = /しつもん(\d)/.exec(legend);
+  if (m) return CHOICES[Number(m[1]) % 4];
+  const v = VOCAB.find((x) => legend.includes(x.word));
+  if (!v) throw new Error(`đề lạ: ${legend}`);
+  return legend.includes("cách đọc") ? v.reading : v.meaning;
+}
+
+/** Làm hết các câu ở phần đang xem: `right` chọn đúng, ngược lại chọn một đáp án sai. */
+async function answerSection(page: Page, right: boolean) {
+  const qs = page.getByTestId("mock-question");
+  const n = await qs.count();
+  for (let i = 0; i < n; i++) {
+    const q: Locator = qs.nth(i);
+    const correct = correctOf(await q.locator("legend").innerText());
+    const options = (await q.locator("label [lang]").allInnerTexts()).map((t) => t.trim());
+    const target = right ? correct : options.find((o) => o !== correct)!;
+    expect(options).toContain(correct);
+    await q.getByText(target, { exact: true }).click();
+  }
+  return n;
+}
+const goSection = (page: Page, name: RegExp) => page.getByRole("navigation", { name: "Các phần thi" }).getByRole("button", { name }).click();
+const startN5 = async (page: Page) => {
+  await page.goto("/thi-thu");
+  await expect(page.getByRole("button", { name: "Bắt đầu" })).toBeEnabled();
+  await page.getByRole("button", { name: "Bắt đầu" }).click();
+  await expect(page.getByRole("heading", { level: 1, name: /Phần 1\/4/ })).toBeVisible();
+};
+const submit = async (page: Page) => {
+  await page.getByRole("button", { name: "Nộp bài" }).click();
+  const dialog = page.getByRole("dialog", { name: "Nộp bài?" });
+  await expect(dialog).toBeVisible();
+  return dialog;
+};
+
+test.describe("Thi thử", () => {
+  test("thẻ lối vào ở trang Trắc nghiệm dẫn tới /thi-thu", async ({ page }) => {
+    await mockContent(page);
+    await loginViaForm(page);
+    await page.goto("/trac-nghiem");
+    await page.getByTestId("mock-entry").click();
+    await expect(page).toHaveURL(/\/thi-thu$/);
+    await expect(page.getByRole("heading", { level: 1, name: "Thi thử" })).toBeVisible();
+  });
+
+  for (const [w, h] of [
+    [1280, 800],
+    [375, 812],
+  ] as const) {
+    test(`màn bắt đầu ${w}px: cấp mặc định theo hồ sơ, cấu trúc, axe sạch, không tràn ngang`, async ({ page }) => {
+      await page.setViewportSize({ width: w, height: h });
+      await mockContent(page, { profileLevel: "N4" });
+      await loginViaForm(page);
+      await page.goto("/thi-thu");
+      await expect(page.getByRole("heading", { level: 1, name: "Thi thử" })).toBeVisible();
+      await expect(page.getByRole("radio", { name: "N4" })).toBeChecked();
+      await page.locator("label").filter({ hasText: /^N5$/ }).click();
+      await expect(page.getByRole("radio", { name: "N5" })).toBeChecked();
+      const structure = page.getByTestId("mock-structure");
+      await expect(structure).toContainText("Chữ và từ vựng");
+      await expect(structure).toContainText("12 câu");
+      await expect(structure).toContainText("8 câu");
+      await expect(structure).toContainText("2 bài · 6 câu");
+      await expect(page.getByTestId("mock-shortfall")).toHaveCount(0);
+      await expect(page.getByText("40 phút").first()).toBeVisible();
+      expect(await overflow(page)).toBeLessThanOrEqual(0);
+      await axe(page);
+    });
+  }
+
+  test("thiếu nội dung: báo rõ trên màn bắt đầu, vẫn làm được phần còn lại", async ({ page }) => {
+    await mockContent(page);
+    await loginViaForm(page);
+    await page.goto("/thi-thu");
+    await page.locator("label").filter({ hasText: /^N4$/ }).click();
+    const notice = page.getByTestId("mock-shortfall");
+    await expect(notice).toContainText("Chữ và từ vựng có 0/12 câu");
+    await expect(notice).toContainText("Ngữ pháp có 3/8 câu");
+    await expect(notice).toContainText("Nghe có 0/2 bài");
+    await page.getByRole("button", { name: "Bắt đầu" }).click();
+    await expect(page.getByText("Phần này chưa có nội dung cho cấp N4")).toBeVisible();
+    await goSection(page, /Phần 2: Ngữ pháp/);
+    expect(await page.getByTestId("mock-question").count()).toBe(3);
+  });
+
+  test("làm hết 4 phần, nộp có hộp xác nhận, kết quả theo phần, xem lại, không hiện đúng/sai khi làm", async ({ page }) => {
+    await fakeSpeech(page);
+    await mockContent(page);
+    await loginViaForm(page);
+    await startN5(page);
+
+    // Khi làm bài: có đồng hồ, không hiện đúng/sai.
+    await expect(page.getByTestId("mock-clock")).toHaveText(/^(39:5\d|40:00)$/);
+    await expect(page.getByText("Đáp án đúng")).toHaveCount(0);
+    await expect(page.getByText("✕ Sai")).toHaveCount(0);
+
+    // Phần 1: từ vựng 12 câu, đúng hết.
+    expect(await answerSection(page, true)).toBe(12);
+    await expect(page.getByRole("button", { name: /Phần 1: Từ vựng.*đã làm 12\/12/ })).toBeVisible();
+    // Phần 2: ngữ pháp 8 câu, sai hết.
+    await page.getByRole("button", { name: "Phần sau" }).click();
+    await expect(page.getByRole("heading", { level: 1, name: /Phần 2\/4: Ngữ pháp/ })).toBeFocused();
+    expect(await answerSection(page, false)).toBe(8);
+    // Phần 3: đọc hiểu, 2 bài đọc (chữ có furigana), đúng hết.
+    await page.getByRole("button", { name: "Phần sau" }).click();
+    await expect(page.getByRole("article")).toHaveCount(2);
+    await expect(page.locator("article rt").first()).toBeVisible();
+    await page.getByRole("button", { name: "Furigana" }).click();
+    await expect(page.locator("article rt")).toHaveCount(0);
+    await page.getByRole("button", { name: "Furigana" }).click();
+    expect(await answerSection(page, true)).toBe(6);
+    // Phần 4: nghe, nghe 2 lần, không hiện lời thoại; làm đúng 2/3 trên mỗi bài (bỏ trống câu cuối bài đầu).
+    await page.getByRole("button", { name: "Phần sau" }).click();
+    await expect(page.getByTestId("mock-listening")).toHaveCount(2);
+    await expect(page.getByText("いらっしゃいませ")).toHaveCount(0);
+    await expect(page.getByText("Lời thoại chỉ hiện sau khi nộp bài.").first()).toBeVisible();
+    expect(await answerSection(page, true)).toBe(6);
+
+    // Nộp: hộp xác nhận, đủ câu.
+    let dialog = await submit(page);
+    await expect(dialog.getByTestId("confirm-text")).toContainText("đã trả lời hết");
+    await dialog.getByRole("button", { name: "Làm tiếp" }).click();
+    await expect(page.getByRole("dialog")).toHaveCount(0);
+    dialog = await submit(page);
+    await dialog.getByRole("button", { name: "Nộp bài" }).click();
+
+    // Kết quả: 12 + 0 + 6 + 6 = 24/32.
+    await expect(page.getByTestId("mock-total")).toHaveText("Đúng 24/32 câu (75%)");
+    await expect(page.getByText("không phải thang điểm JLPT")).toBeVisible();
+    const rows = page.getByTestId("section-score");
+    await expect(rows).toHaveCount(4);
+    await expect(rows.nth(0)).toContainText("12/12 câu đúng (100%)");
+    await expect(rows.nth(1)).toContainText("0/8 câu đúng (0%)");
+    await expect(rows.nth(2)).toContainText("6/6 câu đúng (100%)");
+    await expect(rows.nth(3)).toContainText("6/6 câu đúng (100%)");
+    const advice = page.getByTestId("mock-advice");
+    await expect(advice).toContainText("Ngữ pháp");
+    await expect(advice.getByRole("link", { name: /Học ngữ pháp/ })).toHaveAttribute("href", "/ngu-phap");
+
+    // Xem lại: đáp án đúng đánh dấu bằng chữ; câu sai có chữ và giải thích; lời thoại bài nghe có mặt.
+    const review = page.getByTestId("review-question");
+    await expect(review).toHaveCount(32);
+    const wrong = page.locator('[data-testid="review-question"][data-outcome="wrong"]');
+    await expect(wrong).toHaveCount(8);
+    await expect(wrong.first()).toContainText("✕ Sai");
+    await expect(wrong.first()).toContainText("✓ Đáp án đúng");
+    await expect(wrong.first()).toContainText("✕ Bạn đã chọn");
+    await expect(wrong.first()).toContainText("Điểm ngữ pháp");
+    await expect(wrong.first()).toContainText("Nghĩa: Tôi là sinh viên");
+    await expect(page.locator('[data-testid="review-question"][data-outcome="correct"]').first()).toContainText("✓ Bạn chọn, đáp án đúng");
+    await page.getByText(/Lời thoại: 1/).click();
+    await expect(page.getByText("いらっしゃいませ。").first()).toBeVisible();
+    await axe(page);
+
+    // Bài làm dở đã xóa, lịch sử đã ghi, khóa gắn userId.
+    const keys = await page.evaluate(() => Object.keys(localStorage).filter((k) => k.startsWith("nihongo:mock-test:")));
+    expect(keys).toEqual([`nihongo:mock-test:history:${USER_ID}`]);
+
+    // Quay về màn bắt đầu: lịch sử có lần vừa thi; Xem lại mở đúng kết quả.
+    await page.getByRole("button", { name: "Về màn bắt đầu" }).click();
+    const hist = page.getByTestId("mock-history");
+    await expect(hist.getByRole("listitem")).toHaveCount(1);
+    await expect(hist).toContainText("24/32 câu đúng");
+    await hist.getByRole("button", { name: "Xem lại" }).click();
+    await expect(page.getByTestId("mock-total")).toHaveText("Đúng 24/32 câu (75%)");
+    await expect(page.getByTestId("review-question")).toHaveCount(32);
+
+    // Làm đề mới: vào thẳng bài mới với đồng hồ đầy.
+    await page.getByRole("button", { name: "Làm đề mới" }).click();
+    await expect(page.getByRole("heading", { level: 1, name: /Phần 1\/4/ })).toBeVisible();
+    await expect(page.getByTestId("mock-clock")).toHaveText(/^(39:5\d|40:00)$/);
+  });
+
+  test("nộp khi còn câu chưa làm: hộp xác nhận nêu số câu, câu trống tính sai", async ({ page }) => {
+    await mockContent(page);
+    await loginViaForm(page);
+    await startN5(page);
+    const dialog = await submit(page);
+    await expect(dialog.getByTestId("confirm-text")).toContainText("Bạn còn 32 câu chưa làm");
+    await dialog.getByRole("button", { name: "Nộp bài" }).click();
+    await expect(page.getByTestId("mock-total")).toHaveText("Đúng 0/32 câu (0%)");
+    await expect(page.getByText("Có 32 câu chưa làm, tính là sai.")).toBeVisible();
+    await expect(page.locator('[data-testid="review-question"][data-outcome="blank"]')).toHaveCount(32);
+    await expect(page.getByText("Bạn chưa chọn đáp án cho câu này.").first()).toBeVisible();
+  });
+
+  test("tải lại giữa chừng giữ đáp án và đề; có cảnh báo rời trang", async ({ page }) => {
+    await mockContent(page);
+    await loginViaForm(page);
+    await startN5(page);
+    const first = page.getByTestId("mock-question").first();
+    const legendBefore = await first.locator("legend").innerText();
+    const correct = correctOf(legendBefore);
+    await first.getByText(correct, { exact: true }).click();
+    await expect(first.getByRole("radio", { name: correct })).toBeChecked();
+    await goSection(page, /Phần 2: Ngữ pháp/);
+
+    const dialogs: string[] = [];
+    page.on("dialog", (d) => {
+      dialogs.push(d.type());
+      void d.accept();
+    });
+    await page.reload();
+    expect(dialogs).toContain("beforeunload");
+
+    // Quay lại đúng phần 2; phần 1 vẫn giữ nguyên đề và đáp án đã chọn.
+    await expect(page.getByRole("heading", { level: 1, name: /Phần 2\/4/ })).toBeVisible();
+    await goSection(page, /Phần 1: Từ vựng.*đã làm 1\/12/);
+    const firstAgain = page.getByTestId("mock-question").first();
+    expect(await firstAgain.locator("legend").innerText()).toBe(legendBefore);
+    await expect(firstAgain.getByRole("radio", { name: correct })).toBeChecked();
+    const t = (await page.getByTestId("mock-clock").innerText()).split(":").map(Number);
+    expect(t[0] * 60 + t[1]).toBeLessThanOrEqual(40 * 60);
+  });
+
+  test("mở lại khi đã quá 40 phút thì nộp luôn", async ({ page }) => {
+    await mockContent(page);
+    await loginViaForm(page);
+    await page.evaluate(
+      ([uid]) => {
+        localStorage.setItem(
+          `nihongo:mock-test:progress:${uid}`,
+          JSON.stringify({ v: 1, level: "N5", seed: "qua-gio", startedAt: Date.now() - 41 * 60 * 1000, answers: {}, plays: {}, section: 0 }),
+        );
+      },
+      [USER_ID],
+    );
+    await page.goto("/thi-thu");
+    await expect(page.getByTestId("mock-total")).toHaveText("Đúng 0/32 câu (0%)");
+    await expect(page.getByText("Đã hết 40 phút, bài được tự động nộp.")).toBeVisible();
+    // Bài dở đã xóa, lịch sử ghi nhận hết giờ.
+    await page.getByRole("button", { name: "Về màn bắt đầu" }).click();
+    await expect(page.getByTestId("mock-history")).toContainText("(hết giờ)");
+  });
+
+  test("hết giờ trong lúc làm: đồng hồ báo mốc 5 phút, 1 phút rồi tự nộp", async ({ page }) => {
+    await mockContent(page);
+    await loginViaForm(page);
+    await page.goto("/thi-thu");
+    await expect(page.getByRole("button", { name: "Bắt đầu" })).toBeEnabled();
+    await page.clock.install();
+    await page.getByRole("button", { name: "Bắt đầu" }).click();
+    await expect(page.getByRole("heading", { level: 1, name: /Phần 1\/4/ })).toBeVisible();
+    await answerSection(page, true);
+
+    const status = page.getByRole("status").filter({ hasText: /^Còn/ });
+    await page.clock.fastForward("35:05");
+    await expect(page.getByTestId("mock-clock")).toHaveText(/^04:[2-5][0-9]$/);
+    await expect(status).toHaveText("Còn 5 phút.");
+    await page.clock.fastForward("03:55");
+    await expect(status).toHaveText("Còn 1 phút.");
+    await page.clock.fastForward("01:05");
+    await expect(page.getByTestId("mock-total")).toHaveText("Đúng 12/32 câu (38%)");
+    await expect(page.getByText("Đã hết 40 phút, bài được tự động nộp.")).toBeVisible();
+  });
+
+  test("bài nghe: tối đa 2 lần phát, hết lượt thì khóa; lời thoại hiện sau khi nộp", async ({ page }) => {
+    await fakeSpeech(page);
+    await mockContent(page);
+    await loginViaForm(page);
+    await startN5(page);
+    await goSection(page, /Phần 4: Nghe/);
+    const player = page.getByTestId("mock-listening").first();
+    await expect(player.getByTestId("plays-left")).toHaveText("Còn 2/2 lần nghe");
+    const play = player.getByRole("button", { name: /Phát hội thoại/ });
+    await expect(play).toBeEnabled();
+    await play.click();
+    await expect(player.getByTestId("plays-left")).toHaveText("Còn 1/2 lần nghe");
+    await expect(player.getByRole("button", { name: /Phát hội thoại/ })).toBeVisible({ timeout: 5000 });
+    expect(await spokenCount(page)).toBe(2);
+    await player.getByRole("button", { name: /Phát hội thoại/ }).click();
+    await expect(player.getByRole("button", { name: /Hết lượt nghe/ })).toBeDisabled({ timeout: 5000 });
+    await expect(player.getByTestId("plays-left")).toHaveText("Còn 0/2 lần nghe");
+    expect(await spokenCount(page)).toBe(4);
+    // Bài thứ hai vẫn còn đủ lượt.
+    await expect(page.getByTestId("mock-listening").nth(1).getByTestId("plays-left")).toHaveText("Còn 2/2 lần nghe");
+    // Tải lại: số lượt đã dùng vẫn được giữ.
+    page.on("dialog", (d) => void d.accept());
+    await page.reload();
+    await goSection(page, /Phần 4: Nghe/);
+    await expect(page.getByTestId("mock-listening").first().getByTestId("plays-left")).toHaveText("Còn 0/2 lần nghe");
+  });
+
+  test("không có giọng Nhật: thông báo dự phòng ở phần Nghe", async ({ page }) => {
+    await page.addInitScript(() => {
+      Object.defineProperty(window, "speechSynthesis", { configurable: true, value: undefined });
+    });
+    await mockContent(page);
+    await loginViaForm(page);
+    await startN5(page);
+    await goSection(page, /Phần 4: Nghe/);
+    await expect(page.getByText("Thiết bị chưa có giọng tiếng Nhật").first()).toBeVisible();
+    await expect(page.getByRole("button", { name: /Phát hội thoại/ })).toHaveCount(0);
+    await axe(page);
+  });
+
+  for (const [w, h] of [
+    [1280, 800],
+    [375, 812],
+  ] as const) {
+    test(`đang thi ${w}px: axe sạch, không tràn ngang, vùng bấm đủ lớn`, async ({ page }) => {
+      await page.setViewportSize({ width: w, height: h });
+      await fakeSpeech(page);
+      await mockContent(page);
+      await loginViaForm(page);
+      await startN5(page);
+      expect(await overflow(page)).toBeLessThanOrEqual(0);
+      await axe(page);
+      const box = await page.getByTestId("mock-question").first().locator("label").first().boundingBox();
+      expect(box!.height).toBeGreaterThanOrEqual(44);
+      await goSection(page, /Phần 3: Đọc/);
+      expect(await overflow(page)).toBeLessThanOrEqual(0);
+      await axe(page);
+      await goSection(page, /Phần 4: Nghe/);
+      expect(await overflow(page)).toBeLessThanOrEqual(0);
+      await axe(page);
+      // Kết quả ở cùng cỡ màn hình.
+      const dialog = await submit(page);
+      await dialog.getByRole("button", { name: "Nộp bài" }).click();
+      await expect(page.getByTestId("mock-total")).toBeVisible();
+      expect(await overflow(page)).toBeLessThanOrEqual(0);
+      await axe(page);
+    });
+  }
+
+  test("radio dùng được bằng bàn phím và có nhãn đúng", async ({ page }) => {
+    await mockContent(page);
+    await loginViaForm(page);
+    await startN5(page);
+    const q = page.getByTestId("mock-question").first();
+    await expect(q.getByRole("radio")).toHaveCount(4);
+    await q.getByRole("radio").first().focus();
+    await page.keyboard.press("ArrowDown");
+    await expect(q.getByRole("radio").nth(1)).toBeChecked();
+    // fieldset có tên từ legend
+    await expect(page.getByRole("group", { name: /^Câu 1\./ })).toHaveCount(1);
+  });
+});

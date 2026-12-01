@@ -12,7 +12,8 @@ export async function clearLocalData(): Promise<void> {
     // Dấu "đã luyện" của /noi (localStorage); bản ghi âm nằm trong DB bị xóa bên dưới.
     for (let i = localStorage.length - 1; i >= 0; i--) {
       const k = localStorage.key(i);
-      if (k?.startsWith("nihongo:noi-practiced:")) localStorage.removeItem(k);
+      // Cũng xóa bài thi thử đang làm và lịch sử thi thử (khóa gắn userId, tiền tố chung).
+      if (k?.startsWith("nihongo:noi-practiced:") || k?.startsWith("nihongo:mock-test:")) localStorage.removeItem(k);
     }
   } catch {
     /* bỏ qua */

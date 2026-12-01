@@ -122,6 +122,25 @@ export async function listReading(level?: ReadingLevel, kind: ReadingKind = "rea
   return ((data ?? []) as unknown as ListRow[]).map(toListItem);
 }
 
+/** Mọi bài đầy đủ (kèm đoạn văn và câu hỏi) của một cấp và loại; dùng cho thi thử. Lỗi: ném Error. */
+export async function listReadingPassages(level: ReadingLevel, kind: ReadingKind): Promise<ReadingPassage[]> {
+  const { data, error } = await createClient()
+    .from("reading_passages")
+    .select(DETAIL_COLUMNS)
+    .eq("kind", kind)
+    .eq("level", level)
+    .order("sort")
+    .order("id");
+  if (error) throw new Error(error.message);
+  return ((data ?? []) as unknown as DetailRow[]).map((r) => ({
+    ...toListItem(r),
+    sceneVi: r.scene_vi ?? null,
+    paragraphs: r.paragraphs,
+    glossary: r.glossary,
+    questions: r.questions,
+  }));
+}
+
 /** Một bài đầy đủ; null nếu không có hoặc chưa published. */
 export async function getReading(id: string): Promise<ReadingPassage | null> {
   const { data, error } = await createClient().from("reading_passages").select(DETAIL_COLUMNS).eq("id", id).maybeSingle();

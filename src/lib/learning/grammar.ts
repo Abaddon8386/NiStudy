@@ -61,6 +61,23 @@ export async function listGrammar(level?: GrammarLevel): Promise<GrammarListItem
   return ((data ?? []) as unknown as ListRow[]).map(toListItem);
 }
 
+/** Bài tập điền chỗ trống của mọi điểm đã published trong một cấp (cho thi thử). Lỗi: ném Error. */
+export async function listGrammarExercises(
+  level: GrammarLevel,
+): Promise<{ pointId: string; title: string; exercises: GrammarCardDetails["exercises"] }[]> {
+  const { data, error } = await createClient()
+    .from("grammar_details")
+    .select(`point_id,title,exercises,${PUBLISHED}`)
+    .eq("cards.published", true)
+    .eq("level", level)
+    .order("sort")
+    .order("point_id");
+  if (error) throw new Error(error.message);
+  return ((data ?? []) as unknown as { point_id: string; title: string; exercises: GrammarCardDetails["exercises"] | null }[]).map(
+    (r) => ({ pointId: r.point_id, title: r.title, exercises: r.exercises ?? [] }),
+  );
+}
+
 /** Chi tiết một điểm theo `point_id`; null nếu không có hoặc chưa published. */
 export async function getGrammar(pointId: string): Promise<GrammarDetails | null> {
   const { data, error } = await createClient()

@@ -274,6 +274,22 @@ export function QuizSession() {
             <h1 className="relative text-[40px] leading-[1.15] font-extrabold">Trắc nghiệm</h1>
             <p className="relative mt-1 text-[18px]">10 câu nhanh, mỗi câu đúng +1 XP.</p>
           </section>
+          <Link
+            href="/thi-thu"
+            data-testid="mock-entry"
+            className="press flex min-h-[88px] items-center gap-4 rounded-[24px] border-2 border-ink bg-marker p-4"
+          >
+            <span aria-hidden="true" lang="ja" className="font-jp text-[44px] leading-none font-bold">
+              試
+            </span>
+            <span className="min-w-0 flex-1">
+              <span className="block text-[20px] leading-tight font-bold">Thi thử N5 / N4</span>
+              <span className="block text-base leading-snug">40 phút, 4 phần, chấm theo từng phần</span>
+            </span>
+            <span aria-hidden="true" className="text-[24px] font-bold">
+              →
+            </span>
+          </Link>
           <fieldset className="m-0 border-0 p-0">
             <legend className="text-base font-bold text-ink-2">Chọn chế độ</legend>
             <div className="mt-3 grid grid-cols-2 gap-3">

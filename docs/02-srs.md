@@ -65,6 +65,7 @@ Nihongo là ứng dụng web độc lập, có thể cài như PWA. Phần giao 
 - Thẻ kanji N5–N4 kèm âm Hán Việt, nghĩa tiếng Việt, on/kun, từ ví dụ.
 - Ôn tập theo FSRS với 4 mức chấm, hàng đợi hằng ngày có giới hạn.
 - Trắc nghiệm ngắn, không ảnh hưởng lịch ôn.
+- Thi thử N5/N4 có giờ, 4 phần, chấm theo phần (không ghi cơ sở dữ liệu).
 - Dashboard: số thẻ đến hạn, chuỗi ngày, XP, đếm ngược ngày thi.
 - PWA: cài được, báo rõ khi mất mạng, giữ kết quả ôn đang mở.
 - Trang nguồn dữ liệu và giấy phép.
@@ -238,7 +239,15 @@ Thêm 30/11/2026 theo ADR-0012 (`docs/adr/0012-noi-kaiwa.md`). Chuyển từ mã
 | FR-48 | Kaiwa theo kịch bản | (Mã tạm cũ FR-G4.) Trang `/kaiwa` liệt kê kịch bản theo cấp N5 và N4; trang `/kaiwa/[id]` hiển thị bối cảnh, vai của người học và khung chat. Lượt của người kia tự đọc bằng `speechSynthesis` khi tới, có nút đọc lại. Đến lượt người học, hệ thống hiện đúng 3 lựa chọn dạng nút (furigana và bản dịch theo nút chung). Chọn sai thì đánh dấu, hiện giải thích bằng tiếng Việt và cho chọn lại đến khi đúng; chọn đúng thì câu vào khung chat, được đọc mẫu, có nút "Ghi lại câu này" (tùy chọn, theo FR-47) và nút "Tiếp". Hết kịch bản, hệ thống hiện số lượt chọn đúng ngay lần đầu và nút "Luyện lại". Kaiwa không cộng XP, không tính ngày học hay chuỗi ngày, không đổi FSRS; trạng thái "đã hoàn thành" chỉ lưu cục bộ theo người dùng. Phản hồi sau khi chọn trong ≤160ms (NFR-03). Khi thiết bị không có giọng `ja-JP`, xử lý như FR-44 (báo rõ, hiện chữ). | Phải có | `docs/00-plan.md` GĐ G, FR-44, FR-47, ADR-0012 |
 | FR-49 | Nội dung kaiwa: nguồn, nháp/duyệt, luật | Kịch bản kaiwa do tác giả tự soạn trong `data/vi/kaiwa/<level>/<NN>-<slug>.json`, giấy phép CC BY-SA 4.0, lưu bảng `kaiwa_scripts` chỉ đọc; trang FR-29 nêu nguồn là do dự án tự biên soạn. Mỗi kịch bản có trạng thái `nhap` hoặc `duyet`: dev hiển thị cả hai, prod chỉ hiển thị kịch bản `duyet`. Công cụ kiểm tra dữ liệu phải báo lỗi khi vi phạm: kịch bản có 6–16 lượt; đúng 2 người nói (`p` và `u`, tên không có kanji); 3–6 lượt của người học, không có hai lượt liền nhau; mỗi lượt của người học có đúng 3 phương án khác nhau, đúng 1 phương án đúng, mỗi phương án có ruby, bản dịch và giải thích; ruby khớp chữ gốc, kanji theo cấp như FR-40, chuẩn hóa NFC. Phương án sai phải là lỗi người Việt hay mắc (sai trợ từ, sai kính ngữ, trả lời lạc đề, chia sai thì) và câu đúng phụ thuộc lượt ngay trước. | Phải có | NFR-23, FR-40, ADR-0012 |
 
-Tổng cộng 49 yêu cầu chức năng (30 của MVP, 5 của giai đoạn D, 5 của giai đoạn E, 4 của giai đoạn F, 5 của giai đoạn G).
+### 3.15 Thi thử
+
+Thêm 01/12/2026. Mô phỏng cấu trúc phần thi JLPT bằng nội dung đã có trong ứng dụng; không dùng đề thật, không gọi là đề chính thức, không quy đổi thang điểm JLPT. Bản này không ghi cơ sở dữ liệu và không cộng XP.
+
+| Mã | Tên | Mô tả | Ưu tiên | Nguồn |
+|---|---|---|---|---|
+| FR-50 | Thi thử N5/N4 | Hệ thống phải có trang `/thi-thu` (cần đăng nhập) và một thẻ lối vào ở đầu trang `/trac-nghiem`. Màn bắt đầu cho chọn cấp N5 hoặc N4 (mặc định theo cấp trong hồ sơ), nêu cấu trúc và thời gian 40 phút, hiện 5 lần thi gần nhất. Đề gồm 4 phần, lấy từ nội dung đã published của đúng cấp, không lặp câu, chọn ngẫu nhiên theo seed của lần thi (cùng seed thì cùng đề): (1) Chữ và từ vựng 12 câu, gồm 6 câu cách đọc của từ có kanji và 6 câu nghĩa của từ; (2) Ngữ pháp 8 câu điền chỗ trống từ các điểm khác nhau; (3) Đọc hiểu 2 bài với đủ câu hỏi; (4) Nghe 2 bài, mỗi bài phát tối đa 2 lần, không hiện lời thoại khi đang làm. Lựa chọn được trộn thứ tự. Thiếu nội dung ở một phần thì phần đó ít câu hơn và màn bắt đầu báo rõ, không lỗi. Khi làm bài: mỗi phần một màn, quay lại phần trước được, không hiện đúng/sai, đồng hồ đếm ngược 40 phút luôn hiện (trình đọc màn hình chỉ được báo ở mốc 5 phút và 1 phút), hết giờ tự nộp, nộp bài có hộp xác nhận nêu số câu chưa làm, cảnh báo khi rời trang, tiến độ (đáp án, seed, giờ bắt đầu, số lần đã nghe) lưu trong localStorage gắn người dùng để tải lại không mất bài; mở lại khi đã quá giờ thì nộp luôn. Kết quả cho điểm từng phần và tổng (đúng/tổng, %), phần có tỷ lệ thấp nhất kèm liên kết tới trang học tương ứng, và xem lại từng câu (đáp án đã chọn, đáp án đúng đánh dấu bằng chữ, giải thích, lời thoại bài nghe). Lịch sử tối đa 10 lần lưu trong localStorage gắn người dùng, bị xóa khi đăng xuất và xóa tài khoản (FR-03, FR-30). | Phải có | FR-19, FR-23, FR-31, FR-36, FR-41, NFR-03, NFR-15 |
+
+Tổng cộng 50 yêu cầu chức năng (30 của MVP, 5 của giai đoạn D, 5 của giai đoạn E, 4 của giai đoạn F, 5 của giai đoạn G, 1 của thi thử).
 
 ## 4. Yêu cầu phi chức năng
 
@@ -733,7 +742,25 @@ Tiêu chí chấp nhận:
 
 FR liên quan: FR-48, FR-49, FR-47, FR-44. Ưu tiên: Phải có.
 
-Tổng cộng 21 user story (16 của MVP, US-17 của giai đoạn D, US-18 của giai đoạn E, US-19 của giai đoạn F, US-20 và US-21 của giai đoạn G).
+### US-22 Thi thử có giờ
+
+Là Hùng, tôi muốn làm một bài thi thử 40 phút gồm từ vựng, ngữ pháp, đọc và nghe theo cấu trúc giống bài thi JLPT, rồi xem phần nào còn yếu, để làm quen áp lực thời gian trước ngày thi.
+
+Tiêu chí chấp nhận:
+- Given tôi đã đăng nhập, When tôi mở `/trac-nghiem`, Then tôi thấy thẻ "Thi thử N5 / N4" dẫn tới `/thi-thu`.
+- Given tôi mở `/thi-thu`, When trang hiện ra, Then tôi thấy cấp mặc định theo hồ sơ, cấu trúc 4 phần với số câu/bài thật có trong nội dung, thời gian 40 phút và nút "Bắt đầu"; nếu cấp đó thiếu nội dung thì tôi thấy phần nào ít hơn bao nhiêu.
+- Given tôi bấm "Bắt đầu", When bài mở ra, Then tôi thấy đồng hồ 40:00 đếm ngược, thanh các phần, và mọi câu chưa có đáp án; khi tôi chọn đáp án thì không có dấu đúng/sai.
+- Given tôi đang làm phần Nghe, When tôi bấm phát, Then hội thoại được đọc bằng giọng `ja-JP`, lời thoại không hiện, mỗi bài phát được tối đa 2 lần; thiết bị không có giọng thì tôi thấy thông báo thay thế.
+- Given tôi chọn vài đáp án rồi tải lại trang, When trang mở lại, Then đề, đáp án đã chọn, phần đang xem, số lần đã nghe và đồng hồ (tính từ giờ bắt đầu) được giữ; trình duyệt cảnh báo khi tôi rời trang đang làm.
+- Given còn 5 phút hoặc 1 phút, When đồng hồ tới mốc, Then trình đọc màn hình được báo một lần; hết 40 phút bài tự nộp.
+- Given tôi bấm "Nộp bài", When hộp xác nhận hiện ra, Then tôi thấy số câu chưa làm; tôi chọn "Làm tiếp" để quay lại hoặc "Nộp bài" để chấm.
+- Given bài đã nộp, When kết quả hiện ra, Then tôi thấy đúng/tổng và % của từng phần và của cả bài, phần thấp nhất kèm liên kết học tương ứng, và xem lại từng câu với đáp án đúng đánh dấu bằng chữ, giải thích và lời thoại bài nghe; không có điểm quy đổi JLPT.
+- Given tôi thi xong, When tôi quay lại màn bắt đầu, Then tôi thấy tối đa 5 lần gần nhất và mở lại được từng lần; XP, chuỗi ngày và lịch FSRS không đổi và không có yêu cầu ghi nào gửi lên máy chủ.
+- Given tôi đăng xuất hoặc xóa tài khoản, When thiết bị được dọn, Then bài đang làm và lịch sử thi thử của tôi bị xóa.
+
+FR liên quan: FR-50. Ưu tiên: Phải có.
+
+Tổng cộng 22 user story (16 của MVP, US-17 của giai đoạn D, US-18 của giai đoạn E, US-19 của giai đoạn F, US-20 và US-21 của giai đoạn G, US-22 của thi thử).
 
 ## 7. Ma trận truy vết
 
@@ -790,6 +817,7 @@ Bảng này nối mỗi yêu cầu chức năng với user story và use case. D
 | FR-47 | US-20, US-21 | — |
 | FR-48 | US-21 | — |
 | FR-49 | US-21 | — |
+| FR-50 | US-22 | — |
 
 Ghi chú: FR-04, FR-24, FR-25 và FR-29 chưa có use case riêng vì luồng đủ đơn giản, được bao bởi user story và tiêu chí chấp nhận. FR-04 có thể thêm thành luồng thay thế của UC-01 khi thiết kế chi tiết.
 
