@@ -1,6 +1,6 @@
 import { readFileSync } from "node:fs";
 import { expect, test } from "@playwright/test";
-import { loginViaForm, mockLoggedInBackend } from "./helpers";
+import { loginAndWaitHome, mockLoggedInBackend } from "./helpers";
 
 const sample = JSON.parse(readFileSync("tests/fixtures/queue-sample.json", "utf8")) as object;
 const kanaRows = [
@@ -18,7 +18,7 @@ for (const width of [1440, 1280, 375]) {
       }),
     );
     await page.route("**/rest/v1/cards**", (route) => route.fulfill({ json: kanaRows }));
-    await loginViaForm(page);
+    await loginAndWaitHome(page);
     await expect(page.getByRole("link", { name: "Bắt đầu ôn" })).toBeVisible();
     for (const path of ["/", "/kana", "/trac-nghiem", "/cai-dat", "/cai-app"]) {
       await page.goto(path);

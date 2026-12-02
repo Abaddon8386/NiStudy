@@ -1,7 +1,7 @@
 import AxeBuilder from "@axe-core/playwright";
 import { expect, test, type Page } from "@playwright/test";
 import { readFileSync } from "node:fs";
-import { loginViaForm, mockLoggedInBackend } from "./helpers";
+import { loginAndWaitHome, mockLoggedInBackend } from "./helpers";
 
 interface Item {
   card: { id: string; kind: string; level?: string | null };
@@ -60,7 +60,7 @@ async function mockLearning(page: Page, queue: Queue) {
 async function openReview(page: Page, queue: Queue) {
   await mockLoggedInBackend(page);
   const m = await mockLearning(page, queue);
-  await loginViaForm(page);
+  await loginAndWaitHome(page);
   await page.getByRole("link", { name: "Bắt đầu ôn" }).click();
   await expect(page).toHaveURL(/\/on-tap$/);
   return m;
@@ -156,7 +156,7 @@ test.describe("phiên ôn (S-07, S-08)", () => {
     await mockLoggedInBackend(page);
     const { submitted, ctl } = await mockLearning(page, { ...queue3, new_candidates: [] });
     ctl.failSubmit = true;
-    await loginViaForm(page);
+    await loginAndWaitHome(page);
     await page.getByRole("link", { name: "Bắt đầu ôn" }).click();
     await flip(page);
     await page.keyboard.press("3");
@@ -173,7 +173,7 @@ test.describe("phiên ôn (S-07, S-08)", () => {
     await mockLoggedInBackend(page);
     const { ctl } = await mockLearning(page, { ...queue3, new_candidates: [] });
     ctl.failSubmit = true;
-    await loginViaForm(page);
+    await loginAndWaitHome(page);
     await page.getByRole("link", { name: "Bắt đầu ôn" }).click();
     await flip(page);
     await page.keyboard.press("3");
@@ -305,7 +305,7 @@ test.describe("bảng kana (S-09)", () => {
   test("tab bằng phím mũi tên, chọn chữ hiện romaji, axe sạch", async ({ page }) => {
     await mockLoggedInBackend(page);
     await page.route("**/rest/v1/cards**", (route) => route.fulfill({ json: kanaRows }));
-    await loginViaForm(page);
+    await loginAndWaitHome(page);
     await page.getByRole("link", { name: "Bảng kana" }).click();
     await expect(page).toHaveURL(/\/kana$/);
 

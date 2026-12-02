@@ -1,13 +1,8 @@
 import AxeBuilder from "@axe-core/playwright";
 import { expect, test, type Locator, type Page } from "@playwright/test";
-import { loginViaForm as loginRaw, mockLoggedInBackend } from "./helpers";
+import { loginAndWaitHome, mockLoggedInBackend } from "./helpers";
 
 const USER_ID = "00000000-0000-4000-8000-000000000001";
-
-async function loginViaForm(page: Page) {
-  await loginRaw(page);
-  await expect(page).toHaveURL(/\/$/);
-}
 
 // ---- Dữ liệu mẫu ----
 const KANJI_WORDS = ["日本", "学生", "先生", "友達", "電話", "会社", "図書館", "天気", "毎日", "今日", "来年", "病院", "駅前", "食堂", "新聞", "果物"];
@@ -185,7 +180,7 @@ const submit = async (page: Page) => {
 test.describe("Thi thử", () => {
   test("thẻ lối vào ở trang Trắc nghiệm dẫn tới /thi-thu", async ({ page }) => {
     await mockContent(page);
-    await loginViaForm(page);
+    await loginAndWaitHome(page);
     await page.goto("/trac-nghiem");
     await page.getByTestId("mock-entry").click();
     await expect(page).toHaveURL(/\/thi-thu$/);
@@ -199,7 +194,7 @@ test.describe("Thi thử", () => {
     test(`màn bắt đầu ${w}px: cấp mặc định theo hồ sơ, cấu trúc, axe sạch, không tràn ngang`, async ({ page }) => {
       await page.setViewportSize({ width: w, height: h });
       await mockContent(page, { profileLevel: "N4" });
-      await loginViaForm(page);
+      await loginAndWaitHome(page);
       await page.goto("/thi-thu");
       await expect(page.getByRole("heading", { level: 1, name: "Thi thử" })).toBeVisible();
       await expect(page.getByRole("radio", { name: "N4" })).toBeChecked();
@@ -219,7 +214,7 @@ test.describe("Thi thử", () => {
 
   test("thiếu nội dung: báo rõ trên màn bắt đầu, vẫn làm được phần còn lại", async ({ page }) => {
     await mockContent(page);
-    await loginViaForm(page);
+    await loginAndWaitHome(page);
     await page.goto("/thi-thu");
     await page.locator("label").filter({ hasText: /^N4$/ }).click();
     const notice = page.getByTestId("mock-shortfall");
@@ -235,7 +230,7 @@ test.describe("Thi thử", () => {
   test("làm hết 4 phần, nộp có hộp xác nhận, kết quả theo phần, xem lại, không hiện đúng/sai khi làm", async ({ page }) => {
     await fakeSpeech(page);
     await mockContent(page);
-    await loginViaForm(page);
+    await loginAndWaitHome(page);
     await startN5(page);
 
     // Khi làm bài: có đồng hồ, không hiện đúng/sai.
@@ -322,7 +317,7 @@ test.describe("Thi thử", () => {
 
   test("nộp khi còn câu chưa làm: hộp xác nhận nêu số câu, câu trống tính sai", async ({ page }) => {
     await mockContent(page);
-    await loginViaForm(page);
+    await loginAndWaitHome(page);
     await startN5(page);
     const dialog = await submit(page);
     await expect(dialog.getByTestId("confirm-text")).toContainText("Bạn còn 32 câu chưa làm");
@@ -335,7 +330,7 @@ test.describe("Thi thử", () => {
 
   test("tải lại giữa chừng giữ đáp án và đề; có cảnh báo rời trang", async ({ page }) => {
     await mockContent(page);
-    await loginViaForm(page);
+    await loginAndWaitHome(page);
     await startN5(page);
     const first = page.getByTestId("mock-question").first();
     const legendBefore = await first.locator("legend").innerText();
@@ -364,7 +359,7 @@ test.describe("Thi thử", () => {
 
   test("mở lại khi đã quá 40 phút thì nộp luôn", async ({ page }) => {
     await mockContent(page);
-    await loginViaForm(page);
+    await loginAndWaitHome(page);
     await page.evaluate(
       ([uid]) => {
         localStorage.setItem(
@@ -384,7 +379,7 @@ test.describe("Thi thử", () => {
 
   test("hết giờ trong lúc làm: đồng hồ báo mốc 5 phút, 1 phút rồi tự nộp", async ({ page }) => {
     await mockContent(page);
-    await loginViaForm(page);
+    await loginAndWaitHome(page);
     await page.goto("/thi-thu");
     await expect(page.getByRole("button", { name: "Bắt đầu" })).toBeEnabled();
     await page.clock.install();
@@ -406,7 +401,7 @@ test.describe("Thi thử", () => {
   test("bài nghe: tối đa 2 lần phát, hết lượt thì khóa; lời thoại hiện sau khi nộp", async ({ page }) => {
     await fakeSpeech(page);
     await mockContent(page);
-    await loginViaForm(page);
+    await loginAndWaitHome(page);
     await startN5(page);
     await goSection(page, /Phần 4: Nghe/);
     const player = page.getByTestId("mock-listening").first();
@@ -435,7 +430,7 @@ test.describe("Thi thử", () => {
       Object.defineProperty(window, "speechSynthesis", { configurable: true, value: undefined });
     });
     await mockContent(page);
-    await loginViaForm(page);
+    await loginAndWaitHome(page);
     await startN5(page);
     await goSection(page, /Phần 4: Nghe/);
     await expect(page.getByText("Thiết bị chưa có giọng tiếng Nhật").first()).toBeVisible();
@@ -451,7 +446,7 @@ test.describe("Thi thử", () => {
       await page.setViewportSize({ width: w, height: h });
       await fakeSpeech(page);
       await mockContent(page);
-      await loginViaForm(page);
+      await loginAndWaitHome(page);
       await startN5(page);
       expect(await overflow(page)).toBeLessThanOrEqual(0);
       await axe(page);
@@ -474,7 +469,7 @@ test.describe("Thi thử", () => {
 
   test("radio dùng được bằng bàn phím và có nhãn đúng", async ({ page }) => {
     await mockContent(page);
-    await loginViaForm(page);
+    await loginAndWaitHome(page);
     await startN5(page);
     const q = page.getByTestId("mock-question").first();
     await expect(q.getByRole("radio")).toHaveCount(4);

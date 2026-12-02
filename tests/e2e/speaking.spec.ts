@@ -1,11 +1,6 @@
 import AxeBuilder from "@axe-core/playwright";
 import { expect, test, type Page } from "@playwright/test";
-import { loginViaForm as loginRaw, mockLoggedInBackend } from "./helpers";
-
-async function loginViaForm(page: Page) {
-  await loginRaw(page);
-  await expect(page).toHaveURL(/\/$/);
-}
+import { loginAndWaitHome, mockLoggedInBackend } from "./helpers";
 
 const USER_ID = "00000000-0000-4000-8000-000000000001";
 const line = (speaker: string, ja: string, ruby: string, vi: string) => ({ speaker, ja, ruby, vi });
@@ -206,7 +201,7 @@ const overflow = (page: Page) =>
 
 async function openLine(page: Page, id = "nghe-n5-a") {
   await mockSpeaking(page);
-  await loginViaForm(page);
+  await loginAndWaitHome(page);
   await page.goto(`/noi/${id}`);
   await expect(page.getByTestId("line-meta")).toContainText("Câu 1/3");
 }
@@ -225,7 +220,7 @@ for (const [w, h] of [
   test(`/noi ${w}px: danh sách theo tab, khối Kaiwa có link, axe sạch, không tràn ngang`, async ({ page }) => {
     await page.setViewportSize({ width: w, height: h });
     await mockSpeaking(page);
-    await loginViaForm(page);
+    await loginAndWaitHome(page);
     await page.goto("/noi");
     await expect(page.getByRole("heading", { name: "Luyện nói", level: 1 })).toBeVisible();
     const items = page.getByRole("tabpanel").getByRole("listitem");
@@ -265,7 +260,7 @@ for (const [w, h] of [
 test("thanh bên có mục Nói sau Nghe và đang chọn ở /noi", async ({ page }) => {
   await page.setViewportSize({ width: 1280, height: 800 });
   await mockSpeaking(page);
-  await loginViaForm(page);
+  await loginAndWaitHome(page);
   await page.goto("/noi");
   const nav = page.getByRole("navigation", { name: "Điều hướng chính" }).first();
   const labels = await nav.getByRole("link").allTextContents();
@@ -282,7 +277,7 @@ test("trang chính có ô Luyện nói dẫn tới /noi", async ({ page }) => {
       json: { due_count: 5, new_done_today: 0, new_per_day: 10, review_limit: 100, streak: 0, total_days: 0, xp_total: 0, xp_today: 0, median_seconds_7d: null, exam_date: null, studied_today: false },
     }),
   );
-  await loginViaForm(page);
+  await loginAndWaitHome(page);
   await page.getByRole("main").getByRole("link", { name: /^Nói/ }).click();
   await expect(page).toHaveURL(/\/noi$/);
 });
@@ -435,7 +430,7 @@ test("nâng cấp DB v1 lên v2 giữ nguyên dữ liệu outbox cũ", async ({ 
       r.onerror = () => rej(r.error);
     });
   });
-  await loginViaForm(page);
+  await loginAndWaitHome(page);
   await page.goto("/noi/nghe-n5-a");
   await expect(page.getByTestId("line-meta")).toBeVisible();
   // Mở app đã nâng cấp DB: ghi/đếm bản ghi chạy được và outbox cũ còn nguyên.

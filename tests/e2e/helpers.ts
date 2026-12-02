@@ -1,4 +1,4 @@
-import type { Page } from "@playwright/test";
+import { expect, type Page } from "@playwright/test";
 
 const b64 = (o: object) => Buffer.from(JSON.stringify(o)).toString("base64url");
 
@@ -71,6 +71,15 @@ export async function loginViaForm(page: Page) {
   await page.getByLabel("Email").fill("hoc@example.test");
   await page.getByLabel("Mật khẩu", { exact: true }).fill("matkhau-hop-le");
   await page.getByRole("button", { name: "Đăng nhập" }).click();
+}
+
+/**
+ * Đăng nhập rồi chờ về trang chính. Timeout 15s riêng cho bước này: khi chạy song song
+ * nhiều worker, phản hồi Supabase giả có thể chậm hơn timeout expect mặc định (5s).
+ */
+export async function loginAndWaitHome(page: Page) {
+  await loginViaForm(page);
+  await expect(page).toHaveURL(/\/$/, { timeout: 15_000 });
 }
 
 /**

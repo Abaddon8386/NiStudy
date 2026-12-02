@@ -1,7 +1,7 @@
 import AxeBuilder from "@axe-core/playwright";
 import { expect, test, type Page } from "@playwright/test";
 import { readFileSync } from "node:fs";
-import { loginViaForm, mockLoggedInBackend } from "./helpers";
+import { loginAndWaitHome, mockLoggedInBackend } from "./helpers";
 
 interface Item {
   card: { id: string; kind: string };
@@ -23,7 +23,7 @@ async function login(page: Page) {
   await page.route("**/rest/v1/rpc/get_today_queue", (route) => route.fulfill({ json: kanjiQueue }));
   await page.route("**/rest/v1/rpc/get_dashboard", (route) => route.fulfill({ json: dashboard }));
   await page.route("**/rest/v1/cards**", (route) => route.fulfill({ json: [] }));
-  await loginViaForm(page);
+  await loginAndWaitHome(page);
   await expect(page.getByRole("link", { name: "Bắt đầu ôn" })).toBeVisible();
 }
 const overflow = (page: Page) =>

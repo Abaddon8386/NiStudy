@@ -1,6 +1,6 @@
 import AxeBuilder from "@axe-core/playwright";
 import { expect, test, type Page } from "@playwright/test";
-import { emulateCapableDevice, loginViaForm, mockLoggedInBackend } from "./helpers";
+import { emulateCapableDevice, loginAndWaitHome, mockLoggedInBackend } from "./helpers";
 
 // Tranh vẽ bằng code ở màn học: có mặt ở LessonHero và /hoc, tắt chuyển động khi reduced-motion/low-power.
 const AXE_TAGS = ["wcag2a", "wcag2aa", "wcag21a", "wcag21aa"];
@@ -10,7 +10,7 @@ async function login(page: Page) {
   await page.route("**/rest/v1/grammar_details**", (r) => r.fulfill({ json: [] }));
   await page.route("**/rest/v1/card_states**", (r) => r.fulfill({ json: [] }));
   await page.route("**/rest/v1/rpc/get_dashboard", (r) => r.fulfill({ json: null }));
-  await loginViaForm(page);
+  await loginAndWaitHome(page);
   await expect(page).toHaveURL(/\/$/);
 }
 const overflow = (page: Page) => page.evaluate(() => document.documentElement.scrollWidth - document.documentElement.clientWidth);

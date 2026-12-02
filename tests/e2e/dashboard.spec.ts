@@ -1,7 +1,7 @@
 import AxeBuilder from "@axe-core/playwright";
 import { expect, test, type Page } from "@playwright/test";
 import { studyDate } from "../../src/lib/domain/study-day";
-import { loginViaForm, mockLoggedInBackend } from "./helpers";
+import { loginAndWaitHome, mockLoggedInBackend } from "./helpers";
 
 function dayOffset(n: number) {
   const tz = Intl.DateTimeFormat().resolvedOptions().timeZone;
@@ -33,7 +33,7 @@ async function open(page: Page, dash: object | "fail") {
   await page.route("**/rest/v1/rpc/get_dashboard", (route) =>
     dash === "fail" ? route.abort("failed") : route.fulfill({ json: dash }),
   );
-  await loginViaForm(page);
+  await loginAndWaitHome(page);
 }
 const overflow = (page: Page) =>
   page.evaluate(() => document.documentElement.scrollWidth - document.documentElement.clientWidth);

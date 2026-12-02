@@ -1,12 +1,6 @@
 import AxeBuilder from "@axe-core/playwright";
 import { expect, test, type Page } from "@playwright/test";
-import { loginViaForm as loginRaw, mockLoggedInBackend } from "./helpers";
-
-// Chờ đăng nhập xong (về trang chính) trước khi sang trang khác, tránh đua với goto.
-async function loginViaForm(page: Page) {
-  await loginRaw(page);
-  await expect(page).toHaveURL(/\/$/);
-}
+import { loginAndWaitHome, mockLoggedInBackend } from "./helpers";
 
 const point = (point_id: string, sort: number, title: string, extra: object = {}) => ({
   point_id,
@@ -104,7 +98,7 @@ for (const [w, h] of [
   test(`danh sách ngữ pháp ${w}px: theo sort, nhãn Đã học, N4 sắp có, axe sạch`, async ({ page }) => {
     await page.setViewportSize({ width: w, height: h });
     await mockGrammar(page);
-    await loginViaForm(page);
+    await loginAndWaitHome(page);
     await page.goto("/ngu-phap");
     await expect(page.getByRole("heading", { name: "Ngữ pháp", level: 1 })).toBeVisible();
 
@@ -132,7 +126,7 @@ for (const [w, h] of [
 test("không tràn ngang ở 1440px", async ({ page }) => {
   await page.setViewportSize({ width: 1440, height: 900 });
   await mockGrammar(page);
-  await loginViaForm(page);
+  await loginAndWaitHome(page);
   await page.goto("/ngu-phap");
   await expect(page.getByRole("tabpanel").getByRole("listitem")).toHaveCount(3);
   expect(await overflow(page)).toBeLessThanOrEqual(0);
@@ -143,7 +137,7 @@ test("không tràn ngang ở 1440px", async ({ page }) => {
 
 test("chưa có bài đã duyệt: trạng thái rỗng", async ({ page }) => {
   await mockGrammar(page, { points: [] });
-  await loginViaForm(page);
+  await loginAndWaitHome(page);
   await page.goto("/ngu-phap");
   await expect(page.getByText("Bài ngữ pháp đang được soạn")).toBeVisible();
   await axe(page);
@@ -151,7 +145,7 @@ test("chưa có bài đã duyệt: trạng thái rỗng", async ({ page }) => {
 
 test("lỗi mạng khi tải danh sách: báo lỗi và có nút Thử lại", async ({ page }) => {
   await mockGrammar(page, { failDetails: true });
-  await loginViaForm(page);
+  await loginAndWaitHome(page);
   await page.goto("/ngu-phap");
   await expect(page.getByRole("alert").filter({ hasText: "Chưa tải được danh sách ngữ pháp" })).toBeVisible();
   await expect(page.getByRole("button", { name: "Thử lại" })).toBeVisible();
@@ -160,7 +154,7 @@ test("lỗi mạng khi tải danh sách: báo lỗi và có nút Thử lại", a
 test("thanh bên máy tính có Ngữ pháp, thanh đáy điện thoại giữ 4 mục", async ({ page }) => {
   await mockGrammar(page);
   await page.setViewportSize({ width: 1280, height: 800 });
-  await loginViaForm(page);
+  await loginAndWaitHome(page);
   await page.goto("/ngu-phap");
   await expect(page.getByRole("link", { name: "Ngữ pháp", exact: true })).toHaveAttribute("aria-current", "page");
   await page.setViewportSize({ width: 375, height: 812 });
@@ -174,7 +168,7 @@ for (const [w, h] of [
   test(`bài chi tiết ${w}px: furigana bật/tắt, luyện tập đúng/sai, không gọi RPC ghi`, async ({ page }) => {
     await page.setViewportSize({ width: w, height: h });
     const ctl = await mockGrammar(page);
-    await loginViaForm(page);
+    await loginAndWaitHome(page);
     await page.goto("/ngu-phap/wa-desu");
 
     await expect(page.getByRole("heading", { level: 1 })).toContainText("AはBです");
@@ -236,7 +230,7 @@ for (const [w, h] of [
 
 test("bài không tồn tại: báo không tìm thấy", async ({ page }) => {
   await mockGrammar(page);
-  await loginViaForm(page);
+  await loginAndWaitHome(page);
   await page.goto("/ngu-phap/khong-co");
   await expect(page.getByText("Không tìm thấy bài này")).toBeVisible();
 });
@@ -270,7 +264,7 @@ test("phiên ôn: thẻ đã học là câu điền, thẻ mới có bài học 
       new_candidates: [{ card: { id: "grammar:no-possessive", kind: "grammar", level: "N5" }, details: fresh }],
     },
   });
-  await loginViaForm(page);
+  await loginAndWaitHome(page);
   await page.getByRole("link", { name: "Bắt đầu ôn" }).click();
   await expect(page).toHaveURL(/\/on-tap$/);
 
@@ -310,7 +304,7 @@ const N4_POINTS = [
 
 test("có điểm N4: tab N4 hiện danh sách, không còn nhãn Sắp có, mở được chi tiết", async ({ page }) => {
   await mockGrammar(page, { points: [...POINTS, ...N4_POINTS] });
-  await loginViaForm(page);
+  await loginAndWaitHome(page);
   await page.goto("/ngu-phap");
   const tabN4 = page.getByRole("tab", { name: /N4/ });
   await expect(page.getByRole("tabpanel").getByRole("listitem")).toHaveCount(3);
@@ -329,7 +323,7 @@ test("có điểm N4: tab N4 hiện danh sách, không còn nhãn Sắp có, m�
 
 test("không có điểm N4: tab N4 có nhãn Sắp có và hiện trạng thái rỗng", async ({ page }) => {
   await mockGrammar(page);
-  await loginViaForm(page);
+  await loginAndWaitHome(page);
   await page.goto("/ngu-phap");
   const tabN4 = page.getByRole("tab", { name: /N4/ });
   await expect(tabN4).toContainText("Sắp có");
@@ -339,7 +333,7 @@ test("không có điểm N4: tab N4 có nhãn Sắp có và hiện trạng thái
 
 test("hồ sơ cấp N4: tab N4 được chọn sẵn khi có điểm N4", async ({ page }) => {
   await mockGrammar(page, { points: [...POINTS, ...N4_POINTS], profileLevel: "N4" });
-  await loginViaForm(page);
+  await loginAndWaitHome(page);
   await page.goto("/ngu-phap");
   await expect(page.getByRole("tab", { name: /N4/ })).toHaveAttribute("aria-selected", "true");
   await expect(page.getByRole("tabpanel").getByRole("listitem")).toHaveCount(2);

@@ -1,11 +1,6 @@
 import AxeBuilder from "@axe-core/playwright";
 import { expect, test, type Page } from "@playwright/test";
-import { loginViaForm as loginRaw, mockLoggedInBackend } from "./helpers";
-
-async function loginViaForm(page: Page) {
-  await loginRaw(page);
-  await expect(page).toHaveURL(/\/$/);
-}
+import { loginAndWaitHome, mockLoggedInBackend } from "./helpers";
 
 const opt = (ja: string, ruby: string, correct: boolean, fb: string) => ({ ja, ruby, vi: `Dịch: ${ja}`, correct, feedback_vi: fb });
 const script = (id: string, level: string, sort: number, title: string) => ({
@@ -137,7 +132,7 @@ for (const [w, h] of [
   test(`danh sách kaiwa ${w}px: theo sort, tab N4, axe sạch, không tràn ngang`, async ({ page }) => {
     await page.setViewportSize({ width: w, height: h });
     await mockKaiwa(page);
-    await loginViaForm(page);
+    await loginAndWaitHome(page);
     await page.goto("/kaiwa");
     await expect(page.getByRole("heading", { name: "Kaiwa", level: 1 })).toBeVisible();
     const items = page.getByRole("tabpanel").getByRole("listitem");
@@ -156,7 +151,7 @@ for (const [w, h] of [
 
 test("tab mặc định theo cấp hồ sơ N4", async ({ page }) => {
   await mockKaiwa(page, { profileLevel: "N4" });
-  await loginViaForm(page);
+  await loginAndWaitHome(page);
   await page.goto("/kaiwa");
   await expect(page.getByRole("tab", { name: "N4" })).toHaveAttribute("aria-selected", "true");
   await expect(page.getByRole("tabpanel").getByRole("listitem")).toHaveCount(1);
@@ -170,7 +165,7 @@ for (const [w, h] of [
     await page.setViewportSize({ width: w, height: h });
     await fakeSpeech(page);
     await mockKaiwa(page);
-    await loginViaForm(page);
+    await loginAndWaitHome(page);
     await page.goto("/kaiwa/kaiwa-n5-a");
     await expect(page.getByText("Vai của bạn:")).toBeVisible();
     await expect(page.getByText("Bạn là khách hàng.")).toBeVisible();
@@ -218,7 +213,7 @@ for (const [w, h] of [
 test("bàn phím: Tab tới phương án và Enter để chọn", async ({ page }) => {
   await fakeSpeech(page);
   await mockKaiwa(page);
-  await loginViaForm(page);
+  await loginAndWaitHome(page);
   await page.goto("/kaiwa/kaiwa-n5-a");
   await page.getByRole("button", { name: "Bắt đầu" }).click();
   const right = choose(page, "ちゃ を ください").first();
@@ -236,7 +231,7 @@ test("không có giọng ja-JP: báo rõ, không có nút phát âm, vẫn chơi
     });
   });
   await mockKaiwa(page);
-  await loginViaForm(page);
+  await loginAndWaitHome(page);
   await page.goto("/kaiwa/kaiwa-n5-a");
   await expect(page.getByText(/Thiết bị chưa có giọng tiếng Nhật/)).toBeVisible();
   await page.getByRole("button", { name: "Bắt đầu" }).click();

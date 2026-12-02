@@ -1,11 +1,6 @@
 import AxeBuilder from "@axe-core/playwright";
 import { expect, test, type Page } from "@playwright/test";
-import { loginViaForm as loginRaw, mockLoggedInBackend } from "./helpers";
-
-async function loginViaForm(page: Page) {
-  await loginRaw(page);
-  await expect(page).toHaveURL(/\/$/);
-}
+import { loginAndWaitHome, mockLoggedInBackend } from "./helpers";
 
 const sentence = (ja: string, ruby: string, vi: string) => ({ ja, ruby, vi });
 const question = (n: number, answer: number) => ({
@@ -180,7 +175,7 @@ for (const [w, h] of [
   test(`danh sách đọc ${w}px: theo sort, nhãn Đã làm là điểm tốt nhất, tab N4, axe sạch`, async ({ page }) => {
     await page.setViewportSize({ width: w, height: h });
     await mockReading(page);
-    await loginViaForm(page);
+    await loginAndWaitHome(page);
     await page.goto("/doc");
     await expect(page.getByRole("heading", { name: "Đọc hiểu", level: 1 })).toBeVisible();
 
@@ -204,7 +199,7 @@ for (const [w, h] of [
 
 test("tab mặc định theo cấp hồ sơ N4", async ({ page }) => {
   await mockReading(page, { profileLevel: "N4" });
-  await loginViaForm(page);
+  await loginAndWaitHome(page);
   await page.goto("/doc");
   await expect(page.getByRole("tab", { name: "N4" })).toHaveAttribute("aria-selected", "true");
   await expect(page.getByRole("tabpanel").getByRole("listitem")).toHaveCount(1);
@@ -213,7 +208,7 @@ test("tab mặc định theo cấp hồ sơ N4", async ({ page }) => {
 test("thanh bên có mục Đọc; lỗi tải có nút thử lại", async ({ page }) => {
   await page.setViewportSize({ width: 1280, height: 800 });
   await mockReading(page, { failList: true });
-  await loginViaForm(page);
+  await loginAndWaitHome(page);
   await page.goto("/doc");
   await expect(page.getByRole("link", { name: "Đọc", exact: true })).toHaveAttribute("aria-current", "page");
   await expect(page.getByText("Chưa tải được danh sách bài đọc.")).toBeVisible();
@@ -227,14 +222,14 @@ test("trang chính có ô kỹ năng Đọc", async ({ page }) => {
       json: { due_count: 5, new_done_today: 0, new_per_day: 10, review_limit: 100, streak: 0, total_days: 0, xp_total: 0, xp_today: 0, median_seconds_7d: null, exam_date: null, studied_today: false },
     }),
   );
-  await loginViaForm(page);
+  await loginAndWaitHome(page);
   await page.getByRole("main").getByRole("link", { name: /^Đọc/ }).click();
   await expect(page).toHaveURL(/\/doc$/);
 });
 
 test("trình đọc: furigana và bản dịch nhớ sau reload, chạm câu hiện dịch", async ({ page }) => {
   await mockReading(page);
-  await loginViaForm(page);
+  await loginAndWaitHome(page);
   await page.goto("/doc/n5-a");
   await expect(page.getByRole("heading", { level: 1 })).toContainText("私");
   await expect(page.locator("ruby rt").first()).toBeVisible();
@@ -264,7 +259,7 @@ test("trình đọc: furigana và bản dịch nhớ sau reload, chạm câu hi�
 
 test("trình đọc: không tìm thấy bài", async ({ page }) => {
   await mockReading(page);
-  await loginViaForm(page);
+  await loginAndWaitHome(page);
   await page.goto("/doc/khong-co");
   await expect(page.getByText("Không tìm thấy bài này")).toBeVisible();
 });
@@ -272,7 +267,7 @@ test("trình đọc: không tìm thấy bài", async ({ page }) => {
 test("phát âm từng câu và cả bài bằng cách đọc (không ruby)", async ({ page }) => {
   await fakeSpeech(page);
   await mockReading(page);
-  await loginViaForm(page);
+  await loginAndWaitHome(page);
   await page.goto("/doc/n5-a");
   await page.getByRole("button", { name: "Phát âm: 私は学生です。" }).click();
   await page.getByRole("button", { name: "Nghe cả bài" }).click();
@@ -284,7 +279,7 @@ test("phát âm từng câu và cả bài bằng cách đọc (không ruby)", as
 test("Nghe cả bài: đổi thành Dừng, bấm Dừng thì cancel; rời trang cũng cancel", async ({ page }) => {
   await fakeSpeech(page, true);
   await mockReading(page);
-  await loginViaForm(page);
+  await loginAndWaitHome(page);
   await page.goto("/doc/n5-a");
   const cancels = () => page.evaluate(() => (window as unknown as { __cancels: number }).__cancels);
 
@@ -320,7 +315,7 @@ test("không có giọng ja-JP thì ẩn nút phát âm", async ({ page }) => {
     });
   });
   await mockReading(page);
-  await loginViaForm(page);
+  await loginAndWaitHome(page);
   await page.goto("/doc/n5-a");
   await expect(page.getByRole("heading", { name: "Câu hỏi" })).toBeVisible();
   await expect(page.getByRole("button", { name: "Nghe cả bài" })).toHaveCount(0);
@@ -329,7 +324,7 @@ test("không có giọng ja-JP thì ẩn nút phát âm", async ({ page }) => {
 
 test("trả lời 3 câu: chấm ngay, giải thích, RPC đúng tham số, làm lại", async ({ page }) => {
   const ctl = await mockReading(page);
-  await loginViaForm(page);
+  await loginAndWaitHome(page);
   await page.goto("/doc/n5-a");
   // Hiện từng câu: chưa chọn thì chưa qua được câu tiếp.
   await expect(page.getByRole("button", { name: /^Câu tiếp/ })).toBeDisabled();
@@ -358,7 +353,7 @@ test("RPC lỗi: vẫn hiện kết quả, báo chưa lưu; thử lại gửi đ
   await shiftableDate(page);
   const ctl = await mockReading(page);
   ctl.fail = 1;
-  await loginViaForm(page);
+  await loginAndWaitHome(page);
   await page.goto("/doc/n5-a");
   await answerAll(page, ["ベトナム", "にほん", "ちゅうごく"]);
   await page.getByRole("button", { name: "Nộp bài" }).click();
@@ -384,7 +379,7 @@ for (const [w, h] of [
     await page.setViewportSize({ width: w, height: h });
     await fakeSpeech(page);
     await mockReading(page);
-    await loginViaForm(page);
+    await loginAndWaitHome(page);
     await page.goto("/doc/n5-a");
     await page.getByRole("button", { name: /Bản dịch/ }).click();
     await expect(page.getByText("Tôi là sinh viên.")).toBeVisible();

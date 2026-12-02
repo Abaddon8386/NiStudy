@@ -1,10 +1,10 @@
 import AxeBuilder from "@axe-core/playwright";
 import { expect, test, type Page } from "@playwright/test";
-import { loginViaForm, mockLoggedInBackend } from "./helpers";
+import { loginAndWaitHome, mockLoggedInBackend } from "./helpers";
 
 async function openInstall(page: Page) {
   await mockLoggedInBackend(page);
-  await loginViaForm(page);
+  await loginAndWaitHome(page);
   await expect(page.getByRole("link", { name: "Bắt đầu ôn" })).toBeVisible();
   await page.goto("/cai-app");
   await expect(page.getByRole("heading", { level: 1, name: "Cài ứng dụng" })).toBeVisible({ timeout: 15_000 });
@@ -58,7 +58,7 @@ test("beforeinstallprompt: hiện nút Cài ứng dụng và gọi prompt()", as
 
 test("beforeinstallprompt bắn ở trang khác vẫn được giữ cho /cai-app", async ({ page }) => {
   await mockLoggedInBackend(page);
-  await loginViaForm(page);
+  await loginAndWaitHome(page);
   await expect(page.getByRole("link", { name: "Bắt đầu ôn" })).toBeVisible();
   await page.evaluate(() => {
     const ev = new Event("beforeinstallprompt", { cancelable: true }) as Event & {

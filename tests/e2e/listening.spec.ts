@@ -1,11 +1,6 @@
 import AxeBuilder from "@axe-core/playwright";
 import { expect, test, type Page } from "@playwright/test";
-import { loginViaForm as loginRaw, mockLoggedInBackend } from "./helpers";
-
-async function loginViaForm(page: Page) {
-  await loginRaw(page);
-  await expect(page).toHaveURL(/\/$/);
-}
+import { loginAndWaitHome, mockLoggedInBackend } from "./helpers";
 
 const line = (speaker: string, ja: string, ruby: string, vi: string) => ({ speaker, ja, ruby, vi });
 const question = (n: number, answer: number) => ({
@@ -207,7 +202,7 @@ for (const [w, h] of [
   test(`danh sách nghe ${w}px: chỉ bài nghe theo sort, số người nói, Đã làm là điểm tốt nhất, tab N4, axe sạch`, async ({ page }) => {
     await page.setViewportSize({ width: w, height: h });
     await mockListening(page);
-    await loginViaForm(page);
+    await loginAndWaitHome(page);
     await page.goto("/nghe");
     await expect(page.getByRole("heading", { name: "Nghe hội thoại", level: 1 })).toBeVisible();
 
@@ -234,7 +229,7 @@ for (const [w, h] of [
 test("tab mặc định theo cấp hồ sơ N4; thanh bên có mục Nghe đang chọn", async ({ page }) => {
   await page.setViewportSize({ width: 1280, height: 800 });
   await mockListening(page, { profileLevel: "N4" });
-  await loginViaForm(page);
+  await loginAndWaitHome(page);
   await page.goto("/nghe");
   await expect(page.getByRole("tab", { name: "N4" })).toHaveAttribute("aria-selected", "true");
   await expect(page.getByRole("tabpanel").getByRole("listitem")).toHaveCount(1);
@@ -248,7 +243,7 @@ test("trang chính có ô Nghe hội thoại dẫn tới /nghe", async ({ page }
       json: { due_count: 5, new_done_today: 0, new_per_day: 10, review_limit: 100, streak: 0, total_days: 0, xp_total: 0, xp_today: 0, median_seconds_7d: null, exam_date: null, studied_today: false },
     }),
   );
-  await loginViaForm(page);
+  await loginAndWaitHome(page);
   await page.getByRole("main").getByRole("link", { name: /^Nghe/ }).click();
   await expect(page).toHaveURL(/\/nghe$/);
 });
@@ -256,7 +251,7 @@ test("trang chính có ô Nghe hội thoại dẫn tới /nghe", async ({ page }
 test("phát hội thoại: câu phát đúng thứ tự, pitch theo người nói, Đang nói đổi, chữ không lộ, Dừng hoạt động", async ({ page }) => {
   await fakeSpeech(page, true);
   await mockListening(page);
-  await loginViaForm(page);
+  await loginAndWaitHome(page);
   await page.goto("/nghe/nghe-n5-a");
   await expect(page.getByText("Bối cảnh:")).toBeVisible();
   await expect(page.getByText("Minh mua đồ ở cửa hàng tiện lợi gần nhà.")).toBeVisible();
@@ -306,7 +301,7 @@ test("phát hội thoại: câu phát đúng thứ tự, pitch theo người nó
 test("tốc độ: chọn Chậm thì phát rate 0.75 và nhớ sau reload", async ({ page }) => {
   await fakeSpeech(page);
   await mockListening(page);
-  await loginViaForm(page);
+  await loginAndWaitHome(page);
   await page.goto("/nghe/nghe-n5-a");
   const slow = page.getByRole("button", { name: "Chậm" });
   const normal = page.getByRole("button", { name: "Thường" });
@@ -328,7 +323,7 @@ test("lời thoại: ẩn mặc định, hiện/ẩn nhớ sau reload, bong bón
   await page.setViewportSize({ width: 1280, height: 800 });
   await fakeSpeech(page);
   await mockListening(page);
-  await loginViaForm(page);
+  await loginAndWaitHome(page);
   await page.goto("/nghe/nghe-n5-a");
   const toggle = page.getByRole("button", { name: "Lời thoại" });
   await expect(toggle).toHaveAttribute("aria-pressed", "false");
@@ -374,7 +369,7 @@ test("lời thoại: ẩn mặc định, hiện/ẩn nhớ sau reload, bong bón
 test("câu đang phát được tô nền khi lời thoại hiện", async ({ page }) => {
   await fakeSpeech(page, true);
   await mockListening(page);
-  await loginViaForm(page);
+  await loginAndWaitHome(page);
   await page.goto("/nghe/nghe-n5-a");
   await page.getByRole("button", { name: "Lời thoại" }).click();
   const cur = page.locator('[data-current="true"]');
@@ -398,7 +393,7 @@ test("câu đang phát được tô nền khi lời thoại hiện", async ({ pa
 test("trả lời: chấm ngay, RPC submit_reading đúng tham số, lời thoại tự mở (không nhớ lại)", async ({ page }) => {
   await mockListening(page).then(async (ctl) => {
     await fakeSpeech(page);
-    await loginViaForm(page);
+    await loginAndWaitHome(page);
     await page.goto("/nghe/nghe-n5-a");
     await expect(page.getByText(FIRST_LINE)).toHaveCount(0);
 
@@ -430,7 +425,7 @@ test("không có giọng ja-JP: báo rõ, không có trình phát, lời thoại
     });
   });
   const ctl = await mockListening(page);
-  await loginViaForm(page);
+  await loginAndWaitHome(page);
   await page.goto("/nghe/nghe-n5-a");
   await expect(page.getByText(/Thiết bị chưa có giọng tiếng Nhật/)).toBeVisible();
   await expect(page.getByRole("button", { name: "Phát hội thoại" })).toHaveCount(0);
@@ -446,7 +441,7 @@ test("không có giọng ja-JP: báo rõ, không có trình phát, lời thoại
 
 test("chuyển hướng giữa /doc và /nghe theo loại bài; không tìm thấy bài", async ({ page }) => {
   await mockListening(page);
-  await loginViaForm(page);
+  await loginAndWaitHome(page);
   await page.goto("/doc/nghe-n5-a");
   await expect(page).toHaveURL(/\/nghe\/nghe-n5-a$/);
   await expect(page.getByRole("heading", { level: 1 })).toContainText("コンビニ");
@@ -462,7 +457,7 @@ test("chuyển hướng giữa /doc và /nghe theo loại bài; không tìm th�
 test("bài trước/sau trong cùng cấp chỉ gồm bài nghe", async ({ page }) => {
   await fakeSpeech(page);
   await mockListening(page);
-  await loginViaForm(page);
+  await loginAndWaitHome(page);
   await page.goto("/nghe/nghe-n5-a");
   await expect(page.getByRole("link", { name: /Bài sau/ })).toHaveAttribute("href", "/nghe/nghe-n5-b");
   await expect(page.getByRole("link", { name: /Bài trước/ })).toHaveCount(0);
@@ -476,7 +471,7 @@ for (const [w, h] of [
     await page.setViewportSize({ width: w, height: h });
     await fakeSpeech(page, true);
     await mockListening(page);
-    await loginViaForm(page);
+    await loginAndWaitHome(page);
     await page.goto("/nghe/nghe-n5-a");
     await expect(page.getByRole("button", { name: "Phát hội thoại" })).toBeEnabled();
     await axe(page);

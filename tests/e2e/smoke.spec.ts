@@ -1,5 +1,5 @@
 import { expect, test } from "@playwright/test";
-import { loginViaForm, mockLoggedInBackend } from "./helpers";
+import { loginAndWaitHome, mockLoggedInBackend } from "./helpers";
 
 const pages = [
   { path: "/dang-nhap", title: /Đăng nhập/, heading: "Đăng nhập" },
@@ -58,7 +58,7 @@ test("service worker đăng ký và kích hoạt với phạm vi /", async ({ pa
 // Phiên đọc từ cookie nên guard chạy được khi offline; vỏ "/" do service worker phục vụ.
 test("offline: mở lại vỏ ứng dụng và trang đã cache (FR-28)", async ({ page, context }) => {
   await mockLoggedInBackend(page);
-  await loginViaForm(page);
+  await loginAndWaitHome(page);
   await expect(page.getByRole("link", { name: "Bắt đầu ôn" })).toBeVisible();
   await page.evaluate(() => navigator.serviceWorker.ready);
   await page.waitForFunction(() => !!navigator.serviceWorker.controller || true);

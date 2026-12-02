@@ -1,7 +1,7 @@
 import AxeBuilder from "@axe-core/playwright";
 import { expect, test, type Page } from "@playwright/test";
 import { readFileSync } from "node:fs";
-import { emulateCapableDevice, loginViaForm, mockLoggedInBackend } from "./helpers";
+import { emulateCapableDevice, loginAndWaitHome, mockLoggedInBackend } from "./helpers";
 
 // Các test ở đây kiểm chuyển động; CI có 4 nhân nên app sẽ tự tắt nếu không giả lập máy đủ mạnh.
 test.beforeEach(async ({ page }) => {
@@ -134,7 +134,7 @@ test.describe("điều hướng", () => {
   test("đã đăng nhập vẫn xem được, nút đổi thành Vào học", async ({ page }) => {
     await mockLoggedInBackend(page);
     await page.route("**/rest/v1/rpc/**", (r) => r.fulfill({ json: {} }));
-    await loginViaForm(page);
+    await loginAndWaitHome(page);
     await expect(page).toHaveURL(/\/$/);
     await page.goto("/gioi-thieu");
     await expect(page).toHaveURL(/\/gioi-thieu$/);

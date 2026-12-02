@@ -1,7 +1,7 @@
 import AxeBuilder from "@axe-core/playwright";
 import { expect, test, type Page } from "@playwright/test";
 import { readFileSync } from "node:fs";
-import { loginViaForm, mockLoggedInBackend } from "./helpers";
+import { loginAndWaitHome, mockLoggedInBackend } from "./helpers";
 
 interface Queue {
   due: unknown[];
@@ -76,7 +76,7 @@ const spoken = (page: Page) => page.evaluate(() => (window as unknown as { __spo
 async function openReview(page: Page, q: Queue = queue) {
   await mockLoggedInBackend(page);
   await page.route("**/rest/v1/rpc/get_today_queue", (route) => route.fulfill({ json: q }));
-  await loginViaForm(page);
+  await loginAndWaitHome(page);
   await page.getByRole("link", { name: "Bắt đầu ôn" }).click();
   await expect(page).toHaveURL(/\/on-tap$/);
   await expect(page.getByRole("button", { name: /Lật thẻ/ })).toBeVisible();
@@ -137,7 +137,7 @@ test.describe("phát âm tiếng Nhật (FR-C1, FR-C2)", () => {
   test("Cài đặt: có giọng thì nghe thử phát こんにちは và công tắc lưu trên thiết bị", async ({ page }) => {
     await fakeSpeech(page, JA);
     await mockLoggedInBackend(page);
-    await loginViaForm(page);
+    await loginAndWaitHome(page);
     await page.goto("/cai-dat");
     await expect(page.getByText("Kyoko giả")).toBeVisible();
     await page.getByRole("button", { name: "Nghe thử" }).click();
@@ -204,7 +204,7 @@ test.describe("phát âm tiếng Nhật (FR-C1, FR-C2)", () => {
       kana_details: { script: "hira", kana, romaji, grp: "basic" },
     }));
     await page.route("**/rest/v1/cards**", (route) => route.fulfill({ json: rows }));
-    await loginViaForm(page);
+    await loginAndWaitHome(page);
     await page.goto("/kana");
     await page.getByRole("button", { name: "か, ka" }).click();
     const speakBtn = page.getByTestId("kana-detail").getByRole("button", { name: "Phát âm: か" });

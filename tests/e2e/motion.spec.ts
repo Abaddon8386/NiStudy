@@ -1,7 +1,7 @@
 import AxeBuilder from "@axe-core/playwright";
 import { expect, test, type Page } from "@playwright/test";
 import { readFileSync } from "node:fs";
-import { loginViaForm, mockLoggedInBackend } from "./helpers";
+import { loginAndWaitHome, mockLoggedInBackend } from "./helpers";
 
 const sample = JSON.parse(readFileSync("tests/fixtures/queue-sample.json", "utf8")) as {
   due: { card: { id: string; kind: string } }[];
@@ -24,7 +24,7 @@ async function openHome(page: Page) {
   await mockLoggedInBackend(page);
   await page.route("**/rest/v1/rpc/get_dashboard", (r) => r.fulfill({ json: dash }));
   await page.route("**/rest/v1/rpc/get_today_queue", (r) => r.fulfill({ json: queue3 }));
-  await loginViaForm(page);
+  await loginAndWaitHome(page);
   await expect(page.getByRole("link", { name: "Bắt đầu ôn" })).toBeVisible();
 }
 const axe = async (page: Page) => {
@@ -82,7 +82,7 @@ test.describe("chuyển động (1280px)", () => {
     await mockLoggedInBackend(page);
     await page.route("**/rest/v1/rpc/get_dashboard", (r) => r.fulfill({ json: dash }));
     await page.route("**/rest/v1/rpc/get_today_queue", (r) => r.fulfill({ json: many }));
-    await loginViaForm(page);
+    await loginAndWaitHome(page);
     await page.getByRole("link", { name: "Bắt đầu ôn" }).click();
     await expect(page.getByRole("button", { name: /Lật thẻ/ })).toBeVisible();
 

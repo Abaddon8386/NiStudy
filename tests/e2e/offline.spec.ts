@@ -1,7 +1,7 @@
 import AxeBuilder from "@axe-core/playwright";
 import { expect, test, type BrowserContext, type Page } from "@playwright/test";
 import { readFileSync } from "node:fs";
-import { loginViaForm, mockLoggedInBackend } from "./helpers";
+import { loginAndWaitHome, mockLoggedInBackend } from "./helpers";
 
 /**
  * Lưu bền lượt ôn và phiên ôn khi mất mạng (FR-27, FR-28, FR-30, NFR-19).
@@ -121,7 +121,7 @@ const OFFLINE_MESSAGE = "Không có mạng. Không tải được thẻ mới; c
 async function startReview(page: Page, queue: Queue) {
   await mockLoggedInBackend(page);
   const m = await mockLearning(page, queue);
-  await loginViaForm(page);
+  await loginAndWaitHome(page);
   await expect(page.getByRole("link", { name: "Bắt đầu ôn" })).toBeVisible();
   return m;
 }
@@ -238,7 +238,7 @@ test.describe("ôn tập khi mất mạng (FR-27, FR-28)", () => {
     ctl.failSubmit = false;
     const callsBefore = ctl.submitCalls;
     await page.goto("/dang-nhap");
-    await loginViaForm(page);
+    await loginAndWaitHome(page);
     await expect(page.getByRole("link", { name: "Bắt đầu ôn" })).toBeVisible();
     await page.evaluate(() => window.dispatchEvent(new Event("online")));
     await page.waitForTimeout(1500);

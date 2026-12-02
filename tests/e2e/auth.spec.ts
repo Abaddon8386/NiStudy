@@ -1,6 +1,6 @@
 import AxeBuilder from "@axe-core/playwright";
 import { expect, test, type Page } from "@playwright/test";
-import { loginViaForm, mockLoggedInBackend } from "./helpers";
+import { loginAndWaitHome, loginViaForm, mockLoggedInBackend } from "./helpers";
 
 const AUTH_URL = "**/auth/v1/**";
 const RATE_LIMITED = { status: 429, json: { code: 429, error_code: "over_request_rate_limit", msg: "rate" } };
@@ -71,7 +71,7 @@ test.describe("đăng nhập", () => {
 
   test("thành công vào trang chính; đăng xuất về trang đăng nhập và bị chặn lại", async ({ page }) => {
     await mockLoggedInBackend(page);
-    await loginViaForm(page);
+    await loginAndWaitHome(page);
     await expect(page).toHaveURL(/\/$/);
     await expect(page.getByRole("link", { name: "Bắt đầu ôn" })).toBeVisible();
 

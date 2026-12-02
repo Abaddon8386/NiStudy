@@ -1,6 +1,6 @@
 import AxeBuilder from "@axe-core/playwright";
 import { expect, test } from "@playwright/test";
-import { loginViaForm, mockLoggedInBackend } from "./helpers";
+import { loginAndWaitHome, mockLoggedInBackend } from "./helpers";
 
 // Hàng ka thiếu ki/ku/ke/ko, hàng ya chỉ có ya và yo: ô trống phải giữ đúng vị trí cột.
 const rows = [
@@ -27,7 +27,7 @@ for (const [w, h] of [
     await page.setViewportSize({ width: w, height: h });
     await mockLoggedInBackend(page);
     await page.route("**/rest/v1/cards**", (route) => route.fulfill({ json: rows }));
-    await loginViaForm(page);
+    await loginAndWaitHome(page);
     await page.goto("/kana");
     await expect(page.getByRole("button", { name: "あ, a" })).toBeVisible();
 

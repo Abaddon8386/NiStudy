@@ -1,6 +1,6 @@
 import AxeBuilder from "@axe-core/playwright";
 import { expect, test } from "@playwright/test";
-import { loginViaForm, mockLoggedInBackend } from "./helpers";
+import { loginAndWaitHome, loginViaForm, mockLoggedInBackend } from "./helpers";
 
 const NEW_ERR = "Mục tiêu thẻ mới phải từ 5 đến 30.";
 const REV_ERR = "Giới hạn ôn phải từ 50 đến 500.";
@@ -52,7 +52,7 @@ test.describe("khởi đầu (S-05)", () => {
 
   test("đã khởi đầu thì mở /khoi-dau chuyển về trang chính", async ({ page }) => {
     await mockLoggedInBackend(page, true);
-    await loginViaForm(page);
+    await loginAndWaitHome(page);
     await expect(page).toHaveURL(/\/$/);
     await page.goto("/khoi-dau");
     await expect(page).toHaveURL(/\/$/);
@@ -77,7 +77,7 @@ test.describe("khởi đầu (S-05)", () => {
 test.describe("cài đặt (S-12)", () => {
   async function openSettings(page: import("@playwright/test").Page, onboarded = true) {
     const backend = await mockLoggedInBackend(page, onboarded);
-    await loginViaForm(page);
+    await loginAndWaitHome(page);
     await expect(page).toHaveURL(/\/$/);
     await page.getByRole("link", { name: "Cài đặt" }).click();
     await expect(page.getByLabel("Thẻ mới mỗi ngày")).toBeVisible();

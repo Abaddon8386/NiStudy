@@ -1,13 +1,13 @@
 import AxeBuilder from "@axe-core/playwright";
 import { expect, test, type Page } from "@playwright/test";
-import { loginViaForm, mockLoggedInBackend } from "./helpers";
+import { loginAndWaitHome, mockLoggedInBackend } from "./helpers";
 
 const WRONG = "Mật khẩu không đúng.";
 const FAILED = "Chưa xóa được tài khoản. Dữ liệu của bạn vẫn còn nguyên. Hãy thử lại.";
 
 async function openSettings(page: Page) {
   await mockLoggedInBackend(page, true);
-  await loginViaForm(page);
+  await loginAndWaitHome(page);
   await expect(page).toHaveURL(/\/$/);
   await page.getByRole("link", { name: "Cài đặt" }).click();
   await expect(page.getByLabel("Thẻ mới mỗi ngày")).toBeVisible();
@@ -155,7 +155,7 @@ test.describe("xóa tài khoản Google (không mật khẩu)", () => {
   test("tài khoản email: vẫn hỏi mật khẩu", async ({ page }) => {
     await mockLoggedInBackend(page, true);
     await mockUser(page, ["email"], old());
-    await loginViaForm(page);
+    await loginAndWaitHome(page);
     await page.getByRole("link", { name: "Cài đặt" }).click();
     await expect(page.getByLabel("Thẻ mới mỗi ngày")).toBeVisible();
     const dialog = await openDialog(page);
@@ -166,7 +166,7 @@ test.describe("xóa tài khoản Google (không mật khẩu)", () => {
   test("chỉ Google: gõ XÓA mở nút, gửi confirm, xóa xong về đăng nhập", async ({ page }) => {
     await mockLoggedInBackend(page, true);
     await mockUser(page, ["google"], recent());
-    await loginViaForm(page);
+    await loginAndWaitHome(page);
     await page.getByRole("link", { name: "Cài đặt" }).click();
     await expect(page.getByLabel("Thẻ mới mỗi ngày")).toBeVisible();
     let body = "";
@@ -192,7 +192,7 @@ test.describe("xóa tài khoản Google (không mật khẩu)", () => {
   test("máy chủ trả can-dang-nhap-lai: hiện thông báo và nút đăng nhập lại", async ({ page }) => {
     await mockLoggedInBackend(page, true);
     await mockUser(page, ["google"], recent());
-    await loginViaForm(page);
+    await loginAndWaitHome(page);
     await page.getByRole("link", { name: "Cài đặt" }).click();
     await expect(page.getByLabel("Thẻ mới mỗi ngày")).toBeVisible();
     await page.route("**/api/account/delete", (route) => route.fulfill({ status: 401, json: { error: "can-dang-nhap-lai" } }));
@@ -206,7 +206,7 @@ test.describe("xóa tài khoản Google (không mật khẩu)", () => {
   test("đăng nhập quá 10 phút: báo trước, nút đăng nhập lại gọi OAuth với luong=google-xoa", async ({ page }) => {
     await mockLoggedInBackend(page, true);
     await mockUser(page, ["google"], old());
-    await loginViaForm(page);
+    await loginAndWaitHome(page);
     await page.getByRole("link", { name: "Cài đặt" }).click();
     await expect(page.getByLabel("Thẻ mới mỗi ngày")).toBeVisible();
     let authorize = "";
@@ -224,7 +224,7 @@ test.describe("xóa tài khoản Google (không mật khẩu)", () => {
   test("/cai-dat?xoa-tai-khoan=1 mở sẵn hộp xóa; axe 0 vi phạm", async ({ page }) => {
     await mockLoggedInBackend(page, true);
     await mockUser(page, ["google"], recent());
-    await loginViaForm(page);
+    await loginAndWaitHome(page);
     await expect(page).toHaveURL(/\/$/);
     await page.goto("/cai-dat?xoa-tai-khoan=1");
     const dialog = page.getByRole("dialog", { name: "Xóa tài khoản?" });
@@ -236,7 +236,7 @@ test.describe("xóa tài khoản Google (không mật khẩu)", () => {
 
   test("/cai-dat?loi=google: hiện thông báo lỗi", async ({ page }) => {
     await mockLoggedInBackend(page, true);
-    await loginViaForm(page);
+    await loginAndWaitHome(page);
     await expect(page).toHaveURL(/\/$/);
     await page.goto("/cai-dat?loi=google");
     await expect(page.getByText("Chưa đăng nhập lại được bằng Google. Hãy thử lại.")).toBeVisible();
