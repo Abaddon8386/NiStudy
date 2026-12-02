@@ -1,5 +1,5 @@
 import type { Metadata, Viewport } from "next";
-import { Be_Vietnam_Pro, Klee_One, Noto_Sans_JP } from "next/font/google";
+import { Be_Vietnam_Pro } from "next/font/google";
 import { SerwistProvider } from "@serwist/turbopack/react";
 import { InstallPromptListener } from "@/components/install/install-prompt-listener";
 import { MotionBoot } from "@/ui/motion/motion-boot";
@@ -11,20 +11,6 @@ const beVietnam = Be_Vietnam_Pro({
   weight: ["400", "500", "700", "800"],
   variable: "--font-be-vietnam",
   display: "swap",
-});
-
-const notoJp = Noto_Sans_JP({
-  weight: ["400", "500", "700"],
-  variable: "--font-noto-jp",
-  display: "swap",
-  preload: false,
-});
-
-const klee = Klee_One({
-  weight: "600",
-  variable: "--font-klee",
-  display: "swap",
-  preload: false,
 });
 
 export const metadata: Metadata = {
@@ -42,7 +28,7 @@ export const viewport: Viewport = {
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {
   return (
-    <html lang="vi" className={`${beVietnam.variable} ${notoJp.variable} ${klee.variable}`}>
+    <html lang="vi" className={beVietnam.variable}>
       <body>
         <a href="#noi-dung" className="skip-link">
           Bỏ qua tới nội dung chính

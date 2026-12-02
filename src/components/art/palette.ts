@@ -31,5 +31,5 @@ export const A = {
 } as const;
 
 /** Font chữ Nhật trong tranh: dùng font đã nạp của app, có phương án dự phòng. */
-export const ART_FONT = "var(--font-klee), var(--font-noto-jp), 'Yu Mincho', serif";
-export const ART_FONT_SANS = "var(--font-noto-jp), 'Hiragino Sans', 'Yu Gothic', sans-serif";
+export const ART_FONT = "var(--font-klee, 'Yu Mincho'), var(--font-noto-jp, 'Hiragino Sans'), 'Yu Mincho', serif";
+export const ART_FONT_SANS = "var(--font-noto-jp, 'Hiragino Sans'), 'Hiragino Sans', 'Yu Gothic', sans-serif";

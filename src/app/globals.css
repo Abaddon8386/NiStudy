@@ -40,8 +40,8 @@
   --color-control: var(--control);
 
   --font-sans: var(--font-be-vietnam), system-ui, sans-serif;
-  --font-jp: var(--font-noto-jp), "Hiragino Sans", "Yu Gothic", sans-serif;
-  --font-kanji: var(--font-klee), var(--font-noto-jp), "Yu Mincho", serif;
+  --font-jp: var(--font-noto-jp, "Hiragino Sans"), "Hiragino Sans", "Yu Gothic", sans-serif;
+  --font-kanji: var(--font-klee, "Yu Mincho"), var(--font-noto-jp, "Hiragino Sans"), "Yu Mincho", serif;
 }
 
 html {

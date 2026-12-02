@@ -3,7 +3,7 @@
 import { useEffect, useState } from "react";
 import { AUTH_MESSAGES } from "@/lib/auth/errors";
 import { googleEnabled } from "@/lib/auth/google";
-import { createClient } from "@/lib/supabase/client";
+import { loadClient } from "@/lib/supabase/lazy";
 import { Notice } from "@/ui/Notice";
 
 /** Logo "G" nhiều màu theo hướng dẫn thương hiệu Google (giữ nguyên màu và tỉ lệ). */
@@ -43,7 +43,7 @@ export function GoogleSignIn({ enabled = googleEnabled() }: { enabled?: boolean 
     setError("");
     setPending(true);
     try {
-      const { error: err } = await createClient().auth.signInWithOAuth({
+      const { error: err } = await (await loadClient()).auth.signInWithOAuth({
         provider: "google",
         options: { redirectTo: `${location.origin}/auth/confirm?luong=google` },
       });

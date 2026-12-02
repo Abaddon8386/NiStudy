@@ -2,7 +2,7 @@
 
 import { useState } from "react";
 import { AUTH_MESSAGES, classifyAuthError } from "@/lib/auth/errors";
-import { createClient } from "@/lib/supabase/client";
+import { loadClient } from "@/lib/supabase/lazy";
 import { emailProblem } from "@/lib/auth/validate";
 import { Button } from "@/ui/Button";
 import { Notice } from "@/ui/Notice";
@@ -23,7 +23,7 @@ export function ForgotForm() {
     if (problem) return;
     setPending(true);
     try {
-      const { error } = await createClient().auth.resetPasswordForEmail(email, {
+      const { error } = await (await loadClient()).auth.resetPasswordForEmail(email, {
         redirectTo: `${location.origin}/auth/confirm?luong=dat-lai`,
       });
       // Luôn cùng một thông báo trung tính, trừ rate limit (FR-04).

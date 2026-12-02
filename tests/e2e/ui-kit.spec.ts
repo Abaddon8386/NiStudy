@@ -36,8 +36,8 @@ test.describe("font kanji", () => {
     await page.goto("/on-tap");
     const kanji = page.locator(".flip-card .font-kanji").first();
     await expect(kanji).toBeVisible();
-    const family = await kanji.evaluate((e) => getComputedStyle(e).fontFamily);
-    expect(family).toMatch(/^["']?[^,]*klee/i);
+    // Font Nhật nạp sau khi trang load xong và rảnh: chờ tới khi biến --font-klee có giá trị.
+    await expect(kanji).toHaveCSS("font-family", /^["']?[^,]*klee/i);
   });
 });
 

@@ -5,7 +5,7 @@ import { useRouter, useSearchParams } from "next/navigation";
 import { useState } from "react";
 import { AUTH_MESSAGES, classifyAuthError } from "@/lib/auth/errors";
 import { setPendingEmail } from "@/lib/auth/pending-email";
-import { createClient } from "@/lib/supabase/client";
+import { loadClient, warmClient } from "@/lib/supabase/lazy";
 import { emailProblem, PASSWORD_REQUIRED_MESSAGE } from "@/lib/auth/validate";
 import { Button } from "@/ui/Button";
 import { Notice } from "@/ui/Notice";
@@ -41,7 +41,7 @@ export function SignInForm() {
     if (eProblem || pProblem) return;
     setPending(true);
     try {
-      const { error: err } = await createClient().auth.signInWithPassword({ email, password });
+      const { error: err } = await (await loadClient()).auth.signInWithPassword({ email, password });
       if (!err) {
         router.replace("/");
         return;
@@ -56,7 +56,7 @@ export function SignInForm() {
   }
 
   return (
-    <form onSubmit={onSubmit} noValidate className="flex flex-col gap-4">
+    <form onSubmit={onSubmit} onFocus={warmClient} noValidate className="flex flex-col gap-4">
       {googleError && <Notice tone="error">{googleError}</Notice>}
       {deleted && <Notice tone="success">Tài khoản đã được xóa.</Notice>}
       {expired && (

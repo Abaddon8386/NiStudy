@@ -267,12 +267,13 @@ test.describe("giao diện phiên ôn: không tràn, Klee One, axe mọi mặt",
       // Thẻ 3: kanji, chữ lớn dùng Klee One ở cả hai mặt.
       await progress(page, "3 / 3");
       const bigFront = page.locator('p[lang="ja"]:visible').first();
-      expect(await bigFront.evaluate((e) => getComputedStyle(e).fontFamily)).toMatch(/klee/i);
+      // Font Nhật nạp sau khi trang load xong và rảnh: chờ tới khi biến --font-klee có giá trị.
+      await expect(bigFront).toHaveCSS("font-family", /klee/i);
       expect(await bigFront.evaluate((e) => parseFloat(getComputedStyle(e).fontSize))).toBeGreaterThanOrEqual(160);
       if (checkAxe) await axe(page);
       await flip(page);
       const bigBack = page.getByRole("group", { name: "Mặt sau của thẻ" }).locator('p[lang="ja"]').first();
-      expect(await bigBack.evaluate((e) => getComputedStyle(e).fontFamily)).toMatch(/klee/i);
+      await expect(bigBack).toHaveCSS("font-family", /klee/i);
       expect(await overflow()).toBeLessThanOrEqual(0);
       if (checkAxe) await axe(page);
       for (const b of await page.locator("button[aria-keyshortcuts]").all()) {

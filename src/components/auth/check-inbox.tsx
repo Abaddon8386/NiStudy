@@ -3,7 +3,7 @@
 import { useState, useSyncExternalStore } from "react";
 import { AUTH_MESSAGES, classifyAuthError } from "@/lib/auth/errors";
 import { getPendingEmail, setPendingEmail } from "@/lib/auth/pending-email";
-import { createClient } from "@/lib/supabase/client";
+import { loadClient } from "@/lib/supabase/lazy";
 import { emailProblem } from "@/lib/auth/validate";
 import { Button } from "@/ui/Button";
 import { Notice } from "@/ui/Notice";
@@ -31,7 +31,7 @@ export function CheckInbox() {
     if (problem) return;
     setPending(true);
     try {
-      const { error } = await createClient().auth.resend({
+      const { error } = await (await loadClient()).auth.resend({
         type: "signup",
         email,
         options: { emailRedirectTo: `${location.origin}/auth/confirm` },

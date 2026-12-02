@@ -4,7 +4,7 @@ import { useRouter } from "next/navigation";
 import { useState } from "react";
 import { AUTH_MESSAGES, MIN_PASSWORD_LENGTH, classifyAuthError } from "@/lib/auth/errors";
 import { setPendingEmail } from "@/lib/auth/pending-email";
-import { createClient } from "@/lib/supabase/client";
+import { loadClient, warmClient } from "@/lib/supabase/lazy";
 import { emailProblem } from "@/lib/auth/validate";
 import { Button } from "@/ui/Button";
 import { Notice } from "@/ui/Notice";
@@ -32,7 +32,7 @@ export function SignUpForm() {
     if (eProblem || tooShort) return;
     setPending(true);
     try {
-      const { error } = await createClient().auth.signUp({
+      const { error } = await (await loadClient()).auth.signUp({
         email,
         password,
         options: { emailRedirectTo: `${location.origin}/auth/confirm` },
@@ -52,7 +52,7 @@ export function SignUpForm() {
   }
 
   return (
-    <form onSubmit={onSubmit} noValidate className="flex flex-col gap-4">
+    <form onSubmit={onSubmit} onFocus={warmClient} noValidate className="flex flex-col gap-4">
       <GoogleSignIn />
       <TextField
         label="Email"

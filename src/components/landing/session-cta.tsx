@@ -1,14 +1,14 @@
 "use client";
 
 import { useEffect, useState } from "react";
-import { createClient } from "@/lib/supabase/client";
+import { loadClient } from "@/lib/supabase/lazy";
 import { Button } from "@/ui/Button";
 import type { ButtonVariant } from "@/ui/button-styles";
 
 /** Có phiên đăng nhập cục bộ không (getSession đọc bộ nhớ trình duyệt). Lỗi/thiếu cấu hình: coi như chưa. */
 async function hasSession(): Promise<boolean> {
   try {
-    const { data } = await createClient().auth.getSession();
+    const { data } = await (await loadClient()).auth.getSession();
     return !!data.session;
   } catch {
     return false;
