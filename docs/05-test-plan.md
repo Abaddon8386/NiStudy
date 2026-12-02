@@ -1,0 +1,370 @@
+# Kế hoạch kiểm thử và chất lượng — Nihongo
+
+Trạng thái: Bản nháp — 02/12/2026
+
+Phiên bản: 0.1
+
+Tài liệu này là sản phẩm của giai đoạn 6 (Kiểm thử và chất lượng) của `docs/00-plan.md`.
+
+Quy ước: số "đếm tĩnh" là số dòng `test(`/`it(` đếm bằng `grep`, có thể lệch số test chạy thật (test tham số hóa). Chỗ chưa có bằng chứng ghi "chưa kiểm".
+
+---
+
+## 1. Mục đích, phạm vi, tài liệu liên quan
+
+### 1.1 Mục đích
+
+- Nêu cách kiểm từng yêu cầu trong `docs/02-srs.md` (FR, NFR) và bằng chứng hiện có.
+- Ghi kết quả chất lượng tại 02/12/2026 và những gì chưa kiểm.
+- Đặt tiêu chí vào/ra trước khi ra mắt (giai đoạn 7) và checklist kiểm thủ công trên điện thoại.
+
+### 1.2 Phạm vi
+
+Trong phạm vi:
+- mã nguồn web (Next.js), logic miền (FSRS, chuỗi ngày, XP, outbox, thi thử);
+- hàm máy chủ (RPC) và RLS trên Supabase `nihongo-dev`;
+- pipeline dữ liệu `scripts/data/` và dữ liệu đã build;
+- hiệu năng và khả năng truy cập của bản triển khai Vercel.
+
+Ngoài phạm vi:
+- chất lượng ngôn ngữ của nội dung nháp (tác giả và người bản ngữ duyệt, xem `/dev/duyet`);
+- kiểm thử tải, kiểm thử xâm nhập chuyên sâu;
+- project `nihongo-prod` (chưa tạo).
+
+### 1.3 Tài liệu liên quan
+
+| Tài liệu | Dùng cho |
+|---|---|
+| `docs/02-srs.md` | FR, NFR, US, tiêu chí chấp nhận |
+| `docs/04-architecture.md`, `docs/adr/0001..0012` | Thiết kế cần kiểm (RPC idempotent, outbox, xóa tài khoản) |
+| `docs/03-design.md` | Cỡ chữ, vùng bấm, tương phản |
+| `CLAUDE.md` mục "Đang làm" | Lịch sử kết quả theo ngày |
+
+---
+
+## 2. Chiến lược theo tầng
+
+| Tầng | Công cụ | Kiểm gì | Chạy ở đâu |
+|---|---|---|---|
+| Unit | Vitest 5.1.0, môi trường `node` | Logic thuần: lịch FSRS, ranh giới 4:00, chuỗi, XP, hàng đợi, outbox, kiểm lỗi form, thi thử, bộ chọn giọng, dữ liệu nội dung | Local, CI (job `check`) |
+| Dữ liệu | Vitest + `data:check` | Ruby/furigana, kanji theo cấp, đáp án, trường bắt buộc của bài đọc, nghe, kaiwa, duyệt | Local, CI |
+| SQL/RLS | `supabase/tests/*.sql` | RLS, RPC `SECURITY DEFINER`, idempotent, quyền của vai trò | Tay, SQL editor Supabase `nihongo-dev` |
+| E2E | Playwright 1.64.1, chỉ Chromium | Luồng người dùng trên bản build thật, với phản hồi Supabase giả (`page.route`) | Local, CI (job `e2e`) |
+| Truy cập | `@axe-core/playwright` 4.14.0, Lighthouse | WCAG AA tự động, điểm A11y | Trong e2e; Lighthouse đo tay |
+| Hiệu năng | Lighthouse 12.8.2 | LCP, TBT, điểm Perf (mobile giả lập 4G, desktop) | Tay, trên production Vercel và local |
+| Thủ công | Máy thật | Giọng đọc, ghi âm, PWA, offline, Google sign-in, trình đọc màn hình | Mục 6.2 |
+
+### 2.1 Unit
+
+- Cấu hình `vitest.config.mts`: `include` gồm `src/**/*.test.ts` và `tests/unit/**/*.test.ts`.
+- Test đặt cạnh mã (`src/lib/domain/*.test.ts`, `src/lib/speech/*.test.ts`, …); riêng dữ liệu nằm ở `tests/unit/` (`reading-data`, `listening-data`, `kaiwa-data`, `review-data`).
+- Đếm tĩnh: 301 trong `src/` (42 file) + 56 trong `tests/unit/` (4 file) = 357. Lần chạy 02/12/2026 báo 408 test (chênh do test tham số hóa).
+
+### 2.2 SQL/RLS trên Supabase dev
+
+Các file: `profiles_rls.sql`, `learning_rpc.sql`, `dashboard_quiz.sql`, `dashboard_study_days.sql`, `grammar.sql`, `reading.sql`, `listening.sql`, `kaiwa.sql` (8 file trong `supabase/tests/`).
+
+Cách chạy:
+1. Mở SQL editor của project `nihongo-dev` (tài khoản đã đăng nhập; không tự động hóa được từ CI).
+2. Dán nội dung file, bấm Run.
+3. Test có `delete` làm editor hiện hộp "destructive operations": phải bấm Run query để chạy tiếp.
+4. File tự dựng dữ liệu thử và tự dọn; đọc kết quả `pass/fail` ở cuối.
+
+Hạn chế: không có trong CI; mỗi migration mới phải chạy lại file test tương ứng bằng tay. Ghi ngày chạy vào "Đang làm".
+
+### 2.3 E2E với phản hồi Supabase giả
+
+- Chạy `next start` trên cổng 3100 (bản build), không gọi Supabase thật (CI dùng URL/khóa giả).
+- `retries`: 1 trên CI, 0 ở local. `trace: retain-on-failure`. CI tải `playwright-report/` khi thất bại, giữ 7 ngày.
+- Hàm dùng chung: `tests/e2e/helpers.ts`. `loginAndWaitHome` chờ URL `/` tối đa 15 giây (đã sửa lỗi chập chờn, commit d6f0238); `loginViaForm` dành cho test kiểm chính form.
+- Hệ quả: e2e không chứng minh RPC thật chạy đúng. Phần đó thuộc kiểm SQL (2.2) và kiểm tay trên dev.
+
+### 2.4 Truy cập và hiệu năng
+
+- axe chạy trong e2e (ví dụ `profile.spec.ts` kiểm tương phản trang `/khoi-dau`).
+- Lighthouse chạy tay, bản đo ngày 02/12/2026 ở mục 5.
+
+---
+
+## 3. Môi trường và cách chạy
+
+### 3.1 Lệnh
+
+Dùng pnpm 12.17.0 qua corepack (không cài toàn cục):
+
+| Việc | Lệnh |
+|---|---|
+| Cài | `corepack pnpm@12.17.0 install --frozen-lockfile` |
+| Lint | `corepack pnpm@12.17.0 lint` |
+| Kiểu | `corepack pnpm@12.17.0 typecheck` |
+| Unit | `corepack pnpm@12.17.0 test` |
+| Build | `corepack pnpm@12.17.0 build` |
+| E2E | `corepack pnpm@12.17.0 test:e2e` |
+| Dữ liệu | `data:build`, `data:check`, `data:import` (cùng tiền tố) |
+
+Cài Chromium lần đầu: `corepack pnpm@12.17.0 exec playwright install chromium`.
+
+### 3.2 Quy tắc chạy
+
+- Build và e2e chạy tuần tự, không song song: các tiến trình dùng chung `.next` và cổng 3100.
+- `playwright.config.ts` đặt `reuseExistingServer: !process.env.CI`. Nếu có server cũ trên cổng 3100, test chạy trên bản build cũ. Sau khi sửa mã phải build lại và tắt server cũ.
+- Khi nhiều worker cùng chạy, dùng khóa `~/.local/share/nihongo-locks/e2e.lock` (quy ước của đội).
+- Chạy cả bộ nhiều worker song song từng gây test chập chờn do tải; ưu tiên chạy lại riêng spec lỗi, rồi `--repeat-each` để kiểm.
+
+### 3.3 CI và triển khai
+
+`.github/workflows/ci.yml`, chạy khi `push` và `pull_request`, Node 24:
+
+| Job | Bước |
+|---|---|
+| `check` | `lint`, `typecheck`, `test`, `build`, quét `.next/static` tìm chuỗi `service_role` / `SUPABASE_SERVICE_ROLE_KEY` (NFR-13; thấy thì job đỏ) |
+| `e2e` | cài Chromium, `build`, `test:e2e`, tải báo cáo khi lỗi |
+
+- Biến CI là giá trị giả (`NEXT_PUBLIC_SUPABASE_URL`, `NEXT_PUBLIC_SUPABASE_ANON_KEY`), cộng `NEXT_PUBLIC_AUTH_GOOGLE=1` để e2e kiểm nút Google.
+- Vercel bật Deployment Checks theo hai job trên: production chỉ cập nhật khi CI xanh. Cần ép thì Force Promote trong trang deployment.
+- Lưu ý đã gặp: runner 4 nhân bị coi là máy yếu bởi test giả lập 8 nhân (ghi trong "Đang làm" 29/11/2026).
+
+---
+
+## 4. Ma trận kiểm thử
+
+Trạng thái: **Đạt** = có test tự động hoặc đo và kết quả đạt; **Một phần** = có kiểm nhưng thiếu một phần (thường là môi trường thật); **Chưa kiểm** = chưa có bằng chứng. Tên spec suy từ tên file; phạm vi chi tiết từng test chưa đối chiếu từng dòng.
+
+### 4.1 Tài khoản, khởi đầu, cài đặt
+
+| Yêu cầu | Loại kiểm | Bằng chứng | Trạng thái |
+|---|---|---|---|
+| FR-01..FR-04 đăng ký, đăng nhập, đăng xuất, quên mật khẩu | Unit + e2e | `src/lib/auth/*.test.ts`, `tests/e2e/auth.spec.ts`, `auth-google.spec.ts` | Một phần: email thật chưa thử |
+| FR-05 xóa tài khoản | Unit + e2e + tay | `src/lib/account/validate.test.ts`, `account.spec.ts` | Một phần: xóa tài khoản Google thật chưa thử |
+| FR-06..FR-08 cấp, ngày thi, mục tiêu | Unit + e2e | `src/lib/profile/settings.test.ts`, `profile.spec.ts` | Đạt |
+| FR-09 ranh giới 4:00 | Unit | `src/lib/domain/study-day.test.ts` | Đạt |
+| NFR-14 mật khẩu do Supabase Auth | Rà soát mã | `src/lib/auth/`, route xóa tài khoản | Một phần: chưa có rà soát ghi lại |
+| NFR-24 rate limit | Cấu hình Supabase | — | Chưa kiểm |
+
+### 4.2 Học và ôn tập
+
+| Yêu cầu | Loại kiểm | Bằng chứng | Trạng thái |
+|---|---|---|---|
+| FR-10, FR-11 kana | e2e | `kana.spec.ts` (1 test) | Một phần |
+| FR-12..FR-14 từ vựng, kanji, hàng đợi | Unit + SQL | `src/lib/domain/queue.test.ts`, `learning_rpc.sql` | Đạt |
+| FR-15, FR-16 lịch FSRS 4 mức | Unit | `fsrs.test.ts`, `interval.test.ts`, `review.test.ts` | Đạt |
+| FR-17, NFR-19 log ôn, idempotent | SQL + unit | `learning_rpc.sql`, `review-outbox.test.ts` | Đạt (trên dev) |
+| FR-18 màn phiên ôn | e2e | `learning.spec.ts` | Đạt |
+| FR-19, FR-20 trắc nghiệm, không ảnh hưởng FSRS | Unit + SQL + e2e | `quiz.test.ts`, `dashboard_quiz.sql`, `quiz.spec.ts` | Đạt |
+| NFR-03 phản hồi chấm thẻ | Đo | — | Chưa kiểm (xem 5.4) |
+| NFR-06 bàn phím (phím cách, 1–4) | e2e | `learning.spec.ts` | Một phần: duyệt tay toàn bộ chức năng chưa làm |
+
+### 4.3 Dashboard và động lực
+
+| Yêu cầu | Loại kiểm | Bằng chứng | Trạng thái |
+|---|---|---|---|
+| FR-21 dashboard | Unit + SQL + e2e | `dashboard.test.ts`, `dashboard-view.test.ts`, `dashboard_study_days.sql`, `dashboard.spec.ts` | Đạt |
+| FR-22 chuỗi ngày | Unit | `streak.test.ts` | Đạt |
+| FR-23 XP | Unit + SQL | `xp.test.ts`, `dashboard_quiz.sql` | Đạt |
+| FR-24 đếm ngược ngày thi | Unit + e2e | `dashboard-view.test.ts`, `dashboard.spec.ts` | Đạt |
+
+### 4.4 PWA, offline, dữ liệu cục bộ
+
+| Yêu cầu | Loại kiểm | Bằng chứng | Trạng thái |
+|---|---|---|---|
+| FR-25 cài PWA | e2e + Lighthouse | `install.spec.ts`; mục "cài được" Lighthouse chưa đo riêng | Một phần: cài trên điện thoại chưa kiểm |
+| FR-26..FR-28, FR-30 mất mạng, outbox, phiên lưu | Unit + e2e | `review-outbox.test.ts`, `session-resume.test.ts`, `offline.spec.ts` | Một phần: giả lập trong Chromium; mở app offline với phiên thật trên máy thật chưa kiểm |
+| NFR-18 không mất lượt ôn khi mất mạng | e2e | `offline.spec.ts` | Một phần (RPC giả) |
+| FR-29, NFR-23 nguồn dữ liệu | e2e + `data:check` | `sources.spec.ts` | Đạt |
+
+### 4.5 Ngữ pháp, đọc, nghe, nói, thi thử
+
+| Yêu cầu | Loại kiểm | Bằng chứng | Trạng thái |
+|---|---|---|---|
+| FR-31..FR-35 ngữ pháp | Unit + SQL + e2e | `pick-exercise.test.ts`, `grammar.sql`, `grammar.spec.ts` | Đạt; nội dung nháp |
+| FR-36..FR-40 đọc hiểu | Unit + SQL + e2e | `reading-data.test.ts`, `reading.test.ts`, `reading.sql`, `reading.spec.ts` | Đạt; nội dung nháp |
+| FR-41..FR-44 nghe | Unit + SQL + e2e | `listening-data.test.ts`, `listening.sql`, `listening.spec.ts` | Một phần: giọng đọc máy thật chưa kiểm |
+| FR-45..FR-49 nói, kaiwa, ghi âm | Unit + SQL + e2e | `recording.test.ts`, `kaiwa-data.test.ts`, `kaiwa.sql`, `speaking.spec.ts`, `kaiwa.spec.ts` | Một phần: micro và ghi âm thật, Safari iOS audio/mp4 chưa kiểm |
+| Phát âm (ADR-0008) | Unit + e2e | `src/lib/speech/*.test.ts`, `speech.spec.ts` | Một phần: giọng Windows/Android/iOS chưa kiểm |
+| FR-50 thi thử | Unit + e2e | `mock-test.test.ts` (22), `mock-test.spec.ts` (13) | Một phần: giọng đọc trên điện thoại chưa kiểm |
+
+### 4.6 Phi chức năng
+
+| Yêu cầu | Loại kiểm | Bằng chứng | Trạng thái |
+|---|---|---|---|
+| NFR-01 LCP ≤ 2,5s | Lighthouse | Mục 5.2, 5.3 | Một phần: trượt ở `/dang-nhap`, `/dang-ky` (mobile); trang trong app trượt (đo local) |
+| NFR-02 Perf ≥ 90 | Lighthouse | Mục 5.2 | Một phần: `/gioi-thieu` mobile 88; trang trong app chưa đo production |
+| NFR-04, NFR-05 A11y | axe + Lighthouse | Mục 5.2; `profile.spec.ts` | Một phần: A11y 100, axe 0 lỗi; duyệt tay và trình đọc màn hình chưa kiểm |
+| NFR-07, NFR-08 cỡ chữ, vùng bấm | e2e | `ui-kit.spec.ts`, `overflow.spec.ts` | Một phần: chưa rà soát hết mọi màn |
+| NFR-09 tương phản | axe | `profile.spec.ts` và các spec có axe | Đạt theo axe |
+| NFR-10, NFR-11 font, `lang` | e2e + tay | `landing.spec.ts`, `ui-kit.spec.ts` | Một phần: bốn trình duyệt ở mục 2.4 SRS chưa kiểm đủ |
+| NFR-12 RLS | SQL | `profiles_rls.sql` và các file `*.sql` khác | Đạt (dev); prod chưa có |
+| NFR-13 không lộ service role | CI | Bước quét `.next/static` trong `ci.yml`; quét repo | Đạt |
+| NFR-15, NFR-17 dữ liệu tối thiểu, xóa sạch | Rà lược đồ + e2e | `account.spec.ts`, migration | Một phần: xóa thật trên dev chưa ghi nhận |
+| NFR-16 không cookie theo dõi | Xem tay | — | Chưa kiểm |
+| NFR-20 tương thích | Tay | — | Chưa kiểm (chỉ Chromium) |
+| NFR-21 unit logic lõi trong CI | CI | Job `check` | Đạt |
+| NFR-22 e2e luồng chính | CI | Mục 5.1 | Đạt |
+| NFR-25 Sentry không lộ dữ liệu | — | Sentry chưa cài (giai đoạn 7) | Chưa kiểm |
+
+### 4.7 Phân bố e2e theo mảng (đếm tĩnh, 318 test trong 27 spec)
+
+| Mảng | Spec (số test) |
+|---|---|
+| Xác thực, tài khoản | `auth` 23, `auth-google` 8, `account` 23, `profile` 17, `legal` 4 |
+| Trang chính, khung app | `dashboard` 22, `shell` 10, `smoke` 8, `overflow` 1 |
+| Học, ôn, trắc nghiệm | `learning` 11, `quiz` 21, `kana` 1 |
+| Nội dung kỹ năng | `grammar` 11, `reading` 12, `listening` 12, `speaking` 12, `kaiwa` 5, `speech` 9, `mock-test` 13 |
+| Offline, PWA | `offline` 6, `install` 10 |
+| Giao diện công khai | `landing` 37, `motion` 14, `art` 10, `ui-kit` 12 |
+| Dữ liệu, công cụ dev | `sources` 4, `dev-review` 2 |
+
+---
+
+## 5. Kết quả chất lượng hiện tại (02/12/2026)
+
+### 5.1 Unit và e2e
+
+| Hạng mục | Kết quả | Nguồn |
+|---|---|---|
+| Lint, typecheck | Đạt | "Đang làm" 02/12/2026 |
+| Unit | 408 test đạt (đếm tĩnh: 357) | "Đang làm" 02/12/2026 |
+| E2E cả bộ | 314 đạt + 1 skip (đếm tĩnh: 318) | "Đang làm" 02/12/2026 (implementer báo; bộ não chưa chạy lại độc lập sau cùng) |
+| CI | Xanh: run #40 (commit 1fa89fb, 02/12/2026), các run #25–#39 cũng xanh | Trang Actions của repo |
+
+Test chập chờn đã xử lý:
+- `speech.spec.ts`: chờ hết hiệu ứng lật thẻ (29/11/2026).
+- `landing.spec.ts` (cảnh ghim): timeout 120s (113a752).
+- Đăng nhập chập chờn khi tải: `loginAndWaitHome` 15s (d6f0238); account + dashboard `--repeat-each 3` đạt 126/126.
+- Còn theo dõi: lỗi do tải khi chạy cả bộ nhiều worker; `landing.spec.ts:420` từng chập chờn (01/12/2026).
+
+Trên môi trường cloud (23/11/2026) từng có 4 test đỏ có sẵn (nền video auth, axe tương phản `/khoi-dau`), nghi do Chromium cũ; sau đó bộ chạy xanh trên laptop và CI. Chưa kiểm lại trên cloud.
+
+### 5.2 Lighthouse production (mobile và desktop)
+
+Nguồn: `C:/Users/hai/.local/share/nihongo-visual-audit/lighthouse/2026-12-02/prod-after/bang-tom-tat.txt` (production Vercel sau deploy c08e5d0, Lighthouse 12.8.2, 3 lần đo mobile, desktop ghi `n`=1). LCP tính bằng ms, lấy giá trị trung vị do công cụ báo.
+
+| Trang | Thiết bị | Perf | LCP (ms) | TBT (ms) | CLS | A11y | BP | SEO |
+|---|---|---|---|---|---|---|---|---|
+| `/gioi-thieu` | mobile | 88 | 2344 | 421 | 0 | 100 | 100 | 100 |
+| `/gioi-thieu` | desktop | 98 | 1098 | 0 | 0 | 100 | 100 | 100 |
+| `/dang-nhap` | mobile | 94 | 2780 | 128 | 0 | 100 | 100 | 100 |
+| `/dang-nhap` | desktop | 100 | 506 | 0 | 0,051 | 100 | 100 | 100 |
+| `/dang-ky` | mobile | 93 | 3045 | 102 | 0 | 100 | 100 | 100 |
+| `/dang-ky` | desktop | 100 | 522 | 0 | 0 | 100 | 100 | 100 |
+| `/nguon-du-lieu` | mobile | 98 | 2140 | 114 | 0 | 100 | 100 | 100 |
+| `/nguon-du-lieu` | desktop | 100 | 490 | 0 | 0 | 100 | 100 | 100 |
+| `/chinh-sach-rieng-tu` | mobile | 98 | 2138 | 105 | 0 | 100 | 100 | 100 |
+| `/chinh-sach-rieng-tu` | desktop | 100 | 513 | 0 | 0 | 100 | 100 | 100 |
+
+Điểm Perf từng lần đo mobile: `/gioi-thieu` 87/89/88; `/dang-nhap` 94/92/96; `/dang-ky` 95/92/93.
+
+Bản đo đầu cùng ngày (`summary.txt`, trước sửa font Nhật và tải lười Supabase) để so sánh: `/gioi-thieu` mobile Perf 94, LCP 2987 ms, TBT 30 ms; `/dang-nhap` mobile Perf 94, LCP 3060 ms; `/dang-ky` mobile Perf 93, LCP 3042 ms; `/nguon-du-lieu` mobile Perf 96, LCP 2605 ms; `/chinh-sach-rieng-tu` mobile Perf 97, LCP 2467 ms. Hai lần đo không cùng điều kiện mạng nên so sánh chỉ mang tính tham khảo.
+
+Ghi chú: FCP production sau sửa từ 939 đến 1411 ms (`FCP` ở cuối `bang-tom-tat.txt`), thấp hơn bản đo đầu (1267–1560 ms).
+
+### 5.3 Đánh giá theo NFR
+
+| NFR | Ngưỡng | Kết quả | Kết luận |
+|---|---|---|---|
+| NFR-05 A11y ≥ 95 | 95 | 100 trên mọi trang đã đo; axe 0 lỗi | Đạt (các trang công khai đã đo) |
+| NFR-02 Perf ≥ 90 | 90 | Desktop 98–100. Mobile 93–98, riêng `/gioi-thieu` 88 | Trượt ở `/gioi-thieu` mobile; trang trong app chưa đo production |
+| NFR-01 LCP ≤ 2,5s | 2500 ms | Mobile: `/gioi-thieu` 2344 (đạt), `/nguon-du-lieu` 2140, `/chinh-sach-rieng-tu` 2138 (đạt); `/dang-nhap` 2780 và `/dang-ky` 3045 (trượt). Desktop đạt | Trượt ở `/dang-nhap`, `/dang-ky` mobile |
+| NFR-01 trang chính và phiên ôn | 2500 ms | 4,7–6,0 s, đo local bản build, mobile, 02/12/2026 (`lighthouse/2026-12-02/after/`); số tuyệt đối local chậm hơn production | Trượt; chưa đo trên production |
+| NFR-03 chấm thẻ | ≤ 200 ms (SRS) | Chưa đo bằng DevTools giả lập CPU chậm 4 lần | Chưa kiểm |
+
+Ngưỡng nghiệm thu NFR-03 là 200 ms như SRS và `docs/03-design.md`. Con số 160 ms trong `CLAUDE.md` là giới hạn thời lượng chuyển động của luồng học, không phải ngưỡng NFR-03.
+
+Phân tích:
+- `/dang-nhap`, `/dang-ky`: phần tử LCP là chữ phụ trong thẻ (`div.mt-2 text-base`); độ trễ hiển thị phần tử 674–740 ms, TTFB 172–186 ms. Có cơ hội còn lại: CSS không dùng và CSS chặn render (báo cáo ghi 100–150 ms).
+- `/gioi-thieu` mobile: TBT 421 ms kéo Perf xuống 88; LCP 2344 ms đạt.
+- TBT `/gioi-thieu` do font Nhật: đã điều tra (thư mục `tbt/` cạnh báo cáo, các biến thể `before`, `after`, `noloader`, `weights`); nguyên nhân là mỗi lát font Nhật (unicode-range) về muộn lại làm trình duyệt dàn trang lại toàn trang. Bỏ class trên `<html>` hay bớt độ đậm đều không giảm (Noto 400/500/700 đều đang dùng). Quyết định 02/12/2026: chấp nhận đánh đổi vì LCP/FCP tốt hơn và việc dàn trang lại xảy ra sau khi trang đã hiện. Ghi đây là ngoại lệ đã biết của NFR-02 ở `/gioi-thieu` mobile, không hạ NFR-02 chung. Hướng còn lại `font-display: optional` đổi cách hiển thị lần đầu, chưa làm.
+
+### 5.4 Giới hạn của bằng chứng
+
+- Lighthouse chỉ chạy tay trên trang công khai đã liệt kê; các trang sau đăng nhập (`/`, `/on-tap`, `/hoc`, `/kana`, `/ngu-phap`, `/doc`, `/nghe`, `/noi`, `/kaiwa`, `/thi-thu`) chưa đo trên production.
+- Chưa có đo định lượng NFR-03.
+- Chưa có kiểm bảo mật ngoài RLS và quét service role.
+
+---
+
+## 6. Tiêu chí vào/ra và kiểm thủ công
+
+### 6.1 Tiêu chí
+
+Vào giai đoạn 7 (ra mắt) khi:
+- CI xanh trên `main` (job `check` và `e2e`); Vercel Deployment Checks đạt;
+- 8 file SQL trong `supabase/tests/` đạt trên project dev, và đạt lại trên `nihongo-prod` sau khi áp migration;
+- không còn test chập chờn chưa giải thích;
+- NFR-03 đã được đo và có kết quả ghi lại;
+- nội dung dùng cho beta đã duyệt (`trang_thai=duyet`), vì prod chỉ hiển thị mục đã duyệt (FR-34);
+- checklist 6.2 đã chạy xong ít nhất một lượt trên iOS Safari và Android Chrome.
+
+Ra mắt (hoặc mở beta) khi thêm:
+- không có lỗi chặn (mất dữ liệu ôn, lộ dữ liệu người khác, không đăng nhập được);
+- Lighthouse production: A11y ≥ 95 trên mọi trang đã đo; Perf và LCP có kết quả ghi lại, trang trượt có ngoại lệ được duyệt;
+- Sentry hoạt động và không gửi dữ liệu cá nhân (NFR-25), đã kiểm nội dung gửi đi;
+- xóa tài khoản đã chạy thật với tài khoản email và tài khoản Google.
+
+### 6.2 Checklist kiểm thủ công trên điện thoại
+
+Ghi kết quả bằng ngày, thiết bị, phiên bản hệ điều hành và trình duyệt. Mục nào lỗi thì tạo issue.
+
+| # | Việc | Thiết bị | Kết quả mong đợi | Kết quả |
+|---|---|---|---|---|
+| 1 | Đăng ký bằng email thật, nhận email xác nhận, bấm liên kết | iOS, Android | Vào được màn Khởi đầu | Chưa kiểm |
+| 2 | Quên mật khẩu, đặt lại qua liên kết | iOS, Android | Đăng nhập được bằng mật khẩu mới | Chưa kiểm |
+| 3 | Đăng nhập Google (app OAuth đang ở chế độ Testing: dùng tài khoản trong Test users) | iOS Safari, Android Chrome | Về app, có phiên | Đã thử trên máy tính ngày 01/12/2026; điện thoại chưa kiểm |
+| 4 | Giọng đọc: phát một thẻ, một câu bài đọc, cả bài nghe nhiều người nói | iOS Safari, Android Chrome | Có tiếng; chuỗi không dừng giữa chừng (rủi ro Safari không bắn `onend`) | Chưa kiểm |
+| 5 | Thiết bị không có giọng `ja-JP` | Android không cài giọng | Báo "Thiết bị chưa có giọng tiếng Nhật", ẩn nút phát (FR-44) | Chưa kiểm |
+| 6 | Ghi âm shadowing: xin micro, ghi, nghe lại, xóa | iOS Safari (audio/mp4), Android Chrome | Ghi và nghe lại được; bản ghi nằm trên máy | Chưa kiểm |
+| 7 | Cài PWA: Android hiện lời mời cài; iOS làm theo `/cai-app` | iOS, Android | Biểu tượng trên màn hình chính, mở toàn màn hình | Chưa kiểm |
+| 8 | Offline: mở phiên ôn, chấm vài thẻ, tắt mạng, chấm tiếp, bật mạng | iOS, Android | Không mất lượt; log trên máy chủ đủ (NFR-18) | Chưa kiểm |
+| 9 | Mở lại app khi vẫn offline (đã đăng nhập) | iOS, Android | Vỏ app mở; tiếp tục phiên đã lưu (FR-28) | Chưa kiểm (cần kiểm chứng ở ADR-0004) |
+| 10 | Thi thử: tối đa 2 lần phát nghe, hết giờ tự nộp, tải lại giữ bài | iOS, Android | Đúng như FR-50 | Chưa kiểm |
+| 11 | Xóa tài khoản đăng ký bằng email | Android hoặc iOS | Mật khẩu được hỏi; dữ liệu mất, đăng xuất | Chưa kiểm |
+| 12 | Xóa tài khoản đăng nhập Google | Android hoặc iOS | Gõ XÓA, đăng nhập lại trong 10 phút, xóa xong | Chưa kiểm |
+| 13 | Màn hình 360px: không cuộn ngang; chữ ≥ 14px; vùng bấm 44px | Android nhỏ | Đúng NFR-07, NFR-08, NFR-20 | Một phần: có e2e `overflow.spec.ts`; máy thật chưa kiểm |
+| 14 | Trình đọc màn hình (VoiceOver, TalkBack) qua đăng nhập, phiên ôn, trắc nghiệm | iOS, Android | Đọc đúng tiếng Việt và Nhật; thao tác được | Chưa kiểm |
+| 15 | Giảm chuyển động (reduced-motion) và chế độ tiết kiệm pin | iOS, Android | Chuyển động tắt hoặc giảm | Chưa kiểm (đã ghi nhận trong "Đang làm" là chưa thử trên trình duyệt thật) |
+| 16 | Kiểm trình duyệt máy tính: Chrome, Edge (2 phiên bản gần nhất) và Safari, Firefox nếu mục 2.4 SRS yêu cầu | Máy tính | Không lỗi hiển thị | Chưa kiểm ngoài Chromium |
+
+---
+
+## 7. Rủi ro và việc còn lại
+
+### 7.1 Rủi ro
+
+| Rủi ro | Ảnh hưởng | Giảm thiểu |
+|---|---|---|
+| E2E dùng RPC giả nên không bắt lỗi giao ước với Supabase thật | Lỗi chỉ lộ trên dev/prod | Chạy `supabase/tests/*.sql` sau mỗi migration; kiểm tay luồng chính trên dev |
+| Test SQL chỉ chạy tay | Dễ quên | Ghi ngày chạy vào "Đang làm"; thêm vào tiêu chí ra mắt (6.1) |
+| Safari có thể không bắn `onend` của TTS, chuỗi nghe dừng | Bài nghe và thi thử hỏng trên iOS | Kiểm mục 4, 10 của 6.2; cân nhắc hết giờ dự phòng |
+| Ghi âm trên Safari iOS (audio/mp4) chưa thử | FR-47 có thể không chạy | Mục 6 của 6.2 |
+| Offline: mở app khi mất mạng với phiên đăng nhập, Serwist với bundler Next.js chưa kiểm chứng ở giai đoạn 4 | NFR-18, FR-28 | Mục 8, 9 của 6.2 |
+| Test chập chờn khi chạy cả bộ nhiều worker | Mất tin cậy CI | Chạy tuần tự; `--repeat-each` khi sửa; giữ `retries: 1` trên CI |
+| LCP mobile trượt ở màn đăng nhập/đăng ký và trong app | Không đạt NFR-01 | Xem 7.2 |
+| Nội dung nháp chưa duyệt, chưa có người bản ngữ soát | Sai tiếng Nhật/Việt khi beta | Duyệt qua `/dev/duyet`; tìm người bản ngữ |
+| App OAuth Google ở chế độ Testing | Người dùng ngoài danh sách không đăng nhập Google được | Chuyển sang production trước beta |
+| Chưa có project `nihongo-prod` | Chưa kiểm RLS và RPC trên môi trường ra mắt | Tạo prod rồi chạy lại 8 file SQL |
+
+### 7.2 Việc còn lại
+
+Ưu tiên cao:
+1. Đo NFR-03 (DevTools, CPU chậm 4 lần, ngưỡng 200 ms) và ghi kết quả.
+2. Đo Lighthouse trên production cho các trang sau đăng nhập (cần tài khoản thử; không dùng tài khoản thật), rồi tối ưu LCP trong app (JS framework và `supabase-js` cho `AuthGuard` là nguyên nhân đã biết theo ghi chú 02/12/2026).
+3. Giảm LCP `/dang-nhap`, `/dang-ky` mobile xuống ≤ 2500 ms (hiện 2780 và 3045 ms) hoặc ghi ngoại lệ.
+4. Chạy checklist 6.2 trên điện thoại thật.
+
+Ưu tiên vừa:
+5. Ghi trạng thái CI mỗi lần push vào "Đang làm".
+6. Kiểm NFR-16 (cookie, `localStorage`, request mạng), NFR-24 (rate limit), NFR-14 (rà soát không ghi log mật khẩu).
+7. Rà soát vùng bấm 44px và cỡ chữ 14px trên mọi màn bằng test tự động.
+8. Thử email thật (SMTP riêng) và đặt mẫu email.
+
+Ưu tiên thấp:
+9. Thêm báo cáo độ phủ mã (chưa có cấu hình độ phủ trong `vitest.config.mts`).
+10. Cân nhắc chạy `supabase/tests/*.sql` tự động (cần môi trường thử riêng, hiện chỉ có `nihongo-dev`).
+
+---
+
+## 8. Lịch sử thay đổi
+
+| Phiên bản | Ngày | Nội dung |
+|---|---|---|
+| 0.1 | 02/12/2026 | Bản nháp đầu |
