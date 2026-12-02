@@ -1,5 +1,5 @@
 // Pipeline dữ liệu nội dung: raw (ngoài repo) + data/vi -> data/build/*.json
-// Dùng: pnpm data:build -- --raw <thư mục raw> [--include-drafts] [--levels N5[,N4]] [--out <dir>] [--report <dir>] [--grammar-dir <dir>] [--reading-dir <dir>] [--listening-dir <dir>] [--kaiwa-dir <dir>] (hoặc đặt NIHONGO_RAW)
+// Dùng: pnpm data:build -- --raw <thư mục raw> [--include-drafts] [--levels N5,N4 (mặc định)] [--out <dir>] [--report <dir>] [--grammar-dir <dir>] [--reading-dir <dir>] [--listening-dir <dir>] [--kaiwa-dir <dir>] (hoặc đặt NIHONGO_RAW)
 import { readFileSync, writeFileSync, mkdirSync, existsSync } from 'node:fs';
 import { dirname, join, resolve } from 'node:path';
 import { fileURLToPath } from 'node:url';
@@ -23,7 +23,7 @@ if (!rawDir) {
   process.exit(2);
 }
 const includeDrafts = args.includes('--include-drafts');
-const vocabLevels = opt('--levels', 'N5').split(',').map((s) => s.trim());
+const vocabLevels = opt('--levels', 'N5,N4').split(',').map((s) => s.trim());
 const grammarDir = resolve(opt('--grammar-dir', join(root, 'data', 'vi', 'grammar')));
 const readingDir = resolve(opt('--reading-dir', join(root, 'data', 'vi', 'reading')));
 const listeningDir = resolve(opt('--listening-dir', join(root, 'data', 'vi', 'listening')));
@@ -105,6 +105,9 @@ const TANOS_FIX = {
   '伯父/叔父|おじさん': ['伯父さん', 'おじさん'],
   '誰|だれか': ['誰か', 'だれか'],
   'ゆっくりと|ゆっくりと': ['ゆっくり', 'ゆっくり'],
+  '真中|まんなか': ['真ん中', 'まんなか'],
+  'うそ|うそ': ['嘘', 'うそ'], // tanos ghi kana; không fix thì ra 1390120 (rái cá)
+  'かっこう|かっこう': ['格好', 'かっこう'], // tanos ghi kana; không fix thì ra 1206270 (chim cu cu)
   'より、ほう|より、ほう': [['より', 'より'], ['方', 'ほう']], // nhiều cặp (word, reading)
 };
 // Chọn tay mục JMdict khi nhiều ứng viên cùng độ ưu tiên: "wRaw|rRaw" -> ent_seq

@@ -40,11 +40,61 @@
     "tatoeba_id": null
   },
   {
+    "card_id": "vocab:1000590",
+    "jmdict_seq": 1000590,
+    "word": "あんな",
+    "reading": "あんな",
+    "meaning_vi": "như thế kia; như vậy (chỉ vật xa)",
+    "example_ja": null,
+    "example_vi": null,
+    "tatoeba_id": null
+  },
+  {
+    "card_id": "vocab:1000940",
+    "jmdict_seq": 1000940,
+    "word": "いらっしゃる",
+    "reading": "いらっしゃる",
+    "meaning_vi": "đi; đến; ở (kính ngữ)",
+    "example_ja": null,
+    "example_vi": null,
+    "tatoeba_id": null
+  },
+  {
+    "card_id": "vocab:1001090",
+    "jmdict_seq": 1001090,
+    "word": "うん",
+    "reading": "うん",
+    "meaning_vi": "ừ; ừm",
+    "example_ja": null,
+    "example_vi": null,
+    "tatoeba_id": null
+  },
+  {
     "card_id": "vocab:1001140",
     "jmdict_seq": 1001140,
     "word": "ええ",
     "reading": "ええ",
     "meaning_vi": "vâng; dạ; ừ",
+    "example_ja": null,
+    "example_vi": null,
+    "tatoeba_id": null
+  },
+  {
+    "card_id": "vocab:1001180",
+    "jmdict_seq": 1001180,
+    "word": "おいでになる",
+    "reading": "おいでになる",
+    "meaning_vi": "đi; đến; ở (kính ngữ)",
+    "example_ja": null,
+    "example_vi": null,
+    "tatoeba_id": null
+  },
+  {
+    "card_id": "vocab:1001640",
+    "jmdict_seq": 1001640,
+    "word": "おかげ",
+    "reading": "おかげ",
+    "meaning_vi": "nhờ có; nhờ sự giúp đỡ",
     "example_ja": null,
     "example_vi": null,
     "tatoeba_id": null
@@ -80,6 +130,16 @@
     "tatoeba_id": null
   },
   {
+    "card_id": "vocab:1001870",
+    "jmdict_seq": 1001870,
+    "word": "お見舞い",
+    "reading": "おみまい",
+    "meaning_vi": "thăm người ốm; lời hỏi thăm",
+    "example_ja": null,
+    "example_vi": null,
+    "tatoeba_id": null
+  },
+  {
     "card_id": "vocab:1001990",
     "jmdict_seq": 1001990,
     "word": "お姉さん",
@@ -110,6 +170,16 @@
     "tatoeba_id": null
   },
   {
+    "card_id": "vocab:1002170",
+    "jmdict_seq": 1002170,
+    "word": "お嬢さん",
+    "reading": "おじょうさん",
+    "meaning_vi": "con gái (của người khác); cô gái trẻ",
+    "example_ja": null,
+    "example_vi": null,
+    "tatoeba_id": null
+  },
+  {
     "card_id": "vocab:1002320",
     "jmdict_seq": 1002320,
     "word": "お祖父さん",
@@ -130,11 +200,31 @@
     "tatoeba_id": null
   },
   {
+    "card_id": "vocab:1002400",
+    "jmdict_seq": 1002400,
+    "word": "お宅",
+    "reading": "おたく",
+    "meaning_vi": "nhà (của quý vị); quý gia đình",
+    "example_ja": null,
+    "example_vi": null,
+    "tatoeba_id": null
+  },
+  {
     "card_id": "vocab:1002430",
     "jmdict_seq": 1002430,
     "word": "お茶",
     "reading": "おちゃ",
     "meaning_vi": "trà",
+    "example_ja": null,
+    "example_vi": null,
+    "tatoeba_id": null
+  },
+  {
+    "card_id": "vocab:1002500",
+    "jmdict_seq": 1002500,
+    "word": "お土産",
+    "reading": "おみやげ",
+    "meaning_vi": "quà lưu niệm; quà mang về",
     "example_ja": null,
     "example_vi": null,
     "tatoeba_id": null
@@ -170,11 +260,61 @@
     "tatoeba_id": null
   },
   {
+    "card_id": "vocab:1003430",
+    "jmdict_seq": 1003430,
+    "word": "きっと",
+    "reading": "きっと",
+    "meaning_vi": "chắc chắn; nhất định",
+    "example_ja": null,
+    "example_vi": null,
+    "tatoeba_id": null
+  },
+  {
+    "card_id": "vocab:1004310",
+    "jmdict_seq": 1004310,
+    "word": "こう",
+    "reading": "こう",
+    "meaning_vi": "như thế này; thế này",
+    "example_ja": null,
+    "example_vi": null,
+    "tatoeba_id": null
+  },
+  {
     "card_id": "vocab:1004500",
     "jmdict_seq": 1004500,
     "word": "こちら",
     "reading": "こちら",
     "meaning_vi": "phía này; đằng này; ở đây (lịch sự)",
+    "example_ja": null,
+    "example_vi": null,
+    "tatoeba_id": null
+  },
+  {
+    "card_id": "vocab:1004690",
+    "jmdict_seq": 1004690,
+    "word": "このあいだ",
+    "reading": "このあいだ",
+    "meaning_vi": "hôm nọ; gần đây",
+    "example_ja": null,
+    "example_vi": null,
+    "tatoeba_id": null
+  },
+  {
+    "card_id": "vocab:1004710",
+    "jmdict_seq": 1004710,
+    "word": "このごろ",
+    "reading": "このごろ",
+    "meaning_vi": "dạo này; gần đây",
+    "example_ja": null,
+    "example_vi": null,
+    "tatoeba_id": null
+  },
+  {
+    "card_id": "vocab:1004790",
+    "jmdict_seq": 1004790,
+    "word": "これから",
+    "reading": "これから",
+    "meaning_vi": "từ nay về sau; từ giờ",
     "example_ja": null,
     "example_vi": null,
     "tatoeba_id": null
@@ -200,11 +340,61 @@
     "tatoeba_id": null
   },
   {
+    "card_id": "vocab:1005180",
+    "jmdict_seq": 1005180,
+    "word": "さっき",
+    "reading": "さっき",
+    "meaning_vi": "lúc nãy; vừa nãy",
+    "example_ja": null,
+    "example_vi": null,
+    "tatoeba_id": null
+  },
+  {
     "card_id": "vocab:1005900",
     "jmdict_seq": 1005900,
     "word": "じゃ",
     "reading": "じゃ",
     "meaning_vi": "vậy thì; thế thì",
+    "example_ja": null,
+    "example_vi": null,
+    "tatoeba_id": null
+  },
+  {
+    "card_id": "vocab:1006110",
+    "jmdict_seq": 1006110,
+    "word": "すっかり",
+    "reading": "すっかり",
+    "meaning_vi": "hoàn toàn; hết cả",
+    "example_ja": null,
+    "example_vi": null,
+    "tatoeba_id": null
+  },
+  {
+    "card_id": "vocab:1006140",
+    "jmdict_seq": 1006140,
+    "word": "すっと",
+    "reading": "すっと",
+    "meaning_vi": "nhanh gọn; thẳng; nhẹ nhõm",
+    "example_ja": null,
+    "example_vi": null,
+    "tatoeba_id": null
+  },
+  {
+    "card_id": "vocab:1006280",
+    "jmdict_seq": 1006280,
+    "word": "すると",
+    "reading": "すると",
+    "meaning_vi": "thế thì; vậy thì; rồi thì",
+    "example_ja": null,
+    "example_vi": null,
+    "tatoeba_id": null
+  },
+  {
+    "card_id": "vocab:1006610",
+    "jmdict_seq": 1006610,
+    "word": "そう",
+    "reading": "そう",
+    "meaning_vi": "có vẻ; trông như (hậu tố 〜そう)",
     "example_ja": null,
     "example_vi": null,
     "tatoeba_id": null
@@ -265,6 +455,76 @@
     "word": "それから",
     "reading": "それから",
     "meaning_vi": "rồi thì; sau đó",
+    "example_ja": null,
+    "example_vi": null,
+    "tatoeba_id": null
+  },
+  {
+    "card_id": "vocab:1007000",
+    "jmdict_seq": 1007000,
+    "word": "それで",
+    "reading": "それで",
+    "meaning_vi": "vì thế; do đó; thế rồi",
+    "example_ja": null,
+    "example_vi": null,
+    "tatoeba_id": null
+  },
+  {
+    "card_id": "vocab:1007040",
+    "jmdict_seq": 1007040,
+    "word": "それに",
+    "reading": "それに",
+    "meaning_vi": "hơn nữa; thêm vào đó",
+    "example_ja": null,
+    "example_vi": null,
+    "tatoeba_id": null
+  },
+  {
+    "card_id": "vocab:1007060",
+    "jmdict_seq": 1007060,
+    "word": "それほど",
+    "reading": "それほど",
+    "meaning_vi": "đến mức đó; đến thế",
+    "example_ja": null,
+    "example_vi": null,
+    "tatoeba_id": null
+  },
+  {
+    "card_id": "vocab:1007130",
+    "jmdict_seq": 1007130,
+    "word": "そんな",
+    "reading": "そんな",
+    "meaning_vi": "như thế; loại như thế",
+    "example_ja": null,
+    "example_vi": null,
+    "tatoeba_id": null
+  },
+  {
+    "card_id": "vocab:1007310",
+    "jmdict_seq": 1007310,
+    "word": "だから",
+    "reading": "だから",
+    "meaning_vi": "vì vậy; cho nên",
+    "example_ja": null,
+    "example_vi": null,
+    "tatoeba_id": null
+  },
+  {
+    "card_id": "vocab:1007560",
+    "jmdict_seq": 1007560,
+    "word": "ちっとも",
+    "reading": "ちっとも",
+    "meaning_vi": "(không) chút nào",
+    "example_ja": null,
+    "example_vi": null,
+    "tatoeba_id": null
+  },
+  {
+    "card_id": "vocab:1007660",
+    "jmdict_seq": 1007660,
+    "word": "ちゃん",
+    "reading": "ちゃん",
+    "meaning_vi": "hậu tố gọi thân mật (cho trẻ em, người quen)",
     "example_ja": null,
     "example_vi": null,
     "tatoeba_id": null
@@ -340,11 +600,31 @@
     "tatoeba_id": null
   },
   {
+    "card_id": "vocab:1009320",
+    "jmdict_seq": 1009320,
+    "word": "どんどん",
+    "reading": "どんどん",
+    "meaning_vi": "liên tục; nhanh chóng; ngày càng",
+    "example_ja": null,
+    "example_vi": null,
+    "tatoeba_id": null
+  },
+  {
     "card_id": "vocab:1010080",
     "jmdict_seq": 1010080,
     "word": "はい",
     "reading": "はい",
     "meaning_vi": "vâng; dạ",
+    "example_ja": null,
+    "example_vi": null,
+    "tatoeba_id": null
+  },
+  {
+    "card_id": "vocab:1010150",
+    "jmdict_seq": 1010150,
+    "word": "はっきり",
+    "reading": "はっきり",
+    "meaning_vi": "rõ ràng; dứt khoát",
     "example_ja": null,
     "example_vi": null,
     "tatoeba_id": null
@@ -360,11 +640,41 @@
     "tatoeba_id": null
   },
   {
+    "card_id": "vocab:1012500",
+    "jmdict_seq": 1012500,
+    "word": "もし",
+    "reading": "もし",
+    "meaning_vi": "nếu; giả sử",
+    "example_ja": null,
+    "example_vi": null,
+    "tatoeba_id": null
+  },
+  {
     "card_id": "vocab:1012620",
     "jmdict_seq": 1012620,
     "word": "もっと",
     "reading": "もっと",
     "meaning_vi": "hơn nữa; thêm nữa",
+    "example_ja": null,
+    "example_vi": null,
+    "tatoeba_id": null
+  },
+  {
+    "card_id": "vocab:1012800",
+    "jmdict_seq": 1012800,
+    "word": "やっと",
+    "reading": "やっと",
+    "meaning_vi": "cuối cùng thì; mãi mới; vừa đủ",
+    "example_ja": null,
+    "example_vi": null,
+    "tatoeba_id": null
+  },
+  {
+    "card_id": "vocab:1012810",
+    "jmdict_seq": 1012810,
+    "word": "やっぱり",
+    "reading": "やっぱり",
+    "meaning_vi": "quả nhiên; rốt cuộc; cũng vậy",
     "example_ja": null,
     "example_vi": null,
     "tatoeba_id": null
@@ -400,6 +710,36 @@
     "tatoeba_id": null
   },
   {
+    "card_id": "vocab:1015220",
+    "jmdict_seq": 1015220,
+    "word": "アクセサリー",
+    "reading": "アクセサリー",
+    "meaning_vi": "phụ kiện; đồ trang sức",
+    "example_ja": null,
+    "example_vi": null,
+    "tatoeba_id": null
+  },
+  {
+    "card_id": "vocab:1015840",
+    "jmdict_seq": 1015840,
+    "word": "アジア",
+    "reading": "アジア",
+    "meaning_vi": "châu Á",
+    "example_ja": null,
+    "example_vi": null,
+    "tatoeba_id": null
+  },
+  {
+    "card_id": "vocab:1017330",
+    "jmdict_seq": 1017330,
+    "word": "アナウンサー",
+    "reading": "アナウンサー",
+    "meaning_vi": "phát thanh viên; người dẫn chương trình",
+    "example_ja": null,
+    "example_vi": null,
+    "tatoeba_id": null
+  },
+  {
     "card_id": "vocab:1017760",
     "jmdict_seq": 1017760,
     "word": "アパート",
@@ -410,11 +750,61 @@
     "tatoeba_id": null
   },
   {
+    "card_id": "vocab:1019280",
+    "jmdict_seq": 1019280,
+    "word": "アルコール",
+    "reading": "アルコール",
+    "meaning_vi": "cồn; đồ uống có cồn",
+    "example_ja": null,
+    "example_vi": null,
+    "tatoeba_id": null
+  },
+  {
+    "card_id": "vocab:1019420",
+    "jmdict_seq": 1019420,
+    "word": "アルバイト",
+    "reading": "アルバイト",
+    "meaning_vi": "việc làm thêm; người làm thêm",
+    "example_ja": null,
+    "example_vi": null,
+    "tatoeba_id": null
+  },
+  {
+    "card_id": "vocab:1028580",
+    "jmdict_seq": 1028580,
+    "word": "エスカレーター",
+    "reading": "エスカレーター",
+    "meaning_vi": "thang cuốn",
+    "example_ja": null,
+    "example_vi": null,
+    "tatoeba_id": null
+  },
+  {
     "card_id": "vocab:1030630",
     "jmdict_seq": 1030630,
     "word": "エレベーター",
     "reading": "エレベーター",
     "meaning_vi": "thang máy",
+    "example_ja": null,
+    "example_vi": null,
+    "tatoeba_id": null
+  },
+  {
+    "card_id": "vocab:1032030",
+    "jmdict_seq": 1032030,
+    "word": "オートバイ",
+    "reading": "オートバイ",
+    "meaning_vi": "xe máy; xe mô tô",
+    "example_ja": null,
+    "example_vi": null,
+    "tatoeba_id": null
+  },
+  {
+    "card_id": "vocab:1036290",
+    "jmdict_seq": 1036290,
+    "word": "カーテン",
+    "reading": "カーテン",
+    "meaning_vi": "rèm cửa",
     "example_ja": null,
     "example_vi": null,
     "tatoeba_id": null
@@ -455,6 +845,46 @@
     "word": "カレンダー",
     "reading": "カレンダー",
     "meaning_vi": "lịch",
+    "example_ja": null,
+    "example_vi": null,
+    "tatoeba_id": null
+  },
+  {
+    "card_id": "vocab:1040060",
+    "jmdict_seq": 1040060,
+    "word": "ガス",
+    "reading": "ガス",
+    "meaning_vi": "ga; khí đốt; khí",
+    "example_ja": null,
+    "example_vi": null,
+    "tatoeba_id": null
+  },
+  {
+    "card_id": "vocab:1040250",
+    "jmdict_seq": 1040250,
+    "word": "ガソリン",
+    "reading": "ガソリン",
+    "meaning_vi": "xăng",
+    "example_ja": null,
+    "example_vi": null,
+    "tatoeba_id": null
+  },
+  {
+    "card_id": "vocab:1040260",
+    "jmdict_seq": 1040260,
+    "word": "ガソリンスタンド",
+    "reading": "ガソリンスタンド",
+    "meaning_vi": "trạm xăng",
+    "example_ja": null,
+    "example_vi": null,
+    "tatoeba_id": null
+  },
+  {
+    "card_id": "vocab:1040380",
+    "jmdict_seq": 1040380,
+    "word": "ガラス",
+    "reading": "ガラス",
+    "meaning_vi": "kính; thủy tinh",
     "example_ja": null,
     "example_vi": null,
     "tatoeba_id": null
@@ -520,6 +950,16 @@
     "tatoeba_id": null
   },
   {
+    "card_id": "vocab:1047860",
+    "jmdict_seq": 1047860,
+    "word": "ケーキ",
+    "reading": "ケーキ",
+    "meaning_vi": "bánh ngọt; bánh kem",
+    "example_ja": null,
+    "example_vi": null,
+    "tatoeba_id": null
+  },
+  {
     "card_id": "vocab:1049000",
     "jmdict_seq": 1049000,
     "word": "コート",
@@ -560,6 +1000,56 @@
     "tatoeba_id": null
   },
   {
+    "card_id": "vocab:1051970",
+    "jmdict_seq": 1051970,
+    "word": "コンサート",
+    "reading": "コンサート",
+    "meaning_vi": "buổi hòa nhạc",
+    "example_ja": null,
+    "example_vi": null,
+    "tatoeba_id": null
+  },
+  {
+    "card_id": "vocab:1053350",
+    "jmdict_seq": 1053350,
+    "word": "コンピュータ",
+    "reading": "コンピュータ",
+    "meaning_vi": "máy tính",
+    "example_ja": null,
+    "example_vi": null,
+    "tatoeba_id": null
+  },
+  {
+    "card_id": "vocab:1057850",
+    "jmdict_seq": 1057850,
+    "word": "サラダ",
+    "reading": "サラダ",
+    "meaning_vi": "salad",
+    "example_ja": null,
+    "example_vi": null,
+    "tatoeba_id": null
+  },
+  {
+    "card_id": "vocab:1058480",
+    "jmdict_seq": 1058480,
+    "word": "サンダル",
+    "reading": "サンダル",
+    "meaning_vi": "dép xăng đan",
+    "example_ja": null,
+    "example_vi": null,
+    "tatoeba_id": null
+  },
+  {
+    "card_id": "vocab:1058580",
+    "jmdict_seq": 1058580,
+    "word": "サンドイッチ",
+    "reading": "サンドイッチ",
+    "meaning_vi": "bánh sandwich",
+    "example_ja": null,
+    "example_vi": null,
+    "tatoeba_id": null
+  },
+  {
     "card_id": "vocab:1061520",
     "jmdict_seq": 1061520,
     "word": "シャツ",
@@ -580,11 +1070,71 @@
     "tatoeba_id": null
   },
   {
+    "card_id": "vocab:1065680",
+    "jmdict_seq": 1065680,
+    "word": "ジャム",
+    "reading": "ジャム",
+    "meaning_vi": "mứt",
+    "example_ja": null,
+    "example_vi": null,
+    "tatoeba_id": null
+  },
+  {
+    "card_id": "vocab:1066680",
+    "jmdict_seq": 1066680,
+    "word": "スーツ",
+    "reading": "スーツ",
+    "meaning_vi": "bộ com-lê; bộ vest",
+    "example_ja": null,
+    "example_vi": null,
+    "tatoeba_id": null
+  },
+  {
+    "card_id": "vocab:1066690",
+    "jmdict_seq": 1066690,
+    "word": "スーツケース",
+    "reading": "スーツケース",
+    "meaning_vi": "va li",
+    "example_ja": null,
+    "example_vi": null,
+    "tatoeba_id": null
+  },
+  {
     "card_id": "vocab:1067470",
     "jmdict_seq": 1067470,
     "word": "スカート",
     "reading": "スカート",
     "meaning_vi": "váy",
+    "example_ja": null,
+    "example_vi": null,
+    "tatoeba_id": null
+  },
+  {
+    "card_id": "vocab:1068550",
+    "jmdict_seq": 1068550,
+    "word": "スクリーン",
+    "reading": "スクリーン",
+    "meaning_vi": "màn hình chiếu; màn ảnh",
+    "example_ja": null,
+    "example_vi": null,
+    "tatoeba_id": null
+  },
+  {
+    "card_id": "vocab:1070280",
+    "jmdict_seq": 1070280,
+    "word": "ステーキ",
+    "reading": "ステーキ",
+    "meaning_vi": "bít tết",
+    "example_ja": null,
+    "example_vi": null,
+    "tatoeba_id": null
+  },
+  {
+    "card_id": "vocab:1070650",
+    "jmdict_seq": 1070650,
+    "word": "ステレオ",
+    "reading": "ステレオ",
+    "meaning_vi": "dàn âm thanh stereo; âm thanh nổi",
     "example_ja": null,
     "example_vi": null,
     "tatoeba_id": null
@@ -650,11 +1200,41 @@
     "tatoeba_id": null
   },
   {
+    "card_id": "vocab:1075500",
+    "jmdict_seq": 1075500,
+    "word": "ソフト",
+    "reading": "ソフト",
+    "meaning_vi": "phần mềm; mềm",
+    "example_ja": null,
+    "example_vi": null,
+    "tatoeba_id": null
+  },
+  {
+    "card_id": "vocab:1075940",
+    "jmdict_seq": 1075940,
+    "word": "タイプ",
+    "reading": "タイプ",
+    "meaning_vi": "kiểu; loại; típ người",
+    "example_ja": null,
+    "example_vi": null,
+    "tatoeba_id": null
+  },
+  {
     "card_id": "vocab:1076190",
     "jmdict_seq": 1076190,
     "word": "タクシー",
     "reading": "タクシー",
     "meaning_vi": "taxi",
+    "example_ja": null,
+    "example_vi": null,
+    "tatoeba_id": null
+  },
+  {
+    "card_id": "vocab:1077550",
+    "jmdict_seq": 1077550,
+    "word": "チェック",
+    "reading": "チェック",
+    "meaning_vi": "kiểm tra; họa tiết caro; đánh dấu kiểm",
     "example_ja": null,
     "example_vi": null,
     "tatoeba_id": null
@@ -690,11 +1270,31 @@
     "tatoeba_id": null
   },
   {
+    "card_id": "vocab:1079290",
+    "jmdict_seq": 1079290,
+    "word": "テキスト",
+    "reading": "テキスト",
+    "meaning_vi": "sách giáo khoa; văn bản",
+    "example_ja": null,
+    "example_vi": null,
+    "tatoeba_id": null
+  },
+  {
     "card_id": "vocab:1079760",
     "jmdict_seq": 1079760,
     "word": "テスト",
     "reading": "テスト",
     "meaning_vi": "bài kiểm tra; thi",
+    "example_ja": null,
+    "example_vi": null,
+    "tatoeba_id": null
+  },
+  {
+    "card_id": "vocab:1080000",
+    "jmdict_seq": 1080000,
+    "word": "テニス",
+    "reading": "テニス",
+    "meaning_vi": "quần vợt; tennis",
     "example_ja": null,
     "example_vi": null,
     "tatoeba_id": null
@@ -790,6 +1390,16 @@
     "tatoeba_id": null
   },
   {
+    "card_id": "vocab:1096770",
+    "jmdict_seq": 1096770,
+    "word": "ハンドバッグ",
+    "reading": "ハンドバッグ",
+    "meaning_vi": "túi xách tay",
+    "example_ja": null,
+    "example_vi": null,
+    "tatoeba_id": null
+  },
+  {
     "card_id": "vocab:1098390",
     "jmdict_seq": 1098390,
     "word": "バス",
@@ -820,11 +1430,61 @@
     "tatoeba_id": null
   },
   {
+    "card_id": "vocab:1100810",
+    "jmdict_seq": 1100810,
+    "word": "パート",
+    "reading": "パート",
+    "meaning_vi": "việc làm bán thời gian; người làm bán thời gian",
+    "example_ja": null,
+    "example_vi": null,
+    "tatoeba_id": null
+  },
+  {
+    "card_id": "vocab:1101570",
+    "jmdict_seq": 1101570,
+    "word": "パソコン",
+    "reading": "パソコン",
+    "meaning_vi": "máy tính cá nhân; máy vi tính",
+    "example_ja": null,
+    "example_vi": null,
+    "tatoeba_id": null
+  },
+  {
     "card_id": "vocab:1103090",
     "jmdict_seq": 1103090,
     "word": "パン",
     "reading": "パン",
     "meaning_vi": "bánh mì",
+    "example_ja": null,
+    "example_vi": null,
+    "tatoeba_id": null
+  },
+  {
+    "card_id": "vocab:1106010",
+    "jmdict_seq": 1106010,
+    "word": "ビル",
+    "reading": "ビル",
+    "meaning_vi": "tòa nhà cao tầng",
+    "example_ja": null,
+    "example_vi": null,
+    "tatoeba_id": null
+  },
+  {
+    "card_id": "vocab:1106400",
+    "jmdict_seq": 1106400,
+    "word": "ピアノ",
+    "reading": "ピアノ",
+    "meaning_vi": "đàn piano",
+    "example_ja": null,
+    "example_vi": null,
+    "tatoeba_id": null
+  },
+  {
+    "card_id": "vocab:1108180",
+    "jmdict_seq": 1108180,
+    "word": "ファックス",
+    "reading": "ファックス",
+    "meaning_vi": "fax",
     "example_ja": null,
     "example_vi": null,
     "tatoeba_id": null
@@ -860,11 +1520,31 @@
     "tatoeba_id": null
   },
   {
+    "card_id": "vocab:1116840",
+    "jmdict_seq": 1116840,
+    "word": "プレゼント",
+    "reading": "プレゼント",
+    "meaning_vi": "quà; tặng quà",
+    "example_ja": null,
+    "example_vi": null,
+    "tatoeba_id": null
+  },
+  {
     "card_id": "vocab:1119650",
     "jmdict_seq": 1119650,
     "word": "ベッド",
     "reading": "ベッド",
     "meaning_vi": "giường",
+    "example_ja": null,
+    "example_vi": null,
+    "tatoeba_id": null
+  },
+  {
+    "card_id": "vocab:1120010",
+    "jmdict_seq": 1120010,
+    "word": "ベル",
+    "reading": "ベル",
+    "meaning_vi": "chuông",
     "example_ja": null,
     "example_vi": null,
     "tatoeba_id": null
@@ -1010,6 +1690,16 @@
     "tatoeba_id": null
   },
   {
+    "card_id": "vocab:1145130",
+    "jmdict_seq": 1145130,
+    "word": "レジ",
+    "reading": "レジ",
+    "meaning_vi": "quầy thu ngân; máy tính tiền",
+    "example_ja": null,
+    "example_vi": null,
+    "tatoeba_id": null
+  },
+  {
     "card_id": "vocab:1145310",
     "jmdict_seq": 1145310,
     "word": "レストラン",
@@ -1020,11 +1710,51 @@
     "tatoeba_id": null
   },
   {
+    "card_id": "vocab:1145990",
+    "jmdict_seq": 1145990,
+    "word": "レポート",
+    "reading": "レポート",
+    "meaning_vi": "báo cáo; bài báo cáo",
+    "example_ja": null,
+    "example_vi": null,
+    "tatoeba_id": null
+  },
+  {
+    "card_id": "vocab:1148520",
+    "jmdict_seq": 1148520,
+    "word": "ワープロ",
+    "reading": "ワープロ",
+    "meaning_vi": "máy xử lý văn bản",
+    "example_ja": null,
+    "example_vi": null,
+    "tatoeba_id": null
+  },
+  {
     "card_id": "vocab:1148640",
     "jmdict_seq": 1148640,
     "word": "ワイシャツ",
     "reading": "ワイシャツ",
     "meaning_vi": "áo sơ mi (công sở)",
+    "example_ja": null,
+    "example_vi": null,
+    "tatoeba_id": null
+  },
+  {
+    "card_id": "vocab:1149830",
+    "jmdict_seq": 1149830,
+    "word": "アメリカ",
+    "reading": "アメリカ",
+    "meaning_vi": "Mỹ; nước Mỹ",
+    "example_ja": null,
+    "example_vi": null,
+    "tatoeba_id": null
+  },
+  {
+    "card_id": "vocab:1151120",
+    "jmdict_seq": 1151120,
+    "word": "あいさつ",
+    "reading": "あいさつ",
+    "meaning_vi": "chào hỏi; lời chào; bài phát biểu ngắn",
     "example_ja": null,
     "example_vi": null,
     "tatoeba_id": null
@@ -1060,11 +1790,91 @@
     "tatoeba_id": null
   },
   {
+    "card_id": "vocab:1153890",
+    "jmdict_seq": 1153890,
+    "word": "安心",
+    "reading": "あんしん",
+    "meaning_vi": "yên tâm; an tâm",
+    "example_ja": null,
+    "example_vi": null,
+    "tatoeba_id": null
+  },
+  {
+    "card_id": "vocab:1153930",
+    "jmdict_seq": 1153930,
+    "word": "安全",
+    "reading": "あんぜん",
+    "meaning_vi": "an toàn",
+    "example_ja": null,
+    "example_vi": null,
+    "tatoeba_id": null
+  },
+  {
     "card_id": "vocab:1154330",
     "jmdict_seq": 1154330,
     "word": "暗い",
     "reading": "くらい",
     "meaning_vi": "tối; u ám; buồn",
+    "example_ja": null,
+    "example_vi": null,
+    "tatoeba_id": null
+  },
+  {
+    "card_id": "vocab:1154860",
+    "jmdict_seq": 1154860,
+    "word": "案内",
+    "reading": "あんない",
+    "meaning_vi": "hướng dẫn; dẫn đường; thông báo",
+    "example_ja": null,
+    "example_vi": null,
+    "tatoeba_id": null
+  },
+  {
+    "card_id": "vocab:1155060",
+    "jmdict_seq": 1155060,
+    "word": "以下",
+    "reading": "いか",
+    "meaning_vi": "từ … trở xuống; không quá; sau đây",
+    "example_ja": null,
+    "example_vi": null,
+    "tatoeba_id": null
+  },
+  {
+    "card_id": "vocab:1155090",
+    "jmdict_seq": 1155090,
+    "word": "以外",
+    "reading": "いがい",
+    "meaning_vi": "ngoài ra; ngoại trừ",
+    "example_ja": null,
+    "example_vi": null,
+    "tatoeba_id": null
+  },
+  {
+    "card_id": "vocab:1155120",
+    "jmdict_seq": 1155120,
+    "word": "以上",
+    "reading": "いじょう",
+    "meaning_vi": "từ … trở lên; hơn; những điều nêu trên",
+    "example_ja": null,
+    "example_vi": null,
+    "tatoeba_id": null
+  },
+  {
+    "card_id": "vocab:1155180",
+    "jmdict_seq": 1155180,
+    "word": "以内",
+    "reading": "いない",
+    "meaning_vi": "trong vòng; trong phạm vi",
+    "example_ja": null,
+    "example_vi": null,
+    "tatoeba_id": null
+  },
+  {
+    "card_id": "vocab:1156530",
+    "jmdict_seq": 1156530,
+    "word": "意見",
+    "reading": "いけん",
+    "meaning_vi": "ý kiến; lời khuyên răn",
     "example_ja": null,
     "example_vi": null,
     "tatoeba_id": null
@@ -1100,11 +1910,41 @@
     "tatoeba_id": null
   },
   {
+    "card_id": "vocab:1157080",
+    "jmdict_seq": 1157080,
+    "word": "為",
+    "reading": "ため",
+    "meaning_vi": "để; vì (mục đích); do (lý do); lợi ích",
+    "example_ja": null,
+    "example_vi": null,
+    "tatoeba_id": null
+  },
+  {
+    "card_id": "vocab:1157090",
+    "jmdict_seq": 1157090,
+    "word": "なさる",
+    "reading": "なさる",
+    "meaning_vi": "làm (kính ngữ)",
+    "example_ja": null,
+    "example_vi": null,
+    "tatoeba_id": null
+  },
+  {
     "card_id": "vocab:1157170",
     "jmdict_seq": 1157170,
     "word": "する",
     "reading": "する",
     "meaning_vi": "làm; thực hiện",
+    "example_ja": null,
+    "example_vi": null,
+    "tatoeba_id": null
+  },
+  {
+    "card_id": "vocab:1158210",
+    "jmdict_seq": 1158210,
+    "word": "移る",
+    "reading": "うつる",
+    "meaning_vi": "chuyển (đến nơi khác); dọn đi; lây",
     "example_ja": null,
     "example_vi": null,
     "tatoeba_id": null
@@ -1120,11 +1960,31 @@
     "tatoeba_id": null
   },
   {
+    "card_id": "vocab:1159810",
+    "jmdict_seq": 1159810,
+    "word": "医学",
+    "reading": "いがく",
+    "meaning_vi": "y học",
+    "example_ja": null,
+    "example_vi": null,
+    "tatoeba_id": null
+  },
+  {
     "card_id": "vocab:1159980",
     "jmdict_seq": 1159980,
     "word": "医者",
     "reading": "いしゃ",
     "meaning_vi": "bác sĩ",
+    "example_ja": null,
+    "example_vi": null,
+    "tatoeba_id": null
+  },
+  {
+    "card_id": "vocab:1160570",
+    "jmdict_seq": 1160570,
+    "word": "育てる",
+    "reading": "そだてる",
+    "meaning_vi": "nuôi; nuôi dạy; đào tạo",
     "example_ja": null,
     "example_vi": null,
     "tatoeba_id": null
@@ -1180,6 +2040,26 @@
     "tatoeba_id": null
   },
   {
+    "card_id": "vocab:1164010",
+    "jmdict_seq": 1164010,
+    "word": "一生懸命",
+    "reading": "いっしょうけんめい",
+    "meaning_vi": "hết sức; chăm chỉ; hết mình",
+    "example_ja": null,
+    "example_vi": null,
+    "tatoeba_id": null
+  },
+  {
+    "card_id": "vocab:1165670",
+    "jmdict_seq": 1165670,
+    "word": "いっぱい",
+    "reading": "いっぱい",
+    "meaning_vi": "đầy; nhiều; một cốc (chén)",
+    "example_ja": null,
+    "example_vi": null,
+    "tatoeba_id": null
+  },
+  {
     "card_id": "vocab:1165970",
     "jmdict_seq": 1165970,
     "word": "いちばん",
@@ -1195,6 +2075,16 @@
     "word": "引く",
     "reading": "ひく",
     "meaning_vi": "kéo; chơi (kéo)",
+    "example_ja": null,
+    "example_vi": null,
+    "tatoeba_id": null
+  },
+  {
+    "card_id": "vocab:1169340",
+    "jmdict_seq": 1169340,
+    "word": "引っ越す",
+    "reading": "ひっこす",
+    "meaning_vi": "chuyển nhà",
     "example_ja": null,
     "example_vi": null,
     "tatoeba_id": null
@@ -1225,6 +2115,76 @@
     "word": "雨",
     "reading": "あめ",
     "meaning_vi": "mưa",
+    "example_ja": null,
+    "example_vi": null,
+    "tatoeba_id": null
+  },
+  {
+    "card_id": "vocab:1172230",
+    "jmdict_seq": 1172230,
+    "word": "うかがう",
+    "reading": "うかがう",
+    "meaning_vi": "hỏi; đến thăm; nghe (khiêm nhường ngữ)",
+    "example_ja": null,
+    "example_vi": null,
+    "tatoeba_id": null
+  },
+  {
+    "card_id": "vocab:1172400",
+    "jmdict_seq": 1172400,
+    "word": "嘘",
+    "reading": "うそ",
+    "meaning_vi": "lời nói dối; điều sai sự thật",
+    "example_ja": null,
+    "example_vi": null,
+    "tatoeba_id": null
+  },
+  {
+    "card_id": "vocab:1172660",
+    "jmdict_seq": 1172660,
+    "word": "運ぶ",
+    "reading": "はこぶ",
+    "meaning_vi": "mang; vận chuyển; (công việc) tiến triển",
+    "example_ja": null,
+    "example_vi": null,
+    "tatoeba_id": null
+  },
+  {
+    "card_id": "vocab:1172830",
+    "jmdict_seq": 1172830,
+    "word": "運転",
+    "reading": "うんてん",
+    "meaning_vi": "lái (xe); vận hành",
+    "example_ja": null,
+    "example_vi": null,
+    "tatoeba_id": null
+  },
+  {
+    "card_id": "vocab:1172870",
+    "jmdict_seq": 1172870,
+    "word": "運転手",
+    "reading": "うんてんしゅ",
+    "meaning_vi": "tài xế",
+    "example_ja": null,
+    "example_vi": null,
+    "tatoeba_id": null
+  },
+  {
+    "card_id": "vocab:1172910",
+    "jmdict_seq": 1172910,
+    "word": "運動",
+    "reading": "うんどう",
+    "meaning_vi": "vận động; tập thể dục; phong trào",
+    "example_ja": null,
+    "example_vi": null,
+    "tatoeba_id": null
+  },
+  {
+    "card_id": "vocab:1173100",
+    "jmdict_seq": 1173100,
+    "word": "雲",
+    "reading": "くも",
+    "meaning_vi": "mây",
     "example_ja": null,
     "example_vi": null,
     "tatoeba_id": null
@@ -1290,6 +2250,26 @@
     "tatoeba_id": null
   },
   {
+    "card_id": "vocab:1177820",
+    "jmdict_seq": 1177820,
+    "word": "遠く",
+    "reading": "とおく",
+    "meaning_vi": "nơi xa; xa xôi; từ xa",
+    "example_ja": null,
+    "example_vi": null,
+    "tatoeba_id": null
+  },
+  {
+    "card_id": "vocab:1178450",
+    "jmdict_seq": 1178450,
+    "word": "遠慮",
+    "reading": "えんりょ",
+    "meaning_vi": "giữ ý; khách sáo; kiềm chế (không làm)",
+    "example_ja": null,
+    "example_vi": null,
+    "tatoeba_id": null
+  },
+  {
     "card_id": "vocab:1178590",
     "jmdict_seq": 1178590,
     "word": "鉛筆",
@@ -1305,6 +2285,16 @@
     "word": "汚い",
     "reading": "きたない",
     "meaning_vi": "bẩn; dơ",
+    "example_ja": null,
+    "example_vi": null,
+    "tatoeba_id": null
+  },
+  {
+    "card_id": "vocab:1179005",
+    "jmdict_seq": 1179005,
+    "word": "汚れる",
+    "reading": "よごれる",
+    "meaning_vi": "bị bẩn; dơ",
     "example_ja": null,
     "example_vi": null,
     "tatoeba_id": null
@@ -1350,6 +2340,26 @@
     "tatoeba_id": null
   },
   {
+    "card_id": "vocab:1182620",
+    "jmdict_seq": 1182620,
+    "word": "億",
+    "reading": "おく",
+    "meaning_vi": "trăm triệu",
+    "example_ja": null,
+    "example_vi": null,
+    "tatoeba_id": null
+  },
+  {
+    "card_id": "vocab:1182710",
+    "jmdict_seq": 1182710,
+    "word": "屋上",
+    "reading": "おくじょう",
+    "meaning_vi": "sân thượng; mái nhà",
+    "example_ja": null,
+    "example_vi": null,
+    "tatoeba_id": null
+  },
+  {
     "card_id": "vocab:1183300",
     "jmdict_seq": 1183300,
     "word": "温い",
@@ -1380,6 +2390,26 @@
     "tatoeba_id": null
   },
   {
+    "card_id": "vocab:1184160",
+    "jmdict_seq": 1184160,
+    "word": "下る",
+    "reading": "さがる",
+    "meaning_vi": "đi xuống; (giá) giảm; lùi lại",
+    "example_ja": null,
+    "example_vi": null,
+    "tatoeba_id": null
+  },
+  {
+    "card_id": "vocab:1184170",
+    "jmdict_seq": 1184170,
+    "word": "下げる",
+    "reading": "さげる",
+    "meaning_vi": "hạ xuống; giảm; treo (tha động từ)",
+    "example_ja": null,
+    "example_vi": null,
+    "tatoeba_id": null
+  },
+  {
     "card_id": "vocab:1184270",
     "jmdict_seq": 1184270,
     "word": "ください",
@@ -1390,11 +2420,41 @@
     "tatoeba_id": null
   },
   {
+    "card_id": "vocab:1184280",
+    "jmdict_seq": 1184280,
+    "word": "くださる",
+    "reading": "くださる",
+    "meaning_vi": "cho (kính ngữ); (ai đó) làm giúp",
+    "example_ja": null,
+    "example_vi": null,
+    "tatoeba_id": null
+  },
+  {
     "card_id": "vocab:1185200",
     "jmdict_seq": 1185200,
     "word": "下手",
     "reading": "へた",
     "meaning_vi": "vụng; kém",
+    "example_ja": null,
+    "example_vi": null,
+    "tatoeba_id": null
+  },
+  {
+    "card_id": "vocab:1185290",
+    "jmdict_seq": 1185290,
+    "word": "下宿",
+    "reading": "げしゅく",
+    "meaning_vi": "nhà trọ; ở trọ",
+    "example_ja": null,
+    "example_vi": null,
+    "tatoeba_id": null
+  },
+  {
+    "card_id": "vocab:1185930",
+    "jmdict_seq": 1185930,
+    "word": "下着",
+    "reading": "したぎ",
+    "meaning_vi": "đồ lót",
     "example_ja": null,
     "example_vi": null,
     "tatoeba_id": null
@@ -1450,6 +2510,16 @@
     "tatoeba_id": null
   },
   {
+    "card_id": "vocab:1190860",
+    "jmdict_seq": 1190860,
+    "word": "おかしい",
+    "reading": "おかしい",
+    "meaning_vi": "buồn cười; lạ; kỳ quặc",
+    "example_ja": null,
+    "example_vi": null,
+    "tatoeba_id": null
+  },
+  {
     "card_id": "vocab:1191320",
     "jmdict_seq": 1191320,
     "word": "夏",
@@ -1500,6 +2570,26 @@
     "tatoeba_id": null
   },
   {
+    "card_id": "vocab:1192420",
+    "jmdict_seq": 1192420,
+    "word": "家内",
+    "reading": "かない",
+    "meaning_vi": "vợ (của tôi); trong nhà",
+    "example_ja": null,
+    "example_vi": null,
+    "tatoeba_id": null
+  },
+  {
+    "card_id": "vocab:1192700",
+    "jmdict_seq": 1192700,
+    "word": "科学",
+    "reading": "かがく",
+    "meaning_vi": "khoa học",
+    "example_ja": null,
+    "example_vi": null,
+    "tatoeba_id": null
+  },
+  {
     "card_id": "vocab:1193060",
     "jmdict_seq": 1193060,
     "word": "果物",
@@ -1515,6 +2605,26 @@
     "word": "歌",
     "reading": "うた",
     "meaning_vi": "bài hát; ca khúc; thơ waka",
+    "example_ja": null,
+    "example_vi": null,
+    "tatoeba_id": null
+  },
+  {
+    "card_id": "vocab:1193610",
+    "jmdict_seq": 1193610,
+    "word": "火",
+    "reading": "ひ",
+    "meaning_vi": "lửa",
+    "example_ja": null,
+    "example_vi": null,
+    "tatoeba_id": null
+  },
+  {
+    "card_id": "vocab:1193950",
+    "jmdict_seq": 1193950,
+    "word": "火事",
+    "reading": "かじ",
+    "meaning_vi": "hỏa hoạn; đám cháy",
     "example_ja": null,
     "example_vi": null,
     "tatoeba_id": null
@@ -1540,11 +2650,31 @@
     "tatoeba_id": null
   },
   {
+    "card_id": "vocab:1194660",
+    "jmdict_seq": 1194660,
+    "word": "花見",
+    "reading": "はなみ",
+    "meaning_vi": "ngắm hoa (anh đào)",
+    "example_ja": null,
+    "example_vi": null,
+    "tatoeba_id": null
+  },
+  {
     "card_id": "vocab:1194870",
     "jmdict_seq": 1194870,
     "word": "花瓶",
     "reading": "かびん",
     "meaning_vi": "bình hoa",
+    "example_ja": null,
+    "example_vi": null,
+    "tatoeba_id": null
+  },
+  {
+    "card_id": "vocab:1195140",
+    "jmdict_seq": 1195140,
+    "word": "いじめる",
+    "reading": "いじめる",
+    "meaning_vi": "bắt nạt; trêu chọc; hành hạ",
     "example_ja": null,
     "example_vi": null,
     "tatoeba_id": null
@@ -1560,11 +2690,51 @@
     "tatoeba_id": null
   },
   {
+    "card_id": "vocab:1195840",
+    "jmdict_seq": 1195840,
+    "word": "課長",
+    "reading": "かちょう",
+    "meaning_vi": "trưởng phòng",
+    "example_ja": null,
+    "example_vi": null,
+    "tatoeba_id": null
+  },
+  {
+    "card_id": "vocab:1195970",
+    "jmdict_seq": 1195970,
+    "word": "過ぎる",
+    "reading": "すぎる",
+    "meaning_vi": "đi qua; trôi qua (thời gian); quá (mức)",
+    "example_ja": null,
+    "example_vi": null,
+    "tatoeba_id": null
+  },
+  {
     "card_id": "vocab:1198180",
     "jmdict_seq": 1198180,
     "word": "会う",
     "reading": "あう",
     "meaning_vi": "gặp; gặp gỡ",
+    "example_ja": null,
+    "example_vi": null,
+    "tatoeba_id": null
+  },
+  {
+    "card_id": "vocab:1198360",
+    "jmdict_seq": 1198360,
+    "word": "会議",
+    "reading": "かいぎ",
+    "meaning_vi": "cuộc họp; hội nghị",
+    "example_ja": null,
+    "example_vi": null,
+    "tatoeba_id": null
+  },
+  {
+    "card_id": "vocab:1198380",
+    "jmdict_seq": 1198380,
+    "word": "会議室",
+    "reading": "かいぎしつ",
+    "meaning_vi": "phòng họp",
     "example_ja": null,
     "example_vi": null,
     "tatoeba_id": null
@@ -1580,11 +2750,71 @@
     "tatoeba_id": null
   },
   {
+    "card_id": "vocab:1198660",
+    "jmdict_seq": 1198660,
+    "word": "会場",
+    "reading": "かいじょう",
+    "meaning_vi": "hội trường; địa điểm tổ chức",
+    "example_ja": null,
+    "example_vi": null,
+    "tatoeba_id": null
+  },
+  {
+    "card_id": "vocab:1198880",
+    "jmdict_seq": 1198880,
+    "word": "会話",
+    "reading": "かいわ",
+    "meaning_vi": "hội thoại; trò chuyện",
+    "example_ja": null,
+    "example_vi": null,
+    "tatoeba_id": null
+  },
+  {
+    "card_id": "vocab:1199890",
+    "jmdict_seq": 1199890,
+    "word": "壊す",
+    "reading": "こわす",
+    "meaning_vi": "làm hỏng; đập vỡ; phá (tha động từ)",
+    "example_ja": null,
+    "example_vi": null,
+    "tatoeba_id": null
+  },
+  {
+    "card_id": "vocab:1199900",
+    "jmdict_seq": 1199900,
+    "word": "壊れる",
+    "reading": "こわれる",
+    "meaning_vi": "(bị) hỏng; (bị) vỡ (tự động từ)",
+    "example_ja": null,
+    "example_vi": null,
+    "tatoeba_id": null
+  },
+  {
+    "card_id": "vocab:1200220",
+    "jmdict_seq": 1200220,
+    "word": "けが",
+    "reading": "けが",
+    "meaning_vi": "vết thương; bị thương",
+    "example_ja": null,
+    "example_vi": null,
+    "tatoeba_id": null
+  },
+  {
     "card_id": "vocab:1201190",
     "jmdict_seq": 1201190,
     "word": "海",
     "reading": "うみ",
     "meaning_vi": "biển",
+    "example_ja": null,
+    "example_vi": null,
+    "tatoeba_id": null
+  },
+  {
+    "card_id": "vocab:1201280",
+    "jmdict_seq": 1201280,
+    "word": "海岸",
+    "reading": "かいがん",
+    "meaning_vi": "bờ biển",
     "example_ja": null,
     "example_vi": null,
     "tatoeba_id": null
@@ -1625,6 +2855,16 @@
     "word": "絵",
     "reading": "え",
     "meaning_vi": "bức tranh; tranh vẽ",
+    "example_ja": null,
+    "example_vi": null,
+    "tatoeba_id": null
+  },
+  {
+    "card_id": "vocab:1202440",
+    "jmdict_seq": 1202440,
+    "word": "開く",
+    "reading": "ひらく",
+    "meaning_vi": "mở; nở (hoa); khai mạc",
     "example_ja": null,
     "example_vi": null,
     "tatoeba_id": null
@@ -1740,6 +2980,26 @@
     "tatoeba_id": null
   },
   {
+    "card_id": "vocab:1207250",
+    "jmdict_seq": 1207250,
+    "word": "楽しみ",
+    "reading": "たのしみ",
+    "meaning_vi": "niềm vui; sự mong chờ; thú vui",
+    "example_ja": null,
+    "example_vi": null,
+    "tatoeba_id": null
+  },
+  {
+    "card_id": "vocab:1207270",
+    "jmdict_seq": 1207270,
+    "word": "楽む",
+    "reading": "たのしむ",
+    "meaning_vi": "thưởng thức; vui thích; mong đợi",
+    "example_ja": null,
+    "example_vi": null,
+    "tatoeba_id": null
+  },
+  {
     "card_id": "vocab:1207590",
     "jmdict_seq": 1207590,
     "word": "かかる",
@@ -1760,6 +3020,26 @@
     "tatoeba_id": null
   },
   {
+    "card_id": "vocab:1208020",
+    "jmdict_seq": 1208020,
+    "word": "割れる",
+    "reading": "われる",
+    "meaning_vi": "vỡ; nứt; (ý kiến) chia rẽ",
+    "example_ja": null,
+    "example_vi": null,
+    "tatoeba_id": null
+  },
+  {
+    "card_id": "vocab:1208640",
+    "jmdict_seq": 1208640,
+    "word": "滑る",
+    "reading": "すべる",
+    "meaning_vi": "trượt; lướt; trơn",
+    "example_ja": null,
+    "example_vi": null,
+    "tatoeba_id": null
+  },
+  {
     "card_id": "vocab:1208910",
     "jmdict_seq": 1208910,
     "word": "かばん",
@@ -1770,11 +3050,41 @@
     "tatoeba_id": null
   },
   {
+    "card_id": "vocab:1209240",
+    "jmdict_seq": 1209240,
+    "word": "噛む",
+    "reading": "かむ",
+    "meaning_vi": "cắn; nhai",
+    "example_ja": null,
+    "example_vi": null,
+    "tatoeba_id": null
+  },
+  {
+    "card_id": "vocab:1209650",
+    "jmdict_seq": 1209650,
+    "word": "乾く",
+    "reading": "かわく",
+    "meaning_vi": "khô; khô ráo",
+    "example_ja": null,
+    "example_vi": null,
+    "tatoeba_id": null
+  },
+  {
     "card_id": "vocab:1210360",
     "jmdict_seq": 1210360,
     "word": "寒い",
     "reading": "さむい",
     "meaning_vi": "lạnh (thời tiết)",
+    "example_ja": null,
+    "example_vi": null,
+    "tatoeba_id": null
+  },
+  {
+    "card_id": "vocab:1212670",
+    "jmdict_seq": 1212670,
+    "word": "慣れる",
+    "reading": "なれる",
+    "meaning_vi": "quen; quen với",
     "example_ja": null,
     "example_vi": null,
     "tatoeba_id": null
@@ -1800,11 +3110,121 @@
     "tatoeba_id": null
   },
   {
+    "card_id": "vocab:1213870",
+    "jmdict_seq": 1213870,
+    "word": "看護婦",
+    "reading": "かんごふ",
+    "meaning_vi": "nữ y tá",
+    "example_ja": null,
+    "example_vi": null,
+    "tatoeba_id": null
+  },
+  {
+    "card_id": "vocab:1214330",
+    "jmdict_seq": 1214330,
+    "word": "簡単",
+    "reading": "かんたん",
+    "meaning_vi": "đơn giản; dễ; ngắn gọn",
+    "example_ja": null,
+    "example_vi": null,
+    "tatoeba_id": null
+  },
+  {
+    "card_id": "vocab:1215230",
+    "jmdict_seq": 1215230,
+    "word": "間",
+    "reading": "あいだ",
+    "meaning_vi": "khoảng giữa; trong lúc; khoảng cách",
+    "example_ja": null,
+    "example_vi": null,
+    "tatoeba_id": null
+  },
+  {
+    "card_id": "vocab:1215260",
+    "jmdict_seq": 1215260,
+    "word": "間に合う",
+    "reading": "まにあう",
+    "meaning_vi": "kịp; đủ dùng",
+    "example_ja": null,
+    "example_vi": null,
+    "tatoeba_id": null
+  },
+  {
+    "card_id": "vocab:1215330",
+    "jmdict_seq": 1215330,
+    "word": "間違える",
+    "reading": "まちがえる",
+    "meaning_vi": "nhầm; làm sai; nhầm lẫn",
+    "example_ja": null,
+    "example_vi": null,
+    "tatoeba_id": null
+  },
+  {
+    "card_id": "vocab:1215810",
+    "jmdict_seq": 1215810,
+    "word": "関係",
+    "reading": "かんけい",
+    "meaning_vi": "quan hệ; liên quan; mối liên hệ",
+    "example_ja": null,
+    "example_vi": null,
+    "tatoeba_id": null
+  },
+  {
+    "card_id": "vocab:1217070",
+    "jmdict_seq": 1217070,
+    "word": "おもちゃ",
+    "reading": "おもちゃ",
+    "meaning_vi": "đồ chơi",
+    "example_ja": null,
+    "example_vi": null,
+    "tatoeba_id": null
+  },
+  {
     "card_id": "vocab:1218380",
     "jmdict_seq": 1218380,
     "word": "危ない",
     "reading": "あぶない",
     "meaning_vi": "nguy hiểm",
+    "example_ja": null,
+    "example_vi": null,
+    "tatoeba_id": null
+  },
+  {
+    "card_id": "vocab:1218560",
+    "jmdict_seq": 1218560,
+    "word": "危険",
+    "reading": "きけん",
+    "meaning_vi": "nguy hiểm",
+    "example_ja": null,
+    "example_vi": null,
+    "tatoeba_id": null
+  },
+  {
+    "card_id": "vocab:1218760",
+    "jmdict_seq": 1218760,
+    "word": "喜ぶ",
+    "reading": "よろこぶ",
+    "meaning_vi": "vui mừng; mừng",
+    "example_ja": null,
+    "example_vi": null,
+    "tatoeba_id": null
+  },
+  {
+    "card_id": "vocab:1219510",
+    "jmdict_seq": 1219510,
+    "word": "うれしい",
+    "reading": "うれしい",
+    "meaning_vi": "vui; vui mừng",
+    "example_ja": null,
+    "example_vi": null,
+    "tatoeba_id": null
+  },
+  {
+    "card_id": "vocab:1219680",
+    "jmdict_seq": 1219680,
+    "word": "寄る",
+    "reading": "よる",
+    "meaning_vi": "ghé qua; lại gần; tụ tập",
     "example_ja": null,
     "example_vi": null,
     "tatoeba_id": null
@@ -1840,11 +3260,91 @@
     "tatoeba_id": null
   },
   {
+    "card_id": "vocab:1220800",
+    "jmdict_seq": 1220800,
+    "word": "機会",
+    "reading": "きかい",
+    "meaning_vi": "cơ hội; dịp",
+    "example_ja": null,
+    "example_vi": null,
+    "tatoeba_id": null
+  },
+  {
+    "card_id": "vocab:1221250",
+    "jmdict_seq": 1221250,
+    "word": "帰り",
+    "reading": "かえり",
+    "meaning_vi": "sự trở về; lúc về",
+    "example_ja": null,
+    "example_vi": null,
+    "tatoeba_id": null
+  },
+  {
     "card_id": "vocab:1221270",
     "jmdict_seq": 1221270,
     "word": "帰る",
     "reading": "かえる",
     "meaning_vi": "về; trở về",
+    "example_ja": null,
+    "example_vi": null,
+    "tatoeba_id": null
+  },
+  {
+    "card_id": "vocab:1221520",
+    "jmdict_seq": 1221520,
+    "word": "気",
+    "reading": "き",
+    "meaning_vi": "tâm trí; tinh thần; ý định",
+    "example_ja": null,
+    "example_vi": null,
+    "tatoeba_id": null
+  },
+  {
+    "card_id": "vocab:1222590",
+    "jmdict_seq": 1222590,
+    "word": "気分",
+    "reading": "きぶん",
+    "meaning_vi": "tâm trạng; cảm giác",
+    "example_ja": null,
+    "example_vi": null,
+    "tatoeba_id": null
+  },
+  {
+    "card_id": "vocab:1222700",
+    "jmdict_seq": 1222700,
+    "word": "汽車",
+    "reading": "きしゃ",
+    "meaning_vi": "tàu hỏa; tàu hơi nước",
+    "example_ja": null,
+    "example_vi": null,
+    "tatoeba_id": null
+  },
+  {
+    "card_id": "vocab:1222770",
+    "jmdict_seq": 1222770,
+    "word": "祈る",
+    "reading": "いのる",
+    "meaning_vi": "cầu nguyện; mong ước",
+    "example_ja": null,
+    "example_vi": null,
+    "tatoeba_id": null
+  },
+  {
+    "card_id": "vocab:1222840",
+    "jmdict_seq": 1222840,
+    "word": "季節",
+    "reading": "きせつ",
+    "meaning_vi": "mùa; mùa trong năm",
+    "example_ja": null,
+    "example_vi": null,
+    "tatoeba_id": null
+  },
+  {
+    "card_id": "vocab:1223021",
+    "jmdict_seq": 1223021,
+    "word": "規則",
+    "reading": "きそく",
+    "meaning_vi": "quy tắc; quy định",
     "example_ja": null,
     "example_vi": null,
     "tatoeba_id": null
@@ -1870,11 +3370,71 @@
     "tatoeba_id": null
   },
   {
+    "card_id": "vocab:1223660",
+    "jmdict_seq": 1223660,
+    "word": "起す",
+    "reading": "おこす",
+    "meaning_vi": "đánh thức; dựng dậy; gây ra",
+    "example_ja": null,
+    "example_vi": null,
+    "tatoeba_id": null
+  },
+  {
+    "card_id": "vocab:1224880",
+    "jmdict_seq": 1224880,
+    "word": "よろしい",
+    "reading": "よろしい",
+    "meaning_vi": "được; tốt; được thôi (lịch sự)",
+    "example_ja": null,
+    "example_vi": null,
+    "tatoeba_id": null
+  },
+  {
+    "card_id": "vocab:1225130",
+    "jmdict_seq": 1225130,
+    "word": "技術",
+    "reading": "ぎじゅつ",
+    "meaning_vi": "kỹ thuật; công nghệ",
+    "example_ja": null,
+    "example_vi": null,
+    "tatoeba_id": null
+  },
+  {
+    "card_id": "vocab:1226360",
+    "jmdict_seq": 1226360,
+    "word": "びっくり",
+    "reading": "びっくり",
+    "meaning_vi": "ngạc nhiên; giật mình; hết hồn",
+    "example_ja": null,
+    "example_vi": null,
+    "tatoeba_id": null
+  },
+  {
     "card_id": "vocab:1226440",
     "jmdict_seq": 1226440,
     "word": "喫茶店",
     "reading": "きっさてん",
     "meaning_vi": "quán cà phê",
+    "example_ja": null,
+    "example_vi": null,
+    "tatoeba_id": null
+  },
+  {
+    "card_id": "vocab:1226630",
+    "jmdict_seq": 1226630,
+    "word": "客",
+    "reading": "きゃく",
+    "meaning_vi": "khách; khách hàng",
+    "example_ja": null,
+    "example_vi": null,
+    "tatoeba_id": null
+  },
+  {
+    "card_id": "vocab:1227370",
+    "jmdict_seq": 1227370,
+    "word": "久しぶり",
+    "reading": "ひさしぶり",
+    "meaning_vi": "lâu rồi mới; lâu ngày không gặp",
     "example_ja": null,
     "example_vi": null,
     "tatoeba_id": null
@@ -1910,6 +3470,46 @@
     "tatoeba_id": null
   },
   {
+    "card_id": "vocab:1228560",
+    "jmdict_seq": 1228560,
+    "word": "急",
+    "reading": "きゅう",
+    "meaning_vi": "đột ngột; gấp; dốc",
+    "example_ja": null,
+    "example_vi": null,
+    "tatoeba_id": null
+  },
+  {
+    "card_id": "vocab:1228650",
+    "jmdict_seq": 1228650,
+    "word": "急ぐ",
+    "reading": "いそぐ",
+    "meaning_vi": "vội; khẩn trương",
+    "example_ja": null,
+    "example_vi": null,
+    "tatoeba_id": null
+  },
+  {
+    "card_id": "vocab:1228690",
+    "jmdict_seq": 1228690,
+    "word": "急行",
+    "reading": "きゅうこう",
+    "meaning_vi": "tàu nhanh; đi gấp",
+    "example_ja": null,
+    "example_vi": null,
+    "tatoeba_id": null
+  },
+  {
+    "card_id": "vocab:1229840",
+    "jmdict_seq": 1229840,
+    "word": "泣く",
+    "reading": "なく",
+    "meaning_vi": "khóc",
+    "example_ja": null,
+    "example_vi": null,
+    "tatoeba_id": null
+  },
+  {
     "card_id": "vocab:1231580",
     "jmdict_seq": 1231580,
     "word": "牛肉",
@@ -1940,6 +3540,16 @@
     "tatoeba_id": null
   },
   {
+    "card_id": "vocab:1234140",
+    "jmdict_seq": 1234140,
+    "word": "競争",
+    "reading": "きょうそう",
+    "meaning_vi": "cạnh tranh; thi đua",
+    "example_ja": null,
+    "example_vi": null,
+    "tatoeba_id": null
+  },
+  {
     "card_id": "vocab:1236070",
     "jmdict_seq": 1236070,
     "word": "強い",
@@ -1955,6 +3565,26 @@
     "word": "教える",
     "reading": "おしえる",
     "meaning_vi": "dạy; chỉ cho biết",
+    "example_ja": null,
+    "example_vi": null,
+    "tatoeba_id": null
+  },
+  {
+    "card_id": "vocab:1236950",
+    "jmdict_seq": 1236950,
+    "word": "教育",
+    "reading": "きょういく",
+    "meaning_vi": "giáo dục; đào tạo",
+    "example_ja": null,
+    "example_vi": null,
+    "tatoeba_id": null
+  },
+  {
+    "card_id": "vocab:1237030",
+    "jmdict_seq": 1237030,
+    "word": "教会",
+    "reading": "きょうかい",
+    "meaning_vi": "nhà thờ",
     "example_ja": null,
     "example_vi": null,
     "tatoeba_id": null
@@ -1985,6 +3615,46 @@
     "word": "狭い",
     "reading": "せまい",
     "meaning_vi": "hẹp; chật",
+    "example_ja": null,
+    "example_vi": null,
+    "tatoeba_id": null
+  },
+  {
+    "card_id": "vocab:1238410",
+    "jmdict_seq": 1238410,
+    "word": "興味",
+    "reading": "きょうみ",
+    "meaning_vi": "hứng thú; sự quan tâm",
+    "example_ja": null,
+    "example_vi": null,
+    "tatoeba_id": null
+  },
+  {
+    "card_id": "vocab:1238550",
+    "jmdict_seq": 1238550,
+    "word": "鏡",
+    "reading": "かがみ",
+    "meaning_vi": "gương",
+    "example_ja": null,
+    "example_vi": null,
+    "tatoeba_id": null
+  },
+  {
+    "card_id": "vocab:1238680",
+    "jmdict_seq": 1238680,
+    "word": "驚く",
+    "reading": "おどろく",
+    "meaning_vi": "ngạc nhiên; giật mình",
+    "example_ja": null,
+    "example_vi": null,
+    "tatoeba_id": null
+  },
+  {
+    "card_id": "vocab:1238840",
+    "jmdict_seq": 1238840,
+    "word": "おっしゃる",
+    "reading": "おっしゃる",
+    "meaning_vi": "nói (kính ngữ)",
     "example_ja": null,
     "example_vi": null,
     "tatoeba_id": null
@@ -2030,6 +3700,16 @@
     "tatoeba_id": null
   },
   {
+    "card_id": "vocab:1242350",
+    "jmdict_seq": 1242350,
+    "word": "近所",
+    "reading": "きんじょ",
+    "meaning_vi": "khu vực lân cận; hàng xóm",
+    "example_ja": null,
+    "example_vi": null,
+    "tatoeba_id": null
+  },
+  {
     "card_id": "vocab:1243320",
     "jmdict_seq": 1243320,
     "word": "金曜日",
@@ -2070,11 +3750,51 @@
     "tatoeba_id": null
   },
   {
+    "card_id": "vocab:1244310",
+    "jmdict_seq": 1244310,
+    "word": "苦い",
+    "reading": "にがい",
+    "meaning_vi": "đắng; cay đắng",
+    "example_ja": null,
+    "example_vi": null,
+    "tatoeba_id": null
+  },
+  {
     "card_id": "vocab:1245290",
     "jmdict_seq": 1245290,
     "word": "空",
     "reading": "そら",
     "meaning_vi": "bầu trời; không trung",
+    "example_ja": null,
+    "example_vi": null,
+    "tatoeba_id": null
+  },
+  {
+    "card_id": "vocab:1245470",
+    "jmdict_seq": 1245470,
+    "word": "空気",
+    "reading": "くうき",
+    "meaning_vi": "không khí; bầu không khí",
+    "example_ja": null,
+    "example_vi": null,
+    "tatoeba_id": null
+  },
+  {
+    "card_id": "vocab:1245570",
+    "jmdict_seq": 1245570,
+    "word": "空港",
+    "reading": "くうこう",
+    "meaning_vi": "sân bay",
+    "example_ja": null,
+    "example_vi": null,
+    "tatoeba_id": null
+  },
+  {
+    "card_id": "vocab:1246440",
+    "jmdict_seq": 1246440,
+    "word": "隅",
+    "reading": "すみ",
+    "meaning_vi": "góc; xó",
     "example_ja": null,
     "example_vi": null,
     "tatoeba_id": null
@@ -2100,6 +3820,26 @@
     "tatoeba_id": null
   },
   {
+    "card_id": "vocab:1247250",
+    "jmdict_seq": 1247250,
+    "word": "君",
+    "reading": "きみ",
+    "meaning_vi": "cậu; bạn (cách gọi thân mật)",
+    "example_ja": null,
+    "example_vi": null,
+    "tatoeba_id": null
+  },
+  {
+    "card_id": "vocab:1247260",
+    "jmdict_seq": 1247260,
+    "word": "君",
+    "reading": "くん",
+    "meaning_vi": "-kun (hậu tố gọi nam giới hoặc người ít tuổi hơn)",
+    "example_ja": null,
+    "example_vi": null,
+    "tatoeba_id": null
+  },
+  {
     "card_id": "vocab:1249900",
     "jmdict_seq": 1249900,
     "word": "兄",
@@ -2120,11 +3860,71 @@
     "tatoeba_id": null
   },
   {
+    "card_id": "vocab:1250220",
+    "jmdict_seq": 1250220,
+    "word": "形",
+    "reading": "かたち",
+    "meaning_vi": "hình dạng; hình thức; dáng vẻ",
+    "example_ja": null,
+    "example_vi": null,
+    "tatoeba_id": null
+  },
+  {
+    "card_id": "vocab:1250870",
+    "jmdict_seq": 1250870,
+    "word": "景色",
+    "reading": "けしき",
+    "meaning_vi": "phong cảnh; cảnh quan",
+    "example_ja": null,
+    "example_vi": null,
+    "tatoeba_id": null
+  },
+  {
+    "card_id": "vocab:1251270",
+    "jmdict_seq": 1251270,
+    "word": "経験",
+    "reading": "けいけん",
+    "meaning_vi": "kinh nghiệm; trải nghiệm",
+    "example_ja": null,
+    "example_vi": null,
+    "tatoeba_id": null
+  },
+  {
+    "card_id": "vocab:1251320",
+    "jmdict_seq": 1251320,
+    "word": "経済",
+    "reading": "けいざい",
+    "meaning_vi": "kinh tế; tài chính",
+    "example_ja": null,
+    "example_vi": null,
+    "tatoeba_id": null
+  },
+  {
+    "card_id": "vocab:1252090",
+    "jmdict_seq": 1252090,
+    "word": "計画",
+    "reading": "けいかく",
+    "meaning_vi": "kế hoạch; dự án",
+    "example_ja": null,
+    "example_vi": null,
+    "tatoeba_id": null
+  },
+  {
     "card_id": "vocab:1252330",
     "jmdict_seq": 1252330,
     "word": "警官",
     "reading": "けいかん",
     "meaning_vi": "cảnh sát",
+    "example_ja": null,
+    "example_vi": null,
+    "tatoeba_id": null
+  },
+  {
+    "card_id": "vocab:1252390",
+    "jmdict_seq": 1252390,
+    "word": "警察",
+    "reading": "けいさつ",
+    "meaning_vi": "cảnh sát; đồn cảnh sát",
     "example_ja": null,
     "example_vi": null,
     "tatoeba_id": null
@@ -2150,6 +3950,36 @@
     "tatoeba_id": null
   },
   {
+    "card_id": "vocab:1253190",
+    "jmdict_seq": 1253190,
+    "word": "迎える",
+    "reading": "むかえる",
+    "meaning_vi": "đón; chào đón; đón nhận",
+    "example_ja": null,
+    "example_vi": null,
+    "tatoeba_id": null
+  },
+  {
+    "card_id": "vocab:1254130",
+    "jmdict_seq": 1254130,
+    "word": "決して",
+    "reading": "けっして",
+    "meaning_vi": "tuyệt đối (không); không bao giờ",
+    "example_ja": null,
+    "example_vi": null,
+    "tatoeba_id": null
+  },
+  {
+    "card_id": "vocab:1254180",
+    "jmdict_seq": 1254180,
+    "word": "決める",
+    "reading": "きめる",
+    "meaning_vi": "quyết định; chọn; định",
+    "example_ja": null,
+    "example_vi": null,
+    "tatoeba_id": null
+  },
+  {
     "card_id": "vocab:1254760",
     "jmdict_seq": 1254760,
     "word": "結構",
@@ -2170,6 +4000,16 @@
     "tatoeba_id": null
   },
   {
+    "card_id": "vocab:1255060",
+    "jmdict_seq": 1255060,
+    "word": "血",
+    "reading": "ち",
+    "meaning_vi": "máu; huyết thống",
+    "example_ja": null,
+    "example_vi": null,
+    "tatoeba_id": null
+  },
+  {
     "card_id": "vocab:1255890",
     "jmdict_seq": 1255890,
     "word": "月曜日",
@@ -2180,11 +4020,41 @@
     "tatoeba_id": null
   },
   {
+    "card_id": "vocab:1257040",
+    "jmdict_seq": 1257040,
+    "word": "けんか",
+    "reading": "けんか",
+    "meaning_vi": "cãi nhau; đánh nhau; cuộc ẩu đả",
+    "example_ja": null,
+    "example_vi": null,
+    "tatoeba_id": null
+  },
+  {
+    "card_id": "vocab:1257110",
+    "jmdict_seq": 1257110,
+    "word": "固い",
+    "reading": "かたい",
+    "meaning_vi": "cứng; rắn; chắc",
+    "example_ja": null,
+    "example_vi": null,
+    "tatoeba_id": null
+  },
+  {
     "card_id": "vocab:1257240",
     "jmdict_seq": 1257240,
     "word": "嫌い",
     "reading": "きらい",
     "meaning_vi": "ghét; không thích",
+    "example_ja": null,
+    "example_vi": null,
+    "tatoeba_id": null
+  },
+  {
+    "card_id": "vocab:1257330",
+    "jmdict_seq": 1257330,
+    "word": "建てる",
+    "reading": "たてる",
+    "meaning_vi": "xây; xây dựng",
     "example_ja": null,
     "example_vi": null,
     "tatoeba_id": null
@@ -2210,6 +4080,46 @@
     "tatoeba_id": null
   },
   {
+    "card_id": "vocab:1258520",
+    "jmdict_seq": 1258520,
+    "word": "研究",
+    "reading": "けんきゅう",
+    "meaning_vi": "nghiên cứu",
+    "example_ja": null,
+    "example_vi": null,
+    "tatoeba_id": null
+  },
+  {
+    "card_id": "vocab:1258570",
+    "jmdict_seq": 1258570,
+    "word": "研究室",
+    "reading": "けんきゅうしつ",
+    "meaning_vi": "phòng nghiên cứu; phòng thí nghiệm",
+    "example_ja": null,
+    "example_vi": null,
+    "tatoeba_id": null
+  },
+  {
+    "card_id": "vocab:1258710",
+    "jmdict_seq": 1258710,
+    "word": "絹",
+    "reading": "きぬ",
+    "meaning_vi": "lụa; tơ",
+    "example_ja": null,
+    "example_vi": null,
+    "tatoeba_id": null
+  },
+  {
+    "card_id": "vocab:1259140",
+    "jmdict_seq": 1259140,
+    "word": "見える",
+    "reading": "みえる",
+    "meaning_vi": "thấy được; có thể nhìn thấy; trông có vẻ",
+    "example_ja": null,
+    "example_vi": null,
+    "tatoeba_id": null
+  },
+  {
     "card_id": "vocab:1259210",
     "jmdict_seq": 1259210,
     "word": "見せる",
@@ -2230,6 +4140,16 @@
     "tatoeba_id": null
   },
   {
+    "card_id": "vocab:1260000",
+    "jmdict_seq": 1260000,
+    "word": "見物",
+    "reading": "けんぶつ",
+    "meaning_vi": "tham quan; xem; ngắm",
+    "example_ja": null,
+    "example_vi": null,
+    "tatoeba_id": null
+  },
+  {
     "card_id": "vocab:1260490",
     "jmdict_seq": 1260490,
     "word": "かぎ",
@@ -2245,6 +4165,26 @@
     "word": "元気",
     "reading": "げんき",
     "meaning_vi": "khỏe; khỏe mạnh; sôi nổi",
+    "example_ja": null,
+    "example_vi": null,
+    "tatoeba_id": null
+  },
+  {
+    "card_id": "vocab:1261190",
+    "jmdict_seq": 1261190,
+    "word": "原因",
+    "reading": "げんいん",
+    "meaning_vi": "nguyên nhân",
+    "example_ja": null,
+    "example_vi": null,
+    "tatoeba_id": null
+  },
+  {
+    "card_id": "vocab:1262530",
+    "jmdict_seq": 1262530,
+    "word": "厳しい",
+    "reading": "きびしい",
+    "meaning_vi": "nghiêm khắc; khắc nghiệt; gay gắt",
     "example_ja": null,
     "example_vi": null,
     "tatoeba_id": null
@@ -2300,6 +4240,26 @@
     "tatoeba_id": null
   },
   {
+    "card_id": "vocab:1267180",
+    "jmdict_seq": 1267180,
+    "word": "故障",
+    "reading": "こしょう",
+    "meaning_vi": "hỏng; sự cố; trục trặc",
+    "example_ja": null,
+    "example_vi": null,
+    "tatoeba_id": null
+  },
+  {
+    "card_id": "vocab:1267280",
+    "jmdict_seq": 1267280,
+    "word": "湖",
+    "reading": "みずうみ",
+    "meaning_vi": "hồ",
+    "example_ja": null,
+    "example_vi": null,
+    "tatoeba_id": null
+  },
+  {
     "card_id": "vocab:1268060",
     "jmdict_seq": 1268060,
     "word": "五",
@@ -2350,6 +4310,16 @@
     "tatoeba_id": null
   },
   {
+    "card_id": "vocab:1269130",
+    "jmdict_seq": 1269130,
+    "word": "くれる",
+    "reading": "くれる",
+    "meaning_vi": "cho (tôi); làm giúp (tôi)",
+    "example_ja": null,
+    "example_vi": null,
+    "tatoeba_id": null
+  },
+  {
     "card_id": "vocab:1269320",
     "jmdict_seq": 1269320,
     "word": "後",
@@ -2370,11 +4340,51 @@
     "tatoeba_id": null
   },
   {
+    "card_id": "vocab:1270390",
+    "jmdict_seq": 1270390,
+    "word": "御主人",
+    "reading": "ごしゅじん",
+    "meaning_vi": "chồng (của người khác)",
+    "example_ja": null,
+    "example_vi": null,
+    "tatoeba_id": null
+  },
+  {
+    "card_id": "vocab:1270550",
+    "jmdict_seq": 1270550,
+    "word": "おつり",
+    "reading": "おつり",
+    "meaning_vi": "tiền thối; tiền thừa",
+    "example_ja": null,
+    "example_vi": null,
+    "tatoeba_id": null
+  },
+  {
     "card_id": "vocab:1270590",
     "jmdict_seq": 1270590,
     "word": "御飯",
     "reading": "ごはん",
     "meaning_vi": "cơm; bữa ăn",
+    "example_ja": null,
+    "example_vi": null,
+    "tatoeba_id": null
+  },
+  {
+    "card_id": "vocab:1270810",
+    "jmdict_seq": 1270810,
+    "word": "お礼",
+    "reading": "おれい",
+    "meaning_vi": "lời cảm ơn; sự cảm tạ",
+    "example_ja": null,
+    "example_vi": null,
+    "tatoeba_id": null
+  },
+  {
+    "card_id": "vocab:1272280",
+    "jmdict_seq": 1272280,
+    "word": "交通",
+    "reading": "こうつう",
+    "meaning_vi": "giao thông",
     "example_ja": null,
     "example_vi": null,
     "tatoeba_id": null
@@ -2390,11 +4400,41 @@
     "tatoeba_id": null
   },
   {
+    "card_id": "vocab:1272780",
+    "jmdict_seq": 1272780,
+    "word": "光",
+    "reading": "ひかり",
+    "meaning_vi": "ánh sáng; tia sáng; hy vọng",
+    "example_ja": null,
+    "example_vi": null,
+    "tatoeba_id": null
+  },
+  {
+    "card_id": "vocab:1272820",
+    "jmdict_seq": 1272820,
+    "word": "光る",
+    "reading": "ひかる",
+    "meaning_vi": "sáng; tỏa sáng; lấp lánh",
+    "example_ja": null,
+    "example_vi": null,
+    "tatoeba_id": null
+  },
+  {
     "card_id": "vocab:1273270",
     "jmdict_seq": 1273270,
     "word": "公園",
     "reading": "こうえん",
     "meaning_vi": "công viên",
+    "example_ja": null,
+    "example_vi": null,
+    "tatoeba_id": null
+  },
+  {
+    "card_id": "vocab:1274820",
+    "jmdict_seq": 1274820,
+    "word": "公務員",
+    "reading": "こうむいん",
+    "meaning_vi": "công chức; viên chức nhà nước",
     "example_ja": null,
     "example_vi": null,
     "tatoeba_id": null
@@ -2440,6 +4480,16 @@
     "tatoeba_id": null
   },
   {
+    "card_id": "vocab:1278040",
+    "jmdict_seq": 1278040,
+    "word": "工業",
+    "reading": "こうぎょう",
+    "meaning_vi": "công nghiệp",
+    "example_ja": null,
+    "example_vi": null,
+    "tatoeba_id": null
+  },
+  {
     "card_id": "vocab:1278410",
     "jmdict_seq": 1278410,
     "word": "広い",
@@ -2450,11 +4500,91 @@
     "tatoeba_id": null
   },
   {
+    "card_id": "vocab:1279590",
+    "jmdict_seq": 1279590,
+    "word": "校長",
+    "reading": "こうちょう",
+    "meaning_vi": "hiệu trưởng",
+    "example_ja": null,
+    "example_vi": null,
+    "tatoeba_id": null
+  },
+  {
+    "card_id": "vocab:1279680",
+    "jmdict_seq": 1279680,
+    "word": "かまう",
+    "reading": "かまう",
+    "meaning_vi": "bận tâm; để ý; chăm sóc",
+    "example_ja": null,
+    "example_vi": null,
+    "tatoeba_id": null
+  },
+  {
+    "card_id": "vocab:1279990",
+    "jmdict_seq": 1279990,
+    "word": "港",
+    "reading": "みなと",
+    "meaning_vi": "cảng",
+    "example_ja": null,
+    "example_vi": null,
+    "tatoeba_id": null
+  },
+  {
     "card_id": "vocab:1280770",
     "jmdict_seq": 1280770,
     "word": "紅茶",
     "reading": "こうちゃ",
     "meaning_vi": "hồng trà; trà đen",
+    "example_ja": null,
+    "example_vi": null,
+    "tatoeba_id": null
+  },
+  {
+    "card_id": "vocab:1281020",
+    "jmdict_seq": 1281020,
+    "word": "考える",
+    "reading": "かんがえる",
+    "meaning_vi": "nghĩ; suy nghĩ; xem xét",
+    "example_ja": null,
+    "example_vi": null,
+    "tatoeba_id": null
+  },
+  {
+    "card_id": "vocab:1282260",
+    "jmdict_seq": 1282260,
+    "word": "講義",
+    "reading": "こうぎ",
+    "meaning_vi": "bài giảng",
+    "example_ja": null,
+    "example_vi": null,
+    "tatoeba_id": null
+  },
+  {
+    "card_id": "vocab:1282340",
+    "jmdict_seq": 1282340,
+    "word": "講堂",
+    "reading": "こうどう",
+    "meaning_vi": "giảng đường; hội trường",
+    "example_ja": null,
+    "example_vi": null,
+    "tatoeba_id": null
+  },
+  {
+    "card_id": "vocab:1282490",
+    "jmdict_seq": 1282490,
+    "word": "郊外",
+    "reading": "こうがい",
+    "meaning_vi": "ngoại ô",
+    "example_ja": null,
+    "example_vi": null,
+    "tatoeba_id": null
+  },
+  {
+    "card_id": "vocab:1282770",
+    "jmdict_seq": 1282770,
+    "word": "降り出す",
+    "reading": "ふりだす",
+    "meaning_vi": "bắt đầu rơi (mưa/tuyết)",
     "example_ja": null,
     "example_vi": null,
     "tatoeba_id": null
@@ -2475,6 +4605,56 @@
     "word": "高い",
     "reading": "たかい",
     "meaning_vi": "cao; đắt",
+    "example_ja": null,
+    "example_vi": null,
+    "tatoeba_id": null
+  },
+  {
+    "card_id": "vocab:1283500",
+    "jmdict_seq": 1283500,
+    "word": "高校",
+    "reading": "こうこう",
+    "meaning_vi": "trường cấp ba; trung học phổ thông",
+    "example_ja": null,
+    "example_vi": null,
+    "tatoeba_id": null
+  },
+  {
+    "card_id": "vocab:1283510",
+    "jmdict_seq": 1283510,
+    "word": "高校生",
+    "reading": "こうこうせい",
+    "meaning_vi": "học sinh cấp ba",
+    "example_ja": null,
+    "example_vi": null,
+    "tatoeba_id": null
+  },
+  {
+    "card_id": "vocab:1283860",
+    "jmdict_seq": 1283860,
+    "word": "高等学校",
+    "reading": "こうとうがっこう",
+    "meaning_vi": "trường cấp ba; trung học phổ thông",
+    "example_ja": null,
+    "example_vi": null,
+    "tatoeba_id": null
+  },
+  {
+    "card_id": "vocab:1284430",
+    "jmdict_seq": 1284430,
+    "word": "合う",
+    "reading": "あう",
+    "meaning_vi": "khớp; hợp; đúng",
+    "example_ja": null,
+    "example_vi": null,
+    "tatoeba_id": null
+  },
+  {
+    "card_id": "vocab:1286400",
+    "jmdict_seq": 1286400,
+    "word": "国際",
+    "reading": "こくさい",
+    "meaning_vi": "quốc tế",
     "example_ja": null,
     "example_vi": null,
     "tatoeba_id": null
@@ -2540,10 +4720,30 @@
     "tatoeba_id": null
   },
   {
+    "card_id": "vocab:1289370",
+    "jmdict_seq": 1289370,
+    "word": "今度",
+    "reading": "こんど",
+    "meaning_vi": "lần này; lần sau; dạo gần đây",
+    "example_ja": null,
+    "example_vi": null,
+    "tatoeba_id": null
+  },
+  {
     "card_id": "vocab:1289470",
     "jmdict_seq": 1289470,
     "word": "今晩",
     "reading": "こんばん",
+    "meaning_vi": "tối nay",
+    "example_ja": null,
+    "example_vi": null,
+    "tatoeba_id": null
+  },
+  {
+    "card_id": "vocab:1289520",
+    "jmdict_seq": 1289520,
+    "word": "今夜",
+    "reading": "こんや",
     "meaning_vi": "tối nay",
     "example_ja": null,
     "example_vi": null,
@@ -2570,11 +4770,31 @@
     "tatoeba_id": null
   },
   {
+    "card_id": "vocab:1291270",
+    "jmdict_seq": 1291270,
+    "word": "差し上げる",
+    "reading": "さしあげる",
+    "meaning_vi": "biếu; tặng (khiêm nhường); nâng lên",
+    "example_ja": null,
+    "example_vi": null,
+    "tatoeba_id": null
+  },
+  {
     "card_id": "vocab:1291330",
     "jmdict_seq": 1291330,
     "word": "差す",
     "reading": "さす",
     "meaning_vi": "chiếu (nắng); giương (ô); ánh lên",
+    "example_ja": null,
+    "example_vi": null,
+    "tatoeba_id": null
+  },
+  {
+    "card_id": "vocab:1291500",
+    "jmdict_seq": 1291500,
+    "word": "砂",
+    "reading": "すな",
+    "meaning_vi": "cát",
     "example_ja": null,
     "example_vi": null,
     "tatoeba_id": null
@@ -2600,6 +4820,26 @@
     "tatoeba_id": null
   },
   {
+    "card_id": "vocab:1293640",
+    "jmdict_seq": 1293640,
+    "word": "さ来月",
+    "reading": "さらいげつ",
+    "meaning_vi": "tháng sau nữa",
+    "example_ja": null,
+    "example_vi": null,
+    "tatoeba_id": null
+  },
+  {
+    "card_id": "vocab:1293650",
+    "jmdict_seq": 1293650,
+    "word": "さ来週",
+    "reading": "さらいしゅう",
+    "meaning_vi": "tuần sau nữa",
+    "example_ja": null,
+    "example_vi": null,
+    "tatoeba_id": null
+  },
+  {
     "card_id": "vocab:1293660",
     "jmdict_seq": 1293660,
     "word": "さ来年",
@@ -2610,11 +4850,71 @@
     "tatoeba_id": null
   },
   {
+    "card_id": "vocab:1293780",
+    "jmdict_seq": 1293780,
+    "word": "最近",
+    "reading": "さいきん",
+    "meaning_vi": "gần đây; dạo này",
+    "example_ja": null,
+    "example_vi": null,
+    "tatoeba_id": null
+  },
+  {
+    "card_id": "vocab:1293810",
+    "jmdict_seq": 1293810,
+    "word": "最後",
+    "reading": "さいご",
+    "meaning_vi": "cuối cùng; sau cùng",
+    "example_ja": null,
+    "example_vi": null,
+    "tatoeba_id": null
+  },
+  {
+    "card_id": "vocab:1293990",
+    "jmdict_seq": 1293990,
+    "word": "最初",
+    "reading": "さいしょ",
+    "meaning_vi": "đầu tiên; ban đầu",
+    "example_ja": null,
+    "example_vi": null,
+    "tatoeba_id": null
+  },
+  {
+    "card_id": "vocab:1294330",
+    "jmdict_seq": 1294330,
+    "word": "妻",
+    "reading": "つま",
+    "meaning_vi": "vợ",
+    "example_ja": null,
+    "example_vi": null,
+    "tatoeba_id": null
+  },
+  {
+    "card_id": "vocab:1295070",
+    "jmdict_seq": 1295070,
+    "word": "済む",
+    "reading": "すむ",
+    "meaning_vi": "xong; kết thúc; giải quyết xong",
+    "example_ja": null,
+    "example_vi": null,
+    "tatoeba_id": null
+  },
+  {
     "card_id": "vocab:1295510",
     "jmdict_seq": 1295510,
     "word": "細い",
     "reading": "ほそい",
     "meaning_vi": "mảnh; thon; nhỏ",
+    "example_ja": null,
+    "example_vi": null,
+    "tatoeba_id": null
+  },
+  {
+    "card_id": "vocab:1295530",
+    "jmdict_seq": 1295530,
+    "word": "細かい",
+    "reading": "こまかい",
+    "meaning_vi": "nhỏ mịn; chi tiết; tỉ mỉ",
     "example_ja": null,
     "example_vi": null,
     "tatoeba_id": null
@@ -2635,6 +4935,16 @@
     "word": "財布",
     "reading": "さいふ",
     "meaning_vi": "ví; bóp",
+    "example_ja": null,
+    "example_vi": null,
+    "tatoeba_id": null
+  },
+  {
+    "card_id": "vocab:1297110",
+    "jmdict_seq": 1297110,
+    "word": "坂",
+    "reading": "さか",
+    "meaning_vi": "dốc; con dốc",
     "example_ja": null,
     "example_vi": null,
     "tatoeba_id": null
@@ -2720,6 +5030,16 @@
     "tatoeba_id": null
   },
   {
+    "card_id": "vocab:1302070",
+    "jmdict_seq": 1302070,
+    "word": "参る",
+    "reading": "まいる",
+    "meaning_vi": "đi; đến (khiêm nhường); chịu thua; bó tay",
+    "example_ja": null,
+    "example_vi": null,
+    "tatoeba_id": null
+  },
+  {
     "card_id": "vocab:1302680",
     "jmdict_seq": 1302680,
     "word": "山",
@@ -2735,6 +5055,46 @@
     "word": "散歩",
     "reading": "さんぽ",
     "meaning_vi": "đi dạo; tản bộ",
+    "example_ja": null,
+    "example_vi": null,
+    "tatoeba_id": null
+  },
+  {
+    "card_id": "vocab:1303770",
+    "jmdict_seq": 1303770,
+    "word": "産業",
+    "reading": "さんぎょう",
+    "meaning_vi": "công nghiệp; ngành nghề",
+    "example_ja": null,
+    "example_vi": null,
+    "tatoeba_id": null
+  },
+  {
+    "card_id": "vocab:1304420",
+    "jmdict_seq": 1304420,
+    "word": "しばらく",
+    "reading": "しばらく",
+    "meaning_vi": "một lúc; một thời gian; tạm thời",
+    "example_ja": null,
+    "example_vi": null,
+    "tatoeba_id": null
+  },
+  {
+    "card_id": "vocab:1304510",
+    "jmdict_seq": 1304510,
+    "word": "残る",
+    "reading": "のこる",
+    "meaning_vi": "còn lại; ở lại",
+    "example_ja": null,
+    "example_vi": null,
+    "tatoeba_id": null
+  },
+  {
+    "card_id": "vocab:1304680",
+    "jmdict_seq": 1304680,
+    "word": "残念",
+    "reading": "ざんねん",
+    "meaning_vi": "đáng tiếc; tiếc nuối",
     "example_ja": null,
     "example_vi": null,
     "tatoeba_id": null
@@ -2790,11 +5150,31 @@
     "tatoeba_id": null
   },
   {
+    "card_id": "vocab:1307550",
+    "jmdict_seq": 1307550,
+    "word": "始める",
+    "reading": "はじめる",
+    "meaning_vi": "bắt đầu; mở (cửa hàng/kinh doanh)",
+    "example_ja": null,
+    "example_vi": null,
+    "tatoeba_id": null
+  },
+  {
     "card_id": "vocab:1307630",
     "jmdict_seq": 1307630,
     "word": "姉",
     "reading": "あね",
     "meaning_vi": "chị gái",
+    "example_ja": null,
+    "example_vi": null,
+    "tatoeba_id": null
+  },
+  {
+    "card_id": "vocab:1307770",
+    "jmdict_seq": 1307770,
+    "word": "子",
+    "reading": "こ",
+    "meaning_vi": "đứa trẻ; con",
     "example_ja": null,
     "example_vi": null,
     "tatoeba_id": null
@@ -2810,11 +5190,121 @@
     "tatoeba_id": null
   },
   {
+    "card_id": "vocab:1308090",
+    "jmdict_seq": 1308090,
+    "word": "市",
+    "reading": "し",
+    "meaning_vi": "thành phố",
+    "example_ja": null,
+    "example_vi": null,
+    "tatoeba_id": null
+  },
+  {
+    "card_id": "vocab:1308690",
+    "jmdict_seq": 1308690,
+    "word": "市民",
+    "reading": "しみん",
+    "meaning_vi": "công dân; người dân thành phố",
+    "example_ja": null,
+    "example_vi": null,
+    "tatoeba_id": null
+  },
+  {
+    "card_id": "vocab:1309260",
+    "jmdict_seq": 1309260,
+    "word": "思い出す",
+    "reading": "おもいだす",
+    "meaning_vi": "nhớ ra; nhớ lại",
+    "example_ja": null,
+    "example_vi": null,
+    "tatoeba_id": null
+  },
+  {
+    "card_id": "vocab:1309650",
+    "jmdict_seq": 1309650,
+    "word": "指",
+    "reading": "ゆび",
+    "meaning_vi": "ngón tay; ngón chân",
+    "example_ja": null,
+    "example_vi": null,
+    "tatoeba_id": null
+  },
+  {
+    "card_id": "vocab:1310050",
+    "jmdict_seq": 1310050,
+    "word": "指輪",
+    "reading": "ゆびわ",
+    "meaning_vi": "nhẫn",
+    "example_ja": null,
+    "example_vi": null,
+    "tatoeba_id": null
+  },
+  {
+    "card_id": "vocab:1310260",
+    "jmdict_seq": 1310260,
+    "word": "支度",
+    "reading": "したく",
+    "meaning_vi": "chuẩn bị; sửa soạn",
+    "example_ja": null,
+    "example_vi": null,
+    "tatoeba_id": null
+  },
+  {
+    "card_id": "vocab:1310460",
+    "jmdict_seq": 1310460,
+    "word": "うまい",
+    "reading": "うまい",
+    "meaning_vi": "giỏi; ngon; khéo",
+    "example_ja": null,
+    "example_vi": null,
+    "tatoeba_id": null
+  },
+  {
+    "card_id": "vocab:1310530",
+    "jmdict_seq": 1310530,
+    "word": "枝",
+    "reading": "えだ",
+    "meaning_vi": "cành; nhánh",
+    "example_ja": null,
+    "example_vi": null,
+    "tatoeba_id": null
+  },
+  {
     "card_id": "vocab:1310620",
     "jmdict_seq": 1310620,
     "word": "止まる",
     "reading": "とまる",
     "meaning_vi": "dừng lại; ngừng",
+    "example_ja": null,
+    "example_vi": null,
+    "tatoeba_id": null
+  },
+  {
+    "card_id": "vocab:1310640",
+    "jmdict_seq": 1310640,
+    "word": "止む",
+    "reading": "やむ",
+    "meaning_vi": "tạnh; ngừng; dứt",
+    "example_ja": null,
+    "example_vi": null,
+    "tatoeba_id": null
+  },
+  {
+    "card_id": "vocab:1310670",
+    "jmdict_seq": 1310670,
+    "word": "止める",
+    "reading": "とめる",
+    "meaning_vi": "dừng; tắt (máy); đỗ (xe)",
+    "example_ja": null,
+    "example_vi": null,
+    "tatoeba_id": null
+  },
+  {
+    "card_id": "vocab:1310680",
+    "jmdict_seq": 1310680,
+    "word": "止める",
+    "reading": "やめる",
+    "meaning_vi": "bỏ; thôi; hủy; từ bỏ",
     "example_ja": null,
     "example_vi": null,
     "tatoeba_id": null
@@ -2840,11 +5330,41 @@
     "tatoeba_id": null
   },
   {
+    "card_id": "vocab:1311450",
+    "jmdict_seq": 1311450,
+    "word": "糸",
+    "reading": "いと",
+    "meaning_vi": "sợi chỉ; sợi dây",
+    "example_ja": null,
+    "example_vi": null,
+    "tatoeba_id": null
+  },
+  {
     "card_id": "vocab:1311530",
     "jmdict_seq": 1311530,
     "word": "紙",
     "reading": "かみ",
     "meaning_vi": "giấy",
+    "example_ja": null,
+    "example_vi": null,
+    "tatoeba_id": null
+  },
+  {
+    "card_id": "vocab:1312350",
+    "jmdict_seq": 1312350,
+    "word": "試験",
+    "reading": "しけん",
+    "meaning_vi": "kỳ thi; cuộc kiểm tra; thí nghiệm",
+    "example_ja": null,
+    "example_vi": null,
+    "tatoeba_id": null
+  },
+  {
+    "card_id": "vocab:1312420",
+    "jmdict_seq": 1312420,
+    "word": "試合",
+    "reading": "しあい",
+    "meaning_vi": "trận đấu; cuộc thi đấu",
     "example_ja": null,
     "example_vi": null,
     "tatoeba_id": null
@@ -2860,11 +5380,81 @@
     "tatoeba_id": null
   },
   {
+    "card_id": "vocab:1313080",
+    "jmdict_seq": 1313080,
+    "word": "歯医者",
+    "reading": "はいしゃ",
+    "meaning_vi": "nha sĩ",
+    "example_ja": null,
+    "example_vi": null,
+    "tatoeba_id": null
+  },
+  {
+    "card_id": "vocab:1313580",
+    "jmdict_seq": 1313580,
+    "word": "こと",
+    "reading": "こと",
+    "meaning_vi": "việc; điều; chuyện",
+    "example_ja": null,
+    "example_vi": null,
+    "tatoeba_id": null
+  },
+  {
+    "card_id": "vocab:1313850",
+    "jmdict_seq": 1313850,
+    "word": "事故",
+    "reading": "じこ",
+    "meaning_vi": "tai nạn; sự cố",
+    "example_ja": null,
+    "example_vi": null,
+    "tatoeba_id": null
+  },
+  {
+    "card_id": "vocab:1314400",
+    "jmdict_seq": 1314400,
+    "word": "事務所",
+    "reading": "じむしょ",
+    "meaning_vi": "văn phòng",
+    "example_ja": null,
+    "example_vi": null,
+    "tatoeba_id": null
+  },
+  {
+    "card_id": "vocab:1314600",
+    "jmdict_seq": 1314600,
+    "word": "似る",
+    "reading": "にる",
+    "meaning_vi": "giống; giống như",
+    "example_ja": null,
+    "example_vi": null,
+    "tatoeba_id": null
+  },
+  {
+    "card_id": "vocab:1315130",
+    "jmdict_seq": 1315130,
+    "word": "字",
+    "reading": "じ",
+    "meaning_vi": "chữ; chữ viết; nét chữ",
+    "example_ja": null,
+    "example_vi": null,
+    "tatoeba_id": null
+  },
+  {
     "card_id": "vocab:1315140",
     "jmdict_seq": 1315140,
     "word": "字引",
     "reading": "じびき",
     "meaning_vi": "từ điển",
+    "example_ja": null,
+    "example_vi": null,
+    "tatoeba_id": null
+  },
+  {
+    "card_id": "vocab:1315240",
+    "jmdict_seq": 1315240,
+    "word": "寺",
+    "reading": "てら",
+    "meaning_vi": "chùa",
     "example_ja": null,
     "example_vi": null,
     "tatoeba_id": null
@@ -2895,6 +5485,16 @@
     "word": "時計",
     "reading": "とけい",
     "meaning_vi": "đồng hồ",
+    "example_ja": null,
+    "example_vi": null,
+    "tatoeba_id": null
+  },
+  {
+    "card_id": "vocab:1316300",
+    "jmdict_seq": 1316300,
+    "word": "時代",
+    "reading": "じだい",
+    "meaning_vi": "thời đại; thời kỳ",
     "example_ja": null,
     "example_vi": null,
     "tatoeba_id": null
@@ -2950,6 +5550,16 @@
     "tatoeba_id": null
   },
   {
+    "card_id": "vocab:1318720",
+    "jmdict_seq": 1318720,
+    "word": "自由",
+    "reading": "じゆう",
+    "meaning_vi": "tự do",
+    "example_ja": null,
+    "example_vi": null,
+    "tatoeba_id": null
+  },
+  {
     "card_id": "vocab:1318970",
     "jmdict_seq": 1318970,
     "word": "辞書",
@@ -2980,6 +5590,26 @@
     "tatoeba_id": null
   },
   {
+    "card_id": "vocab:1319580",
+    "jmdict_seq": 1319580,
+    "word": "しかる",
+    "reading": "しかる",
+    "meaning_vi": "mắng; quở trách",
+    "example_ja": null,
+    "example_vi": null,
+    "tatoeba_id": null
+  },
+  {
+    "card_id": "vocab:1320140",
+    "jmdict_seq": 1320140,
+    "word": "失敗",
+    "reading": "しっぱい",
+    "meaning_vi": "thất bại; sai sót",
+    "example_ja": null,
+    "example_vi": null,
+    "tatoeba_id": null
+  },
+  {
     "card_id": "vocab:1320760",
     "jmdict_seq": 1320760,
     "word": "質問",
@@ -3000,11 +5630,61 @@
     "tatoeba_id": null
   },
   {
+    "card_id": "vocab:1322320",
+    "jmdict_seq": 1322320,
+    "word": "捨てる",
+    "reading": "すてる",
+    "meaning_vi": "vứt đi; bỏ đi; từ bỏ",
+    "example_ja": null,
+    "example_vi": null,
+    "tatoeba_id": null
+  },
+  {
+    "card_id": "vocab:1322700",
+    "jmdict_seq": 1322700,
+    "word": "社会",
+    "reading": "しゃかい",
+    "meaning_vi": "xã hội",
+    "example_ja": null,
+    "example_vi": null,
+    "tatoeba_id": null
+  },
+  {
+    "card_id": "vocab:1322920",
+    "jmdict_seq": 1322920,
+    "word": "社長",
+    "reading": "しゃちょう",
+    "meaning_vi": "giám đốc; chủ tịch công ty",
+    "example_ja": null,
+    "example_vi": null,
+    "tatoeba_id": null
+  },
+  {
+    "card_id": "vocab:1323010",
+    "jmdict_seq": 1323010,
+    "word": "謝る",
+    "reading": "あやまる",
+    "meaning_vi": "xin lỗi",
+    "example_ja": null,
+    "example_vi": null,
+    "tatoeba_id": null
+  },
+  {
     "card_id": "vocab:1323080",
     "jmdict_seq": 1323080,
     "word": "車",
     "reading": "くるま",
     "meaning_vi": "xe hơi; xe; bánh xe",
+    "example_ja": null,
+    "example_vi": null,
+    "tatoeba_id": null
+  },
+  {
+    "card_id": "vocab:1323500",
+    "jmdict_seq": 1323500,
+    "word": "じゃま",
+    "reading": "じゃま",
+    "meaning_vi": "phiền hà; cản trở; quấy rầy",
     "example_ja": null,
     "example_vi": null,
     "tatoeba_id": null
@@ -3040,6 +5720,16 @@
     "tatoeba_id": null
   },
   {
+    "card_id": "vocab:1326830",
+    "jmdict_seq": 1326830,
+    "word": "取り替える",
+    "reading": "とりかえる",
+    "meaning_vi": "đổi; thay",
+    "example_ja": null,
+    "example_vi": null,
+    "tatoeba_id": null
+  },
+  {
     "card_id": "vocab:1326980",
     "jmdict_seq": 1326980,
     "word": "取る",
@@ -3070,6 +5760,36 @@
     "tatoeba_id": null
   },
   {
+    "card_id": "vocab:1328090",
+    "jmdict_seq": 1328090,
+    "word": "手袋",
+    "reading": "てぶくろ",
+    "meaning_vi": "găng tay",
+    "example_ja": null,
+    "example_vi": null,
+    "tatoeba_id": null
+  },
+  {
+    "card_id": "vocab:1328190",
+    "jmdict_seq": 1328190,
+    "word": "手伝う",
+    "reading": "てつだう",
+    "meaning_vi": "giúp; giúp đỡ",
+    "example_ja": null,
+    "example_vi": null,
+    "tatoeba_id": null
+  },
+  {
+    "card_id": "vocab:1329000",
+    "jmdict_seq": 1329000,
+    "word": "趣味",
+    "reading": "しゅみ",
+    "meaning_vi": "sở thích; thú vui",
+    "example_ja": null,
+    "example_vi": null,
+    "tatoeba_id": null
+  },
+  {
     "card_id": "vocab:1329015",
     "jmdict_seq": 1329015,
     "word": "お酒",
@@ -3080,11 +5800,31 @@
     "tatoeba_id": null
   },
   {
+    "card_id": "vocab:1329590",
+    "jmdict_seq": 1329590,
+    "word": "受ける",
+    "reading": "うける",
+    "meaning_vi": "nhận; dự (thi); chịu",
+    "example_ja": null,
+    "example_vi": null,
+    "tatoeba_id": null
+  },
+  {
     "card_id": "vocab:1330290",
     "jmdict_seq": 1330290,
     "word": "授業",
     "reading": "じゅぎょう",
     "meaning_vi": "giờ học; buổi học",
+    "example_ja": null,
+    "example_vi": null,
+    "tatoeba_id": null
+  },
+  {
+    "card_id": "vocab:1332570",
+    "jmdict_seq": 1332570,
+    "word": "拾う",
+    "reading": "ひろう",
+    "meaning_vi": "nhặt; nhặt lên; chọn",
     "example_ja": null,
     "example_vi": null,
     "tatoeba_id": null
@@ -3110,6 +5850,36 @@
     "tatoeba_id": null
   },
   {
+    "card_id": "vocab:1333090",
+    "jmdict_seq": 1333090,
+    "word": "習慣",
+    "reading": "しゅうかん",
+    "meaning_vi": "thói quen; phong tục; tập quán",
+    "example_ja": null,
+    "example_vi": null,
+    "tatoeba_id": null
+  },
+  {
+    "card_id": "vocab:1333550",
+    "jmdict_seq": 1333550,
+    "word": "集る",
+    "reading": "あつまる",
+    "meaning_vi": "tụ họp; tập trung (tự động)",
+    "example_ja": null,
+    "example_vi": null,
+    "tatoeba_id": null
+  },
+  {
+    "card_id": "vocab:1333560",
+    "jmdict_seq": 1333560,
+    "word": "集める",
+    "reading": "あつめる",
+    "meaning_vi": "thu thập; tập hợp (tha động); quyên góp",
+    "example_ja": null,
+    "example_vi": null,
+    "tatoeba_id": null
+  },
+  {
     "card_id": "vocab:1334040",
     "jmdict_seq": 1334040,
     "word": "住む",
@@ -3120,11 +5890,41 @@
     "tatoeba_id": null
   },
   {
+    "card_id": "vocab:1334080",
+    "jmdict_seq": 1334080,
+    "word": "住所",
+    "reading": "じゅうしょ",
+    "meaning_vi": "địa chỉ",
+    "example_ja": null,
+    "example_vi": null,
+    "tatoeba_id": null
+  },
+  {
     "card_id": "vocab:1335000",
     "jmdict_seq": 1335000,
     "word": "十日",
     "reading": "とおか",
     "meaning_vi": "ngày mùng 10; mười ngày",
+    "example_ja": null,
+    "example_vi": null,
+    "tatoeba_id": null
+  },
+  {
+    "card_id": "vocab:1335080",
+    "jmdict_seq": 1335080,
+    "word": "十分",
+    "reading": "じゅうぶん",
+    "meaning_vi": "đủ; đầy đủ; kỹ lưỡng",
+    "example_ja": null,
+    "example_vi": null,
+    "tatoeba_id": null
+  },
+  {
+    "card_id": "vocab:1335440",
+    "jmdict_seq": 1335440,
+    "word": "柔道",
+    "reading": "じゅうどう",
+    "meaning_vi": "judo; nhu đạo",
     "example_ja": null,
     "example_vi": null,
     "tatoeba_id": null
@@ -3180,6 +5980,26 @@
     "tatoeba_id": null
   },
   {
+    "card_id": "vocab:1339460",
+    "jmdict_seq": 1339460,
+    "word": "出席",
+    "reading": "しゅっせき",
+    "meaning_vi": "có mặt; tham dự",
+    "example_ja": null,
+    "example_vi": null,
+    "tatoeba_id": null
+  },
+  {
+    "card_id": "vocab:1340000",
+    "jmdict_seq": 1340000,
+    "word": "出発",
+    "reading": "しゅっぱつ",
+    "meaning_vi": "khởi hành; xuất phát",
+    "example_ja": null,
+    "example_vi": null,
+    "tatoeba_id": null
+  },
+  {
     "card_id": "vocab:1340450",
     "jmdict_seq": 1340450,
     "word": "できる",
@@ -3190,11 +6010,31 @@
     "tatoeba_id": null
   },
   {
+    "card_id": "vocab:1340460",
+    "jmdict_seq": 1340460,
+    "word": "できるだけ",
+    "reading": "できるだけ",
+    "meaning_vi": "cố hết sức có thể; càng… càng tốt",
+    "example_ja": null,
+    "example_vi": null,
+    "tatoeba_id": null
+  },
+  {
     "card_id": "vocab:1341000",
     "jmdict_seq": 1341000,
     "word": "春",
     "reading": "はる",
     "meaning_vi": "mùa xuân",
+    "example_ja": null,
+    "example_vi": null,
+    "tatoeba_id": null
+  },
+  {
+    "card_id": "vocab:1341670",
+    "jmdict_seq": 1341670,
+    "word": "準備",
+    "reading": "じゅんび",
+    "meaning_vi": "chuẩn bị",
     "example_ja": null,
     "example_vi": null,
     "tatoeba_id": null
@@ -3270,11 +6110,91 @@
     "tatoeba_id": null
   },
   {
+    "card_id": "vocab:1345250",
+    "jmdict_seq": 1345250,
+    "word": "女性",
+    "reading": "じょせい",
+    "meaning_vi": "phụ nữ; nữ giới",
+    "example_ja": null,
+    "example_vi": null,
+    "tatoeba_id": null
+  },
+  {
+    "card_id": "vocab:1345605",
+    "jmdict_seq": 1345605,
+    "word": "そろそろ",
+    "reading": "そろそろ",
+    "meaning_vi": "sắp sửa; đã đến lúc; từ từ",
+    "example_ja": null,
+    "example_vi": null,
+    "tatoeba_id": null
+  },
+  {
+    "card_id": "vocab:1346150",
+    "jmdict_seq": 1346150,
+    "word": "勝つ",
+    "reading": "かつ",
+    "meaning_vi": "thắng; chiến thắng",
+    "example_ja": null,
+    "example_vi": null,
+    "tatoeba_id": null
+  },
+  {
+    "card_id": "vocab:1346370",
+    "jmdict_seq": 1346370,
+    "word": "召し上がる",
+    "reading": "めしあがる",
+    "meaning_vi": "ăn; uống (kính ngữ)",
+    "example_ja": null,
+    "example_vi": null,
+    "tatoeba_id": null
+  },
+  {
+    "card_id": "vocab:1347710",
+    "jmdict_seq": 1347710,
+    "word": "将来",
+    "reading": "しょうらい",
+    "meaning_vi": "tương lai",
+    "example_ja": null,
+    "example_vi": null,
+    "tatoeba_id": null
+  },
+  {
     "card_id": "vocab:1347750",
     "jmdict_seq": 1347750,
     "word": "小さい",
     "reading": "ちいさい",
     "meaning_vi": "nhỏ; bé",
+    "example_ja": null,
+    "example_vi": null,
+    "tatoeba_id": null
+  },
+  {
+    "card_id": "vocab:1347870",
+    "jmdict_seq": 1347870,
+    "word": "小学校",
+    "reading": "しょうがっこう",
+    "meaning_vi": "trường tiểu học",
+    "example_ja": null,
+    "example_vi": null,
+    "tatoeba_id": null
+  },
+  {
+    "card_id": "vocab:1348430",
+    "jmdict_seq": 1348430,
+    "word": "小説",
+    "reading": "しょうせつ",
+    "meaning_vi": "tiểu thuyết",
+    "example_ja": null,
+    "example_vi": null,
+    "tatoeba_id": null
+  },
+  {
+    "card_id": "vocab:1348530",
+    "jmdict_seq": 1348530,
+    "word": "小鳥",
+    "reading": "ことり",
+    "meaning_vi": "chim nhỏ",
     "example_ja": null,
     "example_vi": null,
     "tatoeba_id": null
@@ -3300,11 +6220,51 @@
     "tatoeba_id": null
   },
   {
+    "card_id": "vocab:1349410",
+    "jmdict_seq": 1349410,
+    "word": "とこや",
+    "reading": "とこや",
+    "meaning_vi": "tiệm cắt tóc; thợ cắt tóc",
+    "example_ja": null,
+    "example_vi": null,
+    "tatoeba_id": null
+  },
+  {
+    "card_id": "vocab:1349480",
+    "jmdict_seq": 1349480,
+    "word": "承知",
+    "reading": "しょうち",
+    "meaning_vi": "biết; đồng ý; chấp thuận",
+    "example_ja": null,
+    "example_vi": null,
+    "tatoeba_id": null
+  },
+  {
+    "card_id": "vocab:1349610",
+    "jmdict_seq": 1349610,
+    "word": "招待",
+    "reading": "しょうたい",
+    "meaning_vi": "mời; lời mời",
+    "example_ja": null,
+    "example_vi": null,
+    "tatoeba_id": null
+  },
+  {
     "card_id": "vocab:1350040",
     "jmdict_seq": 1350040,
     "word": "消える",
     "reading": "きえる",
     "meaning_vi": "biến mất; tắt",
+    "example_ja": null,
+    "example_vi": null,
+    "tatoeba_id": null
+  },
+  {
+    "card_id": "vocab:1350080",
+    "jmdict_seq": 1350080,
+    "word": "消しゴム",
+    "reading": "けしゴム",
+    "meaning_vi": "cục tẩy; gôm",
     "example_ja": null,
     "example_vi": null,
     "tatoeba_id": null
@@ -3320,11 +6280,61 @@
     "tatoeba_id": null
   },
   {
+    "card_id": "vocab:1350600",
+    "jmdict_seq": 1350600,
+    "word": "焼く",
+    "reading": "やく",
+    "meaning_vi": "nướng; đốt; nung",
+    "example_ja": null,
+    "example_vi": null,
+    "tatoeba_id": null
+  },
+  {
+    "card_id": "vocab:1350610",
+    "jmdict_seq": 1350610,
+    "word": "焼ける",
+    "reading": "やける",
+    "meaning_vi": "cháy; được nướng; cháy nắng",
+    "example_ja": null,
+    "example_vi": null,
+    "tatoeba_id": null
+  },
+  {
+    "card_id": "vocab:1351360",
+    "jmdict_seq": 1351360,
+    "word": "笑う",
+    "reading": "わらう",
+    "meaning_vi": "cười; mỉm cười; chê cười",
+    "example_ja": null,
+    "example_vi": null,
+    "tatoeba_id": null
+  },
+  {
+    "card_id": "vocab:1351430",
+    "jmdict_seq": 1351430,
+    "word": "紹介",
+    "reading": "しょうかい",
+    "meaning_vi": "giới thiệu",
+    "example_ja": null,
+    "example_vi": null,
+    "tatoeba_id": null
+  },
+  {
     "card_id": "vocab:1352130",
     "jmdict_seq": 1352130,
     "word": "上",
     "reading": "うえ",
     "meaning_vi": "trên; phía trên",
+    "example_ja": null,
+    "example_vi": null,
+    "tatoeba_id": null
+  },
+  {
+    "card_id": "vocab:1352290",
+    "jmdict_seq": 1352290,
+    "word": "上る",
+    "reading": "あがる",
+    "meaning_vi": "lên; đi lên; tăng lên; vào (nhà)",
     "example_ja": null,
     "example_vi": null,
     "tatoeba_id": null
@@ -3370,11 +6380,71 @@
     "tatoeba_id": null
   },
   {
+    "card_id": "vocab:1355810",
+    "jmdict_seq": 1355810,
+    "word": "場合",
+    "reading": "ばあい",
+    "meaning_vi": "trường hợp; tình huống",
+    "example_ja": null,
+    "example_vi": null,
+    "tatoeba_id": null
+  },
+  {
+    "card_id": "vocab:1355850",
+    "jmdict_seq": 1355850,
+    "word": "場所",
+    "reading": "ばしょ",
+    "meaning_vi": "nơi; chỗ; địa điểm",
+    "example_ja": null,
+    "example_vi": null,
+    "tatoeba_id": null
+  },
+  {
+    "card_id": "vocab:1356750",
+    "jmdict_seq": 1356750,
+    "word": "畳",
+    "reading": "たたみ",
+    "meaning_vi": "chiếu tatami",
+    "example_ja": null,
+    "example_vi": null,
+    "tatoeba_id": null
+  },
+  {
+    "card_id": "vocab:1357210",
+    "jmdict_seq": 1357210,
+    "word": "飾る",
+    "reading": "かざる",
+    "meaning_vi": "trang trí; trưng bày",
+    "example_ja": null,
+    "example_vi": null,
+    "tatoeba_id": null
+  },
+  {
+    "card_id": "vocab:1357250",
+    "jmdict_seq": 1357250,
+    "word": "植える",
+    "reading": "うえる",
+    "meaning_vi": "trồng; cấy",
+    "example_ja": null,
+    "example_vi": null,
+    "tatoeba_id": null
+  },
+  {
     "card_id": "vocab:1357600",
     "jmdict_seq": 1357600,
     "word": "色",
     "reading": "いろ",
     "meaning_vi": "màu sắc",
+    "example_ja": null,
+    "example_vi": null,
+    "tatoeba_id": null
+  },
+  {
+    "card_id": "vocab:1357980",
+    "jmdict_seq": 1357980,
+    "word": "触る",
+    "reading": "さわる",
+    "meaning_vi": "chạm; sờ",
     "example_ja": null,
     "example_vi": null,
     "tatoeba_id": null
@@ -3400,6 +6470,16 @@
     "tatoeba_id": null
   },
   {
+    "card_id": "vocab:1358490",
+    "jmdict_seq": 1358490,
+    "word": "食事",
+    "reading": "しょくじ",
+    "meaning_vi": "bữa ăn; dùng bữa",
+    "example_ja": null,
+    "example_vi": null,
+    "tatoeba_id": null
+  },
+  {
     "card_id": "vocab:1358550",
     "jmdict_seq": 1358550,
     "word": "食堂",
@@ -3410,11 +6490,51 @@
     "tatoeba_id": null
   },
   {
+    "card_id": "vocab:1358680",
+    "jmdict_seq": 1358680,
+    "word": "食料品",
+    "reading": "しょくりょうひん",
+    "meaning_vi": "thực phẩm; hàng tạp hóa",
+    "example_ja": null,
+    "example_vi": null,
+    "tatoeba_id": null
+  },
+  {
     "card_id": "vocab:1360010",
     "jmdict_seq": 1360010,
     "word": "寝る",
     "reading": "ねる",
     "meaning_vi": "ngủ; đi ngủ",
+    "example_ja": null,
+    "example_vi": null,
+    "tatoeba_id": null
+  },
+  {
+    "card_id": "vocab:1360320",
+    "jmdict_seq": 1360320,
+    "word": "寝坊",
+    "reading": "ねぼう",
+    "meaning_vi": "ngủ dậy muộn; ngủ nướng",
+    "example_ja": null,
+    "example_vi": null,
+    "tatoeba_id": null
+  },
+  {
+    "card_id": "vocab:1360480",
+    "jmdict_seq": 1360480,
+    "word": "心",
+    "reading": "こころ",
+    "meaning_vi": "tâm; lòng; tâm hồn",
+    "example_ja": null,
+    "example_vi": null,
+    "tatoeba_id": null
+  },
+  {
+    "card_id": "vocab:1360930",
+    "jmdict_seq": 1360930,
+    "word": "心配",
+    "reading": "しんぱい",
+    "meaning_vi": "lo lắng; lo ngại",
     "example_ja": null,
     "example_vi": null,
     "tatoeba_id": null
@@ -3440,11 +6560,151 @@
     "tatoeba_id": null
   },
   {
+    "card_id": "vocab:1362400",
+    "jmdict_seq": 1362400,
+    "word": "新聞社",
+    "reading": "しんぶんしゃ",
+    "meaning_vi": "tòa soạn báo; công ty báo chí",
+    "example_ja": null,
+    "example_vi": null,
+    "tatoeba_id": null
+  },
+  {
+    "card_id": "vocab:1362490",
+    "jmdict_seq": 1362490,
+    "word": "森",
+    "reading": "もり",
+    "meaning_vi": "rừng",
+    "example_ja": null,
+    "example_vi": null,
+    "tatoeba_id": null
+  },
+  {
+    "card_id": "vocab:1362640",
+    "jmdict_seq": 1362640,
+    "word": "深い",
+    "reading": "ふかい",
+    "meaning_vi": "sâu; dày đặc; thân thiết",
+    "example_ja": null,
+    "example_vi": null,
+    "tatoeba_id": null
+  },
+  {
+    "card_id": "vocab:1362950",
+    "jmdict_seq": 1362950,
+    "word": "申し上げる",
+    "reading": "もうしあげる",
+    "meaning_vi": "nói; thưa (khiêm nhường)",
+    "example_ja": null,
+    "example_vi": null,
+    "tatoeba_id": null
+  },
+  {
+    "card_id": "vocab:1363090",
+    "jmdict_seq": 1363090,
+    "word": "申す",
+    "reading": "もうす",
+    "meaning_vi": "nói; tên là (khiêm nhường)",
+    "example_ja": null,
+    "example_vi": null,
+    "tatoeba_id": null
+  },
+  {
+    "card_id": "vocab:1364360",
+    "jmdict_seq": 1364360,
+    "word": "まじめ",
+    "reading": "まじめ",
+    "meaning_vi": "nghiêm túc; chăm chỉ; thật thà",
+    "example_ja": null,
+    "example_vi": null,
+    "tatoeba_id": null
+  },
+  {
+    "card_id": "vocab:1364670",
+    "jmdict_seq": 1364670,
+    "word": "神社",
+    "reading": "じんじゃ",
+    "meaning_vi": "đền thờ Thần đạo",
+    "example_ja": null,
+    "example_vi": null,
+    "tatoeba_id": null
+  },
+  {
+    "card_id": "vocab:1365040",
+    "jmdict_seq": 1365040,
+    "word": "親",
+    "reading": "おや",
+    "meaning_vi": "bố mẹ; cha mẹ",
+    "example_ja": null,
+    "example_vi": null,
+    "tatoeba_id": null
+  },
+  {
+    "card_id": "vocab:1365250",
+    "jmdict_seq": 1365250,
+    "word": "親切",
+    "reading": "しんせつ",
+    "meaning_vi": "tốt bụng; tử tế; thân thiện",
+    "example_ja": null,
+    "example_vi": null,
+    "tatoeba_id": null
+  },
+  {
     "card_id": "vocab:1365850",
     "jmdict_seq": 1365850,
     "word": "辛い",
     "reading": "からい",
     "meaning_vi": "cay; mặn",
+    "example_ja": null,
+    "example_vi": null,
+    "tatoeba_id": null
+  },
+  {
+    "card_id": "vocab:1365980",
+    "jmdict_seq": 1365980,
+    "word": "進む",
+    "reading": "すすむ",
+    "meaning_vi": "tiến lên; tiến triển; học lên (cấp)",
+    "example_ja": null,
+    "example_vi": null,
+    "tatoeba_id": null
+  },
+  {
+    "card_id": "vocab:1367120",
+    "jmdict_seq": 1367120,
+    "word": "人形",
+    "reading": "にんぎょう",
+    "meaning_vi": "búp bê; con rối",
+    "example_ja": null,
+    "example_vi": null,
+    "tatoeba_id": null
+  },
+  {
+    "card_id": "vocab:1367300",
+    "jmdict_seq": 1367300,
+    "word": "人口",
+    "reading": "じんこう",
+    "meaning_vi": "dân số",
+    "example_ja": null,
+    "example_vi": null,
+    "tatoeba_id": null
+  },
+  {
+    "card_id": "vocab:1369900",
+    "jmdict_seq": 1369900,
+    "word": "ごみ",
+    "reading": "ごみ",
+    "meaning_vi": "rác",
+    "example_ja": null,
+    "example_vi": null,
+    "tatoeba_id": null
+  },
+  {
+    "card_id": "vocab:1369940",
+    "jmdict_seq": 1369940,
+    "word": "尋ねる",
+    "reading": "たずねる",
+    "meaning_vi": "hỏi; tìm hiểu",
     "example_ja": null,
     "example_vi": null,
     "tatoeba_id": null
@@ -3480,6 +6740,26 @@
     "tatoeba_id": null
   },
   {
+    "card_id": "vocab:1371320",
+    "jmdict_seq": 1371320,
+    "word": "水泳",
+    "reading": "すいえい",
+    "meaning_vi": "bơi lội",
+    "example_ja": null,
+    "example_vi": null,
+    "tatoeba_id": null
+  },
+  {
+    "card_id": "vocab:1371920",
+    "jmdict_seq": 1371920,
+    "word": "水道",
+    "reading": "すいどう",
+    "meaning_vi": "hệ thống nước; nước máy",
+    "example_ja": null,
+    "example_vi": null,
+    "tatoeba_id": null
+  },
+  {
     "card_id": "vocab:1372190",
     "jmdict_seq": 1372190,
     "word": "水曜日",
@@ -3490,11 +6770,111 @@
     "tatoeba_id": null
   },
   {
+    "card_id": "vocab:1372800",
+    "jmdict_seq": 1372800,
+    "word": "ずいぶん",
+    "reading": "ずいぶん",
+    "meaning_vi": "khá; rất; vô cùng",
+    "example_ja": null,
+    "example_vi": null,
+    "tatoeba_id": null
+  },
+  {
+    "card_id": "vocab:1372980",
+    "jmdict_seq": 1372980,
+    "word": "数学",
+    "reading": "すうがく",
+    "meaning_vi": "toán học",
+    "example_ja": null,
+    "example_vi": null,
+    "tatoeba_id": null
+  },
+  {
+    "card_id": "vocab:1373860",
+    "jmdict_seq": 1373860,
+    "word": "世界",
+    "reading": "せかい",
+    "meaning_vi": "thế giới",
+    "example_ja": null,
+    "example_vi": null,
+    "tatoeba_id": null
+  },
+  {
+    "card_id": "vocab:1374300",
+    "jmdict_seq": 1374300,
+    "word": "世話",
+    "reading": "せわ",
+    "meaning_vi": "chăm sóc; giúp đỡ; phiền toái",
+    "example_ja": null,
+    "example_vi": null,
+    "tatoeba_id": null
+  },
+  {
+    "card_id": "vocab:1374530",
+    "jmdict_seq": 1374530,
+    "word": "ぜひ",
+    "reading": "ぜひ",
+    "meaning_vi": "nhất định; chắc chắn (xin hãy…)",
+    "example_ja": null,
+    "example_vi": null,
+    "tatoeba_id": null
+  },
+  {
+    "card_id": "vocab:1374550",
+    "jmdict_seq": 1374550,
+    "word": "凄い",
+    "reading": "すごい",
+    "meaning_vi": "tuyệt vời; ghê gớm; kinh khủng",
+    "example_ja": null,
+    "example_vi": null,
+    "tatoeba_id": null
+  },
+  {
     "card_id": "vocab:1375610",
     "jmdict_seq": 1375610,
     "word": "なる",
     "reading": "なる",
     "meaning_vi": "trở thành; trở nên",
+    "example_ja": null,
+    "example_vi": null,
+    "tatoeba_id": null
+  },
+  {
+    "card_id": "vocab:1375620",
+    "jmdict_seq": 1375620,
+    "word": "なるべく",
+    "reading": "なるべく",
+    "meaning_vi": "càng... càng tốt; cố hết mức; nếu có thể",
+    "example_ja": null,
+    "example_vi": null,
+    "tatoeba_id": null
+  },
+  {
+    "card_id": "vocab:1375820",
+    "jmdict_seq": 1375820,
+    "word": "なるほど",
+    "reading": "なるほど",
+    "meaning_vi": "ra vậy; quả thật; đúng là",
+    "example_ja": null,
+    "example_vi": null,
+    "tatoeba_id": null
+  },
+  {
+    "card_id": "vocab:1375970",
+    "jmdict_seq": 1375970,
+    "word": "政治",
+    "reading": "せいじ",
+    "meaning_vi": "chính trị",
+    "example_ja": null,
+    "example_vi": null,
+    "tatoeba_id": null
+  },
+  {
+    "card_id": "vocab:1376310",
+    "jmdict_seq": 1376310,
+    "word": "星",
+    "reading": "ほし",
+    "meaning_vi": "ngôi sao; sao",
     "example_ja": null,
     "example_vi": null,
     "tatoeba_id": null
@@ -3520,6 +6900,26 @@
     "tatoeba_id": null
   },
   {
+    "card_id": "vocab:1376600",
+    "jmdict_seq": 1376600,
+    "word": "正しい",
+    "reading": "ただしい",
+    "meaning_vi": "đúng; chính xác; chính trực",
+    "example_ja": null,
+    "example_vi": null,
+    "tatoeba_id": null
+  },
+  {
+    "card_id": "vocab:1378520",
+    "jmdict_seq": 1378520,
+    "word": "生きる",
+    "reading": "いきる",
+    "meaning_vi": "sống; sinh sống; kiếm sống",
+    "example_ja": null,
+    "example_vi": null,
+    "tatoeba_id": null
+  },
+  {
     "card_id": "vocab:1378690",
     "jmdict_seq": 1378690,
     "word": "生まれる",
@@ -3530,11 +6930,41 @@
     "tatoeba_id": null
   },
   {
+    "card_id": "vocab:1378860",
+    "jmdict_seq": 1378860,
+    "word": "生活",
+    "reading": "せいかつ",
+    "meaning_vi": "cuộc sống; sinh hoạt",
+    "example_ja": null,
+    "example_vi": null,
+    "tatoeba_id": null
+  },
+  {
+    "card_id": "vocab:1378990",
+    "jmdict_seq": 1378990,
+    "word": "生産",
+    "reading": "せいさん",
+    "meaning_vi": "sản xuất",
+    "example_ja": null,
+    "example_vi": null,
+    "tatoeba_id": null
+  },
+  {
     "card_id": "vocab:1379380",
     "jmdict_seq": 1379380,
     "word": "生徒",
     "reading": "せいと",
     "meaning_vi": "học sinh",
+    "example_ja": null,
+    "example_vi": null,
+    "tatoeba_id": null
+  },
+  {
+    "card_id": "vocab:1379750",
+    "jmdict_seq": 1379750,
+    "word": "盛ん",
+    "reading": "さかん",
+    "meaning_vi": "thịnh vượng; phát triển; sôi nổi",
     "example_ja": null,
     "example_vi": null,
     "tatoeba_id": null
@@ -3555,6 +6985,16 @@
     "word": "西",
     "reading": "にし",
     "meaning_vi": "phía tây",
+    "example_ja": null,
+    "example_vi": null,
+    "tatoeba_id": null
+  },
+  {
+    "card_id": "vocab:1381100",
+    "jmdict_seq": 1381100,
+    "word": "西洋",
+    "reading": "せいよう",
+    "meaning_vi": "phương Tây; Tây phương",
     "example_ja": null,
     "example_vi": null,
     "tatoeba_id": null
@@ -3590,6 +7030,36 @@
     "tatoeba_id": null
   },
   {
+    "card_id": "vocab:1382250",
+    "jmdict_seq": 1382250,
+    "word": "席",
+    "reading": "せき",
+    "meaning_vi": "chỗ ngồi; ghế",
+    "example_ja": null,
+    "example_vi": null,
+    "tatoeba_id": null
+  },
+  {
+    "card_id": "vocab:1382370",
+    "jmdict_seq": 1382370,
+    "word": "昔",
+    "reading": "むかし",
+    "meaning_vi": "ngày xưa; thời xưa",
+    "example_ja": null,
+    "example_vi": null,
+    "tatoeba_id": null
+  },
+  {
+    "card_id": "vocab:1382440",
+    "jmdict_seq": 1382440,
+    "word": "石",
+    "reading": "いし",
+    "meaning_vi": "đá; hòn đá",
+    "example_ja": null,
+    "example_vi": null,
+    "tatoeba_id": null
+  },
+  {
     "card_id": "vocab:1382590",
     "jmdict_seq": 1382590,
     "word": "せっけん",
@@ -3600,11 +7070,41 @@
     "tatoeba_id": null
   },
   {
+    "card_id": "vocab:1382980",
+    "jmdict_seq": 1382980,
+    "word": "つもり",
+    "reading": "つもり",
+    "meaning_vi": "định; ý định; tưởng là",
+    "example_ja": null,
+    "example_vi": null,
+    "tatoeba_id": null
+  },
+  {
     "card_id": "vocab:1383240",
     "jmdict_seq": 1383240,
     "word": "赤い",
     "reading": "あかい",
     "meaning_vi": "đỏ",
+    "example_ja": null,
+    "example_vi": null,
+    "tatoeba_id": null
+  },
+  {
+    "card_id": "vocab:1383260",
+    "jmdict_seq": 1383260,
+    "word": "あかちゃん",
+    "reading": "あかちゃん",
+    "meaning_vi": "em bé",
+    "example_ja": null,
+    "example_vi": null,
+    "tatoeba_id": null
+  },
+  {
+    "card_id": "vocab:1383310",
+    "jmdict_seq": 1383310,
+    "word": "赤ん坊",
+    "reading": "あかんぼう",
+    "meaning_vi": "em bé; trẻ sơ sinh",
     "example_ja": null,
     "example_vi": null,
     "tatoeba_id": null
@@ -3640,6 +7140,36 @@
     "tatoeba_id": null
   },
   {
+    "card_id": "vocab:1385910",
+    "jmdict_seq": 1385910,
+    "word": "折る",
+    "reading": "おる",
+    "meaning_vi": "bẻ gãy; gập; gấp",
+    "example_ja": null,
+    "example_vi": null,
+    "tatoeba_id": null
+  },
+  {
+    "card_id": "vocab:1385920",
+    "jmdict_seq": 1385920,
+    "word": "折れる",
+    "reading": "おれる",
+    "meaning_vi": "gãy; bị gập; nhượng bộ",
+    "example_ja": null,
+    "example_vi": null,
+    "tatoeba_id": null
+  },
+  {
+    "card_id": "vocab:1386460",
+    "jmdict_seq": 1386460,
+    "word": "説明",
+    "reading": "せつめい",
+    "meaning_vi": "giải thích; trình bày",
+    "example_ja": null,
+    "example_vi": null,
+    "tatoeba_id": null
+  },
+  {
     "card_id": "vocab:1386500",
     "jmdict_seq": 1386500,
     "word": "雪",
@@ -3655,6 +7185,16 @@
     "word": "先",
     "reading": "さき",
     "meaning_vi": "phía trước; đầu; mũi (nhọn); trước",
+    "example_ja": null,
+    "example_vi": null,
+    "tatoeba_id": null
+  },
+  {
+    "card_id": "vocab:1387240",
+    "jmdict_seq": 1387240,
+    "word": "まず",
+    "reading": "まず",
+    "meaning_vi": "trước hết; trước tiên; có lẽ",
     "example_ja": null,
     "example_vi": null,
     "tatoeba_id": null
@@ -3690,6 +7230,16 @@
     "tatoeba_id": null
   },
   {
+    "card_id": "vocab:1388410",
+    "jmdict_seq": 1388410,
+    "word": "先輩",
+    "reading": "せんぱい",
+    "meaning_vi": "đàn anh; tiền bối",
+    "example_ja": null,
+    "example_vi": null,
+    "tatoeba_id": null
+  },
+  {
     "card_id": "vocab:1388740",
     "jmdict_seq": 1388740,
     "word": "千",
@@ -3705,6 +7255,26 @@
     "word": "川",
     "reading": "かわ",
     "meaning_vi": "sông; con sông",
+    "example_ja": null,
+    "example_vi": null,
+    "tatoeba_id": null
+  },
+  {
+    "card_id": "vocab:1390360",
+    "jmdict_seq": 1390360,
+    "word": "戦争",
+    "reading": "せんそう",
+    "meaning_vi": "chiến tranh",
+    "example_ja": null,
+    "example_vi": null,
+    "tatoeba_id": null
+  },
+  {
+    "card_id": "vocab:1390800",
+    "jmdict_seq": 1390800,
+    "word": "浅い",
+    "reading": "あさい",
+    "meaning_vi": "nông; cạn; sơ sài",
     "example_ja": null,
     "example_vi": null,
     "tatoeba_id": null
@@ -3730,11 +7300,31 @@
     "tatoeba_id": null
   },
   {
+    "card_id": "vocab:1391780",
+    "jmdict_seq": 1391780,
+    "word": "線",
+    "reading": "せん",
+    "meaning_vi": "đường; tuyến; dây",
+    "example_ja": null,
+    "example_vi": null,
+    "tatoeba_id": null
+  },
+  {
     "card_id": "vocab:1392580",
     "jmdict_seq": 1392580,
     "word": "前",
     "reading": "まえ",
     "meaning_vi": "phía trước; trước",
+    "example_ja": null,
+    "example_vi": null,
+    "tatoeba_id": null
+  },
+  {
+    "card_id": "vocab:1395620",
+    "jmdict_seq": 1395620,
+    "word": "ぜんぜん",
+    "reading": "ぜんぜん",
+    "meaning_vi": "hoàn toàn (không); hoàn toàn",
     "example_ja": null,
     "example_vi": null,
     "tatoeba_id": null
@@ -3750,11 +7340,51 @@
     "tatoeba_id": null
   },
   {
+    "card_id": "vocab:1396840",
+    "jmdict_seq": 1396840,
+    "word": "祖父",
+    "reading": "そふ",
+    "meaning_vi": "ông (nội/ngoại) của mình",
+    "example_ja": null,
+    "example_vi": null,
+    "tatoeba_id": null
+  },
+  {
+    "card_id": "vocab:1396860",
+    "jmdict_seq": 1396860,
+    "word": "祖母",
+    "reading": "そぼ",
+    "meaning_vi": "bà (nội/ngoại) của mình",
+    "example_ja": null,
+    "example_vi": null,
+    "tatoeba_id": null
+  },
+  {
+    "card_id": "vocab:1397300",
+    "jmdict_seq": 1397300,
+    "word": "すばらしい",
+    "reading": "すばらしい",
+    "meaning_vi": "tuyệt vời; tuyệt diệu",
+    "example_ja": null,
+    "example_vi": null,
+    "tatoeba_id": null
+  },
+  {
     "card_id": "vocab:1399790",
     "jmdict_seq": 1399790,
     "word": "掃除",
     "reading": "そうじ",
     "meaning_vi": "dọn dẹp; quét dọn",
+    "example_ja": null,
+    "example_vi": null,
+    "tatoeba_id": null
+  },
+  {
+    "card_id": "vocab:1401210",
+    "jmdict_seq": 1401210,
+    "word": "相談",
+    "reading": "そうだん",
+    "meaning_vi": "bàn bạc; xin ý kiến",
     "example_ja": null,
     "example_vi": null,
     "tatoeba_id": null
@@ -3770,11 +7400,41 @@
     "tatoeba_id": null
   },
   {
+    "card_id": "vocab:1401910",
+    "jmdict_seq": 1401910,
+    "word": "草",
+    "reading": "くさ",
+    "meaning_vi": "cỏ; cây cỏ",
+    "example_ja": null,
+    "example_vi": null,
+    "tatoeba_id": null
+  },
+  {
     "card_id": "vocab:1402540",
     "jmdict_seq": 1402540,
     "word": "走る",
     "reading": "はしる",
     "meaning_vi": "chạy",
+    "example_ja": null,
+    "example_vi": null,
+    "tatoeba_id": null
+  },
+  {
+    "card_id": "vocab:1402730",
+    "jmdict_seq": 1402730,
+    "word": "送る",
+    "reading": "おくる",
+    "meaning_vi": "gửi; tiễn; đưa",
+    "example_ja": null,
+    "example_vi": null,
+    "tatoeba_id": null
+  },
+  {
+    "card_id": "vocab:1403040",
+    "jmdict_seq": 1403040,
+    "word": "騒ぐ",
+    "reading": "さわぐ",
+    "meaning_vi": "làm ồn; náo động; ồn ào",
     "example_ja": null,
     "example_vi": null,
     "tatoeba_id": null
@@ -3790,6 +7450,16 @@
     "tatoeba_id": null
   },
   {
+    "card_id": "vocab:1404390",
+    "jmdict_seq": 1404390,
+    "word": "息子",
+    "reading": "むすこ",
+    "meaning_vi": "con trai",
+    "example_ja": null,
+    "example_vi": null,
+    "tatoeba_id": null
+  },
+  {
     "card_id": "vocab:1404630",
     "jmdict_seq": 1404630,
     "word": "足",
@@ -3800,11 +7470,61 @@
     "tatoeba_id": null
   },
   {
+    "card_id": "vocab:1404700",
+    "jmdict_seq": 1404700,
+    "word": "足す",
+    "reading": "たす",
+    "meaning_vi": "cộng; thêm vào",
+    "example_ja": null,
+    "example_vi": null,
+    "tatoeba_id": null
+  },
+  {
+    "card_id": "vocab:1404740",
+    "jmdict_seq": 1404740,
+    "word": "足りる",
+    "reading": "たりる",
+    "meaning_vi": "đủ; xứng đáng",
+    "example_ja": null,
+    "example_vi": null,
+    "tatoeba_id": null
+  },
+  {
     "card_id": "vocab:1404975",
     "jmdict_seq": 1404975,
     "word": "早い",
     "reading": "はやい",
     "meaning_vi": "nhanh; sớm",
+    "example_ja": null,
+    "example_vi": null,
+    "tatoeba_id": null
+  },
+  {
+    "card_id": "vocab:1405790",
+    "jmdict_seq": 1405790,
+    "word": "続く",
+    "reading": "つづく",
+    "meaning_vi": "tiếp tục; kéo dài",
+    "example_ja": null,
+    "example_vi": null,
+    "tatoeba_id": null
+  },
+  {
+    "card_id": "vocab:1405800",
+    "jmdict_seq": 1405800,
+    "word": "続ける",
+    "reading": "つづける",
+    "meaning_vi": "tiếp tục (làm); duy trì",
+    "example_ja": null,
+    "example_vi": null,
+    "tatoeba_id": null
+  },
+  {
+    "card_id": "vocab:1405890",
+    "jmdict_seq": 1405890,
+    "word": "卒業",
+    "reading": "そつぎょう",
+    "meaning_vi": "tốt nghiệp",
     "example_ja": null,
     "example_vi": null,
     "tatoeba_id": null
@@ -3860,6 +7580,36 @@
     "tatoeba_id": null
   },
   {
+    "card_id": "vocab:1408220",
+    "jmdict_seq": 1408220,
+    "word": "太る",
+    "reading": "ふとる",
+    "meaning_vi": "béo lên; tăng cân",
+    "example_ja": null,
+    "example_vi": null,
+    "tatoeba_id": null
+  },
+  {
+    "card_id": "vocab:1408810",
+    "jmdict_seq": 1408810,
+    "word": "打つ",
+    "reading": "うつ",
+    "meaning_vi": "đánh; đập; gõ",
+    "example_ja": null,
+    "example_vi": null,
+    "tatoeba_id": null
+  },
+  {
+    "card_id": "vocab:1409110",
+    "jmdict_seq": 1409110,
+    "word": "だめ",
+    "reading": "だめ",
+    "meaning_vi": "không được; vô ích; hỏng; cấm",
+    "example_ja": null,
+    "example_vi": null,
+    "tatoeba_id": null
+  },
+  {
     "card_id": "vocab:1409140",
     "jmdict_seq": 1409140,
     "word": "体",
@@ -3885,6 +7635,16 @@
     "word": "貸す",
     "reading": "かす",
     "meaning_vi": "cho mượn; cho thuê",
+    "example_ja": null,
+    "example_vi": null,
+    "tatoeba_id": null
+  },
+  {
+    "card_id": "vocab:1411300",
+    "jmdict_seq": 1411300,
+    "word": "退院",
+    "reading": "たいいん",
+    "meaning_vi": "xuất viện",
     "example_ja": null,
     "example_vi": null,
     "tatoeba_id": null
@@ -3920,6 +7680,16 @@
     "tatoeba_id": null
   },
   {
+    "card_id": "vocab:1413260",
+    "jmdict_seq": 1413260,
+    "word": "大学生",
+    "reading": "だいがくせい",
+    "meaning_vi": "sinh viên đại học",
+    "example_ja": null,
+    "example_vi": null,
+    "tatoeba_id": null
+  },
+  {
     "card_id": "vocab:1413660",
     "jmdict_seq": 1413660,
     "word": "大好き",
@@ -3935,6 +7705,16 @@
     "word": "大使館",
     "reading": "たいしかん",
     "meaning_vi": "đại sứ quán",
+    "example_ja": null,
+    "example_vi": null,
+    "tatoeba_id": null
+  },
+  {
+    "card_id": "vocab:1413940",
+    "jmdict_seq": 1413940,
+    "word": "大事",
+    "reading": "だいじ",
+    "meaning_vi": "quan trọng; quý giá; hệ trọng",
     "example_ja": null,
     "example_vi": null,
     "tatoeba_id": null
@@ -3980,6 +7760,36 @@
     "tatoeba_id": null
   },
   {
+    "card_id": "vocab:1414470",
+    "jmdict_seq": 1414470,
+    "word": "大体",
+    "reading": "だいたい",
+    "meaning_vi": "đại khái; nói chung; hầu hết",
+    "example_ja": null,
+    "example_vi": null,
+    "tatoeba_id": null
+  },
+  {
+    "card_id": "vocab:1414580",
+    "jmdict_seq": 1414580,
+    "word": "たいてい",
+    "reading": "たいてい",
+    "meaning_vi": "thường; hầu hết; chắc là",
+    "example_ja": null,
+    "example_vi": null,
+    "tatoeba_id": null
+  },
+  {
+    "card_id": "vocab:1414920",
+    "jmdict_seq": 1414920,
+    "word": "大分",
+    "reading": "だいぶ",
+    "meaning_vi": "khá nhiều; đáng kể",
+    "example_ja": null,
+    "example_vi": null,
+    "tatoeba_id": null
+  },
+  {
     "card_id": "vocab:1415000",
     "jmdict_seq": 1415000,
     "word": "たいへん",
@@ -4005,6 +7815,16 @@
     "word": "脱ぐ",
     "reading": "ぬぐ",
     "meaning_vi": "cởi (quần áo, giày)",
+    "example_ja": null,
+    "example_vi": null,
+    "tatoeba_id": null
+  },
+  {
+    "card_id": "vocab:1416700",
+    "jmdict_seq": 1416700,
+    "word": "棚",
+    "reading": "たな",
+    "meaning_vi": "cái kệ; giá",
     "example_ja": null,
     "example_vi": null,
     "tatoeba_id": null
@@ -4060,6 +7880,16 @@
     "tatoeba_id": null
   },
   {
+    "card_id": "vocab:1419860",
+    "jmdict_seq": 1419860,
+    "word": "暖房",
+    "reading": "だんぼう",
+    "meaning_vi": "máy sưởi; sưởi ấm",
+    "example_ja": null,
+    "example_vi": null,
+    "tatoeba_id": null
+  },
+  {
     "card_id": "vocab:1419990",
     "jmdict_seq": 1419990,
     "word": "男",
@@ -4075,6 +7905,26 @@
     "word": "男の子",
     "reading": "おとこのこ",
     "meaning_vi": "bé trai; con trai",
+    "example_ja": null,
+    "example_vi": null,
+    "tatoeba_id": null
+  },
+  {
+    "card_id": "vocab:1420160",
+    "jmdict_seq": 1420160,
+    "word": "男性",
+    "reading": "だんせい",
+    "meaning_vi": "nam giới; đàn ông",
+    "example_ja": null,
+    "example_vi": null,
+    "tatoeba_id": null
+  },
+  {
+    "card_id": "vocab:1420410",
+    "jmdict_seq": 1420410,
+    "word": "知らせる",
+    "reading": "しらせる",
+    "meaning_vi": "báo; thông báo",
     "example_ja": null,
     "example_vi": null,
     "tatoeba_id": null
@@ -4100,11 +7950,41 @@
     "tatoeba_id": null
   },
   {
+    "card_id": "vocab:1421210",
+    "jmdict_seq": 1421210,
+    "word": "地震",
+    "reading": "じしん",
+    "meaning_vi": "động đất",
+    "example_ja": null,
+    "example_vi": null,
+    "tatoeba_id": null
+  },
+  {
     "card_id": "vocab:1421290",
     "jmdict_seq": 1421290,
     "word": "地図",
     "reading": "ちず",
     "meaning_vi": "bản đồ",
+    "example_ja": null,
+    "example_vi": null,
+    "tatoeba_id": null
+  },
+  {
+    "card_id": "vocab:1421540",
+    "jmdict_seq": 1421540,
+    "word": "地理",
+    "reading": "ちり",
+    "meaning_vi": "địa lý",
+    "example_ja": null,
+    "example_vi": null,
+    "tatoeba_id": null
+  },
+  {
+    "card_id": "vocab:1421630",
+    "jmdict_seq": 1421630,
+    "word": "恥ずかしい",
+    "reading": "はずかしい",
+    "meaning_vi": "xấu hổ; ngại; ngượng",
     "example_ja": null,
     "example_vi": null,
     "tatoeba_id": null
@@ -4125,6 +8005,16 @@
     "word": "置く",
     "reading": "おく",
     "meaning_vi": "đặt; để",
+    "example_ja": null,
+    "example_vi": null,
+    "tatoeba_id": null
+  },
+  {
+    "card_id": "vocab:1421900",
+    "jmdict_seq": 1421900,
+    "word": "致す",
+    "reading": "いたす",
+    "meaning_vi": "làm (khiêm nhường ngữ)",
     "example_ja": null,
     "example_vi": null,
     "tatoeba_id": null
@@ -4170,11 +8060,31 @@
     "tatoeba_id": null
   },
   {
+    "card_id": "vocab:1423240",
+    "jmdict_seq": 1423240,
+    "word": "着物",
+    "reading": "きもの",
+    "meaning_vi": "kimono; quần áo",
+    "example_ja": null,
+    "example_vi": null,
+    "tatoeba_id": null
+  },
+  {
     "card_id": "vocab:1423310",
     "jmdict_seq": 1423310,
     "word": "中",
     "reading": "なか",
     "meaning_vi": "bên trong; trong số",
+    "example_ja": null,
+    "example_vi": null,
+    "tatoeba_id": null
+  },
+  {
+    "card_id": "vocab:1423650",
+    "jmdict_seq": 1423650,
+    "word": "中学校",
+    "reading": "ちゅうがっこう",
+    "meaning_vi": "trường cấp hai; trung học cơ sở",
     "example_ja": null,
     "example_vi": null,
     "tatoeba_id": null
@@ -4190,11 +8100,71 @@
     "tatoeba_id": null
   },
   {
+    "card_id": "vocab:1426290",
+    "jmdict_seq": 1426290,
+    "word": "昼休み",
+    "reading": "ひるやすみ",
+    "meaning_vi": "nghỉ trưa; giờ nghỉ trưa",
+    "example_ja": null,
+    "example_vi": null,
+    "tatoeba_id": null
+  },
+  {
+    "card_id": "vocab:1426530",
+    "jmdict_seq": 1426530,
+    "word": "注意",
+    "reading": "ちゅうい",
+    "meaning_vi": "chú ý; cẩn thận; nhắc nhở",
+    "example_ja": null,
+    "example_vi": null,
+    "tatoeba_id": null
+  },
+  {
+    "card_id": "vocab:1426590",
+    "jmdict_seq": 1426590,
+    "word": "注射",
+    "reading": "ちゅうしゃ",
+    "meaning_vi": "tiêm; mũi tiêm",
+    "example_ja": null,
+    "example_vi": null,
+    "tatoeba_id": null
+  },
+  {
+    "card_id": "vocab:1426680",
+    "jmdict_seq": 1426680,
+    "word": "虫",
+    "reading": "むし",
+    "meaning_vi": "côn trùng; sâu bọ",
+    "example_ja": null,
+    "example_vi": null,
+    "tatoeba_id": null
+  },
+  {
+    "card_id": "vocab:1426920",
+    "jmdict_seq": 1426920,
+    "word": "駐車場",
+    "reading": "ちゅうしゃじょう",
+    "meaning_vi": "bãi đỗ xe",
+    "example_ja": null,
+    "example_vi": null,
+    "tatoeba_id": null
+  },
+  {
     "card_id": "vocab:1427340",
     "jmdict_seq": 1427340,
     "word": "ちょうど",
     "reading": "ちょうど",
     "meaning_vi": "vừa đúng; đúng lúc",
+    "example_ja": null,
+    "example_vi": null,
+    "tatoeba_id": null
+  },
+  {
+    "card_id": "vocab:1427360",
+    "jmdict_seq": 1427360,
+    "word": "丁寧",
+    "reading": "ていねい",
+    "meaning_vi": "lịch sự; cẩn thận; chu đáo",
     "example_ja": null,
     "example_vi": null,
     "tatoeba_id": null
@@ -4215,6 +8185,16 @@
     "word": "朝",
     "reading": "あさ",
     "meaning_vi": "buổi sáng",
+    "example_ja": null,
+    "example_vi": null,
+    "tatoeba_id": null
+  },
+  {
+    "card_id": "vocab:1429060",
+    "jmdict_seq": 1429060,
+    "word": "調べる",
+    "reading": "しらべる",
+    "meaning_vi": "tìm hiểu; kiểm tra; tra cứu",
     "example_ja": null,
     "example_vi": null,
     "tatoeba_id": null
@@ -4260,11 +8240,61 @@
     "tatoeba_id": null
   },
   {
+    "card_id": "vocab:1431850",
+    "jmdict_seq": 1431850,
+    "word": "珍しい",
+    "reading": "めずらしい",
+    "meaning_vi": "hiếm; lạ; hiếm thấy",
+    "example_ja": null,
+    "example_vi": null,
+    "tatoeba_id": null
+  },
+  {
     "card_id": "vocab:1432680",
     "jmdict_seq": 1432680,
     "word": "痛い",
     "reading": "いたい",
     "meaning_vi": "đau",
+    "example_ja": null,
+    "example_vi": null,
+    "tatoeba_id": null
+  },
+  {
+    "card_id": "vocab:1432850",
+    "jmdict_seq": 1432850,
+    "word": "通う",
+    "reading": "かよう",
+    "meaning_vi": "đi lại; đi học/đi làm (đều đặn)",
+    "example_ja": null,
+    "example_vi": null,
+    "tatoeba_id": null
+  },
+  {
+    "card_id": "vocab:1433030",
+    "jmdict_seq": 1433030,
+    "word": "通る",
+    "reading": "とおる",
+    "meaning_vi": "đi qua; đi ngang qua; (tuyến xe/tàu) chạy qua",
+    "example_ja": null,
+    "example_vi": null,
+    "tatoeba_id": null
+  },
+  {
+    "card_id": "vocab:1433680",
+    "jmdict_seq": 1433680,
+    "word": "漬ける",
+    "reading": "つける",
+    "meaning_vi": "ngâm; muối (dưa)",
+    "example_ja": null,
+    "example_vi": null,
+    "tatoeba_id": null
+  },
+  {
+    "card_id": "vocab:1434120",
+    "jmdict_seq": 1434120,
+    "word": "釣る",
+    "reading": "つる",
+    "meaning_vi": "câu cá; dụ dỗ",
     "example_ja": null,
     "example_vi": null,
     "tatoeba_id": null
@@ -4290,6 +8320,16 @@
     "tatoeba_id": null
   },
   {
+    "card_id": "vocab:1436510",
+    "jmdict_seq": 1436510,
+    "word": "ほど",
+    "reading": "ほど",
+    "meaning_vi": "khoảng; mức độ; đến mức",
+    "example_ja": null,
+    "example_vi": null,
+    "tatoeba_id": null
+  },
+  {
     "card_id": "vocab:1436560",
     "jmdict_seq": 1436560,
     "word": "閉まる",
@@ -4310,11 +8350,81 @@
     "tatoeba_id": null
   },
   {
+    "card_id": "vocab:1437450",
+    "jmdict_seq": 1437450,
+    "word": "適当",
+    "reading": "てきとう",
+    "meaning_vi": "thích hợp; qua loa; tùy tiện",
+    "example_ja": null,
+    "example_vi": null,
+    "tatoeba_id": null
+  },
+  {
     "card_id": "vocab:1438690",
     "jmdict_seq": 1438690,
     "word": "天気",
     "reading": "てんき",
     "meaning_vi": "thời tiết",
+    "example_ja": null,
+    "example_vi": null,
+    "tatoeba_id": null
+  },
+  {
+    "card_id": "vocab:1438770",
+    "jmdict_seq": 1438770,
+    "word": "天気予報",
+    "reading": "てんきよほう",
+    "meaning_vi": "dự báo thời tiết",
+    "example_ja": null,
+    "example_vi": null,
+    "tatoeba_id": null
+  },
+  {
+    "card_id": "vocab:1440660",
+    "jmdict_seq": 1440660,
+    "word": "展覧会",
+    "reading": "てんらんかい",
+    "meaning_vi": "triển lãm",
+    "example_ja": null,
+    "example_vi": null,
+    "tatoeba_id": null
+  },
+  {
+    "card_id": "vocab:1440670",
+    "jmdict_seq": 1440670,
+    "word": "店員",
+    "reading": "てんいん",
+    "meaning_vi": "nhân viên cửa hàng",
+    "example_ja": null,
+    "example_vi": null,
+    "tatoeba_id": null
+  },
+  {
+    "card_id": "vocab:1441390",
+    "jmdict_seq": 1441390,
+    "word": "点",
+    "reading": "てん",
+    "meaning_vi": "điểm; chấm; điểm số",
+    "example_ja": null,
+    "example_vi": null,
+    "tatoeba_id": null
+  },
+  {
+    "card_id": "vocab:1441870",
+    "jmdict_seq": 1441870,
+    "word": "伝える",
+    "reading": "つたえる",
+    "meaning_vi": "truyền đạt; nhắn lại; truyền lại",
+    "example_ja": null,
+    "example_vi": null,
+    "tatoeba_id": null
+  },
+  {
+    "card_id": "vocab:1442750",
+    "jmdict_seq": 1442750,
+    "word": "田舎",
+    "reading": "いなか",
+    "meaning_vi": "quê; nông thôn; quê hương",
     "example_ja": null,
     "example_vi": null,
     "tatoeba_id": null
@@ -4340,11 +8450,41 @@
     "tatoeba_id": null
   },
   {
+    "card_id": "vocab:1443660",
+    "jmdict_seq": 1443660,
+    "word": "電灯",
+    "reading": "でんとう",
+    "meaning_vi": "đèn điện",
+    "example_ja": null,
+    "example_vi": null,
+    "tatoeba_id": null
+  },
+  {
+    "card_id": "vocab:1443760",
+    "jmdict_seq": 1443760,
+    "word": "電報",
+    "reading": "でんぽう",
+    "meaning_vi": "bức điện báo",
+    "example_ja": null,
+    "example_vi": null,
+    "tatoeba_id": null
+  },
+  {
     "card_id": "vocab:1443840",
     "jmdict_seq": 1443840,
     "word": "電話",
     "reading": "でんわ",
     "meaning_vi": "điện thoại; cuộc gọi",
+    "example_ja": null,
+    "example_vi": null,
+    "tatoeba_id": null
+  },
+  {
+    "card_id": "vocab:1444270",
+    "jmdict_seq": 1444270,
+    "word": "塗る",
+    "reading": "ぬる",
+    "meaning_vi": "sơn; bôi; quét",
     "example_ja": null,
     "example_vi": null,
     "tatoeba_id": null
@@ -4370,11 +8510,41 @@
     "tatoeba_id": null
   },
   {
+    "card_id": "vocab:1444980",
+    "jmdict_seq": 1444980,
+    "word": "都合",
+    "reading": "つごう",
+    "meaning_vi": "hoàn cảnh; sự thuận tiện; lý do",
+    "example_ja": null,
+    "example_vi": null,
+    "tatoeba_id": null
+  },
+  {
     "card_id": "vocab:1445590",
     "jmdict_seq": 1445590,
     "word": "土曜日",
     "reading": "どようび",
     "meaning_vi": "thứ bảy",
+    "example_ja": null,
+    "example_vi": null,
+    "tatoeba_id": null
+  },
+  {
+    "card_id": "vocab:1445690",
+    "jmdict_seq": 1445690,
+    "word": "怒る",
+    "reading": "おこる",
+    "meaning_vi": "giận; nổi giận; mắng",
+    "example_ja": null,
+    "example_vi": null,
+    "tatoeba_id": null
+  },
+  {
+    "card_id": "vocab:1445790",
+    "jmdict_seq": 1445790,
+    "word": "倒れる",
+    "reading": "たおれる",
+    "meaning_vi": "ngã; đổ; sụp; ngã bệnh",
     "example_ja": null,
     "example_vi": null,
     "tatoeba_id": null
@@ -4390,11 +8560,61 @@
     "tatoeba_id": null
   },
   {
+    "card_id": "vocab:1446760",
+    "jmdict_seq": 1446760,
+    "word": "島",
+    "reading": "しま",
+    "meaning_vi": "đảo; hòn đảo",
+    "example_ja": null,
+    "example_vi": null,
+    "tatoeba_id": null
+  },
+  {
+    "card_id": "vocab:1447000",
+    "jmdict_seq": 1447000,
+    "word": "投げる",
+    "reading": "なげる",
+    "meaning_vi": "ném; quăng; bỏ cuộc",
+    "example_ja": null,
+    "example_vi": null,
+    "tatoeba_id": null
+  },
+  {
     "card_id": "vocab:1447440",
     "jmdict_seq": 1447440,
     "word": "東",
     "reading": "ひがし",
     "meaning_vi": "phía đông",
+    "example_ja": null,
+    "example_vi": null,
+    "tatoeba_id": null
+  },
+  {
+    "card_id": "vocab:1448440",
+    "jmdict_seq": 1448440,
+    "word": "盗む",
+    "reading": "ぬすむ",
+    "meaning_vi": "ăn trộm; lấy cắp",
+    "example_ja": null,
+    "example_vi": null,
+    "tatoeba_id": null
+  },
+  {
+    "card_id": "vocab:1448580",
+    "jmdict_seq": 1448580,
+    "word": "湯",
+    "reading": "ゆ",
+    "meaning_vi": "nước nóng; nước sôi; bồn tắm nước nóng",
+    "example_ja": null,
+    "example_vi": null,
+    "tatoeba_id": null
+  },
+  {
+    "card_id": "vocab:1449530",
+    "jmdict_seq": 1449530,
+    "word": "答",
+    "reading": "こたえ",
+    "meaning_vi": "câu trả lời; đáp án",
     "example_ja": null,
     "example_vi": null,
     "tatoeba_id": null
@@ -4410,6 +8630,36 @@
     "tatoeba_id": null
   },
   {
+    "card_id": "vocab:1449890",
+    "jmdict_seq": 1449890,
+    "word": "とうとう",
+    "reading": "とうとう",
+    "meaning_vi": "cuối cùng; rốt cuộc",
+    "example_ja": null,
+    "example_vi": null,
+    "tatoeba_id": null
+  },
+  {
+    "card_id": "vocab:1450270",
+    "jmdict_seq": 1450270,
+    "word": "踏む",
+    "reading": "ふむ",
+    "meaning_vi": "giẫm; đạp; đặt chân đến; trải qua",
+    "example_ja": null,
+    "example_vi": null,
+    "tatoeba_id": null
+  },
+  {
+    "card_id": "vocab:1450330",
+    "jmdict_seq": 1450330,
+    "word": "逃げる",
+    "reading": "にげる",
+    "meaning_vi": "chạy trốn; trốn thoát; né tránh",
+    "example_ja": null,
+    "example_vi": null,
+    "tatoeba_id": null
+  },
+  {
     "card_id": "vocab:1451150",
     "jmdict_seq": 1451150,
     "word": "働く",
@@ -4420,11 +8670,31 @@
     "tatoeba_id": null
   },
   {
+    "card_id": "vocab:1451210",
+    "jmdict_seq": 1451210,
+    "word": "動く",
+    "reading": "うごく",
+    "meaning_vi": "chuyển động; hoạt động; di chuyển",
+    "example_ja": null,
+    "example_vi": null,
+    "tatoeba_id": null
+  },
+  {
     "card_id": "vocab:1451470",
     "jmdict_seq": 1451470,
     "word": "動物",
     "reading": "どうぶつ",
     "meaning_vi": "động vật",
+    "example_ja": null,
+    "example_vi": null,
+    "tatoeba_id": null
+  },
+  {
+    "card_id": "vocab:1451490",
+    "jmdict_seq": 1451490,
+    "word": "動物園",
+    "reading": "どうぶつえん",
+    "meaning_vi": "sở thú; vườn thú",
     "example_ja": null,
     "example_vi": null,
     "tatoeba_id": null
@@ -4450,11 +8720,61 @@
     "tatoeba_id": null
   },
   {
+    "card_id": "vocab:1454180",
+    "jmdict_seq": 1454180,
+    "word": "道具",
+    "reading": "どうぐ",
+    "meaning_vi": "dụng cụ; công cụ; đồ dùng",
+    "example_ja": null,
+    "example_vi": null,
+    "tatoeba_id": null
+  },
+  {
+    "card_id": "vocab:1454670",
+    "jmdict_seq": 1454670,
+    "word": "特に",
+    "reading": "とくに",
+    "meaning_vi": "đặc biệt; nhất là",
+    "example_ja": null,
+    "example_vi": null,
+    "tatoeba_id": null
+  },
+  {
+    "card_id": "vocab:1454750",
+    "jmdict_seq": 1454750,
+    "word": "特急",
+    "reading": "とっきゅう",
+    "meaning_vi": "tàu tốc hành đặc biệt; tàu nhanh ít dừng",
+    "example_ja": null,
+    "example_vi": null,
+    "tatoeba_id": null
+  },
+  {
+    "card_id": "vocab:1455280",
+    "jmdict_seq": 1455280,
+    "word": "特別",
+    "reading": "とくべつ",
+    "meaning_vi": "đặc biệt; riêng biệt",
+    "example_ja": null,
+    "example_vi": null,
+    "tatoeba_id": null
+  },
+  {
     "card_id": "vocab:1456360",
     "jmdict_seq": 1456360,
     "word": "読む",
     "reading": "よむ",
     "meaning_vi": "đọc",
+    "example_ja": null,
+    "example_vi": null,
+    "tatoeba_id": null
+  },
+  {
+    "card_id": "vocab:1457210",
+    "jmdict_seq": 1457210,
+    "word": "届ける",
+    "reading": "とどける",
+    "meaning_vi": "chuyển đến; giao tới; báo (cho cơ quan)",
     "example_ja": null,
     "example_vi": null,
     "tatoeba_id": null
@@ -4475,6 +8795,16 @@
     "word": "曇る",
     "reading": "くもる",
     "meaning_vi": "có mây; mờ đi",
+    "example_ja": null,
+    "example_vi": null,
+    "tatoeba_id": null
+  },
+  {
+    "card_id": "vocab:1457730",
+    "jmdict_seq": 1457730,
+    "word": "うち",
+    "reading": "うち",
+    "meaning_vi": "trong; trong lúc; trong số; nhà (của mình)",
     "example_ja": null,
     "example_vi": null,
     "tatoeba_id": null
@@ -4550,6 +8880,26 @@
     "tatoeba_id": null
   },
   {
+    "card_id": "vocab:1463770",
+    "jmdict_seq": 1463770,
+    "word": "日",
+    "reading": "ひ",
+    "meaning_vi": "ngày; mặt trời; ánh nắng",
+    "example_ja": null,
+    "example_vi": null,
+    "tatoeba_id": null
+  },
+  {
+    "card_id": "vocab:1463930",
+    "jmdict_seq": 1463930,
+    "word": "日記",
+    "reading": "にっき",
+    "meaning_vi": "nhật ký",
+    "example_ja": null,
+    "example_vi": null,
+    "tatoeba_id": null
+  },
+  {
     "card_id": "vocab:1464900",
     "jmdict_seq": 1464900,
     "word": "日曜日",
@@ -4580,11 +8930,41 @@
     "tatoeba_id": null
   },
   {
+    "card_id": "vocab:1465720",
+    "jmdict_seq": 1465720,
+    "word": "入院",
+    "reading": "にゅういん",
+    "meaning_vi": "nhập viện",
+    "example_ja": null,
+    "example_vi": null,
+    "tatoeba_id": null
+  },
+  {
+    "card_id": "vocab:1465850",
+    "jmdict_seq": 1465850,
+    "word": "入学",
+    "reading": "にゅうがく",
+    "meaning_vi": "nhập học; vào trường",
+    "example_ja": null,
+    "example_vi": null,
+    "tatoeba_id": null
+  },
+  {
     "card_id": "vocab:1466940",
     "jmdict_seq": 1466940,
     "word": "どうして",
     "reading": "どうして",
     "meaning_vi": "tại sao; làm thế nào",
+    "example_ja": null,
+    "example_vi": null,
+    "tatoeba_id": null
+  },
+  {
+    "card_id": "vocab:1467620",
+    "jmdict_seq": 1467620,
+    "word": "ぬれる",
+    "reading": "ぬれる",
+    "meaning_vi": "bị ướt",
     "example_ja": null,
     "example_vi": null,
     "tatoeba_id": null
@@ -4600,11 +8980,31 @@
     "tatoeba_id": null
   },
   {
+    "card_id": "vocab:1467710",
+    "jmdict_seq": 1467710,
+    "word": "熱",
+    "reading": "ねつ",
+    "meaning_vi": "sốt; nhiệt; nhiệt huyết",
+    "example_ja": null,
+    "example_vi": null,
+    "tatoeba_id": null
+  },
+  {
     "card_id": "vocab:1467720",
     "jmdict_seq": 1467720,
     "word": "熱い",
     "reading": "あつい",
     "meaning_vi": "nóng (khi chạm vào)",
+    "example_ja": null,
+    "example_vi": null,
+    "tatoeba_id": null
+  },
+  {
+    "card_id": "vocab:1467910",
+    "jmdict_seq": 1467910,
+    "word": "ねっしん",
+    "reading": "ねっしん",
+    "meaning_vi": "nhiệt tình; hăng hái; chăm chú",
     "example_ja": null,
     "example_vi": null,
     "tatoeba_id": null
@@ -4620,11 +9020,41 @@
     "tatoeba_id": null
   },
   {
+    "card_id": "vocab:1472270",
+    "jmdict_seq": 1472270,
+    "word": "拝見",
+    "reading": "はいけん",
+    "meaning_vi": "xem (khiêm nhường)",
+    "example_ja": null,
+    "example_vi": null,
+    "tatoeba_id": null
+  },
+  {
     "card_id": "vocab:1472740",
     "jmdict_seq": 1472740,
     "word": "背広",
     "reading": "せびろ",
     "meaning_vi": "com-lê; bộ vest",
+    "example_ja": null,
+    "example_vi": null,
+    "tatoeba_id": null
+  },
+  {
+    "card_id": "vocab:1472800",
+    "jmdict_seq": 1472800,
+    "word": "背中",
+    "reading": "せなか",
+    "meaning_vi": "lưng",
+    "example_ja": null,
+    "example_vi": null,
+    "tatoeba_id": null
+  },
+  {
+    "card_id": "vocab:1473230",
+    "jmdict_seq": 1473230,
+    "word": "倍",
+    "reading": "ばい",
+    "meaning_vi": "gấp đôi; gấp (số lần)",
     "example_ja": null,
     "example_vi": null,
     "tatoeba_id": null
@@ -4645,6 +9075,16 @@
     "word": "売る",
     "reading": "うる",
     "meaning_vi": "bán",
+    "example_ja": null,
+    "example_vi": null,
+    "tatoeba_id": null
+  },
+  {
+    "card_id": "vocab:1474850",
+    "jmdict_seq": 1474850,
+    "word": "泊まる",
+    "reading": "とまる",
+    "meaning_vi": "trọ; ở lại qua đêm (khách sạn)",
     "example_ja": null,
     "example_vi": null,
     "tatoeba_id": null
@@ -4680,6 +9120,16 @@
     "tatoeba_id": null
   },
   {
+    "card_id": "vocab:1476430",
+    "jmdict_seq": 1476430,
+    "word": "はず",
+    "reading": "はず",
+    "meaning_vi": "chắc chắn là; hẳn là; theo dự kiến",
+    "example_ja": null,
+    "example_vi": null,
+    "tatoeba_id": null
+  },
+  {
     "card_id": "vocab:1476920",
     "jmdict_seq": 1476920,
     "word": "八日",
@@ -4700,6 +9150,26 @@
     "tatoeba_id": null
   },
   {
+    "card_id": "vocab:1477170",
+    "jmdict_seq": 1477170,
+    "word": "発音",
+    "reading": "はつおん",
+    "meaning_vi": "phát âm",
+    "example_ja": null,
+    "example_vi": null,
+    "tatoeba_id": null
+  },
+  {
+    "card_id": "vocab:1477950",
+    "jmdict_seq": 1477950,
+    "word": "髪",
+    "reading": "かみ",
+    "meaning_vi": "tóc",
+    "example_ja": null,
+    "example_vi": null,
+    "tatoeba_id": null
+  },
+  {
     "card_id": "vocab:1478750",
     "jmdict_seq": 1478750,
     "word": "半",
@@ -4715,6 +9185,16 @@
     "word": "半分",
     "reading": "はんぶん",
     "meaning_vi": "một nửa",
+    "example_ja": null,
+    "example_vi": null,
+    "tatoeba_id": null
+  },
+  {
+    "card_id": "vocab:1480670",
+    "jmdict_seq": 1480670,
+    "word": "反対",
+    "reading": "はんたい",
+    "meaning_vi": "phản đối; ngược lại; đối diện",
     "example_ja": null,
     "example_vi": null,
     "tatoeba_id": null
@@ -4750,11 +9230,71 @@
     "tatoeba_id": null
   },
   {
+    "card_id": "vocab:1482340",
+    "jmdict_seq": 1482340,
+    "word": "番組",
+    "reading": "ばんぐみ",
+    "meaning_vi": "chương trình (TV/radio)",
+    "example_ja": null,
+    "example_vi": null,
+    "tatoeba_id": null
+  },
+  {
+    "card_id": "vocab:1483070",
+    "jmdict_seq": 1483070,
+    "word": "彼",
+    "reading": "かれ",
+    "meaning_vi": "anh ấy; bạn trai",
+    "example_ja": null,
+    "example_vi": null,
+    "tatoeba_id": null
+  },
+  {
+    "card_id": "vocab:1483090",
+    "jmdict_seq": 1483090,
+    "word": "彼ら",
+    "reading": "かれら",
+    "meaning_vi": "họ; bọn họ",
+    "example_ja": null,
+    "example_vi": null,
+    "tatoeba_id": null
+  },
+  {
+    "card_id": "vocab:1483150",
+    "jmdict_seq": 1483150,
+    "word": "彼女",
+    "reading": "かのじょ",
+    "meaning_vi": "cô ấy; bạn gái",
+    "example_ja": null,
+    "example_vi": null,
+    "tatoeba_id": null
+  },
+  {
     "card_id": "vocab:1483185",
     "jmdict_seq": 1483185,
     "word": "あちら",
     "reading": "あちら",
     "meaning_vi": "phía đó; đằng kia; kia (lịch sự)",
+    "example_ja": null,
+    "example_vi": null,
+    "tatoeba_id": null
+  },
+  {
+    "card_id": "vocab:1483190",
+    "jmdict_seq": 1483190,
+    "word": "悲しい",
+    "reading": "かなしい",
+    "meaning_vi": "buồn; đau buồn",
+    "example_ja": null,
+    "example_vi": null,
+    "tatoeba_id": null
+  },
+  {
+    "card_id": "vocab:1483540",
+    "jmdict_seq": 1483540,
+    "word": "比べる",
+    "reading": "くらべる",
+    "meaning_vi": "so sánh",
     "example_ja": null,
     "example_vi": null,
     "tatoeba_id": null
@@ -4770,11 +9310,51 @@
     "tatoeba_id": null
   },
   {
+    "card_id": "vocab:1484930",
+    "jmdict_seq": 1484930,
+    "word": "非常に",
+    "reading": "ひじょうに",
+    "meaning_vi": "rất; vô cùng",
+    "example_ja": null,
+    "example_vi": null,
+    "tatoeba_id": null
+  },
+  {
     "card_id": "vocab:1485470",
     "jmdict_seq": 1485470,
     "word": "飛行機",
     "reading": "ひこうき",
     "meaning_vi": "máy bay",
+    "example_ja": null,
+    "example_vi": null,
+    "tatoeba_id": null
+  },
+  {
+    "card_id": "vocab:1485520",
+    "jmdict_seq": 1485520,
+    "word": "飛行場",
+    "reading": "ひこうじょう",
+    "meaning_vi": "sân bay",
+    "example_ja": null,
+    "example_vi": null,
+    "tatoeba_id": null
+  },
+  {
+    "card_id": "vocab:1486360",
+    "jmdict_seq": 1486360,
+    "word": "美しい",
+    "reading": "うつくしい",
+    "meaning_vi": "đẹp; xinh đẹp",
+    "example_ja": null,
+    "example_vi": null,
+    "tatoeba_id": null
+  },
+  {
+    "card_id": "vocab:1486460",
+    "jmdict_seq": 1486460,
+    "word": "美術館",
+    "reading": "びじゅつかん",
+    "meaning_vi": "bảo tàng mỹ thuật",
     "example_ja": null,
     "example_vi": null,
     "tatoeba_id": null
@@ -4800,11 +9380,41 @@
     "tatoeba_id": null
   },
   {
+    "card_id": "vocab:1487400",
+    "jmdict_seq": 1487400,
+    "word": "必ず",
+    "reading": "かならず",
+    "meaning_vi": "nhất định; chắc chắn; luôn luôn",
+    "example_ja": null,
+    "example_vi": null,
+    "tatoeba_id": null
+  },
+  {
+    "card_id": "vocab:1487660",
+    "jmdict_seq": 1487660,
+    "word": "必要",
+    "reading": "ひつよう",
+    "meaning_vi": "cần thiết; cần",
+    "example_ja": null,
+    "example_vi": null,
+    "tatoeba_id": null
+  },
+  {
     "card_id": "vocab:1488000",
     "jmdict_seq": 1488000,
     "word": "百",
     "reading": "ひゃく",
     "meaning_vi": "trăm; 100",
+    "example_ja": null,
+    "example_vi": null,
+    "tatoeba_id": null
+  },
+  {
+    "card_id": "vocab:1489340",
+    "jmdict_seq": 1489340,
+    "word": "表",
+    "reading": "おもて",
+    "meaning_vi": "mặt trước; bề mặt; bên ngoài",
     "example_ja": null,
     "example_vi": null,
     "tatoeba_id": null
@@ -4830,11 +9440,41 @@
     "tatoeba_id": null
   },
   {
+    "card_id": "vocab:1490670",
+    "jmdict_seq": 1490670,
+    "word": "品物",
+    "reading": "しなもの",
+    "meaning_vi": "hàng hóa; đồ vật",
+    "example_ja": null,
+    "example_vi": null,
+    "tatoeba_id": null
+  },
+  {
+    "card_id": "vocab:1494860",
+    "jmdict_seq": 1494860,
+    "word": "不便",
+    "reading": "ふべん",
+    "meaning_vi": "bất tiện",
+    "example_ja": null,
+    "example_vi": null,
+    "tatoeba_id": null
+  },
+  {
     "card_id": "vocab:1495000",
     "jmdict_seq": 1495000,
     "word": "まずい",
     "reading": "まずい",
     "meaning_vi": "dở; không ngon",
+    "example_ja": null,
+    "example_vi": null,
+    "tatoeba_id": null
+  },
+  {
+    "card_id": "vocab:1495740",
+    "jmdict_seq": 1495740,
+    "word": "付く",
+    "reading": "つく",
+    "meaning_vi": "dính; gắn; được kèm theo",
     "example_ja": null,
     "example_vi": null,
     "tatoeba_id": null
@@ -4850,11 +9490,71 @@
     "tatoeba_id": null
   },
   {
+    "card_id": "vocab:1496480",
+    "jmdict_seq": 1496480,
+    "word": "夫",
+    "reading": "おっと",
+    "meaning_vi": "chồng",
+    "example_ja": null,
+    "example_vi": null,
+    "tatoeba_id": null
+  },
+  {
+    "card_id": "vocab:1496890",
+    "jmdict_seq": 1496890,
+    "word": "布団",
+    "reading": "ふとん",
+    "meaning_vi": "chăn đệm; nệm futon",
+    "example_ja": null,
+    "example_vi": null,
+    "tatoeba_id": null
+  },
+  {
+    "card_id": "vocab:1497190",
+    "jmdict_seq": 1497190,
+    "word": "普通",
+    "reading": "ふつう",
+    "meaning_vi": "bình thường; thông thường; tàu thường (dừng mọi ga)",
+    "example_ja": null,
+    "example_vi": null,
+    "tatoeba_id": null
+  },
+  {
+    "card_id": "vocab:1497980",
+    "jmdict_seq": 1497980,
+    "word": "負ける",
+    "reading": "まける",
+    "meaning_vi": "thua; chịu thua; kém hơn",
+    "example_ja": null,
+    "example_vi": null,
+    "tatoeba_id": null
+  },
+  {
+    "card_id": "vocab:1499230",
+    "jmdict_seq": 1499230,
+    "word": "ぶどう",
+    "reading": "ぶどう",
+    "meaning_vi": "nho",
+    "example_ja": null,
+    "example_vi": null,
+    "tatoeba_id": null
+  },
+  {
     "card_id": "vocab:1499320",
     "jmdict_seq": 1499320,
     "word": "部屋",
     "reading": "へや",
     "meaning_vi": "căn phòng; phòng",
+    "example_ja": null,
+    "example_vi": null,
+    "tatoeba_id": null
+  },
+  {
+    "card_id": "vocab:1499460",
+    "jmdict_seq": 1499460,
+    "word": "部長",
+    "reading": "ぶちょう",
+    "meaning_vi": "trưởng phòng; trưởng ban",
     "example_ja": null,
     "example_vi": null,
     "tatoeba_id": null
@@ -4890,11 +9590,51 @@
     "tatoeba_id": null
   },
   {
+    "card_id": "vocab:1500800",
+    "jmdict_seq": 1500800,
+    "word": "復習",
+    "reading": "ふくしゅう",
+    "meaning_vi": "ôn tập",
+    "example_ja": null,
+    "example_vi": null,
+    "tatoeba_id": null
+  },
+  {
     "card_id": "vocab:1500940",
     "jmdict_seq": 1500940,
     "word": "服",
     "reading": "ふく",
     "meaning_vi": "quần áo; trang phục",
+    "example_ja": null,
+    "example_vi": null,
+    "tatoeba_id": null
+  },
+  {
+    "card_id": "vocab:1501350",
+    "jmdict_seq": 1501350,
+    "word": "複雑",
+    "reading": "ふくざつ",
+    "meaning_vi": "phức tạp",
+    "example_ja": null,
+    "example_vi": null,
+    "tatoeba_id": null
+  },
+  {
+    "card_id": "vocab:1501620",
+    "jmdict_seq": 1501620,
+    "word": "払う",
+    "reading": "はらう",
+    "meaning_vi": "trả (tiền); phủi; xua đi",
+    "example_ja": null,
+    "example_vi": null,
+    "tatoeba_id": null
+  },
+  {
+    "card_id": "vocab:1501660",
+    "jmdict_seq": 1501660,
+    "word": "沸かす",
+    "reading": "わかす",
+    "meaning_vi": "đun sôi; đun (nước tắm)",
     "example_ja": null,
     "example_vi": null,
     "tatoeba_id": null
@@ -4910,11 +9650,41 @@
     "tatoeba_id": null
   },
   {
+    "card_id": "vocab:1505120",
+    "jmdict_seq": 1505120,
+    "word": "文化",
+    "reading": "ぶんか",
+    "meaning_vi": "văn hóa",
+    "example_ja": null,
+    "example_vi": null,
+    "tatoeba_id": null
+  },
+  {
+    "card_id": "vocab:1505190",
+    "jmdict_seq": 1505190,
+    "word": "文学",
+    "reading": "ぶんがく",
+    "meaning_vi": "văn học",
+    "example_ja": null,
+    "example_vi": null,
+    "tatoeba_id": null
+  },
+  {
     "card_id": "vocab:1505470",
     "jmdict_seq": 1505470,
     "word": "文章",
     "reading": "ぶんしょう",
     "meaning_vi": "bài văn; câu văn",
+    "example_ja": null,
+    "example_vi": null,
+    "tatoeba_id": null
+  },
+  {
+    "card_id": "vocab:1505600",
+    "jmdict_seq": 1505600,
+    "word": "文法",
+    "reading": "ぶんぽう",
+    "meaning_vi": "ngữ pháp",
     "example_ja": null,
     "example_vi": null,
     "tatoeba_id": null
@@ -4960,6 +9730,76 @@
     "tatoeba_id": null
   },
   {
+    "card_id": "vocab:1508750",
+    "jmdict_seq": 1508750,
+    "word": "米",
+    "reading": "こめ",
+    "meaning_vi": "gạo",
+    "example_ja": null,
+    "example_vi": null,
+    "tatoeba_id": null
+  },
+  {
+    "card_id": "vocab:1509290",
+    "jmdict_seq": 1509290,
+    "word": "壁",
+    "reading": "かべ",
+    "meaning_vi": "tường; vách; rào cản",
+    "example_ja": null,
+    "example_vi": null,
+    "tatoeba_id": null
+  },
+  {
+    "card_id": "vocab:1509430",
+    "jmdict_seq": 1509430,
+    "word": "別",
+    "reading": "べつ",
+    "meaning_vi": "khác; riêng; sự phân biệt",
+    "example_ja": null,
+    "example_vi": null,
+    "tatoeba_id": null
+  },
+  {
+    "card_id": "vocab:1510640",
+    "jmdict_seq": 1510640,
+    "word": "変",
+    "reading": "へん",
+    "meaning_vi": "lạ; kỳ lạ; kỳ quặc",
+    "example_ja": null,
+    "example_vi": null,
+    "tatoeba_id": null
+  },
+  {
+    "card_id": "vocab:1510650",
+    "jmdict_seq": 1510650,
+    "word": "変える",
+    "reading": "かえる",
+    "meaning_vi": "thay đổi; đổi (tha động)",
+    "example_ja": null,
+    "example_vi": null,
+    "tatoeba_id": null
+  },
+  {
+    "card_id": "vocab:1510790",
+    "jmdict_seq": 1510790,
+    "word": "変わる",
+    "reading": "かわる",
+    "meaning_vi": "thay đổi; khác lạ (tự động)",
+    "example_ja": null,
+    "example_vi": null,
+    "tatoeba_id": null
+  },
+  {
+    "card_id": "vocab:1511790",
+    "jmdict_seq": 1511790,
+    "word": "片付ける",
+    "reading": "かたづける",
+    "meaning_vi": "dọn dẹp; sắp xếp; giải quyết",
+    "example_ja": null,
+    "example_vi": null,
+    "tatoeba_id": null
+  },
+  {
     "card_id": "vocab:1512070",
     "jmdict_seq": 1512070,
     "word": "辺",
@@ -4975,6 +9815,16 @@
     "word": "返す",
     "reading": "かえす",
     "meaning_vi": "trả lại; hoàn lại",
+    "example_ja": null,
+    "example_vi": null,
+    "tatoeba_id": null
+  },
+  {
+    "card_id": "vocab:1512220",
+    "jmdict_seq": 1512220,
+    "word": "返事",
+    "reading": "へんじ",
+    "meaning_vi": "trả lời; hồi âm",
     "example_ja": null,
     "example_vi": null,
     "tatoeba_id": null
@@ -5020,6 +9870,26 @@
     "tatoeba_id": null
   },
   {
+    "card_id": "vocab:1514960",
+    "jmdict_seq": 1514960,
+    "word": "暮れる",
+    "reading": "くれる",
+    "meaning_vi": "trời tối; hết (ngày, năm)",
+    "example_ja": null,
+    "example_vi": null,
+    "tatoeba_id": null
+  },
+  {
+    "card_id": "vocab:1516750",
+    "jmdict_seq": 1516750,
+    "word": "放送",
+    "reading": "ほうそう",
+    "meaning_vi": "phát sóng; chương trình phát thanh",
+    "example_ja": null,
+    "example_vi": null,
+    "tatoeba_id": null
+  },
+  {
     "card_id": "vocab:1516925",
     "jmdict_seq": 1516925,
     "word": "方",
@@ -5035,6 +9905,36 @@
     "word": "方",
     "reading": "ほう",
     "meaning_vi": "phía; bên; hướng (dùng để so sánh)",
+    "example_ja": null,
+    "example_vi": null,
+    "tatoeba_id": null
+  },
+  {
+    "card_id": "vocab:1517480",
+    "jmdict_seq": 1517480,
+    "word": "法律",
+    "reading": "ほうりつ",
+    "meaning_vi": "pháp luật; luật",
+    "example_ja": null,
+    "example_vi": null,
+    "tatoeba_id": null
+  },
+  {
+    "card_id": "vocab:1518070",
+    "jmdict_seq": 1518070,
+    "word": "訪ねる",
+    "reading": "たずねる",
+    "meaning_vi": "thăm; đến thăm",
+    "example_ja": null,
+    "example_vi": null,
+    "tatoeba_id": null
+  },
+  {
+    "card_id": "vocab:1518540",
+    "jmdict_seq": 1518540,
+    "word": "亡くなる",
+    "reading": "なくなる",
+    "meaning_vi": "mất; qua đời",
     "example_ja": null,
     "example_vi": null,
     "tatoeba_id": null
@@ -5060,6 +9960,16 @@
     "tatoeba_id": null
   },
   {
+    "card_id": "vocab:1519230",
+    "jmdict_seq": 1519230,
+    "word": "忘れ物",
+    "reading": "わすれもの",
+    "meaning_vi": "đồ bỏ quên; đồ để quên",
+    "example_ja": null,
+    "example_vi": null,
+    "tatoeba_id": null
+  },
+  {
     "card_id": "vocab:1519290",
     "jmdict_seq": 1519290,
     "word": "忙しい",
@@ -5070,11 +9980,41 @@
     "tatoeba_id": null
   },
   {
+    "card_id": "vocab:1520120",
+    "jmdict_seq": 1520120,
+    "word": "貿易",
+    "reading": "ぼうえき",
+    "meaning_vi": "mậu dịch; thương mại quốc tế",
+    "example_ja": null,
+    "example_vi": null,
+    "tatoeba_id": null
+  },
+  {
     "card_id": "vocab:1520670",
     "jmdict_seq": 1520670,
     "word": "北",
     "reading": "きた",
     "meaning_vi": "phía bắc; hướng bắc",
+    "example_ja": null,
+    "example_vi": null,
+    "tatoeba_id": null
+  },
+  {
+    "card_id": "vocab:1521400",
+    "jmdict_seq": 1521400,
+    "word": "僕",
+    "reading": "ぼく",
+    "meaning_vi": "tôi; tớ (nam giới dùng)",
+    "example_ja": null,
+    "example_vi": null,
+    "tatoeba_id": null
+  },
+  {
+    "card_id": "vocab:1522050",
+    "jmdict_seq": 1522050,
+    "word": "ほとんど",
+    "reading": "ほとんど",
+    "meaning_vi": "hầu hết; gần như; hầu như không (đi với phủ định)",
     "example_ja": null,
     "example_vi": null,
     "tatoeba_id": null
@@ -5105,6 +10045,16 @@
     "word": "ほんとう",
     "reading": "ほんとう",
     "meaning_vi": "thật; sự thật; thật sự",
+    "example_ja": null,
+    "example_vi": null,
+    "tatoeba_id": null
+  },
+  {
+    "card_id": "vocab:1523400",
+    "jmdict_seq": 1523400,
+    "word": "翻訳",
+    "reading": "ほんやく",
+    "meaning_vi": "dịch (văn bản); bản dịch",
     "example_ja": null,
     "example_vi": null,
     "tatoeba_id": null
@@ -5180,11 +10130,51 @@
     "tatoeba_id": null
   },
   {
+    "card_id": "vocab:1524990",
+    "jmdict_seq": 1524990,
+    "word": "または",
+    "reading": "または",
+    "meaning_vi": "hoặc; hay là",
+    "example_ja": null,
+    "example_vi": null,
+    "tatoeba_id": null
+  },
+  {
     "card_id": "vocab:1526360",
     "jmdict_seq": 1526360,
     "word": "万年筆",
     "reading": "まんねんひつ",
     "meaning_vi": "bút máy",
+    "example_ja": null,
+    "example_vi": null,
+    "tatoeba_id": null
+  },
+  {
+    "card_id": "vocab:1526920",
+    "jmdict_seq": 1526920,
+    "word": "漫画",
+    "reading": "まんが",
+    "meaning_vi": "truyện tranh; manga",
+    "example_ja": null,
+    "example_vi": null,
+    "tatoeba_id": null
+  },
+  {
+    "card_id": "vocab:1526960",
+    "jmdict_seq": 1526960,
+    "word": "味",
+    "reading": "あじ",
+    "meaning_vi": "vị; mùi vị; sức hấp dẫn",
+    "example_ja": null,
+    "example_vi": null,
+    "tatoeba_id": null
+  },
+  {
+    "card_id": "vocab:1527040",
+    "jmdict_seq": 1527040,
+    "word": "味噌",
+    "reading": "みそ",
+    "meaning_vi": "miso; tương miso",
     "example_ja": null,
     "example_vi": null,
     "tatoeba_id": null
@@ -5200,11 +10190,71 @@
     "tatoeba_id": null
   },
   {
+    "card_id": "vocab:1529330",
+    "jmdict_seq": 1529330,
+    "word": "眠い",
+    "reading": "ねむい",
+    "meaning_vi": "buồn ngủ",
+    "example_ja": null,
+    "example_vi": null,
+    "tatoeba_id": null
+  },
+  {
+    "card_id": "vocab:1529390",
+    "jmdict_seq": 1529390,
+    "word": "眠る",
+    "reading": "ねむる",
+    "meaning_vi": "ngủ; ngủ say",
+    "example_ja": null,
+    "example_vi": null,
+    "tatoeba_id": null
+  },
+  {
+    "card_id": "vocab:1529410",
+    "jmdict_seq": 1529410,
+    "word": "夢",
+    "reading": "ゆめ",
+    "meaning_vi": "giấc mơ; ước mơ",
+    "example_ja": null,
+    "example_vi": null,
+    "tatoeba_id": null
+  },
+  {
     "card_id": "vocab:1529530",
     "jmdict_seq": 1529530,
     "word": "無くす",
     "reading": "なくす",
     "meaning_vi": "làm mất; đánh mất; loại bỏ",
+    "example_ja": null,
+    "example_vi": null,
+    "tatoeba_id": null
+  },
+  {
+    "card_id": "vocab:1529550",
+    "jmdict_seq": 1529550,
+    "word": "無くなる",
+    "reading": "なくなる",
+    "meaning_vi": "mất; hết; biến mất",
+    "example_ja": null,
+    "example_vi": null,
+    "tatoeba_id": null
+  },
+  {
+    "card_id": "vocab:1530970",
+    "jmdict_seq": 1530970,
+    "word": "無理",
+    "reading": "むり",
+    "meaning_vi": "vô lý; không thể; quá sức",
+    "example_ja": null,
+    "example_vi": null,
+    "tatoeba_id": null
+  },
+  {
+    "card_id": "vocab:1531190",
+    "jmdict_seq": 1531190,
+    "word": "娘",
+    "reading": "むすめ",
+    "meaning_vi": "con gái; cô gái",
     "example_ja": null,
     "example_vi": null,
     "tatoeba_id": null
@@ -5240,11 +10290,31 @@
     "tatoeba_id": null
   },
   {
+    "card_id": "vocab:1532910",
+    "jmdict_seq": 1532910,
+    "word": "鳴る",
+    "reading": "なる",
+    "meaning_vi": "kêu; reo; vang lên",
+    "example_ja": null,
+    "example_vi": null,
+    "tatoeba_id": null
+  },
+  {
     "card_id": "vocab:1533580",
     "jmdict_seq": 1533580,
     "word": "おもしろい",
     "reading": "おもしろい",
     "meaning_vi": "thú vị; hay; buồn cười",
+    "example_ja": null,
+    "example_vi": null,
+    "tatoeba_id": null
+  },
+  {
+    "card_id": "vocab:1533820",
+    "jmdict_seq": 1533820,
+    "word": "毛",
+    "reading": "け",
+    "meaning_vi": "lông; tóc; len",
     "example_ja": null,
     "example_vi": null,
     "tatoeba_id": null
@@ -5260,11 +10330,61 @@
     "tatoeba_id": null
   },
   {
+    "card_id": "vocab:1534870",
+    "jmdict_seq": 1534870,
+    "word": "木綿",
+    "reading": "もめん",
+    "meaning_vi": "vải bông; cotton",
+    "example_ja": null,
+    "example_vi": null,
+    "tatoeba_id": null
+  },
+  {
     "card_id": "vocab:1534890",
     "jmdict_seq": 1534890,
     "word": "木曜日",
     "reading": "もくようび",
     "meaning_vi": "thứ năm",
+    "example_ja": null,
+    "example_vi": null,
+    "tatoeba_id": null
+  },
+  {
+    "card_id": "vocab:1535780",
+    "jmdict_seq": 1535780,
+    "word": "もちろん",
+    "reading": "もちろん",
+    "meaning_vi": "tất nhiên; dĩ nhiên",
+    "example_ja": null,
+    "example_vi": null,
+    "tatoeba_id": null
+  },
+  {
+    "card_id": "vocab:1535810",
+    "jmdict_seq": 1535810,
+    "word": "もっとも",
+    "reading": "もっとも",
+    "meaning_vi": "nhất; tuy nhiên; có điều",
+    "example_ja": null,
+    "example_vi": null,
+    "tatoeba_id": null
+  },
+  {
+    "card_id": "vocab:1535880",
+    "jmdict_seq": 1535880,
+    "word": "戻る",
+    "reading": "もどる",
+    "meaning_vi": "quay lại; trở về; lấy lại",
+    "example_ja": null,
+    "example_vi": null,
+    "tatoeba_id": null
+  },
+  {
+    "card_id": "vocab:1535910",
+    "jmdict_seq": 1535910,
+    "word": "もらう",
+    "reading": "もらう",
+    "meaning_vi": "nhận; được (ai đó làm cho)",
     "example_ja": null,
     "example_vi": null,
     "tatoeba_id": null
@@ -5300,11 +10420,81 @@
     "tatoeba_id": null
   },
   {
+    "card_id": "vocab:1537980",
+    "jmdict_seq": 1537980,
+    "word": "役に立つ",
+    "reading": "やくにたつ",
+    "meaning_vi": "có ích; hữu dụng",
+    "example_ja": null,
+    "example_vi": null,
+    "tatoeba_id": null
+  },
+  {
+    "card_id": "vocab:1538130",
+    "jmdict_seq": 1538130,
+    "word": "約束",
+    "reading": "やくそく",
+    "meaning_vi": "hứa; lời hứa; cuộc hẹn",
+    "example_ja": null,
+    "example_vi": null,
+    "tatoeba_id": null
+  },
+  {
     "card_id": "vocab:1538160",
     "jmdict_seq": 1538160,
     "word": "薬",
     "reading": "くすり",
     "meaning_vi": "thuốc",
+    "example_ja": null,
+    "example_vi": null,
+    "tatoeba_id": null
+  },
+  {
+    "card_id": "vocab:1538330",
+    "jmdict_seq": 1538330,
+    "word": "訳",
+    "reading": "わけ",
+    "meaning_vi": "lý do; nghĩa; ý nghĩa",
+    "example_ja": null,
+    "example_vi": null,
+    "tatoeba_id": null
+  },
+  {
+    "card_id": "vocab:1538440",
+    "jmdict_seq": 1538440,
+    "word": "踊る",
+    "reading": "おどる",
+    "meaning_vi": "nhảy; múa",
+    "example_ja": null,
+    "example_vi": null,
+    "tatoeba_id": null
+  },
+  {
+    "card_id": "vocab:1538820",
+    "jmdict_seq": 1538820,
+    "word": "輸出",
+    "reading": "ゆしゅつ",
+    "meaning_vi": "xuất khẩu",
+    "example_ja": null,
+    "example_vi": null,
+    "tatoeba_id": null
+  },
+  {
+    "card_id": "vocab:1538870",
+    "jmdict_seq": 1538870,
+    "word": "輸入",
+    "reading": "ゆにゅう",
+    "meaning_vi": "nhập khẩu",
+    "example_ja": null,
+    "example_vi": null,
+    "tatoeba_id": null
+  },
+  {
+    "card_id": "vocab:1539040",
+    "jmdict_seq": 1539040,
+    "word": "優しい",
+    "reading": "やさしい",
+    "meaning_vi": "hiền; tốt bụng; dịu dàng",
     "example_ja": null,
     "example_vi": null,
     "tatoeba_id": null
@@ -5325,6 +10515,16 @@
     "word": "有名",
     "reading": "ゆうめい",
     "meaning_vi": "nổi tiếng",
+    "example_ja": null,
+    "example_vi": null,
+    "tatoeba_id": null
+  },
+  {
+    "card_id": "vocab:1542070",
+    "jmdict_seq": 1542070,
+    "word": "遊び",
+    "reading": "あそび",
+    "meaning_vi": "trò chơi; sự vui chơi",
     "example_ja": null,
     "example_vi": null,
     "tatoeba_id": null
@@ -5370,11 +10570,91 @@
     "tatoeba_id": null
   },
   {
+    "card_id": "vocab:1543070",
+    "jmdict_seq": 1543070,
+    "word": "予習",
+    "reading": "よしゅう",
+    "meaning_vi": "chuẩn bị bài",
+    "example_ja": null,
+    "example_vi": null,
+    "tatoeba_id": null
+  },
+  {
+    "card_id": "vocab:1543240",
+    "jmdict_seq": 1543240,
+    "word": "予定",
+    "reading": "よてい",
+    "meaning_vi": "dự định; kế hoạch; lịch trình",
+    "example_ja": null,
+    "example_vi": null,
+    "tatoeba_id": null
+  },
+  {
+    "card_id": "vocab:1543750",
+    "jmdict_seq": 1543750,
+    "word": "予約",
+    "reading": "よやく",
+    "meaning_vi": "đặt trước; hẹn trước",
+    "example_ja": null,
+    "example_vi": null,
+    "tatoeba_id": null
+  },
+  {
+    "card_id": "vocab:1545710",
+    "jmdict_seq": 1545710,
+    "word": "揺れる",
+    "reading": "ゆれる",
+    "meaning_vi": "rung; lắc; đung đưa",
+    "example_ja": null,
+    "example_vi": null,
+    "tatoeba_id": null
+  },
+  {
     "card_id": "vocab:1546020",
     "jmdict_seq": 1546020,
     "word": "洋服",
     "reading": "ようふく",
     "meaning_vi": "quần áo kiểu Tây",
+    "example_ja": null,
+    "example_vi": null,
+    "tatoeba_id": null
+  },
+  {
+    "card_id": "vocab:1546200",
+    "jmdict_seq": 1546200,
+    "word": "用",
+    "reading": "よう",
+    "meaning_vi": "việc; việc cần làm; dùng cho",
+    "example_ja": null,
+    "example_vi": null,
+    "tatoeba_id": null
+  },
+  {
+    "card_id": "vocab:1546220",
+    "jmdict_seq": 1546220,
+    "word": "用意",
+    "reading": "ようい",
+    "meaning_vi": "chuẩn bị",
+    "example_ja": null,
+    "example_vi": null,
+    "tatoeba_id": null
+  },
+  {
+    "card_id": "vocab:1546300",
+    "jmdict_seq": 1546300,
+    "word": "用事",
+    "reading": "ようじ",
+    "meaning_vi": "việc cần làm; việc bận",
+    "example_ja": null,
+    "example_vi": null,
+    "tatoeba_id": null
+  },
+  {
+    "card_id": "vocab:1546550",
+    "jmdict_seq": 1546550,
+    "word": "葉",
+    "reading": "は",
+    "meaning_vi": "lá",
     "example_ja": null,
     "example_vi": null,
     "tatoeba_id": null
@@ -5395,6 +10675,16 @@
     "word": "要る",
     "reading": "いる",
     "meaning_vi": "cần; cần thiết",
+    "example_ja": null,
+    "example_vi": null,
+    "tatoeba_id": null
+  },
+  {
+    "card_id": "vocab:1546880",
+    "jmdict_seq": 1546880,
+    "word": "踊り",
+    "reading": "おどり",
+    "meaning_vi": "điệu nhảy; múa",
     "example_ja": null,
     "example_vi": null,
     "tatoeba_id": null
@@ -5470,11 +10760,61 @@
     "tatoeba_id": null
   },
   {
+    "card_id": "vocab:1548550",
+    "jmdict_seq": 1548550,
+    "word": "落る",
+    "reading": "おちる",
+    "meaning_vi": "rơi; rớt; giảm sút",
+    "example_ja": null,
+    "example_vi": null,
+    "tatoeba_id": null
+  },
+  {
     "card_id": "vocab:1549140",
     "jmdict_seq": 1549140,
     "word": "卵",
     "reading": "たまご",
     "meaning_vi": "trứng",
+    "example_ja": null,
+    "example_vi": null,
+    "tatoeba_id": null
+  },
+  {
+    "card_id": "vocab:1549660",
+    "jmdict_seq": 1549660,
+    "word": "利用",
+    "reading": "りよう",
+    "meaning_vi": "sử dụng; tận dụng",
+    "example_ja": null,
+    "example_vi": null,
+    "tatoeba_id": null
+  },
+  {
+    "card_id": "vocab:1550140",
+    "jmdict_seq": 1550140,
+    "word": "理由",
+    "reading": "りゆう",
+    "meaning_vi": "lý do",
+    "example_ja": null,
+    "example_vi": null,
+    "tatoeba_id": null
+  },
+  {
+    "card_id": "vocab:1550190",
+    "jmdict_seq": 1550190,
+    "word": "裏",
+    "reading": "うら",
+    "meaning_vi": "mặt sau; phía sau; mặt trái",
+    "example_ja": null,
+    "example_vi": null,
+    "tatoeba_id": null
+  },
+  {
+    "card_id": "vocab:1551530",
+    "jmdict_seq": 1551530,
+    "word": "立てる",
+    "reading": "たてる",
+    "meaning_vi": "dựng lên; dựng đứng; tạo ra (tiếng động)",
     "example_ja": null,
     "example_vi": null,
     "tatoeba_id": null
@@ -5500,11 +10840,41 @@
     "tatoeba_id": null
   },
   {
+    "card_id": "vocab:1552760",
+    "jmdict_seq": 1552760,
+    "word": "留守",
+    "reading": "るす",
+    "meaning_vi": "vắng nhà; đi vắng; trông nhà",
+    "example_ja": null,
+    "example_vi": null,
+    "tatoeba_id": null
+  },
+  {
+    "card_id": "vocab:1553130",
+    "jmdict_seq": 1553130,
+    "word": "旅館",
+    "reading": "りょかん",
+    "meaning_vi": "lữ quán; nhà trọ kiểu Nhật",
+    "example_ja": null,
+    "example_vi": null,
+    "tatoeba_id": null
+  },
+  {
     "card_id": "vocab:1553170",
     "jmdict_seq": 1553170,
     "word": "旅行",
     "reading": "りょこう",
     "meaning_vi": "du lịch; chuyến đi",
+    "example_ja": null,
+    "example_vi": null,
+    "tatoeba_id": null
+  },
+  {
+    "card_id": "vocab:1554010",
+    "jmdict_seq": 1554010,
+    "word": "両方",
+    "reading": "りょうほう",
+    "meaning_vi": "cả hai; cả hai bên",
     "example_ja": null,
     "example_vi": null,
     "tatoeba_id": null
@@ -5530,6 +10900,16 @@
     "tatoeba_id": null
   },
   {
+    "card_id": "vocab:1554820",
+    "jmdict_seq": 1554820,
+    "word": "力",
+    "reading": "ちから",
+    "meaning_vi": "sức lực; sức mạnh; năng lực",
+    "example_ja": null,
+    "example_vi": null,
+    "tatoeba_id": null
+  },
+  {
     "card_id": "vocab:1555300",
     "jmdict_seq": 1555300,
     "word": "緑",
@@ -5540,11 +10920,41 @@
     "tatoeba_id": null
   },
   {
+    "card_id": "vocab:1555440",
+    "jmdict_seq": 1555440,
+    "word": "林",
+    "reading": "はやし",
+    "meaning_vi": "rừng thưa; khu rừng nhỏ",
+    "example_ja": null,
+    "example_vi": null,
+    "tatoeba_id": null
+  },
+  {
     "card_id": "vocab:1555830",
     "jmdict_seq": 1555830,
     "word": "隣",
     "reading": "となり",
     "meaning_vi": "bên cạnh; nhà bên cạnh",
+    "example_ja": null,
+    "example_vi": null,
+    "tatoeba_id": null
+  },
+  {
+    "card_id": "vocab:1556370",
+    "jmdict_seq": 1556370,
+    "word": "例えば",
+    "reading": "たとえば",
+    "meaning_vi": "ví dụ; chẳng hạn",
+    "example_ja": null,
+    "example_vi": null,
+    "tatoeba_id": null
+  },
+  {
+    "card_id": "vocab:1556630",
+    "jmdict_seq": 1556630,
+    "word": "冷える",
+    "reading": "ひえる",
+    "meaning_vi": "lạnh đi; nguội đi; se lạnh",
     "example_ja": null,
     "example_vi": null,
     "tatoeba_id": null
@@ -5570,6 +10980,16 @@
     "tatoeba_id": null
   },
   {
+    "card_id": "vocab:1557290",
+    "jmdict_seq": 1557290,
+    "word": "冷房",
+    "reading": "れいぼう",
+    "meaning_vi": "máy lạnh; điều hòa làm mát",
+    "example_ja": null,
+    "example_vi": null,
+    "tatoeba_id": null
+  },
+  {
     "card_id": "vocab:1557630",
     "jmdict_seq": 1557630,
     "word": "零",
@@ -5580,11 +11000,41 @@
     "tatoeba_id": null
   },
   {
+    "card_id": "vocab:1558050",
+    "jmdict_seq": 1558050,
+    "word": "歴史",
+    "reading": "れきし",
+    "meaning_vi": "lịch sử",
+    "example_ja": null,
+    "example_vi": null,
+    "tatoeba_id": null
+  },
+  {
     "card_id": "vocab:1559160",
     "jmdict_seq": 1559160,
     "word": "練習",
     "reading": "れんしゅう",
     "meaning_vi": "luyện tập",
+    "example_ja": null,
+    "example_vi": null,
+    "tatoeba_id": null
+  },
+  {
+    "card_id": "vocab:1559290",
+    "jmdict_seq": 1559290,
+    "word": "連れる",
+    "reading": "つれる",
+    "meaning_vi": "dẫn theo; đưa đi cùng",
+    "example_ja": null,
+    "example_vi": null,
+    "tatoeba_id": null
+  },
+  {
+    "card_id": "vocab:1559900",
+    "jmdict_seq": 1559900,
+    "word": "連絡",
+    "reading": "れんらく",
+    "meaning_vi": "liên lạc",
     "example_ja": null,
     "example_vi": null,
     "tatoeba_id": null
@@ -5620,11 +11070,31 @@
     "tatoeba_id": null
   },
   {
+    "card_id": "vocab:1562850",
+    "jmdict_seq": 1562850,
+    "word": "腕",
+    "reading": "うで",
+    "meaning_vi": "cánh tay; tài năng; kỹ năng",
+    "example_ja": null,
+    "example_vi": null,
+    "tatoeba_id": null
+  },
+  {
     "card_id": "vocab:1565560",
     "jmdict_seq": 1565560,
     "word": "はし",
     "reading": "はし",
     "meaning_vi": "mỏ (chim)",
+    "example_ja": null,
+    "example_vi": null,
+    "tatoeba_id": null
+  },
+  {
+    "card_id": "vocab:1567450",
+    "jmdict_seq": 1567450,
+    "word": "すり",
+    "reading": "すり",
+    "meaning_vi": "kẻ móc túi",
     "example_ja": null,
     "example_vi": null,
     "tatoeba_id": null
@@ -5660,6 +11130,16 @@
     "tatoeba_id": null
   },
   {
+    "card_id": "vocab:1576250",
+    "jmdict_seq": 1576250,
+    "word": "一度",
+    "reading": "いちど",
+    "meaning_vi": "một lần; một lúc",
+    "example_ja": null,
+    "example_vi": null,
+    "tatoeba_id": null
+  },
+  {
     "card_id": "vocab:1576260",
     "jmdict_seq": 1576260,
     "word": "一日",
@@ -5685,6 +11165,16 @@
     "word": "黄色",
     "reading": "きいろ",
     "meaning_vi": "màu vàng",
+    "example_ja": null,
+    "example_vi": null,
+    "tatoeba_id": null
+  },
+  {
+    "card_id": "vocab:1576900",
+    "jmdict_seq": 1576900,
+    "word": "音",
+    "reading": "おと",
+    "meaning_vi": "âm thanh; tiếng động",
     "example_ja": null,
     "example_vi": null,
     "tatoeba_id": null
@@ -5780,6 +11270,16 @@
     "tatoeba_id": null
   },
   {
+    "card_id": "vocab:1578700",
+    "jmdict_seq": 1578700,
+    "word": "工場",
+    "reading": "こうじょう",
+    "meaning_vi": "nhà máy; xưởng",
+    "example_ja": null,
+    "example_vi": null,
+    "tatoeba_id": null
+  },
+  {
     "card_id": "vocab:1578850",
     "jmdict_seq": 1578850,
     "word": "行く",
@@ -5860,6 +11360,16 @@
     "tatoeba_id": null
   },
   {
+    "card_id": "vocab:1579720",
+    "jmdict_seq": 1579720,
+    "word": "寂しい",
+    "reading": "さびしい",
+    "meaning_vi": "buồn; cô đơn; hiu quạnh",
+    "example_ja": null,
+    "example_vi": null,
+    "tatoeba_id": null
+  },
+  {
     "card_id": "vocab:1579840",
     "jmdict_seq": 1579840,
     "word": "十",
@@ -5910,6 +11420,16 @@
     "tatoeba_id": null
   },
   {
+    "card_id": "vocab:1581710",
+    "jmdict_seq": 1581710,
+    "word": "昼間",
+    "reading": "ひるま",
+    "meaning_vi": "ban ngày",
+    "example_ja": null,
+    "example_vi": null,
+    "tatoeba_id": null
+  },
+  {
     "card_id": "vocab:1581930",
     "jmdict_seq": 1581930,
     "word": "弟",
@@ -5925,6 +11445,16 @@
     "word": "店",
     "reading": "みせ",
     "meaning_vi": "cửa hàng; quán",
+    "example_ja": null,
+    "example_vi": null,
+    "tatoeba_id": null
+  },
+  {
+    "card_id": "vocab:1582200",
+    "jmdict_seq": 1582200,
+    "word": "途中",
+    "reading": "とちゅう",
+    "meaning_vi": "giữa đường; dọc đường; giữa chừng",
     "example_ja": null,
     "example_vi": null,
     "tatoeba_id": null
@@ -6010,11 +11540,31 @@
     "tatoeba_id": null
   },
   {
+    "card_id": "vocab:1583630",
+    "jmdict_seq": 1583630,
+    "word": "つき",
+    "reading": "つき",
+    "meaning_vi": "kèm theo; có gắn (〜付き)",
+    "example_ja": null,
+    "example_vi": null,
+    "tatoeba_id": null
+  },
+  {
     "card_id": "vocab:1583720",
     "jmdict_seq": 1583720,
     "word": "風邪",
     "reading": "かぜ",
     "meaning_vi": "cảm; cảm cúm",
+    "example_ja": null,
+    "example_vi": null,
+    "tatoeba_id": null
+  },
+  {
+    "card_id": "vocab:1584060",
+    "jmdict_seq": 1584060,
+    "word": "包む",
+    "reading": "つつむ",
+    "meaning_vi": "gói; bọc; bao phủ",
     "example_ja": null,
     "example_vi": null,
     "tatoeba_id": null
@@ -6130,6 +11680,16 @@
     "tatoeba_id": null
   },
   {
+    "card_id": "vocab:1586265",
+    "jmdict_seq": 1586265,
+    "word": "すく",
+    "reading": "すく",
+    "meaning_vi": "vắng đi; bớt đông; đói bụng",
+    "example_ja": null,
+    "example_vi": null,
+    "tatoeba_id": null
+  },
+  {
     "card_id": "vocab:1586270",
     "jmdict_seq": 1586270,
     "word": "開く",
@@ -6170,6 +11730,16 @@
     "tatoeba_id": null
   },
   {
+    "card_id": "vocab:1587290",
+    "jmdict_seq": 1587290,
+    "word": "いただく",
+    "reading": "いただく",
+    "meaning_vi": "nhận (khiêm nhường ngữ); ăn; uống",
+    "example_ja": null,
+    "example_vi": null,
+    "tatoeba_id": null
+  },
+  {
     "card_id": "vocab:1587610",
     "jmdict_seq": 1587610,
     "word": "嫌",
@@ -6190,11 +11760,51 @@
     "tatoeba_id": null
   },
   {
+    "card_id": "vocab:1588060",
+    "jmdict_seq": 1588060,
+    "word": "受付",
+    "reading": "うけつけ",
+    "meaning_vi": "quầy lễ tân; sự tiếp nhận",
+    "example_ja": null,
+    "example_vi": null,
+    "tatoeba_id": null
+  },
+  {
     "card_id": "vocab:1588120",
     "jmdict_seq": 1588120,
     "word": "歌う",
     "reading": "うたう",
     "meaning_vi": "hát",
+    "example_ja": null,
+    "example_vi": null,
+    "tatoeba_id": null
+  },
+  {
+    "card_id": "vocab:1588320",
+    "jmdict_seq": 1588320,
+    "word": "写す",
+    "reading": "うつす",
+    "meaning_vi": "chép; sao chép; chụp (ảnh)",
+    "example_ja": null,
+    "example_vi": null,
+    "tatoeba_id": null
+  },
+  {
+    "card_id": "vocab:1588550",
+    "jmdict_seq": 1588550,
+    "word": "売り場",
+    "reading": "うりば",
+    "meaning_vi": "quầy bán; nơi bán hàng",
+    "example_ja": null,
+    "example_vi": null,
+    "tatoeba_id": null
+  },
+  {
+    "card_id": "vocab:1588730",
+    "jmdict_seq": 1588730,
+    "word": "選ぶ",
+    "reading": "えらぶ",
+    "meaning_vi": "chọn; lựa chọn",
     "example_ja": null,
     "example_vi": null,
     "tatoeba_id": null
@@ -6210,11 +11820,81 @@
     "tatoeba_id": null
   },
   {
+    "card_id": "vocab:1589030",
+    "jmdict_seq": 1589030,
+    "word": "贈り物",
+    "reading": "おくりもの",
+    "meaning_vi": "quà tặng; món quà",
+    "example_ja": null,
+    "example_vi": null,
+    "tatoeba_id": null
+  },
+  {
+    "card_id": "vocab:1589040",
+    "jmdict_seq": 1589040,
+    "word": "遅れる",
+    "reading": "おくれる",
+    "meaning_vi": "trễ; chậm; tụt lại",
+    "example_ja": null,
+    "example_vi": null,
+    "tatoeba_id": null
+  },
+  {
+    "card_id": "vocab:1589060",
+    "jmdict_seq": 1589060,
+    "word": "行う",
+    "reading": "おこなう",
+    "meaning_vi": "tiến hành; thực hiện; tổ chức",
+    "example_ja": null,
+    "example_vi": null,
+    "tatoeba_id": null
+  },
+  {
+    "card_id": "vocab:1589110",
+    "jmdict_seq": 1589110,
+    "word": "押し入れ",
+    "reading": "おしいれ",
+    "meaning_vi": "tủ âm tường (để chăn đệm)",
+    "example_ja": null,
+    "example_vi": null,
+    "tatoeba_id": null
+  },
+  {
+    "card_id": "vocab:1589260",
+    "jmdict_seq": 1589260,
+    "word": "落す",
+    "reading": "おとす",
+    "meaning_vi": "làm rơi; đánh rơi; đánh mất",
+    "example_ja": null,
+    "example_vi": null,
+    "tatoeba_id": null
+  },
+  {
+    "card_id": "vocab:1589350",
+    "jmdict_seq": 1589350,
+    "word": "思う",
+    "reading": "おもう",
+    "meaning_vi": "nghĩ; cho rằng; định",
+    "example_ja": null,
+    "example_vi": null,
+    "tatoeba_id": null
+  },
+  {
     "card_id": "vocab:1589500",
     "jmdict_seq": 1589500,
     "word": "降りる",
     "reading": "おりる",
     "meaning_vi": "xuống (xe, núi); đi xuống",
+    "example_ja": null,
+    "example_vi": null,
+    "tatoeba_id": null
+  },
+  {
+    "card_id": "vocab:1589590",
+    "jmdict_seq": 1589590,
+    "word": "終わり",
+    "reading": "おわり",
+    "meaning_vi": "kết thúc; hồi kết",
     "example_ja": null,
     "example_vi": null,
     "tatoeba_id": null
@@ -6240,11 +11920,61 @@
     "tatoeba_id": null
   },
   {
+    "card_id": "vocab:1590480",
+    "jmdict_seq": 1590480,
+    "word": "格好",
+    "reading": "かっこう",
+    "meaning_vi": "dáng vẻ; hình dạng; cách ăn mặc",
+    "example_ja": null,
+    "example_vi": null,
+    "tatoeba_id": null
+  },
+  {
+    "card_id": "vocab:1590770",
+    "jmdict_seq": 1590770,
+    "word": "代わり",
+    "reading": "かわり",
+    "meaning_vi": "sự thay thế; người thay thế; bù lại",
+    "example_ja": null,
+    "example_vi": null,
+    "tatoeba_id": null
+  },
+  {
     "card_id": "vocab:1591110",
     "jmdict_seq": 1591110,
     "word": "聞く",
     "reading": "きく",
     "meaning_vi": "nghe; hỏi; lắng nghe",
+    "example_ja": null,
+    "example_vi": null,
+    "tatoeba_id": null
+  },
+  {
+    "card_id": "vocab:1591150",
+    "jmdict_seq": 1591150,
+    "word": "聞こえる",
+    "reading": "きこえる",
+    "meaning_vi": "nghe thấy; nghe có vẻ",
+    "example_ja": null,
+    "example_vi": null,
+    "tatoeba_id": null
+  },
+  {
+    "card_id": "vocab:1591420",
+    "jmdict_seq": 1591420,
+    "word": "決る",
+    "reading": "きまる",
+    "meaning_vi": "được quyết định; được định ra",
+    "example_ja": null,
+    "example_vi": null,
+    "tatoeba_id": null
+  },
+  {
+    "card_id": "vocab:1591430",
+    "jmdict_seq": 1591430,
+    "word": "気持ち",
+    "reading": "きもち",
+    "meaning_vi": "cảm giác; tâm trạng; cảm xúc",
     "example_ja": null,
     "example_vi": null,
     "tatoeba_id": null
@@ -6270,11 +12000,31 @@
     "tatoeba_id": null
   },
   {
+    "card_id": "vocab:1592270",
+    "jmdict_seq": 1592270,
+    "word": "首",
+    "reading": "くび",
+    "meaning_vi": "cổ; cái đầu; bị sa thải",
+    "example_ja": null,
+    "example_vi": null,
+    "tatoeba_id": null
+  },
+  {
     "card_id": "vocab:1592340",
     "jmdict_seq": 1592340,
     "word": "曇り",
     "reading": "くもり",
     "meaning_vi": "trời nhiều mây; âm u",
+    "example_ja": null,
+    "example_vi": null,
+    "tatoeba_id": null
+  },
+  {
+    "card_id": "vocab:1592500",
+    "jmdict_seq": 1592500,
+    "word": "具合",
+    "reading": "ぐあい",
+    "meaning_vi": "tình trạng; sức khỏe; cách thức",
     "example_ja": null,
     "example_vi": null,
     "tatoeba_id": null
@@ -6290,11 +12040,111 @@
     "tatoeba_id": null
   },
   {
+    "card_id": "vocab:1593410",
+    "jmdict_seq": 1593410,
+    "word": "込む",
+    "reading": "こむ",
+    "meaning_vi": "đông đúc; chật ních; (sau động từ) vào trong",
+    "example_ja": null,
+    "example_vi": null,
+    "tatoeba_id": null
+  },
+  {
+    "card_id": "vocab:1593480",
+    "jmdict_seq": 1593480,
+    "word": "怖い",
+    "reading": "こわい",
+    "meaning_vi": "đáng sợ; sợ",
+    "example_ja": null,
+    "example_vi": null,
+    "tatoeba_id": null
+  },
+  {
+    "card_id": "vocab:1593570",
+    "jmdict_seq": 1593570,
+    "word": "ご存じ",
+    "reading": "ごぞんじ",
+    "meaning_vi": "biết (kính ngữ); người quen",
+    "example_ja": null,
+    "example_vi": null,
+    "tatoeba_id": null
+  },
+  {
+    "card_id": "vocab:1593590",
+    "jmdict_seq": 1593590,
+    "word": "ごちそう",
+    "reading": "ごちそう",
+    "meaning_vi": "bữa ăn ngon; bữa tiệc; khao (ăn uống)",
+    "example_ja": null,
+    "example_vi": null,
+    "tatoeba_id": null
+  },
+  {
+    "card_id": "vocab:1593670",
+    "jmdict_seq": 1593670,
+    "word": "探す",
+    "reading": "さがす",
+    "meaning_vi": "tìm; tìm kiếm",
+    "example_ja": null,
+    "example_vi": null,
+    "tatoeba_id": null
+  },
+  {
+    "card_id": "vocab:1594110",
+    "jmdict_seq": 1594110,
+    "word": "仕方",
+    "reading": "しかた",
+    "meaning_vi": "cách làm; phương pháp",
+    "example_ja": null,
+    "example_vi": null,
+    "tatoeba_id": null
+  },
+  {
+    "card_id": "vocab:1594400",
+    "jmdict_seq": 1594400,
+    "word": "しっかり",
+    "reading": "しっかり",
+    "meaning_vi": "chắc chắn; vững vàng; đàng hoàng",
+    "example_ja": null,
+    "example_vi": null,
+    "tatoeba_id": null
+  },
+  {
     "card_id": "vocab:1595020",
     "jmdict_seq": 1595020,
     "word": "しょうゆ",
     "reading": "しょうゆ",
     "meaning_vi": "nước tương; xì dầu",
+    "example_ja": null,
+    "example_vi": null,
+    "tatoeba_id": null
+  },
+  {
+    "card_id": "vocab:1595270",
+    "jmdict_seq": 1595270,
+    "word": "辞典",
+    "reading": "じてん",
+    "meaning_vi": "từ điển",
+    "example_ja": null,
+    "example_vi": null,
+    "tatoeba_id": null
+  },
+  {
+    "card_id": "vocab:1596780",
+    "jmdict_seq": 1596780,
+    "word": "台風",
+    "reading": "たいふう",
+    "meaning_vi": "bão; bão nhiệt đới",
+    "example_ja": null,
+    "example_vi": null,
+    "tatoeba_id": null
+  },
+  {
+    "card_id": "vocab:1596930",
+    "jmdict_seq": 1596930,
+    "word": "確か",
+    "reading": "たしか",
+    "meaning_vi": "chắc chắn; xác thực; nếu tôi nhớ không nhầm",
     "example_ja": null,
     "example_vi": null,
     "tatoeba_id": null
@@ -6340,6 +12190,16 @@
     "tatoeba_id": null
   },
   {
+    "card_id": "vocab:1597780",
+    "jmdict_seq": 1597780,
+    "word": "捕まえる",
+    "reading": "つかまえる",
+    "meaning_vi": "bắt; tóm; nắm lấy",
+    "example_ja": null,
+    "example_vi": null,
+    "tatoeba_id": null
+  },
+  {
     "card_id": "vocab:1597890",
     "jmdict_seq": 1597890,
     "word": "作る",
@@ -6370,11 +12230,111 @@
     "tatoeba_id": null
   },
   {
+    "card_id": "vocab:1599340",
+    "jmdict_seq": 1599340,
+    "word": "泥棒",
+    "reading": "どろぼう",
+    "meaning_vi": "kẻ trộm; trộm cắp",
+    "example_ja": null,
+    "example_vi": null,
+    "tatoeba_id": null
+  },
+  {
+    "card_id": "vocab:1599390",
+    "jmdict_seq": 1599390,
+    "word": "直す",
+    "reading": "なおす",
+    "meaning_vi": "sửa; sửa chữa; sửa lại (lỗi)",
+    "example_ja": null,
+    "example_vi": null,
+    "tatoeba_id": null
+  },
+  {
+    "card_id": "vocab:1599400",
+    "jmdict_seq": 1599400,
+    "word": "治る",
+    "reading": "なおる",
+    "meaning_vi": "khỏi (bệnh); lành",
+    "example_ja": null,
+    "example_vi": null,
+    "tatoeba_id": null
+  },
+  {
+    "card_id": "vocab:1599420",
+    "jmdict_seq": 1599420,
+    "word": "中々",
+    "reading": "なかなか",
+    "meaning_vi": "khá; rất; (mãi mà) không... (đi với phủ định)",
+    "example_ja": null,
+    "example_vi": null,
+    "tatoeba_id": null
+  },
+  {
+    "card_id": "vocab:1599760",
+    "jmdict_seq": 1599760,
+    "word": "におい",
+    "reading": "におい",
+    "meaning_vi": "mùi; hương",
+    "example_ja": null,
+    "example_vi": null,
+    "tatoeba_id": null
+  },
+  {
+    "card_id": "vocab:1599800",
+    "jmdict_seq": 1599800,
+    "word": "二階建て",
+    "reading": "にかいだて",
+    "meaning_vi": "nhà hai tầng",
+    "example_ja": null,
+    "example_vi": null,
+    "tatoeba_id": null
+  },
+  {
+    "card_id": "vocab:1600160",
+    "jmdict_seq": 1600160,
+    "word": "ねだん",
+    "reading": "ねだん",
+    "meaning_vi": "giá; giá cả",
+    "example_ja": null,
+    "example_vi": null,
+    "tatoeba_id": null
+  },
+  {
+    "card_id": "vocab:1600280",
+    "jmdict_seq": 1600280,
+    "word": "のど",
+    "reading": "のど",
+    "meaning_vi": "cổ họng; giọng hát",
+    "example_ja": null,
+    "example_vi": null,
+    "tatoeba_id": null
+  },
+  {
     "card_id": "vocab:1600430",
     "jmdict_seq": 1600430,
     "word": "飲み物",
     "reading": "のみもの",
     "meaning_vi": "đồ uống",
+    "example_ja": null,
+    "example_vi": null,
+    "tatoeba_id": null
+  },
+  {
+    "card_id": "vocab:1600470",
+    "jmdict_seq": 1600470,
+    "word": "乗り換える",
+    "reading": "のりかえる",
+    "meaning_vi": "đổi (tàu/xe); chuyển sang (cái khác)",
+    "example_ja": null,
+    "example_vi": null,
+    "tatoeba_id": null
+  },
+  {
+    "card_id": "vocab:1600530",
+    "jmdict_seq": 1600530,
+    "word": "乗り物",
+    "reading": "のりもの",
+    "meaning_vi": "phương tiện giao thông; xe cộ",
     "example_ja": null,
     "example_vi": null,
     "tatoeba_id": null
@@ -6420,11 +12380,61 @@
     "tatoeba_id": null
   },
   {
+    "card_id": "vocab:1601650",
+    "jmdict_seq": 1601650,
+    "word": "引き出し",
+    "reading": "ひきだし",
+    "meaning_vi": "ngăn kéo; việc rút (tiền)",
+    "example_ja": null,
+    "example_vi": null,
+    "tatoeba_id": null
+  },
+  {
+    "card_id": "vocab:1601660",
+    "jmdict_seq": 1601660,
+    "word": "引き出す",
+    "reading": "ひきだす",
+    "meaning_vi": "rút ra; kéo ra; rút (tiền)",
+    "example_ja": null,
+    "example_vi": null,
+    "tatoeba_id": null
+  },
+  {
+    "card_id": "vocab:1601810",
+    "jmdict_seq": 1601810,
+    "word": "ひげ",
+    "reading": "ひげ",
+    "meaning_vi": "râu; ria",
+    "example_ja": null,
+    "example_vi": null,
+    "tatoeba_id": null
+  },
+  {
+    "card_id": "vocab:1602060",
+    "jmdict_seq": 1602060,
+    "word": "ひどい",
+    "reading": "ひどい",
+    "meaning_vi": "tồi tệ; tàn nhẫn; dữ dội",
+    "example_ja": null,
+    "example_vi": null,
+    "tatoeba_id": null
+  },
+  {
     "card_id": "vocab:1602340",
     "jmdict_seq": 1602340,
     "word": "昼御飯",
     "reading": "ひるごはん",
     "meaning_vi": "bữa trưa",
+    "example_ja": null,
+    "example_vi": null,
+    "tatoeba_id": null
+  },
+  {
+    "card_id": "vocab:1602440",
+    "jmdict_seq": 1602440,
+    "word": "増える",
+    "reading": "ふえる",
+    "meaning_vi": "tăng; tăng lên",
     "example_ja": null,
     "example_vi": null,
     "tatoeba_id": null
@@ -6440,11 +12450,41 @@
     "tatoeba_id": null
   },
   {
+    "card_id": "vocab:1602800",
+    "jmdict_seq": 1602800,
+    "word": "舟",
+    "reading": "ふね",
+    "meaning_vi": "thuyền; con thuyền",
+    "example_ja": null,
+    "example_vi": null,
+    "tatoeba_id": null
+  },
+  {
+    "card_id": "vocab:1603550",
+    "jmdict_seq": 1603550,
+    "word": "ほめる",
+    "reading": "ほめる",
+    "meaning_vi": "khen; khen ngợi",
+    "example_ja": null,
+    "example_vi": null,
+    "tatoeba_id": null
+  },
+  {
     "card_id": "vocab:1603990",
     "jmdict_seq": 1603990,
     "word": "町",
     "reading": "まち",
     "meaning_vi": "thị trấn; phố",
+    "example_ja": null,
+    "example_vi": null,
+    "tatoeba_id": null
+  },
+  {
+    "card_id": "vocab:1604135",
+    "jmdict_seq": 1604135,
+    "word": "お祭り",
+    "reading": "おまつり",
+    "meaning_vi": "lễ hội",
     "example_ja": null,
     "example_vi": null,
     "tatoeba_id": null
@@ -6460,11 +12500,91 @@
     "tatoeba_id": null
   },
   {
+    "card_id": "vocab:1604290",
+    "jmdict_seq": 1604290,
+    "word": "周り",
+    "reading": "まわり",
+    "meaning_vi": "xung quanh; vòng quanh; người xung quanh",
+    "example_ja": null,
+    "example_vi": null,
+    "tatoeba_id": null
+  },
+  {
+    "card_id": "vocab:1604300",
+    "jmdict_seq": 1604300,
+    "word": "回る",
+    "reading": "まわる",
+    "meaning_vi": "quay; xoay; đi vòng; đi một vòng (nhiều nơi)",
+    "example_ja": null,
+    "example_vi": null,
+    "tatoeba_id": null
+  },
+  {
+    "card_id": "vocab:1604350",
+    "jmdict_seq": 1604350,
+    "word": "真ん中",
+    "reading": "まんなか",
+    "meaning_vi": "chính giữa; ở giữa",
+    "example_ja": null,
+    "example_vi": null,
+    "tatoeba_id": null
+  },
+  {
+    "card_id": "vocab:1604550",
+    "jmdict_seq": 1604550,
+    "word": "見つかる",
+    "reading": "みつかる",
+    "meaning_vi": "được tìm thấy; tìm ra",
+    "example_ja": null,
+    "example_vi": null,
+    "tatoeba_id": null
+  },
+  {
+    "card_id": "vocab:1604570",
+    "jmdict_seq": 1604570,
+    "word": "見つける",
+    "reading": "みつける",
+    "meaning_vi": "tìm thấy; phát hiện",
+    "example_ja": null,
+    "example_vi": null,
+    "tatoeba_id": null
+  },
+  {
+    "card_id": "vocab:1604800",
+    "jmdict_seq": 1604800,
+    "word": "向かう",
+    "reading": "むかう",
+    "meaning_vi": "hướng về; đi về phía; đối mặt",
+    "example_ja": null,
+    "example_vi": null,
+    "tatoeba_id": null
+  },
+  {
     "card_id": "vocab:1604890",
     "jmdict_seq": 1604890,
     "word": "目",
     "reading": "め",
     "meaning_vi": "mắt",
+    "example_ja": null,
+    "example_vi": null,
+    "tatoeba_id": null
+  },
+  {
+    "card_id": "vocab:1605510",
+    "jmdict_seq": 1605510,
+    "word": "痩せる",
+    "reading": "やせる",
+    "meaning_vi": "gầy đi; giảm cân",
+    "example_ja": null,
+    "example_vi": null,
+    "tatoeba_id": null
+  },
+  {
+    "card_id": "vocab:1605630",
+    "jmdict_seq": 1605630,
+    "word": "柔らかい",
+    "reading": "やわらかい",
+    "meaning_vi": "mềm; dẻo; nhẹ nhàng",
     "example_ja": null,
     "example_vi": null,
     "tatoeba_id": null
@@ -6500,11 +12620,51 @@
     "tatoeba_id": null
   },
   {
+    "card_id": "vocab:1606590",
+    "jmdict_seq": 1606590,
+    "word": "別れる",
+    "reading": "わかれる",
+    "meaning_vi": "chia tay; chia xa; ly hôn",
+    "example_ja": null,
+    "example_vi": null,
+    "tatoeba_id": null
+  },
+  {
+    "card_id": "vocab:1606680",
+    "jmdict_seq": 1606680,
+    "word": "沸く",
+    "reading": "わく",
+    "meaning_vi": "sôi; (nước) sôi lên; náo nhiệt",
+    "example_ja": null,
+    "example_vi": null,
+    "tatoeba_id": null
+  },
+  {
+    "card_id": "vocab:1606810",
+    "jmdict_seq": 1606810,
+    "word": "割合",
+    "reading": "わりあい",
+    "meaning_vi": "tỉ lệ; tương đối",
+    "example_ja": null,
+    "example_vi": null,
+    "tatoeba_id": null
+  },
+  {
     "card_id": "vocab:1607260",
     "jmdict_seq": 1607260,
     "word": "はく",
     "reading": "はく",
     "meaning_vi": "mang; mặc (quần, giày dép)",
+    "example_ja": null,
+    "example_vi": null,
+    "tatoeba_id": null
+  },
+  {
+    "card_id": "vocab:1612770",
+    "jmdict_seq": 1612770,
+    "word": "お祝い",
+    "reading": "おいわい",
+    "meaning_vi": "chúc mừng; lễ mừng; quà mừng",
     "example_ja": null,
     "example_vi": null,
     "tatoeba_id": null
@@ -6520,11 +12680,31 @@
     "tatoeba_id": null
   },
   {
+    "card_id": "vocab:1621470",
+    "jmdict_seq": 1621470,
+    "word": "都",
+    "reading": "と",
+    "meaning_vi": "thủ đô; đô (Tokyo)",
+    "example_ja": null,
+    "example_vi": null,
+    "tatoeba_id": null
+  },
+  {
     "card_id": "vocab:1628530",
     "jmdict_seq": 1628530,
     "word": "これ",
     "reading": "これ",
     "meaning_vi": "cái này; đây",
+    "example_ja": null,
+    "example_vi": null,
+    "tatoeba_id": null
+  },
+  {
+    "card_id": "vocab:1634500",
+    "jmdict_seq": 1634500,
+    "word": "たまに",
+    "reading": "たまに",
+    "meaning_vi": "thỉnh thoảng; đôi khi",
     "example_ja": null,
     "example_vi": null,
     "tatoeba_id": null
@@ -6540,11 +12720,41 @@
     "tatoeba_id": null
   },
   {
+    "card_id": "vocab:1929050",
+    "jmdict_seq": 1929050,
+    "word": "アフリカ",
+    "reading": "アフリカ",
+    "meaning_vi": "châu Phi",
+    "example_ja": null,
+    "example_vi": null,
+    "tatoeba_id": null
+  },
+  {
     "card_id": "vocab:2005860",
     "jmdict_seq": 2005860,
     "word": "もう一度",
     "reading": "もういちど",
     "meaning_vi": "một lần nữa",
+    "example_ja": null,
+    "example_vi": null,
+    "tatoeba_id": null
+  },
+  {
+    "card_id": "vocab:2005990",
+    "jmdict_seq": 2005990,
+    "word": "泳ぎ方",
+    "reading": "およぎかた",
+    "meaning_vi": "cách bơi",
+    "example_ja": null,
+    "example_vi": null,
+    "tatoeba_id": null
+  },
+  {
+    "card_id": "vocab:2008740",
+    "jmdict_seq": 2008740,
+    "word": "そんなに",
+    "reading": "そんなに",
+    "meaning_vi": "đến mức đó; như thế",
     "example_ja": null,
     "example_vi": null,
     "tatoeba_id": null
@@ -6560,11 +12770,31 @@
     "tatoeba_id": null
   },
   {
+    "card_id": "vocab:2015610",
+    "jmdict_seq": 2015610,
+    "word": "もうすぐ",
+    "reading": "もうすぐ",
+    "meaning_vi": "sắp; chẳng bao lâu nữa",
+    "example_ja": null,
+    "example_vi": null,
+    "tatoeba_id": null
+  },
+  {
     "card_id": "vocab:2081610",
     "jmdict_seq": 2081610,
     "word": "たて",
     "reading": "たて",
     "meaning_vi": "vừa mới (làm xong); mới",
+    "example_ja": null,
+    "example_vi": null,
+    "tatoeba_id": null
+  },
+  {
+    "card_id": "vocab:2085080",
+    "jmdict_seq": 2085080,
+    "word": "ああ",
+    "reading": "ああ",
+    "meaning_vi": "như thế; như vậy",
     "example_ja": null,
     "example_vi": null,
     "tatoeba_id": null
@@ -6585,6 +12815,16 @@
     "word": "背",
     "reading": "せ",
     "meaning_vi": "lưng; chiều cao",
+    "example_ja": null,
+    "example_vi": null,
+    "tatoeba_id": null
+  },
+  {
+    "card_id": "vocab:2217040",
+    "jmdict_seq": 2217040,
+    "word": "ごらんになる",
+    "reading": "ごらんになる",
+    "meaning_vi": "xem; nhìn (kính ngữ)",
     "example_ja": null,
     "example_vi": null,
     "tatoeba_id": null
@@ -6630,6 +12870,36 @@
     "tatoeba_id": null
   },
   {
+    "card_id": "vocab:2394370",
+    "jmdict_seq": 2394370,
+    "word": "あ",
+    "reading": "あ",
+    "meaning_vi": "à; ồ (thán từ); này!",
+    "example_ja": null,
+    "example_vi": null,
+    "tatoeba_id": null
+  },
+  {
+    "card_id": "vocab:2429350",
+    "jmdict_seq": 2429350,
+    "word": "お金持ち",
+    "reading": "おかねもち",
+    "meaning_vi": "người giàu; người có tiền",
+    "example_ja": null,
+    "example_vi": null,
+    "tatoeba_id": null
+  },
+  {
+    "card_id": "vocab:2772770",
+    "jmdict_seq": 2772770,
+    "word": "やはり",
+    "reading": "やはり",
+    "meaning_vi": "quả nhiên; rốt cuộc; cũng vậy",
+    "example_ja": null,
+    "example_vi": null,
+    "tatoeba_id": null
+  },
+  {
     "card_id": "vocab:2820690",
     "jmdict_seq": 2820690,
     "word": "いい",
@@ -6670,11 +12940,31 @@
     "tatoeba_id": null
   },
   {
+    "card_id": "vocab:2846390",
+    "jmdict_seq": 2846390,
+    "word": "直る",
+    "reading": "なおる",
+    "meaning_vi": "(được) sửa xong; (lỗi) được sửa; trở lại bình thường",
+    "example_ja": null,
+    "example_vi": null,
+    "tatoeba_id": null
+  },
+  {
     "card_id": "vocab:2846738",
     "jmdict_seq": 2846738,
     "word": "何",
     "reading": "なん",
     "meaning_vi": "cái gì; gì (dạng \"nan\")",
+    "example_ja": null,
+    "example_vi": null,
+    "tatoeba_id": null
+  },
+  {
+    "card_id": "vocab:2853889",
+    "jmdict_seq": 2853889,
+    "word": "けれど",
+    "reading": "けれど",
+    "meaning_vi": "nhưng; tuy nhiên; dù",
     "example_ja": null,
     "example_vi": null,
     "tatoeba_id": null
