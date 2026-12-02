@@ -151,7 +151,7 @@ Trạng thái: **Đạt** = có test tự động hoặc đo và kết quả đ�
 | FR-17, NFR-19 log ôn, idempotent | SQL + unit | `learning_rpc.sql`, `review-outbox.test.ts` | Đạt (trên dev) |
 | FR-18 màn phiên ôn | e2e | `learning.spec.ts` | Đạt |
 | FR-19, FR-20 trắc nghiệm, không ảnh hưởng FSRS | Unit + SQL + e2e | `quiz.test.ts`, `dashboard_quiz.sql`, `quiz.spec.ts` | Đạt |
-| NFR-03 phản hồi chấm thẻ | Đo | — | Chưa kiểm (xem 5.4) |
+| NFR-03 phản hồi chấm thẻ | Đo | Script Playwright ngoài repo (`nihongo-visual-audit/nfr03/`) | Đạt (xem 5.3) |
 | NFR-06 bàn phím (phím cách, 1–4) | e2e | `learning.spec.ts` | Một phần: duyệt tay toàn bộ chức năng chưa làm |
 
 ### 4.3 Dashboard và động lực
@@ -266,7 +266,7 @@ Ghi chú: FCP production sau sửa từ 939 đến 1411 ms (`FCP` ở cuối `ba
 | NFR-02 Perf ≥ 90 | 90 | Desktop 98–100. Mobile 93–98, riêng `/gioi-thieu` 88 | Trượt ở `/gioi-thieu` mobile; trang trong app chưa đo production |
 | NFR-01 LCP ≤ 2,5s | 2500 ms | Mobile: `/gioi-thieu` 2344 (đạt), `/nguon-du-lieu` 2140, `/chinh-sach-rieng-tu` 2138 (đạt); `/dang-nhap` 2780 và `/dang-ky` 3045 (trượt). Desktop đạt | Trượt ở `/dang-nhap`, `/dang-ky` mobile |
 | NFR-01 trang chính và phiên ôn | 2500 ms | 4,7–6,0 s, đo local bản build, mobile, 02/12/2026 (`lighthouse/2026-12-02/after/`); số tuyệt đối local chậm hơn production | Trượt; chưa đo trên production |
-| NFR-03 chấm thẻ | ≤ 200 ms (SRS) | Chưa đo bằng DevTools giả lập CPU chậm 4 lần | Chưa kiểm |
+| NFR-03 chấm thẻ | ≤ 200 ms (SRS) | 02/12/2026, bản build, CPU chậm 4 lần (CDP), 176 lần chấm (375 và 1440px, chuột và phím 1–4), `submit_reviews` giả trễ 2 s: thẻ kế hiện p50 ~20 ms, p95 48–60 ms, max 99–117 ms (3 lần chấm đầu phiên chậm nhất) | Đạt; chưa đo trên điện thoại thật và chế độ máy yếu |
 
 Ngưỡng nghiệm thu NFR-03 là 200 ms như SRS và `docs/03-design.md`. Con số 160 ms trong `CLAUDE.md` là giới hạn thời lượng chuyển động của luồng học, không phải ngưỡng NFR-03.
 
@@ -278,7 +278,7 @@ Phân tích:
 ### 5.4 Giới hạn của bằng chứng
 
 - Lighthouse chỉ chạy tay trên trang công khai đã liệt kê; các trang sau đăng nhập (`/`, `/on-tap`, `/hoc`, `/kana`, `/ngu-phap`, `/doc`, `/nghe`, `/noi`, `/kaiwa`, `/thi-thu`) chưa đo trên production.
-- Chưa có đo định lượng NFR-03.
+- NFR-03 đo trên CPU giả lập và dữ liệu giả (48 thẻ đến hạn), chưa đo trên điện thoại thật, chế độ máy yếu, thẻ mới hay bước sang trang tổng kết.
 - Chưa có kiểm bảo mật ngoài RLS và quét service role.
 
 ---
@@ -346,7 +346,7 @@ Ghi kết quả bằng ngày, thiết bị, phiên bản hệ điều hành và 
 ### 7.2 Việc còn lại
 
 Ưu tiên cao:
-1. Đo NFR-03 (DevTools, CPU chậm 4 lần, ngưỡng 200 ms) và ghi kết quả.
+1. Thử cảm giác chấm thẻ trên điện thoại thật (NFR-03 đã đạt trên CPU giả lập chậm 4 lần).
 2. Đo Lighthouse trên production cho các trang sau đăng nhập (cần tài khoản thử; không dùng tài khoản thật), rồi tối ưu LCP trong app (JS framework và `supabase-js` cho `AuthGuard` là nguyên nhân đã biết theo ghi chú 02/12/2026).
 3. Giảm LCP `/dang-nhap`, `/dang-ky` mobile xuống ≤ 2500 ms (hiện 2780 và 3045 ms) hoặc ghi ngoại lệ.
 4. Chạy checklist 6.2 trên điện thoại thật.
