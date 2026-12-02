@@ -18,8 +18,8 @@ export function SceneMedia({
 }: {
   /** Ảnh hiển thị (poster cho cảnh video). */
   src: string;
-  /** Đường dẫn clip không phần mở rộng, vd "/media/chochin-dem"; `webm` bật nguồn WebM trước MP4. */
-  clip?: { base: string; webm: boolean };
+  /** Đường dẫn clip không phần mở rộng, vd "/media/chochin-dem". */
+  clip?: { base: string };
   priority?: boolean;
   position?: string;
 }) {
@@ -85,7 +85,6 @@ export function SceneMedia({
             tabIndex={-1}
             onPlaying={() => setPlaying(true)}
           >
-            {clip.webm ? <source src={`${clip.base}.webm`} type="video/webm" /> : null}
             <source src={`${clip.base}.mp4`} type="video/mp4" />
           </video>
         ) : null}

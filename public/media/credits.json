@@ -46,7 +46,7 @@
     "license_url": "https://creativecommons.org/licenses/by/4.0/",
     "source_url": "https://commons.wikimedia.org/wiki/File:Tokyo_Metro_Tozai_Line_train_pulling_into_Waseda_Station_2015_3_25.webm",
     "via": "Wikimedia Commons",
-    "changes": "Bỏ âm thanh, lấy 14 giây đầu của bản gốc 1920×1080, chuyển sang MP4 (H.264, 1080p); ảnh poster 1920×1080 lấy từ giây thứ 2 (WebP)."
+    "changes": "Bỏ âm thanh, lấy 14 giây đầu của bản gốc 1920×1080, chuyển sang MP4 (H.264, 1080p, nén lại CRF 27); ảnh poster 1920×1080 lấy từ giây thứ 2 (WebP)."
   },
   {
     "file": "/media/canh-fuji-kawaguchiko.webp",
@@ -107,7 +107,7 @@
     "license_url": "https://www.pexels.com/license/",
     "source_url": "https://www.pexels.com/video/breathtaking-view-of-mount-fuji-across-lake-39890998/",
     "via": "Pexels",
-    "changes": "Cắt đoạn 10 giây từ giây thứ 2, bỏ âm thanh, mã hóa lại 1920×1080 sang MP4 (H.264) và WebM (VP9); poster WebP lấy từ khung đầu."
+    "changes": "Cắt đoạn 10 giây từ giây thứ 2, bỏ âm thanh, mã hóa lại 1920×1080 sang MP4 (H.264, nén lại CRF 31); poster WebP lấy từ khung đầu."
   },
   {
     "file": "/media/chochin-dem.mp4",
@@ -120,7 +120,7 @@
     "license_url": "https://www.pexels.com/license/",
     "source_url": "https://www.pexels.com/video/illuminated-japanese-lanterns-at-night-street-view-39338720/",
     "via": "Pexels",
-    "changes": "Cắt đoạn 10 giây từ giây thứ 4, bỏ âm thanh, mã hóa lại 1920×1080 (từ bản 2730×1440) sang MP4 (H.264) và WebM (VP9); poster WebP lấy từ khung đầu."
+    "changes": "Cắt đoạn 10 giây từ giây thứ 4, bỏ âm thanh, mã hóa lại 1920×1080 (từ bản 2730×1440) sang MP4 (H.264, nén lại CRF 27); poster WebP lấy từ khung đầu."
   },
   {
     "file": "/media/torii-miyajima.mp4",
@@ -133,6 +133,6 @@
     "license_url": "https://www.pexels.com/license/",
     "source_url": "https://www.pexels.com/video/stunning-view-of-itsukushima-floating-torii-41130963/",
     "via": "Pexels",
-    "changes": "Lấy trọn 8,7 giây, bỏ âm thanh, mã hóa lại 1920×1080 (từ bản 2560×1440) sang MP4 (H.264) và WebM (VP9); poster WebP lấy từ khung đầu."
+    "changes": "Lấy trọn 8,7 giây, bỏ âm thanh, mã hóa lại 1920×1080 (từ bản 2560×1440) sang MP4 (H.264, nén lại CRF 31); poster WebP lấy từ khung đầu."
   }
 ]

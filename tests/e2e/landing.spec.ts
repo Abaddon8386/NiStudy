@@ -383,7 +383,7 @@ test.describe("chuyển động", () => {
     // Chỉ clip cảnh đầu có mặt: một <video> với hai nguồn (WebM rồi MP4).
     const hero = page.locator("#mo-dau video");
     await expect(hero).toHaveCount(1);
-    await expect(hero.locator("source")).toHaveCount(2);
+    await expect(hero.locator("source")).toHaveCount(1);
     expect(await hero.evaluate((v: HTMLVideoElement) => v.muted)).toBe(true);
     await expect(page.locator("main video")).toHaveCount(1);
     expect(clipRequests.every((u) => u.includes("chochin-dem"))).toBe(true);
@@ -610,7 +610,7 @@ test.describe("màn auth: nền cảnh toàn trang", () => {
     expect(await vids.first().evaluate((v: HTMLVideoElement) => v.muted)).toBe(true);
     await expect(bd.locator("canvas.bd-petals")).toHaveAttribute("data-running", "");
     // ~3 giây sau: clip của cảnh kế tiếp được gắn nguồn (WebM + MP4) và poster.
-    await expect(vids.first().locator("source")).toHaveCount(2, { timeout: 6000 });
+    await expect(vids.first().locator("source")).toHaveCount(1, { timeout: 6000 });
     await expect(vids.first()).toHaveAttribute("poster", /\/media\/.+\.webp$/);
     await expect(vids.nth(1).locator("source")).toHaveCount(0);
     // Đến lượt clip đầu: clip phát.

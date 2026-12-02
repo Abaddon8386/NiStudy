@@ -8,7 +8,7 @@ import "./auth-backdrop.css";
 
 export type BackdropScene =
   | { kind: "art"; ja: string; name: string; vi: string }
-  | { kind: "video"; poster: string; mp4: string; webm: string; ja: string; name: string; vi: string };
+  | { kind: "video"; poster: string; mp4: string; ja: string; name: string; vi: string };
 
 export const HOLD_MS = 10_000;
 const ARM_AFTER_MS = 3_000;
@@ -121,10 +121,7 @@ export function AuthBackdrop({ scenes }: { scenes: BackdropScene[] }) {
                   tabIndex={-1}
                 >
                   {armed ? (
-                    <>
-                      <source src={sc.webm} type="video/webm" />
-                      <source src={sc.mp4} type="video/mp4" />
-                    </>
+                    <source src={sc.mp4} type="video/mp4" />
                   ) : null}
                 </video>
               )}

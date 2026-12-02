@@ -97,7 +97,7 @@ export default function LandingPage() {
             size="hero"
             labelledBy="lp-title"
             ruby="はじめまして"
-            media={<SceneMedia src="/media/chochin-dem-poster.webp" clip={{ base: "/media/chochin-dem", webm: true }} priority />}
+            media={<SceneMedia src="/media/chochin-dem-poster.webp" clip={{ base: "/media/chochin-dem" }} priority />}
             heading={
               <Reveal as="div">
                 <h1 id="lp-title" className="sc-h1">
@@ -116,7 +116,7 @@ export default function LandingPage() {
             tag="Nghe"
             ruby="次[つぎ]は 高田馬場[たかだのばば]"
             vi="Ga tới: Takadanobaba."
-            media={<SceneMedia src="/media/tau-tozai-waseda-poster.webp" clip={{ base: "/media/tau-tozai-waseda", webm: false }} />}
+            media={<SceneMedia src="/media/tau-tozai-waseda-poster.webp" clip={{ base: "/media/tau-tozai-waseda" }} />}
           />
 
           <Scene
@@ -164,7 +164,7 @@ export default function LandingPage() {
                 </h2>
               </Reveal>
             }
-            media={<SceneMedia src="/media/phu-si-ben-ho-poster.webp" clip={{ base: "/media/phu-si-ben-ho", webm: true }} />}
+            media={<SceneMedia src="/media/phu-si-ben-ho-poster.webp" clip={{ base: "/media/phu-si-ben-ho" }} />}
           >
             <SessionCta primary="onHero" showSecondary={false} primaryLabel="Bắt đầu học" />
           </Scene>
