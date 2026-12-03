@@ -18,6 +18,8 @@ export function AuthGuard({ children }: { children: React.ReactNode }) {
 
   useEffect(() => {
     let cancelled = false;
+    // Tách khỏi `cancelled`: phiên hết hạn cũng phát SIGNED_OUT khi getSession đang chạy, nhánh "không phiên" vẫn phải điều hướng.
+    let signedOut = false;
     // Người dùng mà effect này đang theo dõi (gán sau getSession), để xóa dấu của họ khi đăng xuất.
     let uid: string | null = null;
     const supabase = createClient();
@@ -45,8 +47,8 @@ export function AuthGuard({ children }: { children: React.ReactNode }) {
             // (tab khác có thể vừa đổi tài khoản).
             .eq("user_id", userId)
             .maybeSingle();
-          // Effect đã hủy (đổi trang/đổi tài khoản/unmount): không chuyển trang, không ghi/xóa dấu.
-          if (cancelled) return;
+          // Effect đã hủy (đổi trang/unmount) hoặc đã đăng xuất: không chuyển trang, không ghi/xóa dấu.
+          if (cancelled || signedOut) return;
           if (!error && profile) {
             if (profile.onboarded_at === null) {
               clearOnboardedMark(userId);
@@ -59,7 +61,7 @@ export function AuthGuard({ children }: { children: React.ReactNode }) {
           /* lỗi mạng: vẫn hiện nội dung (offline) */
         }
       }
-      if (!cancelled) setReady(true);
+      if (!cancelled && !signedOut) setReady(true);
     }
     check().catch(() => {
       if (!cancelled) router.replace("/dang-nhap");
@@ -68,7 +70,7 @@ export function AuthGuard({ children }: { children: React.ReactNode }) {
     const { data: sub } = supabase.auth.onAuthStateChange((event) => {
       if (event === "SIGNED_OUT") {
         // Hủy request profiles đang bay để không ghi lại dấu; delete-account xóa dấu TRƯỚC signOut nên xóa lại ở đây.
-        cancelled = true;
+        signedOut = true;
         if (uid) clearOnboardedMark(uid);
         clearOutbox();
         router.replace("/dang-nhap");

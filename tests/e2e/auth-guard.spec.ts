@@ -266,6 +266,8 @@ test.describe("AuthGuard: dấu đã qua Khởi đầu", () => {
   });
 
   test("(f) phiên hết hạn, refresh thất bại, dù có dấu: không hiện nội dung, về trang giới thiệu", async ({ page }) => {
+    // Khi máy chủ không tới được Supabase (CI dùng host giả), proxy thử làm mới phiên nhiều lần trước khi trả trang.
+    test.setTimeout(120_000);
     await mockLoggedInBackend(page, true);
     await loginAndWaitHome(page);
     await setMark(page, USER_ID);
@@ -280,7 +282,7 @@ test.describe("AuthGuard: dấu đã qua Khởi đầu", () => {
       return route.fulfill({ status: 400, contentType: "application/json", body: JSON.stringify({ error: "invalid_grant", error_description: "Refresh Token Not Found" }) });
     });
     await page.goto("/");
-    await expect(page).toHaveURL(/\/gioi-thieu$/);
+    await expect(page).toHaveURL(/\/gioi-thieu$/, { timeout: 60_000 });
     await expect(homeContent(page)).toHaveCount(0);
   });
 });
