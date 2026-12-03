@@ -51,6 +51,10 @@ export default function PrivacyPage() {
           </li>
           <li>Tiến độ các bài kaiwa và dấu đã luyện nói lưu trong bộ nhớ trình duyệt (localStorage).</li>
           <li>
+            Bài thi thử đang làm, lịch sử thi thử và dấu đã qua Khởi đầu lưu trong bộ nhớ trình duyệt (localStorage); đăng xuất
+            hoặc xóa tài khoản sẽ xóa.
+          </li>
+          <li>
             Lượt ôn chưa gửi, phiên ôn đang dở và vài tùy chọn hiển thị (như giọng đọc, hiện furigana) cũng lưu cục bộ để
             ứng dụng dùng được khi mất mạng.
           </li>

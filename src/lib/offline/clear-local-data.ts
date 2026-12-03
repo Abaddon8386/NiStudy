@@ -1,4 +1,5 @@
 import { clearOutbox } from "@/lib/learning/outbox";
+import { ONBOARDED_MARK_PREFIX } from "@/lib/profile/onboarded-mark";
 import { deleteLocalDb } from "./db";
 
 /**
@@ -13,7 +14,13 @@ export async function clearLocalData(): Promise<void> {
     for (let i = localStorage.length - 1; i >= 0; i--) {
       const k = localStorage.key(i);
       // Cũng xóa bài thi thử đang làm và lịch sử thi thử (khóa gắn userId, tiền tố chung).
-      if (k?.startsWith("nihongo:noi-practiced:") || k?.startsWith("nihongo:mock-test:")) localStorage.removeItem(k);
+      // Cả dấu "đã qua Khởi đầu" (khóa gắn userId).
+      if (
+        k?.startsWith("nihongo:noi-practiced:") ||
+        k?.startsWith("nihongo:mock-test:") ||
+        k?.startsWith(ONBOARDED_MARK_PREFIX)
+      )
+        localStorage.removeItem(k);
     }
   } catch {
     /* bỏ qua */

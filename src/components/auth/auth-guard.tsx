@@ -3,6 +3,7 @@
 import { usePathname, useRouter } from "next/navigation";
 import { useEffect, useState } from "react";
 import { clearOutbox, hydrateOutbox } from "@/lib/learning/outbox";
+import { clearOnboardedMark, hasOnboardedMark, setOnboardedMark } from "@/lib/profile/onboarded-mark";
 import { createClient } from "@/lib/supabase/client";
 
 /**
@@ -17,6 +18,8 @@ export function AuthGuard({ children }: { children: React.ReactNode }) {
 
   useEffect(() => {
     let cancelled = false;
+    // Người dùng mà effect này đang theo dõi (gán sau getSession), để xóa dấu của họ khi đăng xuất.
+    let uid: string | null = null;
     const supabase = createClient();
 
     async function check() {
@@ -27,18 +30,30 @@ export function AuthGuard({ children }: { children: React.ReactNode }) {
         router.replace(pathname === "/" ? "/gioi-thieu" : "/dang-nhap");
         return;
       }
+      const userId = data.session.user.id;
+      uid = userId;
       // Nạp lại lượt ôn chưa gửi của người dùng này từ IndexedDB và gửi (FR-27).
       void hydrateOutbox();
+      // Dấu chỉ là gợi ý hiển thị: có dấu của đúng người này thì hiện nội dung ngay, máy chủ kiểm ở nền.
+      if (hasOnboardedMark(userId)) setReady(true);
       if (navigator.onLine && pathname !== "/khoi-dau") {
         try {
           const { data: profile, error } = await supabase
             .from("profiles")
             .select("onboarded_at")
+            // RLS đã giới hạn theo token lúc gửi; thêm điều kiện để phản hồi luôn thuộc userId của guard
+            // (tab khác có thể vừa đổi tài khoản).
+            .eq("user_id", userId)
             .maybeSingle();
+          // Effect đã hủy (đổi trang/đổi tài khoản/unmount): không chuyển trang, không ghi/xóa dấu.
           if (cancelled) return;
-          if (!error && profile && profile.onboarded_at === null) {
-            router.replace("/khoi-dau");
-            return;
+          if (!error && profile) {
+            if (profile.onboarded_at === null) {
+              clearOnboardedMark(userId);
+              router.replace("/khoi-dau");
+              return;
+            }
+            setOnboardedMark(userId);
           }
         } catch {
           /* lỗi mạng: vẫn hiện nội dung (offline) */
@@ -52,6 +67,9 @@ export function AuthGuard({ children }: { children: React.ReactNode }) {
 
     const { data: sub } = supabase.auth.onAuthStateChange((event) => {
       if (event === "SIGNED_OUT") {
+        // Hủy request profiles đang bay để không ghi lại dấu; delete-account xóa dấu TRƯỚC signOut nên xóa lại ở đây.
+        cancelled = true;
+        if (uid) clearOnboardedMark(uid);
         clearOutbox();
         router.replace("/dang-nhap");
       }

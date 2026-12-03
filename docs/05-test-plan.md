@@ -223,8 +223,8 @@ Trạng thái: **Đạt** = có test tự động hoặc đo và kết quả đ�
 | Hạng mục | Kết quả | Nguồn |
 |---|---|---|
 | Lint, typecheck | Đạt | "Đang làm" 02/12/2026 |
-| Unit | 408 test đạt (đếm tĩnh: 357) | "Đang làm" 02/12/2026 |
-| E2E cả bộ | 314 đạt + 1 skip (đếm tĩnh: 318) | "Đang làm" 02/12/2026 (implementer báo; bộ não chưa chạy lại độc lập sau cùng) |
+| Unit | 419 test đạt, 49 file | Chạy lại 03/12/2026 |
+| E2E cả bộ | 325 đạt + 1 skip, 0 đỏ, không retry (một lần chạy; ba lần chạy song song trước đó trong ngày có 2–3 test quá 5 s, đạt ở lần sau, chưa rõ nguyên nhân) | Chạy lại 03/12/2026, log `~/.local/share/nihongo-visual-audit/step1-verify/` |
 | CI | Xanh: run #40 (commit 1fa89fb, 02/12/2026), các run #25–#39 cũng xanh | Trang Actions của repo |
 
 Test chập chờn đã xử lý:
@@ -277,6 +277,8 @@ Phân tích:
 
 ### 5.4 Giới hạn của bằng chứng
 
+- LCP trang trong app, đo local 03/12/2026 (`lcp-trace.cjs`, CPU chậm 4 lần, RTT 150 ms, 1,6 Mbps, backend giả trễ 300 ms, trung vị 3 lần), gốc / có dấu "đã qua Khởi đầu" / không dấu: `/` 3,92 / 3,59 / 3,87 s; `/on-tap` 4,76 / 4,17 / 4,48 s. Vẫn trượt 2,5 s; chưa đo production.
+- Nguyên nhân LCP trong app: CSS `@font-face` font Nhật (khoảng 136 KB gzip) chặn render; request nối tiếp (hồ sơ rồi mới tới dữ liệu trang); JS đầu trang khoảng 233 KB gzip (framework + `supabase-js`). Gỡ request nối tiếp đã làm (hồ sơ và hàng đợi chạy song song; người đã qua Khởi đầu thấy nội dung trước khi máy chủ trả hồ sơ). FCP vẫn 3,1–3,5 s, nên phần còn lại chủ yếu ở CSS và JS.
 - Lighthouse chỉ chạy tay trên trang công khai đã liệt kê; các trang sau đăng nhập (`/`, `/on-tap`, `/hoc`, `/kana`, `/ngu-phap`, `/doc`, `/nghe`, `/noi`, `/kaiwa`, `/thi-thu`) chưa đo trên production.
 - NFR-03 đo trên CPU giả lập và dữ liệu giả (48 thẻ đến hạn), chưa đo trên điện thoại thật, chế độ máy yếu, thẻ mới hay bước sang trang tổng kết.
 - Chưa có kiểm bảo mật ngoài RLS và quét service role.
@@ -347,7 +349,7 @@ Ghi kết quả bằng ngày, thiết bị, phiên bản hệ điều hành và 
 
 Ưu tiên cao:
 1. Thử cảm giác chấm thẻ trên điện thoại thật (NFR-03 đã đạt trên CPU giả lập chậm 4 lần).
-2. Đo Lighthouse trên production cho các trang sau đăng nhập (cần tài khoản thử; không dùng tài khoản thật), rồi tối ưu LCP trong app (JS framework và `supabase-js` cho `AuthGuard` là nguyên nhân đã biết theo ghi chú 02/12/2026).
+2. Đo Lighthouse trên production cho các trang sau đăng nhập (cần tài khoản thử; không dùng tài khoản thật), rồi tối ưu LCP trong app (nguyên nhân ở mục 5; còn lại CSS font Nhật và JS đầu trang, request nối tiếp đã gỡ 03/12/2026).
 3. Giảm LCP `/dang-nhap`, `/dang-ky` mobile xuống ≤ 2500 ms (hiện 2780 và 3045 ms) hoặc ghi ngoại lệ.
 4. Chạy checklist 6.2 trên điện thoại thật.
 

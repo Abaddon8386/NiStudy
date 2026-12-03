@@ -14,13 +14,16 @@ export type LoadResult = { ok: true; cards: SessionCard[] } | { ok: false; error
 /** Tải hàng đợi hôm nay (RPC get_today_queue) và dựng danh sách thẻ của phiên (FR-13, FR-16). */
 export async function loadTodaySession(now: Date = new Date()): Promise<LoadResult> {
   try {
-    const profile = await fetchProfile();
-    if (!profile.ok) return { ok: false, error: profile.error };
     const tz = deviceTimeZone();
-    const { data, error } = await createClient().rpc("get_today_queue", {
-      p_study_date: studyDate(now, tz),
-      p_day_end: dayEnd(now, tz).toISOString(),
-    });
+    // Hồ sơ và hàng đợi độc lập (RPC tự đọc profiles phía máy chủ, không phụ thuộc fetchProfile của client): gửi song song để bỏ một lượt chờ nối tiếp.
+    const [profile, { data, error }] = await Promise.all([
+      fetchProfile(),
+      createClient().rpc("get_today_queue", {
+        p_study_date: studyDate(now, tz),
+        p_day_end: dayEnd(now, tz).toISOString(),
+      }),
+    ]);
+    if (!profile.ok) return { ok: false, error: profile.error };
     if (error) return { ok: false, error: error.message };
     const q = data as TodayQueue | null;
     if (!q || !Array.isArray(q.due) || !Array.isArray(q.new_candidates)) {
