@@ -224,7 +224,7 @@ Trạng thái: **Đạt** = có test tự động hoặc đo và kết quả đ�
 |---|---|---|
 | Lint, typecheck | Đạt | "Đang làm" 02/12/2026 |
 | Unit | 419 test đạt, 49 file | Chạy lại 03/12/2026 |
-| E2E cả bộ | 325 đạt + 1 skip, 0 đỏ, không retry (biến môi trường thường). Với host Supabase giả như CI, chạy local: 320 đạt, 6 quá giờ; so xen kẽ 8 spec hai lượt, code gốc f9ddc11 đỏ 3/268, code mới 2/268, nên xếp là chập chờn có sẵn khi máy tải nặng | Chạy lại 03/12/2026, log `~/.local/share/nihongo-visual-audit/step1-verify/` |
+| E2E cả bộ | 326 đạt + 1 skip, 0 đỏ, không retry (biến môi trường thường). Với host Supabase giả như CI, chạy local: 320 đạt, 6 quá giờ; so xen kẽ 8 spec hai lượt, code gốc f9ddc11 đỏ 3/268, code mới 2/268, nên xếp là chập chờn có sẵn khi máy tải nặng. Ở bước 2, lần chạy cả bộ đầu có 1 đỏ (`auth.spec.ts:88`), so xen kẽ 5 spec: gốc 6/324, mới 5/324, lần chạy lại 0 đỏ | Chạy lại 03/12/2026, log `~/.local/share/nihongo-visual-audit/step1-verify/` |
 | CI | Xanh: run #40 (commit 1fa89fb, 02/12/2026), các run #25–#39 cũng xanh | Trang Actions của repo |
 
 Test chập chờn đã xử lý:
@@ -278,7 +278,8 @@ Phân tích:
 ### 5.4 Giới hạn của bằng chứng
 
 - LCP trang trong app, đo local 03/12/2026 (`lcp-trace.cjs`, CPU chậm 4 lần, RTT 150 ms, 1,6 Mbps, backend giả trễ 300 ms, trung vị 3 lần), gốc / có dấu "đã qua Khởi đầu" / không dấu: `/` 3,92 / 3,69 / 3,96 s; `/on-tap` 4,76 / 4,19 / 4,47 s. Vẫn trượt 2,5 s; chưa đo production.
-- Nguyên nhân LCP trong app: CSS `@font-face` font Nhật (khoảng 136 KB gzip) chặn render; request nối tiếp (hồ sơ rồi mới tới dữ liệu trang); JS đầu trang khoảng 233 KB gzip (framework + `supabase-js`). Gỡ request nối tiếp đã làm (hồ sơ và hàng đợi chạy song song; người đã qua Khởi đầu thấy nội dung trước khi máy chủ trả hồ sơ). Người chưa có dấu ở `/` không nhanh hơn (chênh trong sai số). FCP vẫn 3,1–3,5 s, nên phần còn lại chủ yếu ở CSS và JS.
+- Bước 2 (Noto Sans JP bản biến thiên, sửa font câu đọc), đo local 03/12/2026, trung vị 6 lần xen kẽ, A0 trước / B1 sau, FCP và LCP: `/` 3,31 / 2,78 s và 3,88 / 3,32 s; `/on-tap` 3,36 / 2,83 s và 4,45 / 3,88 s; `/doc/[id]` 3,40 / 2,77 s và 4,43 / 3,77 s. CSS font Nhật chặn render 132 → 66 KB gzip. Ảnh và số đo: `~/.local/share/nihongo-visual-audit/font-compare/`. Vẫn trượt 2,5 s; chưa đo production, Safari, Android.
+- Nguyên nhân LCP trong app (số đo trước bước 2): CSS `@font-face` font Nhật (khoảng 136 KB gzip) chặn render; request nối tiếp (hồ sơ rồi mới tới dữ liệu trang); JS đầu trang khoảng 233 KB gzip (framework + `supabase-js`). Gỡ request nối tiếp đã làm (hồ sơ và hàng đợi chạy song song; người đã qua Khởi đầu thấy nội dung trước khi máy chủ trả hồ sơ). Người chưa có dấu ở `/` không nhanh hơn (chênh trong sai số). FCP vẫn 3,1–3,5 s, nên phần còn lại chủ yếu ở CSS và JS. Sau bước 2 còn JS đầu trang và CSS font Nhật 66 KB (một nửa là Klee One).
 - Lighthouse chỉ chạy tay trên trang công khai đã liệt kê; các trang sau đăng nhập (`/`, `/on-tap`, `/hoc`, `/kana`, `/ngu-phap`, `/doc`, `/nghe`, `/noi`, `/kaiwa`, `/thi-thu`) chưa đo trên production.
 - NFR-03 đo trên CPU giả lập và dữ liệu giả (48 thẻ đến hạn), chưa đo trên điện thoại thật, chế độ máy yếu, thẻ mới hay bước sang trang tổng kết.
 - Chưa có kiểm bảo mật ngoài RLS và quét service role.

@@ -421,7 +421,7 @@ Chế độ tối để sau MVP (prototype khai báo `color-scheme: light`). Tok
 | Vai trò | Font | Ghi chú |
 |---|---|---|
 | Giao diện và số lớn | Be Vietnam Pro (Google Fonts, SIL OFL, thiết kế cho tiếng Việt) | Prototype nạp độ đậm 400, 500, 700, 800. Số lớn, lời chào và tiêu đề dùng 800. Số dạng tabular cho mọi con số cập nhật (chưa có trong prototype, đề xuất) |
-| Từ vựng, kana, âm đọc | Noto Sans JP (OFL) | Độ đậm 400, 500, 700. `lang="ja"` (NFR-11) |
+| Từ vựng, kana, âm đọc | Noto Sans JP (OFL) | Bản biến thiên, dùng độ đậm 400, 500, 700. `lang="ja"` (NFR-11) |
 | Kanji cỡ lớn | Klee One (OFL, nét gần chữ viết tay sách giáo khoa) | Độ đậm 600. Dự phòng Noto Sans JP. `lang="ja"`. Cũng dùng cho chữ 学 trên dấu triện lớn |
 
 Noto Serif (lời chào v1): đã bỏ. Lời chào v2 dùng Be Vietnam Pro 800.

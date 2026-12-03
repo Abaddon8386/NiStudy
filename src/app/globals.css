@@ -59,7 +59,8 @@ body {
 /* Trong @layer base để utility `font-kanji` (Klee One) thắng; ngoài layer thì đè mất mọi utility. */
 @layer base {
   :lang(ja) {
-    font-family: var(--font-jp);
+    /* @apply chép danh sách font vào đây để biến tính tại phần tử; var(--font-jp) tính ở :root, nơi nhóm (app) chưa có --font-noto-jp. */
+    @apply font-jp;
   }
 }
 

@@ -257,6 +257,19 @@ test("trình đọc: furigana và bản dịch nhớ sau reload, chạm câu hi�
   await expect(page.getByRole("link", { name: /Bài sau/ })).toHaveAttribute("href", "/doc/n5-b");
 });
 
+test("trình đọc: câu đọc, furigana dùng Noto Sans JP (không rơi về font hệ thống)", async ({ page }) => {
+  await mockReading(page);
+  await loginAndWaitHome(page);
+  await page.goto("/doc/n5-a");
+  const rt = page.locator("ruby rt").first();
+  await expect(rt).toBeVisible();
+  for (const el of [rt, page.locator("ruby").first()]) await expect(el).toHaveCSS("font-family", /^["']?Noto Sans JP/);
+  // Font thật đã tải, không chỉ khai báo.
+  await expect
+    .poll(() => page.evaluate(() => [...document.fonts].some((f) => /Noto Sans JP/.test(f.family) && f.status === "loaded")), { timeout: 15_000 })
+    .toBe(true);
+});
+
 test("trình đọc: không tìm thấy bài", async ({ page }) => {
   await mockReading(page);
   await loginAndWaitHome(page);
