@@ -15,8 +15,11 @@ import { submitReviews } from "./api";
 const listeners = new Set<() => void>();
 let outbox: ReviewOutbox | undefined;
 
-async function currentUserId(): Promise<string | null> {
-  return (await createClient().auth.getSession()).data.session?.user.id ?? null;
+/** string: đã đăng nhập; null: chắc chắn không có phiên; undefined: chưa rõ (getSession lỗi, ví dụ offline lúc token hết hạn). */
+async function currentUserId(): Promise<string | null | undefined> {
+  const { data, error } = await createClient().auth.getSession();
+  if (error && !data.session) return undefined;
+  return data.session?.user.id ?? null;
 }
 
 export function getOutbox(): ReviewOutbox {

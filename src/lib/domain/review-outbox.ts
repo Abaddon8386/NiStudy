@@ -46,7 +46,8 @@ export interface OutboxOptions {
   schedule?: (fn: () => void, ms: number) => void;
   onChange?: () => void;
   /** Id người dùng của phiên hiện tại (null: chưa đăng nhập). Chỉ lượt của người này được gửi. */
-  currentUser?: () => Promise<string | null>;
+  /** string: biết; null: chắc chắn chưa đăng nhập; undefined: chưa rõ (lỗi tạm, ví dụ offline lúc token hết hạn): không bỏ, không gửi. */
+  currentUser?: () => Promise<string | null | undefined>;
   warn?: (message: string, detail?: unknown) => void;
   store?: OutboxStore;
 }
@@ -63,7 +64,9 @@ export class ReviewOutbox {
   private readonly now: () => number;
   private readonly schedule: (fn: () => void, ms: number) => void;
   private readonly onChange: () => void;
-  private readonly currentUser?: () => Promise<string | null>;
+  private readonly currentUser?: () => Promise<string | null | undefined>;
+  /** Tăng mỗi lần clear(): lô đã cắt trước đó bị bỏ, không gửi. */
+  private epoch = 0;
   private readonly warn: (message: string, detail?: unknown) => void;
 
   constructor(
@@ -142,6 +145,7 @@ export class ReviewOutbox {
 
   /** Xóa sạch hàng chờ trong bộ nhớ (đăng xuất). Kho bền do `clearLocalData` xóa; hết phiên đăng nhập vẫn giữ lượt cho lần đăng nhập lại. */
   clear(): void {
+    this.epoch++;
     this.items = [];
     this.failures = 0;
     this.retryAt = 0;
@@ -168,21 +172,37 @@ export class ReviewOutbox {
     this.onChange();
   }
 
-  private async run(): Promise<void> {
-    if (this.currentUser) {
-      const uid = await this.currentUser();
-      const foreign = this.items.filter((i) => i.userId !== uid);
-      if (foreign.length > 0) {
-        // Lượt của người dùng khác (hoặc chưa đăng nhập) không bao giờ được gửi; bản bền của họ giữ nguyên.
-        this.warn(`submit_reviews: bỏ ${foreign.length} lượt của người dùng khác`);
-        this.items = this.items.filter((i) => i.userId === uid);
-        this.onChange();
-      }
+  /** Bỏ khỏi bộ nhớ lượt không thuộc người dùng hiện tại (bản bền của họ giữ nguyên). false: chưa rõ người dùng. */
+  private async dropForeign(): Promise<boolean> {
+    if (!this.currentUser) return true;
+    const uid = await this.currentUser();
+    if (uid === undefined) return false;
+    const foreign = this.items.filter((i) => i.userId !== uid);
+    if (foreign.length > 0) {
+      // Lượt của người dùng khác (hoặc chưa đăng nhập) không bao giờ được gửi.
+      this.warn(`submit_reviews: bỏ ${foreign.length} lượt của người dùng khác`);
+      this.items = this.items.filter((i) => i.userId === uid);
+      this.onChange();
     }
-    while (this.items.length > 0) {
+    return true;
+  }
+
+  private async run(): Promise<void> {
+    while (true) {
+      // Kiểm lại trước MỖI lô: lượt của người khác có thể được thêm hoặc phiên đổi khi lô trước đang gửi.
+      if (!(await this.dropForeign())) return this.fail();
+      if (this.items.length === 0) return;
+      const epoch = this.epoch;
       const batchItems = this.items.slice(0, this.batchSize);
       const batch = batchItems.map((i) => i.p);
       await Promise.all(batchItems.map((i) => i.persisted));
+      // Trong lúc chờ ghi bền phiên có thể đổi hoặc hàng chờ bị xóa: kiểm lại ngay trước khi gửi.
+      if (this.epoch !== epoch) continue;
+      if (this.currentUser) {
+        const uid = await this.currentUser();
+        if (uid === undefined) return this.fail();
+        if (this.epoch !== epoch || batchItems.some((i) => i.userId !== uid)) continue;
+      }
       let results: SubmitResult[];
       try {
         results = await this.submit(batch);

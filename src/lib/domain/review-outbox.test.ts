@@ -134,6 +134,93 @@ describe("ReviewOutbox", () => {
     held.clear();
     expect(held.size).toBe(0);
   });
+
+  it("đổi tài khoản: lượt của X thêm khi lô của Y đang gửi vẫn không bị gửi bằng phiên Y", async () => {
+    const sent: string[] = [];
+    let release!: () => void;
+    const gate = new Promise<void>((r) => (release = r));
+    const outbox = new ReviewOutbox(
+      async (b) => {
+        sent.push(...b.map((x) => x.review_id));
+        if (b.some((x) => x.review_id === "y1")) await gate;
+        return ok(b);
+      },
+      { warn: vi.fn(), currentUser: async () => "Y", schedule: () => {} },
+    );
+    outbox.enqueue({ review_id: "y1" } as unknown as ReviewPayload, "Y");
+    await vi.waitFor(() => expect(sent).toEqual(["y1"]));
+    // Lô y1 đang gửi (bị giữ); lúc này tab cũ của X thêm một lượt.
+    outbox.enqueue(mk(9), "X");
+    release();
+    await vi.waitFor(() => expect(outbox.size).toBe(0));
+    expect(sent).toEqual(["y1"]);
+  });
+
+  /** Kho bền mà persist bị giữ: tạo cửa sổ "đang chờ ghi bền" trước khi gửi. */
+  function slowStore() {
+    let release!: () => void;
+    const gate = new Promise<void>((r) => (release = r));
+    const store: OutboxStore = {
+      persist: () => gate,
+      remove: async () => {},
+      loadForUser: async () => [],
+    };
+    return { store, release };
+  }
+
+  it("đổi người dùng trong lúc chờ ghi bền: không gửi lô của X bằng phiên Y", async () => {
+    const sent: string[] = [];
+    let uid: string | null = "X";
+    const { store, release } = slowStore();
+    const outbox = new ReviewOutbox(
+      async (b) => {
+        sent.push(...b.map((x) => x.review_id));
+        return ok(b);
+      },
+      { warn: vi.fn(), currentUser: async () => uid, schedule: () => {}, store },
+    );
+    outbox.enqueue(mk(1), "X");
+    await new Promise((r) => setTimeout(r, 10)); // dropForeign đã qua, đang chờ persisted
+    uid = "Y";
+    release();
+    await vi.waitFor(() => expect(outbox.size).toBe(0));
+    expect(sent).toEqual([]);
+  });
+
+  it("clear() trong lúc chờ ghi bền: lô đã cắt không được gửi", async () => {
+    const sent: string[] = [];
+    const { store, release } = slowStore();
+    const outbox = new ReviewOutbox(
+      async (b) => {
+        sent.push(...b.map((x) => x.review_id));
+        return ok(b);
+      },
+      { warn: vi.fn(), currentUser: async () => "X", schedule: () => {}, store },
+    );
+    outbox.enqueue(mk(1), "X");
+    await new Promise((r) => setTimeout(r, 10));
+    outbox.clear();
+    release();
+    await new Promise((r) => setTimeout(r, 20));
+    expect(sent).toEqual([]);
+    expect(outbox.size).toBe(0);
+  });
+
+  it("currentUser chưa rõ (undefined): giữ nguyên lượt, không gửi, backoff", async () => {
+    const submit = vi.fn(async (b: ReviewPayload[]) => ok(b));
+    const timers: number[] = [];
+    const outbox = new ReviewOutbox(submit, {
+      warn: vi.fn(),
+      currentUser: async () => undefined,
+      schedule: (_fn, ms) => timers.push(ms),
+    });
+    outbox.enqueue(mk(1), "X");
+    outbox.enqueue(mk(2), "X");
+    await outbox.flush(true);
+    expect(outbox.size).toBe(2);
+    expect(submit).not.toHaveBeenCalled();
+    expect(timers.length).toBeGreaterThan(0);
+  });
 });
 
 /** Kho bền giả trong bộ nhớ: ghi lại thứ tự thao tác để kiểm "ghi trước khi gửi". */

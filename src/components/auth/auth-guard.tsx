@@ -67,18 +67,56 @@ export function AuthGuard({ children }: { children: React.ReactNode }) {
       if (!cancelled) router.replace("/dang-nhap");
     });
 
-    const { data: sub } = supabase.auth.onAuthStateChange((event) => {
-      if (event === "SIGNED_OUT") {
-        // Hủy request profiles đang bay để không ghi lại dấu; delete-account xóa dấu TRƯỚC signOut nên xóa lại ở đây.
-        signedOut = true;
-        if (uid) clearOnboardedMark(uid);
-        clearOutbox();
-        router.replace("/dang-nhap");
-      }
+    function handleSignedOut() {
+      if (signedOut) return;
+      // Hủy request profiles đang bay để không ghi lại dấu; delete-account xóa dấu TRƯỚC signOut nên xóa lại ở đây.
+      signedOut = true;
+      if (uid) clearOnboardedMark(uid);
+      clearOutbox();
+      router.replace("/dang-nhap");
+    }
+
+    // Tab khác đăng nhập tài khoản khác (cookie phiên dùng chung): dữ liệu đang hiện thuộc người cũ nên
+    // mọi thao tác ghi sẽ đi bằng token người mới. Tải lại cứng để xóa sạch state và singleton.
+    // Không xóa dấu của người cũ (gắn userId, vô hại); kho bền IndexedDB của họ giữ để gửi tiếp khi họ quay lại.
+    function handleAccountChanged() {
+      if (signedOut) return;
+      signedOut = true;
+      clearOutbox();
+      window.location.replace("/");
+    }
+
+    const isOtherUser = (id: string | undefined) => uid !== null && id !== undefined && id !== uid;
+
+    const { data: sub } = supabase.auth.onAuthStateChange((event, session) => {
+      if (event === "SIGNED_OUT") handleSignedOut();
+      else if (isOtherUser(session?.user.id)) handleAccountChanged();
     });
+
+    // Dự phòng khi trình duyệt không phát sự kiện giữa các tab: kiểm lại phiên khi tab hiện/lấy focus.
+    async function recheckSession() {
+      if (cancelled || signedOut || uid === null || document.visibilityState === "hidden") return;
+      try {
+        const { data, error } = await supabase.auth.getSession();
+        if (cancelled || signedOut) return;
+        // Không có phiên VÀ không lỗi mới là đã đăng xuất. Mất mạng lúc token hết hạn thì getSession trả lỗi
+        // làm mới phiên: giữ nguyên màn (FR-28), không đẩy về đăng nhập mỗi lần quay lại tab.
+        if (!data.session) {
+          if (!error) handleSignedOut();
+        } else if (isOtherUser(data.session.user.id)) {
+          handleAccountChanged();
+        }
+      } catch {
+        /* lỗi đọc phiên cục bộ: giữ nguyên */
+      }
+    }
+    document.addEventListener("visibilitychange", recheckSession);
+    window.addEventListener("focus", recheckSession);
     return () => {
       cancelled = true;
       sub.subscription.unsubscribe();
+      document.removeEventListener("visibilitychange", recheckSession);
+      window.removeEventListener("focus", recheckSession);
     };
   }, [pathname, router]);
 

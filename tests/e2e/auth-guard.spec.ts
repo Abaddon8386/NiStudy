@@ -286,3 +286,93 @@ test.describe("AuthGuard: dấu đã qua Khởi đầu", () => {
     await expect(homeContent(page)).toHaveCount(0);
   });
 });
+
+/**
+ * Hồ sơ theo người dùng (đọc sub từ Authorization): X có new_per_day 10, Y có 25. Ghi lại user_id mà
+ * mỗi request profiles nhắm tới và sub của token gửi kèm.
+ */
+async function routeProfilesByUser(page: Page) {
+  const seen: { sub: string; userFilter: string | null }[] = [];
+  await page.route("**/rest/v1/profiles**", (route) => {
+    const req = route.request();
+    const token = (req.headers()["authorization"] ?? "").replace(/^Bearer /, "");
+    let sub = "";
+    try {
+      sub = JSON.parse(Buffer.from(token.split(".")[1] ?? "", "base64url").toString("utf8")).sub;
+    } catch {
+      /* khóa anon: không có sub */
+    }
+    seen.push({ sub, userFilter: new URL(req.url()).searchParams.get("user_id") });
+    const row = {
+      level: "N5",
+      knows_kana: false,
+      new_per_day: sub === OTHER_ID ? 25 : 10,
+      review_limit: 100,
+      exam_date: null,
+      onboarded_at: "2026-11-18T00:00:00Z",
+    };
+    const single = (req.headers()["accept"] ?? "").includes("vnd.pgrst.object");
+    return route.fulfill({
+      contentType: single ? "application/vnd.pgrst.object+json" : "application/json",
+      body: JSON.stringify(single ? row : [row]),
+    });
+  });
+  return seen;
+}
+
+/** Request hồ sơ cuối cùng của tab A: token của Y, và request có lọc user_id (guard) nhắm tới Y. */
+function expectLastProfileRequestsAreY(seen: { sub: string; userFilter: string | null }[]) {
+  expect(seen.at(-1)!.sub).toBe(OTHER_ID);
+  const filtered = seen.filter((r) => r.userFilter !== null);
+  expect(filtered.at(-1)!.userFilter).toBe(`eq.${OTHER_ID}`);
+  expect(filtered.at(-1)!.sub).toBe(OTHER_ID);
+}
+
+/** Tab A phải tải cứng về trang chính (guard chạy lại cho Y), rồi Cài đặt hiện hồ sơ của Y. */
+async function expectReloadedAsY(page: Page) {
+  await expect(page).toHaveURL(/\/$/, { timeout: 15_000 });
+  await expect(homeContent(page)).toBeVisible({ timeout: 15_000 });
+  await page.getByRole("link", { name: "Cài đặt" }).click();
+  await expect(page.getByLabel("Thẻ mới mỗi ngày")).toHaveValue("25", { timeout: 15_000 });
+}
+
+test.describe("AuthGuard: tab khác đổi tài khoản", () => {
+  async function setupTwoTabs(page: Page, opts: { noBroadcast?: boolean } = {}) {
+    const ctx = page.context();
+    if (opts.noBroadcast) {
+      // Giả lập trình duyệt không phát sự kiện auth giữa các tab: chỉ còn nhánh visibilitychange/focus.
+      await page.addInitScript(() => {
+        Object.defineProperty(window, "BroadcastChannel", { value: undefined, configurable: true });
+      });
+    }
+    await mockLoggedInBackend(page, true);
+    const seenA = await routeProfilesByUser(page);
+    await loginAndWaitHome(page);
+    await page.goto("/cai-dat");
+    await expect(page.getByLabel("Thẻ mới mỗi ngày")).toHaveValue("10", { timeout: 15_000 });
+
+    const pageB = await ctx.newPage();
+    await mockLoggedInBackend(pageB, true);
+    await routeProfilesByUser(pageB);
+    await pageB.route("**/auth/v1/token**", (route) => route.fulfill({ json: sessionFor(OTHER_ID) }));
+    await loginAndWaitHome(pageB);
+    return { pageB, seenA };
+  }
+
+  test("(h) tab B đăng nhập Y: tab A tải lại và hiện dữ liệu của Y, không còn của X", async ({ page }) => {
+    const { pageB, seenA } = await setupTwoTabs(page);
+    await page.bringToFront();
+    await expectReloadedAsY(page);
+    expectLastProfileRequestsAreY(seenA);
+    await pageB.close();
+  });
+
+  test("(i) trình duyệt không phát sự kiện: visibilitychange phát hiện đổi tài khoản", async ({ page }) => {
+    const { pageB, seenA } = await setupTwoTabs(page, { noBroadcast: true });
+    await page.bringToFront();
+    await page.evaluate(() => document.dispatchEvent(new Event("visibilitychange")));
+    await expectReloadedAsY(page);
+    expectLastProfileRequestsAreY(seenA);
+    await pageB.close();
+  });
+});
