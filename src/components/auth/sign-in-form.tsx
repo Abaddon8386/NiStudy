@@ -56,7 +56,7 @@ export function SignInForm() {
   }
 
   return (
-    <form onSubmit={onSubmit} onFocus={warmClient} noValidate className="flex flex-col gap-4">
+    <form method="post" onSubmit={onSubmit} onFocus={warmClient} noValidate className="flex flex-col gap-4">
       {googleError && <Notice tone="error">{googleError}</Notice>}
       {deleted && <Notice tone="success">Tài khoản đã được xóa.</Notice>}
       {expired && (

@@ -50,7 +50,7 @@ export function CheckInbox() {
   }
 
   return (
-    <form onSubmit={onSubmit} noValidate className="flex flex-col gap-4">
+    <form method="post" onSubmit={onSubmit} noValidate className="flex flex-col gap-4">
       {known ? (
         <p className="rounded-[16px] bg-sand px-4 py-3 text-base font-medium break-all">{email}</p>
       ) : (

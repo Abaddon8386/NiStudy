@@ -52,7 +52,7 @@ export function SignUpForm() {
   }
 
   return (
-    <form onSubmit={onSubmit} onFocus={warmClient} noValidate className="flex flex-col gap-4">
+    <form method="post" onSubmit={onSubmit} onFocus={warmClient} noValidate className="flex flex-col gap-4">
       <GoogleSignIn />
       <TextField
         label="Email"

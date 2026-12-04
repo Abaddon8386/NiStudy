@@ -167,7 +167,7 @@ export function DeleteAccount() {
 
       <Dialog open={open} onClose={close} title="Xóa tài khoản?">
         {open && (
-          <form onSubmit={(e) => void onSubmit(e)} onKeyDown={trapTab} noValidate>
+          <form method="post" onSubmit={(e) => void onSubmit(e)} onKeyDown={trapTab} noValidate>
             <div className="text-base">
               <p>Email, lịch ôn, log ôn, cài đặt, XP và chuỗi ngày học sẽ bị xóa vĩnh viễn. Không thể hoàn tác.</p>
               {unsent > 0 && <p className="mt-3 font-bold">Còn {unsent} lượt ôn chưa gửi, các lượt này cũng sẽ mất.</p>}

@@ -67,7 +67,7 @@ export function ResetForm() {
   }
 
   return (
-    <form onSubmit={onSubmit} noValidate className="flex flex-col gap-4">
+    <form method="post" onSubmit={onSubmit} noValidate className="flex flex-col gap-4">
       <PasswordField
         label="Mật khẩu mới"
         name="password"

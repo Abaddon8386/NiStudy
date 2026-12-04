@@ -189,3 +189,32 @@ test.describe("ô mật khẩu", () => {
     await expect(input).toHaveAttribute("type", "password");
   });
 });
+
+test.describe("NFR-14: gửi form trước khi JS chạy không đưa dữ liệu lên URL", () => {
+  test.use({ javaScriptEnabled: false });
+
+  const cases = [
+    { path: "/dang-ky", fields: [["Email", "moi@example.test"], ["Mật khẩu", "bi-mat-1234"]], button: "Tạo tài khoản" },
+    { path: "/dang-nhap", fields: [["Email", "moi@example.test"], ["Mật khẩu", "bi-mat-1234"]], button: "Đăng nhập" },
+    { path: "/quen-mat-khau", fields: [["Email", "moi@example.test"]], button: /Gửi/ },
+    { path: "/kiem-tra-hop-thu", fields: [["Email", "moi@example.test"]], button: "Gửi lại email" },
+  ] as const;
+
+  for (const c of cases) {
+    test(`${c.path}: bấm gửi khi tắt JS, URL không chứa email/mật khẩu`, async ({ page }) => {
+      await page.goto(c.path);
+      for (const [label, value] of c.fields) {
+        const field = page.getByLabel(label, { exact: true });
+        if (!(await field.count())) test.skip(true, `${c.path}: form chưa có trong HTML tĩnh`);
+        await field.fill(value);
+      }
+      await page.getByRole("button", { name: c.button }).click();
+      await page.waitForLoadState("load");
+      const url = page.url();
+      expect(url).not.toContain("password");
+      expect(url).not.toContain("email=");
+      expect(url).not.toContain("example.test");
+      expect(url).not.toContain("bi-mat");
+    });
+  }
+});
