@@ -2,7 +2,7 @@
 
 Trạng thái: Bản nháp — 04/12/2026
 
-Phiên bản: 0.5
+Phiên bản: 0.6
 
 Tài liệu này là sản phẩm của giai đoạn 6 (Kiểm thử và chất lượng) của `docs/00-plan.md`.
 
@@ -344,6 +344,26 @@ NFR-24: chưa kiểm cấu hình rate limit của Supabase (dashboard cần ngư
 
 Bằng chứng NFR-14: `C:/Users/hai/.local/share/nihongo-visual-audit/nfr14/2026-12-04/`.
 
+### 5.6 Độ phủ mã unit (04/12/2026)
+
+Lệnh `corepack pnpm@12.17.0 test:coverage` (Vitest 5.1.0, `@vitest/coverage-v8`; báo cáo HTML ở `coverage/`, đã ignore). Chưa đặt ngưỡng và chưa chạy trong CI: phần giao diện do e2e phủ, unit test chạy môi trường node. Bản đầy đủ: `C:/Users/hai/.local/share/nihongo-visual-audit/coverage/2026-12-04/summary.txt`.
+
+Tổng: statements 25,4 %, branches 21,0 %, functions 22,4 %, lines 25,1 % (420 test).
+
+| Thư mục | Statements | Branches |
+|---|---|---|
+| `src/lib/domain` (FSRS, chuỗi ngày, hàng đợi, outbox lõi) | 97,2 % | 96,9 % |
+| `src/lib/account` | 95,3 % | 97,0 % |
+| `src/lib/mock-test` | 92,2 % | 80,6 % |
+| `src/lib/auth` | 90,2 % | 96,6 % |
+| `src/lib/speech` | 86,9 % | 80,6 % |
+| `src/lib/learning` | 30,7 % | 18,0 % |
+| `src/lib/offline` | 28,0 % | 37,9 % |
+| `src/lib/recording` | 7,1 % | 6,0 % |
+| `src/ui`, `src/components`, `src/app` | 29,4 %, 7,7 %, 0 % | do e2e phủ |
+
+Chỗ trống đáng chú ý (unit 0–20 %): `learning/grammar.ts`, `learning/quiz.ts`, `learning/outbox.ts`, `learning/reading.ts`, `offline/db.ts`, `recording/*`. Các file này gọi RPC, IndexedDB hoặc MediaRecorder; hiện dựa vào e2e (`grammar`, `quiz`, `offline`, `reading`, `speaking`).
+
 ### 5.3 Đánh giá theo NFR
 
 | NFR | Ngưỡng | Kết quả | Kết luận |
@@ -448,7 +468,7 @@ Ghi kết quả bằng ngày, thiết bị, phiên bản hệ điều hành và 
 8. Thử email thật (SMTP riêng) và đặt mẫu email.
 
 Ưu tiên thấp:
-9. Thêm báo cáo độ phủ mã (chưa có cấu hình độ phủ trong `vitest.config.mts`).
+9. ~~Thêm báo cáo độ phủ mã.~~ Xong 04/12/2026 (`test:coverage`, mục 5.6). Còn cân nhắc: ngưỡng tối thiểu cho `src/lib/domain`, `auth`, `account` trong CI.
 10. Cân nhắc chạy `supabase/tests/*.sql` tự động (cần môi trường thử riêng, hiện chỉ có `nihongo-dev`).
 
 ---
@@ -462,3 +482,4 @@ Ghi kết quả bằng ngày, thiết bị, phiên bản hệ điều hành và 
 | 0.3 | 04/12/2026 | Thêm 5.2c (sửa LCP màn đăng nhập/đăng ký, 7af0573): `/dang-nhap` 2300 ms, `/dang-ky` 2436 ms; NFR-01 đạt mọi trang công khai đã đo, còn trượt ở trang trong app (đã chấp nhận); cập nhật 4.6, 5.3, 7.1, 7.2 việc 3 |
 | 0.4 | 04/12/2026 | Thêm 5.5 (NFR-14 Đạt, sửa `method="post"` cho 6 form auth; NFR-16 Đạt, sửa `clearLocalData` và chính sách riêng tư; NFR-24 còn cấu hình); cập nhật 4.1, 4.6, 5.1 (420 unit, e2e 329 + 2 skip), 7.2 việc 6 |
 | 0.5 | 04/12/2026 | Thêm `a11y-size.spec.ts` rà NFR-07, NFR-08 trên 27 màn (0 vi phạm); cập nhật 4.6 và 7.2 việc 7 |
+| 0.6 | 04/12/2026 | Thêm 5.6 độ phủ mã unit (`test:coverage`); 7.2 việc 9 xong |
