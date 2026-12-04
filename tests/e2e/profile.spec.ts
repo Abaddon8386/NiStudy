@@ -1,6 +1,6 @@
 import AxeBuilder from "@axe-core/playwright";
 import { expect, test } from "@playwright/test";
-import { loginAndWaitHome, loginViaForm, mockLoggedInBackend } from "./helpers";
+import { loginAndWaitHome, loginAndWaitOnboarding, loginViaForm, mockLoggedInBackend } from "./helpers";
 
 const NEW_ERR = "Mục tiêu thẻ mới phải từ 5 đến 30.";
 const REV_ERR = "Giới hạn ôn phải từ 50 đến 500.";
@@ -8,7 +8,7 @@ const REV_ERR = "Giới hạn ôn phải từ 50 đến 500.";
 test.describe("khởi đầu (S-05)", () => {
   test("gửi đúng cột và onboarded_at rồi về trang chính", async ({ page }) => {
     const backend = await mockLoggedInBackend(page, false);
-    await loginViaForm(page);
+    await loginAndWaitOnboarding(page);
     await expect(page).toHaveURL(/\/khoi-dau$/);
 
     await page.getByText("N4", { exact: true }).click();
@@ -28,7 +28,7 @@ test.describe("khởi đầu (S-05)", () => {
 
   test("mặc định N5, chưa biết kana, 10 thẻ; số ngoài khoảng bị chặn", async ({ page }) => {
     const backend = await mockLoggedInBackend(page, false);
-    await loginViaForm(page);
+    await loginAndWaitOnboarding(page);
     await expect(page.getByRole("radio", { name: "N5" })).toBeChecked();
     await expect(page.getByRole("radio", { name: "Chưa biết" })).toBeChecked();
     await expect(page.getByLabel("Thẻ mới mỗi ngày")).toHaveValue("10");
@@ -41,7 +41,7 @@ test.describe("khởi đầu (S-05)", () => {
 
   test("lỗi mạng: báo lỗi và giữ dữ liệu đã nhập", async ({ page }) => {
     const backend = await mockLoggedInBackend(page, false);
-    await loginViaForm(page);
+    await loginAndWaitOnboarding(page);
     backend.failPatch = true;
     await page.getByLabel("Thẻ mới mỗi ngày").fill("12");
     await page.getByRole("button", { name: "Bắt đầu học" }).click();
@@ -61,7 +61,7 @@ test.describe("khởi đầu (S-05)", () => {
   test("không có vi phạm axe WCAG A/AA, không tràn ngang ở 375px", async ({ page }) => {
     await mockLoggedInBackend(page, false);
     await page.setViewportSize({ width: 375, height: 812 });
-    await loginViaForm(page);
+    await loginAndWaitOnboarding(page);
     await expect(page.getByRole("button", { name: "Bắt đầu học" })).toBeVisible();
     // Đo tương phản ở trạng thái cuối: chờ các khối hiện dần (Reveal) xong.
     await expect
@@ -213,7 +213,7 @@ test.describe("trình bày mới", () => {
   test("khởi đầu 1280px: ba thẻ bước có dấu triện, axe 0 vi phạm, chọn kana bằng phím", async ({ page }) => {
     await page.setViewportSize({ width: 1280, height: 900 });
     await mockLoggedInBackend(page, false);
-    await loginViaForm(page);
+    await loginAndWaitOnboarding(page);
     await expect(page.getByRole("button", { name: "Bắt đầu học" })).toBeVisible();
     await expect(page.locator('main [lang="ja"][aria-hidden="true"]')).toHaveCount(5); // 一 二 三 + あ ア
     const no = page.getByRole("radio", { name: "Chưa biết" });

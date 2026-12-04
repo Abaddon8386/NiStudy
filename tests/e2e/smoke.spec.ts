@@ -45,6 +45,10 @@ test("manifest và service worker được phục vụ", async ({ request }) => 
   expect(sw.headers()["service-worker-allowed"]).toBe("/");
 });
 
+// Các test dưới đây cần service worker thật (đăng ký, precache, offline).
+test.describe("service worker", () => {
+  test.use({ serviceWorkers: "allow" });
+
 test("service worker đăng ký và kích hoạt với phạm vi /", async ({ page }) => {
   await page.goto("/nguon-du-lieu");
   const scope = await page.evaluate(async () => {
@@ -103,4 +107,5 @@ test("offline không có phiên: vỏ được phục vụ rồi chuyển /dang-
   await page.goto("/");
   // Không có phiên: guard không hiện nội dung "Nihongo" của trang chính.
   await expect(page.getByRole("link", { name: "Bắt đầu ôn" })).toHaveCount(0);
+});
 });

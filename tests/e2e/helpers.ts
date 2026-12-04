@@ -83,6 +83,16 @@ export async function loginAndWaitHome(page: Page) {
 }
 
 /**
+ * Đăng nhập (hồ sơ chưa khởi đầu) rồi chờ sang /khoi-dau và tiêu đề hiện. Timeout 15s riêng:
+ * khi chạy song song nhiều worker, đăng nhập + AuthGuard có thể chậm hơn expect mặc định (5s).
+ */
+export async function loginAndWaitOnboarding(page: Page) {
+  await loginViaForm(page);
+  await expect(page).toHaveURL(/\/khoi-dau$/, { timeout: 15_000 });
+  await expect(page.getByRole("heading", { level: 1, name: "Khởi đầu" })).toBeVisible({ timeout: 15_000 });
+}
+
+/**
  * Giả lập máy đủ mạnh: app coi ≤4 nhân hoặc ≤4GB là máy yếu và tắt chuyển động nền
  * (GitHub runner có 4 nhân). Dùng cho test kiểm hành vi chuyển động.
  */

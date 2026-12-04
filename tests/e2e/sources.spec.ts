@@ -39,6 +39,9 @@ test("liên kết giấy phép đúng URL, liên kết ngoài có rel an toàn",
   }
 });
 
+test.describe("service worker", () => {
+  test.use({ serviceWorkers: "allow" });
+
 test("offline sau khi service worker precache vẫn mở được", async ({ page, context }) => {
   await page.goto("/nguon-du-lieu");
   await page.waitForFunction(async () => {
@@ -71,3 +74,4 @@ for (const [name, size] of [
     expect(r.violations).toEqual([]);
   });
 }
+});

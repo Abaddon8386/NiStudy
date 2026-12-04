@@ -127,6 +127,9 @@ async function startReview(page: Page, queue: Queue) {
 }
 
 test.describe("ôn tập khi mất mạng (FR-27, FR-28)", () => {
+  // Cần service worker: tải lại khi offline dựa vào vỏ ứng dụng đã precache.
+  test.use({ serviceWorkers: "allow" });
+
   test("mất mạng giữa phiên: lưu lượt và phiên, tải lại vẫn offline thì tiếp tục, có mạng thì gửi đủ", async ({
     page,
     context,

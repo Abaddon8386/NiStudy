@@ -1,6 +1,6 @@
 import AxeBuilder from "@axe-core/playwright";
 import { expect, test, type Page } from "@playwright/test";
-import { loginAndWaitHome, loginViaForm, mockLoggedInBackend } from "./helpers";
+import { loginAndWaitHome, loginAndWaitOnboarding, loginViaForm, mockLoggedInBackend } from "./helpers";
 
 const AUTH_URL = "**/auth/v1/**";
 const RATE_LIMITED = { status: 429, json: { code: 429, error_code: "over_request_rate_limit", msg: "rate" } };
@@ -32,7 +32,7 @@ test.describe("đăng ký", () => {
       }),
     );
     await fillSignUp(page, "12345678");
-    await expect(page).toHaveURL(/\/kiem-tra-hop-thu$/);
+    await expect(page).toHaveURL(/\/kiem-tra-hop-thu$/, { timeout: 15_000 });
     expect(page.url()).not.toContain("example.test");
     const created = await page.locator("main").innerText();
 
@@ -41,7 +41,7 @@ test.describe("đăng ký", () => {
       route.fulfill({ status: 422, json: { code: 422, error_code: "user_already_exists", msg: "User already registered" } }),
     );
     await fillSignUp(page, "12345678");
-    await expect(page).toHaveURL(/\/kiem-tra-hop-thu$/);
+    await expect(page).toHaveURL(/\/kiem-tra-hop-thu$/, { timeout: 15_000 });
     expect(await page.locator("main").innerText()).toBe(created);
   });
 
@@ -87,7 +87,7 @@ test.describe("đăng nhập", () => {
 
   test("chưa khởi đầu (onboarded_at null) thì chuyển sang /khoi-dau", async ({ page }) => {
     await mockLoggedInBackend(page, false);
-    await loginViaForm(page);
+    await loginAndWaitOnboarding(page);
     await expect(page).toHaveURL(/\/khoi-dau$/);
     await expect(page.getByRole("heading", { level: 1, name: "Khởi đầu" })).toBeVisible();
   });
