@@ -2,7 +2,7 @@
 
 Trạng thái: Bản nháp — 04/12/2026
 
-Phiên bản: 0.6
+Phiên bản: 0.7
 
 Tài liệu này là sản phẩm của giai đoạn 6 (Kiểm thử và chất lượng) của `docs/00-plan.md`.
 
@@ -364,6 +364,18 @@ Tổng: statements 25,4 %, branches 21,0 %, functions 22,4 %, lines 25,1 % (420 
 
 Chỗ trống đáng chú ý (unit 0–20 %): `learning/grammar.ts`, `learning/quiz.ts`, `learning/outbox.ts`, `learning/reading.ts`, `offline/db.ts`, `recording/*`. Các file này gọi RPC, IndexedDB hoặc MediaRecorder; hiện dựa vào e2e (`grammar`, `quiz`, `offline`, `reading`, `speaking`).
 
+### 5.7 Đổi tài khoản ở tab khác (04/12/2026)
+
+Lỗi có sẵn (ghi nhận 03/12): tab A đang mở với tài khoản X, tab B đăng nhập Y (cookie phiên dùng chung) thì tab A vẫn hiện dữ liệu X nhưng thao tác ghi đi bằng token Y (ví dụ Cài đặt tự lưu ghi hồ sơ X vào Y).
+
+Sửa:
+- `AuthGuard`: thấy phiên của người khác (sự kiện Supabase, hoặc kiểm lại khi tab hiện/lấy focus) thì xóa hàng chờ trong bộ nhớ và tải lại cứng về `/`. `getSession` không có phiên nhưng có lỗi (offline lúc token hết hạn) thì giữ nguyên màn (FR-28).
+- `ReviewOutbox`: kiểm người dùng trước mỗi lô và ngay trước khi gửi; `clear()` tăng epoch để bỏ lô đã cắt; người dùng "chưa rõ" (lỗi phiên) thì không bỏ, không gửi, chờ backoff.
+
+Kiểm: 4 unit test mới đỏ với code cũ (4/17), xanh sau sửa; e2e hai tab (h, i) đỏ với guard cũ, xanh sau sửa; `auth-guard.spec.ts --repeat-each 5` 65/65; cả bộ 391 đạt + 2 skip; với host Supabase giả như CI `auth-guard` + `auth` 43 đạt + 1 skip. Reviewer đọc auth-js 2.118.0 xác nhận offline + token hết hạn thì `getSession` trả lỗi, không xóa phiên.
+
+Còn lại: một cửa sổ rất nhỏ giữa lần kiểm cuối và lúc request rời trình duyệt (chặn tuyệt đối cần phía máy chủ; RPC dùng `auth.uid()`); request đã bay đúng lúc đổi tài khoản vẫn có thể ghi vào Y; chưa thử Safari.
+
 ### 5.3 Đánh giá theo NFR
 
 | NFR | Ngưỡng | Kết quả | Kết luận |
@@ -483,3 +495,4 @@ Ghi kết quả bằng ngày, thiết bị, phiên bản hệ điều hành và 
 | 0.4 | 04/12/2026 | Thêm 5.5 (NFR-14 Đạt, sửa `method="post"` cho 6 form auth; NFR-16 Đạt, sửa `clearLocalData` và chính sách riêng tư; NFR-24 còn cấu hình); cập nhật 4.1, 4.6, 5.1 (420 unit, e2e 329 + 2 skip), 7.2 việc 6 |
 | 0.5 | 04/12/2026 | Thêm `a11y-size.spec.ts` rà NFR-07, NFR-08 trên 27 màn (0 vi phạm); cập nhật 4.6 và 7.2 việc 7 |
 | 0.6 | 04/12/2026 | Thêm 5.6 độ phủ mã unit (`test:coverage`); 7.2 việc 9 xong |
+| 0.7 | 04/12/2026 | Thêm 5.7 sửa lỗi đổi tài khoản ở tab khác (AuthGuard, ReviewOutbox) |
