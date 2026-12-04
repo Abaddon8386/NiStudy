@@ -2,7 +2,7 @@
 
 Trạng thái: Bản nháp — 04/12/2026
 
-Phiên bản: 0.4
+Phiên bản: 0.5
 
 Tài liệu này là sản phẩm của giai đoạn 6 (Kiểm thử và chất lượng) của `docs/00-plan.md`.
 
@@ -190,7 +190,7 @@ Trạng thái: **Đạt** = có test tự động hoặc đo và kết quả đ�
 | NFR-01 LCP ≤ 2,5s | Lighthouse | Mục 5.2, 5.2a, 5.2b, 5.3 | Đạt mọi trang công khai đã đo trên mobile (`/dang-nhap` 2300, `/dang-ky` 2436 sau sửa 04/12, mục 5.2c); trang trong app trượt (đo local; giới hạn kiến trúc, đã quyết định chấp nhận 04/12) |
 | NFR-02 Perf ≥ 90 | Lighthouse | Mục 5.2a | Đạt mọi trang công khai đã đo (mobile 96–99, desktop 99–100); trang trong app chưa đo production |
 | NFR-04, NFR-05 A11y | axe + Lighthouse | Mục 5.2; `profile.spec.ts` | Một phần: A11y 100, axe 0 lỗi; duyệt tay và trình đọc màn hình chưa kiểm |
-| NFR-07, NFR-08 cỡ chữ, vùng bấm | e2e | `ui-kit.spec.ts`, `overflow.spec.ts` | Một phần: chưa rà soát hết mọi màn |
+| NFR-07, NFR-08 cỡ chữ, vùng bấm | e2e | `a11y-size.spec.ts` (27 màn công khai và trong app, 375 và 1280px, 60 test), `ui-kit.spec.ts`, `overflow.spec.ts` | Đạt (04/12/2026): 0 vi phạm; vùng bấm nhỏ nhất 44×44, chữ nhỏ nhất 14px. Ngoại lệ ghi trong spec: liên kết inline trong câu (WCAG 2.5.8), skip link chưa focus, nút disabled, furigana `rt`, chữ trong SVG. Chưa đo: trạng thái sau khi trả lời, hộp thoại, tooltip; dữ liệu giả ngắn hơn dữ liệu thật |
 | NFR-09 tương phản | axe | `profile.spec.ts` và các spec có axe | Đạt theo axe |
 | NFR-10, NFR-11 font, `lang` | e2e + tay | `landing.spec.ts`, `ui-kit.spec.ts` | Một phần: bốn trình duyệt ở mục 2.4 SRS chưa kiểm đủ |
 | NFR-12 RLS | SQL | `profiles_rls.sql` và các file `*.sql` khác | Đạt (dev); prod chưa có |
@@ -444,7 +444,7 @@ Ghi kết quả bằng ngày, thiết bị, phiên bản hệ điều hành và 
 Ưu tiên vừa:
 5. Ghi trạng thái CI mỗi lần push vào "Đang làm".
 6. NFR-14 và NFR-16 đã xong (04/12/2026, mục 5.5). NFR-24 còn phần cấu hình rate limit trên Supabase (cần dashboard).
-7. Rà soát vùng bấm 44px và cỡ chữ 14px trên mọi màn bằng test tự động.
+7. ~~Rà soát vùng bấm 44px và cỡ chữ 14px trên mọi màn bằng test tự động.~~ Xong 04/12/2026 (`a11y-size.spec.ts`, 0 vi phạm).
 8. Thử email thật (SMTP riêng) và đặt mẫu email.
 
 Ưu tiên thấp:
@@ -461,3 +461,4 @@ Ghi kết quả bằng ngày, thiết bị, phiên bản hệ điều hành và 
 | 0.2 | 04/12/2026 | Thêm Lighthouse production 04/12 (5.2a), thử giảm LCP trong app và quyết định (5.2b); cập nhật trạng thái NFR-01, NFR-02; ghi sửa test chập chờn (f1585a3) |
 | 0.3 | 04/12/2026 | Thêm 5.2c (sửa LCP màn đăng nhập/đăng ký, 7af0573): `/dang-nhap` 2300 ms, `/dang-ky` 2436 ms; NFR-01 đạt mọi trang công khai đã đo, còn trượt ở trang trong app (đã chấp nhận); cập nhật 4.6, 5.3, 7.1, 7.2 việc 3 |
 | 0.4 | 04/12/2026 | Thêm 5.5 (NFR-14 Đạt, sửa `method="post"` cho 6 form auth; NFR-16 Đạt, sửa `clearLocalData` và chính sách riêng tư; NFR-24 còn cấu hình); cập nhật 4.1, 4.6, 5.1 (420 unit, e2e 329 + 2 skip), 7.2 việc 6 |
+| 0.5 | 04/12/2026 | Thêm `a11y-size.spec.ts` rà NFR-07, NFR-08 trên 27 màn (0 vi phạm); cập nhật 4.6 và 7.2 việc 7 |
