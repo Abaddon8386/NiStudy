@@ -243,6 +243,16 @@
       transform: translateY(14px);
     }
   }
+  /* Khối tiêu đề chứa phần tử LCP: chỉ trồi bằng transform, không đổi opacity,
+     để chữ được vẽ (và tính LCP) ngay khung hình đầu. */
+  .auth-in-move {
+    animation-name: auth-slide;
+  }
+  @keyframes auth-slide {
+    from {
+      transform: translateY(14px);
+    }
+  }
   @media (prefers-reduced-motion: reduce) {
     .auth-in {
       animation: none;
@@ -251,6 +261,9 @@
   html.low-power .auth-in {
     animation-name: auth-fade;
     animation-duration: 200ms;
+  }
+  html.low-power .auth-in-move {
+    animation: none;
   }
   @keyframes auth-fade {
     from {

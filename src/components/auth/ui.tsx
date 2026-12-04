@@ -47,7 +47,7 @@ export function AuthShell({
       <div className="relative z-[1] flex min-h-dvh flex-col pt-[33svh] lg:items-end lg:pt-0">
         <div className="auth-card flex w-full flex-1 flex-col rounded-t-[28px] px-5 pt-8 pb-8 min-[480px]:px-10 lg:w-[min(560px,46vw)] lg:flex-none lg:min-h-dvh lg:justify-center lg:rounded-none lg:px-14 lg:py-16">
           <div className="mx-auto w-full max-w-[420px]">
-            <div className="auth-in" style={{ "--i": 0 } as React.CSSProperties}>
+            <div className="auth-in auth-in-move" style={{ "--i": 0 } as React.CSSProperties}>
               <PageHeader title={title} mark={mark} meta={lead} />
             </div>
             <div className="auth-in mt-6" style={{ "--i": 1 } as React.CSSProperties}>
