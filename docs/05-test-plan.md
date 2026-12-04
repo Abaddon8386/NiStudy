@@ -1,8 +1,8 @@
 # Kế hoạch kiểm thử và chất lượng — Nihongo
 
-Trạng thái: Bản nháp — 02/12/2026
+Trạng thái: Bản nháp — 04/12/2026
 
-Phiên bản: 0.1
+Phiên bản: 0.2
 
 Tài liệu này là sản phẩm của giai đoạn 6 (Kiểm thử và chất lượng) của `docs/00-plan.md`.
 
@@ -187,8 +187,8 @@ Trạng thái: **Đạt** = có test tự động hoặc đo và kết quả đ�
 
 | Yêu cầu | Loại kiểm | Bằng chứng | Trạng thái |
 |---|---|---|---|
-| NFR-01 LCP ≤ 2,5s | Lighthouse | Mục 5.2, 5.3 | Một phần: trượt ở `/dang-nhap`, `/dang-ky` (mobile); trang trong app trượt (đo local) |
-| NFR-02 Perf ≥ 90 | Lighthouse | Mục 5.2 | Một phần: `/gioi-thieu` mobile 88; trang trong app chưa đo production |
+| NFR-01 LCP ≤ 2,5s | Lighthouse | Mục 5.2, 5.2a, 5.2b, 5.3 | Trượt: `/dang-nhap` 2669 và `/dang-ky` 2661 (mobile, 04/12); trang trong app trượt (đo local; giới hạn kiến trúc, đã quyết định chấp nhận 04/12) |
+| NFR-02 Perf ≥ 90 | Lighthouse | Mục 5.2a | Đạt mọi trang công khai đã đo (mobile 96–99, desktop 99–100); trang trong app chưa đo production |
 | NFR-04, NFR-05 A11y | axe + Lighthouse | Mục 5.2; `profile.spec.ts` | Một phần: A11y 100, axe 0 lỗi; duyệt tay và trình đọc màn hình chưa kiểm |
 | NFR-07, NFR-08 cỡ chữ, vùng bấm | e2e | `ui-kit.spec.ts`, `overflow.spec.ts` | Một phần: chưa rà soát hết mọi màn |
 | NFR-09 tương phản | axe | `profile.spec.ts` và các spec có axe | Đạt theo axe |
@@ -216,7 +216,7 @@ Trạng thái: **Đạt** = có test tự động hoặc đo và kết quả đ�
 
 ---
 
-## 5. Kết quả chất lượng hiện tại (02/12/2026)
+## 5. Kết quả chất lượng hiện tại (02/12/2026, bổ sung 04/12/2026)
 
 ### 5.1 Unit và e2e
 
@@ -231,7 +231,8 @@ Test chập chờn đã xử lý:
 - `speech.spec.ts`: chờ hết hiệu ứng lật thẻ (29/11/2026).
 - `landing.spec.ts` (cảnh ghim): timeout 120s (113a752).
 - Đăng nhập chập chờn khi tải: `loginAndWaitHome` 15s (d6f0238); account + dashboard `--repeat-each 3` đạt 126/126.
-- Còn theo dõi: lỗi do tải khi chạy cả bộ nhiều worker; `landing.spec.ts:420` từng chập chờn (01/12/2026).
+- Lỗi do tải khi chạy cả bộ nhiều worker: đã sửa 04/12/2026 (f1585a3). Nguyên nhân: service worker Serwist ở mỗi context precache mọi trang và video, làm `next start` nghẽn. `playwright.config.ts` đặt `serviceWorkers: "block"`, chỉ `offline.spec.ts` và nhóm service worker của `smoke`, `sources` mở lại. Lặp 5 lần `profile` + `auth` đạt 210/210 (trước 191/210); cả bộ 326 đạt + 1 skip; CI #47 xanh.
+- Còn theo dõi: `landing.spec.ts:420` từng chập chờn (01/12/2026), chưa thấy lại sau sửa.
 
 Trên môi trường cloud (23/11/2026) từng có 4 test đỏ có sẵn (nền video auth, axe tương phản `/khoi-dau`), nghi do Chromium cũ; sau đó bộ chạy xanh trên laptop và CI. Chưa kiểm lại trên cloud.
 
@@ -258,28 +259,69 @@ Bản đo đầu cùng ngày (`summary.txt`, trước sửa font Nhật và tả
 
 Ghi chú: FCP production sau sửa từ 939 đến 1411 ms (`FCP` ở cuối `bang-tom-tat.txt`), thấp hơn bản đo đầu (1267–1560 ms).
 
+### 5.2a Lighthouse production 04/12/2026
+
+Nguồn: `C:/Users/hai/.local/share/nihongo-visual-audit/lighthouse/2026-12-04/prod/bang-tom-tat.txt` (Lighthouse 12.8.2, production Vercel đã có bb789ff, 4b52f89, 93f9e61; mobile 3 lần lấy trung vị, desktop 1 lần). Mạng khác ngày với bản 02/12 nên so sánh chỉ mang tính tham khảo.
+
+Mobile, trước (02/12, mục 5.2) → sau (04/12):
+
+| Trang | Perf | LCP (ms) | TBT (ms) | CLS | A11y |
+|---|---|---|---|---|---|
+| `/gioi-thieu` | 88 → 96 | 2344 → 2309 | 421 → 149 | 0 | 100 |
+| `/dang-nhap` | 94 → 96 | 2780 → 2669 | 128 → 66 | 0 | 100 |
+| `/dang-ky` | 93 → 96 | 3045 → 2661 | 102 → 47 | 0 | 100 |
+| `/nguon-du-lieu` | 98 → 99 | 2140 → 2139 | 114 → 44 | 0 | 100 |
+| `/chinh-sach-rieng-tu` | 98 → 99 | 2138 → 2132 | 105 → 47 | 0 | 100 |
+
+Desktop: Perf 99–100, A11y 100 mọi trang; LCP 479–983 ms.
+
+Ghi chú:
+- `/dang-nhap`, `/dang-ky`: phần tử LCP là chữ phụ `div.mt-2.text-base.text-ink-2` trong header form, không tải tài nguyên. TTFB 172–178 ms, render delay 587–601 ms; phần lớn thời gian nằm trước khi phần tử hiện (CSS, font, JS trên 4G giả lập).
+- `/gioi-thieu`: TBT 421 → 149 ms, Perf 88 → 96; ngoại lệ NFR-02 ở mục 5.3 không còn.
+
+### 5.2b Thử giảm LCP trong app (04/12/2026)
+
+Nguồn: `C:/Users/hai/.local/share/nihongo-visual-audit/app-lcp/2026-12-04/` (`README.md`, `table.md`). Điều kiện: bản build local, CPU chậm 4 lần, RTT 150 ms, 1,6 Mbps, Supabase giả trễ 300 ms, 6 lần đo, lấy trung vị. LCP và FCP tính bằng ms.
+
+| Phương án | Nội dung | `/` FCP | `/` LCP | `/on-tap` FCP | `/on-tap` LCP |
+|---|---|---|---|---|---|
+| V0 | Hiện tại | 2740 | 3212 | 2748 | 3716 |
+| V1 | Khung app hiện ngay, AuthGuard chỉ chặn nội dung trang | 1428 | 3468 | 2760 | 3740 |
+| V2 | Tắt prefetch link điều hướng | 2716 | 3164 | 2748 | 3712 |
+| V3 | V1 + V2 | 1424 | 3424 | 2752 | 3716 |
+
+Kết quả:
+- Không phương án nào giảm LCP. V2 nằm trong nhiễu. `/on-tap` không đổi ở mọi phương án.
+- V1 làm FCP tốt hơn nhưng LCP xấu hơn V0. Khách chưa đăng nhập còn thấy khung app khoảng 2,3 s trên mạng chậm trước khi bị chuyển sang `/gioi-thieu`.
+- Phần tử LCP: `/` là `SPAN.ui-mark` "khoảng 1 phút." (chỉ có sau `get_dashboard`); `/on-tap` là kanji lớn của thẻ đầu (sau `get_today_queue`).
+
+Nguyên nhân: request dữ liệu chỉ bắt đầu sau khi JS (khoảng 265 KB gzip, trong đó `supabase-js` 66 KB, `react-dom` 70 KB) tải xong và hydrate, khoảng 2,5 s. Phần này nằm ở kiến trúc: kiểm đăng nhập ở trình duyệt (AuthGuard phía client) và offline-first với vỏ precache (ADR-0004, ADR-0002).
+
+Quyết định của người dùng (04/12/2026): ghi nhận, dừng tối ưu LCP trong app, không áp phương án nào. Muốn đạt 2,5 s cần render dữ liệu phía máy chủ, là thay đổi kiến trúc chưa làm. Xem lại khi có số đo trên điện thoại thật.
+
 ### 5.3 Đánh giá theo NFR
 
 | NFR | Ngưỡng | Kết quả | Kết luận |
 |---|---|---|---|
 | NFR-05 A11y ≥ 95 | 95 | 100 trên mọi trang đã đo; axe 0 lỗi | Đạt (các trang công khai đã đo) |
-| NFR-02 Perf ≥ 90 | 90 | Desktop 98–100. Mobile 93–98, riêng `/gioi-thieu` 88 | Trượt ở `/gioi-thieu` mobile; trang trong app chưa đo production |
-| NFR-01 LCP ≤ 2,5s | 2500 ms | Mobile: `/gioi-thieu` 2344 (đạt), `/nguon-du-lieu` 2140, `/chinh-sach-rieng-tu` 2138 (đạt); `/dang-nhap` 2780 và `/dang-ky` 3045 (trượt). Desktop đạt | Trượt ở `/dang-nhap`, `/dang-ky` mobile |
-| NFR-01 trang chính và phiên ôn | 2500 ms | 4,7–6,0 s, đo local bản build, mobile, 02/12/2026 (`lighthouse/2026-12-02/after/`); số tuyệt đối local chậm hơn production | Trượt; chưa đo trên production |
+| NFR-02 Perf ≥ 90 | 90 | 04/12: desktop 99–100, mobile 96–99. 02/12: desktop 98–100, mobile 93–98, riêng `/gioi-thieu` 88 | Đạt mọi trang công khai đã đo (04/12); trang trong app chưa đo production |
+| NFR-01 LCP ≤ 2,5s | 2500 ms | 04/12 mobile: `/gioi-thieu` 2309, `/nguon-du-lieu` 2139, `/chinh-sach-rieng-tu` 2132 (đạt); `/dang-nhap` 2669 và `/dang-ky` 2661 (trượt). Desktop đạt. 02/12: `/dang-nhap` 2780, `/dang-ky` 3045 | Trượt ở `/dang-nhap`, `/dang-ky` mobile |
+| NFR-01 trang chính và phiên ôn | 2500 ms | 4,7–6,0 s, đo local bản build, mobile, 02/12/2026 (`lighthouse/2026-12-02/after/`); số tuyệt đối local chậm hơn production. Thử 4 phương án 04/12 (mục 5.2b): `/` 3164–3468 ms, `/on-tap` 3712–3740 ms, không phương án nào đạt | Trượt; giới hạn kiến trúc, đã quyết định chấp nhận (04/12/2026); xem lại khi có số đo điện thoại thật |
 | NFR-03 chấm thẻ | ≤ 200 ms (SRS) | 02/12/2026, bản build, CPU chậm 4 lần (CDP), 176 lần chấm (375 và 1440px, chuột và phím 1–4), `submit_reviews` giả trễ 2 s: thẻ kế hiện p50 ~20 ms, p95 48–60 ms, max 99–117 ms (3 lần chấm đầu phiên chậm nhất) | Đạt; chưa đo trên điện thoại thật và chế độ máy yếu |
 
 Ngưỡng nghiệm thu NFR-03 là 200 ms như SRS và `docs/03-design.md`. Con số 160 ms trong `CLAUDE.md` là giới hạn thời lượng chuyển động của luồng học, không phải ngưỡng NFR-03.
 
 Phân tích:
 - `/dang-nhap`, `/dang-ky`: phần tử LCP là chữ phụ trong thẻ (`div.mt-2 text-base`); độ trễ hiển thị phần tử 674–740 ms, TTFB 172–186 ms. Có cơ hội còn lại: CSS không dùng và CSS chặn render (báo cáo ghi 100–150 ms).
-- `/gioi-thieu` mobile: TBT 421 ms kéo Perf xuống 88; LCP 2344 ms đạt.
-- TBT `/gioi-thieu` do font Nhật: đã điều tra (thư mục `tbt/` cạnh báo cáo, các biến thể `before`, `after`, `noloader`, `weights`); nguyên nhân là mỗi lát font Nhật (unicode-range) về muộn lại làm trình duyệt dàn trang lại toàn trang. Bỏ class trên `<html>` hay bớt độ đậm đều không giảm (Noto 400/500/700 đều đang dùng). Quyết định 02/12/2026: chấp nhận đánh đổi vì LCP/FCP tốt hơn và việc dàn trang lại xảy ra sau khi trang đã hiện. Ghi đây là ngoại lệ đã biết của NFR-02 ở `/gioi-thieu` mobile, không hạ NFR-02 chung. Hướng còn lại `font-display: optional` đổi cách hiển thị lần đầu, chưa làm.
+- `/gioi-thieu` mobile: TBT 421 ms kéo Perf xuống 88; LCP 2344 ms đạt. Đo lại 04/12: TBT 149 ms, Perf 96.
+- TBT `/gioi-thieu` do font Nhật: đã điều tra (thư mục `tbt/` cạnh báo cáo, các biến thể `before`, `after`, `noloader`, `weights`); nguyên nhân là mỗi lát font Nhật (unicode-range) về muộn lại làm trình duyệt dàn trang lại toàn trang. Bỏ class trên `<html>` hay bớt độ đậm đều không giảm (Noto 400/500/700 đều đang dùng). Quyết định 02/12/2026: chấp nhận đánh đổi vì LCP/FCP tốt hơn và việc dàn trang lại xảy ra sau khi trang đã hiện. Ghi đây là ngoại lệ đã biết của NFR-02 ở `/gioi-thieu` mobile, không hạ NFR-02 chung. (Đo lại 04/12 đạt Perf 96, ngoại lệ không còn.) Hướng còn lại `font-display: optional` đổi cách hiển thị lần đầu, chưa làm.
 
 ### 5.4 Giới hạn của bằng chứng
 
 - LCP trang trong app, đo local 03/12/2026 (`lcp-trace.cjs`, CPU chậm 4 lần, RTT 150 ms, 1,6 Mbps, backend giả trễ 300 ms, trung vị 3 lần), gốc / có dấu "đã qua Khởi đầu" / không dấu: `/` 3,92 / 3,69 / 3,96 s; `/on-tap` 4,76 / 4,19 / 4,47 s. Vẫn trượt 2,5 s; chưa đo production.
 - Bước 2 (Noto Sans JP bản biến thiên, sửa font câu đọc), đo local 03/12/2026, trung vị 6 lần xen kẽ, A0 trước / B1 sau, FCP và LCP: `/` 3,31 / 2,78 s và 3,88 / 3,32 s; `/on-tap` 3,36 / 2,83 s và 4,45 / 3,88 s; `/doc/[id]` 3,40 / 2,77 s và 4,43 / 3,77 s. CSS font Nhật chặn render 132 → 66 KB gzip. Ảnh và số đo: `~/.local/share/nihongo-visual-audit/font-compare/`. Vẫn trượt 2,5 s; chưa đo production, Safari, Android.
 - Nguyên nhân LCP trong app (số đo trước bước 2): CSS `@font-face` font Nhật (khoảng 136 KB gzip) chặn render; request nối tiếp (hồ sơ rồi mới tới dữ liệu trang); JS đầu trang khoảng 233 KB gzip (framework + `supabase-js`). Gỡ request nối tiếp đã làm (hồ sơ và hàng đợi chạy song song; người đã qua Khởi đầu thấy nội dung trước khi máy chủ trả hồ sơ). Người chưa có dấu ở `/` không nhanh hơn (chênh trong sai số). FCP vẫn 3,1–3,5 s, nên phần còn lại chủ yếu ở CSS và JS. Sau bước 2 còn JS đầu trang và CSS font Nhật 66 KB (một nửa là Klee One).
+- Thử phương án LCP trong app 04/12/2026 (mục 5.2b) cũng đo local với backend giả; chưa đo trên điện thoại thật.
 - Lighthouse chỉ chạy tay trên trang công khai đã liệt kê; các trang sau đăng nhập (`/`, `/on-tap`, `/hoc`, `/kana`, `/ngu-phap`, `/doc`, `/nghe`, `/noi`, `/kaiwa`, `/thi-thu`) chưa đo trên production.
 - NFR-03 đo trên CPU giả lập và dữ liệu giả (48 thẻ đến hạn), chưa đo trên điện thoại thật, chế độ máy yếu, thẻ mới hay bước sang trang tổng kết.
 - Chưa có kiểm bảo mật ngoài RLS và quét service role.
@@ -341,7 +383,7 @@ Ghi kết quả bằng ngày, thiết bị, phiên bản hệ điều hành và 
 | Ghi âm trên Safari iOS (audio/mp4) chưa thử | FR-47 có thể không chạy | Mục 6 của 6.2 |
 | Offline: mở app khi mất mạng với phiên đăng nhập, Serwist với bundler Next.js chưa kiểm chứng ở giai đoạn 4 | NFR-18, FR-28 | Mục 8, 9 của 6.2 |
 | Test chập chờn khi chạy cả bộ nhiều worker | Mất tin cậy CI | Chạy tuần tự; `--repeat-each` khi sửa; giữ `retries: 1` trên CI |
-| LCP mobile trượt ở màn đăng nhập/đăng ký và trong app | Không đạt NFR-01 | Xem 7.2 |
+| LCP mobile trượt ở màn đăng nhập/đăng ký và trong app | Không đạt NFR-01 | Trong app: chấp nhận (04/12/2026), cần render phía máy chủ mới đạt; xem 5.2b, 7.2 |
 | Nội dung nháp chưa duyệt, chưa có người bản ngữ soát | Sai tiếng Nhật/Việt khi beta | Duyệt qua `/dev/duyet`; tìm người bản ngữ |
 | App OAuth Google ở chế độ Testing | Người dùng ngoài danh sách không đăng nhập Google được | Chuyển sang production trước beta |
 | Chưa có project `nihongo-prod` | Chưa kiểm RLS và RPC trên môi trường ra mắt | Tạo prod rồi chạy lại 8 file SQL |
@@ -350,8 +392,8 @@ Ghi kết quả bằng ngày, thiết bị, phiên bản hệ điều hành và 
 
 Ưu tiên cao:
 1. Thử cảm giác chấm thẻ trên điện thoại thật (NFR-03 đã đạt trên CPU giả lập chậm 4 lần).
-2. Đo Lighthouse trên production cho các trang sau đăng nhập (cần tài khoản thử; không dùng tài khoản thật), rồi tối ưu LCP trong app (nguyên nhân ở mục 5; còn lại CSS font Nhật và JS đầu trang, request nối tiếp đã gỡ 03/12/2026).
-3. Giảm LCP `/dang-nhap`, `/dang-ky` mobile xuống ≤ 2500 ms (hiện 2780 và 3045 ms) hoặc ghi ngoại lệ.
+2. Đo Lighthouse trên production cho các trang sau đăng nhập (cần tài khoản thử; không dùng tài khoản thật). Tối ưu LCP trong app đã dừng theo quyết định 04/12/2026 (mục 5.2b); xem lại khi có số đo trên điện thoại thật.
+3. Giảm LCP `/dang-nhap`, `/dang-ky` mobile xuống ≤ 2500 ms (hiện 2669 và 2661 ms, đo 04/12) hoặc ghi ngoại lệ.
 4. Chạy checklist 6.2 trên điện thoại thật.
 
 Ưu tiên vừa:
@@ -371,3 +413,4 @@ Ghi kết quả bằng ngày, thiết bị, phiên bản hệ điều hành và 
 | Phiên bản | Ngày | Nội dung |
 |---|---|---|
 | 0.1 | 02/12/2026 | Bản nháp đầu |
+| 0.2 | 04/12/2026 | Thêm Lighthouse production 04/12 (5.2a), thử giảm LCP trong app và quyết định (5.2b); cập nhật trạng thái NFR-01, NFR-02; ghi sửa test chập chờn (f1585a3) |
