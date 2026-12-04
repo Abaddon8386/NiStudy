@@ -129,7 +129,10 @@ export interface KaiwaDoneEntry {
 }
 export type KaiwaDone = Record<string, KaiwaDoneEntry>;
 
-const doneKey = (userId: string) => `nihongo:kaiwa-done:${userId}`;
+/** Tiền tố khóa tiến độ kaiwa (gắn userId); clearLocalData xóa theo tiền tố khi đăng xuất / xóa tài khoản. */
+export const KAIWA_DONE_PREFIX = "nihongo:kaiwa-done:";
+
+const doneKey = (userId: string) => `${KAIWA_DONE_PREFIX}${userId}`;
 
 /** Đọc tiến độ hoàn thành cục bộ của người dùng; lỗi hoặc dữ liệu hỏng thì trả rỗng. */
 export function readKaiwaDone(userId: string): KaiwaDone {

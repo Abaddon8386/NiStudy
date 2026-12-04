@@ -55,8 +55,19 @@ export default function PrivacyPage() {
             hoặc xóa tài khoản sẽ xóa.
           </li>
           <li>
-            Lượt ôn chưa gửi, phiên ôn đang dở và vài tùy chọn hiển thị (như giọng đọc, hiện furigana) cũng lưu cục bộ để
-            ứng dụng dùng được khi mất mạng.
+            Lượt ôn chưa gửi và phiên ôn đang dở cũng lưu cục bộ để ứng dụng dùng được khi mất mạng.
+          </li>
+          <li>
+            Vài tùy chọn hiển thị (như tự phát âm, hiện furigana, chế độ trắc nghiệm) là cài đặt của thiết bị, không gắn
+            với tài khoản, nên vẫn giữ sau khi đăng xuất.
+          </li>
+          <li>
+            Email bạn vừa dùng để đăng ký hoặc đăng nhập được giữ tạm trong tab (sessionStorage) để điền sẵn ô gửi lại email
+            xác nhận; đóng tab là mất.
+          </li>
+          <li>
+            Trình duyệt lưu sẵn các tệp giao diện của ứng dụng (service worker và bộ nhớ đệm) để mở được khi mất mạng. Các
+            tệp này không chứa dữ liệu cá nhân.
           </li>
         </ul>
       </LegalSection>
@@ -82,7 +93,8 @@ export default function PrivacyPage() {
 
       <LegalSection id="cookie" title="Cookie">
         <p>
-          Nihongo chỉ dùng cookie phiên đăng nhập cần thiết để giữ bạn đăng nhập. Không có cookie quảng cáo hay theo dõi.
+          Nihongo chỉ dùng cookie phiên đăng nhập cần thiết để giữ bạn đăng nhập. Cookie này có hạn tối đa 400 ngày và bị
+          xóa khi bạn đăng xuất. Không có cookie quảng cáo hay theo dõi.
         </p>
       </LegalSection>
 
@@ -93,8 +105,8 @@ export default function PrivacyPage() {
             cùng hồ sơ và toàn bộ dữ liệu học của bạn ở máy chủ, không khôi phục được.
           </li>
           <li>
-            Dữ liệu trên thiết bị: đăng xuất hoặc xóa tài khoản sẽ xóa dữ liệu cục bộ của ứng dụng, gồm bản ghi âm. Cài
-            đặt cũng có nút xóa mọi bản ghi âm.
+            Dữ liệu trên thiết bị: đăng xuất hoặc xóa tài khoản sẽ xóa dữ liệu cục bộ gắn với tài khoản, gồm bản ghi âm,
+            tiến độ kaiwa và thi thử. Tùy chọn hiển thị của thiết bị được giữ. Cài đặt cũng có nút xóa mọi bản ghi âm.
           </li>
           <li>
             Nếu bạn đăng nhập bằng Google và muốn thu hồi quyền, vào trang quản lý tài khoản Google, mục kết nối của bên

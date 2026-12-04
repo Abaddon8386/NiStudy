@@ -1,4 +1,5 @@
 import { clearOutbox } from "@/lib/learning/outbox";
+import { KAIWA_DONE_PREFIX } from "@/lib/learning/kaiwa";
 import { ONBOARDED_MARK_PREFIX } from "@/lib/profile/onboarded-mark";
 import { deleteLocalDb } from "./db";
 
@@ -10,7 +11,9 @@ import { deleteLocalDb } from "./db";
 export async function clearLocalData(): Promise<void> {
   clearOutbox();
   try {
-    // Dấu "đã luyện" của /noi (localStorage); bản ghi âm nằm trong DB bị xóa bên dưới.
+    // Khóa localStorage gắn userId: dấu "đã luyện" của /noi, tiến độ kaiwa, thi thử, dấu Khởi đầu.
+    // Tùy chọn thiết bị dùng chung (auto-speak, reading-*, listening-*, quiz-mode, home-stamped) được giữ.
+    // Bản ghi âm nằm trong DB IndexedDB bị xóa bên dưới.
     for (let i = localStorage.length - 1; i >= 0; i--) {
       const k = localStorage.key(i);
       // Cũng xóa bài thi thử đang làm và lịch sử thi thử (khóa gắn userId, tiền tố chung).
@@ -18,6 +21,7 @@ export async function clearLocalData(): Promise<void> {
       if (
         k?.startsWith("nihongo:noi-practiced:") ||
         k?.startsWith("nihongo:mock-test:") ||
+        k?.startsWith(KAIWA_DONE_PREFIX) ||
         k?.startsWith(ONBOARDED_MARK_PREFIX)
       )
         localStorage.removeItem(k);
