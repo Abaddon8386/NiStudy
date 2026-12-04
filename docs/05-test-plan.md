@@ -2,7 +2,7 @@
 
 Trạng thái: Bản nháp — 04/12/2026
 
-Phiên bản: 0.3
+Phiên bản: 0.4
 
 Tài liệu này là sản phẩm của giai đoạn 6 (Kiểm thử và chất lượng) của `docs/00-plan.md`.
 
@@ -138,8 +138,8 @@ Trạng thái: **Đạt** = có test tự động hoặc đo và kết quả đ�
 | FR-05 xóa tài khoản | Unit + e2e + tay | `src/lib/account/validate.test.ts`, `account.spec.ts` | Một phần: xóa tài khoản Google thật chưa thử |
 | FR-06..FR-08 cấp, ngày thi, mục tiêu | Unit + e2e | `src/lib/profile/settings.test.ts`, `profile.spec.ts` | Đạt |
 | FR-09 ranh giới 4:00 | Unit | `src/lib/domain/study-day.test.ts` | Đạt |
-| NFR-14 mật khẩu do Supabase Auth | Rà soát mã | `src/lib/auth/`, route xóa tài khoản | Một phần: chưa có rà soát ghi lại |
-| NFR-24 rate limit | Cấu hình Supabase | — | Chưa kiểm |
+| NFR-14 mật khẩu do Supabase Auth | Rà soát mã + e2e | `src/lib/auth/`, route xóa tài khoản, `auth.spec.ts` (test tắt JS); mục 5.5 | Đạt (rà soát 04/12/2026) |
+| NFR-24 rate limit | Cấu hình Supabase + e2e | Xử lý 429 ở UI có e2e; cấu hình Supabase chưa kiểm (cần dashboard) | Một phần |
 
 ### 4.2 Học và ôn tập
 
@@ -196,7 +196,7 @@ Trạng thái: **Đạt** = có test tự động hoặc đo và kết quả đ�
 | NFR-12 RLS | SQL | `profiles_rls.sql` và các file `*.sql` khác | Đạt (dev); prod chưa có |
 | NFR-13 không lộ service role | CI | Bước quét `.next/static` trong `ci.yml`; quét repo | Đạt |
 | NFR-15, NFR-17 dữ liệu tối thiểu, xóa sạch | Rà lược đồ + e2e | `account.spec.ts`, migration | Một phần: xóa thật trên dev chưa ghi nhận |
-| NFR-16 không cookie theo dõi | Xem tay | — | Chưa kiểm |
+| NFR-16 không cookie theo dõi | Đo trình duyệt + grep | Mục 5.5; báo cáo `nihongo-visual-audit/nfr16/2026-12-04/report.md` | Đạt (04/12/2026) |
 | NFR-20 tương thích | Tay | — | Chưa kiểm (chỉ Chromium) |
 | NFR-21 unit logic lõi trong CI | CI | Job `check` | Đạt |
 | NFR-22 e2e luồng chính | CI | Mục 5.1 | Đạt |
@@ -225,6 +225,8 @@ Trạng thái: **Đạt** = có test tự động hoặc đo và kết quả đ�
 | Lint, typecheck | Đạt | "Đang làm" 02/12/2026 |
 | Unit | 419 test đạt, 49 file | Chạy lại 03/12/2026 |
 | E2E cả bộ | 326 đạt + 1 skip, 0 đỏ, không retry (biến môi trường thường). Với host Supabase giả như CI, chạy local: 320 đạt, 6 quá giờ; so xen kẽ 8 spec hai lượt, code gốc f9ddc11 đỏ 3/268, code mới 2/268, nên xếp là chập chờn có sẵn khi máy tải nặng. Ở bước 2, lần chạy cả bộ đầu có 1 đỏ (`auth.spec.ts:88`), so xen kẽ 5 spec: gốc 6/324, mới 5/324, lần chạy lại 0 đỏ | Chạy lại 03/12/2026, log `~/.local/share/nihongo-visual-audit/step1-verify/` |
+| Unit (04/12/2026) | 420 test đạt (thêm test `clearLocalData` xóa khóa kaiwa) | Chạy lại 04/12/2026 |
+| E2E cả bộ (04/12/2026) | 329 đạt + 2 skip, 0 đỏ (thêm 3 test tắt JS ở `auth.spec.ts`; `/dang-nhap` skip vì form chỉ render sau hydrate). Lint, typecheck, build đạt | Chạy lại 04/12/2026 |
 | CI | Xanh: run #40 (commit 1fa89fb, 02/12/2026), các run #25–#39 cũng xanh | Trang Actions của repo |
 
 Test chập chờn đã xử lý:
@@ -320,6 +322,27 @@ Ghi chú:
 - Trang đối chứng đổi 6 ms, nên nhiễu giữa hai đợt đo rất nhỏ.
 - `/dang-ky` đạt nhưng sát ngưỡng 2500 ms (dải trên 2442).
 - Kiểm thử: lint, typecheck, 419 unit, e2e cả bộ 326 đạt + 1 skip.
+
+### 5.5 NFR-14, NFR-16, NFR-24 (04/12/2026)
+
+NFR-14 (reviewer rà mã): Đạt.
+- App không lưu, không ghi log mật khẩu. Mật khẩu chỉ nằm trong state form và chuyển thẳng cho supabase-js.
+- Log máy chủ chỉ có mã lỗi.
+- Route xóa tài khoản kiểm mật khẩu bằng client anon riêng.
+- Route đăng nhập dev trả 404 ngoài development.
+- Lỗ đã sửa: form auth không có `method`. Gửi trước khi JS chạy thì trình duyệt dùng GET và đưa email/mật khẩu lên URL (`/dang-ky`, `/quen-mat-khau`, `/kiem-tra-hop-thu`). Nay 6 form (đăng ký, đăng nhập, quên mật khẩu, đặt lại mật khẩu, gửi lại email xác nhận, xác nhận xóa tài khoản) có `method="post"`. POST trước hydrate trả 200, hiện lại trang, URL sạch.
+- E2E mới trong `tests/e2e/auth.spec.ts` (tắt JS): đỏ 3/3 với code cũ, xanh sau sửa. `/dang-nhap` skip vì form chỉ render sau hydrate.
+
+NFR-16 (tester): Đạt. Báo cáo `C:/Users/hai/.local/share/nihongo-visual-audit/nfr16/2026-12-04/report.md`.
+- Khách trên production qua 7 trang: 0 cookie, 0 `localStorage`/`sessionStorage`. Mọi request (491) chỉ tới `nihongo-one-red.vercel.app`. Có service worker, Cache Storage và IndexedDB `serwist-expiration`.
+- Đã đăng nhập (local, backend giả): 1 cookie `sb-<ref>-auth-token` (SameSite=Lax, 400 ngày, không httpOnly, mặc định của `@supabase/ssr`); `localStorage` có `nihongo:onboarded:*`, `nihongo:mock-test:*`; IndexedDB `nihongo`. Host chỉ gồm app và Supabase.
+- Grep `src` và `package.json`: không có thư viện thống kê, quảng cáo, Sentry.
+- Chỗ lệch đã sửa: (a) đăng xuất và xóa tài khoản chưa xóa `nihongo:kaiwa-done:<userId>`; `clearLocalData` nay xóa (hằng `KAIWA_DONE_PREFIX`, có test unit). Tùy chọn thiết bị được giữ có chủ đích. (b) `/chinh-sach-rieng-tu` thêm 4 ý (người dùng đã duyệt): tệp giao diện lưu sẵn không chứa dữ liệu cá nhân; cookie phiên hạn tối đa 400 ngày, xóa khi đăng xuất; email chờ xác nhận giữ tạm trong tab; tùy chọn hiển thị là cài đặt thiết bị, giữ sau đăng xuất.
+- Lưu ý: khi cài Sentry (giai đoạn 7) phải cập nhật chính sách (hiện ghi không dùng công cụ phân tích/theo dõi bên thứ ba).
+
+NFR-24: chưa kiểm cấu hình rate limit của Supabase (dashboard cần người dùng đăng nhập). Xử lý 429 ở UI đã có e2e.
+
+Bằng chứng NFR-14: `C:/Users/hai/.local/share/nihongo-visual-audit/nfr14/2026-12-04/`.
 
 ### 5.3 Đánh giá theo NFR
 
@@ -420,7 +443,7 @@ Ghi kết quả bằng ngày, thiết bị, phiên bản hệ điều hành và 
 
 Ưu tiên vừa:
 5. Ghi trạng thái CI mỗi lần push vào "Đang làm".
-6. Kiểm NFR-16 (cookie, `localStorage`, request mạng), NFR-24 (rate limit), NFR-14 (rà soát không ghi log mật khẩu).
+6. NFR-14 và NFR-16 đã xong (04/12/2026, mục 5.5). NFR-24 còn phần cấu hình rate limit trên Supabase (cần dashboard).
 7. Rà soát vùng bấm 44px và cỡ chữ 14px trên mọi màn bằng test tự động.
 8. Thử email thật (SMTP riêng) và đặt mẫu email.
 
@@ -437,3 +460,4 @@ Ghi kết quả bằng ngày, thiết bị, phiên bản hệ điều hành và 
 | 0.1 | 02/12/2026 | Bản nháp đầu |
 | 0.2 | 04/12/2026 | Thêm Lighthouse production 04/12 (5.2a), thử giảm LCP trong app và quyết định (5.2b); cập nhật trạng thái NFR-01, NFR-02; ghi sửa test chập chờn (f1585a3) |
 | 0.3 | 04/12/2026 | Thêm 5.2c (sửa LCP màn đăng nhập/đăng ký, 7af0573): `/dang-nhap` 2300 ms, `/dang-ky` 2436 ms; NFR-01 đạt mọi trang công khai đã đo, còn trượt ở trang trong app (đã chấp nhận); cập nhật 4.6, 5.3, 7.1, 7.2 việc 3 |
+| 0.4 | 04/12/2026 | Thêm 5.5 (NFR-14 Đạt, sửa `method="post"` cho 6 form auth; NFR-16 Đạt, sửa `clearLocalData` và chính sách riêng tư; NFR-24 còn cấu hình); cập nhật 4.1, 4.6, 5.1 (420 unit, e2e 329 + 2 skip), 7.2 việc 6 |
