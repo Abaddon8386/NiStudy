@@ -39,6 +39,18 @@ test("liên kết giấy phép đúng URL, liên kết ngoài có rel an toàn",
   }
 });
 
+test("mục Phông chữ ghi đủ 3 font, giấy phép OFL, link ngoài an toàn", async ({ page }) => {
+  await page.goto("/nguon-du-lieu");
+  const sec = page.locator("section", { has: page.getByRole("heading", { name: "Phông chữ" }) });
+  await expect(sec).toHaveCount(1);
+  await expect(sec).toContainText("SIL Open Font License 1.1");
+  await expect(sec).toContainText("Google Fonts");
+  for (const f of ["Be Vietnam Pro", "Noto Sans JP", "Klee One"]) await expect(sec).toContainText(f);
+  const ofl = sec.locator('a[href="https://openfontlicense.org"]');
+  await expect(ofl).toHaveAttribute("rel", /noopener/);
+  await expect(sec.locator('a[href^="https://fonts.google.com/"]')).toHaveCount(3);
+});
+
 test.describe("service worker", () => {
   test.use({ serviceWorkers: "allow" });
 

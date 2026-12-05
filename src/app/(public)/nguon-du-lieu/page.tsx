@@ -35,6 +35,12 @@ function viDate(iso: string) {
   return m ? `${m[3]}/${m[2]}/${m[1]}` : iso;
 }
 
+const FONTS = [
+  { name: "Be Vietnam Pro", use: "chữ giao diện", href: "https://fonts.google.com/specimen/Be+Vietnam+Pro" },
+  { name: "Noto Sans JP", use: "chữ Nhật", href: "https://fonts.google.com/noto/specimen/Noto+Sans+JP" },
+  { name: "Klee One", use: "chữ kanji lớn, nét bút", href: "https://fonts.google.com/specimen/Klee+One" },
+];
+
 const linkCls = "inline-flex min-h-11 items-center break-all text-base underline underline-offset-4";
 const cardCls = "rounded-[28px] bg-sand p-5 lg:bg-paper";
 const sumCls =
@@ -190,6 +196,28 @@ export default function DataSourcesPage() {
             </p>
           </section>
         </div>
+
+        <section aria-labelledby="phong-chu" className="mt-12">
+          <SectionTitle id="phong-chu">Phông chữ</SectionTitle>
+          <p className="mt-3 text-base">
+            Các phông chữ dưới đây lấy từ Google Fonts và dùng theo giấy phép SIL Open Font License 1.1.
+          </p>
+          <ul className="mt-3 flex flex-col">
+            {FONTS.map((f) => (
+              <li key={f.name} className="flex flex-col py-1">
+                <span className="text-base">
+                  <strong>{f.name}</strong>: {f.use}
+                </span>
+                <a className={linkCls} href={f.href} rel="noopener noreferrer">
+                  Trang phông {f.name} trên Google Fonts
+                </a>
+              </li>
+            ))}
+          </ul>
+          <a className={linkCls} href="https://openfontlicense.org" rel="noopener noreferrer">
+            Văn bản giấy phép SIL Open Font License 1.1
+          </a>
+        </section>
 
         <p className="mt-10">
           <Button href="/dang-nhap" variant="ghost" className="-ml-4">
