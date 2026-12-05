@@ -1,6 +1,6 @@
 # Đóng góp cho Nihongo
 
-Tài liệu này mô tả cách làm việc trong repo. Dự án đang ở giai đoạn 0, CI sẽ có sau.
+Tài liệu này mô tả cách làm việc trong repo. Dự án đang ở bản 0.9, chưa ra mắt chính thức. CI chạy trên GitHub Actions. Lỗ hổng bảo mật báo theo [SECURITY.md](SECURITY.md), không mở issue công khai.
 
 ## 1. Quy trình
 
@@ -54,10 +54,11 @@ Chỉ dùng khi muốn tách một thay đổi lớn để tự soát lại.
 
 ## 5. Môi trường
 
-- Dùng `pnpm`.
+- Dùng `pnpm` qua corepack: `corepack pnpm@12.17.0 <lệnh>`.
 - Khóa và mật khẩu chỉ để trong `.env.local` (đã ignore). Không commit.
-- Supabase dùng bản cloud.
-- Lệnh cài, chạy, test: sẽ bổ sung khi dựng khung Next.js và CI.
+- Supabase dùng bản cloud, không chạy Supabase hay Docker trên máy.
+- Lệnh cài, chạy, test và cách dựng Supabase riêng: xem [README.md](README.md).
+- Trước khi push: `lint`, `typecheck`, `test`, `build`, `test:e2e`. Build và e2e chạy lần lượt, không song song.
 
 ## 6. Tiêu chuẩn giao diện
 
@@ -74,7 +75,9 @@ Chỉ dùng khi muốn tách một thay đổi lớn để tự soát lại.
 
 ## 8. Dữ liệu và bản quyền
 
-- Thêm dữ liệu từ JMdict, KANJIDIC hoặc Tatoeba phải giữ ghi nguồn.
+- Thêm dữ liệu từ JMdict, KANJIDIC2 hoặc danh sách JLPT của tanos phải giữ ghi nguồn (xem `data/LICENSE.md`).
+- Nội dung học tự soạn là bản nháp cho tới khi được duyệt; không đánh dấu đã duyệt nếu chưa soát.
+- Ảnh, video, font mới phải có giấy phép rõ và ghi vào `public/media/credits.json` (với media).
 - Không thêm dữ liệu không rõ giấy phép.
 - Không chép đề JLPT thật.
 

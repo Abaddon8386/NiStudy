@@ -21,6 +21,7 @@ playwright/.cache/
 # Môi trường (giữ file mẫu)
 .env
 .env*.local
+.env.production*
 !.env.example
 
 # Vercel
@@ -41,12 +42,17 @@ pnpm-debug.log*
 .DS_Store
 Thumbs.db
 *.pem
+*.key
+*.p12
 .idea/
 
 # Dữ liệu thô JMdict/KANJIDIC (file lớn, tải về khi cần)
 data/raw/
 
-# Cấu hình cá nhân (không ignore cả .claude/, vì .claude/agents/ được commit)
+# Cấu hình làm việc cá nhân, không công khai
+AGENTS.md
+CLAUDE.md
+.claude/agents/
 .claude/settings.local.json
 .claude/launch.json
 CLAUDE.local.md

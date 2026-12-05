@@ -128,7 +128,7 @@ Phương án TƯƠNG LAI, chưa làm, cần quyết định riêng về chi phí
 
 Ghi chú:
 
-- Thứ tự A → B → C → D → E → F → G là thứ tự ưu tiên của bộ não; có thể đổi sau khi người dùng thật thử.
+- Thứ tự A → B → C → D → E → F → G là thứ tự ưu tiên đã chốt; có thể đổi sau khi người dùng thật thử.
 - Mỗi giai đoạn sau MVP chỉ bắt đầu khi giai đoạn trước xong, theo nguyên tắc "xong thì chuyển ngay" ở đầu tài liệu.
 - Cộng A + B (4–6 tuần) cho thấy MVP 9/3/2027 còn dư thời gian cho C, nhưng ước lượng chưa kiểm chứng.
 

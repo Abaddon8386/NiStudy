@@ -16,7 +16,7 @@ Ràng buộc:
 
 **Bài đọc không phải thẻ FSRS.** Đơn vị là một bài, và người học phải hiểu cả đoạn. Không có dòng `cards` cho bài đọc và không có trạng thái FSRS. Việc ôn lại diễn ra gián tiếp qua từ vựng và ngữ pháp đã có trong lịch ôn.
 
-**Nguồn nội dung.** Mỗi bài là một file JSON tại `data/vi/reading/<level>/<NN>-<slug>.json` (`level` là `n5` hoặc `n4`). Giấy phép CC BY-SA 4.0 như phần `data/` khác. Trường `trang_thai` là `nhap` hoặc `duyet`. Mỗi bài có 1–4 đoạn, mỗi câu có `ja`, `ruby` (cú pháp `漢字[かな]`) và `vi`; có `glossary` 3–10 mục và đúng 3 câu hỏi (một ý chính, một chi tiết, một suy luận hoặc lý do), mỗi câu 4 lựa chọn, đúng 1 đáp án. Đặc tả đầy đủ ở `C:/Users/hai/.local/share/nihongo-data/specs/reading-spec.md` (ngoài repo); luật nằm trong validator.
+**Nguồn nội dung.** Mỗi bài là một file JSON tại `data/vi/reading/<level>/<NN>-<slug>.json` (`level` là `n5` hoặc `n4`). Giấy phép CC BY-SA 4.0 như phần `data/` khác. Trường `trang_thai` là `nhap` hoặc `duyet`. Mỗi bài có 1–4 đoạn, mỗi câu có `ja`, `ruby` (cú pháp `漢字[かな]`) và `vi`; có `glossary` 3–10 mục và đúng 3 câu hỏi (một ý chính, một chi tiết, một suy luận hoặc lý do), mỗi câu 4 lựa chọn, đúng 1 đáp án. Đặc tả đầy đủ ở `đặc tả chi tiết (ngoài repo)` (ngoài repo); luật nằm trong validator.
 
 **Kiểm kanji theo cấp trong validator.** Trong `ja`, `title_ja`, `prompt_ja` và `glossary.word`: bài N5 chỉ dùng kanji cấp N5; bài N4 dùng kanji N5 và N4 (danh sách lấy từ `data/vi/kanji.csv`). Chữ ngoài danh sách phải viết bằng kana. Lựa chọn đáp án (`choices`) không chứa kanji để khỏi cần furigana. Validator cũng kiểm `ruby` khớp với `ja` sau khi bỏ phần `[...]`, và mỗi cụm kanji có `[かな]` ngay sau. Lỗi thì `scripts/data/check.mjs` đỏ.
 

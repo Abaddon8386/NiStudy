@@ -4,7 +4,7 @@ Tài liệu này ghi các mốc phiên bản của Nihongo. Các bản 0.x là t
 
 Lưu ý quan trọng: nội dung học (nghĩa tiếng Việt, ngữ pháp, bài đọc, bài nghe, kịch bản kaiwa) vẫn là bản NHÁP, chờ tác giả duyệt qua `/dev/duyet` và chờ người bản ngữ soát. Chưa có mục nào được duyệt (0/1164 tại 01/12/2026).
 
-Mã trong ngoặc là mã commit ngắn. Nguồn: lịch sử commit và mục "Đang làm" trong `CLAUDE.md`.
+Mã trong ngoặc là mã commit ngắn. Nguồn: lịch sử commit và nhật ký làm việc của dự án.
 
 ---
 

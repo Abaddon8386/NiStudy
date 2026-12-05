@@ -21,6 +21,8 @@ Giấy phép MIT của mã nguồn KHÔNG áp dụng cho thư mục `data/`.
 `data/vi/` gồm âm Hán Việt chính chọn trong các âm của KANJIDIC2, nghĩa tiếng Việt và ghi chú.
 
 - Nghĩa tiếng Việt là bản dịch phái sinh từ nghĩa tiếng Anh trong JMdict và KANJIDIC2 (cả hai CC BY-SA 4.0), nên phần này phát hành theo CC BY-SA 4.0.
+- Nội dung tự soạn trong `data/vi/grammar`, `data/vi/reading`, `data/vi/listening`, `data/vi/kaiwa` (ngữ pháp, bài đọc, bài nghe, kịch bản kaiwa) và nghĩa tiếng Việt: CC BY-SA 4.0. Tác giả: Abaddon8386. Đây là bản nháp, có thể sai.
+- Trạng thái ngày 05/12/2026: nội dung đã soạn đầy đủ nhưng 0 mục được duyệt (trừ âm Hán Việt chính của 75 kanji nhiều âm và bảng kana). Chỉ dữ liệu `published` (đã duyệt) mới vào bản build được commit trong `data/build/`.
 - Cột `trang_thai` cho biết mức duyệt: `nhap` là bản nháp soạn tự động, CHƯA được tác giả duyệt, chưa được hiển thị cho người học (thẻ `published = false`); `duyet` là đã được tác giả duyệt. Ngày 18/11/2026: toàn bộ nghĩa của 245 kanji và các từ vựng N5 đều là `nhap`; chỉ âm Hán Việt chính của 75 kanji nhiều âm do tác giả duyệt.
 
 Bản tải gốc nằm ở ngoài repo và không được commit.

@@ -38,7 +38,7 @@ Ngoài phạm vi:
 | `docs/02-srs.md` | FR, NFR, US, tiêu chí chấp nhận |
 | `docs/04-architecture.md`, `docs/adr/0001..0012` | Thiết kế cần kiểm (RPC idempotent, outbox, xóa tài khoản) |
 | `docs/03-design.md` | Cỡ chữ, vùng bấm, tương phản |
-| `CLAUDE.md` mục "Đang làm" | Lịch sử kết quả theo ngày |
+| `CHANGELOG.md` | Lịch sử kết quả theo mốc |
 
 ---
 
@@ -108,8 +108,8 @@ Cài Chromium lần đầu: `corepack pnpm@12.17.0 exec playwright install chrom
 
 - Build và e2e chạy tuần tự, không song song: các tiến trình dùng chung `.next` và cổng 3100.
 - `playwright.config.ts` đặt `reuseExistingServer: !process.env.CI`. Nếu có server cũ trên cổng 3100, test chạy trên bản build cũ. Sau khi sửa mã phải build lại và tắt server cũ.
-- Khi nhiều worker cùng chạy, dùng khóa `~/.local/share/nihongo-locks/e2e.lock` (quy ước của đội).
-- Chạy cả bộ nhiều worker song song từng gây test chập chờn do tải; ưu tiên chạy lại riêng spec lỗi, rồi `--repeat-each` để kiểm.
+- Build và e2e dùng chung `.next` và cổng 3100: không chạy hai lượt cùng lúc trên một máy.
+- Chạy cả bộ nhiều tiến trình song song từng gây test chập chờn do tải; ưu tiên chạy lại riêng spec lỗi, rồi `--repeat-each` để kiểm.
 
 ### 3.3 CI và triển khai
 
@@ -240,7 +240,7 @@ Trên môi trường cloud (23/11/2026) từng có 4 test đỏ có sẵn (nền
 
 ### 5.2 Lighthouse production (mobile và desktop)
 
-Nguồn: `C:/Users/hai/.local/share/nihongo-visual-audit/lighthouse/2026-12-02/prod-after/bang-tom-tat.txt` (production Vercel sau deploy c08e5d0, Lighthouse 12.8.2, 3 lần đo mobile, desktop ghi `n`=1). LCP tính bằng ms, lấy giá trị trung vị do công cụ báo.
+Nguồn: `~/.local/share/nihongo-visual-audit/lighthouse/2026-12-02/prod-after/bang-tom-tat.txt` (production Vercel sau deploy c08e5d0, Lighthouse 12.8.2, 3 lần đo mobile, desktop ghi `n`=1). LCP tính bằng ms, lấy giá trị trung vị do công cụ báo.
 
 | Trang | Thiết bị | Perf | LCP (ms) | TBT (ms) | CLS | A11y | BP | SEO |
 |---|---|---|---|---|---|---|---|---|
@@ -263,7 +263,7 @@ Ghi chú: FCP production sau sửa từ 939 đến 1411 ms (`FCP` ở cuối `ba
 
 ### 5.2a Lighthouse production 04/12/2026
 
-Nguồn: `C:/Users/hai/.local/share/nihongo-visual-audit/lighthouse/2026-12-04/prod/bang-tom-tat.txt` (Lighthouse 12.8.2, production Vercel đã có bb789ff, 4b52f89, 93f9e61; mobile 3 lần lấy trung vị, desktop 1 lần). Mạng khác ngày với bản 02/12 nên so sánh chỉ mang tính tham khảo.
+Nguồn: `~/.local/share/nihongo-visual-audit/lighthouse/2026-12-04/prod/bang-tom-tat.txt` (Lighthouse 12.8.2, production Vercel đã có bb789ff, 4b52f89, 93f9e61; mobile 3 lần lấy trung vị, desktop 1 lần). Mạng khác ngày với bản 02/12 nên so sánh chỉ mang tính tham khảo.
 
 Mobile, trước (02/12, mục 5.2) → sau (04/12):
 
@@ -283,7 +283,7 @@ Ghi chú:
 
 ### 5.2b Thử giảm LCP trong app (04/12/2026)
 
-Nguồn: `C:/Users/hai/.local/share/nihongo-visual-audit/app-lcp/2026-12-04/` (`README.md`, `table.md`). Điều kiện: bản build local, CPU chậm 4 lần, RTT 150 ms, 1,6 Mbps, Supabase giả trễ 300 ms, 6 lần đo, lấy trung vị. LCP và FCP tính bằng ms.
+Nguồn: `~/.local/share/nihongo-visual-audit/app-lcp/2026-12-04/` (`README.md`, `table.md`). Điều kiện: bản build local, CPU chậm 4 lần, RTT 150 ms, 1,6 Mbps, Supabase giả trễ 300 ms, 6 lần đo, lấy trung vị. LCP và FCP tính bằng ms.
 
 | Phương án | Nội dung | `/` FCP | `/` LCP | `/on-tap` FCP | `/on-tap` LCP |
 |---|---|---|---|---|---|
@@ -303,7 +303,7 @@ Quyết định của người dùng (04/12/2026): ghi nhận, dừng tối ưu 
 
 ### 5.2c Sửa LCP màn đăng nhập/đăng ký (04/12/2026)
 
-Commit 7af0573 (đã push, CI #49 xanh, production đã có bản này). Nguồn: `C:/Users/hai/.local/share/nihongo-visual-audit/lighthouse/2026-12-04/prod-auth-after/bang-tom-tat.txt`. Số đo local và ảnh: `C:/Users/hai/.local/share/nihongo-visual-audit/auth-lcp/2026-12-04/` (local `/dang-nhap` LCP 3942 → 2997 ms).
+Commit 7af0573 (đã push, CI #49 xanh, production đã có bản này). Nguồn: `~/.local/share/nihongo-visual-audit/lighthouse/2026-12-04/prod-auth-after/bang-tom-tat.txt`. Số đo local và ảnh: `~/.local/share/nihongo-visual-audit/auth-lcp/2026-12-04/` (local `/dang-nhap` LCP 3942 → 2997 ms).
 
 Thay đổi: khối tiêu đề màn đăng nhập/đăng ký (`AuthShell`, class `auth-in-move`) chỉ trồi bằng transform, không mờ dần từ opacity 0. Trước đó Chrome chỉ tính chữ phụ dưới tiêu đề (phần tử LCP) khi animation bắt đầu, nên LCP trễ sau FCP. Reduced-motion và low-power: tiêu đề đứng yên.
 
@@ -325,7 +325,7 @@ Ghi chú:
 
 ### 5.5 NFR-14, NFR-16, NFR-24 (04/12/2026)
 
-NFR-14 (reviewer rà mã): Đạt.
+NFR-14 (rà mã): Đạt.
 - App không lưu, không ghi log mật khẩu. Mật khẩu chỉ nằm trong state form và chuyển thẳng cho supabase-js.
 - Log máy chủ chỉ có mã lỗi.
 - Route xóa tài khoản kiểm mật khẩu bằng client anon riêng.
@@ -333,7 +333,7 @@ NFR-14 (reviewer rà mã): Đạt.
 - Lỗ đã sửa: form auth không có `method`. Gửi trước khi JS chạy thì trình duyệt dùng GET và đưa email/mật khẩu lên URL (`/dang-ky`, `/quen-mat-khau`, `/kiem-tra-hop-thu`). Nay 6 form (đăng ký, đăng nhập, quên mật khẩu, đặt lại mật khẩu, gửi lại email xác nhận, xác nhận xóa tài khoản) có `method="post"`. POST trước hydrate trả 200, hiện lại trang, URL sạch.
 - E2E mới trong `tests/e2e/auth.spec.ts` (tắt JS): đỏ 3/3 với code cũ, xanh sau sửa. `/dang-nhap` skip vì form chỉ render sau hydrate.
 
-NFR-16 (tester): Đạt. Báo cáo `C:/Users/hai/.local/share/nihongo-visual-audit/nfr16/2026-12-04/report.md`.
+NFR-16 (đo trình duyệt): Đạt. Báo cáo `~/.local/share/nihongo-visual-audit/nfr16/2026-12-04/report.md`.
 - Khách trên production qua 7 trang: 0 cookie, 0 `localStorage`/`sessionStorage`. Mọi request (491) chỉ tới `nihongo-one-red.vercel.app`. Có service worker, Cache Storage và IndexedDB `serwist-expiration`.
 - Đã đăng nhập (local, backend giả): 1 cookie `sb-<ref>-auth-token` (SameSite=Lax, 400 ngày, không httpOnly, mặc định của `@supabase/ssr`); `localStorage` có `nihongo:onboarded:*`, `nihongo:mock-test:*`; IndexedDB `nihongo`. Host chỉ gồm app và Supabase.
 - Grep `src` và `package.json`: không có thư viện thống kê, quảng cáo, Sentry.
@@ -342,11 +342,11 @@ NFR-16 (tester): Đạt. Báo cáo `C:/Users/hai/.local/share/nihongo-visual-aud
 
 NFR-24: chưa kiểm cấu hình rate limit của Supabase (dashboard cần người dùng đăng nhập). Xử lý 429 ở UI đã có e2e.
 
-Bằng chứng NFR-14: `C:/Users/hai/.local/share/nihongo-visual-audit/nfr14/2026-12-04/`.
+Bằng chứng NFR-14: `~/.local/share/nihongo-visual-audit/nfr14/2026-12-04/`.
 
 ### 5.6 Độ phủ mã unit (04/12/2026)
 
-Lệnh `corepack pnpm@12.17.0 test:coverage` (Vitest 5.1.0, `@vitest/coverage-v8`; báo cáo HTML ở `coverage/`, đã ignore). Chưa đặt ngưỡng và chưa chạy trong CI: phần giao diện do e2e phủ, unit test chạy môi trường node. Bản đầy đủ: `C:/Users/hai/.local/share/nihongo-visual-audit/coverage/2026-12-04/summary.txt`.
+Lệnh `corepack pnpm@12.17.0 test:coverage` (Vitest 5.1.0, `@vitest/coverage-v8`; báo cáo HTML ở `coverage/`, đã ignore). Chưa đặt ngưỡng và chưa chạy trong CI: phần giao diện do e2e phủ, unit test chạy môi trường node. Bản đầy đủ: `~/.local/share/nihongo-visual-audit/coverage/2026-12-04/summary.txt`.
 
 Tổng: statements 25,4 %, branches 21,0 %, functions 22,4 %, lines 25,1 % (420 test).
 
@@ -386,7 +386,7 @@ Còn lại: một cửa sổ rất nhỏ giữa lần kiểm cuối và lúc req
 | NFR-01 trang chính và phiên ôn | 2500 ms | 4,7–6,0 s, đo local bản build, mobile, 02/12/2026 (`lighthouse/2026-12-02/after/`); số tuyệt đối local chậm hơn production. Thử 4 phương án 04/12 (mục 5.2b): `/` 3164–3468 ms, `/on-tap` 3712–3740 ms, không phương án nào đạt | Trượt; giới hạn kiến trúc, đã quyết định chấp nhận (04/12/2026); xem lại khi có số đo điện thoại thật |
 | NFR-03 chấm thẻ | ≤ 200 ms (SRS) | 02/12/2026, bản build, CPU chậm 4 lần (CDP), 176 lần chấm (375 và 1440px, chuột và phím 1–4), `submit_reviews` giả trễ 2 s: thẻ kế hiện p50 ~20 ms, p95 48–60 ms, max 99–117 ms (3 lần chấm đầu phiên chậm nhất) | Đạt; chưa đo trên điện thoại thật và chế độ máy yếu |
 
-Ngưỡng nghiệm thu NFR-03 là 200 ms như SRS và `docs/03-design.md`. Con số 160 ms trong `CLAUDE.md` là giới hạn thời lượng chuyển động của luồng học, không phải ngưỡng NFR-03.
+Ngưỡng nghiệm thu NFR-03 là 200 ms như SRS và `docs/03-design.md`. Con số 160 ms là giới hạn thời lượng chuyển động của luồng học, không phải ngưỡng NFR-03.
 
 Phân tích:
 - `/dang-nhap`, `/dang-ky`: phần tử LCP là chữ phụ trong thẻ (`div.mt-2 text-base`); độ trễ hiển thị phần tử 674–740 ms, TTFB 172–186 ms. Có cơ hội còn lại: CSS không dùng và CSS chặn render (báo cáo ghi 100–150 ms).
