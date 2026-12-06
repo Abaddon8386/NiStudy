@@ -70,6 +70,7 @@ Yêu cầu: Node 20.9 trở lên. Không cần cài pnpm toàn cục: dùng core
    | `NEXT_PUBLIC_SUPABASE_ANON_KEY` | Khóa publishable/anon. Công khai, RLS bảo vệ dữ liệu. |
    | `NEXT_PUBLIC_AUTH_GOOGLE` | Đặt `1` để hiện nút đăng nhập Google, sau khi đã bật provider Google trong Supabase. Giá trị nhúng lúc build. |
    | `SUPABASE_SERVICE_ROLE_KEY` | Bí mật. Chỉ dùng phía máy chủ cho xóa tài khoản và cho `data:import`. Không đặt tiền tố `NEXT_PUBLIC_`. |
+   | `NEXT_PUBLIC_SENTRY_DSN`, `SENTRY_DSN` | Tùy chọn. DSN Sentry để báo lỗi (không tracing, không replay, không dữ liệu cá nhân). Trống = tắt. Biến public nhúng lúc build; `SENTRY_DSN` cho máy chủ, bỏ trống thì máy chủ dùng biến public. |
    | `DEV_LOGIN_EMAIL`, `DEV_LOGIN_PASSWORD` | Chỉ cho `pnpm dev`: nút "Đăng nhập nhanh (dev)" với tài khoản thử. Không đặt trên Vercel hay CI; bản production luôn tắt. |
 
    Thiếu `NEXT_PUBLIC_SUPABASE_URL` và `NEXT_PUBLIC_SUPABASE_ANON_KEY` thì app và build không khởi tạo được. CI đặt giá trị giả cho hai biến này (xem [.github/workflows/ci.yml](.github/workflows/ci.yml)); đó chỉ để build và chạy E2E, không để dùng thật.
