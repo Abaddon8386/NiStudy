@@ -12,6 +12,10 @@ Nihongo là web học tiếng Nhật cho người Việt ở trình độ N5–N
 
 Case study này kể lại quá trình từ vấn đề đến kết quả đo được, gồm cả những gì chưa làm hoặc chưa kiểm.
 
+Ảnh trong tài liệu chụp ngày 06/12/2026 từ bản build với dữ liệu mẫu (số thẻ, ngày học, XP là số dựng, không phải tài khoản thật). Ảnh nền trang giới thiệu có giấy phép, ghi nguồn ở `public/media/credits.json`.
+
+![Trang giới thiệu: cảnh đầu với câu はじめまして trên nền đèn lồng giấy](images/case-study/landing-desktop.webp)
+
 ## 2. Vấn đề
 
 Người Việt tự học tiếng Nhật gặp ba vấn đề, theo giả định ban đầu của tác giả (`docs/01-vision.md`, mục 2):
@@ -56,6 +60,12 @@ Trang giới thiệu đầu tiên bị tác giả chê "xấu, quá học thuậ
 
 Sau đó màn học được làm lại với nhận diện riêng cho từng kỹ năng và tám tranh SVG vẽ bằng code.
 
+![Trang chính trên máy tính: số thẻ cần ôn, lịch dấu triện 35 ngày, ô kỹ năng](images/case-study/home-desktop.webp)
+
+| Trang chính trên điện thoại | Thẻ kanji đã lật: âm Hán Việt viết hoa, 4 mức chấm |
+|---|---|
+| ![Trang chính trên điện thoại](images/case-study/home-mobile.webp) | ![Thẻ kanji 学 trong phiên ôn](images/case-study/review-mobile.webp) |
+
 ## 5. Kỹ thuật
 
 ### Kiến trúc
@@ -91,6 +101,8 @@ Script `scripts/data/` build dữ liệu từ JMdict, KANJIDIC2 và danh sách t
 - Thi thử JLPT 40 phút, 4 phần, không ghi vào cơ sở dữ liệu.
 - Phát âm, PWA, offline cho lượt ôn, đăng nhập email và Google, xóa tài khoản.
 - Đặc tả: 50 yêu cầu chức năng (FR-01..50), 25 phi chức năng (NFR-01..25), 22 user story.
+
+![Bài đọc N5 có furigana, phát âm từng câu](images/case-study/reading-desktop.webp)
 
 ### Số đo
 
