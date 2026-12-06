@@ -1,6 +1,7 @@
 import type { Metadata, Viewport } from "next";
 import { Be_Vietnam_Pro } from "next/font/google";
 import { SerwistProvider } from "@serwist/turbopack/react";
+import { WebAnalytics } from "@/components/analytics/web-analytics";
 import { InstallPromptListener } from "@/components/install/install-prompt-listener";
 import { MotionBoot } from "@/ui/motion/motion-boot";
 import { NavProgress } from "@/ui/motion/NavProgress";
@@ -46,6 +47,8 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
         >
           {children}
         </SerwistProvider>
+        {/* Chỉ production trên Vercel: nơi khác (dev, e2e chạy bằng next start) không có /_vercel/insights nên không tải. */}
+        {process.env.VERCEL_ENV === "production" ? <WebAnalytics /> : null}
       </body>
     </html>
   );

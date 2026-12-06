@@ -1,6 +1,9 @@
 import type { Metadata } from "next";
 import Link from "next/link";
-import { ContactLink, LEGAL_EFFECTIVE, LegalPage, LegalSection } from "@/components/legal/legal-page";
+import { ContactLink, LegalPage, LegalSection } from "@/components/legal/legal-page";
+
+// Ngày hiệu lực riêng của chính sách (điều khoản dùng LEGAL_EFFECTIVE).
+const PRIVACY_EFFECTIVE = "06/12/2026";
 
 export const metadata: Metadata = {
   title: "Chính sách quyền riêng tư",
@@ -14,7 +17,7 @@ export default function PrivacyPage() {
     <LegalPage
       title="Chính sách quyền riêng tư"
       mark="riêng tư"
-      meta={`Có hiệu lực từ ${LEGAL_EFFECTIVE}. Nihongo là dự án cá nhân, miễn phí, không quảng cáo.`}
+      meta={`Có hiệu lực từ ${PRIVACY_EFFECTIVE}. Nihongo là dự án cá nhân, miễn phí, không quảng cáo.`}
     >
       <LegalSection id="ai" title="Ai vận hành">
         <p>
@@ -39,8 +42,14 @@ export default function PrivacyPage() {
             Tiến độ học: các lượt ôn thẻ và lịch ôn tiếp theo, kết quả trắc nghiệm, bài đọc và bài nghe, để tính điểm kinh
             nghiệm, chuỗi ngày học và hàng thẻ đến hạn.
           </li>
+          <li>
+            Thống kê lượt xem trang qua Vercel Web Analytics: không dùng cookie, không ghi vào bộ nhớ trình duyệt. Mỗi lượt
+            xem gồm thời điểm, đường dẫn trang (đã bỏ phần sau dấu ? và #), trang dẫn tới, vị trí ước tính (quốc gia, vùng,
+            thành phố), loại thiết bị, trình duyệt và hệ điều hành. Không gắn với tài khoản; để đếm số người xem, Vercel
+            dùng mã băm tạo từ yêu cầu truy cập và hủy sau 24 giờ.
+          </li>
         </ul>
-        <p>Chúng tôi không thu thập số điện thoại, địa chỉ, dữ liệu thanh toán hay vị trí của bạn.</p>
+        <p>Chúng tôi không thu thập số điện thoại, địa chỉ, dữ liệu thanh toán hay vị trí chính xác (GPS) của bạn.</p>
       </LegalSection>
 
       <LegalSection id="tren-thiet-bi" title="Dữ liệu chỉ nằm trên thiết bị của bạn">
@@ -75,14 +84,15 @@ export default function PrivacyPage() {
       <LegalSection id="muc-dich" title="Mục đích sử dụng">
         <p>
           Dữ liệu chỉ dùng để cho bạn đăng nhập, lưu hồ sơ và tiến độ, lên lịch ôn tập. Chúng tôi không bán hay cho thuê
-          dữ liệu, không quảng cáo, không dùng công cụ phân tích hay theo dõi của bên thứ ba.
+          dữ liệu, không quảng cáo, không dùng công cụ theo dõi; thống kê lượt xem chỉ để biết trang nào được dùng và cải thiện
+          app.
         </p>
       </LegalSection>
 
       <LegalSection id="luu-tru" title="Nơi lưu trữ và bên xử lý">
         <ul className={ul}>
           <li>Supabase (đám mây, máy chủ tại Singapore): tài khoản, hồ sơ và tiến độ học.</li>
-          <li>Vercel: lưu trang web và chạy phần máy chủ của ứng dụng.</li>
+          <li>Vercel: lưu trang web, chạy phần máy chủ của ứng dụng và thống kê lượt xem trang.</li>
           <li>Google: chỉ khi bạn chọn đăng nhập bằng Google.</li>
         </ul>
         <p>
