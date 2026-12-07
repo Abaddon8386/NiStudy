@@ -5,7 +5,7 @@ import { useCallback, useEffect, useMemo, useRef, useState } from "react";
 import { grade, newCardState, type FsrsRating } from "@/lib/domain/fsrs";
 import { formatInterval } from "@/lib/domain/interval";
 import type { SessionCard } from "@/lib/domain/queue";
-import { buildReview, cardStateFromJson } from "@/lib/domain/review";
+import { buildReview, cardStateFromJson, newId } from "@/lib/domain/review";
 import { advance, currentCard, isFinished, startSession, summarize, type SessionState } from "@/lib/domain/session";
 import { canResume } from "@/lib/domain/session-resume";
 import { studyDate } from "@/lib/domain/study-day";
@@ -20,6 +20,7 @@ import { KindBand } from "./kind-band";
 import { ReviewSummary } from "./review-summary";
 import { Notice } from "@/ui/Notice";
 import { RejectedNotice } from "./rejected-notice";
+import { ReviewEmpty } from "./review-empty";
 import { RatingButton } from "@/ui/RatingButton";
 
 const RATING_LABELS: { rating: FsrsRating; label: string }[] = [
@@ -44,6 +45,7 @@ export function ReviewSession() {
   const sessionId = useRef<string>("");
   const studyDay = useRef<string>("");
   const busy = useRef(false);
+  const [gradeError, setGradeError] = useState(false);
   const flipBtn = useRef<HTMLButtonElement>(null);
   const backRef = useRef<HTMLDivElement>(null);
   const pending = usePendingCount();
@@ -81,7 +83,7 @@ export function ReviewSession() {
       setLoad({ kind: "offline" });
       return;
     }
-    sessionId.current = crypto.randomUUID();
+    sessionId.current = newId();
     studyDay.current = today;
     // Còn lượt chưa gửi thì chờ gửi nốt (tối đa 3 giây) để thẻ vừa ôn không quay lại như đến hạn.
     await settleOutboxBeforeLoad();
@@ -158,10 +160,14 @@ export function ReviewSession() {
       const c = currentCard(load.session);
       if (!c) return;
       busy.current = true;
+      setGradeError(false);
       try {
         const { data: sess } = await createClient().auth.getSession();
         const userId = sess.session?.user.id;
-        if (!userId) return;
+        if (!userId) {
+          setGradeError(true);
+          return;
+        }
         // Tính lịch ngay trên thiết bị, không chờ mạng (NFR-03).
         const { payload } = await buildReview({
           cardId: c.card.id,
@@ -186,6 +192,10 @@ export function ReviewSession() {
         setPreviews(null);
         setFlipped(false);
         setLoad({ kind: "ready", session: next });
+      } catch (e) {
+        // Lỗi bất ngờ (đọc phiên, tính lịch...): báo ngắn, không kẹt nút chấm; thẻ giữ nguyên để chấm lại.
+        console.warn("review: không chấm được thẻ", e);
+        setGradeError(true);
       } finally {
         busy.current = false;
       }
@@ -288,19 +298,7 @@ export function ReviewSession() {
   }
 
   const s = load.session;
-  if (s.cards.length === 0) {
-    return (
-      <main id="noi-dung" tabIndex={-1} className={shell}>
-        <h1 className="sr-only">Phiên ôn</h1>
-        <div className="my-auto text-center">
-          <p className="text-[24px] leading-snug font-bold">Hôm nay không còn thẻ cần ôn.</p>
-          <Link href="/" className={`mt-6 ${primaryBtn}`}>
-            Về trang chính
-          </Link>
-        </div>
-      </main>
-    );
-  }
+  if (s.cards.length === 0) return <ReviewEmpty />;
 
   if (isFinished(s) || !card || !summary) {
     return <ReviewSummary summary={summary ?? summarize([])} pending={pending} rejected={rejected} onDismissRejected={dismissRejected} />;
@@ -321,6 +319,11 @@ export function ReviewSession() {
           </Notice>
         ) : null}
       </div>
+      {gradeError ? (
+        <Notice tone="error" role="alert" className="mb-2">
+          Chưa ghi được lượt chấm này. Hãy bấm chấm lại.
+        </Notice>
+      ) : null}
       <RejectedNotice count={rejected} onDismiss={dismissRejected} className="mb-2" />
       <header className="flex items-center gap-3">
         <Link href="/" className="inline-flex min-h-11 min-w-11 items-center rounded-full px-2 text-base font-medium">

@@ -1,7 +1,12 @@
 import { afterEach, beforeEach, describe, expect, it, vi } from "vitest";
 import { KAIWA_DONE_PREFIX } from "@/lib/learning/kaiwa";
 import { ONBOARDED_MARK_PREFIX } from "@/lib/profile/onboarded-mark";
+import { MOCK_STORAGE_PREFIX } from "@/lib/mock-test/storage";
 import { clearLocalData } from "./clear-local-data";
+import { deleteUserData } from "./db";
+
+vi.mock("./db", () => ({ deleteUserData: vi.fn(async () => {}) }));
+vi.mock("@/lib/learning/outbox", () => ({ clearOutbox: vi.fn() }));
 
 function fakeStorage() {
   const m = new Map<string, string>();
@@ -25,20 +30,48 @@ describe("clearLocalData: localStorage", () => {
     vi.stubGlobal("localStorage", s);
     vi.stubGlobal("sessionStorage", fakeStorage());
   });
-  afterEach(() => vi.unstubAllGlobals());
+  afterEach(() => {
+    vi.unstubAllGlobals();
+    vi.mocked(deleteUserData).mockClear();
+  });
 
-  it("xóa mọi dấu nihongo:onboarded:*, giữ khóa không liên quan", async () => {
+  it("chỉ xóa khóa của userId đang đăng xuất; giữ khóa người khác và khóa không liên quan", async () => {
     s.setItem(`${ONBOARDED_MARK_PREFIX}a`, "1");
     s.setItem(`${ONBOARDED_MARK_PREFIX}b`, "1");
-    s.setItem("nihongo:noi-practiced:a", "x");
+    s.setItem("nihongo:noi-practiced:a:p1", "x");
+    s.setItem("nihongo:noi-practiced:b:p1", "x");
+    s.setItem(`${MOCK_STORAGE_PREFIX}progress:a`, "{}");
+    s.setItem(`${MOCK_STORAGE_PREFIX}history:a`, "[]");
+    s.setItem(`${MOCK_STORAGE_PREFIX}history:b`, "[]");
+    s.setItem(`${KAIWA_DONE_PREFIX}a`, "{}");
+    s.setItem(`${KAIWA_DONE_PREFIX}b`, "{}");
     s.setItem("khac:giu-lai", "y");
+    await clearLocalData("a");
+    expect([...s.m.keys()].sort()).toEqual(
+      [
+        `${ONBOARDED_MARK_PREFIX}b`,
+        "nihongo:noi-practiced:b:p1",
+        `${MOCK_STORAGE_PREFIX}history:b`,
+        `${KAIWA_DONE_PREFIX}b`,
+        "khac:giu-lai",
+      ].sort(),
+    );
+    expect(deleteUserData).toHaveBeenCalledWith("a");
+  });
+
+  it("chưa biết userId: không xóa gì của ai (localStorage lẫn IndexedDB)", async () => {
+    s.setItem(`${ONBOARDED_MARK_PREFIX}a`, "1");
+    s.setItem(`${KAIWA_DONE_PREFIX}a`, "{}");
+    await clearLocalData(null);
     await clearLocalData();
-    expect([...s.m.keys()]).toEqual(["khac:giu-lai"]);
+    expect(s.m.size).toBe(2);
+    expect(deleteUserData).not.toHaveBeenCalled();
   });
 
   it("xóa tiến độ kaiwa theo người dùng, giữ tùy chọn thiết bị dùng chung", async () => {
     s.setItem(`${KAIWA_DONE_PREFIX}a`, "{}");
     s.setItem(`${KAIWA_DONE_PREFIX}b`, "{}");
+    s.setItem(`${ONBOARDED_MARK_PREFIX}b`, "1");
     const device = [
       "nihongo:auto-speak",
       "nihongo:reading-furigana",
@@ -49,7 +82,9 @@ describe("clearLocalData: localStorage", () => {
       "nihongo:home-stamped",
     ];
     for (const k of device) s.setItem(k, "1");
-    await clearLocalData();
+    await clearLocalData("a");
+    s.m.delete(`${KAIWA_DONE_PREFIX}b`);
+    s.m.delete(`${ONBOARDED_MARK_PREFIX}b`);
     expect([...s.m.keys()].sort()).toEqual([...device].sort());
   });
 });

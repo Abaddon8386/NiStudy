@@ -195,7 +195,7 @@ test.describe("ôn tập khi mất mạng (FR-27, FR-28)", () => {
     expect(submitted).toHaveLength(1);
   });
 
-  test("đăng xuất khi còn lượt trong IndexedDB: cảnh báo đúng số, Vẫn đăng xuất thì xóa DB", async ({ page }) => {
+  test("đăng xuất khi còn lượt trong IndexedDB: cảnh báo đúng số, Vẫn đăng xuất thì xóa lượt của người này", async ({ page }) => {
     const { ctl } = await startReview(page, dueQueue(2));
     ctl.failSubmit = true;
     await page.getByRole("link", { name: "Bắt đầu ôn" }).click();
@@ -214,9 +214,7 @@ test.describe("ôn tập khi mất mạng (FR-27, FR-28)", () => {
     await expect(page.getByRole("alertdialog")).toContainText("Còn 2 lượt ôn chưa gửi.");
     await page.getByRole("button", { name: "Vẫn đăng xuất" }).click();
     await expect(page).toHaveURL(/\/dang-nhap$/);
-    await expect
-      .poll(() => page.evaluate(async () => (await indexedDB.databases()).map((d) => d.name)))
-      .not.toContain("nihongo");
+    await expect.poll(async () => (await outboxIds(page)).length).toBe(0);
   });
 
   test("người dùng khác đăng nhập trên cùng trình duyệt không gửi lượt của người trước", async ({ page, context }) => {

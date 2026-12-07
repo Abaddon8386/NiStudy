@@ -62,3 +62,21 @@ test("mở phiên ôn khi còn lượt chưa gửi: chờ gửi xong rồi mới
   await expect(page.getByRole("button", { name: /Lật thẻ/ })).toBeVisible();
   expect(order).toEqual(["submit-done", "queue"]);
 });
+
+test("thiếu crypto.randomUUID (HTTP qua IP LAN, iOS cũ): vẫn mở phiên và chấm được, review_id là UUID v4", async ({ page }) => {
+  await page.addInitScript(() => {
+    Object.defineProperty(Crypto.prototype, "randomUUID", { value: undefined, configurable: true });
+  });
+  await mockLoggedInBackend(page);
+  await page.route("**/rest/v1/rpc/get_today_queue", (r) => r.fulfill({ json: queue1 }));
+  const ids: string[] = [];
+  await page.route("**/rest/v1/rpc/submit_reviews", (r) => {
+    const body = JSON.parse(r.request().postData() ?? "{}") as { p_reviews: { review_id: string }[] };
+    ids.push(...body.p_reviews.map((x) => x.review_id));
+    return r.fulfill({ json: body.p_reviews.map((x) => ({ review_id: x.review_id, status: "accepted" })) });
+  });
+  await loginAndWaitHome(page);
+  await gradeOne(page);
+  await expect.poll(() => ids.length).toBe(1);
+  expect(ids[0]).toMatch(/^[0-9a-f]{8}-[0-9a-f]{4}-4[0-9a-f]{3}-[89ab][0-9a-f]{3}-[0-9a-f]{12}$/);
+});

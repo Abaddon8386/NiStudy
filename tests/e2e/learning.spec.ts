@@ -145,10 +145,11 @@ test.describe("phiên ôn (S-07, S-08)", () => {
     await expect(page).toHaveURL(/\/$/);
   });
 
-  test("hàng đợi rỗng: câu trung tính và liên kết về trang chính", async ({ page }) => {
+  test("hàng đợi rỗng: câu trung tính, liên kết học bài mới và về Hôm nay", async ({ page }) => {
     await openReview(page, { due: [], new_done_today: 0, new_candidates: [] });
     await expect(page.getByText("Hôm nay không còn thẻ cần ôn.")).toBeVisible();
-    await expect(page.getByRole("link", { name: "Về trang chính" })).toBeVisible();
+    await expect(page.getByRole("link", { name: "Học bài mới" })).toHaveAttribute("href", "/hoc");
+    await expect(page.getByRole("link", { name: "Về Hôm nay" })).toHaveAttribute("href", "/");
     await axe(page);
   });
 

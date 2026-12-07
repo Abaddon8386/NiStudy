@@ -1,4 +1,4 @@
-import { deleteDB, openDB, type DBSchema, type IDBPDatabase } from "idb";
+import { openDB, type DBSchema, type IDBPDatabase } from "idb";
 import type { OutboxStore } from "@/lib/domain/review-outbox";
 import type { ReviewPayload } from "@/lib/domain/review";
 import type { SessionSnapshot } from "@/lib/domain/session-resume";
@@ -142,14 +142,22 @@ export async function deleteRecordingsForUser(userId: string): Promise<void> {
   await Promise.all([...keys.map((k) => tx.store.delete(k)), tx.done]);
 }
 
-/** Xóa hẳn DB `nihongo` (đăng xuất, xóa tài khoản). Không treo quá 3 giây nếu tab khác giữ kết nối. */
-export async function deleteLocalDb(): Promise<void> {
-  const current = dbPromise;
-  dbPromise = null;
-  try {
-    (await current)?.close();
-  } catch {
-    /* kết nối chưa mở được */
-  }
-  await Promise.race([deleteDB(DB_NAME), new Promise<void>((r) => setTimeout(r, 3000))]);
+/**
+ * Xóa dữ liệu của MỘT người dùng trong mọi store (lượt chưa gửi, snapshot phiên, bản ghi âm). Cả ba store đều có
+ * `userId` (outbox/recordings qua index, session là khóa chính) nên bản ghi của tài khoản khác trên cùng máy giữ nguyên.
+ * Không xóa DB nên không treo khi tab khác giữ kết nối.
+ */
+export async function deleteUserData(userId: string): Promise<void> {
+  const db = await getDb();
+  const tx = db.transaction(["outbox", "session", "recordings"], "readwrite");
+  const [outboxKeys, recKeys] = await Promise.all([
+    tx.objectStore("outbox").index("userId").getAllKeys(userId),
+    tx.objectStore("recordings").index("userId").getAllKeys(userId),
+  ]);
+  await Promise.all([
+    ...outboxKeys.map((k) => tx.objectStore("outbox").delete(k)),
+    ...recKeys.map((k) => tx.objectStore("recordings").delete(k)),
+    tx.objectStore("session").delete(userId),
+    tx.done,
+  ]);
 }

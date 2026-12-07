@@ -173,7 +173,7 @@ test.describe("AuthGuard: dấu đã qua Khởi đầu", () => {
     expect(await getMark(page, USER_ID)).toBe("1");
   });
 
-  test("(e) đăng xuất xóa dấu", async ({ page }) => {
+  test("(e) đăng xuất xóa dấu của người đó, giữ dấu tài khoản khác", async ({ page }) => {
     await mockLoggedInBackend(page, true);
     await loginAndWaitHome(page);
     await setMark(page, USER_ID);
@@ -182,7 +182,8 @@ test.describe("AuthGuard: dấu đã qua Khởi đầu", () => {
     await page.getByRole("button", { name: "Đăng xuất" }).click();
     await expect(page).toHaveURL(/\/dang-nhap$/);
     expect(await getMark(page, USER_ID)).toBeNull();
-    expect(await getMark(page, OTHER_ID)).toBeNull();
+    // Dấu của tài khoản khác trên cùng máy giữ nguyên (chỉ xóa dữ liệu của người đăng xuất).
+    expect(await getMark(page, OTHER_ID)).toBe("1");
   });
 
   test("(e2) đăng xuất khi request profiles còn bay: phản hồi về muộn không ghi lại dấu", async ({ page }) => {
@@ -263,6 +264,25 @@ test.describe("AuthGuard: dấu đã qua Khởi đầu", () => {
     await expect(homeContent(page)).toHaveCount(0);
     expect(await getMark(page, OTHER_ID)).toBeNull();
     expect(await getMark(page, USER_ID)).toBeNull();
+  });
+
+  test("(j) đổi trang trong app: guard không kiểm lại hồ sơ mỗi lần (một request profiles của guard)", async ({ page }) => {
+    await mockLoggedInBackend(page, true);
+    await loginAndWaitHome(page);
+    let guardHits = 0;
+    page.on("request", (r) => {
+      if (r.url().includes("/rest/v1/profiles") && r.url().includes("select=onboarded_at")) guardHits++;
+    });
+    await page.goto("/");
+    await expect(homeContent(page)).toBeVisible({ timeout: 10_000 });
+    await expect.poll(() => guardHits, { timeout: 10_000 }).toBe(1);
+    // Điều hướng phía client qua thanh điều hướng (không tải lại trang).
+    for (const href of ["/cai-dat", "/", "/kana"]) {
+      await page.locator(`a[href="${href}"]:visible`).first().click();
+      await expect(page).toHaveURL(new RegExp(`${href === "/" ? "/$" : href + "$"}`));
+      await page.waitForTimeout(400);
+    }
+    expect(guardHits).toBe(1);
   });
 
   test("(f) phiên hết hạn, refresh thất bại, dù có dấu: không hiện nội dung, về trang giới thiệu", async ({ page }) => {

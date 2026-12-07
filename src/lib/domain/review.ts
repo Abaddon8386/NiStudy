@@ -71,6 +71,20 @@ export interface BuildReviewInput {
 }
 
 /**
+ * UUID v4. `crypto.randomUUID` chỉ có ở ngữ cảnh an toàn (HTTPS/localhost) và iOS >= 15.4;
+ * thiếu thì dựng từ `crypto.getRandomValues` (có ở mọi trình duyệt đang hỗ trợ, kể cả HTTP qua IP LAN).
+ */
+export function newId(): string {
+  const c = globalThis.crypto;
+  if (typeof c.randomUUID === "function") return c.randomUUID();
+  const b = c.getRandomValues(new Uint8Array(16));
+  b[6] = (b[6] & 0x0f) | 0x40;
+  b[8] = (b[8] & 0x3f) | 0x80;
+  const h = Array.from(b, (x) => x.toString(16).padStart(2, "0")).join("");
+  return `${h.slice(0, 8)}-${h.slice(8, 12)}-${h.slice(12, 16)}-${h.slice(16, 20)}-${h.slice(20)}`;
+}
+
+/**
  * Chấm một thẻ: trả payload cho `submit_reviews` và trạng thái mới để dùng ngay trên thiết bị.
  * `study_date` tính theo giờ thiết bị lúc chấm (FR-09).
  */
@@ -82,7 +96,7 @@ export async function buildReview(
   return {
     nextState: after,
     payload: {
-      review_id: input.reviewId ?? crypto.randomUUID(),
+      review_id: input.reviewId ?? newId(),
       card_id: input.cardId,
       rating: input.rating,
       reviewed_at: input.now.toISOString(),

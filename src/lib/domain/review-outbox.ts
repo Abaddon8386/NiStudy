@@ -200,12 +200,42 @@ export class ReviewOutbox {
     return true;
   }
 
+  /**
+   * Gửi một lô; nếu máy chủ từ chối vĩnh viễn thì chia đôi và gửi lại (đệ quy tới 1 lượt) để chỉ lượt hỏng bị bỏ.
+   * Lượt hỏng trả về trạng thái "rejected" (vòng gửi đếm và xóa như lượt bị từ chối). Lỗi tạm hoặc `clear()`
+   * giữa chừng thì dừng và trả phần đã xong (có thể rỗng); lỗi tạm được thử lại ở vòng sau.
+   * `failed: true` khi dừng vì lỗi tạm.
+   */
+  private async submitIsolating(
+    batch: ReviewPayload[],
+    epoch: number,
+  ): Promise<{ results: SubmitResult[]; failed: boolean }> {
+    try {
+      return { results: await this.submit(batch), failed: false };
+    } catch (e) {
+      if (this.epoch !== epoch) return { results: [], failed: false };
+      if (!(e instanceof SubmitError && e.permanent)) return { results: [], failed: true };
+      if (batch.length === 1) {
+        this.warn("submit_reviews: lượt bị từ chối, bỏ", e.message);
+        return { results: [{ review_id: batch[0].review_id, status: "rejected" }], failed: false };
+      }
+      const mid = Math.ceil(batch.length / 2);
+      const first = await this.submitIsolating(batch.slice(0, mid), epoch);
+      if (first.failed || this.epoch !== epoch) return first;
+      const second = await this.submitIsolating(batch.slice(mid), epoch);
+      return { results: [...first.results, ...second.results], failed: second.failed };
+    }
+  }
+
   private async run(): Promise<void> {
     while (true) {
       // Kiểm lại trước MỖI lô: lượt của người khác có thể được thêm hoặc phiên đổi khi lô trước đang gửi.
-      if (!(await this.dropForeign())) return this.fail();
-      if (this.items.length === 0) return;
+      // Sau mỗi await nếu `clear()` đã chạy (epoch đổi) thì bỏ vòng này, không gọi fail() làm kẹt `failing`.
       const epoch = this.epoch;
+      const known = await this.dropForeign();
+      if (this.epoch !== epoch) continue;
+      if (!known) return this.fail();
+      if (this.items.length === 0) return;
       const batchItems = this.items.slice(0, this.batchSize);
       const batch = batchItems.map((i) => i.p);
       await Promise.all(batchItems.map((i) => i.persisted));
@@ -213,22 +243,18 @@ export class ReviewOutbox {
       if (this.epoch !== epoch) continue;
       if (this.currentUser) {
         const uid = await this.currentUser();
+        if (this.epoch !== epoch) continue;
         if (uid === undefined) return this.fail();
-        if (this.epoch !== epoch || batchItems.some((i) => i.userId !== uid)) continue;
+        if (batchItems.some((i) => i.userId !== uid)) continue;
       }
-      let results: SubmitResult[];
-      try {
-        results = await this.submit(batch);
-      } catch (e) {
-        if (e instanceof SubmitError && e.permanent) {
-          this.warn("submit_reviews: lô bị từ chối, bỏ", e.message);
-          this.rejected += batch.length;
-          this.drop(batch.map((b) => b.review_id));
-          continue;
-        }
-        this.fail();
-        return;
+      const { results, failed } = await this.submitIsolating(batch, epoch);
+      if (this.epoch !== epoch) {
+        // Đã đăng xuất/đổi người giữa chừng: không đụng trạng thái lỗi; lượt máy chủ đã nhận thì xóa khỏi kho bền.
+        const accepted = results.filter((r) => r.status === "accepted" || r.status === "duplicate" || r.status === "rejected").map((r) => r.review_id);
+        this.removeFromStore(accepted);
+        continue;
       }
+      if (results.length === 0 && failed) return this.fail();
       const hadFailures = this.failures > 0;
       this.failures = 0;
       this.retryAt = 0;
@@ -244,10 +270,17 @@ export class ReviewOutbox {
       // Lượt không có trong kết quả (máy chủ bỏ sót) giữ lại; không có tiến triển thì dừng, tránh vòng lặp vô hạn.
       const before = this.items.length;
       this.drop(done);
-      if (this.items.length === before) {
+      if (this.items.length === before || failed) {
         this.fail();
         return;
       }
+    }
+  }
+
+  private removeFromStore(ids: string[]): void {
+    const store = this.store;
+    if (store && ids.length > 0) {
+      void (async () => store.remove(ids))().catch((e) => this.warn("outbox: không xóa được khỏi IndexedDB", e));
     }
   }
 
@@ -255,10 +288,7 @@ export class ReviewOutbox {
     const set = new Set(ids);
     this.items = this.items.filter((i) => !set.has(i.p.review_id));
     this.onChange();
-    const store = this.store;
-    if (store && ids.length > 0) {
-      void (async () => store.remove(ids))().catch((e) => this.warn("outbox: không xóa được khỏi IndexedDB", e));
-    }
+    this.removeFromStore(ids);
   }
 }
 

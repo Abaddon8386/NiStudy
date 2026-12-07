@@ -142,7 +142,13 @@ export function DeleteAccount() {
       setPending(false);
       return;
     }
-    await clearLocalData();
+    let userId: string | null = null;
+    try {
+      userId = (await createClient().auth.getSession()).data.session?.user.id ?? null;
+    } catch {
+      /* chưa rõ người dùng: clearLocalData chỉ dọn bộ nhớ */
+    }
+    await clearLocalData(userId);
     try {
       await createClient().auth.signOut({ scope: "local" });
     } catch {

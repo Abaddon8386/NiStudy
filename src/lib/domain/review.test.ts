@@ -1,6 +1,7 @@
-import { describe, expect, it } from "vitest";
+import { describe, expect, it, vi } from "vitest";
 import { newCardState } from "./fsrs";
-import { buildReview, cardStateFromJson, cardStateToJson } from "./review";
+import { afterEach } from "vitest";
+import { buildReview, cardStateFromJson, cardStateToJson, newId } from "./review";
 
 const now = new Date("2026-11-18T10:00:00.000Z");
 const sessionId = "99999999-9999-4999-8999-999999999999";
@@ -84,5 +85,31 @@ describe("cardStateToJson / cardStateFromJson", () => {
     expect(cardStateFromJson(j)).toEqual(s);
     const withLast = { ...s, last_review: new Date("2026-11-17T01:02:03.000Z") };
     expect(cardStateFromJson(cardStateToJson(withLast))).toEqual(withLast);
+  });
+});
+
+describe("newId", () => {
+  afterEach(() => vi.unstubAllGlobals());
+  const V4 = /^[0-9a-f]{8}-[0-9a-f]{4}-4[0-9a-f]{3}-[89ab][0-9a-f]{3}-[0-9a-f]{12}$/;
+
+  it("không có crypto.randomUUID: dựng UUID v4 từ getRandomValues", () => {
+    vi.stubGlobal("crypto", {
+      getRandomValues: (a: Uint8Array) => {
+        for (let i = 0; i < a.length; i++) a[i] = (i * 37 + 11) & 0xff;
+        return a;
+      },
+    });
+    expect(newId()).toMatch(V4);
+  });
+
+  it("buildReview chạy được khi thiếu crypto.randomUUID", async () => {
+    vi.stubGlobal("crypto", { getRandomValues: (a: Uint8Array) => a.fill(255) });
+    const { payload } = await buildReview({ cardId: "vocab:1", stateBefore: null, rating: 3, now, sessionId, timeZone: "UTC" });
+    expect(payload.review_id).toMatch(V4);
+  });
+
+  it("có randomUUID thì dùng nó", () => {
+    vi.stubGlobal("crypto", { randomUUID: () => "fixed", getRandomValues: (a: Uint8Array) => a });
+    expect(newId()).toBe("fixed");
   });
 });

@@ -102,3 +102,54 @@ export async function emulateCapableDevice(page: Page) {
     Object.defineProperty(navigator, "deviceMemory", { get: () => 8 });
   });
 }
+
+/** Ghi thẳng bản ghi vào IndexedDB `nihongo` (v2; tự tạo store nếu app chưa mở DB). */
+export async function seedLocalDb(
+  page: Page,
+  rows: { outbox?: { review_id: string; userId: string }[]; session?: string[]; recordings?: { key: string; userId: string }[] },
+) {
+  await page.evaluate(async (rows) => {
+    const db = await new Promise<IDBDatabase>((res, rej) => {
+      const r = indexedDB.open("nihongo", 2);
+      r.onupgradeneeded = () => {
+        const d = r.result;
+        if (!d.objectStoreNames.contains("outbox")) d.createObjectStore("outbox", { keyPath: "review_id" }).createIndex("userId", "userId");
+        if (!d.objectStoreNames.contains("session")) d.createObjectStore("session", { keyPath: "userId" });
+        if (!d.objectStoreNames.contains("recordings")) d.createObjectStore("recordings", { keyPath: "key" }).createIndex("userId", "userId");
+      };
+      r.onsuccess = () => res(r.result);
+      r.onerror = () => rej(r.error);
+    });
+    await new Promise<void>((res, rej) => {
+      const tx = db.transaction(["outbox", "session", "recordings"], "readwrite");
+      for (const o of rows.outbox ?? []) tx.objectStore("outbox").put(o);
+      for (const userId of rows.session ?? []) tx.objectStore("session").put({ userId, savedAt: 1 });
+      for (const r of rows.recordings ?? []) tx.objectStore("recordings").put({ ...r, blob: new Blob(["x"]), mimeType: "audio/webm", createdAt: 1, durationMs: 1 });
+      tx.oncomplete = () => res();
+      tx.onerror = () => rej(tx.error);
+    });
+    db.close();
+  }, rows);
+}
+
+/** Khóa bản ghi còn lại trong mỗi store của `nihongo` (null: chưa có DB). */
+export async function dumpLocalDb(page: Page) {
+  return page.evaluate(async () => {
+    const dbs = await indexedDB.databases();
+    if (!dbs.some((d) => d.name === "nihongo")) return null;
+    const db = await new Promise<IDBDatabase>((res, rej) => {
+      const r = indexedDB.open("nihongo");
+      r.onsuccess = () => res(r.result);
+      r.onerror = () => rej(r.error);
+    });
+    const keys = (store: string) =>
+      new Promise<string[]>((res) => {
+        if (!db.objectStoreNames.contains(store)) return res([]);
+        const q = db.transaction(store).objectStore(store).getAllKeys();
+        q.onsuccess = () => res((q.result as string[]).slice().sort());
+      });
+    const out = { outbox: await keys("outbox"), session: await keys("session"), recordings: await keys("recordings") };
+    db.close();
+    return out;
+  });
+}

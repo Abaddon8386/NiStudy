@@ -1,6 +1,9 @@
 import AxeBuilder from "@axe-core/playwright";
 import { expect, test, type Page } from "@playwright/test";
-import { loginAndWaitHome, mockLoggedInBackend } from "./helpers";
+import { dumpLocalDb, loginAndWaitHome, mockLoggedInBackend, seedLocalDb } from "./helpers";
+
+const ME = "00000000-0000-4000-8000-000000000001";
+const OTHER = "00000000-0000-4000-8000-0000000000b2";
 
 const WRONG = "Mật khẩu không đúng.";
 const FAILED = "Chưa xóa được tài khoản. Dữ liệu của bạn vẫn còn nguyên. Hãy thử lại.";
@@ -74,6 +77,31 @@ test.describe("xóa tài khoản (S-13)", () => {
     }
   });
 
+  test("đăng xuất: chỉ xóa dữ liệu IndexedDB của người đang đăng xuất, giữ của tài khoản khác", async ({ page }) => {
+    await openSettings(page);
+    await seedLocalDb(page, {
+      outbox: [
+        { review_id: "mine-1", userId: ME },
+        { review_id: "other-1", userId: OTHER },
+      ],
+      session: [ME, OTHER],
+      recordings: [
+        { key: `${ME}|noi|a|0`, userId: ME },
+        { key: `${OTHER}|noi|a|0`, userId: OTHER },
+      ],
+    });
+    // Lượt của ME không gửi được: hộp cảnh báo hiện, chọn "Vẫn đăng xuất".
+    await page.route("**/rest/v1/rpc/submit_reviews", (r) => r.abort("failed"));
+    await page.getByRole("button", { name: "Đăng xuất" }).click();
+    await page.getByRole("button", { name: "Vẫn đăng xuất" }).click();
+    await expect(page).toHaveURL(/\/dang-nhap$/);
+    expect(await dumpLocalDb(page)).toEqual({
+      outbox: ["other-1"],
+      session: [OTHER],
+      recordings: [`${OTHER}|noi|a|0`],
+    });
+  });
+
   test("403 sai mật khẩu: báo đúng câu, dữ liệu cục bộ còn nguyên", async ({ page }) => {
     await openSettings(page);
     await page.route("**/api/account/delete", (route) => route.fulfill({ status: 403, json: { error: "sai-mat-khau" } }));
@@ -104,15 +132,29 @@ test.describe("xóa tài khoản (S-13)", () => {
       body = route.request().postData() ?? "";
       return route.fulfill({ status: 200, json: { ok: true } });
     });
-    await page.evaluate(() => new Promise<void>((r) => (indexedDB.open("nihongo-test").onsuccess = () => r())));
+    await seedLocalDb(page, {
+      outbox: [
+        { review_id: "mine-1", userId: ME },
+        { review_id: "other-1", userId: OTHER },
+      ],
+      session: [ME, OTHER],
+      recordings: [
+        { key: `${ME}|noi|a|0`, userId: ME },
+        { key: `${OTHER}|noi|a|0`, userId: OTHER },
+      ],
+    });
     const dialog = await openDialog(page);
     await dialog.getByLabel("Nhập lại mật khẩu").fill("matkhau-hop-le");
     await dialog.getByRole("button", { name: "Xóa vĩnh viễn" }).click();
     await expect(page).toHaveURL(/\/dang-nhap\?da-xoa=1$/);
     await expect(page.getByText("Tài khoản đã được xóa.")).toBeVisible();
     expect(JSON.parse(body)).toEqual({ password: "matkhau-hop-le" });
-    const names = await page.evaluate(async () => (await indexedDB.databases()).map((d) => d.name));
-    expect(names).not.toContain("nihongo-test");
+    // Chỉ dữ liệu của tài khoản vừa xóa mất; tài khoản khác trên cùng máy giữ nguyên.
+    expect(await dumpLocalDb(page)).toEqual({
+      outbox: ["other-1"],
+      session: [OTHER],
+      recordings: [`${OTHER}|noi|a|0`],
+    });
   });
 
   for (const [w, h] of [

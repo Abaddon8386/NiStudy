@@ -14,13 +14,20 @@ export function SignOutButton() {
 
   async function signOut() {
     setPending(true);
+    // Lấy id TRƯỚC khi đăng xuất: dọn dữ liệu cục bộ chỉ của tài khoản này.
+    let userId: string | null = null;
+    try {
+      userId = (await createClient().auth.getSession()).data.session?.user.id ?? null;
+    } catch {
+      /* chưa rõ người dùng: clearLocalData chỉ dọn bộ nhớ */
+    }
     try {
       // scope local: xóa phiên ở thiết bị này, chạy được cả khi offline.
       await createClient().auth.signOut({ scope: "local" });
     } catch {
       /* vẫn xóa dữ liệu cục bộ và rời trang */
     }
-    await clearLocalData();
+    await clearLocalData(userId);
     router.replace("/dang-nhap");
   }
 

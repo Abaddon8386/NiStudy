@@ -311,7 +311,8 @@ test("ghi, dừng, nghe lại, so sánh; còn sau khi tải lại; xóa bản gh
   expect(await win(page, "__gum")).toBe(1);
   expect(await win(page, "__stopped")).toBe(1); // nhả micro sau khi ghi
   expect(await recCount(page)).toBe(1);
-  await expect(page.getByRole("button", { name: "Đã luyện câu này" })).toHaveAttribute("aria-pressed", "true");
+  await expect(page.getByRole("button", { name: "Đã luyện câu này" })).toBeVisible();
+  await expect(page.getByRole("button", { name: "Đánh dấu đã luyện" })).toHaveCount(0);
 
   await page.getByRole("button", { name: "Nghe lại" }).click();
   await expect.poll(() => win(page, "__played")).toBe(1);
@@ -397,8 +398,8 @@ test("đăng xuất xóa bản ghi trên máy", async ({ page }) => {
   await page.goto("/cai-dat");
   await page.getByRole("button", { name: "Đăng xuất" }).click();
   await expect(page).toHaveURL(/\/dang-nhap/);
-  const names = await page.evaluate(async () => (await indexedDB.databases()).map((d) => d.name));
-  expect(names).not.toContain("nihongo");
+  // DB không bị xóa hẳn (máy dùng chung): chỉ bản ghi của người này mất.
+  expect(await recCount(page)).toBe(0);
 });
 
 test("nâng cấp DB v1 lên v2 giữ nguyên dữ liệu outbox cũ", async ({ page }) => {

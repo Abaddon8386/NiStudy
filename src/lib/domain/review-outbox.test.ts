@@ -119,6 +119,52 @@ describe("ReviewOutbox", () => {
     expect(timers).toHaveLength(0);
   });
 
+  it("một lượt hỏng trong lô: chia đôi gửi lại, chỉ lượt hỏng bị bỏ và tính vào rejectedCount", async () => {
+    const accepted: string[] = [];
+    const { outbox } = setup(async (b) => {
+      if (b.some((x) => x.review_id === "r3")) throw new SubmitError("22023", true);
+      accepted.push(...b.map((x) => x.review_id));
+      return ok(b);
+    });
+    for (let i = 1; i <= 5; i++) outbox.enqueue(mk(i), U);
+    await vi.waitFor(() => expect(outbox.size).toBe(0));
+    expect(accepted.sort()).toEqual(["r1", "r2", "r4", "r5"]);
+    expect(outbox.rejectedCount).toBe(1);
+    expect(outbox.failing).toBe(false);
+  });
+
+  it("chia đôi: lỗi tạm ở nửa sau giữ nửa đó, nửa trước đã gửi được bỏ", async () => {
+    let netDown = false;
+    const { outbox } = setup(async (b) => {
+      if (b.length > 1 && b.some((x) => x.review_id === "r2")) throw new SubmitError("bad", true);
+      if (netDown && b.some((x) => x.review_id === "r2")) throw new Error("mạng");
+      if (b.length === 1 && b[0].review_id === "r1") netDown = true;
+      return ok(b);
+    });
+    outbox.enqueue(mk(1), U);
+    outbox.enqueue(mk(2), U);
+    await vi.waitFor(() => expect(outbox.failing).toBe(true));
+    expect(outbox.size).toBe(1);
+    expect(outbox.rejectedCount).toBe(0);
+  });
+
+  it("clear() khi lô đang bay rồi lỗi mạng: không kẹt failing, không hẹn gửi lại", async () => {
+    let fail!: (e: Error) => void;
+    const { outbox, timers } = setup(
+      () =>
+        new Promise<SubmitResult[]>((_, rej) => {
+          fail = rej;
+        }),
+    );
+    outbox.enqueue(mk(1), U);
+    await vi.waitFor(() => expect(fail).toBeTypeOf("function"));
+    outbox.clear();
+    fail(new Error("mạng"));
+    await new Promise((r) => setTimeout(r, 10));
+    expect(outbox.failing).toBe(false);
+    expect(timers).toHaveLength(0);
+  });
+
   it("không gửi chồng: flush đồng thời chỉ chạy một lần", async () => {
     let inFlight = 0;
     let max = 0;
