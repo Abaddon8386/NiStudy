@@ -216,8 +216,13 @@ function Body({ passage, prev, next }: { passage: ReadingPassage; prev: ReadingL
             onSaved={() => mark(true)}
           />
 
-          <Button variant="ghost" className="-ml-4 self-start" aria-pressed={isDone} disabled={!userId} onClick={() => mark(!isDone)}>
-            <span aria-hidden="true">{isDone ? "✓" : "○"}</span>
+          <Button variant="ghost" className="-ml-4 self-start" disabled={!userId} onClick={() => mark(!isDone)}>
+            <span
+              aria-hidden="true"
+              className={`inline-flex size-5 items-center justify-center rounded-full border-2 border-current text-[12px] leading-none font-bold ${isDone ? "bg-ink text-paper" : ""}`}
+            >
+              {isDone ? "✓" : ""}
+            </span>
             {isDone ? "Đã luyện câu này" : "Đánh dấu đã luyện"}
           </Button>
         </Card>

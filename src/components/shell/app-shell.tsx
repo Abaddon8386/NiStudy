@@ -113,7 +113,7 @@ export function AppShell({ children }: { children: React.ReactNode }) {
       </aside>
 
       <div className="lg:pl-56">
-        <div className="mx-auto min-h-dvh w-full max-w-[480px] bg-paper pb-[calc(5.5rem+env(safe-area-inset-bottom))] lg:max-w-none lg:bg-ground lg:pb-0">
+        <div data-app-body className="mx-auto min-h-dvh w-full max-w-[480px] bg-paper pb-[calc(5.5rem+env(safe-area-inset-bottom))] lg:max-w-none lg:bg-ground lg:pb-0">
           <header className="flex h-14 items-center justify-between px-4 min-[480px]:px-5 lg:hidden">
             <Logo />
             <Link
@@ -132,6 +132,7 @@ export function AppShell({ children }: { children: React.ReactNode }) {
 
       <nav
         aria-label="Điều hướng chính"
+        data-app-bottom-nav
         className="fixed inset-x-0 bottom-0 z-20 border-t border-hair bg-paper pb-[env(safe-area-inset-bottom)] lg:hidden"
       >
         <ul className="mx-auto flex max-w-[480px] list-none gap-1 px-3 pt-1.5 pb-2">

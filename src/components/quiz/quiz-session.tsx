@@ -2,6 +2,7 @@
 
 import Link from "next/link";
 import { useCallback, useEffect, useMemo, useRef, useState, useSyncExternalStore } from "react";
+import { newId } from "@/lib/domain/review";
 import { buildQuiz, QUIZ_LENGTH, scoreQuiz, type QuizMode, type QuizQuestion } from "@/lib/domain/quiz";
 import { loadQuizData, submitQuiz, type QuizData } from "@/lib/learning/quiz";
 import { speak, useJapaneseVoice } from "@/lib/speech";
@@ -92,7 +93,7 @@ export function QuizSession() {
     setFinished(false);
     setSave("saving");
     sent.current = false;
-    quizId.current = crypto.randomUUID();
+    quizId.current = newId();
   }, []);
 
   /** Dựng bài từ dữ liệu đã tải, chạy đồng bộ trong thao tác bấm để phát được âm thanh câu đầu. */
@@ -272,7 +273,7 @@ export function QuizSession() {
               {quizSkill.glyph}
             </span>
             <h1 className="relative text-[40px] leading-[1.15] font-extrabold">Trắc nghiệm</h1>
-            <p className="relative mt-1 text-[18px]">10 câu nhanh, mỗi câu đúng +1 XP.</p>
+            <p className="relative mt-1 text-[18px] text-balance">10 câu nhanh, mỗi câu đúng +1 XP.</p>
           </section>
           <Link
             href="/thi-thu"
@@ -580,8 +581,8 @@ export function QuizSession() {
           </button>
         ) : null}
       </div>
-      <p className="mt-3 hidden text-center text-[14px] text-ink-2 md:block" data-testid="shortcut-hint">
-        Phím tắt: <kbd className="font-sans font-bold">1</kbd> đến <kbd className="font-sans font-bold">4</kbd> chọn đáp án ·{" "}
+      <p className="mt-2 hidden text-center text-[14px] text-ink-2 md:block" data-testid="shortcut-hint">
+        Phím tắt: <kbd className="font-sans font-bold">1</kbd> đến <kbd className="font-sans font-bold">4</kbd> chọn ·{" "}
         <kbd className="font-sans font-bold">Enter</kbd> câu tiếp
         {listen ? (
           <>

@@ -96,9 +96,6 @@ export default function DataSourcesPage() {
                     <Plus />
                   </summary>
                   <p className="mt-1 text-[14px] leading-[1.4] text-ink-2">{s.author}</p>
-                  <p className="mt-3 text-base">
-                    Giấy phép: <span className={chipCls}>{s.license}</span>
-                  </p>
                   <p className="mt-3 text-base">Ngày tải: {viDate(s.downloaded_on)}</p>
                   <p className="mt-2 text-base">{s.note}.</p>
                   <div className="mt-2 flex flex-col">

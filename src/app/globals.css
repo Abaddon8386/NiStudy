@@ -222,3 +222,11 @@ body {
     }
   }
 }
+
+/* Đang làm bài thi thử: ẩn thanh đáy để vùng làm bài rộng hơn (trang tự có nút thoát). */
+body[data-focus-mode] [data-app-bottom-nav] {
+  display: none;
+}
+body[data-focus-mode] [data-app-body] {
+  padding-bottom: 0;
+}

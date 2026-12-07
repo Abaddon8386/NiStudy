@@ -242,3 +242,19 @@ test("không có giọng ja-JP: báo rõ, không có nút phát âm, vẫn chơi
   await choose(page, "はい、どうぞ").click();
   await expect(page.getByText("Đúng ngay lần đầu: 2/2 lượt")).toBeVisible();
 });
+
+// Tái hiện lỗi "lệnh bấm chọn lượt nói đầu treo" khi chụp ảnh: giọng đọc thật của trình duyệt (không giả),
+// chọn đáp án theo vị trí trong thẻ "Lượt của bạn" thay vì theo tên có furigana.
+test("chọn lượt nói đầu theo vị trí, giọng đọc thật: nhận click ngay, không chờ giọng", async ({ page }) => {
+  await mockKaiwa(page);
+  await loginAndWaitHome(page);
+  await page.goto("/kaiwa/kaiwa-n5-a");
+  await page.getByRole("button", { name: "Bắt đầu" }).click();
+  const card = page.getByLabel("Lượt của bạn");
+  await expect(card).toBeVisible();
+  const first = card.getByRole("button").first();
+  const t0 = Date.now();
+  await first.click({ timeout: 5000 });
+  expect(Date.now() - t0).toBeLessThan(3000);
+  await expect(page.getByRole("button", { name: /^Tiếp/ })).toBeVisible();
+});

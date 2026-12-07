@@ -60,7 +60,8 @@ export function ReviewSummary({
         </div>
         <div className="relative mt-5 flex items-baseline gap-3">
           <p className="text-[96px] leading-[0.95] font-extrabold tracking-[-2px] tabular-nums lg:text-[120px]">
-            +<CountUp value={summary.total} />
+            <span className="mr-1 inline-block align-[0.1em] text-[0.7em]">+</span>
+            <CountUp value={summary.total} />
           </p>
           <p className="text-[24px] leading-[1.25] font-bold">XP</p>
         </div>

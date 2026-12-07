@@ -136,7 +136,7 @@ export function ResultView({
       <Card tone="hero" className="flex flex-col gap-2">
         <p className="text-base font-bold">Kết quả thi thử {test.level}</p>
         <h1 ref={headRef} tabIndex={-1} className="text-[32px] leading-[1.2] font-extrabold outline-none" data-testid="mock-total">
-          Đúng {score.correct}/{score.total} câu ({score.pct}%)
+          Đúng {score.correct}/{score.total} câu ({score.pct}%)
         </h1>
         <p className="text-base">Điểm chỉ để tự đánh giá, không phải thang điểm JLPT và không phải đề chính thức.</p>
       </Card>

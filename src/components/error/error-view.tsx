@@ -3,6 +3,7 @@
 import { useEffect, useRef } from "react";
 import { reportError } from "@/lib/observability/report-error";
 import { Button } from "@/ui/Button";
+import { Logo } from "@/ui/Logo";
 import { PageHeader } from "@/ui/PageHeader";
 
 /**
@@ -36,7 +37,15 @@ export function ErrorView({
   }, []);
 
   const body = (
-    <div role="alert" className="mx-auto flex max-w-xl flex-col gap-4 px-5 py-10">
+    <div
+      role="alert"
+      className={`mx-auto flex w-full max-w-xl flex-col justify-center gap-4 px-5 py-10 ${standalone ? "min-h-dvh" : "min-h-[60dvh]"}`}
+    >
+      {standalone && (
+        <div className="mb-4">
+          <Logo />
+        </div>
+      )}
       <div ref={headingRef}>
         <PageHeader title="Đã có lỗi" mark="lỗi" meta="Có gì đó trục trặc khi hiển thị trang này. Bạn thử lại nhé." />
       </div>

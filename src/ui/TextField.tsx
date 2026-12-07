@@ -30,7 +30,8 @@ export function TextField({ label, value, onChange, hint, error, labelAside, tra
   const inputId = id ?? auto;
   const errId = `${inputId}-err`;
   const hintId = `${inputId}-hint`;
-  const describedBy = [error ? errId : "", hint ? hintId : ""].filter(Boolean).join(" ") || undefined;
+  const showHint = Boolean(hint) && !error;
+  const describedBy = [error ? errId : "", showHint ? hintId : ""].filter(Boolean).join(" ") || undefined;
   return (
     <div className={className}>
       <div className={`flex items-center justify-between gap-3 ${labelAside ? "min-h-11" : ""}`}>
@@ -51,7 +52,7 @@ export function TextField({ label, value, onChange, hint, error, labelAside, tra
         />
         {trailing && <div className="absolute inset-y-0 right-0 flex items-center pr-1">{trailing}</div>}
       </div>
-      {hint && (
+      {showHint && (
         <p id={hintId} className="mt-1 text-[14px] leading-[1.4] text-ink-2">
           {hint}
         </p>

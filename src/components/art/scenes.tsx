@@ -382,16 +382,16 @@ export function Blackboard() {
       <rect x="290" y="50" width="490" height="290" rx="8" fill={A.wood} />
       <rect x="302" y="62" width="466" height="266" rx="4" fill={ref("b")} />
       <path d="M312 300 Q 420 290 520 300 T 740 296" stroke="#fff" strokeWidth="14" opacity=".05" fill="none" />
-      <text x="470" y="262" textAnchor="middle" style={jp(230, { fill: A.snow, fontWeight: 600 })}>
+      <text x="545" y="258" textAnchor="middle" style={jp(200, { fill: A.snow, fontWeight: 600 })}>
         あ
       </text>
-      <text x="660" y="130" textAnchor="middle" style={jp(44, { fill: "#cfe9e0", fontWeight: 600 })}>
+      <text x="708" y="130" textAnchor="middle" style={jp(30, { fill: "#cfe9e0", fontWeight: 600 })}>
         いうえお
       </text>
-      <text x="660" y="196" textAnchor="middle" style={jp(44, { fill: "#cfe9e0", fontWeight: 600 })}>
+      <text x="708" y="180" textAnchor="middle" style={jp(30, { fill: "#cfe9e0", fontWeight: 600 })}>
         アイウエオ
       </text>
-      <path d="M580 226 H740 M580 250 H700" stroke="#cfe9e0" strokeWidth="3" opacity=".4" strokeDasharray="3 8" />
+      <path d="M650 208 H760 M650 228 H730" stroke="#cfe9e0" strokeWidth="3" opacity=".4" strokeDasharray="3 8" />
       <rect x="282" y="334" width="506" height="14" rx="3" fill={A.woodLight} />
       <rect x="320" y="322" width="38" height="12" rx="2" fill="#fff" />
       <rect x="372" y="326" width="26" height="8" rx="2" fill={A.petal[1]} />

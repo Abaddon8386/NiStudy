@@ -1,5 +1,5 @@
 import { afterEach, beforeEach, describe, expect, it, vi } from "vitest";
-import { speak, speakSequence, stopSpeaking } from "./speak";
+import { speak, speakSequence, stopSpeaking, watchdogMs } from "./speak";
 
 class FakeUtterance {
   text: string;
@@ -214,5 +214,50 @@ describe("speakSequence", () => {
     const b = vi.fn();
     speakSequence(items, null, { onEnd: b });
     expect(b).toHaveBeenCalledTimes(1);
+  });
+});
+
+describe("speakSequence: đồng hồ canh khi onend không bắn", () => {
+  beforeEach(() => vi.useFakeTimers());
+  afterEach(() => vi.useRealTimers());
+
+  it("watchdogMs: tối thiểu 4 giây, dài hơn theo số ký tự và tốc độ", () => {
+    expect(watchdogMs("あ", 1)).toBe(4000);
+    expect(watchdogMs("あ".repeat(20), 1)).toBe(8000);
+    expect(watchdogMs("あ".repeat(20), 0.5)).toBe(16000);
+  });
+
+  it("quá hạn thì sang câu kế, hết chuỗi thì onEnd một lần", () => {
+    const onEnd = vi.fn();
+    const seen: number[] = [];
+    speakSequence([{ text: "A" }, { text: "B" }], null, { onItem: (i) => seen.push(i), onEnd });
+    vi.advanceTimersByTime(3999);
+    expect(spoken).toHaveLength(1);
+    vi.advanceTimersByTime(1);
+    expect(spoken.map((u) => u.text)).toEqual(["A", "B"]);
+    expect(seen).toEqual([0, 1]);
+    vi.advanceTimersByTime(4000);
+    expect(onEnd).toHaveBeenCalledTimes(1);
+  });
+
+  it("onend đến đúng hạn thì không bị đếm lại; onend muộn sau đồng hồ không phát đôi", () => {
+    speakSequence([{ text: "A" }, { text: "B" }, { text: "C" }], null);
+    spoken[0].onend?.();
+    vi.advanceTimersByTime(3000); // đồng hồ của A đã hủy, của B chưa tới hạn
+    expect(spoken).toHaveLength(2);
+    vi.advanceTimersByTime(1000); // B quá hạn
+    expect(spoken.map((u) => u.text)).toEqual(["A", "B", "C"]);
+    spoken[1].onend?.(); // B báo muộn
+    spoken[1].onerror?.();
+    expect(spoken).toHaveLength(3);
+  });
+
+  it("stopSpeaking hủy đồng hồ", () => {
+    const onEnd = vi.fn();
+    speakSequence([{ text: "A" }, { text: "B" }], null, { onEnd });
+    stopSpeaking();
+    vi.advanceTimersByTime(60000);
+    expect(spoken).toHaveLength(1);
+    expect(onEnd).toHaveBeenCalledTimes(1);
   });
 });

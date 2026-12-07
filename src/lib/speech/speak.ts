@@ -26,6 +26,16 @@ const DEFAULT_RATE = 0.9;
 interface Turn {
   id: number;
   onEnd?: () => void;
+  /** Đồng hồ canh câu đang phát (chuỗi nghe), xóa khi lượt kết thúc. */
+  timer?: ReturnType<typeof setTimeout>;
+}
+
+const WATCHDOG_MIN_MS = 4000;
+const WATCHDOG_MS_PER_CHAR = 400;
+
+/** Hạn chờ `onend` của một câu: max(4 giây, số ký tự × 400ms / tốc độ). Quá hạn thì coi như đã xong. */
+export function watchdogMs(text: string, rate: number): number {
+  return Math.max(WATCHDOG_MIN_MS, (text.length * WATCHDOG_MS_PER_CHAR) / (rate > 0 ? rate : 1));
 }
 
 // Lượt đang phát (cấp module). Mỗi lượt chỉ gọi onEnd đúng một lần; sự kiện của lượt cũ đến muộn
@@ -36,6 +46,7 @@ let nextId = 0;
 function finish(turn: Turn) {
   if (current?.id !== turn.id) return;
   current = null;
+  clearTimeout(turn.timer);
   turn.onEnd?.();
 }
 
@@ -95,10 +106,24 @@ export function speakSequence(items: SpeakItem[], voice: SpeechSynthesisVoice | 
       const u = new SpeechSynthesisUtterance(it.text);
       u.lang = "ja-JP";
       if (voice) u.voice = voice;
-      u.rate = it.rate ?? DEFAULT_RATE;
+      const rate = it.rate ?? DEFAULT_RATE;
+      u.rate = rate;
       if (it.pitch !== undefined) u.pitch = it.pitch;
-      u.onend = () => play(n + 1);
-      u.onerror = () => finish(turn);
+      // Mỗi câu chỉ tiến một lần: onend, hoặc đồng hồ canh khi onend không bắn (Safari).
+      let advanced = false;
+      const next = () => {
+        if (advanced) return;
+        advanced = true;
+        clearTimeout(turn.timer);
+        play(n + 1);
+      };
+      u.onend = next;
+      u.onerror = () => {
+        if (advanced) return; // lỗi muộn của câu đã được đồng hồ bỏ qua
+        advanced = true;
+        finish(turn);
+      };
+      turn.timer = setTimeout(next, watchdogMs(it.text, rate));
       synth.speak(u);
     } catch {
       finish(turn);

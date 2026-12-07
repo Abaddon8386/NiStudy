@@ -1,5 +1,6 @@
 "use client";
 
+import Link from "next/link";
 import { useEffect, useMemo, useRef, useState } from "react";
 import { FURIGANA_KEY, readFlag, writeFlag } from "@/components/reading/flags";
 import {
@@ -112,6 +113,12 @@ export function TestView({
     saveProgress(browserStorage(), userId, { ...initial, answers, plays, section: sectionIdx });
   }, [initial, userId, answers, plays, sectionIdx]);
 
+  // Chế độ tập trung: ẩn thanh đáy trong lúc làm bài (CSS ở globals.css).
+  useEffect(() => {
+    document.body.setAttribute("data-focus-mode", "");
+    return () => document.body.removeAttribute("data-focus-mode");
+  }, []);
+
   // Cảnh báo khi rời trang giữa chừng.
   useEffect(() => {
     const onUnload = (e: BeforeUnloadEvent) => {
@@ -157,7 +164,12 @@ export function TestView({
     <main id="noi-dung" tabIndex={-1} className="mx-auto flex w-full max-w-[760px] flex-col px-4 pb-10 lg:px-0">
       <header className="sticky top-0 z-10 -mx-4 bg-ground px-4 pt-3 pb-3 shadow-[0_2px_0_0_var(--color-ink)] lg:mx-0 lg:px-0">
         <div className="flex items-center justify-between gap-3">
-          <p className="text-base font-bold">Thi thử {test.level}</p>
+          <div className="flex min-w-0 items-center gap-1">
+            <Link href="/trac-nghiem" className="inline-flex min-h-11 items-center rounded-full px-2 text-base font-medium underline underline-offset-4">
+              Thoát
+            </Link>
+            <p className="text-base font-bold">Thi thử {test.level}</p>
+          </div>
           <p
             role="timer"
             aria-label="Thời gian còn lại"

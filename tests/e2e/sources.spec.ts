@@ -17,7 +17,7 @@ test("không đăng nhập vẫn mở được; đủ 4 nguồn kèm giấy phé
   for (const s of SOURCES) {
     const item = items.filter({ has: page.getByRole("heading", { level: 2, name: s.name, exact: true }) });
     await expect(item).toHaveCount(1);
-    await expect(item).toContainText(`Giấy phép: ${s.licence}`);
+    await expect(item).toContainText(s.licence);
     await expect(item).toContainText("Ngày tải: 18/11/2026");
     if (s.licence.startsWith("CC BY (")) await expect(item).toContainText("chưa đọc được trang gốc");
   }

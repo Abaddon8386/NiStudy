@@ -127,9 +127,16 @@ export function NumberRow({ label, value, onChange, onBlur, error, hint, status 
   return (
     <div className="py-4">
       <div className="flex items-center justify-between gap-4">
-        <label htmlFor={id} className="text-base font-medium">
-          {label}
-        </label>
+        <div className="min-w-0">
+          <label htmlFor={id} className="block text-base font-medium">
+            {label}
+          </label>
+          {hint && (
+            <p id={`${id}-hint`} className="mt-0.5 text-[14px] leading-[1.4] text-ink-2">
+              {hint}
+            </p>
+          )}
+        </div>
         <input
           id={id}
           type="text"
@@ -142,7 +149,7 @@ export function NumberRow({ label, value, onChange, onBlur, error, hint, status 
           className={`${smallInput} w-24 shrink-0 text-center`}
         />
       </div>
-      <Below id={id} hint={hint} error={error} status={status} />
+      <Below id={id} error={error} status={status} />
     </div>
   );
 }

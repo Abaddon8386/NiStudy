@@ -146,7 +146,7 @@ export function SettingsForm() {
             }}
             status={statusFor("level")}
           />
-          <div className="py-2">
+          <div className="py-4">
             <Switch
               label="Bạn đã thuộc bảng chữ kana?"
               description="Bật để bỏ qua thẻ kana mới."
