@@ -14,7 +14,7 @@
       { "ja": "日本に 来て 一年に なりましたね。", "ruby": "日本[にほん]に 来[き]て 一年[いちねん]に なりましたね。", "vi": "Bạn đến Nhật được một năm rồi nhỉ." }
     ],
     [
-      { "ja": "学校では いつも 友だちと 話して います。", "ruby": "学校[がっこう]では いつも 友[とも]だちと 話[はな]して います。", "vi": "Ở trường, tôi lúc nào cũng nói chuyện với bạn bè." },
+      { "ja": "学校では いつも 友だちと 話して います。", "ruby": "学校[がっこう]では いつも 友[とも]だちと 話[はな]して います。", "vi": "Ở trường, bạn lúc nào cũng nói chuyện với bạn bè." },
       { "ja": "今日の ごご、わたしの うちで パーティーを します。", "ruby": "今日[きょう]の ごご、わたしの うちで パーティーを します。", "vi": "Chiều nay tôi tổ chức tiệc ở nhà." },
       { "ja": "たんじょうびですから、ケーキを かいます。", "ruby": "たんじょうびですから、ケーキを かいます。", "vi": "Vì là sinh nhật nên tôi sẽ mua bánh kem." },
       { "ja": "ぜひ 来て くださいね。", "ruby": "ぜひ 来[き]て くださいね。", "vi": "Nhất định hãy đến nhé." },
@@ -58,6 +58,6 @@
       "explain_vi": "Bài nói たんじょうびですから、ケーキを かいます; hôm nay là sinh nhật Linh."
     }
   ],
-  "trang_thai": "nhap",
-  "nguoi_bien_soan": "nháp tự động, chờ tác giả duyệt"
+  "trang_thai": "duyet",
+  "nguoi_bien_soan": "duyệt theo ủy quyền tác giả 07/12/2026, chưa người bản ngữ soát"
 }

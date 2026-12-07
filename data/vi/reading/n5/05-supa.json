@@ -19,7 +19,7 @@
     ],
     [
       { "ja": "どれも やすかったです。", "ruby": "どれも やすかったです。", "vi": "Thứ nào cũng rẻ." },
-      { "ja": "だから、 うれしかったです。", "ruby": "だから、 うれしかったです。", "vi": "Vì vậy tôi rất vui." }
+      { "ja": "だから、 うれしかったです。", "ruby": "だから、 うれしかったです。", "vi": "Vì vậy tôi vui." }
     ]
   ],
   "glossary": [
@@ -58,6 +58,6 @@
       "explain_vi": "Bài viết どれも やすかったです。 だから、 うれしかったです (đồ nào cũng rẻ, nên vui)."
     }
   ],
-  "trang_thai": "nhap",
-  "nguoi_bien_soan": "nháp tự động, chờ tác giả duyệt"
+  "trang_thai": "duyet",
+  "nguoi_bien_soan": "duyệt theo ủy quyền tác giả 07/12/2026, chưa người bản ngữ soát"
 }

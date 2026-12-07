@@ -164,7 +164,7 @@
         "explain_vi": "Bài viết: おきゃくさんに「おそいですね」と言われて、はずかしかった."
       }
     ],
-    "published": false
+    "published": true
   },
   {
     "id": "n4-byouin-ni-iku",
@@ -326,7 +326,7 @@
         "explain_vi": "Bài viết: 小さい病院のほうが、早く見てもらえることが多いです."
       }
     ],
-    "published": false
+    "published": true
   },
   {
     "id": "n4-chikoku-owabi",
@@ -486,7 +486,7 @@
         "explain_vi": "Người này nhờ 先に店に入っていてください (hãy vào quán trước)."
       }
     ],
-    "published": false
+    "published": true
   },
   {
     "id": "n4-gomi-rule",
@@ -648,7 +648,7 @@
         "explain_vi": "Bài viết: 前の日の夜に出すと、カラスがごみを食べてしまうことがあります."
       }
     ],
-    "published": false
+    "published": true
   },
   {
     "id": "n4-hikkoshi-tetsudai",
@@ -820,7 +820,7 @@
         "explain_vi": "Phòng cũ xa ga nên bất tiện; phòng mới đi bộ 5 phút từ ga. Bài không nói gì về độ rộng, tiền nhà hay công ty."
       }
     ],
-    "published": false
+    "published": true
   },
   {
     "id": "n4-hokkaido-ryokou",
@@ -982,7 +982,7 @@
         "explain_vi": "Bài viết とてもさむいそうです và ゆきもたくさんあるらしいので."
       }
     ],
-    "published": false
+    "published": true
   },
   {
     "id": "n4-homestay-kansha",
@@ -1149,7 +1149,7 @@
         "explain_vi": "Bài viết 日本で習った料理を作ってみたいです."
       }
     ],
-    "published": false
+    "published": true
   },
   {
     "id": "n4-jishin-junbi",
@@ -1316,7 +1316,7 @@
         "explain_vi": "Bài viết 重いものがおいてあると、おちてきてあぶないです."
       }
     ],
-    "published": false
+    "published": true
   },
   {
     "id": "n4-kaisha-aisatsu",
@@ -1478,7 +1478,7 @@
         "explain_vi": "Người này nói 仕事はまだよくわかりません nên muốn hỏi khi có điều chưa hiểu."
       }
     ],
-    "published": false
+    "published": true
   },
   {
     "id": "n4-kesseki-mail",
@@ -1640,7 +1640,7 @@
         "explain_vi": "Em bị sốt và đau bụng, nên phải đi bệnh viện. Từ đó suy ra em nghỉ vì không khỏe."
       }
     ],
-    "published": false
+    "published": true
   },
   {
     "id": "n4-miitingu-henkou",
@@ -1807,7 +1807,7 @@
         "explain_vi": "Câu thứ tư nêu lý do: 店長が会社の人と話さなければならないからです."
       }
     ],
-    "published": false
+    "published": true
   },
   {
     "id": "n4-n4-ato-no-yume",
@@ -1969,7 +1969,7 @@
         "explain_vi": "Bài viết 今はよく英語で話してしまうからです."
       }
     ],
-    "published": false
+    "published": true
   },
   {
     "id": "n4-natsuyasumi",
@@ -2141,7 +2141,7 @@
         "explain_vi": "Câu 10: とても楽しい旅行でした (chuyến đi rất vui), sau đó mới nói 来年も、また行きたいです."
       }
     ],
-    "published": false
+    "published": true
   },
   {
     "id": "n4-ramen-review",
@@ -2303,7 +2303,7 @@
         "explain_vi": "Bài viết 待たなくてもいいように早い時間に行きたいです (muốn đi sớm để khỏi phải đợi)."
       }
     ],
-    "published": false
+    "published": true
   },
   {
     "id": "n4-sentakuki",
@@ -2470,7 +2470,7 @@
         "explain_vi": "Nếu có giấy hay tiền trong túi thì せんたくきがこわれることがあります."
       }
     ],
-    "published": false
+    "published": true
   },
   {
     "id": "n4-shiken-oshirase",
@@ -2647,7 +2647,7 @@
         "explain_vi": "Bài viết: おくれると、入ることができません (nếu trễ thì không vào được)."
       }
     ],
-    "published": false
+    "published": true
   },
   {
     "id": "n4-tanabata",
@@ -2809,7 +2809,7 @@
         "explain_vi": "Câu trước nói みんな楽しそうです (mọi người trông rất vui), rồi mới nói muốn đi thử."
       }
     ],
-    "published": false
+    "published": true
   },
   {
     "id": "n4-toshokan-card",
@@ -2874,9 +2874,9 @@
           "vi": "Mỗi lần mượn được tối đa 10 cuốn, trong hai tuần."
         },
         {
-          "ja": "図書館がしまっているときも、入口のよこにあるポストに入れてもいいです。",
-          "ruby": "図書館[としょかん]がしまっているときも、入口[いりぐち]のよこにあるポストに入[い]れてもいいです。",
-          "vi": "Cả khi thư viện đóng cửa, bạn vẫn có thể bỏ sách vào hòm thư cạnh lối vào."
+          "ja": "本をかえすときは、図書館がしまっているときも、入口のよこにあるポストに入れてもいいです。",
+          "ruby": "本[ほん]をかえすときは、図書館[としょかん]がしまっているときも、入口[いりぐち]のよこにあるポストに入[い]れてもいいです。",
+          "vi": "Khi trả sách, cả lúc thư viện đóng cửa, bạn vẫn có thể bỏ vào hòm thư cạnh lối vào."
         },
         {
           "ja": "カードをなくしたら、すぐにうけつけに言ってください。",
@@ -2976,7 +2976,7 @@
         "explain_vi": "Bài nói 入口のよこにあるポストに入れてもいいです, nên khi đóng cửa vẫn trả được."
       }
     ],
-    "published": false
+    "published": true
   },
   {
     "id": "n4-vn-nihon-kurashi",
@@ -3148,7 +3148,7 @@
         "explain_vi": "Bài viết: 時間どおりに来るので、とてもべんりです. Buổi sáng thì đông người, nên \"lúc nào cũng vắng\" là sai."
       }
     ],
-    "published": false
+    "published": true
   },
   {
     "id": "n4-wasureta-kasa",
@@ -3310,7 +3310,7 @@
         "explain_vi": "Câu cuối: そのかさを駅員にとどけました."
       }
     ],
-    "published": false
+    "published": true
   },
   {
     "id": "n5-densha",
@@ -3460,7 +3460,7 @@
         "explain_vi": "Bài nói 雨で 電車が おくれました, nên tôi đến trường trễ."
       }
     ],
-    "published": false
+    "published": true
   },
   {
     "id": "n5-gakkou",
@@ -3612,7 +3612,7 @@
         "explain_vi": "Có 5 người Việt và 3 người Trung Quốc, không có người nước khác: 5 + 3 = 8 người."
       }
     ],
-    "published": false
+    "published": true
   },
   {
     "id": "n5-heya",
@@ -3767,7 +3767,7 @@
         "explain_vi": "Bài viết ベッドは 右, つくえは 左. Vậy bên trái là bàn học."
       }
     ],
-    "published": false
+    "published": true
   },
   {
     "id": "n5-ichinichi",
@@ -3919,7 +3919,7 @@
         "explain_vi": "アルバイトは 一時から 六時まで: 5 tiếng."
       }
     ],
-    "published": false
+    "published": true
   },
   {
     "id": "n5-isshuukan",
@@ -4069,7 +4069,7 @@
         "explain_vi": "土ようびは うちで ゆっくり やすみます. Chủ nhật đi mua sắm, thứ Sáu học ở thư viện, thứ Tư có giờ học."
       }
     ],
-    "published": false
+    "published": true
   },
   {
     "id": "n5-jikoshoukai",
@@ -4214,7 +4214,7 @@
         "explain_vi": "Bài viết 大学で 日本語を べんきょうして います. Bóng đá chỉ là sở thích."
       }
     ],
-    "published": false
+    "published": true
   },
   {
     "id": "n5-kazoku",
@@ -4366,7 +4366,7 @@
         "explain_vi": "Bài viết わたしは 日本に います, かぞくは ハノイに います: chỉ người kể ở Nhật, gia đình ở Hà Nội."
       }
     ],
-    "published": false
+    "published": true
   },
   {
     "id": "n5-kyoto-nikki",
@@ -4526,7 +4526,7 @@
         "explain_vi": "Câu cuối: 一日 ずっと あるきましたから、つかれました."
       }
     ],
-    "published": false
+    "published": true
   },
   {
     "id": "n5-message",
@@ -4671,7 +4671,7 @@
         "explain_vi": "Tin nhắn viết そこは やすくて おいしいです. Đó cũng là lý do Minh rủ đi quán này."
       }
     ],
-    "published": false
+    "published": true
   },
   {
     "id": "n5-michi-kiku",
@@ -4821,7 +4821,7 @@
         "explain_vi": "Bài nói でも、わたしも えきへ 行きます. Vì vậy cùng đi."
       }
     ],
-    "published": false
+    "published": true
   },
   {
     "id": "n5-okaasan-tegami",
@@ -4971,7 +4971,7 @@
         "explain_vi": "Cơm Nhật ngon nhưng người viết muốn ăn món mẹ nấu (お母さんの りょうりが 食べたいです), nên nhớ nhà."
       }
     ],
-    "published": false
+    "published": true
   },
   {
     "id": "n5-restaurant",
@@ -5121,7 +5121,7 @@
         "explain_vi": "Bạn muốn ăn (食べたかった) nhưng おなかが いっぱいでした."
       }
     ],
-    "published": false
+    "published": true
   },
   {
     "id": "n5-roommate",
@@ -5281,7 +5281,7 @@
         "explain_vi": "Bài nói よる おそく ねますから、あさ おきるのが にがてです."
       }
     ],
-    "published": false
+    "published": true
   },
   {
     "id": "n5-shumi",
@@ -5426,7 +5426,7 @@
         "explain_vi": "Câu cuối: 日本語の べんきょうに なりますから."
       }
     ],
-    "published": false
+    "published": true
   },
   {
     "id": "n5-shuumatsu",
@@ -5571,7 +5571,7 @@
         "explain_vi": "Bài viết 日よう日は 雨でした。 だから、 どこへも 行きませんでした."
       }
     ],
-    "published": false
+    "published": true
   },
   {
     "id": "n5-suki-na-tabemono",
@@ -5716,7 +5716,7 @@
         "explain_vi": "Bài viết すしも 高いですから、 月に 一どだけ 食べます (vì đắt)."
       }
     ],
-    "published": false
+    "published": true
   },
   {
     "id": "n5-supa",
@@ -5773,7 +5773,7 @@
         {
           "ja": "だから、 うれしかったです。",
           "ruby": "だから、 うれしかったです。",
-          "vi": "Vì vậy tôi rất vui."
+          "vi": "Vì vậy tôi vui."
         }
       ]
     ],
@@ -5863,7 +5863,7 @@
         "explain_vi": "Bài viết どれも やすかったです。 だから、 うれしかったです (đồ nào cũng rẻ, nên vui)."
       }
     ],
-    "published": false
+    "published": true
   },
   {
     "id": "n5-tanjoubi-card",
@@ -5903,7 +5903,7 @@
         {
           "ja": "学校では いつも 友だちと 話して います。",
           "ruby": "学校[がっこう]では いつも 友[とも]だちと 話[はな]して います。",
-          "vi": "Ở trường, tôi lúc nào cũng nói chuyện với bạn bè."
+          "vi": "Ở trường, bạn lúc nào cũng nói chuyện với bạn bè."
         },
         {
           "ja": "今日の ごご、わたしの うちで パーティーを します。",
@@ -6018,7 +6018,7 @@
         "explain_vi": "Bài nói たんじょうびですから、ケーキを かいます; hôm nay là sinh nhật Linh."
       }
     ],
-    "published": false
+    "published": true
   },
   {
     "id": "n5-tenki-kisetsu",
@@ -6163,7 +6163,7 @@
         "explain_vi": "Bài viết さくらが きれいだからです (vì hoa anh đào đẹp)."
       }
     ],
-    "published": false
+    "published": true
   },
   {
     "id": "n5-toshokan",
@@ -6313,7 +6313,7 @@
         "explain_vi": "Mỗi người chỉ mượn được 五さつ (5 cuốn), nên 7 cuốn là không được."
       }
     ],
-    "published": false
+    "published": true
   },
   {
     "id": "nghe-n4-baito-mensetsu",

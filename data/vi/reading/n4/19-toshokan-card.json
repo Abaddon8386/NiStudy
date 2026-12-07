@@ -21,7 +21,7 @@
     [
       { "ja": "ごふんぐらいで、カードができます。", "ruby": "ごふんぐらいで、カードができます。", "vi": "Khoảng năm phút là có thẻ." },
       { "ja": "一度に十さつまで、二週間借りることができます。", "ruby": "一度[いちど]に十[じゅっ]さつまで、二週間[にしゅうかん]借[か]りることができます。", "vi": "Mỗi lần mượn được tối đa 10 cuốn, trong hai tuần." },
-      { "ja": "図書館がしまっているときも、入口のよこにあるポストに入れてもいいです。", "ruby": "図書館[としょかん]がしまっているときも、入口[いりぐち]のよこにあるポストに入[い]れてもいいです。", "vi": "Cả khi thư viện đóng cửa, bạn vẫn có thể bỏ sách vào hòm thư cạnh lối vào." },
+      { "ja": "本をかえすときは、図書館がしまっているときも、入口のよこにあるポストに入れてもいいです。", "ruby": "本[ほん]をかえすときは、図書館[としょかん]がしまっているときも、入口[いりぐち]のよこにあるポストに入[い]れてもいいです。", "vi": "Khi trả sách, cả lúc thư viện đóng cửa, bạn vẫn có thể bỏ vào hòm thư cạnh lối vào." },
       { "ja": "カードをなくしたら、すぐにうけつけに言ってください。", "ruby": "カードをなくしたら、すぐにうけつけに言[い]ってください。", "vi": "Nếu làm mất thẻ, hãy báo ngay cho quầy tiếp tân." }
     ]
   ],
@@ -62,6 +62,6 @@
       "explain_vi": "Bài nói 入口のよこにあるポストに入れてもいいです, nên khi đóng cửa vẫn trả được."
     }
   ],
-  "trang_thai": "nhap",
-  "nguoi_bien_soan": "nháp tự động, chờ tác giả duyệt"
+  "trang_thai": "duyet",
+  "nguoi_bien_soan": "duyệt theo ủy quyền tác giả 07/12/2026, chưa người bản ngữ soát"
 }
