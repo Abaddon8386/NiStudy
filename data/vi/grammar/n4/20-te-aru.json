@@ -16,7 +16,7 @@
     }
   ],
   "notes": [
-    "Dùng が (hoặc は để đối chiếu), không dùng を trong mẫu này."
+    "Thường dùng が (hoặc は để đối chiếu). Dạng を ～てある cũng gặp, nhưng ở trình độ này nên học dạng が trước."
   ],
   "examples": [
     {
@@ -96,12 +96,12 @@
       "choices": [
         "かいて",
         "かけて",
-        "かかれて",
+        "かきて",
         "かいた"
       ],
       "vi": "Tên được viết sẵn bằng chữ Hán."
     }
   ],
-  "trang_thai": "nhap",
-  "nguoi_bien_soan": "nháp tự động, chờ tác giả duyệt"
+  "trang_thai": "duyet",
+  "nguoi_bien_soan": "duyệt theo ủy quyền tác giả 07/12/2026, chưa người bản ngữ soát"
 }

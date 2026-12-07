@@ -47,7 +47,7 @@
       "answer": "おきます",
       "choices": [
         "おきます",
-        "いきます",
+        "くれます",
         "ください",
         "ました"
       ],
@@ -59,8 +59,8 @@
       "answer": "おき",
       "choices": [
         "おき",
-        "いき",
-        "あげ",
+        "くれ",
+        "ほし",
         "おい"
       ],
       "vi": "Tôi đã dọn sẵn phòng trước khi thầy/cô đến."
@@ -84,7 +84,7 @@
       "choices": [
         "とく",
         "どく",
-        "ちゃった",
+        "とか",
         "じゃう"
       ],
       "vi": "Mai dùng nên bây giờ tớ photo sẵn."
@@ -95,13 +95,13 @@
       "answer": "おき",
       "choices": [
         "おき",
-        "いき",
+        "くれ",
         "あり",
         "くださ"
       ],
       "vi": "Trước bữa tiệc, chúng ta hãy mua sẵn bia nhé."
     }
   ],
-  "trang_thai": "nhap",
-  "nguoi_bien_soan": "nháp tự động, chờ tác giả duyệt"
+  "trang_thai": "duyet",
+  "nguoi_bien_soan": "duyệt theo ủy quyền tác giả 07/12/2026, chưa người bản ngữ soát"
 }

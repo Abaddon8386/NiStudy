@@ -47,8 +47,8 @@
       "answer": "ない",
       "choices": [
         "ない",
-        "ません",
-        "ないです",
+        "なかった",
+        "なければ",
         "なくて"
       ],
       "vi": "Ngày mai rảnh nên tớ không đi học."
@@ -83,7 +83,7 @@
       "answer": "じゃない",
       "choices": [
         "じゃない",
-        "じゃありません",
+        "くない",
         "だ",
         "じゃなかった"
       ],
@@ -96,12 +96,12 @@
       "choices": [
         "だった",
         "だ",
-        "でした",
+        "なかった",
         "じゃない"
       ],
       "vi": "Hôm qua trời mưa. Vì vậy tớ đã mua ô."
     }
   ],
-  "trang_thai": "nhap",
-  "nguoi_bien_soan": "nháp tự động, chờ tác giả duyệt"
+  "trang_thai": "duyet",
+  "nguoi_bien_soan": "duyệt theo ủy quyền tác giả 07/12/2026, chưa người bản ngữ soát"
 }

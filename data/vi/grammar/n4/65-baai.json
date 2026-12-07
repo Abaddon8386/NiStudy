@@ -16,7 +16,7 @@
     }
   ],
   "notes": [
-    "Có thể thêm も しも／もし ở đầu câu để nhấn “nếu như”: もし こまった 場合は、でんわして ください。"
+    "Có thể thêm もしも／もし ở đầu câu để nhấn “nếu như”: もし こまった 場合は、でんわして ください。"
   ],
   "examples": [
     {
@@ -102,6 +102,6 @@
       "vi": "Nếu xảy ra tai nạn, hãy gọi cảnh sát ngay."
     }
   ],
-  "trang_thai": "nhap",
-  "nguoi_bien_soan": "nháp tự động, chờ tác giả duyệt"
+  "trang_thai": "duyet",
+  "nguoi_bien_soan": "duyệt theo ủy quyền tác giả 07/12/2026, chưa người bản ngữ soát"
 }

@@ -49,7 +49,7 @@
         "しまいました",
         "おきました",
         "みました",
-        "いきました"
+        "くれました"
       ],
       "vi": "Tôi lỡ để quên ô trên tàu mất rồi."
     },
@@ -102,6 +102,6 @@
       "vi": "Công việc hôm nay tôi đã xong hết rồi."
     }
   ],
-  "trang_thai": "nhap",
-  "nguoi_bien_soan": "nháp tự động, chờ tác giả duyệt"
+  "trang_thai": "duyet",
+  "nguoi_bien_soan": "duyệt theo ủy quyền tác giả 07/12/2026, chưa người bản ngữ soát"
 }

@@ -59,7 +59,7 @@
       "answer": "きました",
       "choices": [
         "きました",
-        "いきました",
+        "あげました",
         "ありました",
         "おきました"
       ],
@@ -102,6 +102,6 @@
       "vi": "Số người học tiếng Nhật đã tăng dần trong 5 năm nay."
     }
   ],
-  "trang_thai": "nhap",
-  "nguoi_bien_soan": "nháp tự động, chờ tác giả duyệt"
+  "trang_thai": "duyet",
+  "nguoi_bien_soan": "duyệt theo ủy quyền tác giả 07/12/2026, chưa người bản ngữ soát"
 }

@@ -95,13 +95,13 @@
       "answer": "なかった",
       "choices": [
         "なかった",
-        "ない",
+        "なく",
         "なくて",
         "ません"
       ],
       "vi": "Tại sao bạn đến muộn? — Vì xe buýt đã không đến."
     }
   ],
-  "trang_thai": "nhap",
-  "nguoi_bien_soan": "nháp tự động, chờ tác giả duyệt"
+  "trang_thai": "duyet",
+  "nguoi_bien_soan": "duyệt theo ủy quyền tác giả 07/12/2026, chưa người bản ngữ soát"
 }

@@ -12,7 +12,7 @@
     },
     {
       "heading": "Lưu ý",
-      "body": "Trong trích dẫn gián tiếp, đừng để ます／です trước と. Hội thoại thân mật thường rút と言って thành って: リンさんは 来られないって言ってたよ。 Cần phân biệt với と思います: 言います là điều người đó đã nói ra, 思います là suy nghĩ của chính mình."
+      "body": "Trong trích dẫn gián tiếp, thường dùng thể thường trước と (ます／です chỉ gặp khi trích nguyên văn lời nói lịch sự). Hội thoại thân mật thường rút と言って thành って: リンさんは 来られないって言ってたよ。 Cần phân biệt với と思います: 言います là điều người đó đã nói ra, 思います là suy nghĩ của chính mình."
     }
   ],
   "notes": [
@@ -59,7 +59,7 @@
       "answer": "かえる",
       "choices": [
         "かえる",
-        "かえります",
+        "かえった",
         "かえって",
         "かえり"
       ],
@@ -95,13 +95,13 @@
       "answer": "ある",
       "choices": [
         "ある",
-        "あります",
+        "あった",
         "あって",
         "あれば"
       ],
       "vi": "Cô giáo nói ngày mai có bài kiểm tra."
     }
   ],
-  "trang_thai": "nhap",
-  "nguoi_bien_soan": "nháp tự động, chờ tác giả duyệt"
+  "trang_thai": "duyet",
+  "nguoi_bien_soan": "duyệt theo ủy quyền tác giả 07/12/2026, chưa người bản ngữ soát"
 }

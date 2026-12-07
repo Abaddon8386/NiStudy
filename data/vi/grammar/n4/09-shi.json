@@ -48,8 +48,8 @@
       "choices": [
         "し",
         "が",
-        "から",
-        "ので"
+        "たり",
+        "ては"
       ],
       "vi": "Quán này vừa rẻ vừa ngon nên tôi hay đến."
     },
@@ -83,8 +83,8 @@
       "answer": "し",
       "choices": [
         "し",
-        "から",
-        "ので",
+        "たり",
+        "ては",
         "のに"
       ],
       "vi": "Tôi nói được cả tiếng Anh, và cả tiếng Nhật nữa."
@@ -102,6 +102,6 @@
       "vi": "Tôi không có tiền mà cũng không có thời gian nên không đi du lịch."
     }
   ],
-  "trang_thai": "nhap",
-  "nguoi_bien_soan": "nháp tự động, chờ tác giả duyệt"
+  "trang_thai": "duyet",
+  "nguoi_bien_soan": "duyệt theo ủy quyền tác giả 07/12/2026, chưa người bản ngữ soát"
 }

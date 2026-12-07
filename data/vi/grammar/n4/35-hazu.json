@@ -4,7 +4,7 @@
   "order": 35,
   "title": "～はずです",
   "pattern": "thể thường はずです ／ N の はずです ／ Aな + な はずです",
-  "meaning_vi": "Chắc chắn là ... (theo lẽ thường)",
+  "meaning_vi": "Chắc là ... / hẳn là ... (theo lẽ thường)",
   "explanation": [
     {
       "heading": "Cách dùng",
@@ -22,7 +22,7 @@
     {
       "ja": "山田さんは 今日 会社に 来るはずです。",
       "ruby": "山田[やまだ]さんは 今日[きょう] 会社[かいしゃ]に 来[く]るはずです。",
-      "vi": "Hôm nay chắc chắn anh Yamada sẽ đến công ty."
+      "vi": "Hôm nay chắc là anh Yamada sẽ đến công ty."
     },
     {
       "ja": "あの 人は 日本に 三年 住んで いましたから、日本語が 上手なはずです。",
@@ -32,7 +32,7 @@
     {
       "ja": "今日は 日曜日ですから、銀行は 休みのはずです。",
       "ruby": "今日[きょう]は 日曜日[にちようび]ですから、銀行[ぎんこう]は 休[やす]みのはずです。",
-      "vi": "Hôm nay là Chủ nhật nên chắc chắn ngân hàng nghỉ."
+      "vi": "Hôm nay là Chủ nhật nên chắc là ngân hàng nghỉ."
     },
     {
       "ja": "先生が そんな ことを 言うはずが ありません。",
@@ -102,6 +102,6 @@
       "vi": "Người kia đã học tiếng Nhật ở đại học nên chắc chắn hiểu tiếng Nhật."
     }
   ],
-  "trang_thai": "nhap",
-  "nguoi_bien_soan": "nháp tự động, chờ tác giả duyệt"
+  "trang_thai": "duyet",
+  "nguoi_bien_soan": "duyệt theo ủy quyền tác giả 07/12/2026, chưa người bản ngữ soát"
 }

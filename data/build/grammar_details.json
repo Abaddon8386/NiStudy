@@ -97,7 +97,7 @@
         "answer": "あげました",
         "choices": [
           "あげました",
-          "くれました",
+          "つかいました",
           "もらいました",
           "かりました"
         ],
@@ -261,7 +261,7 @@
         "answer": "ければ",
         "choices": [
           "ければ",
-          "くなれば",
+          "くても",
           "くれば",
           "いれば"
         ],
@@ -336,7 +336,7 @@
       }
     ],
     "notes": [
-      "Có thể thêm も しも／もし ở đầu câu để nhấn “nếu như”: もし こまった 場合は、でんわして ください。"
+      "Có thể thêm もしも／もし ở đầu câu để nhấn “nếu như”: もし こまった 場合は、でんわして ください。"
     ],
     "examples": [
       {
@@ -579,8 +579,8 @@
         "answer": "ない",
         "choices": [
           "ない",
-          "ません",
-          "ないです",
+          "なかった",
+          "なければ",
           "なくて"
         ],
         "vi": "Ngày mai rảnh nên tớ không đi học."
@@ -615,7 +615,7 @@
         "answer": "じゃない",
         "choices": [
           "じゃない",
-          "じゃありません",
+          "くない",
           "だ",
           "じゃなかった"
         ],
@@ -628,7 +628,7 @@
         "choices": [
           "だった",
           "だ",
-          "でした",
+          "なかった",
           "じゃない"
         ],
         "vi": "Hôm qua trời mưa. Vì vậy tớ đã mua ô."
@@ -697,7 +697,7 @@
         "answer": "します",
         "choices": [
           "します",
-          "なります",
+          "おもいます",
           "できます",
           "います"
         ],
@@ -791,7 +791,7 @@
         "answer": "はじめ",
         "choices": [
           "はじめ",
-          "だし",
+          "にくい",
           "おわり",
           "つづき"
         ],
@@ -854,7 +854,7 @@
     "sort": 35,
     "title": "～はずです",
     "pattern": "thể thường はずです ／ N の はずです ／ Aな + な はずです",
-    "meaning_vi": "Chắc chắn là ... (theo lẽ thường)",
+    "meaning_vi": "Chắc là ... / hẳn là ... (theo lẽ thường)",
     "explanation": [
       {
         "heading": "Cách dùng",
@@ -872,7 +872,7 @@
       {
         "ja": "山田さんは 今日 会社に 来るはずです。",
         "ruby": "山田[やまだ]さんは 今日[きょう] 会社[かいしゃ]に 来[く]るはずです。",
-        "vi": "Hôm nay chắc chắn anh Yamada sẽ đến công ty."
+        "vi": "Hôm nay chắc là anh Yamada sẽ đến công ty."
       },
       {
         "ja": "あの 人は 日本に 三年 住んで いましたから、日本語が 上手なはずです。",
@@ -882,7 +882,7 @@
       {
         "ja": "今日は 日曜日ですから、銀行は 休みのはずです。",
         "ruby": "今日[きょう]は 日曜日[にちようび]ですから、銀行[ぎんこう]は 休[やす]みのはずです。",
-        "vi": "Hôm nay là Chủ nhật nên chắc chắn ngân hàng nghỉ."
+        "vi": "Hôm nay là Chủ nhật nên chắc là ngân hàng nghỉ."
       },
       {
         "ja": "先生が そんな ことを 言うはずが ありません。",
@@ -968,7 +968,7 @@
       },
       {
         "heading": "Lưu ý",
-        "body": "ほど chỉ đi với phủ định. Muốn nói khẳng định thì dùng より (bài N5): きのうは きょうより さむかったです. Hai câu có thể cùng nghĩa: きょうは きのうほど さむくない = きのうは きょうより さむかった. Còn muốn nói “bằng nhau” thì dùng おなじくらい."
+        "body": "Trong mẫu so sánh này, ほど đi với phủ định. Muốn nói khẳng định thì dùng より (bài N5): きのうは きょうより さむかったです. Hai câu có thể cùng nghĩa: きょうは きのうほど さむくない = きのうは きょうより さむかった. Còn muốn nói “bằng nhau” thì dùng おなじくらい."
       }
     ],
     "notes": [
@@ -1263,7 +1263,7 @@
         "answer": "か",
         "choices": [
           "か",
-          "だか",
+          "くか",
           "なか",
           "のか"
         ],
@@ -1757,7 +1757,7 @@
         "answer": "いく",
         "choices": [
           "いく",
-          "いった",
+          "いきます",
           "いって",
           "いき"
         ],
@@ -1793,7 +1793,7 @@
         "answer": "かえる",
         "choices": [
           "かえる",
-          "かえった",
+          "かえります",
           "かえって",
           "かえり"
         ],
@@ -2385,7 +2385,7 @@
         "answer": "みえます",
         "choices": [
           "みえます",
-          "みられます",
+          "みておきます",
           "みます",
           "みせます"
         ],
@@ -2645,7 +2645,7 @@
         "answer": "なかった",
         "choices": [
           "なかった",
-          "ない",
+          "なく",
           "なくて",
           "ません"
         ],
@@ -2765,7 +2765,7 @@
     "level": "N4",
     "sort": 45,
     "title": "～ないで",
-    "pattern": "V(thể ない) ないで V2",
+    "pattern": "V ないで V2",
     "meaning_vi": "Làm V2 mà không làm V1",
     "explanation": [
       {
@@ -2778,7 +2778,7 @@
       }
     ],
     "notes": [
-      "Ngoài ra còn dạng văn viết ～ずに, người học sẽ gặp sau."
+      "Ngoài ra còn dạng văn viết ～ずに."
     ],
     "examples": [
       {
@@ -2845,7 +2845,7 @@
         "answer": "なくて",
         "choices": [
           "なくて",
-          "ないで",
+          "なかった",
           "ないと",
           "なければ"
         ],
@@ -2951,7 +2951,7 @@
         "answer": "なら",
         "choices": [
           "なら",
-          "から",
+          "たら",
           "のに",
           "けど"
         ],
@@ -3764,8 +3764,8 @@
         "choices": [
           "し",
           "が",
-          "から",
-          "ので"
+          "たり",
+          "ては"
         ],
         "vi": "Quán này vừa rẻ vừa ngon nên tôi hay đến."
       },
@@ -3799,8 +3799,8 @@
         "answer": "し",
         "choices": [
           "し",
-          "から",
-          "ので",
+          "たり",
+          "ては",
           "のに"
         ],
         "vi": "Tôi nói được cả tiếng Anh, và cả tiếng Nhật nữa."
@@ -5008,7 +5008,7 @@
       }
     ],
     "notes": [
-      "Dùng が (hoặc は để đối chiếu), không dùng を trong mẫu này."
+      "Thường dùng が (hoặc は để đối chiếu). Dạng を ～てある cũng gặp, nhưng ở trình độ này nên học dạng が trước."
     ],
     "examples": [
       {
@@ -5088,7 +5088,7 @@
         "choices": [
           "かいて",
           "かけて",
-          "かかれて",
+          "かきて",
           "かいた"
         ],
         "vi": "Tên được viết sẵn bằng chữ Hán."
@@ -5263,7 +5263,7 @@
         "answer": "きました",
         "choices": [
           "きました",
-          "いきました",
+          "あげました",
           "ありました",
           "おきました"
         ],
@@ -5515,7 +5515,7 @@
           "もらいました",
           "いました"
         ],
-        "vi": "Hôm qua bạn đã đến nhà tôi chơi (làm tôi vui)."
+        "vi": "Hôm qua bạn đã đến nhà tôi."
       }
     ]
   },
@@ -5618,7 +5618,7 @@
         "choices": [
           "たべて",
           "たべ",
-          "たべた",
+          "たべよ",
           "たべれ"
         ],
         "vi": "Tôi muốn ăn thử sushi một lần."
@@ -5750,7 +5750,7 @@
       }
     ],
     "notes": [
-      "Muốn nhờ lịch sự, người học sẽ gặp thêm ～て もらえませんか ở bài sau."
+      "Muốn nhờ lịch sự, dùng ～て もらえませんか."
     ],
     "examples": [
       {
@@ -5887,7 +5887,7 @@
         "answer": "おきます",
         "choices": [
           "おきます",
-          "いきます",
+          "くれます",
           "ください",
           "ました"
         ],
@@ -5899,8 +5899,8 @@
         "answer": "おき",
         "choices": [
           "おき",
-          "いき",
-          "あげ",
+          "くれ",
+          "ほし",
           "おい"
         ],
         "vi": "Tôi đã dọn sẵn phòng trước khi thầy/cô đến."
@@ -5924,7 +5924,7 @@
         "choices": [
           "とく",
           "どく",
-          "ちゃった",
+          "とか",
           "じゃう"
         ],
         "vi": "Mai dùng nên bây giờ tớ photo sẵn."
@@ -5935,7 +5935,7 @@
         "answer": "おき",
         "choices": [
           "おき",
-          "いき",
+          "くれ",
           "あり",
           "くださ"
         ],
@@ -5995,7 +5995,7 @@
           "しまいました",
           "おきました",
           "みました",
-          "いきました"
+          "くれました"
         ],
         "vi": "Tôi lỡ để quên ô trên tàu mất rồi."
       },
@@ -6064,7 +6064,7 @@
       },
       {
         "heading": "Lưu ý",
-        "body": "Trong trích dẫn gián tiếp, đừng để ます／です trước と. Hội thoại thân mật thường rút と言って thành って: リンさんは 来られないって言ってたよ。 Cần phân biệt với と思います: 言います là điều người đó đã nói ra, 思います là suy nghĩ của chính mình."
+        "body": "Trong trích dẫn gián tiếp, thường dùng thể thường trước と (ます／です chỉ gặp khi trích nguyên văn lời nói lịch sự). Hội thoại thân mật thường rút と言って thành って: リンさんは 来られないって言ってたよ。 Cần phân biệt với と思います: 言います là điều người đó đã nói ra, 思います là suy nghĩ của chính mình."
       }
     ],
     "notes": [
@@ -6111,7 +6111,7 @@
         "answer": "かえる",
         "choices": [
           "かえる",
-          "かえります",
+          "かえった",
           "かえって",
           "かえり"
         ],
@@ -6147,7 +6147,7 @@
         "answer": "ある",
         "choices": [
           "ある",
-          "あります",
+          "あった",
           "あって",
           "あれば"
         ],
@@ -6965,7 +6965,7 @@
           "よてい",
           "つもり",
           "ところ",
-          "はず"
+          "ばかり"
         ],
         "vi": "Cuộc họp ngày mai dự kiến từ 2 giờ."
       },
@@ -7281,7 +7281,7 @@
         "answer": "ように",
         "choices": [
           "ように",
-          "ために",
+          "ところに",
           "ことに",
           "ようで"
         ],

@@ -3,7 +3,7 @@
   "level": "N4",
   "order": 45,
   "title": "～ないで",
-  "pattern": "V(thể ない) ないで V2",
+  "pattern": "V ないで V2",
   "meaning_vi": "Làm V2 mà không làm V1",
   "explanation": [
     {
@@ -16,7 +16,7 @@
     }
   ],
   "notes": [
-    "Ngoài ra còn dạng văn viết ～ずに, người học sẽ gặp sau."
+    "Ngoài ra còn dạng văn viết ～ずに."
   ],
   "examples": [
     {
@@ -83,7 +83,7 @@
       "answer": "なくて",
       "choices": [
         "なくて",
-        "ないで",
+        "なかった",
         "ないと",
         "なければ"
       ],
@@ -102,6 +102,6 @@
       "vi": "Tôi không dùng ô tô mà đi bộ đến."
     }
   ],
-  "trang_thai": "nhap",
-  "nguoi_bien_soan": "nháp tự động, chờ tác giả duyệt"
+  "trang_thai": "duyet",
+  "nguoi_bien_soan": "duyệt theo ủy quyền tác giả 07/12/2026, chưa người bản ngữ soát"
 }
