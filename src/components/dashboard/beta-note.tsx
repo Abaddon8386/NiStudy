@@ -6,7 +6,7 @@ import { FEEDBACK_URL } from "@/components/legal/legal-page";
 /** Tùy chọn thiết bị (không gắn userId, không xóa khi đăng xuất). */
 export const BETA_NOTE_KEY = "nihongo:beta-note-hidden";
 
-/** Ghi chú "bản thử": nội dung học còn là bản nháp. Đọc localStorage sau mount để không lệch hydrate. */
+/** Ghi chú "bản thử": nội dung học chưa có người bản ngữ soát. Đọc localStorage sau mount để không lệch hydrate. */
 const listeners = new Set<() => void>();
 let dismissed = false; // dự phòng khi localStorage lỗi: ẩn trong phiên này
 function subscribe(cb: () => void) {
@@ -47,7 +47,7 @@ export function BetaNote() {
         Bản thử
       </span>
       <p className="order-3 min-w-0 basis-full pb-3 leading-[1.5] sm:order-none sm:basis-0 sm:flex-1 sm:py-2">
-        Nghĩa tiếng Việt và bài học đang được soạn, có thể còn sai. Thấy chỗ nào sai hay khó hiểu, hãy góp ý.{" "}
+        Nghĩa tiếng Việt và bài học chưa được người bản ngữ soát, có thể còn sai. Thấy chỗ nào sai hay khó hiểu, hãy góp ý.{" "}
         <a
           href={FEEDBACK_URL}
           target="_blank"

@@ -32,7 +32,7 @@ for (const width of [375, 1280]) {
       await open(page);
       const note = page.getByRole("complementary", { name: "Ghi chú bản thử" });
       await expect(note).toBeVisible();
-      await expect(note).toContainText("Nghĩa tiếng Việt và bài học đang được soạn, có thể còn sai.");
+      await expect(note).toContainText("Nghĩa tiếng Việt và bài học chưa được người bản ngữ soát, có thể còn sai.");
       const link = note.getByRole("link", { name: /Góp ý/ });
       await expect(link).toHaveAttribute("href", /github\.com\/Abaddon8386\/NiStudy\/issues\/new/);
       await expect(link).toHaveAttribute("target", "_blank");

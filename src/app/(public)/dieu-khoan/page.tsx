@@ -44,7 +44,7 @@ export default function TermsPage() {
       <LegalSection id="noi-dung" title="Nội dung học">
         <ul className={ul}>
           <li>
-            Nội dung đang được biên soạn và duyệt dần. Nghĩa tiếng Việt, ngữ pháp, bài đọc, bài nghe và kịch bản kaiwa có
+            Nội dung do dự án tự biên soạn và rà soát, chưa có người bản ngữ soát. Nghĩa tiếng Việt, ngữ pháp, bài đọc, bài nghe và kịch bản kaiwa có
             thể còn sai sót; chúng tôi không bảo đảm đúng tuyệt đối. Nếu thấy lỗi, bạn báo qua <ContactLink />.
           </li>
           <li>
