@@ -70,6 +70,8 @@ export type ScrubEvent = {
   exception?: { values?: Array<{ value?: string }> };
   breadcrumbs?: ScrubBreadcrumb[];
   contexts?: Record<string, unknown>;
+  extra?: Record<string, unknown>;
+  tags?: Record<string, unknown>;
 };
 
 const URL_LIKE_KEY = /url|path/i;
@@ -108,6 +110,19 @@ export function scrubEvent<T extends ScrubEvent>(event: T): T {
       } else contexts[name] = ctx;
     }
     out.contexts = contexts;
+  }
+
+  // extra/tags: chuỗi bỏ email; khóa dạng url/path còn bỏ query/hash.
+  for (const bag of ["extra", "tags"] as const) {
+    const src = out[bag];
+    if (src && typeof src === "object" && !Array.isArray(src)) {
+      const copy: Record<string, unknown> = {};
+      for (const [key, value] of Object.entries(src)) {
+        copy[key] =
+          typeof value !== "string" ? value : URL_LIKE_KEY.test(key) ? cleanUrl(value) : scrubEmails(value);
+      }
+      out[bag] = copy as T[typeof bag];
+    }
   }
 
   if (out.exception?.values) {

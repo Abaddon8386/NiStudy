@@ -121,3 +121,16 @@ describe("scrubEvent contexts", () => {
     expect((src.contexts.nextjs as { request_path: string }).request_path).toContain("token_hash");
   });
 });
+
+describe("scrubEvent extra/tags", () => {
+  it("bỏ email ở giá trị chuỗi, bỏ query/hash ở khóa url/path, giữ giá trị không phải chuỗi", () => {
+    const src = {
+      extra: { note: "lỗi của a@b.vn", page_url: "/dang-nhap?email=a@b.vn#x", count: 3 },
+      tags: { who: "x@y.com", route_path: "/doc/1?token=zz" },
+    };
+    const out = scrubEvent(src);
+    expect(out.extra).toEqual({ note: "lỗi của [email]", page_url: "/dang-nhap", count: 3 });
+    expect(out.tags).toEqual({ who: "[email]", route_path: "/doc/1" });
+    expect(src.extra.note).toContain("a@b.vn");
+  });
+});

@@ -84,7 +84,7 @@ do $$
 declare n int;
 begin
   select count(*) into n from public.grammar_details where card_id like 'grammar:t-%';
-  if n <> 5 then raise exception 'FAIL anon không đọc được grammar_details (% dòng)', n; end if;
+  if n <> 4 then raise exception 'FAIL anon chỉ được thấy grammar_details published (% dòng)', n; end if;
   raise notice 'OK anon đọc được grammar_details';
   begin
     insert into public.grammar_details (card_id, point_id, level, sort, title, pattern, meaning_vi)
@@ -123,7 +123,7 @@ do $$
 declare n int;
 begin
   select count(*) into n from public.grammar_details where card_id like 'grammar:t-%';
-  if n <> 5 then raise exception 'FAIL authenticated không đọc được grammar_details (% dòng)', n; end if;
+  if n <> 4 then raise exception 'FAIL authenticated chỉ được thấy grammar_details published (% dòng)', n; end if;
   raise notice 'OK authenticated đọc được grammar_details';
   begin
     insert into public.grammar_details (card_id, point_id, level, sort, title, pattern, meaning_vi)
