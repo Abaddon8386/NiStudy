@@ -2,8 +2,8 @@
 // Kết quả: ok | A (gần chắc sai) | B (số đếm / mơ hồ, cần người xem) | C (không tra được).
 import { decode } from './xml.mjs';
 
-const KANJI_RUN = /[㐀-䶿一-鿿豈-﫿々〆ヶ]+$/u;
-const KANJI = /[㐀-䶿一-鿿豈-﫿々〆ヶ]/u;
+const KANJI_RUN = /[\p{Script=Han}々〆ヶ]+$/u;
+const KANJI = /[\p{Script=Han}々〆ヶ]/u;
 const KANA_HEAD = /^[぀-ヿー]*/u;
 
 export const k2h = (s) => s.replace(/[ァ-ヶ]/g, (c) => String.fromCharCode(c.charCodeAt(0) - 0x60));
@@ -249,7 +249,7 @@ export function checkRuby(str, ctx) {
 /** Duyệt mọi chuỗi trong JSON có dạng ruby; trả [{ path, text }]. */
 export function collectRubyStrings(value, path = '', out = []) {
   if (typeof value === 'string') {
-    if (/[㐀-䶿一-鿿豈-﫿々]\[[^\]]+\]/u.test(value)) out.push({ path, text: value });
+    if (/[\p{Script=Han}々]\[[^\]]+\]/u.test(value)) out.push({ path, text: value });
   } else if (Array.isArray(value)) value.forEach((v, i) => collectRubyStrings(v, `${path}[${i}]`, out));
   else if (value && typeof value === 'object') for (const [k, v] of Object.entries(value)) collectRubyStrings(v, path ? `${path}.${k}` : k, out);
   return out;
