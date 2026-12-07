@@ -109,6 +109,9 @@ const TANOS_FIX = {
   'うそ|うそ': ['嘘', 'うそ'], // tanos ghi kana; không fix thì ra 1390120 (rái cá)
   'かっこう|かっこう': ['格好', 'かっこう'], // tanos ghi kana; không fix thì ra 1206270 (chim cu cu)
   'より、ほう|より、ほう': [['より', 'より'], ['方', 'ほう']], // nhiều cặp (word, reading)
+  'はし|はし': ['箸', 'はし'], // tanos ghi kana; không fix thì ra 1565560 (mỏ chim 嘴)
+  '明い|あかるい': ['明るい', 'あかるい'], // tanos dùng cách viết hiếm; cùng mục 1532350
+  '終る|おわる': ['終わる', 'おわる'], // okurigana cũ; cùng mục 1589600
 };
 // Chọn tay mục JMdict khi nhiều ứng viên cùng độ ưu tiên: "wRaw|rRaw" -> ent_seq
 const TANOS_PICK = { 'はく|はく': 1607260, 'なる|なる': 1375610}; // はく=履く/穿く (mặc đồ phần dưới); なる=成る/為る (trở thành)

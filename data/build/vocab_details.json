@@ -9120,6 +9120,16 @@
     "tatoeba_id": null
   },
   {
+    "card_id": "vocab:1476410",
+    "jmdict_seq": 1476410,
+    "word": "箸",
+    "reading": "はし",
+    "meaning_vi": "đũa",
+    "example_ja": null,
+    "example_vi": null,
+    "tatoeba_id": null
+  },
+  {
     "card_id": "vocab:1476430",
     "jmdict_seq": 1476430,
     "word": "はず",
@@ -10272,7 +10282,7 @@
   {
     "card_id": "vocab:1532350",
     "jmdict_seq": 1532350,
-    "word": "明い",
+    "word": "明るい",
     "reading": "あかるい",
     "meaning_vi": "sáng; sáng sủa; vui vẻ",
     "example_ja": null,
@@ -11075,16 +11085,6 @@
     "word": "腕",
     "reading": "うで",
     "meaning_vi": "cánh tay; tài năng; kỹ năng",
-    "example_ja": null,
-    "example_vi": null,
-    "tatoeba_id": null
-  },
-  {
-    "card_id": "vocab:1565560",
-    "jmdict_seq": 1565560,
-    "word": "はし",
-    "reading": "はし",
-    "meaning_vi": "mỏ (chim)",
     "example_ja": null,
     "example_vi": null,
     "tatoeba_id": null
@@ -11902,7 +11902,7 @@
   {
     "card_id": "vocab:1589600",
     "jmdict_seq": 1589600,
-    "word": "終る",
+    "word": "終わる",
     "reading": "おわる",
     "meaning_vi": "kết thúc; xong",
     "example_ja": null,
