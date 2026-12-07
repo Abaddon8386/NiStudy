@@ -667,632 +667,632 @@ vocab:1444680,N5,渡る,わたる,băng qua; đi qua,,"duyệt theo ủy quyền
 vocab:1151260,N5,悪い,わるい,xấu; tệ,,"duyệt theo ủy quyền tác giả 07/12/2026, chưa người bản ngữ soát",duyet
 vocab:1013190,N5,より,より,"hơn (so sánh); từ (mốc thời gian, nơi chốn)",,"duyệt theo ủy quyền tác giả 07/12/2026, chưa người bản ngữ soát",duyet
 vocab:1516930,N5,方,ほう,phía; bên; hướng (dùng để so sánh),,"duyệt theo ủy quyền tác giả 07/12/2026, chưa người bản ngữ soát",duyet
-vocab:1000590,N4,あんな,あんな,như thế kia; như vậy (chỉ vật xa),,"nháp tự động, chờ tác giả duyệt",nhap
-vocab:1000940,N4,いらっしゃる,いらっしゃる,đi; đến; ở (kính ngữ),kính ngữ,"nháp tự động, chờ tác giả duyệt",nhap
-vocab:1001090,N4,うん,うん,ừ; ừm,,"nháp tự động, chờ tác giả duyệt",nhap
-vocab:1001180,N4,おいでになる,おいでになる,đi; đến; ở (kính ngữ),kính ngữ,"nháp tự động, chờ tác giả duyệt",nhap
-vocab:1001640,N4,おかげ,おかげ,nhờ có; nhờ sự giúp đỡ,,"nháp tự động, chờ tác giả duyệt",nhap
-vocab:1001870,N4,お見舞い,おみまい,thăm người ốm; lời hỏi thăm,,"nháp tự động, chờ tác giả duyệt",nhap
-vocab:1002170,N4,お嬢さん,おじょうさん,con gái (của người khác); cô gái trẻ,,"nháp tự động, chờ tác giả duyệt",nhap
-vocab:1002400,N4,お宅,おたく,nhà (của quý vị); quý gia đình,,"nháp tự động, chờ tác giả duyệt",nhap
-vocab:1002500,N4,お土産,おみやげ,quà lưu niệm; quà mang về,,"nháp tự động, chờ tác giả duyệt",nhap
-vocab:1003430,N4,きっと,きっと,chắc chắn; nhất định,,"nháp tự động, chờ tác giả duyệt",nhap
-vocab:1004310,N4,こう,こう,như thế này; thế này,,"nháp tự động, chờ tác giả duyệt",nhap
-vocab:1004690,N4,このあいだ,このあいだ,hôm nọ; gần đây,,"nháp tự động, chờ tác giả duyệt",nhap
-vocab:1004710,N4,このごろ,このごろ,dạo này; gần đây,,"nháp tự động, chờ tác giả duyệt",nhap
-vocab:1004790,N4,これから,これから,từ nay về sau; từ giờ,,"nháp tự động, chờ tác giả duyệt",nhap
-vocab:1005180,N4,さっき,さっき,lúc nãy; vừa nãy,,"nháp tự động, chờ tác giả duyệt",nhap
-vocab:1006110,N4,すっかり,すっかり,hoàn toàn; hết cả,,"nháp tự động, chờ tác giả duyệt",nhap
-vocab:1006140,N4,すっと,すっと,nhanh gọn; thẳng; nhẹ nhõm,,"nháp tự động, chờ tác giả duyệt",nhap
-vocab:1006280,N4,すると,すると,thế thì; vậy thì; rồi thì,,"nháp tự động, chờ tác giả duyệt",nhap
-vocab:1006610,N4,そう,そう,có vẻ; trông như (hậu tố 〜そう),"trạng thái ambiguous; đây là 〜そう (có vẻ), khác そう 'vậy/thế'; tác giả soát","nháp tự động, chờ tác giả duyệt",nhap
-vocab:1007000,N4,それで,それで,vì thế; do đó; thế rồi,,"nháp tự động, chờ tác giả duyệt",nhap
-vocab:1007040,N4,それに,それに,hơn nữa; thêm vào đó,,"nháp tự động, chờ tác giả duyệt",nhap
-vocab:1007060,N4,それほど,それほど,đến mức đó; đến thế,,"nháp tự động, chờ tác giả duyệt",nhap
-vocab:1007130,N4,そんな,そんな,như thế; loại như thế,,"nháp tự động, chờ tác giả duyệt",nhap
-vocab:1007310,N4,だから,だから,vì vậy; cho nên,,"nháp tự động, chờ tác giả duyệt",nhap
-vocab:1007560,N4,ちっとも,ちっとも,(không) chút nào,dùng với phủ định,"nháp tự động, chờ tác giả duyệt",nhap
-vocab:1007660,N4,ちゃん,ちゃん,"hậu tố gọi thân mật (cho trẻ em, người quen)",,"nháp tự động, chờ tác giả duyệt",nhap
-vocab:1009320,N4,どんどん,どんどん,liên tục; nhanh chóng; ngày càng,,"nháp tự động, chờ tác giả duyệt",nhap
-vocab:1010150,N4,はっきり,はっきり,rõ ràng; dứt khoát,,"nháp tự động, chờ tác giả duyệt",nhap
-vocab:1012500,N4,もし,もし,nếu; giả sử,,"nháp tự động, chờ tác giả duyệt",nhap
-vocab:1012800,N4,やっと,やっと,cuối cùng thì; mãi mới; vừa đủ,,"nháp tự động, chờ tác giả duyệt",nhap
-vocab:1012810,N4,やっぱり,やっぱり,quả nhiên; rốt cuộc; cũng vậy,dạng nói thân mật của やはり,"nháp tự động, chờ tác giả duyệt",nhap
-vocab:1015220,N4,アクセサリー,アクセサリー,phụ kiện; đồ trang sức,,"nháp tự động, chờ tác giả duyệt",nhap
-vocab:1015840,N4,アジア,アジア,châu Á,,"nháp tự động, chờ tác giả duyệt",nhap
-vocab:1017330,N4,アナウンサー,アナウンサー,phát thanh viên; người dẫn chương trình,,"nháp tự động, chờ tác giả duyệt",nhap
-vocab:1019280,N4,アルコール,アルコール,cồn; đồ uống có cồn,,"nháp tự động, chờ tác giả duyệt",nhap
-vocab:1019420,N4,アルバイト,アルバイト,việc làm thêm; người làm thêm,từ mượn tiếng Đức (Arbeit),"nháp tự động, chờ tác giả duyệt",nhap
-vocab:1028580,N4,エスカレーター,エスカレーター,thang cuốn,,"nháp tự động, chờ tác giả duyệt",nhap
-vocab:1032030,N4,オートバイ,オートバイ,xe máy; xe mô tô,,"nháp tự động, chờ tác giả duyệt",nhap
-vocab:1036290,N4,カーテン,カーテン,rèm cửa,,"nháp tự động, chờ tác giả duyệt",nhap
-vocab:1040060,N4,ガス,ガス,ga; khí đốt; khí,,"nháp tự động, chờ tác giả duyệt",nhap
-vocab:1040250,N4,ガソリン,ガソリン,xăng,,"nháp tự động, chờ tác giả duyệt",nhap
-vocab:1040260,N4,ガソリンスタンド,ガソリンスタンド,trạm xăng,,"nháp tự động, chờ tác giả duyệt",nhap
-vocab:1040380,N4,ガラス,ガラス,kính; thủy tinh,,"nháp tự động, chờ tác giả duyệt",nhap
-vocab:1047860,N4,ケーキ,ケーキ,bánh ngọt; bánh kem,,"nháp tự động, chờ tác giả duyệt",nhap
-vocab:1051970,N4,コンサート,コンサート,buổi hòa nhạc,,"nháp tự động, chờ tác giả duyệt",nhap
-vocab:1053350,N4,コンピュータ,コンピュータ,máy tính,,"nháp tự động, chờ tác giả duyệt",nhap
-vocab:1057850,N4,サラダ,サラダ,salad,,"nháp tự động, chờ tác giả duyệt",nhap
-vocab:1058480,N4,サンダル,サンダル,dép xăng đan,,"nháp tự động, chờ tác giả duyệt",nhap
-vocab:1058580,N4,サンドイッチ,サンドイッチ,bánh sandwich,,"nháp tự động, chờ tác giả duyệt",nhap
-vocab:1065680,N4,ジャム,ジャム,mứt,,"nháp tự động, chờ tác giả duyệt",nhap
-vocab:1066680,N4,スーツ,スーツ,bộ com-lê; bộ vest,,"nháp tự động, chờ tác giả duyệt",nhap
-vocab:1066690,N4,スーツケース,スーツケース,va li,,"nháp tự động, chờ tác giả duyệt",nhap
-vocab:1068550,N4,スクリーン,スクリーン,màn hình chiếu; màn ảnh,,"nháp tự động, chờ tác giả duyệt",nhap
-vocab:1070280,N4,ステーキ,ステーキ,bít tết,,"nháp tự động, chờ tác giả duyệt",nhap
-vocab:1070650,N4,ステレオ,ステレオ,dàn âm thanh stereo; âm thanh nổi,,"nháp tự động, chờ tác giả duyệt",nhap
-vocab:1075500,N4,ソフト,ソフト,phần mềm; mềm,,"nháp tự động, chờ tác giả duyệt",nhap
-vocab:1075940,N4,タイプ,タイプ,kiểu; loại; típ người,,"nháp tự động, chờ tác giả duyệt",nhap
-vocab:1077550,N4,チェック,チェック,kiểm tra; họa tiết caro; đánh dấu kiểm,,"nháp tự động, chờ tác giả duyệt",nhap
-vocab:1079290,N4,テキスト,テキスト,sách giáo khoa; văn bản,,"nháp tự động, chờ tác giả duyệt",nhap
-vocab:1080000,N4,テニス,テニス,quần vợt; tennis,,"nháp tự động, chờ tác giả duyệt",nhap
-vocab:1096770,N4,ハンドバッグ,ハンドバッグ,túi xách tay,,"nháp tự động, chờ tác giả duyệt",nhap
-vocab:1100810,N4,パート,パート,việc làm bán thời gian; người làm bán thời gian,,"nháp tự động, chờ tác giả duyệt",nhap
-vocab:1101570,N4,パソコン,パソコン,máy tính cá nhân; máy vi tính,,"nháp tự động, chờ tác giả duyệt",nhap
-vocab:1106010,N4,ビル,ビル,tòa nhà cao tầng,,"nháp tự động, chờ tác giả duyệt",nhap
-vocab:1106400,N4,ピアノ,ピアノ,đàn piano,,"nháp tự động, chờ tác giả duyệt",nhap
-vocab:1108180,N4,ファックス,ファックス,fax,,"nháp tự động, chờ tác giả duyệt",nhap
-vocab:1116840,N4,プレゼント,プレゼント,quà; tặng quà,,"nháp tự động, chờ tác giả duyệt",nhap
-vocab:1120010,N4,ベル,ベル,chuông,,"nháp tự động, chờ tác giả duyệt",nhap
-vocab:1145130,N4,レジ,レジ,quầy thu ngân; máy tính tiền,,"nháp tự động, chờ tác giả duyệt",nhap
-vocab:1145990,N4,レポート,レポート,báo cáo; bài báo cáo,,"nháp tự động, chờ tác giả duyệt",nhap
-vocab:1148520,N4,ワープロ,ワープロ,máy xử lý văn bản,,"nháp tự động, chờ tác giả duyệt",nhap
-vocab:1149830,N4,アメリカ,アメリカ,Mỹ; nước Mỹ,,"nháp tự động, chờ tác giả duyệt",nhap
-vocab:1151120,N4,あいさつ,あいさつ,chào hỏi; lời chào; bài phát biểu ngắn,,"nháp tự động, chờ tác giả duyệt",nhap
-vocab:1153890,N4,安心,あんしん,yên tâm; an tâm,,"nháp tự động, chờ tác giả duyệt",nhap
-vocab:1153930,N4,安全,あんぜん,an toàn,,"nháp tự động, chờ tác giả duyệt",nhap
-vocab:1154860,N4,案内,あんない,hướng dẫn; dẫn đường; thông báo,,"nháp tự động, chờ tác giả duyệt",nhap
-vocab:1155060,N4,以下,いか,từ … trở xuống; không quá; sau đây,gồm cả mốc,"nháp tự động, chờ tác giả duyệt",nhap
-vocab:1155090,N4,以外,いがい,ngoài ra; ngoại trừ,,"nháp tự động, chờ tác giả duyệt",nhap
-vocab:1155120,N4,以上,いじょう,từ … trở lên; hơn; những điều nêu trên,gồm cả mốc (18歳以上 = từ 18 tuổi trở lên),"nháp tự động, chờ tác giả duyệt",nhap
-vocab:1155180,N4,以内,いない,trong vòng; trong phạm vi,,"nháp tự động, chờ tác giả duyệt",nhap
-vocab:1156530,N4,意見,いけん,ý kiến; lời khuyên răn,,"nháp tự động, chờ tác giả duyệt",nhap
-vocab:1157080,N4,為,ため,để; vì (mục đích); do (lý do); lợi ích,thường viết kana; xuất hiện trong mẫu 〜ために,"nháp tự động, chờ tác giả duyệt",nhap
-vocab:1157090,N4,なさる,なさる,làm (kính ngữ),kính ngữ của する,"nháp tự động, chờ tác giả duyệt",nhap
-vocab:1158210,N4,移る,うつる,chuyển (đến nơi khác); dọn đi; lây,,"nháp tự động, chờ tác giả duyệt",nhap
-vocab:1159810,N4,医学,いがく,y học,,"nháp tự động, chờ tác giả duyệt",nhap
-vocab:1160570,N4,育てる,そだてる,nuôi; nuôi dạy; đào tạo,,"nháp tự động, chờ tác giả duyệt",nhap
-vocab:1164010,N4,一生懸命,いっしょうけんめい,hết sức; chăm chỉ; hết mình,,"nháp tự động, chờ tác giả duyệt",nhap
-vocab:1165670,N4,いっぱい,いっぱい,đầy; nhiều; một cốc (chén),,"nháp tự động, chờ tác giả duyệt",nhap
-vocab:1169340,N4,引っ越す,ひっこす,chuyển nhà,,"nháp tự động, chờ tác giả duyệt",nhap
-vocab:1172230,N4,うかがう,うかがう,hỏi; đến thăm; nghe (khiêm nhường ngữ),"khiêm nhường ngữ; JMdict liệt kê nghĩa 伺う khác (nhìn trộm, rình cơ hội) nên chỉ chọn nghĩa thường dùng ở N4","nháp tự động, chờ tác giả duyệt",nhap
-vocab:1172400,N4,嘘,うそ,lời nói dối; điều sai sự thật,nói dối = 嘘をつく,"nháp tự động, chờ tác giả duyệt",nhap
-vocab:1172660,N4,運ぶ,はこぶ,mang; vận chuyển; (công việc) tiến triển,,"nháp tự động, chờ tác giả duyệt",nhap
-vocab:1172830,N4,運転,うんてん,lái (xe); vận hành,,"nháp tự động, chờ tác giả duyệt",nhap
-vocab:1172870,N4,運転手,うんてんしゅ,tài xế,,"nháp tự động, chờ tác giả duyệt",nhap
-vocab:1172910,N4,運動,うんどう,vận động; tập thể dục; phong trào,,"nháp tự động, chờ tác giả duyệt",nhap
-vocab:1173100,N4,雲,くも,mây,,"nháp tự động, chờ tác giả duyệt",nhap
-vocab:1177820,N4,遠く,とおく,nơi xa; xa xôi; từ xa,,"nháp tự động, chờ tác giả duyệt",nhap
-vocab:1178450,N4,遠慮,えんりょ,giữ ý; khách sáo; kiềm chế (không làm),,"nháp tự động, chờ tác giả duyệt",nhap
-vocab:1179005,N4,汚れる,よごれる,bị bẩn; dơ,,"nháp tự động, chờ tác giả duyệt",nhap
-vocab:1182620,N4,億,おく,trăm triệu,,"nháp tự động, chờ tác giả duyệt",nhap
-vocab:1182710,N4,屋上,おくじょう,sân thượng; mái nhà,,"nháp tự động, chờ tác giả duyệt",nhap
-vocab:1184160,N4,下る,さがる,đi xuống; (giá) giảm; lùi lại,chữ 下る thường đọc くだる; さがる thường viết 下がる; tác giả soát,"nháp tự động, chờ tác giả duyệt",nhap
-vocab:1184170,N4,下げる,さげる,hạ xuống; giảm; treo (tha động từ),,"nháp tự động, chờ tác giả duyệt",nhap
-vocab:1184280,N4,くださる,くださる,cho (kính ngữ); (ai đó) làm giúp,kính ngữ,"nháp tự động, chờ tác giả duyệt",nhap
-vocab:1185290,N4,下宿,げしゅく,nhà trọ; ở trọ,,"nháp tự động, chờ tác giả duyệt",nhap
-vocab:1185930,N4,下着,したぎ,đồ lót,,"nháp tự động, chờ tác giả duyệt",nhap
-vocab:1190860,N4,おかしい,おかしい,buồn cười; lạ; kỳ quặc,,"nháp tự động, chờ tác giả duyệt",nhap
-vocab:1192420,N4,家内,かない,vợ (của tôi); trong nhà,khiêm nhường khi nói về vợ mình,"nháp tự động, chờ tác giả duyệt",nhap
-vocab:1192700,N4,科学,かがく,khoa học,,"nháp tự động, chờ tác giả duyệt",nhap
-vocab:1193610,N4,火,ひ,lửa,,"nháp tự động, chờ tác giả duyệt",nhap
-vocab:1193950,N4,火事,かじ,hỏa hoạn; đám cháy,,"nháp tự động, chờ tác giả duyệt",nhap
-vocab:1194660,N4,花見,はなみ,ngắm hoa (anh đào),,"nháp tự động, chờ tác giả duyệt",nhap
-vocab:1195140,N4,いじめる,いじめる,bắt nạt; trêu chọc; hành hạ,,"nháp tự động, chờ tác giả duyệt",nhap
-vocab:1195840,N4,課長,かちょう,trưởng phòng,,"nháp tự động, chờ tác giả duyệt",nhap
-vocab:1195970,N4,過ぎる,すぎる,đi qua; trôi qua (thời gian); quá (mức),cũng là hậu tố 〜すぎる ('quá…'),"nháp tự động, chờ tác giả duyệt",nhap
-vocab:1198360,N4,会議,かいぎ,cuộc họp; hội nghị,,"nháp tự động, chờ tác giả duyệt",nhap
-vocab:1198380,N4,会議室,かいぎしつ,phòng họp,,"nháp tự động, chờ tác giả duyệt",nhap
-vocab:1198660,N4,会場,かいじょう,hội trường; địa điểm tổ chức,,"nháp tự động, chờ tác giả duyệt",nhap
-vocab:1198880,N4,会話,かいわ,hội thoại; trò chuyện,,"nháp tự động, chờ tác giả duyệt",nhap
-vocab:1199890,N4,壊す,こわす,làm hỏng; đập vỡ; phá (tha động từ),,"nháp tự động, chờ tác giả duyệt",nhap
-vocab:1199900,N4,壊れる,こわれる,(bị) hỏng; (bị) vỡ (tự động từ),,"nháp tự động, chờ tác giả duyệt",nhap
-vocab:1200220,N4,けが,けが,vết thương; bị thương,,"nháp tự động, chờ tác giả duyệt",nhap
-vocab:1201280,N4,海岸,かいがん,bờ biển,,"nháp tự động, chờ tác giả duyệt",nhap
-vocab:1202440,N4,開く,ひらく,mở; nở (hoa); khai mạc,đọc ひらく (khác あく ở N5),"nháp tự động, chờ tác giả duyệt",nhap
-vocab:1207250,N4,楽しみ,たのしみ,niềm vui; sự mong chờ; thú vui,,"nháp tự động, chờ tác giả duyệt",nhap
-vocab:1207270,N4,楽む,たのしむ,thưởng thức; vui thích; mong đợi,chữ 楽む là cách viết lạ; thường viết 楽しむ,"nháp tự động, chờ tác giả duyệt",nhap
-vocab:1208020,N4,割れる,われる,vỡ; nứt; (ý kiến) chia rẽ,,"nháp tự động, chờ tác giả duyệt",nhap
-vocab:1208640,N4,滑る,すべる,trượt; lướt; trơn,,"nháp tự động, chờ tác giả duyệt",nhap
-vocab:1209240,N4,噛む,かむ,cắn; nhai,,"nháp tự động, chờ tác giả duyệt",nhap
-vocab:1209650,N4,乾く,かわく,khô; khô ráo,,"nháp tự động, chờ tác giả duyệt",nhap
-vocab:1212670,N4,慣れる,なれる,quen; quen với,,"nháp tự động, chờ tác giả duyệt",nhap
-vocab:1213870,N4,看護婦,かんごふ,nữ y tá,từ cũ; hiện nay thường dùng 看護師,"nháp tự động, chờ tác giả duyệt",nhap
-vocab:1214330,N4,簡単,かんたん,đơn giản; dễ; ngắn gọn,,"nháp tự động, chờ tác giả duyệt",nhap
-vocab:1215230,N4,間,あいだ,khoảng giữa; trong lúc; khoảng cách,,"nháp tự động, chờ tác giả duyệt",nhap
-vocab:1215260,N4,間に合う,まにあう,kịp; đủ dùng,,"nháp tự động, chờ tác giả duyệt",nhap
-vocab:1215330,N4,間違える,まちがえる,nhầm; làm sai; nhầm lẫn,,"nháp tự động, chờ tác giả duyệt",nhap
-vocab:1215810,N4,関係,かんけい,quan hệ; liên quan; mối liên hệ,,"nháp tự động, chờ tác giả duyệt",nhap
-vocab:1217070,N4,おもちゃ,おもちゃ,đồ chơi,,"nháp tự động, chờ tác giả duyệt",nhap
-vocab:1218560,N4,危険,きけん,nguy hiểm,,"nháp tự động, chờ tác giả duyệt",nhap
-vocab:1218760,N4,喜ぶ,よろこぶ,vui mừng; mừng,,"nháp tự động, chờ tác giả duyệt",nhap
-vocab:1219510,N4,うれしい,うれしい,vui; vui mừng,,"nháp tự động, chờ tác giả duyệt",nhap
-vocab:1219680,N4,寄る,よる,ghé qua; lại gần; tụ tập,,"nháp tự động, chờ tác giả duyệt",nhap
-vocab:1220800,N4,機会,きかい,cơ hội; dịp,,"nháp tự động, chờ tác giả duyệt",nhap
-vocab:1221250,N4,帰り,かえり,sự trở về; lúc về,,"nháp tự động, chờ tác giả duyệt",nhap
-vocab:1221520,N4,気,き,tâm trí; tinh thần; ý định,,"nháp tự động, chờ tác giả duyệt",nhap
-vocab:1222590,N4,気分,きぶん,tâm trạng; cảm giác,,"nháp tự động, chờ tác giả duyệt",nhap
-vocab:1222700,N4,汽車,きしゃ,tàu hỏa; tàu hơi nước,,"nháp tự động, chờ tác giả duyệt",nhap
-vocab:1222770,N4,祈る,いのる,cầu nguyện; mong ước,,"nháp tự động, chờ tác giả duyệt",nhap
-vocab:1222840,N4,季節,きせつ,mùa; mùa trong năm,,"nháp tự động, chờ tác giả duyệt",nhap
-vocab:1223021,N4,規則,きそく,quy tắc; quy định,,"nháp tự động, chờ tác giả duyệt",nhap
-vocab:1223660,N4,起す,おこす,đánh thức; dựng dậy; gây ra,thường viết 起こす,"nháp tự động, chờ tác giả duyệt",nhap
-vocab:1224880,N4,よろしい,よろしい,được; tốt; được thôi (lịch sự),,"nháp tự động, chờ tác giả duyệt",nhap
-vocab:1225130,N4,技術,ぎじゅつ,kỹ thuật; công nghệ,,"nháp tự động, chờ tác giả duyệt",nhap
-vocab:1226360,N4,びっくり,びっくり,ngạc nhiên; giật mình; hết hồn,,"nháp tự động, chờ tác giả duyệt",nhap
-vocab:1226630,N4,客,きゃく,khách; khách hàng,,"nháp tự động, chờ tác giả duyệt",nhap
-vocab:1227370,N4,久しぶり,ひさしぶり,lâu rồi mới; lâu ngày không gặp,,"nháp tự động, chờ tác giả duyệt",nhap
-vocab:1228560,N4,急,きゅう,đột ngột; gấp; dốc,,"nháp tự động, chờ tác giả duyệt",nhap
-vocab:1228650,N4,急ぐ,いそぐ,vội; khẩn trương,,"nháp tự động, chờ tác giả duyệt",nhap
-vocab:1228690,N4,急行,きゅうこう,tàu nhanh; đi gấp,,"nháp tự động, chờ tác giả duyệt",nhap
-vocab:1229840,N4,泣く,なく,khóc,,"nháp tự động, chờ tác giả duyệt",nhap
-vocab:1234140,N4,競争,きょうそう,cạnh tranh; thi đua,,"nháp tự động, chờ tác giả duyệt",nhap
-vocab:1236950,N4,教育,きょういく,giáo dục; đào tạo,,"nháp tự động, chờ tác giả duyệt",nhap
-vocab:1237030,N4,教会,きょうかい,nhà thờ,,"nháp tự động, chờ tác giả duyệt",nhap
-vocab:1238410,N4,興味,きょうみ,hứng thú; sự quan tâm,,"nháp tự động, chờ tác giả duyệt",nhap
-vocab:1238550,N4,鏡,かがみ,gương,,"nháp tự động, chờ tác giả duyệt",nhap
-vocab:1238680,N4,驚く,おどろく,ngạc nhiên; giật mình,,"nháp tự động, chờ tác giả duyệt",nhap
-vocab:1238840,N4,おっしゃる,おっしゃる,nói (kính ngữ),kính ngữ,"nháp tự động, chờ tác giả duyệt",nhap
-vocab:1242350,N4,近所,きんじょ,khu vực lân cận; hàng xóm,,"nháp tự động, chờ tác giả duyệt",nhap
-vocab:1244310,N4,苦い,にがい,đắng; cay đắng,,"nháp tự động, chờ tác giả duyệt",nhap
-vocab:1245470,N4,空気,くうき,không khí; bầu không khí,,"nháp tự động, chờ tác giả duyệt",nhap
-vocab:1245570,N4,空港,くうこう,sân bay,,"nháp tự động, chờ tác giả duyệt",nhap
-vocab:1246440,N4,隅,すみ,góc; xó,,"nháp tự động, chờ tác giả duyệt",nhap
-vocab:1247250,N4,君,きみ,cậu; bạn (cách gọi thân mật),,"nháp tự động, chờ tác giả duyệt",nhap
-vocab:1247260,N4,君,くん,-kun (hậu tố gọi nam giới hoặc người ít tuổi hơn),,"nháp tự động, chờ tác giả duyệt",nhap
-vocab:1250220,N4,形,かたち,hình dạng; hình thức; dáng vẻ,,"nháp tự động, chờ tác giả duyệt",nhap
-vocab:1250870,N4,景色,けしき,phong cảnh; cảnh quan,,"nháp tự động, chờ tác giả duyệt",nhap
-vocab:1251270,N4,経験,けいけん,kinh nghiệm; trải nghiệm,,"nháp tự động, chờ tác giả duyệt",nhap
-vocab:1251320,N4,経済,けいざい,kinh tế; tài chính,,"nháp tự động, chờ tác giả duyệt",nhap
-vocab:1252090,N4,計画,けいかく,kế hoạch; dự án,,"nháp tự động, chờ tác giả duyệt",nhap
-vocab:1252390,N4,警察,けいさつ,cảnh sát; đồn cảnh sát,,"nháp tự động, chờ tác giả duyệt",nhap
-vocab:1253190,N4,迎える,むかえる,đón; chào đón; đón nhận,,"nháp tự động, chờ tác giả duyệt",nhap
-vocab:1254130,N4,決して,けっして,tuyệt đối (không); không bao giờ,,"nháp tự động, chờ tác giả duyệt",nhap
-vocab:1254180,N4,決める,きめる,quyết định; chọn; định,,"nháp tự động, chờ tác giả duyệt",nhap
-vocab:1255060,N4,血,ち,máu; huyết thống,,"nháp tự động, chờ tác giả duyệt",nhap
-vocab:1257040,N4,けんか,けんか,cãi nhau; đánh nhau; cuộc ẩu đả,,"nháp tự động, chờ tác giả duyệt",nhap
-vocab:1257110,N4,固い,かたい,cứng; rắn; chắc,,"nháp tự động, chờ tác giả duyệt",nhap
-vocab:1257330,N4,建てる,たてる,xây; xây dựng,,"nháp tự động, chờ tác giả duyệt",nhap
-vocab:1258520,N4,研究,けんきゅう,nghiên cứu,,"nháp tự động, chờ tác giả duyệt",nhap
-vocab:1258570,N4,研究室,けんきゅうしつ,phòng nghiên cứu; phòng thí nghiệm,,"nháp tự động, chờ tác giả duyệt",nhap
-vocab:1258710,N4,絹,きぬ,lụa; tơ,,"nháp tự động, chờ tác giả duyệt",nhap
-vocab:1259140,N4,見える,みえる,thấy được; có thể nhìn thấy; trông có vẻ,,"nháp tự động, chờ tác giả duyệt",nhap
-vocab:1260000,N4,見物,けんぶつ,tham quan; xem; ngắm,,"nháp tự động, chờ tác giả duyệt",nhap
-vocab:1261190,N4,原因,げんいん,nguyên nhân,,"nháp tự động, chờ tác giả duyệt",nhap
-vocab:1262530,N4,厳しい,きびしい,nghiêm khắc; khắc nghiệt; gay gắt,,"nháp tự động, chờ tác giả duyệt",nhap
-vocab:1267180,N4,故障,こしょう,hỏng; sự cố; trục trặc,,"nháp tự động, chờ tác giả duyệt",nhap
-vocab:1267280,N4,湖,みずうみ,hồ,,"nháp tự động, chờ tác giả duyệt",nhap
-vocab:1269130,N4,くれる,くれる,cho (tôi); làm giúp (tôi),,"nháp tự động, chờ tác giả duyệt",nhap
-vocab:1270390,N4,御主人,ごしゅじん,chồng (của người khác),kính ngữ khi nói về chồng người khác,"nháp tự động, chờ tác giả duyệt",nhap
-vocab:1270550,N4,おつり,おつり,tiền thối; tiền thừa,,"nháp tự động, chờ tác giả duyệt",nhap
-vocab:1270810,N4,お礼,おれい,lời cảm ơn; sự cảm tạ,,"nháp tự động, chờ tác giả duyệt",nhap
-vocab:1272280,N4,交通,こうつう,giao thông,,"nháp tự động, chờ tác giả duyệt",nhap
-vocab:1272780,N4,光,ひかり,ánh sáng; tia sáng; hy vọng,,"nháp tự động, chờ tác giả duyệt",nhap
-vocab:1272820,N4,光る,ひかる,sáng; tỏa sáng; lấp lánh,,"nháp tự động, chờ tác giả duyệt",nhap
-vocab:1274820,N4,公務員,こうむいん,công chức; viên chức nhà nước,,"nháp tự động, chờ tác giả duyệt",nhap
-vocab:1278040,N4,工業,こうぎょう,công nghiệp,,"nháp tự động, chờ tác giả duyệt",nhap
-vocab:1279590,N4,校長,こうちょう,hiệu trưởng,,"nháp tự động, chờ tác giả duyệt",nhap
-vocab:1279680,N4,かまう,かまう,bận tâm; để ý; chăm sóc,かまいません = không sao,"nháp tự động, chờ tác giả duyệt",nhap
-vocab:1279990,N4,港,みなと,cảng,,"nháp tự động, chờ tác giả duyệt",nhap
-vocab:1281020,N4,考える,かんがえる,nghĩ; suy nghĩ; xem xét,,"nháp tự động, chờ tác giả duyệt",nhap
-vocab:1282260,N4,講義,こうぎ,bài giảng,,"nháp tự động, chờ tác giả duyệt",nhap
-vocab:1282340,N4,講堂,こうどう,giảng đường; hội trường,,"nháp tự động, chờ tác giả duyệt",nhap
-vocab:1282490,N4,郊外,こうがい,ngoại ô,,"nháp tự động, chờ tác giả duyệt",nhap
-vocab:1282770,N4,降り出す,ふりだす,bắt đầu rơi (mưa/tuyết),,"nháp tự động, chờ tác giả duyệt",nhap
-vocab:1283500,N4,高校,こうこう,trường cấp ba; trung học phổ thông,,"nháp tự động, chờ tác giả duyệt",nhap
-vocab:1283510,N4,高校生,こうこうせい,học sinh cấp ba,,"nháp tự động, chờ tác giả duyệt",nhap
-vocab:1283860,N4,高等学校,こうとうがっこう,trường cấp ba; trung học phổ thông,,"nháp tự động, chờ tác giả duyệt",nhap
-vocab:1284430,N4,合う,あう,khớp; hợp; đúng,,"nháp tự động, chờ tác giả duyệt",nhap
-vocab:1286400,N4,国際,こくさい,quốc tế,,"nháp tự động, chờ tác giả duyệt",nhap
-vocab:1289370,N4,今度,こんど,lần này; lần sau; dạo gần đây,,"nháp tự động, chờ tác giả duyệt",nhap
-vocab:1289520,N4,今夜,こんや,tối nay,,"nháp tự động, chờ tác giả duyệt",nhap
-vocab:1291270,N4,差し上げる,さしあげる,biếu; tặng (khiêm nhường); nâng lên,khiêm nhường ngữ của あげる,"nháp tự động, chờ tác giả duyệt",nhap
-vocab:1291500,N4,砂,すな,cát,,"nháp tự động, chờ tác giả duyệt",nhap
-vocab:1293640,N4,さ来月,さらいげつ,tháng sau nữa,,"nháp tự động, chờ tác giả duyệt",nhap
-vocab:1293650,N4,さ来週,さらいしゅう,tuần sau nữa,,"nháp tự động, chờ tác giả duyệt",nhap
-vocab:1293780,N4,最近,さいきん,gần đây; dạo này,,"nháp tự động, chờ tác giả duyệt",nhap
-vocab:1293810,N4,最後,さいご,cuối cùng; sau cùng,,"nháp tự động, chờ tác giả duyệt",nhap
-vocab:1293990,N4,最初,さいしょ,đầu tiên; ban đầu,,"nháp tự động, chờ tác giả duyệt",nhap
-vocab:1294330,N4,妻,つま,vợ,trung tính; hay dùng khi nói về vợ mình,"nháp tự động, chờ tác giả duyệt",nhap
-vocab:1295070,N4,済む,すむ,xong; kết thúc; giải quyết xong,thường gặp trong mẫu 〜ないで済む,"nháp tự động, chờ tác giả duyệt",nhap
-vocab:1295530,N4,細かい,こまかい,nhỏ mịn; chi tiết; tỉ mỉ,,"nháp tự động, chờ tác giả duyệt",nhap
-vocab:1297110,N4,坂,さか,dốc; con dốc,,"nháp tự động, chờ tác giả duyệt",nhap
-vocab:1302070,N4,参る,まいる,đi; đến (khiêm nhường); chịu thua; bó tay,khiêm nhường ngữ của 行く/来る,"nháp tự động, chờ tác giả duyệt",nhap
-vocab:1303770,N4,産業,さんぎょう,công nghiệp; ngành nghề,,"nháp tự động, chờ tác giả duyệt",nhap
-vocab:1304420,N4,しばらく,しばらく,một lúc; một thời gian; tạm thời,,"nháp tự động, chờ tác giả duyệt",nhap
-vocab:1304510,N4,残る,のこる,còn lại; ở lại,,"nháp tự động, chờ tác giả duyệt",nhap
-vocab:1304680,N4,残念,ざんねん,đáng tiếc; tiếc nuối,,"nháp tự động, chờ tác giả duyệt",nhap
-vocab:1307550,N4,始める,はじめる,bắt đầu; mở (cửa hàng/kinh doanh),,"nháp tự động, chờ tác giả duyệt",nhap
-vocab:1307770,N4,子,こ,đứa trẻ; con,,"nháp tự động, chờ tác giả duyệt",nhap
-vocab:1308090,N4,市,し,thành phố,,"nháp tự động, chờ tác giả duyệt",nhap
-vocab:1308690,N4,市民,しみん,công dân; người dân thành phố,,"nháp tự động, chờ tác giả duyệt",nhap
-vocab:1309260,N4,思い出す,おもいだす,nhớ ra; nhớ lại,,"nháp tự động, chờ tác giả duyệt",nhap
-vocab:1309650,N4,指,ゆび,ngón tay; ngón chân,,"nháp tự động, chờ tác giả duyệt",nhap
-vocab:1310050,N4,指輪,ゆびわ,nhẫn,,"nháp tự động, chờ tác giả duyệt",nhap
-vocab:1310260,N4,支度,したく,chuẩn bị; sửa soạn,,"nháp tự động, chờ tác giả duyệt",nhap
-vocab:1310460,N4,うまい,うまい,giỏi; ngon; khéo,,"nháp tự động, chờ tác giả duyệt",nhap
-vocab:1310530,N4,枝,えだ,cành; nhánh,,"nháp tự động, chờ tác giả duyệt",nhap
-vocab:1310640,N4,止む,やむ,tạnh; ngừng; dứt,,"nháp tự động, chờ tác giả duyệt",nhap
-vocab:1310670,N4,止める,とめる,dừng; tắt (máy); đỗ (xe),đọc とめる; khác 止める (やめる) ở dòng sau,"nháp tự động, chờ tác giả duyệt",nhap
-vocab:1310680,N4,止める,やめる,bỏ; thôi; hủy; từ bỏ,đọc やめる; khác 止める (とめる),"nháp tự động, chờ tác giả duyệt",nhap
-vocab:1311450,N4,糸,いと,sợi chỉ; sợi dây,,"nháp tự động, chờ tác giả duyệt",nhap
-vocab:1312350,N4,試験,しけん,kỳ thi; cuộc kiểm tra; thí nghiệm,,"nháp tự động, chờ tác giả duyệt",nhap
-vocab:1312420,N4,試合,しあい,trận đấu; cuộc thi đấu,,"nháp tự động, chờ tác giả duyệt",nhap
-vocab:1313080,N4,歯医者,はいしゃ,nha sĩ,,"nháp tự động, chờ tác giả duyệt",nhap
-vocab:1313580,N4,こと,こと,việc; điều; chuyện,danh từ hình thức; thường viết kana; xuất hiện trong nhiều mẫu ngữ pháp,"nháp tự động, chờ tác giả duyệt",nhap
-vocab:1313850,N4,事故,じこ,tai nạn; sự cố,,"nháp tự động, chờ tác giả duyệt",nhap
-vocab:1314400,N4,事務所,じむしょ,văn phòng,,"nháp tự động, chờ tác giả duyệt",nhap
-vocab:1314600,N4,似る,にる,giống; giống như,,"nháp tự động, chờ tác giả duyệt",nhap
-vocab:1315130,N4,字,じ,chữ; chữ viết; nét chữ,,"nháp tự động, chờ tác giả duyệt",nhap
-vocab:1315240,N4,寺,てら,chùa,,"nháp tự động, chờ tác giả duyệt",nhap
-vocab:1316300,N4,時代,じだい,thời đại; thời kỳ,,"nháp tự động, chờ tác giả duyệt",nhap
-vocab:1318720,N4,自由,じゆう,tự do,,"nháp tự động, chờ tác giả duyệt",nhap
-vocab:1319580,N4,しかる,しかる,mắng; quở trách,thường viết 叱る,"nháp tự động, chờ tác giả duyệt",nhap
-vocab:1320140,N4,失敗,しっぱい,thất bại; sai sót,,"nháp tự động, chờ tác giả duyệt",nhap
-vocab:1322320,N4,捨てる,すてる,vứt đi; bỏ đi; từ bỏ,,"nháp tự động, chờ tác giả duyệt",nhap
-vocab:1322700,N4,社会,しゃかい,xã hội,,"nháp tự động, chờ tác giả duyệt",nhap
-vocab:1322920,N4,社長,しゃちょう,giám đốc; chủ tịch công ty,,"nháp tự động, chờ tác giả duyệt",nhap
-vocab:1323010,N4,謝る,あやまる,xin lỗi,,"nháp tự động, chờ tác giả duyệt",nhap
-vocab:1323500,N4,じゃま,じゃま,phiền hà; cản trở; quấy rầy,thường viết kana; 'ghé thăm' (お邪魔します) cũng hay gặp,"nháp tự động, chờ tác giả duyệt",nhap
-vocab:1326830,N4,取り替える,とりかえる,đổi; thay,,"nháp tự động, chờ tác giả duyệt",nhap
-vocab:1328090,N4,手袋,てぶくろ,găng tay,,"nháp tự động, chờ tác giả duyệt",nhap
-vocab:1328190,N4,手伝う,てつだう,giúp; giúp đỡ,,"nháp tự động, chờ tác giả duyệt",nhap
-vocab:1329000,N4,趣味,しゅみ,sở thích; thú vui,,"nháp tự động, chờ tác giả duyệt",nhap
-vocab:1329590,N4,受ける,うける,nhận; dự (thi); chịu,,"nháp tự động, chờ tác giả duyệt",nhap
-vocab:1332570,N4,拾う,ひろう,nhặt; nhặt lên; chọn,,"nháp tự động, chờ tác giả duyệt",nhap
-vocab:1333090,N4,習慣,しゅうかん,thói quen; phong tục; tập quán,,"nháp tự động, chờ tác giả duyệt",nhap
-vocab:1333550,N4,集る,あつまる,tụ họp; tập trung (tự động),thường viết 集まる,"nháp tự động, chờ tác giả duyệt",nhap
-vocab:1333560,N4,集める,あつめる,thu thập; tập hợp (tha động); quyên góp,,"nháp tự động, chờ tác giả duyệt",nhap
-vocab:1334080,N4,住所,じゅうしょ,địa chỉ,,"nháp tự động, chờ tác giả duyệt",nhap
-vocab:1335080,N4,十分,じゅうぶん,đủ; đầy đủ; kỹ lưỡng,,"nháp tự động, chờ tác giả duyệt",nhap
-vocab:1335440,N4,柔道,じゅうどう,judo; nhu đạo,,"nháp tự động, chờ tác giả duyệt",nhap
-vocab:1339460,N4,出席,しゅっせき,có mặt; tham dự,,"nháp tự động, chờ tác giả duyệt",nhap
-vocab:1340000,N4,出発,しゅっぱつ,khởi hành; xuất phát,,"nháp tự động, chờ tác giả duyệt",nhap
-vocab:1340460,N4,できるだけ,できるだけ,cố hết sức có thể; càng… càng tốt,,"nháp tự động, chờ tác giả duyệt",nhap
-vocab:1341670,N4,準備,じゅんび,chuẩn bị,,"nháp tự động, chờ tác giả duyệt",nhap
-vocab:1345250,N4,女性,じょせい,phụ nữ; nữ giới,,"nháp tự động, chờ tác giả duyệt",nhap
-vocab:1345605,N4,そろそろ,そろそろ,sắp sửa; đã đến lúc; từ từ,,"nháp tự động, chờ tác giả duyệt",nhap
-vocab:1346150,N4,勝つ,かつ,thắng; chiến thắng,,"nháp tự động, chờ tác giả duyệt",nhap
-vocab:1346370,N4,召し上がる,めしあがる,ăn; uống (kính ngữ),kính ngữ,"nháp tự động, chờ tác giả duyệt",nhap
-vocab:1347710,N4,将来,しょうらい,tương lai,,"nháp tự động, chờ tác giả duyệt",nhap
-vocab:1347870,N4,小学校,しょうがっこう,trường tiểu học,,"nháp tự động, chờ tác giả duyệt",nhap
-vocab:1348430,N4,小説,しょうせつ,tiểu thuyết,,"nháp tự động, chờ tác giả duyệt",nhap
-vocab:1348530,N4,小鳥,ことり,chim nhỏ,,"nháp tự động, chờ tác giả duyệt",nhap
-vocab:1349410,N4,とこや,とこや,tiệm cắt tóc; thợ cắt tóc,thường viết 床屋,"nháp tự động, chờ tác giả duyệt",nhap
-vocab:1349480,N4,承知,しょうち,biết; đồng ý; chấp thuận,dạng 承知しました dùng như 'tôi đã rõ' (lịch sự),"nháp tự động, chờ tác giả duyệt",nhap
-vocab:1349610,N4,招待,しょうたい,mời; lời mời,,"nháp tự động, chờ tác giả duyệt",nhap
-vocab:1350080,N4,消しゴム,けしゴム,cục tẩy; gôm,,"nháp tự động, chờ tác giả duyệt",nhap
-vocab:1350600,N4,焼く,やく,nướng; đốt; nung,,"nháp tự động, chờ tác giả duyệt",nhap
-vocab:1350610,N4,焼ける,やける,cháy; được nướng; cháy nắng,,"nháp tự động, chờ tác giả duyệt",nhap
-vocab:1351360,N4,笑う,わらう,cười; mỉm cười; chê cười,,"nháp tự động, chờ tác giả duyệt",nhap
-vocab:1351430,N4,紹介,しょうかい,giới thiệu,,"nháp tự động, chờ tác giả duyệt",nhap
-vocab:1352290,N4,上る,あがる,lên; đi lên; tăng lên; vào (nhà),thường viết 上がる; 上る thường đọc のぼる,"nháp tự động, chờ tác giả duyệt",nhap
-vocab:1355810,N4,場合,ばあい,trường hợp; tình huống,,"nháp tự động, chờ tác giả duyệt",nhap
-vocab:1355850,N4,場所,ばしょ,nơi; chỗ; địa điểm,,"nháp tự động, chờ tác giả duyệt",nhap
-vocab:1356750,N4,畳,たたみ,chiếu tatami,,"nháp tự động, chờ tác giả duyệt",nhap
-vocab:1357210,N4,飾る,かざる,trang trí; trưng bày,,"nháp tự động, chờ tác giả duyệt",nhap
-vocab:1357250,N4,植える,うえる,trồng; cấy,,"nháp tự động, chờ tác giả duyệt",nhap
-vocab:1357980,N4,触る,さわる,chạm; sờ,,"nháp tự động, chờ tác giả duyệt",nhap
-vocab:1358490,N4,食事,しょくじ,bữa ăn; dùng bữa,,"nháp tự động, chờ tác giả duyệt",nhap
-vocab:1358680,N4,食料品,しょくりょうひん,thực phẩm; hàng tạp hóa,,"nháp tự động, chờ tác giả duyệt",nhap
-vocab:1360320,N4,寝坊,ねぼう,ngủ dậy muộn; ngủ nướng,,"nháp tự động, chờ tác giả duyệt",nhap
-vocab:1360480,N4,心,こころ,tâm; lòng; tâm hồn,,"nháp tự động, chờ tác giả duyệt",nhap
-vocab:1360930,N4,心配,しんぱい,lo lắng; lo ngại,,"nháp tự động, chờ tác giả duyệt",nhap
-vocab:1362400,N4,新聞社,しんぶんしゃ,tòa soạn báo; công ty báo chí,,"nháp tự động, chờ tác giả duyệt",nhap
-vocab:1362490,N4,森,もり,rừng,,"nháp tự động, chờ tác giả duyệt",nhap
-vocab:1362640,N4,深い,ふかい,sâu; dày đặc; thân thiết,,"nháp tự động, chờ tác giả duyệt",nhap
-vocab:1362950,N4,申し上げる,もうしあげる,nói; thưa (khiêm nhường),khiêm nhường ngữ,"nháp tự động, chờ tác giả duyệt",nhap
-vocab:1363090,N4,申す,もうす,nói; tên là (khiêm nhường),khiêm nhường ngữ,"nháp tự động, chờ tác giả duyệt",nhap
-vocab:1364360,N4,まじめ,まじめ,nghiêm túc; chăm chỉ; thật thà,,"nháp tự động, chờ tác giả duyệt",nhap
-vocab:1364670,N4,神社,じんじゃ,đền thờ Thần đạo,,"nháp tự động, chờ tác giả duyệt",nhap
-vocab:1365040,N4,親,おや,bố mẹ; cha mẹ,,"nháp tự động, chờ tác giả duyệt",nhap
-vocab:1365250,N4,親切,しんせつ,tốt bụng; tử tế; thân thiện,,"nháp tự động, chờ tác giả duyệt",nhap
-vocab:1365980,N4,進む,すすむ,tiến lên; tiến triển; học lên (cấp),,"nháp tự động, chờ tác giả duyệt",nhap
-vocab:1367120,N4,人形,にんぎょう,búp bê; con rối,,"nháp tự động, chờ tác giả duyệt",nhap
-vocab:1367300,N4,人口,じんこう,dân số,,"nháp tự động, chờ tác giả duyệt",nhap
-vocab:1369900,N4,ごみ,ごみ,rác,,"nháp tự động, chờ tác giả duyệt",nhap
-vocab:1369940,N4,尋ねる,たずねる,hỏi; tìm hiểu,,"nháp tự động, chờ tác giả duyệt",nhap
-vocab:1371320,N4,水泳,すいえい,bơi lội,,"nháp tự động, chờ tác giả duyệt",nhap
-vocab:1371920,N4,水道,すいどう,hệ thống nước; nước máy,,"nháp tự động, chờ tác giả duyệt",nhap
-vocab:1372800,N4,ずいぶん,ずいぶん,khá; rất; vô cùng,,"nháp tự động, chờ tác giả duyệt",nhap
-vocab:1372980,N4,数学,すうがく,toán học,,"nháp tự động, chờ tác giả duyệt",nhap
-vocab:1373860,N4,世界,せかい,thế giới,,"nháp tự động, chờ tác giả duyệt",nhap
-vocab:1374300,N4,世話,せわ,chăm sóc; giúp đỡ; phiền toái,,"nháp tự động, chờ tác giả duyệt",nhap
-vocab:1374530,N4,ぜひ,ぜひ,nhất định; chắc chắn (xin hãy…),,"nháp tự động, chờ tác giả duyệt",nhap
-vocab:1374550,N4,凄い,すごい,tuyệt vời; ghê gớm; kinh khủng,,"nháp tự động, chờ tác giả duyệt",nhap
-vocab:1375620,N4,なるべく,なるべく,càng... càng tốt; cố hết mức; nếu có thể,,"nháp tự động, chờ tác giả duyệt",nhap
-vocab:1375820,N4,なるほど,なるほど,ra vậy; quả thật; đúng là,,"nháp tự động, chờ tác giả duyệt",nhap
-vocab:1375970,N4,政治,せいじ,chính trị,,"nháp tự động, chờ tác giả duyệt",nhap
-vocab:1376310,N4,星,ほし,ngôi sao; sao,,"nháp tự động, chờ tác giả duyệt",nhap
-vocab:1376600,N4,正しい,ただしい,đúng; chính xác; chính trực,,"nháp tự động, chờ tác giả duyệt",nhap
-vocab:1378520,N4,生きる,いきる,sống; sinh sống; kiếm sống,,"nháp tự động, chờ tác giả duyệt",nhap
-vocab:1378860,N4,生活,せいかつ,cuộc sống; sinh hoạt,,"nháp tự động, chờ tác giả duyệt",nhap
-vocab:1378990,N4,生産,せいさん,sản xuất,,"nháp tự động, chờ tác giả duyệt",nhap
-vocab:1379750,N4,盛ん,さかん,thịnh vượng; phát triển; sôi nổi,,"nháp tự động, chờ tác giả duyệt",nhap
-vocab:1381100,N4,西洋,せいよう,phương Tây; Tây phương,,"nháp tự động, chờ tác giả duyệt",nhap
-vocab:1382250,N4,席,せき,chỗ ngồi; ghế,,"nháp tự động, chờ tác giả duyệt",nhap
-vocab:1382370,N4,昔,むかし,ngày xưa; thời xưa,,"nháp tự động, chờ tác giả duyệt",nhap
-vocab:1382440,N4,石,いし,đá; hòn đá,,"nháp tự động, chờ tác giả duyệt",nhap
-vocab:1382980,N4,つもり,つもり,định; ý định; tưởng là,,"nháp tự động, chờ tác giả duyệt",nhap
-vocab:1383260,N4,あかちゃん,あかちゃん,em bé,,"nháp tự động, chờ tác giả duyệt",nhap
-vocab:1383310,N4,赤ん坊,あかんぼう,em bé; trẻ sơ sinh,,"nháp tự động, chờ tác giả duyệt",nhap
-vocab:1385910,N4,折る,おる,bẻ gãy; gập; gấp,,"nháp tự động, chờ tác giả duyệt",nhap
-vocab:1385920,N4,折れる,おれる,gãy; bị gập; nhượng bộ,,"nháp tự động, chờ tác giả duyệt",nhap
-vocab:1386460,N4,説明,せつめい,giải thích; trình bày,,"nháp tự động, chờ tác giả duyệt",nhap
-vocab:1387240,N4,まず,まず,trước hết; trước tiên; có lẽ,,"nháp tự động, chờ tác giả duyệt",nhap
-vocab:1388410,N4,先輩,せんぱい,đàn anh; tiền bối,,"nháp tự động, chờ tác giả duyệt",nhap
-vocab:1390360,N4,戦争,せんそう,chiến tranh,,"nháp tự động, chờ tác giả duyệt",nhap
-vocab:1390800,N4,浅い,あさい,nông; cạn; sơ sài,,"nháp tự động, chờ tác giả duyệt",nhap
-vocab:1391780,N4,線,せん,đường; tuyến; dây,,"nháp tự động, chờ tác giả duyệt",nhap
-vocab:1395620,N4,ぜんぜん,ぜんぜん,hoàn toàn (không); hoàn toàn,thường đi với phủ định ('hoàn toàn không'),"nháp tự động, chờ tác giả duyệt",nhap
-vocab:1396840,N4,祖父,そふ,ông (nội/ngoại) của mình,khiêm xưng khi nói về ông của mình,"nháp tự động, chờ tác giả duyệt",nhap
-vocab:1396860,N4,祖母,そぼ,bà (nội/ngoại) của mình,khiêm xưng khi nói về bà của mình,"nháp tự động, chờ tác giả duyệt",nhap
-vocab:1397300,N4,すばらしい,すばらしい,tuyệt vời; tuyệt diệu,,"nháp tự động, chờ tác giả duyệt",nhap
-vocab:1401210,N4,相談,そうだん,bàn bạc; xin ý kiến,,"nháp tự động, chờ tác giả duyệt",nhap
-vocab:1401910,N4,草,くさ,cỏ; cây cỏ,,"nháp tự động, chờ tác giả duyệt",nhap
-vocab:1402730,N4,送る,おくる,gửi; tiễn; đưa,,"nháp tự động, chờ tác giả duyệt",nhap
-vocab:1403040,N4,騒ぐ,さわぐ,làm ồn; náo động; ồn ào,,"nháp tự động, chờ tác giả duyệt",nhap
-vocab:1404390,N4,息子,むすこ,con trai,,"nháp tự động, chờ tác giả duyệt",nhap
-vocab:1404700,N4,足す,たす,cộng; thêm vào,,"nháp tự động, chờ tác giả duyệt",nhap
-vocab:1404740,N4,足りる,たりる,đủ; xứng đáng,,"nháp tự động, chờ tác giả duyệt",nhap
-vocab:1405790,N4,続く,つづく,tiếp tục; kéo dài,,"nháp tự động, chờ tác giả duyệt",nhap
-vocab:1405800,N4,続ける,つづける,tiếp tục (làm); duy trì,,"nháp tự động, chờ tác giả duyệt",nhap
-vocab:1405890,N4,卒業,そつぎょう,tốt nghiệp,,"nháp tự động, chờ tác giả duyệt",nhap
-vocab:1408220,N4,太る,ふとる,béo lên; tăng cân,,"nháp tự động, chờ tác giả duyệt",nhap
-vocab:1408810,N4,打つ,うつ,đánh; đập; gõ,,"nháp tự động, chờ tác giả duyệt",nhap
-vocab:1409110,N4,だめ,だめ,không được; vô ích; hỏng; cấm,,"nháp tự động, chờ tác giả duyệt",nhap
-vocab:1411300,N4,退院,たいいん,xuất viện,,"nháp tự động, chờ tác giả duyệt",nhap
-vocab:1413260,N4,大学生,だいがくせい,sinh viên đại học,,"nháp tự động, chờ tác giả duyệt",nhap
-vocab:1413940,N4,大事,だいじ,quan trọng; quý giá; hệ trọng,,"nháp tự động, chờ tác giả duyệt",nhap
-vocab:1414470,N4,大体,だいたい,đại khái; nói chung; hầu hết,,"nháp tự động, chờ tác giả duyệt",nhap
-vocab:1414580,N4,たいてい,たいてい,thường; hầu hết; chắc là,,"nháp tự động, chờ tác giả duyệt",nhap
-vocab:1414920,N4,大分,だいぶ,khá nhiều; đáng kể,thường viết kana,"nháp tự động, chờ tác giả duyệt",nhap
-vocab:1416700,N4,棚,たな,cái kệ; giá,,"nháp tự động, chờ tác giả duyệt",nhap
-vocab:1419860,N4,暖房,だんぼう,máy sưởi; sưởi ấm,,"nháp tự động, chờ tác giả duyệt",nhap
-vocab:1420160,N4,男性,だんせい,nam giới; đàn ông,,"nháp tự động, chờ tác giả duyệt",nhap
-vocab:1420410,N4,知らせる,しらせる,báo; thông báo,,"nháp tự động, chờ tác giả duyệt",nhap
-vocab:1421210,N4,地震,じしん,động đất,,"nháp tự động, chờ tác giả duyệt",nhap
-vocab:1421540,N4,地理,ちり,địa lý,,"nháp tự động, chờ tác giả duyệt",nhap
-vocab:1421630,N4,恥ずかしい,はずかしい,xấu hổ; ngại; ngượng,,"nháp tự động, chờ tác giả duyệt",nhap
-vocab:1421900,N4,致す,いたす,làm (khiêm nhường ngữ),khiêm nhường ngữ của する,"nháp tự động, chờ tác giả duyệt",nhap
-vocab:1423240,N4,着物,きもの,kimono; quần áo,,"nháp tự động, chờ tác giả duyệt",nhap
-vocab:1423650,N4,中学校,ちゅうがっこう,trường cấp hai; trung học cơ sở,,"nháp tự động, chờ tác giả duyệt",nhap
-vocab:1426290,N4,昼休み,ひるやすみ,nghỉ trưa; giờ nghỉ trưa,,"nháp tự động, chờ tác giả duyệt",nhap
-vocab:1426530,N4,注意,ちゅうい,chú ý; cẩn thận; nhắc nhở,,"nháp tự động, chờ tác giả duyệt",nhap
-vocab:1426590,N4,注射,ちゅうしゃ,tiêm; mũi tiêm,,"nháp tự động, chờ tác giả duyệt",nhap
-vocab:1426680,N4,虫,むし,côn trùng; sâu bọ,,"nháp tự động, chờ tác giả duyệt",nhap
-vocab:1426920,N4,駐車場,ちゅうしゃじょう,bãi đỗ xe,,"nháp tự động, chờ tác giả duyệt",nhap
-vocab:1427360,N4,丁寧,ていねい,lịch sự; cẩn thận; chu đáo,,"nháp tự động, chờ tác giả duyệt",nhap
-vocab:1429060,N4,調べる,しらべる,tìm hiểu; kiểm tra; tra cứu,,"nháp tự động, chờ tác giả duyệt",nhap
-vocab:1431850,N4,珍しい,めずらしい,hiếm; lạ; hiếm thấy,,"nháp tự động, chờ tác giả duyệt",nhap
-vocab:1432850,N4,通う,かよう,đi lại; đi học/đi làm (đều đặn),,"nháp tự động, chờ tác giả duyệt",nhap
-vocab:1433030,N4,通る,とおる,đi qua; đi ngang qua; (tuyến xe/tàu) chạy qua,,"nháp tự động, chờ tác giả duyệt",nhap
-vocab:1433680,N4,漬ける,つける,ngâm; muối (dưa),,"nháp tự động, chờ tác giả duyệt",nhap
-vocab:1434120,N4,釣る,つる,câu cá; dụ dỗ,,"nháp tự động, chờ tác giả duyệt",nhap
-vocab:1436510,N4,ほど,ほど,khoảng; mức độ; đến mức,mẫu ngữ pháp/trợ từ; nên soát cách trình bày,"nháp tự động, chờ tác giả duyệt",nhap
-vocab:1437450,N4,適当,てきとう,thích hợp; qua loa; tùy tiện,nghĩa 2 mang sắc thái 'cho có',"nháp tự động, chờ tác giả duyệt",nhap
-vocab:1438770,N4,天気予報,てんきよほう,dự báo thời tiết,,"nháp tự động, chờ tác giả duyệt",nhap
-vocab:1440660,N4,展覧会,てんらんかい,triển lãm,,"nháp tự động, chờ tác giả duyệt",nhap
-vocab:1440670,N4,店員,てんいん,nhân viên cửa hàng,,"nháp tự động, chờ tác giả duyệt",nhap
-vocab:1441390,N4,点,てん,điểm; chấm; điểm số,,"nháp tự động, chờ tác giả duyệt",nhap
-vocab:1441870,N4,伝える,つたえる,truyền đạt; nhắn lại; truyền lại,,"nháp tự động, chờ tác giả duyệt",nhap
-vocab:1442750,N4,田舎,いなか,quê; nông thôn; quê hương,,"nháp tự động, chờ tác giả duyệt",nhap
-vocab:1443660,N4,電灯,でんとう,đèn điện,,"nháp tự động, chờ tác giả duyệt",nhap
-vocab:1443760,N4,電報,でんぽう,bức điện báo,,"nháp tự động, chờ tác giả duyệt",nhap
-vocab:1444270,N4,塗る,ぬる,sơn; bôi; quét,,"nháp tự động, chờ tác giả duyệt",nhap
-vocab:1444980,N4,都合,つごう,hoàn cảnh; sự thuận tiện; lý do,,"nháp tự động, chờ tác giả duyệt",nhap
-vocab:1445690,N4,怒る,おこる,giận; nổi giận; mắng,,"nháp tự động, chờ tác giả duyệt",nhap
-vocab:1445790,N4,倒れる,たおれる,ngã; đổ; sụp; ngã bệnh,,"nháp tự động, chờ tác giả duyệt",nhap
-vocab:1446760,N4,島,しま,đảo; hòn đảo,,"nháp tự động, chờ tác giả duyệt",nhap
-vocab:1447000,N4,投げる,なげる,ném; quăng; bỏ cuộc,,"nháp tự động, chờ tác giả duyệt",nhap
-vocab:1448440,N4,盗む,ぬすむ,ăn trộm; lấy cắp,,"nháp tự động, chờ tác giả duyệt",nhap
-vocab:1448580,N4,湯,ゆ,nước nóng; nước sôi; bồn tắm nước nóng,,"nháp tự động, chờ tác giả duyệt",nhap
-vocab:1449530,N4,答,こたえ,câu trả lời; đáp án,,"nháp tự động, chờ tác giả duyệt",nhap
-vocab:1449890,N4,とうとう,とうとう,cuối cùng; rốt cuộc,,"nháp tự động, chờ tác giả duyệt",nhap
-vocab:1450270,N4,踏む,ふむ,giẫm; đạp; đặt chân đến; trải qua,,"nháp tự động, chờ tác giả duyệt",nhap
-vocab:1450330,N4,逃げる,にげる,chạy trốn; trốn thoát; né tránh,,"nháp tự động, chờ tác giả duyệt",nhap
-vocab:1451210,N4,動く,うごく,chuyển động; hoạt động; di chuyển,,"nháp tự động, chờ tác giả duyệt",nhap
-vocab:1451490,N4,動物園,どうぶつえん,sở thú; vườn thú,,"nháp tự động, chờ tác giả duyệt",nhap
-vocab:1454180,N4,道具,どうぐ,dụng cụ; công cụ; đồ dùng,,"nháp tự động, chờ tác giả duyệt",nhap
-vocab:1454670,N4,特に,とくに,đặc biệt; nhất là,,"nháp tự động, chờ tác giả duyệt",nhap
-vocab:1454750,N4,特急,とっきゅう,tàu tốc hành đặc biệt; tàu nhanh ít dừng,,"nháp tự động, chờ tác giả duyệt",nhap
-vocab:1455280,N4,特別,とくべつ,đặc biệt; riêng biệt,,"nháp tự động, chờ tác giả duyệt",nhap
-vocab:1457210,N4,届ける,とどける,chuyển đến; giao tới; báo (cho cơ quan),,"nháp tự động, chờ tác giả duyệt",nhap
-vocab:1457730,N4,うち,うち,trong; trong lúc; trong số; nhà (của mình),"mục mơ hồ; うち còn nghĩa ""nhà"" (家), tác giả soát","nháp tự động, chờ tác giả duyệt",nhap
-vocab:1463770,N4,日,ひ,ngày; mặt trời; ánh nắng,,"nháp tự động, chờ tác giả duyệt",nhap
-vocab:1463930,N4,日記,にっき,nhật ký,,"nháp tự động, chờ tác giả duyệt",nhap
-vocab:1465720,N4,入院,にゅういん,nhập viện,,"nháp tự động, chờ tác giả duyệt",nhap
-vocab:1465850,N4,入学,にゅうがく,nhập học; vào trường,,"nháp tự động, chờ tác giả duyệt",nhap
-vocab:1467620,N4,ぬれる,ぬれる,bị ướt,thường viết 濡れる,"nháp tự động, chờ tác giả duyệt",nhap
-vocab:1467710,N4,熱,ねつ,sốt; nhiệt; nhiệt huyết,,"nháp tự động, chờ tác giả duyệt",nhap
-vocab:1467910,N4,ねっしん,ねっしん,nhiệt tình; hăng hái; chăm chú,thường viết 熱心,"nháp tự động, chờ tác giả duyệt",nhap
-vocab:1472270,N4,拝見,はいけん,xem (khiêm nhường),khiêm nhường ngữ của 見る,"nháp tự động, chờ tác giả duyệt",nhap
-vocab:1472800,N4,背中,せなか,lưng,,"nháp tự động, chờ tác giả duyệt",nhap
-vocab:1473230,N4,倍,ばい,gấp đôi; gấp (số lần),,"nháp tự động, chờ tác giả duyệt",nhap
-vocab:1474850,N4,泊まる,とまる,trọ; ở lại qua đêm (khách sạn),,"nháp tự động, chờ tác giả duyệt",nhap
-vocab:1476430,N4,はず,はず,chắc chắn là; hẳn là; theo dự kiến,mẫu ngữ pháp (V-るはず); đã bỏ nghĩa nock (cung tên) của JMdict,"nháp tự động, chờ tác giả duyệt",nhap
-vocab:1477170,N4,発音,はつおん,phát âm,,"nháp tự động, chờ tác giả duyệt",nhap
-vocab:1477950,N4,髪,かみ,tóc,,"nháp tự động, chờ tác giả duyệt",nhap
-vocab:1480670,N4,反対,はんたい,phản đối; ngược lại; đối diện,,"nháp tự động, chờ tác giả duyệt",nhap
-vocab:1482340,N4,番組,ばんぐみ,chương trình (TV/radio),,"nháp tự động, chờ tác giả duyệt",nhap
-vocab:1483070,N4,彼,かれ,anh ấy; bạn trai,,"nháp tự động, chờ tác giả duyệt",nhap
-vocab:1483090,N4,彼ら,かれら,họ; bọn họ,,"nháp tự động, chờ tác giả duyệt",nhap
-vocab:1483150,N4,彼女,かのじょ,cô ấy; bạn gái,,"nháp tự động, chờ tác giả duyệt",nhap
-vocab:1483190,N4,悲しい,かなしい,buồn; đau buồn,,"nháp tự động, chờ tác giả duyệt",nhap
-vocab:1483540,N4,比べる,くらべる,so sánh,,"nháp tự động, chờ tác giả duyệt",nhap
-vocab:1484930,N4,非常に,ひじょうに,rất; vô cùng,,"nháp tự động, chờ tác giả duyệt",nhap
-vocab:1485520,N4,飛行場,ひこうじょう,sân bay,,"nháp tự động, chờ tác giả duyệt",nhap
-vocab:1486360,N4,美しい,うつくしい,đẹp; xinh đẹp,,"nháp tự động, chờ tác giả duyệt",nhap
-vocab:1486460,N4,美術館,びじゅつかん,bảo tàng mỹ thuật,,"nháp tự động, chờ tác giả duyệt",nhap
-vocab:1487400,N4,必ず,かならず,nhất định; chắc chắn; luôn luôn,,"nháp tự động, chờ tác giả duyệt",nhap
-vocab:1487660,N4,必要,ひつよう,cần thiết; cần,,"nháp tự động, chờ tác giả duyệt",nhap
-vocab:1489340,N4,表,おもて,mặt trước; bề mặt; bên ngoài,,"nháp tự động, chờ tác giả duyệt",nhap
-vocab:1490670,N4,品物,しなもの,hàng hóa; đồ vật,,"nháp tự động, chờ tác giả duyệt",nhap
-vocab:1494860,N4,不便,ふべん,bất tiện,,"nháp tự động, chờ tác giả duyệt",nhap
-vocab:1495740,N4,付く,つく,dính; gắn; được kèm theo,,"nháp tự động, chờ tác giả duyệt",nhap
-vocab:1496480,N4,夫,おっと,chồng,,"nháp tự động, chờ tác giả duyệt",nhap
-vocab:1496890,N4,布団,ふとん,chăn đệm; nệm futon,,"nháp tự động, chờ tác giả duyệt",nhap
-vocab:1497190,N4,普通,ふつう,bình thường; thông thường; tàu thường (dừng mọi ga),,"nháp tự động, chờ tác giả duyệt",nhap
-vocab:1497980,N4,負ける,まける,thua; chịu thua; kém hơn,,"nháp tự động, chờ tác giả duyệt",nhap
-vocab:1499230,N4,ぶどう,ぶどう,nho,thường viết 葡萄,"nháp tự động, chờ tác giả duyệt",nhap
-vocab:1499460,N4,部長,ぶちょう,trưởng phòng; trưởng ban,,"nháp tự động, chờ tác giả duyệt",nhap
-vocab:1500800,N4,復習,ふくしゅう,ôn tập,,"nháp tự động, chờ tác giả duyệt",nhap
-vocab:1501350,N4,複雑,ふくざつ,phức tạp,,"nháp tự động, chờ tác giả duyệt",nhap
-vocab:1501620,N4,払う,はらう,trả (tiền); phủi; xua đi,,"nháp tự động, chờ tác giả duyệt",nhap
-vocab:1501660,N4,沸かす,わかす,đun sôi; đun (nước tắm),,"nháp tự động, chờ tác giả duyệt",nhap
-vocab:1505120,N4,文化,ぶんか,văn hóa,,"nháp tự động, chờ tác giả duyệt",nhap
-vocab:1505190,N4,文学,ぶんがく,văn học,,"nháp tự động, chờ tác giả duyệt",nhap
-vocab:1505600,N4,文法,ぶんぽう,ngữ pháp,,"nháp tự động, chờ tác giả duyệt",nhap
-vocab:1508750,N4,米,こめ,gạo,,"nháp tự động, chờ tác giả duyệt",nhap
-vocab:1509290,N4,壁,かべ,tường; vách; rào cản,,"nháp tự động, chờ tác giả duyệt",nhap
-vocab:1509430,N4,別,べつ,khác; riêng; sự phân biệt,,"nháp tự động, chờ tác giả duyệt",nhap
-vocab:1510640,N4,変,へん,lạ; kỳ lạ; kỳ quặc,,"nháp tự động, chờ tác giả duyệt",nhap
-vocab:1510650,N4,変える,かえる,thay đổi; đổi (tha động),,"nháp tự động, chờ tác giả duyệt",nhap
-vocab:1510790,N4,変わる,かわる,thay đổi; khác lạ (tự động),,"nháp tự động, chờ tác giả duyệt",nhap
-vocab:1511790,N4,片付ける,かたづける,dọn dẹp; sắp xếp; giải quyết,,"nháp tự động, chờ tác giả duyệt",nhap
-vocab:1512220,N4,返事,へんじ,trả lời; hồi âm,,"nháp tự động, chờ tác giả duyệt",nhap
-vocab:1514960,N4,暮れる,くれる,"trời tối; hết (ngày, năm)",,"nháp tự động, chờ tác giả duyệt",nhap
-vocab:1516750,N4,放送,ほうそう,phát sóng; chương trình phát thanh,,"nháp tự động, chờ tác giả duyệt",nhap
-vocab:1517480,N4,法律,ほうりつ,pháp luật; luật,,"nháp tự động, chờ tác giả duyệt",nhap
-vocab:1518070,N4,訪ねる,たずねる,thăm; đến thăm,,"nháp tự động, chờ tác giả duyệt",nhap
-vocab:1518540,N4,亡くなる,なくなる,mất; qua đời,cách nói tế nhị về người chết,"nháp tự động, chờ tác giả duyệt",nhap
-vocab:1519230,N4,忘れ物,わすれもの,đồ bỏ quên; đồ để quên,,"nháp tự động, chờ tác giả duyệt",nhap
-vocab:1520120,N4,貿易,ぼうえき,mậu dịch; thương mại quốc tế,,"nháp tự động, chờ tác giả duyệt",nhap
-vocab:1521400,N4,僕,ぼく,tôi; tớ (nam giới dùng),,"nháp tự động, chờ tác giả duyệt",nhap
-vocab:1522050,N4,ほとんど,ほとんど,hầu hết; gần như; hầu như không (đi với phủ định),,"nháp tự động, chờ tác giả duyệt",nhap
-vocab:1523400,N4,翻訳,ほんやく,dịch (văn bản); bản dịch,,"nháp tự động, chờ tác giả duyệt",nhap
-vocab:1524990,N4,または,または,hoặc; hay là,,"nháp tự động, chờ tác giả duyệt",nhap
-vocab:1526920,N4,漫画,まんが,truyện tranh; manga,,"nháp tự động, chờ tác giả duyệt",nhap
-vocab:1526960,N4,味,あじ,vị; mùi vị; sức hấp dẫn,,"nháp tự động, chờ tác giả duyệt",nhap
-vocab:1527040,N4,味噌,みそ,miso; tương miso,,"nháp tự động, chờ tác giả duyệt",nhap
-vocab:1529330,N4,眠い,ねむい,buồn ngủ,,"nháp tự động, chờ tác giả duyệt",nhap
-vocab:1529390,N4,眠る,ねむる,ngủ; ngủ say,,"nháp tự động, chờ tác giả duyệt",nhap
-vocab:1529410,N4,夢,ゆめ,giấc mơ; ước mơ,,"nháp tự động, chờ tác giả duyệt",nhap
-vocab:1529550,N4,無くなる,なくなる,mất; hết; biến mất,,"nháp tự động, chờ tác giả duyệt",nhap
-vocab:1530970,N4,無理,むり,vô lý; không thể; quá sức,,"nháp tự động, chờ tác giả duyệt",nhap
-vocab:1531190,N4,娘,むすめ,con gái; cô gái,,"nháp tự động, chờ tác giả duyệt",nhap
-vocab:1532910,N4,鳴る,なる,kêu; reo; vang lên,,"nháp tự động, chờ tác giả duyệt",nhap
-vocab:1533820,N4,毛,け,lông; tóc; len,,"nháp tự động, chờ tác giả duyệt",nhap
-vocab:1534870,N4,木綿,もめん,vải bông; cotton,,"nháp tự động, chờ tác giả duyệt",nhap
-vocab:1535780,N4,もちろん,もちろん,tất nhiên; dĩ nhiên,,"nháp tự động, chờ tác giả duyệt",nhap
-vocab:1535810,N4,もっとも,もっとも,nhất; tuy nhiên; có điều,kana ứng với cả 最も (nhất) và 尤も (tuy nhiên); JMdict chọn 尤も,"nháp tự động, chờ tác giả duyệt",nhap
-vocab:1535880,N4,戻る,もどる,quay lại; trở về; lấy lại,,"nháp tự động, chờ tác giả duyệt",nhap
-vocab:1535910,N4,もらう,もらう,nhận; được (ai đó làm cho),,"nháp tự động, chờ tác giả duyệt",nhap
-vocab:1537980,N4,役に立つ,やくにたつ,có ích; hữu dụng,,"nháp tự động, chờ tác giả duyệt",nhap
-vocab:1538130,N4,約束,やくそく,hứa; lời hứa; cuộc hẹn,,"nháp tự động, chờ tác giả duyệt",nhap
-vocab:1538330,N4,訳,わけ,lý do; nghĩa; ý nghĩa,thường viết kana trong mẫu 〜わけだ/〜わけがない,"nháp tự động, chờ tác giả duyệt",nhap
-vocab:1538440,N4,踊る,おどる,nhảy; múa,,"nháp tự động, chờ tác giả duyệt",nhap
-vocab:1538820,N4,輸出,ゆしゅつ,xuất khẩu,,"nháp tự động, chờ tác giả duyệt",nhap
-vocab:1538870,N4,輸入,ゆにゅう,nhập khẩu,,"nháp tự động, chờ tác giả duyệt",nhap
-vocab:1539040,N4,優しい,やさしい,hiền; tốt bụng; dịu dàng,,"nháp tự động, chờ tác giả duyệt",nhap
-vocab:1542070,N4,遊び,あそび,trò chơi; sự vui chơi,,"nháp tự động, chờ tác giả duyệt",nhap
-vocab:1543070,N4,予習,よしゅう,chuẩn bị bài,,"nháp tự động, chờ tác giả duyệt",nhap
-vocab:1543240,N4,予定,よてい,dự định; kế hoạch; lịch trình,,"nháp tự động, chờ tác giả duyệt",nhap
-vocab:1543750,N4,予約,よやく,đặt trước; hẹn trước,,"nháp tự động, chờ tác giả duyệt",nhap
-vocab:1545710,N4,揺れる,ゆれる,rung; lắc; đung đưa,,"nháp tự động, chờ tác giả duyệt",nhap
-vocab:1546200,N4,用,よう,việc; việc cần làm; dùng cho,,"nháp tự động, chờ tác giả duyệt",nhap
-vocab:1546220,N4,用意,ようい,chuẩn bị,,"nháp tự động, chờ tác giả duyệt",nhap
-vocab:1546300,N4,用事,ようじ,việc cần làm; việc bận,,"nháp tự động, chờ tác giả duyệt",nhap
-vocab:1546550,N4,葉,は,lá,,"nháp tự động, chờ tác giả duyệt",nhap
-vocab:1546880,N4,踊り,おどり,điệu nhảy; múa,,"nháp tự động, chờ tác giả duyệt",nhap
-vocab:1548550,N4,落る,おちる,rơi; rớt; giảm sút,thường viết 落ちる,"nháp tự động, chờ tác giả duyệt",nhap
-vocab:1549660,N4,利用,りよう,sử dụng; tận dụng,,"nháp tự động, chờ tác giả duyệt",nhap
-vocab:1550140,N4,理由,りゆう,lý do,,"nháp tự động, chờ tác giả duyệt",nhap
-vocab:1550190,N4,裏,うら,mặt sau; phía sau; mặt trái,,"nháp tự động, chờ tác giả duyệt",nhap
-vocab:1551530,N4,立てる,たてる,dựng lên; dựng đứng; tạo ra (tiếng động),,"nháp tự động, chờ tác giả duyệt",nhap
-vocab:1552760,N4,留守,るす,vắng nhà; đi vắng; trông nhà,,"nháp tự động, chờ tác giả duyệt",nhap
-vocab:1553130,N4,旅館,りょかん,lữ quán; nhà trọ kiểu Nhật,,"nháp tự động, chờ tác giả duyệt",nhap
-vocab:1554010,N4,両方,りょうほう,cả hai; cả hai bên,,"nháp tự động, chờ tác giả duyệt",nhap
-vocab:1554820,N4,力,ちから,sức lực; sức mạnh; năng lực,,"nháp tự động, chờ tác giả duyệt",nhap
-vocab:1555440,N4,林,はやし,rừng thưa; khu rừng nhỏ,cũng là họ Hayashi,"nháp tự động, chờ tác giả duyệt",nhap
-vocab:1556370,N4,例えば,たとえば,ví dụ; chẳng hạn,,"nháp tự động, chờ tác giả duyệt",nhap
-vocab:1556630,N4,冷える,ひえる,lạnh đi; nguội đi; se lạnh,,"nháp tự động, chờ tác giả duyệt",nhap
-vocab:1557290,N4,冷房,れいぼう,máy lạnh; điều hòa làm mát,,"nháp tự động, chờ tác giả duyệt",nhap
-vocab:1558050,N4,歴史,れきし,lịch sử,,"nháp tự động, chờ tác giả duyệt",nhap
-vocab:1559290,N4,連れる,つれる,dẫn theo; đưa đi cùng,,"nháp tự động, chờ tác giả duyệt",nhap
-vocab:1559900,N4,連絡,れんらく,liên lạc,,"nháp tự động, chờ tác giả duyệt",nhap
-vocab:1562850,N4,腕,うで,cánh tay; tài năng; kỹ năng,,"nháp tự động, chờ tác giả duyệt",nhap
-vocab:1567450,N4,すり,すり,kẻ móc túi,thường viết 掏摸/スリ,"nháp tự động, chờ tác giả duyệt",nhap
-vocab:1576250,N4,一度,いちど,một lần; một lúc,,"nháp tự động, chờ tác giả duyệt",nhap
-vocab:1576900,N4,音,おと,âm thanh; tiếng động,,"nháp tự động, chờ tác giả duyệt",nhap
-vocab:1578700,N4,工場,こうじょう,nhà máy; xưởng,,"nháp tự động, chờ tác giả duyệt",nhap
-vocab:1579720,N4,寂しい,さびしい,buồn; cô đơn; hiu quạnh,,"nháp tự động, chờ tác giả duyệt",nhap
-vocab:1581710,N4,昼間,ひるま,ban ngày,,"nháp tự động, chờ tác giả duyệt",nhap
-vocab:1582200,N4,途中,とちゅう,giữa đường; dọc đường; giữa chừng,,"nháp tự động, chờ tác giả duyệt",nhap
-vocab:1583630,N4,つき,つき,kèm theo; có gắn (〜付き),,"nháp tự động, chờ tác giả duyệt",nhap
-vocab:1584060,N4,包む,つつむ,gói; bọc; bao phủ,,"nháp tự động, chờ tác giả duyệt",nhap
-vocab:1586265,N4,すく,すく,vắng đi; bớt đông; đói bụng,thường viết 空く,"nháp tự động, chờ tác giả duyệt",nhap
-vocab:1587290,N4,いただく,いただく,nhận (khiêm nhường ngữ); ăn; uống,khiêm nhường ngữ; thường viết kana,"nháp tự động, chờ tác giả duyệt",nhap
-vocab:1588060,N4,受付,うけつけ,quầy lễ tân; sự tiếp nhận,,"nháp tự động, chờ tác giả duyệt",nhap
-vocab:1588320,N4,写す,うつす,chép; sao chép; chụp (ảnh),,"nháp tự động, chờ tác giả duyệt",nhap
-vocab:1588550,N4,売り場,うりば,quầy bán; nơi bán hàng,,"nháp tự động, chờ tác giả duyệt",nhap
-vocab:1588730,N4,選ぶ,えらぶ,chọn; lựa chọn,,"nháp tự động, chờ tác giả duyệt",nhap
-vocab:1589030,N4,贈り物,おくりもの,quà tặng; món quà,,"nháp tự động, chờ tác giả duyệt",nhap
-vocab:1589040,N4,遅れる,おくれる,trễ; chậm; tụt lại,,"nháp tự động, chờ tác giả duyệt",nhap
-vocab:1589060,N4,行う,おこなう,tiến hành; thực hiện; tổ chức,,"nháp tự động, chờ tác giả duyệt",nhap
-vocab:1589110,N4,押し入れ,おしいれ,tủ âm tường (để chăn đệm),,"nháp tự động, chờ tác giả duyệt",nhap
-vocab:1589260,N4,落す,おとす,làm rơi; đánh rơi; đánh mất,thường viết 落とす,"nháp tự động, chờ tác giả duyệt",nhap
-vocab:1589350,N4,思う,おもう,nghĩ; cho rằng; định,,"nháp tự động, chờ tác giả duyệt",nhap
-vocab:1589590,N4,終わり,おわり,kết thúc; hồi kết,,"nháp tự động, chờ tác giả duyệt",nhap
-vocab:1590480,N4,格好,かっこう,dáng vẻ; hình dạng; cách ăn mặc,,"nháp tự động, chờ tác giả duyệt",nhap
-vocab:1590770,N4,代わり,かわり,sự thay thế; người thay thế; bù lại,,"nháp tự động, chờ tác giả duyệt",nhap
-vocab:1591150,N4,聞こえる,きこえる,nghe thấy; nghe có vẻ,,"nháp tự động, chờ tác giả duyệt",nhap
-vocab:1591420,N4,決る,きまる,được quyết định; được định ra,thường viết 決まる,"nháp tự động, chờ tác giả duyệt",nhap
-vocab:1591430,N4,気持ち,きもち,cảm giác; tâm trạng; cảm xúc,,"nháp tự động, chờ tác giả duyệt",nhap
-vocab:1592270,N4,首,くび,cổ; cái đầu; bị sa thải,,"nháp tự động, chờ tác giả duyệt",nhap
-vocab:1592500,N4,具合,ぐあい,tình trạng; sức khỏe; cách thức,,"nháp tự động, chờ tác giả duyệt",nhap
-vocab:1593410,N4,込む,こむ,đông đúc; chật ních; (sau động từ) vào trong,,"nháp tự động, chờ tác giả duyệt",nhap
-vocab:1593480,N4,怖い,こわい,đáng sợ; sợ,,"nháp tự động, chờ tác giả duyệt",nhap
-vocab:1593570,N4,ご存じ,ごぞんじ,biết (kính ngữ); người quen,kính ngữ; thường dùng dạng ご存じです,"nháp tự động, chờ tác giả duyệt",nhap
-vocab:1593590,N4,ごちそう,ごちそう,bữa ăn ngon; bữa tiệc; khao (ăn uống),,"nháp tự động, chờ tác giả duyệt",nhap
-vocab:1593670,N4,探す,さがす,tìm; tìm kiếm,,"nháp tự động, chờ tác giả duyệt",nhap
-vocab:1594110,N4,仕方,しかた,cách làm; phương pháp,,"nháp tự động, chờ tác giả duyệt",nhap
-vocab:1594400,N4,しっかり,しっかり,chắc chắn; vững vàng; đàng hoàng,,"nháp tự động, chờ tác giả duyệt",nhap
-vocab:1595270,N4,辞典,じてん,từ điển,,"nháp tự động, chờ tác giả duyệt",nhap
-vocab:1596780,N4,台風,たいふう,bão; bão nhiệt đới,,"nháp tự động, chờ tác giả duyệt",nhap
-vocab:1596930,N4,確か,たしか,chắc chắn; xác thực; nếu tôi nhớ không nhầm,,"nháp tự động, chờ tác giả duyệt",nhap
-vocab:1597780,N4,捕まえる,つかまえる,bắt; tóm; nắm lấy,,"nháp tự động, chờ tác giả duyệt",nhap
-vocab:1599340,N4,泥棒,どろぼう,kẻ trộm; trộm cắp,,"nháp tự động, chờ tác giả duyệt",nhap
-vocab:1599390,N4,直す,なおす,sửa; sửa chữa; sửa lại (lỗi),,"nháp tự động, chờ tác giả duyệt",nhap
-vocab:1599400,N4,治る,なおる,khỏi (bệnh); lành,,"nháp tự động, chờ tác giả duyệt",nhap
-vocab:1599420,N4,中々,なかなか,khá; rất; (mãi mà) không... (đi với phủ định),thường viết なかなか; nghĩa mãi mà không đi với phủ định,"nháp tự động, chờ tác giả duyệt",nhap
-vocab:1599760,N4,におい,におい,mùi; hương,thường viết 匂い/臭い,"nháp tự động, chờ tác giả duyệt",nhap
-vocab:1599800,N4,二階建て,にかいだて,nhà hai tầng,,"nháp tự động, chờ tác giả duyệt",nhap
-vocab:1600160,N4,ねだん,ねだん,giá; giá cả,thường viết 値段,"nháp tự động, chờ tác giả duyệt",nhap
-vocab:1600280,N4,のど,のど,cổ họng; giọng hát,thường viết 喉,"nháp tự động, chờ tác giả duyệt",nhap
-vocab:1600470,N4,乗り換える,のりかえる,đổi (tàu/xe); chuyển sang (cái khác),,"nháp tự động, chờ tác giả duyệt",nhap
-vocab:1600530,N4,乗り物,のりもの,phương tiện giao thông; xe cộ,,"nháp tự động, chờ tác giả duyệt",nhap
-vocab:1601650,N4,引き出し,ひきだし,ngăn kéo; việc rút (tiền),,"nháp tự động, chờ tác giả duyệt",nhap
-vocab:1601660,N4,引き出す,ひきだす,rút ra; kéo ra; rút (tiền),,"nháp tự động, chờ tác giả duyệt",nhap
-vocab:1601810,N4,ひげ,ひげ,râu; ria,thường viết 髭,"nháp tự động, chờ tác giả duyệt",nhap
-vocab:1602060,N4,ひどい,ひどい,tồi tệ; tàn nhẫn; dữ dội,,"nháp tự động, chờ tác giả duyệt",nhap
-vocab:1602440,N4,増える,ふえる,tăng; tăng lên,,"nháp tự động, chờ tác giả duyệt",nhap
-vocab:1602800,N4,舟,ふね,thuyền; con thuyền,,"nháp tự động, chờ tác giả duyệt",nhap
-vocab:1603550,N4,ほめる,ほめる,khen; khen ngợi,thường viết 褒める,"nháp tự động, chờ tác giả duyệt",nhap
-vocab:1604135,N4,お祭り,おまつり,lễ hội,,"nháp tự động, chờ tác giả duyệt",nhap
-vocab:1604290,N4,周り,まわり,xung quanh; vòng quanh; người xung quanh,,"nháp tự động, chờ tác giả duyệt",nhap
-vocab:1604300,N4,回る,まわる,quay; xoay; đi vòng; đi một vòng (nhiều nơi),,"nháp tự động, chờ tác giả duyệt",nhap
-vocab:1604350,N4,真ん中,まんなか,chính giữa; ở giữa,,"nháp tự động, chờ tác giả duyệt",nhap
-vocab:1604550,N4,見つかる,みつかる,được tìm thấy; tìm ra,,"nháp tự động, chờ tác giả duyệt",nhap
-vocab:1604570,N4,見つける,みつける,tìm thấy; phát hiện,,"nháp tự động, chờ tác giả duyệt",nhap
-vocab:1604800,N4,向かう,むかう,hướng về; đi về phía; đối mặt,,"nháp tự động, chờ tác giả duyệt",nhap
-vocab:1605510,N4,痩せる,やせる,gầy đi; giảm cân,,"nháp tự động, chờ tác giả duyệt",nhap
-vocab:1605630,N4,柔らかい,やわらかい,mềm; dẻo; nhẹ nhàng,,"nháp tự động, chờ tác giả duyệt",nhap
-vocab:1606590,N4,別れる,わかれる,chia tay; chia xa; ly hôn,,"nháp tự động, chờ tác giả duyệt",nhap
-vocab:1606680,N4,沸く,わく,sôi; (nước) sôi lên; náo nhiệt,,"nháp tự động, chờ tác giả duyệt",nhap
-vocab:1606810,N4,割合,わりあい,tỉ lệ; tương đối,,"nháp tự động, chờ tác giả duyệt",nhap
-vocab:1612770,N4,お祝い,おいわい,chúc mừng; lễ mừng; quà mừng,,"nháp tự động, chờ tác giả duyệt",nhap
-vocab:1621470,N4,都,と,thủ đô; đô (Tokyo),thường gặp trong 東京都 (Đô Tokyo),"nháp tự động, chờ tác giả duyệt",nhap
-vocab:1634500,N4,たまに,たまに,thỉnh thoảng; đôi khi,,"nháp tự động, chờ tác giả duyệt",nhap
-vocab:1929050,N4,アフリカ,アフリカ,châu Phi,,"nháp tự động, chờ tác giả duyệt",nhap
-vocab:2005990,N4,泳ぎ方,およぎかた,cách bơi,,"nháp tự động, chờ tác giả duyệt",nhap
-vocab:2008740,N4,そんなに,そんなに,đến mức đó; như thế,,"nháp tự động, chờ tác giả duyệt",nhap
-vocab:2015610,N4,もうすぐ,もうすぐ,sắp; chẳng bao lâu nữa,,"nháp tự động, chờ tác giả duyệt",nhap
-vocab:2085080,N4,ああ,ああ,như thế; như vậy,,"nháp tự động, chờ tác giả duyệt",nhap
-vocab:2217040,N4,ごらんになる,ごらんになる,xem; nhìn (kính ngữ),kính ngữ của 見る,"nháp tự động, chờ tác giả duyệt",nhap
-vocab:2394370,N4,あ,あ,à; ồ (thán từ); này!,,"nháp tự động, chờ tác giả duyệt",nhap
-vocab:2429350,N4,お金持ち,おかねもち,người giàu; người có tiền,,"nháp tự động, chờ tác giả duyệt",nhap
-vocab:2772770,N4,やはり,やはり,quả nhiên; rốt cuộc; cũng vậy,,"nháp tự động, chờ tác giả duyệt",nhap
-vocab:2846390,N4,直る,なおる,(được) sửa xong; (lỗi) được sửa; trở lại bình thường,,"nháp tự động, chờ tác giả duyệt",nhap
-vocab:2853889,N4,けれど,けれど,nhưng; tuy nhiên; dù,,"nháp tự động, chờ tác giả duyệt",nhap
+vocab:1000590,N4,あんな,あんな,như thế kia; như vậy (chỉ vật xa),,"duyệt theo ủy quyền tác giả 07/12/2026, chưa người bản ngữ soát",duyet
+vocab:1000940,N4,いらっしゃる,いらっしゃる,đi; đến; ở (kính ngữ),kính ngữ,"duyệt theo ủy quyền tác giả 07/12/2026, chưa người bản ngữ soát",duyet
+vocab:1001090,N4,うん,うん,ừ; ừm,,"duyệt theo ủy quyền tác giả 07/12/2026, chưa người bản ngữ soát",duyet
+vocab:1001180,N4,おいでになる,おいでになる,đi; đến; ở (kính ngữ),kính ngữ,"duyệt theo ủy quyền tác giả 07/12/2026, chưa người bản ngữ soát",duyet
+vocab:1001640,N4,おかげ,おかげ,nhờ có; nhờ sự giúp đỡ,,"duyệt theo ủy quyền tác giả 07/12/2026, chưa người bản ngữ soát",duyet
+vocab:1001870,N4,お見舞い,おみまい,thăm người ốm; lời hỏi thăm,,"duyệt theo ủy quyền tác giả 07/12/2026, chưa người bản ngữ soát",duyet
+vocab:1002170,N4,お嬢さん,おじょうさん,con gái (của người khác); cô gái trẻ,,"duyệt theo ủy quyền tác giả 07/12/2026, chưa người bản ngữ soát",duyet
+vocab:1002400,N4,お宅,おたく,nhà (của quý vị); quý gia đình,,"duyệt theo ủy quyền tác giả 07/12/2026, chưa người bản ngữ soát",duyet
+vocab:1002500,N4,お土産,おみやげ,quà lưu niệm; quà mang về,,"duyệt theo ủy quyền tác giả 07/12/2026, chưa người bản ngữ soát",duyet
+vocab:1003430,N4,きっと,きっと,chắc chắn; nhất định,,"duyệt theo ủy quyền tác giả 07/12/2026, chưa người bản ngữ soát",duyet
+vocab:1004310,N4,こう,こう,như thế này; thế này,,"duyệt theo ủy quyền tác giả 07/12/2026, chưa người bản ngữ soát",duyet
+vocab:1004690,N4,このあいだ,このあいだ,hôm nọ; gần đây,,"duyệt theo ủy quyền tác giả 07/12/2026, chưa người bản ngữ soát",duyet
+vocab:1004710,N4,このごろ,このごろ,dạo này; gần đây,,"duyệt theo ủy quyền tác giả 07/12/2026, chưa người bản ngữ soát",duyet
+vocab:1004790,N4,これから,これから,từ nay về sau; từ giờ,,"duyệt theo ủy quyền tác giả 07/12/2026, chưa người bản ngữ soát",duyet
+vocab:1005180,N4,さっき,さっき,lúc nãy; vừa nãy,,"duyệt theo ủy quyền tác giả 07/12/2026, chưa người bản ngữ soát",duyet
+vocab:1006110,N4,すっかり,すっかり,hoàn toàn; hết cả,,"duyệt theo ủy quyền tác giả 07/12/2026, chưa người bản ngữ soát",duyet
+vocab:1006140,N4,すっと,すっと,nhanh gọn; thẳng; nhẹ nhõm,,"duyệt theo ủy quyền tác giả 07/12/2026, chưa người bản ngữ soát",duyet
+vocab:1006280,N4,すると,すると,thế thì; vậy thì; rồi thì,,"duyệt theo ủy quyền tác giả 07/12/2026, chưa người bản ngữ soát",duyet
+vocab:1006610,N4,そう,そう,có vẻ; trông như (hậu tố 〜そう),"trạng thái ambiguous; đây là 〜そう (có vẻ), khác そう 'vậy/thế'; tác giả soát","duyệt theo ủy quyền tác giả 07/12/2026, chưa người bản ngữ soát",duyet
+vocab:1007000,N4,それで,それで,vì thế; do đó; thế rồi,,"duyệt theo ủy quyền tác giả 07/12/2026, chưa người bản ngữ soát",duyet
+vocab:1007040,N4,それに,それに,hơn nữa; thêm vào đó,,"duyệt theo ủy quyền tác giả 07/12/2026, chưa người bản ngữ soát",duyet
+vocab:1007060,N4,それほど,それほど,đến mức đó; đến thế,,"duyệt theo ủy quyền tác giả 07/12/2026, chưa người bản ngữ soát",duyet
+vocab:1007130,N4,そんな,そんな,như thế; loại như thế,,"duyệt theo ủy quyền tác giả 07/12/2026, chưa người bản ngữ soát",duyet
+vocab:1007310,N4,だから,だから,vì vậy; cho nên,,"duyệt theo ủy quyền tác giả 07/12/2026, chưa người bản ngữ soát",duyet
+vocab:1007560,N4,ちっとも,ちっとも,(không) chút nào,dùng với phủ định,"duyệt theo ủy quyền tác giả 07/12/2026, chưa người bản ngữ soát",duyet
+vocab:1007660,N4,ちゃん,ちゃん,"hậu tố gọi thân mật (cho trẻ em, người quen)",,"duyệt theo ủy quyền tác giả 07/12/2026, chưa người bản ngữ soát",duyet
+vocab:1009320,N4,どんどん,どんどん,liên tục; nhanh chóng; ngày càng,,"duyệt theo ủy quyền tác giả 07/12/2026, chưa người bản ngữ soát",duyet
+vocab:1010150,N4,はっきり,はっきり,rõ ràng; dứt khoát,,"duyệt theo ủy quyền tác giả 07/12/2026, chưa người bản ngữ soát",duyet
+vocab:1012500,N4,もし,もし,nếu; giả sử,,"duyệt theo ủy quyền tác giả 07/12/2026, chưa người bản ngữ soát",duyet
+vocab:1012800,N4,やっと,やっと,cuối cùng thì; mãi mới; vừa đủ,,"duyệt theo ủy quyền tác giả 07/12/2026, chưa người bản ngữ soát",duyet
+vocab:1012810,N4,やっぱり,やっぱり,quả nhiên; rốt cuộc; cũng vậy,dạng nói thân mật của やはり,"duyệt theo ủy quyền tác giả 07/12/2026, chưa người bản ngữ soát",duyet
+vocab:1015220,N4,アクセサリー,アクセサリー,phụ kiện; đồ trang sức,,"duyệt theo ủy quyền tác giả 07/12/2026, chưa người bản ngữ soát",duyet
+vocab:1015840,N4,アジア,アジア,châu Á,,"duyệt theo ủy quyền tác giả 07/12/2026, chưa người bản ngữ soát",duyet
+vocab:1017330,N4,アナウンサー,アナウンサー,phát thanh viên; người dẫn chương trình,,"duyệt theo ủy quyền tác giả 07/12/2026, chưa người bản ngữ soát",duyet
+vocab:1019280,N4,アルコール,アルコール,cồn; đồ uống có cồn,,"duyệt theo ủy quyền tác giả 07/12/2026, chưa người bản ngữ soát",duyet
+vocab:1019420,N4,アルバイト,アルバイト,việc làm thêm; người làm thêm,từ mượn tiếng Đức (Arbeit),"duyệt theo ủy quyền tác giả 07/12/2026, chưa người bản ngữ soát",duyet
+vocab:1028580,N4,エスカレーター,エスカレーター,thang cuốn,,"duyệt theo ủy quyền tác giả 07/12/2026, chưa người bản ngữ soát",duyet
+vocab:1032030,N4,オートバイ,オートバイ,xe máy; xe mô tô,,"duyệt theo ủy quyền tác giả 07/12/2026, chưa người bản ngữ soát",duyet
+vocab:1036290,N4,カーテン,カーテン,rèm cửa,,"duyệt theo ủy quyền tác giả 07/12/2026, chưa người bản ngữ soát",duyet
+vocab:1040060,N4,ガス,ガス,ga; khí đốt; khí,,"duyệt theo ủy quyền tác giả 07/12/2026, chưa người bản ngữ soát",duyet
+vocab:1040250,N4,ガソリン,ガソリン,xăng,,"duyệt theo ủy quyền tác giả 07/12/2026, chưa người bản ngữ soát",duyet
+vocab:1040260,N4,ガソリンスタンド,ガソリンスタンド,trạm xăng,,"duyệt theo ủy quyền tác giả 07/12/2026, chưa người bản ngữ soát",duyet
+vocab:1040380,N4,ガラス,ガラス,kính; thủy tinh,,"duyệt theo ủy quyền tác giả 07/12/2026, chưa người bản ngữ soát",duyet
+vocab:1047860,N4,ケーキ,ケーキ,bánh ngọt; bánh kem,,"duyệt theo ủy quyền tác giả 07/12/2026, chưa người bản ngữ soát",duyet
+vocab:1051970,N4,コンサート,コンサート,buổi hòa nhạc,,"duyệt theo ủy quyền tác giả 07/12/2026, chưa người bản ngữ soát",duyet
+vocab:1053350,N4,コンピュータ,コンピュータ,máy tính,,"duyệt theo ủy quyền tác giả 07/12/2026, chưa người bản ngữ soát",duyet
+vocab:1057850,N4,サラダ,サラダ,salad,,"duyệt theo ủy quyền tác giả 07/12/2026, chưa người bản ngữ soát",duyet
+vocab:1058480,N4,サンダル,サンダル,dép xăng đan,,"duyệt theo ủy quyền tác giả 07/12/2026, chưa người bản ngữ soát",duyet
+vocab:1058580,N4,サンドイッチ,サンドイッチ,bánh sandwich,,"duyệt theo ủy quyền tác giả 07/12/2026, chưa người bản ngữ soát",duyet
+vocab:1065680,N4,ジャム,ジャム,mứt,,"duyệt theo ủy quyền tác giả 07/12/2026, chưa người bản ngữ soát",duyet
+vocab:1066680,N4,スーツ,スーツ,bộ com-lê; bộ vest,,"duyệt theo ủy quyền tác giả 07/12/2026, chưa người bản ngữ soát",duyet
+vocab:1066690,N4,スーツケース,スーツケース,va li,,"duyệt theo ủy quyền tác giả 07/12/2026, chưa người bản ngữ soát",duyet
+vocab:1068550,N4,スクリーン,スクリーン,màn hình chiếu; màn ảnh,,"duyệt theo ủy quyền tác giả 07/12/2026, chưa người bản ngữ soát",duyet
+vocab:1070280,N4,ステーキ,ステーキ,bít tết,,"duyệt theo ủy quyền tác giả 07/12/2026, chưa người bản ngữ soát",duyet
+vocab:1070650,N4,ステレオ,ステレオ,dàn âm thanh stereo; âm thanh nổi,,"duyệt theo ủy quyền tác giả 07/12/2026, chưa người bản ngữ soát",duyet
+vocab:1075500,N4,ソフト,ソフト,phần mềm; mềm,,"duyệt theo ủy quyền tác giả 07/12/2026, chưa người bản ngữ soát",duyet
+vocab:1075940,N4,タイプ,タイプ,kiểu; loại; típ người,,"duyệt theo ủy quyền tác giả 07/12/2026, chưa người bản ngữ soát",duyet
+vocab:1077550,N4,チェック,チェック,kiểm tra; họa tiết caro; đánh dấu kiểm,,"duyệt theo ủy quyền tác giả 07/12/2026, chưa người bản ngữ soát",duyet
+vocab:1079290,N4,テキスト,テキスト,sách giáo khoa; văn bản,,"duyệt theo ủy quyền tác giả 07/12/2026, chưa người bản ngữ soát",duyet
+vocab:1080000,N4,テニス,テニス,quần vợt; tennis,,"duyệt theo ủy quyền tác giả 07/12/2026, chưa người bản ngữ soát",duyet
+vocab:1096770,N4,ハンドバッグ,ハンドバッグ,túi xách tay,,"duyệt theo ủy quyền tác giả 07/12/2026, chưa người bản ngữ soát",duyet
+vocab:1100810,N4,パート,パート,việc làm bán thời gian; người làm bán thời gian,,"duyệt theo ủy quyền tác giả 07/12/2026, chưa người bản ngữ soát",duyet
+vocab:1101570,N4,パソコン,パソコン,máy tính cá nhân; máy vi tính,,"duyệt theo ủy quyền tác giả 07/12/2026, chưa người bản ngữ soát",duyet
+vocab:1106010,N4,ビル,ビル,tòa nhà cao tầng,,"duyệt theo ủy quyền tác giả 07/12/2026, chưa người bản ngữ soát",duyet
+vocab:1106400,N4,ピアノ,ピアノ,đàn piano,,"duyệt theo ủy quyền tác giả 07/12/2026, chưa người bản ngữ soát",duyet
+vocab:1108180,N4,ファックス,ファックス,fax,,"duyệt theo ủy quyền tác giả 07/12/2026, chưa người bản ngữ soát",duyet
+vocab:1116840,N4,プレゼント,プレゼント,quà; tặng quà,,"duyệt theo ủy quyền tác giả 07/12/2026, chưa người bản ngữ soát",duyet
+vocab:1120010,N4,ベル,ベル,chuông,,"duyệt theo ủy quyền tác giả 07/12/2026, chưa người bản ngữ soát",duyet
+vocab:1145130,N4,レジ,レジ,quầy thu ngân; máy tính tiền,,"duyệt theo ủy quyền tác giả 07/12/2026, chưa người bản ngữ soát",duyet
+vocab:1145990,N4,レポート,レポート,báo cáo; bài báo cáo,,"duyệt theo ủy quyền tác giả 07/12/2026, chưa người bản ngữ soát",duyet
+vocab:1148520,N4,ワープロ,ワープロ,máy xử lý văn bản,,"duyệt theo ủy quyền tác giả 07/12/2026, chưa người bản ngữ soát",duyet
+vocab:1149830,N4,アメリカ,アメリカ,Mỹ; nước Mỹ,,"duyệt theo ủy quyền tác giả 07/12/2026, chưa người bản ngữ soát",duyet
+vocab:1151120,N4,あいさつ,あいさつ,chào hỏi; lời chào; bài phát biểu ngắn,,"duyệt theo ủy quyền tác giả 07/12/2026, chưa người bản ngữ soát",duyet
+vocab:1153890,N4,安心,あんしん,yên tâm; an tâm,,"duyệt theo ủy quyền tác giả 07/12/2026, chưa người bản ngữ soát",duyet
+vocab:1153930,N4,安全,あんぜん,an toàn,,"duyệt theo ủy quyền tác giả 07/12/2026, chưa người bản ngữ soát",duyet
+vocab:1154860,N4,案内,あんない,hướng dẫn; dẫn đường; thông báo,,"duyệt theo ủy quyền tác giả 07/12/2026, chưa người bản ngữ soát",duyet
+vocab:1155060,N4,以下,いか,từ … trở xuống; không quá; sau đây,gồm cả mốc,"duyệt theo ủy quyền tác giả 07/12/2026, chưa người bản ngữ soát",duyet
+vocab:1155090,N4,以外,いがい,ngoài ra; ngoại trừ,,"duyệt theo ủy quyền tác giả 07/12/2026, chưa người bản ngữ soát",duyet
+vocab:1155120,N4,以上,いじょう,từ … trở lên; hơn; những điều nêu trên,gồm cả mốc (18歳以上 = từ 18 tuổi trở lên),"duyệt theo ủy quyền tác giả 07/12/2026, chưa người bản ngữ soát",duyet
+vocab:1155180,N4,以内,いない,trong vòng; trong phạm vi,,"duyệt theo ủy quyền tác giả 07/12/2026, chưa người bản ngữ soát",duyet
+vocab:1156530,N4,意見,いけん,ý kiến; lời khuyên răn,,"duyệt theo ủy quyền tác giả 07/12/2026, chưa người bản ngữ soát",duyet
+vocab:1157080,N4,為,ため,để; vì (mục đích); do (lý do); lợi ích,thường viết kana; xuất hiện trong mẫu 〜ために,"duyệt theo ủy quyền tác giả 07/12/2026, chưa người bản ngữ soát",duyet
+vocab:1157090,N4,なさる,なさる,làm (kính ngữ),kính ngữ của する,"duyệt theo ủy quyền tác giả 07/12/2026, chưa người bản ngữ soát",duyet
+vocab:1158210,N4,移る,うつる,chuyển (đến nơi khác); dọn đi; lây,,"duyệt theo ủy quyền tác giả 07/12/2026, chưa người bản ngữ soát",duyet
+vocab:1159810,N4,医学,いがく,y học,,"duyệt theo ủy quyền tác giả 07/12/2026, chưa người bản ngữ soát",duyet
+vocab:1160570,N4,育てる,そだてる,nuôi; nuôi dạy; đào tạo,,"duyệt theo ủy quyền tác giả 07/12/2026, chưa người bản ngữ soát",duyet
+vocab:1164010,N4,一生懸命,いっしょうけんめい,hết sức; chăm chỉ; hết mình,,"duyệt theo ủy quyền tác giả 07/12/2026, chưa người bản ngữ soát",duyet
+vocab:1165670,N4,いっぱい,いっぱい,đầy; nhiều; một cốc (chén),,"duyệt theo ủy quyền tác giả 07/12/2026, chưa người bản ngữ soát",duyet
+vocab:1169340,N4,引っ越す,ひっこす,chuyển nhà,,"duyệt theo ủy quyền tác giả 07/12/2026, chưa người bản ngữ soát",duyet
+vocab:1305700,N4,伺う,うかがう,hỏi; đến thăm; nghe (khiêm nhường ngữ),khiêm nhường ngữ,"duyệt theo ủy quyền tác giả 07/12/2026, chưa người bản ngữ soát",duyet
+vocab:1172400,N4,嘘,うそ,lời nói dối; điều sai sự thật,nói dối = 嘘をつく,"duyệt theo ủy quyền tác giả 07/12/2026, chưa người bản ngữ soát",duyet
+vocab:1172660,N4,運ぶ,はこぶ,mang; vận chuyển; (công việc) tiến triển,,"duyệt theo ủy quyền tác giả 07/12/2026, chưa người bản ngữ soát",duyet
+vocab:1172830,N4,運転,うんてん,lái (xe); vận hành,,"duyệt theo ủy quyền tác giả 07/12/2026, chưa người bản ngữ soát",duyet
+vocab:1172870,N4,運転手,うんてんしゅ,tài xế,,"duyệt theo ủy quyền tác giả 07/12/2026, chưa người bản ngữ soát",duyet
+vocab:1172910,N4,運動,うんどう,vận động; tập thể dục; phong trào,,"duyệt theo ủy quyền tác giả 07/12/2026, chưa người bản ngữ soát",duyet
+vocab:1173100,N4,雲,くも,mây,,"duyệt theo ủy quyền tác giả 07/12/2026, chưa người bản ngữ soát",duyet
+vocab:1177820,N4,遠く,とおく,nơi xa; xa xôi; từ xa,,"duyệt theo ủy quyền tác giả 07/12/2026, chưa người bản ngữ soát",duyet
+vocab:1178450,N4,遠慮,えんりょ,giữ ý; khách sáo; kiềm chế (không làm),,"duyệt theo ủy quyền tác giả 07/12/2026, chưa người bản ngữ soát",duyet
+vocab:1179005,N4,汚れる,よごれる,bị bẩn; dơ,,"duyệt theo ủy quyền tác giả 07/12/2026, chưa người bản ngữ soát",duyet
+vocab:1182620,N4,億,おく,trăm triệu,,"duyệt theo ủy quyền tác giả 07/12/2026, chưa người bản ngữ soát",duyet
+vocab:1182710,N4,屋上,おくじょう,sân thượng; mái nhà,,"duyệt theo ủy quyền tác giả 07/12/2026, chưa người bản ngữ soát",duyet
+vocab:1184160,N4,下がる,さがる,đi xuống; (giá) giảm; lùi lại,,"duyệt theo ủy quyền tác giả 07/12/2026, chưa người bản ngữ soát",duyet
+vocab:1184170,N4,下げる,さげる,hạ xuống; giảm; treo (tha động từ),,"duyệt theo ủy quyền tác giả 07/12/2026, chưa người bản ngữ soát",duyet
+vocab:1184280,N4,くださる,くださる,cho (kính ngữ); (ai đó) làm giúp,kính ngữ,"duyệt theo ủy quyền tác giả 07/12/2026, chưa người bản ngữ soát",duyet
+vocab:1185290,N4,下宿,げしゅく,nhà trọ; ở trọ,,"duyệt theo ủy quyền tác giả 07/12/2026, chưa người bản ngữ soát",duyet
+vocab:1185930,N4,下着,したぎ,đồ lót,,"duyệt theo ủy quyền tác giả 07/12/2026, chưa người bản ngữ soát",duyet
+vocab:1190860,N4,おかしい,おかしい,buồn cười; lạ; kỳ quặc,,"duyệt theo ủy quyền tác giả 07/12/2026, chưa người bản ngữ soát",duyet
+vocab:1192420,N4,家内,かない,vợ (của tôi); trong nhà,khiêm nhường khi nói về vợ mình,"duyệt theo ủy quyền tác giả 07/12/2026, chưa người bản ngữ soát",duyet
+vocab:1192700,N4,科学,かがく,khoa học,,"duyệt theo ủy quyền tác giả 07/12/2026, chưa người bản ngữ soát",duyet
+vocab:1193610,N4,火,ひ,lửa,,"duyệt theo ủy quyền tác giả 07/12/2026, chưa người bản ngữ soát",duyet
+vocab:1193950,N4,火事,かじ,hỏa hoạn; đám cháy,,"duyệt theo ủy quyền tác giả 07/12/2026, chưa người bản ngữ soát",duyet
+vocab:1194660,N4,花見,はなみ,ngắm hoa (anh đào),,"duyệt theo ủy quyền tác giả 07/12/2026, chưa người bản ngữ soát",duyet
+vocab:1195140,N4,いじめる,いじめる,bắt nạt; trêu chọc; hành hạ,,"duyệt theo ủy quyền tác giả 07/12/2026, chưa người bản ngữ soát",duyet
+vocab:1195840,N4,課長,かちょう,trưởng phòng,,"duyệt theo ủy quyền tác giả 07/12/2026, chưa người bản ngữ soát",duyet
+vocab:1195970,N4,過ぎる,すぎる,đi qua; trôi qua (thời gian); quá (mức),cũng là hậu tố 〜すぎる ('quá…'),"duyệt theo ủy quyền tác giả 07/12/2026, chưa người bản ngữ soát",duyet
+vocab:1198360,N4,会議,かいぎ,cuộc họp; hội nghị,,"duyệt theo ủy quyền tác giả 07/12/2026, chưa người bản ngữ soát",duyet
+vocab:1198380,N4,会議室,かいぎしつ,phòng họp,,"duyệt theo ủy quyền tác giả 07/12/2026, chưa người bản ngữ soát",duyet
+vocab:1198660,N4,会場,かいじょう,hội trường; địa điểm tổ chức,,"duyệt theo ủy quyền tác giả 07/12/2026, chưa người bản ngữ soát",duyet
+vocab:1198880,N4,会話,かいわ,hội thoại; trò chuyện,,"duyệt theo ủy quyền tác giả 07/12/2026, chưa người bản ngữ soát",duyet
+vocab:1199890,N4,壊す,こわす,làm hỏng; đập vỡ; phá (tha động từ),,"duyệt theo ủy quyền tác giả 07/12/2026, chưa người bản ngữ soát",duyet
+vocab:1199900,N4,壊れる,こわれる,(bị) hỏng; (bị) vỡ (tự động từ),,"duyệt theo ủy quyền tác giả 07/12/2026, chưa người bản ngữ soát",duyet
+vocab:1200220,N4,けが,けが,vết thương; bị thương,,"duyệt theo ủy quyền tác giả 07/12/2026, chưa người bản ngữ soát",duyet
+vocab:1201280,N4,海岸,かいがん,bờ biển,,"duyệt theo ủy quyền tác giả 07/12/2026, chưa người bản ngữ soát",duyet
+vocab:1202440,N4,開く,ひらく,mở; nở (hoa); khai mạc,đọc ひらく (khác あく ở N5),"duyệt theo ủy quyền tác giả 07/12/2026, chưa người bản ngữ soát",duyet
+vocab:1207250,N4,楽しみ,たのしみ,niềm vui; sự mong chờ; thú vui,,"duyệt theo ủy quyền tác giả 07/12/2026, chưa người bản ngữ soát",duyet
+vocab:1207270,N4,楽しむ,たのしむ,thưởng thức; vui thích; mong đợi,,"duyệt theo ủy quyền tác giả 07/12/2026, chưa người bản ngữ soát",duyet
+vocab:1208020,N4,割れる,われる,vỡ; nứt; (ý kiến) chia rẽ,,"duyệt theo ủy quyền tác giả 07/12/2026, chưa người bản ngữ soát",duyet
+vocab:1208640,N4,滑る,すべる,trượt; lướt; trơn,,"duyệt theo ủy quyền tác giả 07/12/2026, chưa người bản ngữ soát",duyet
+vocab:1209240,N4,噛む,かむ,cắn; nhai,,"duyệt theo ủy quyền tác giả 07/12/2026, chưa người bản ngữ soát",duyet
+vocab:1209650,N4,乾く,かわく,khô; khô ráo,,"duyệt theo ủy quyền tác giả 07/12/2026, chưa người bản ngữ soát",duyet
+vocab:1212670,N4,慣れる,なれる,quen; quen với,,"duyệt theo ủy quyền tác giả 07/12/2026, chưa người bản ngữ soát",duyet
+vocab:1213870,N4,看護婦,かんごふ,nữ y tá,từ cũ; hiện nay thường dùng 看護師,"duyệt theo ủy quyền tác giả 07/12/2026, chưa người bản ngữ soát",duyet
+vocab:1214330,N4,簡単,かんたん,đơn giản; dễ; ngắn gọn,,"duyệt theo ủy quyền tác giả 07/12/2026, chưa người bản ngữ soát",duyet
+vocab:1215230,N4,間,あいだ,khoảng giữa; trong lúc; khoảng cách,,"duyệt theo ủy quyền tác giả 07/12/2026, chưa người bản ngữ soát",duyet
+vocab:1215260,N4,間に合う,まにあう,kịp; đủ dùng,,"duyệt theo ủy quyền tác giả 07/12/2026, chưa người bản ngữ soát",duyet
+vocab:1215330,N4,間違える,まちがえる,nhầm; làm sai; nhầm lẫn,,"duyệt theo ủy quyền tác giả 07/12/2026, chưa người bản ngữ soát",duyet
+vocab:1215810,N4,関係,かんけい,quan hệ; liên quan; mối liên hệ,,"duyệt theo ủy quyền tác giả 07/12/2026, chưa người bản ngữ soát",duyet
+vocab:1217070,N4,おもちゃ,おもちゃ,đồ chơi,,"duyệt theo ủy quyền tác giả 07/12/2026, chưa người bản ngữ soát",duyet
+vocab:1218560,N4,危険,きけん,nguy hiểm,,"duyệt theo ủy quyền tác giả 07/12/2026, chưa người bản ngữ soát",duyet
+vocab:1218760,N4,喜ぶ,よろこぶ,vui mừng; mừng,,"duyệt theo ủy quyền tác giả 07/12/2026, chưa người bản ngữ soát",duyet
+vocab:1219510,N4,うれしい,うれしい,vui; vui mừng,,"duyệt theo ủy quyền tác giả 07/12/2026, chưa người bản ngữ soát",duyet
+vocab:1219680,N4,寄る,よる,ghé qua; lại gần; tụ tập,,"duyệt theo ủy quyền tác giả 07/12/2026, chưa người bản ngữ soát",duyet
+vocab:1220800,N4,機会,きかい,cơ hội; dịp,,"duyệt theo ủy quyền tác giả 07/12/2026, chưa người bản ngữ soát",duyet
+vocab:1221250,N4,帰り,かえり,sự trở về; lúc về,,"duyệt theo ủy quyền tác giả 07/12/2026, chưa người bản ngữ soát",duyet
+vocab:1221520,N4,気,き,tâm trí; tinh thần; ý định,,"duyệt theo ủy quyền tác giả 07/12/2026, chưa người bản ngữ soát",duyet
+vocab:1222590,N4,気分,きぶん,tâm trạng; cảm giác,,"duyệt theo ủy quyền tác giả 07/12/2026, chưa người bản ngữ soát",duyet
+vocab:1222700,N4,汽車,きしゃ,tàu hỏa; tàu hơi nước,,"duyệt theo ủy quyền tác giả 07/12/2026, chưa người bản ngữ soát",duyet
+vocab:1222770,N4,祈る,いのる,cầu nguyện; mong ước,,"duyệt theo ủy quyền tác giả 07/12/2026, chưa người bản ngữ soát",duyet
+vocab:1222840,N4,季節,きせつ,mùa; mùa trong năm,,"duyệt theo ủy quyền tác giả 07/12/2026, chưa người bản ngữ soát",duyet
+vocab:1223021,N4,規則,きそく,quy tắc; quy định,,"duyệt theo ủy quyền tác giả 07/12/2026, chưa người bản ngữ soát",duyet
+vocab:1223660,N4,起こす,おこす,đánh thức; dựng dậy; gây ra,,"duyệt theo ủy quyền tác giả 07/12/2026, chưa người bản ngữ soát",duyet
+vocab:1224880,N4,よろしい,よろしい,được; tốt; được thôi (lịch sự),,"duyệt theo ủy quyền tác giả 07/12/2026, chưa người bản ngữ soát",duyet
+vocab:1225130,N4,技術,ぎじゅつ,kỹ thuật; công nghệ,,"duyệt theo ủy quyền tác giả 07/12/2026, chưa người bản ngữ soát",duyet
+vocab:1226360,N4,びっくり,びっくり,ngạc nhiên; giật mình; hết hồn,,"duyệt theo ủy quyền tác giả 07/12/2026, chưa người bản ngữ soát",duyet
+vocab:1226630,N4,客,きゃく,khách; khách hàng,,"duyệt theo ủy quyền tác giả 07/12/2026, chưa người bản ngữ soát",duyet
+vocab:1227370,N4,久しぶり,ひさしぶり,lâu rồi mới; lâu ngày không gặp,,"duyệt theo ủy quyền tác giả 07/12/2026, chưa người bản ngữ soát",duyet
+vocab:1228560,N4,急,きゅう,đột ngột; gấp; dốc,,"duyệt theo ủy quyền tác giả 07/12/2026, chưa người bản ngữ soát",duyet
+vocab:1228650,N4,急ぐ,いそぐ,vội; khẩn trương,,"duyệt theo ủy quyền tác giả 07/12/2026, chưa người bản ngữ soát",duyet
+vocab:1228690,N4,急行,きゅうこう,tàu nhanh; đi gấp,,"duyệt theo ủy quyền tác giả 07/12/2026, chưa người bản ngữ soát",duyet
+vocab:1229840,N4,泣く,なく,khóc,,"duyệt theo ủy quyền tác giả 07/12/2026, chưa người bản ngữ soát",duyet
+vocab:1234140,N4,競争,きょうそう,cạnh tranh; thi đua,,"duyệt theo ủy quyền tác giả 07/12/2026, chưa người bản ngữ soát",duyet
+vocab:1236950,N4,教育,きょういく,giáo dục; đào tạo,,"duyệt theo ủy quyền tác giả 07/12/2026, chưa người bản ngữ soát",duyet
+vocab:1237030,N4,教会,きょうかい,nhà thờ,,"duyệt theo ủy quyền tác giả 07/12/2026, chưa người bản ngữ soát",duyet
+vocab:1238410,N4,興味,きょうみ,hứng thú; sự quan tâm,,"duyệt theo ủy quyền tác giả 07/12/2026, chưa người bản ngữ soát",duyet
+vocab:1238550,N4,鏡,かがみ,gương,,"duyệt theo ủy quyền tác giả 07/12/2026, chưa người bản ngữ soát",duyet
+vocab:1238680,N4,驚く,おどろく,ngạc nhiên; giật mình,,"duyệt theo ủy quyền tác giả 07/12/2026, chưa người bản ngữ soát",duyet
+vocab:1238840,N4,おっしゃる,おっしゃる,nói (kính ngữ),kính ngữ,"duyệt theo ủy quyền tác giả 07/12/2026, chưa người bản ngữ soát",duyet
+vocab:1242350,N4,近所,きんじょ,khu vực lân cận; hàng xóm,,"duyệt theo ủy quyền tác giả 07/12/2026, chưa người bản ngữ soát",duyet
+vocab:1244310,N4,苦い,にがい,đắng; cay đắng,,"duyệt theo ủy quyền tác giả 07/12/2026, chưa người bản ngữ soát",duyet
+vocab:1245470,N4,空気,くうき,không khí; bầu không khí,,"duyệt theo ủy quyền tác giả 07/12/2026, chưa người bản ngữ soát",duyet
+vocab:1245570,N4,空港,くうこう,sân bay,,"duyệt theo ủy quyền tác giả 07/12/2026, chưa người bản ngữ soát",duyet
+vocab:1246440,N4,隅,すみ,góc; xó,,"duyệt theo ủy quyền tác giả 07/12/2026, chưa người bản ngữ soát",duyet
+vocab:1247250,N4,君,きみ,cậu; bạn (cách gọi thân mật),,"duyệt theo ủy quyền tác giả 07/12/2026, chưa người bản ngữ soát",duyet
+vocab:1247260,N4,君,くん,-kun (hậu tố gọi nam giới hoặc người ít tuổi hơn),,"duyệt theo ủy quyền tác giả 07/12/2026, chưa người bản ngữ soát",duyet
+vocab:1250220,N4,形,かたち,hình dạng; hình thức; dáng vẻ,,"duyệt theo ủy quyền tác giả 07/12/2026, chưa người bản ngữ soát",duyet
+vocab:1250870,N4,景色,けしき,phong cảnh; cảnh quan,,"duyệt theo ủy quyền tác giả 07/12/2026, chưa người bản ngữ soát",duyet
+vocab:1251270,N4,経験,けいけん,kinh nghiệm; trải nghiệm,,"duyệt theo ủy quyền tác giả 07/12/2026, chưa người bản ngữ soát",duyet
+vocab:1251320,N4,経済,けいざい,kinh tế; tài chính,,"duyệt theo ủy quyền tác giả 07/12/2026, chưa người bản ngữ soát",duyet
+vocab:1252090,N4,計画,けいかく,kế hoạch; dự án,,"duyệt theo ủy quyền tác giả 07/12/2026, chưa người bản ngữ soát",duyet
+vocab:1252390,N4,警察,けいさつ,cảnh sát; đồn cảnh sát,,"duyệt theo ủy quyền tác giả 07/12/2026, chưa người bản ngữ soát",duyet
+vocab:1253190,N4,迎える,むかえる,đón; chào đón; đón nhận,,"duyệt theo ủy quyền tác giả 07/12/2026, chưa người bản ngữ soát",duyet
+vocab:1254130,N4,決して,けっして,tuyệt đối (không); không bao giờ,,"duyệt theo ủy quyền tác giả 07/12/2026, chưa người bản ngữ soát",duyet
+vocab:1254180,N4,決める,きめる,quyết định; chọn; định,,"duyệt theo ủy quyền tác giả 07/12/2026, chưa người bản ngữ soát",duyet
+vocab:1255060,N4,血,ち,máu; huyết thống,,"duyệt theo ủy quyền tác giả 07/12/2026, chưa người bản ngữ soát",duyet
+vocab:1257040,N4,けんか,けんか,cãi nhau; đánh nhau; cuộc ẩu đả,,"duyệt theo ủy quyền tác giả 07/12/2026, chưa người bản ngữ soát",duyet
+vocab:1257110,N4,固い,かたい,cứng; rắn; chắc,,"duyệt theo ủy quyền tác giả 07/12/2026, chưa người bản ngữ soát",duyet
+vocab:1257330,N4,建てる,たてる,xây; xây dựng,,"duyệt theo ủy quyền tác giả 07/12/2026, chưa người bản ngữ soát",duyet
+vocab:1258520,N4,研究,けんきゅう,nghiên cứu,,"duyệt theo ủy quyền tác giả 07/12/2026, chưa người bản ngữ soát",duyet
+vocab:1258570,N4,研究室,けんきゅうしつ,phòng nghiên cứu; phòng thí nghiệm,,"duyệt theo ủy quyền tác giả 07/12/2026, chưa người bản ngữ soát",duyet
+vocab:1258710,N4,絹,きぬ,lụa; tơ,,"duyệt theo ủy quyền tác giả 07/12/2026, chưa người bản ngữ soát",duyet
+vocab:1259140,N4,見える,みえる,thấy được; có thể nhìn thấy; trông có vẻ,,"duyệt theo ủy quyền tác giả 07/12/2026, chưa người bản ngữ soát",duyet
+vocab:1260000,N4,見物,けんぶつ,tham quan; xem; ngắm,,"duyệt theo ủy quyền tác giả 07/12/2026, chưa người bản ngữ soát",duyet
+vocab:1261190,N4,原因,げんいん,nguyên nhân,,"duyệt theo ủy quyền tác giả 07/12/2026, chưa người bản ngữ soát",duyet
+vocab:1262530,N4,厳しい,きびしい,nghiêm khắc; khắc nghiệt; gay gắt,,"duyệt theo ủy quyền tác giả 07/12/2026, chưa người bản ngữ soát",duyet
+vocab:1267180,N4,故障,こしょう,hỏng; sự cố; trục trặc,,"duyệt theo ủy quyền tác giả 07/12/2026, chưa người bản ngữ soát",duyet
+vocab:1267280,N4,湖,みずうみ,hồ,,"duyệt theo ủy quyền tác giả 07/12/2026, chưa người bản ngữ soát",duyet
+vocab:1269130,N4,くれる,くれる,cho (tôi); làm giúp (tôi),,"duyệt theo ủy quyền tác giả 07/12/2026, chưa người bản ngữ soát",duyet
+vocab:1270390,N4,御主人,ごしゅじん,chồng (của người khác),kính ngữ khi nói về chồng người khác,"duyệt theo ủy quyền tác giả 07/12/2026, chưa người bản ngữ soát",duyet
+vocab:1270550,N4,おつり,おつり,tiền thối; tiền thừa,,"duyệt theo ủy quyền tác giả 07/12/2026, chưa người bản ngữ soát",duyet
+vocab:1270810,N4,お礼,おれい,lời cảm ơn; sự cảm tạ,,"duyệt theo ủy quyền tác giả 07/12/2026, chưa người bản ngữ soát",duyet
+vocab:1272280,N4,交通,こうつう,giao thông,,"duyệt theo ủy quyền tác giả 07/12/2026, chưa người bản ngữ soát",duyet
+vocab:1272780,N4,光,ひかり,ánh sáng; tia sáng; hy vọng,,"duyệt theo ủy quyền tác giả 07/12/2026, chưa người bản ngữ soát",duyet
+vocab:1272820,N4,光る,ひかる,sáng; tỏa sáng; lấp lánh,,"duyệt theo ủy quyền tác giả 07/12/2026, chưa người bản ngữ soát",duyet
+vocab:1274820,N4,公務員,こうむいん,công chức; viên chức nhà nước,,"duyệt theo ủy quyền tác giả 07/12/2026, chưa người bản ngữ soát",duyet
+vocab:1278040,N4,工業,こうぎょう,công nghiệp,,"duyệt theo ủy quyền tác giả 07/12/2026, chưa người bản ngữ soát",duyet
+vocab:1279590,N4,校長,こうちょう,hiệu trưởng,,"duyệt theo ủy quyền tác giả 07/12/2026, chưa người bản ngữ soát",duyet
+vocab:1279680,N4,かまう,かまう,bận tâm; để ý; chăm sóc,かまいません = không sao,"duyệt theo ủy quyền tác giả 07/12/2026, chưa người bản ngữ soát",duyet
+vocab:1279990,N4,港,みなと,cảng,,"duyệt theo ủy quyền tác giả 07/12/2026, chưa người bản ngữ soát",duyet
+vocab:1281020,N4,考える,かんがえる,nghĩ; suy nghĩ; xem xét,,"duyệt theo ủy quyền tác giả 07/12/2026, chưa người bản ngữ soát",duyet
+vocab:1282260,N4,講義,こうぎ,bài giảng,,"duyệt theo ủy quyền tác giả 07/12/2026, chưa người bản ngữ soát",duyet
+vocab:1282340,N4,講堂,こうどう,giảng đường; hội trường,,"duyệt theo ủy quyền tác giả 07/12/2026, chưa người bản ngữ soát",duyet
+vocab:1282490,N4,郊外,こうがい,ngoại ô,,"duyệt theo ủy quyền tác giả 07/12/2026, chưa người bản ngữ soát",duyet
+vocab:1282770,N4,降り出す,ふりだす,bắt đầu rơi (mưa/tuyết),,"duyệt theo ủy quyền tác giả 07/12/2026, chưa người bản ngữ soát",duyet
+vocab:1283500,N4,高校,こうこう,trường cấp ba; trung học phổ thông,,"duyệt theo ủy quyền tác giả 07/12/2026, chưa người bản ngữ soát",duyet
+vocab:1283510,N4,高校生,こうこうせい,học sinh cấp ba,,"duyệt theo ủy quyền tác giả 07/12/2026, chưa người bản ngữ soát",duyet
+vocab:1283860,N4,高等学校,こうとうがっこう,trường cấp ba; trung học phổ thông,,"duyệt theo ủy quyền tác giả 07/12/2026, chưa người bản ngữ soát",duyet
+vocab:1284430,N4,合う,あう,khớp; hợp; đúng,,"duyệt theo ủy quyền tác giả 07/12/2026, chưa người bản ngữ soát",duyet
+vocab:1286400,N4,国際,こくさい,quốc tế,,"duyệt theo ủy quyền tác giả 07/12/2026, chưa người bản ngữ soát",duyet
+vocab:1289370,N4,今度,こんど,lần này; lần sau; dạo gần đây,,"duyệt theo ủy quyền tác giả 07/12/2026, chưa người bản ngữ soát",duyet
+vocab:1289520,N4,今夜,こんや,tối nay,,"duyệt theo ủy quyền tác giả 07/12/2026, chưa người bản ngữ soát",duyet
+vocab:1291270,N4,差し上げる,さしあげる,biếu; tặng (khiêm nhường); nâng lên,khiêm nhường ngữ của あげる,"duyệt theo ủy quyền tác giả 07/12/2026, chưa người bản ngữ soát",duyet
+vocab:1291500,N4,砂,すな,cát,,"duyệt theo ủy quyền tác giả 07/12/2026, chưa người bản ngữ soát",duyet
+vocab:1293640,N4,さ来月,さらいげつ,tháng sau nữa,,"duyệt theo ủy quyền tác giả 07/12/2026, chưa người bản ngữ soát",duyet
+vocab:1293650,N4,さ来週,さらいしゅう,tuần sau nữa,,"duyệt theo ủy quyền tác giả 07/12/2026, chưa người bản ngữ soát",duyet
+vocab:1293780,N4,最近,さいきん,gần đây; dạo này,,"duyệt theo ủy quyền tác giả 07/12/2026, chưa người bản ngữ soát",duyet
+vocab:1293810,N4,最後,さいご,cuối cùng; sau cùng,,"duyệt theo ủy quyền tác giả 07/12/2026, chưa người bản ngữ soát",duyet
+vocab:1293990,N4,最初,さいしょ,đầu tiên; ban đầu,,"duyệt theo ủy quyền tác giả 07/12/2026, chưa người bản ngữ soát",duyet
+vocab:1294330,N4,妻,つま,vợ,trung tính; hay dùng khi nói về vợ mình,"duyệt theo ủy quyền tác giả 07/12/2026, chưa người bản ngữ soát",duyet
+vocab:1295070,N4,済む,すむ,xong; kết thúc; giải quyết xong,thường gặp trong mẫu 〜ないで済む,"duyệt theo ủy quyền tác giả 07/12/2026, chưa người bản ngữ soát",duyet
+vocab:1295530,N4,細かい,こまかい,nhỏ mịn; chi tiết; tỉ mỉ,,"duyệt theo ủy quyền tác giả 07/12/2026, chưa người bản ngữ soát",duyet
+vocab:1297110,N4,坂,さか,dốc; con dốc,,"duyệt theo ủy quyền tác giả 07/12/2026, chưa người bản ngữ soát",duyet
+vocab:1302070,N4,参る,まいる,đi; đến (khiêm nhường); chịu thua; bó tay,khiêm nhường ngữ của 行く/来る,"duyệt theo ủy quyền tác giả 07/12/2026, chưa người bản ngữ soát",duyet
+vocab:1303770,N4,産業,さんぎょう,công nghiệp; ngành nghề,,"duyệt theo ủy quyền tác giả 07/12/2026, chưa người bản ngữ soát",duyet
+vocab:1304420,N4,しばらく,しばらく,một lúc; một thời gian; tạm thời,,"duyệt theo ủy quyền tác giả 07/12/2026, chưa người bản ngữ soát",duyet
+vocab:1304510,N4,残る,のこる,còn lại; ở lại,,"duyệt theo ủy quyền tác giả 07/12/2026, chưa người bản ngữ soát",duyet
+vocab:1304680,N4,残念,ざんねん,đáng tiếc; tiếc nuối,,"duyệt theo ủy quyền tác giả 07/12/2026, chưa người bản ngữ soát",duyet
+vocab:1307550,N4,始める,はじめる,bắt đầu; mở (cửa hàng/kinh doanh),,"duyệt theo ủy quyền tác giả 07/12/2026, chưa người bản ngữ soát",duyet
+vocab:1307770,N4,子,こ,đứa trẻ; con,,"duyệt theo ủy quyền tác giả 07/12/2026, chưa người bản ngữ soát",duyet
+vocab:1308090,N4,市,し,thành phố,,"duyệt theo ủy quyền tác giả 07/12/2026, chưa người bản ngữ soát",duyet
+vocab:1308690,N4,市民,しみん,công dân; người dân thành phố,,"duyệt theo ủy quyền tác giả 07/12/2026, chưa người bản ngữ soát",duyet
+vocab:1309260,N4,思い出す,おもいだす,nhớ ra; nhớ lại,,"duyệt theo ủy quyền tác giả 07/12/2026, chưa người bản ngữ soát",duyet
+vocab:1309650,N4,指,ゆび,ngón tay; ngón chân,,"duyệt theo ủy quyền tác giả 07/12/2026, chưa người bản ngữ soát",duyet
+vocab:1310050,N4,指輪,ゆびわ,nhẫn,,"duyệt theo ủy quyền tác giả 07/12/2026, chưa người bản ngữ soát",duyet
+vocab:1310260,N4,支度,したく,chuẩn bị; sửa soạn,,"duyệt theo ủy quyền tác giả 07/12/2026, chưa người bản ngữ soát",duyet
+vocab:1310460,N4,うまい,うまい,giỏi; ngon; khéo,,"duyệt theo ủy quyền tác giả 07/12/2026, chưa người bản ngữ soát",duyet
+vocab:1310530,N4,枝,えだ,cành; nhánh,,"duyệt theo ủy quyền tác giả 07/12/2026, chưa người bản ngữ soát",duyet
+vocab:1310640,N4,止む,やむ,tạnh; ngừng; dứt,,"duyệt theo ủy quyền tác giả 07/12/2026, chưa người bản ngữ soát",duyet
+vocab:1310670,N4,止める,とめる,dừng; tắt (máy); đỗ (xe),đọc とめる; khác 止める (やめる) ở dòng sau,"duyệt theo ủy quyền tác giả 07/12/2026, chưa người bản ngữ soát",duyet
+vocab:1310680,N4,止める,やめる,bỏ; thôi; hủy; từ bỏ,đọc やめる; khác 止める (とめる),"duyệt theo ủy quyền tác giả 07/12/2026, chưa người bản ngữ soát",duyet
+vocab:1311450,N4,糸,いと,sợi chỉ; sợi dây,,"duyệt theo ủy quyền tác giả 07/12/2026, chưa người bản ngữ soát",duyet
+vocab:1312350,N4,試験,しけん,kỳ thi; cuộc kiểm tra; thí nghiệm,,"duyệt theo ủy quyền tác giả 07/12/2026, chưa người bản ngữ soát",duyet
+vocab:1312420,N4,試合,しあい,trận đấu; cuộc thi đấu,,"duyệt theo ủy quyền tác giả 07/12/2026, chưa người bản ngữ soát",duyet
+vocab:1313080,N4,歯医者,はいしゃ,nha sĩ,,"duyệt theo ủy quyền tác giả 07/12/2026, chưa người bản ngữ soát",duyet
+vocab:1313580,N4,こと,こと,việc; điều; chuyện,danh từ hình thức; thường viết kana; xuất hiện trong nhiều mẫu ngữ pháp,"duyệt theo ủy quyền tác giả 07/12/2026, chưa người bản ngữ soát",duyet
+vocab:1313850,N4,事故,じこ,tai nạn; sự cố,,"duyệt theo ủy quyền tác giả 07/12/2026, chưa người bản ngữ soát",duyet
+vocab:1314400,N4,事務所,じむしょ,văn phòng,,"duyệt theo ủy quyền tác giả 07/12/2026, chưa người bản ngữ soát",duyet
+vocab:1314600,N4,似る,にる,giống; giống như,,"duyệt theo ủy quyền tác giả 07/12/2026, chưa người bản ngữ soát",duyet
+vocab:1315130,N4,字,じ,chữ; chữ viết; nét chữ,,"duyệt theo ủy quyền tác giả 07/12/2026, chưa người bản ngữ soát",duyet
+vocab:1315240,N4,寺,てら,chùa,,"duyệt theo ủy quyền tác giả 07/12/2026, chưa người bản ngữ soát",duyet
+vocab:1316300,N4,時代,じだい,thời đại; thời kỳ,,"duyệt theo ủy quyền tác giả 07/12/2026, chưa người bản ngữ soát",duyet
+vocab:1318720,N4,自由,じゆう,tự do,,"duyệt theo ủy quyền tác giả 07/12/2026, chưa người bản ngữ soát",duyet
+vocab:1319580,N4,しかる,しかる,mắng; quở trách,thường viết 叱る,"duyệt theo ủy quyền tác giả 07/12/2026, chưa người bản ngữ soát",duyet
+vocab:1320140,N4,失敗,しっぱい,thất bại; sai sót,,"duyệt theo ủy quyền tác giả 07/12/2026, chưa người bản ngữ soát",duyet
+vocab:1322320,N4,捨てる,すてる,vứt đi; bỏ đi; từ bỏ,,"duyệt theo ủy quyền tác giả 07/12/2026, chưa người bản ngữ soát",duyet
+vocab:1322700,N4,社会,しゃかい,xã hội,,"duyệt theo ủy quyền tác giả 07/12/2026, chưa người bản ngữ soát",duyet
+vocab:1322920,N4,社長,しゃちょう,giám đốc; chủ tịch công ty,,"duyệt theo ủy quyền tác giả 07/12/2026, chưa người bản ngữ soát",duyet
+vocab:1323010,N4,謝る,あやまる,xin lỗi,,"duyệt theo ủy quyền tác giả 07/12/2026, chưa người bản ngữ soát",duyet
+vocab:1323500,N4,じゃま,じゃま,phiền hà; cản trở; quấy rầy,thường viết kana; 'ghé thăm' (お邪魔します) cũng hay gặp,"duyệt theo ủy quyền tác giả 07/12/2026, chưa người bản ngữ soát",duyet
+vocab:1326830,N4,取り替える,とりかえる,đổi; thay,,"duyệt theo ủy quyền tác giả 07/12/2026, chưa người bản ngữ soát",duyet
+vocab:1328090,N4,手袋,てぶくろ,găng tay,,"duyệt theo ủy quyền tác giả 07/12/2026, chưa người bản ngữ soát",duyet
+vocab:1328190,N4,手伝う,てつだう,giúp; giúp đỡ,,"duyệt theo ủy quyền tác giả 07/12/2026, chưa người bản ngữ soát",duyet
+vocab:1329000,N4,趣味,しゅみ,sở thích; thú vui,,"duyệt theo ủy quyền tác giả 07/12/2026, chưa người bản ngữ soát",duyet
+vocab:1329590,N4,受ける,うける,nhận; dự (thi); chịu,,"duyệt theo ủy quyền tác giả 07/12/2026, chưa người bản ngữ soát",duyet
+vocab:1332570,N4,拾う,ひろう,nhặt; nhặt lên; chọn,,"duyệt theo ủy quyền tác giả 07/12/2026, chưa người bản ngữ soát",duyet
+vocab:1333090,N4,習慣,しゅうかん,thói quen; phong tục; tập quán,,"duyệt theo ủy quyền tác giả 07/12/2026, chưa người bản ngữ soát",duyet
+vocab:1333550,N4,集まる,あつまる,tụ họp; tập trung (tự động),tự động từ,"duyệt theo ủy quyền tác giả 07/12/2026, chưa người bản ngữ soát",duyet
+vocab:1333560,N4,集める,あつめる,thu thập; tập hợp (tha động); quyên góp,,"duyệt theo ủy quyền tác giả 07/12/2026, chưa người bản ngữ soát",duyet
+vocab:1334080,N4,住所,じゅうしょ,địa chỉ,,"duyệt theo ủy quyền tác giả 07/12/2026, chưa người bản ngữ soát",duyet
+vocab:1335080,N4,十分,じゅうぶん,đủ; đầy đủ; kỹ lưỡng,,"duyệt theo ủy quyền tác giả 07/12/2026, chưa người bản ngữ soát",duyet
+vocab:1335440,N4,柔道,じゅうどう,judo; nhu đạo,,"duyệt theo ủy quyền tác giả 07/12/2026, chưa người bản ngữ soát",duyet
+vocab:1339460,N4,出席,しゅっせき,có mặt; tham dự,,"duyệt theo ủy quyền tác giả 07/12/2026, chưa người bản ngữ soát",duyet
+vocab:1340000,N4,出発,しゅっぱつ,khởi hành; xuất phát,,"duyệt theo ủy quyền tác giả 07/12/2026, chưa người bản ngữ soát",duyet
+vocab:1340460,N4,できるだけ,できるだけ,cố hết sức có thể; càng… càng tốt,,"duyệt theo ủy quyền tác giả 07/12/2026, chưa người bản ngữ soát",duyet
+vocab:1341670,N4,準備,じゅんび,chuẩn bị,,"duyệt theo ủy quyền tác giả 07/12/2026, chưa người bản ngữ soát",duyet
+vocab:1345250,N4,女性,じょせい,phụ nữ; nữ giới,,"duyệt theo ủy quyền tác giả 07/12/2026, chưa người bản ngữ soát",duyet
+vocab:1345605,N4,そろそろ,そろそろ,sắp sửa; đã đến lúc; từ từ,,"duyệt theo ủy quyền tác giả 07/12/2026, chưa người bản ngữ soát",duyet
+vocab:1346150,N4,勝つ,かつ,thắng; chiến thắng,,"duyệt theo ủy quyền tác giả 07/12/2026, chưa người bản ngữ soát",duyet
+vocab:1346370,N4,召し上がる,めしあがる,ăn; uống (kính ngữ),kính ngữ,"duyệt theo ủy quyền tác giả 07/12/2026, chưa người bản ngữ soát",duyet
+vocab:1347710,N4,将来,しょうらい,tương lai,,"duyệt theo ủy quyền tác giả 07/12/2026, chưa người bản ngữ soát",duyet
+vocab:1347870,N4,小学校,しょうがっこう,trường tiểu học,,"duyệt theo ủy quyền tác giả 07/12/2026, chưa người bản ngữ soát",duyet
+vocab:1348430,N4,小説,しょうせつ,tiểu thuyết,,"duyệt theo ủy quyền tác giả 07/12/2026, chưa người bản ngữ soát",duyet
+vocab:1348530,N4,小鳥,ことり,chim nhỏ,,"duyệt theo ủy quyền tác giả 07/12/2026, chưa người bản ngữ soát",duyet
+vocab:1349410,N4,とこや,とこや,tiệm cắt tóc; thợ cắt tóc,thường viết 床屋,"duyệt theo ủy quyền tác giả 07/12/2026, chưa người bản ngữ soát",duyet
+vocab:1349480,N4,承知,しょうち,biết; đồng ý; chấp thuận,dạng 承知しました dùng như 'tôi đã rõ' (lịch sự),"duyệt theo ủy quyền tác giả 07/12/2026, chưa người bản ngữ soát",duyet
+vocab:1349610,N4,招待,しょうたい,mời; lời mời,,"duyệt theo ủy quyền tác giả 07/12/2026, chưa người bản ngữ soát",duyet
+vocab:1350080,N4,消しゴム,けしゴム,cục tẩy; gôm,,"duyệt theo ủy quyền tác giả 07/12/2026, chưa người bản ngữ soát",duyet
+vocab:1350600,N4,焼く,やく,nướng; đốt; nung,,"duyệt theo ủy quyền tác giả 07/12/2026, chưa người bản ngữ soát",duyet
+vocab:1350610,N4,焼ける,やける,cháy; được nướng; cháy nắng,,"duyệt theo ủy quyền tác giả 07/12/2026, chưa người bản ngữ soát",duyet
+vocab:1351360,N4,笑う,わらう,cười; mỉm cười; chê cười,,"duyệt theo ủy quyền tác giả 07/12/2026, chưa người bản ngữ soát",duyet
+vocab:1351430,N4,紹介,しょうかい,giới thiệu,,"duyệt theo ủy quyền tác giả 07/12/2026, chưa người bản ngữ soát",duyet
+vocab:1352290,N4,上がる,あがる,lên; đi lên; tăng lên; vào (nhà),,"duyệt theo ủy quyền tác giả 07/12/2026, chưa người bản ngữ soát",duyet
+vocab:1355810,N4,場合,ばあい,trường hợp; tình huống,,"duyệt theo ủy quyền tác giả 07/12/2026, chưa người bản ngữ soát",duyet
+vocab:1355850,N4,場所,ばしょ,nơi; chỗ; địa điểm,,"duyệt theo ủy quyền tác giả 07/12/2026, chưa người bản ngữ soát",duyet
+vocab:1356750,N4,畳,たたみ,chiếu tatami,,"duyệt theo ủy quyền tác giả 07/12/2026, chưa người bản ngữ soát",duyet
+vocab:1357210,N4,飾る,かざる,trang trí; trưng bày,,"duyệt theo ủy quyền tác giả 07/12/2026, chưa người bản ngữ soát",duyet
+vocab:1357250,N4,植える,うえる,trồng; cấy,,"duyệt theo ủy quyền tác giả 07/12/2026, chưa người bản ngữ soát",duyet
+vocab:1357980,N4,触る,さわる,chạm; sờ,,"duyệt theo ủy quyền tác giả 07/12/2026, chưa người bản ngữ soát",duyet
+vocab:1358490,N4,食事,しょくじ,bữa ăn; dùng bữa,,"duyệt theo ủy quyền tác giả 07/12/2026, chưa người bản ngữ soát",duyet
+vocab:1358680,N4,食料品,しょくりょうひん,thực phẩm; hàng tạp hóa,,"duyệt theo ủy quyền tác giả 07/12/2026, chưa người bản ngữ soát",duyet
+vocab:1360320,N4,寝坊,ねぼう,ngủ dậy muộn; ngủ nướng,,"duyệt theo ủy quyền tác giả 07/12/2026, chưa người bản ngữ soát",duyet
+vocab:1360480,N4,心,こころ,tâm; lòng; tâm hồn,,"duyệt theo ủy quyền tác giả 07/12/2026, chưa người bản ngữ soát",duyet
+vocab:1360930,N4,心配,しんぱい,lo lắng; lo ngại,,"duyệt theo ủy quyền tác giả 07/12/2026, chưa người bản ngữ soát",duyet
+vocab:1362400,N4,新聞社,しんぶんしゃ,tòa soạn báo; công ty báo chí,,"duyệt theo ủy quyền tác giả 07/12/2026, chưa người bản ngữ soát",duyet
+vocab:1362490,N4,森,もり,rừng,,"duyệt theo ủy quyền tác giả 07/12/2026, chưa người bản ngữ soát",duyet
+vocab:1362640,N4,深い,ふかい,sâu; dày đặc; thân thiết,,"duyệt theo ủy quyền tác giả 07/12/2026, chưa người bản ngữ soát",duyet
+vocab:1362950,N4,申し上げる,もうしあげる,nói; thưa (khiêm nhường),khiêm nhường ngữ,"duyệt theo ủy quyền tác giả 07/12/2026, chưa người bản ngữ soát",duyet
+vocab:1363090,N4,申す,もうす,nói; tên là (khiêm nhường),khiêm nhường ngữ,"duyệt theo ủy quyền tác giả 07/12/2026, chưa người bản ngữ soát",duyet
+vocab:1364360,N4,まじめ,まじめ,nghiêm túc; chăm chỉ; thật thà,,"duyệt theo ủy quyền tác giả 07/12/2026, chưa người bản ngữ soát",duyet
+vocab:1364670,N4,神社,じんじゃ,đền thờ Thần đạo,,"duyệt theo ủy quyền tác giả 07/12/2026, chưa người bản ngữ soát",duyet
+vocab:1365040,N4,親,おや,bố mẹ; cha mẹ,,"duyệt theo ủy quyền tác giả 07/12/2026, chưa người bản ngữ soát",duyet
+vocab:1365250,N4,親切,しんせつ,tốt bụng; tử tế; thân thiện,,"duyệt theo ủy quyền tác giả 07/12/2026, chưa người bản ngữ soát",duyet
+vocab:1365980,N4,進む,すすむ,tiến lên; tiến triển; học lên (cấp),,"duyệt theo ủy quyền tác giả 07/12/2026, chưa người bản ngữ soát",duyet
+vocab:1367120,N4,人形,にんぎょう,búp bê; con rối,,"duyệt theo ủy quyền tác giả 07/12/2026, chưa người bản ngữ soát",duyet
+vocab:1367300,N4,人口,じんこう,dân số,,"duyệt theo ủy quyền tác giả 07/12/2026, chưa người bản ngữ soát",duyet
+vocab:1369900,N4,ごみ,ごみ,rác,,"duyệt theo ủy quyền tác giả 07/12/2026, chưa người bản ngữ soát",duyet
+vocab:1369940,N4,尋ねる,たずねる,hỏi; tìm hiểu,,"duyệt theo ủy quyền tác giả 07/12/2026, chưa người bản ngữ soát",duyet
+vocab:1371320,N4,水泳,すいえい,bơi lội,,"duyệt theo ủy quyền tác giả 07/12/2026, chưa người bản ngữ soát",duyet
+vocab:1371920,N4,水道,すいどう,hệ thống nước; nước máy,,"duyệt theo ủy quyền tác giả 07/12/2026, chưa người bản ngữ soát",duyet
+vocab:1372800,N4,ずいぶん,ずいぶん,khá; rất; vô cùng,,"duyệt theo ủy quyền tác giả 07/12/2026, chưa người bản ngữ soát",duyet
+vocab:1372980,N4,数学,すうがく,toán học,,"duyệt theo ủy quyền tác giả 07/12/2026, chưa người bản ngữ soát",duyet
+vocab:1373860,N4,世界,せかい,thế giới,,"duyệt theo ủy quyền tác giả 07/12/2026, chưa người bản ngữ soát",duyet
+vocab:1374300,N4,世話,せわ,chăm sóc; giúp đỡ; phiền toái,,"duyệt theo ủy quyền tác giả 07/12/2026, chưa người bản ngữ soát",duyet
+vocab:1374530,N4,ぜひ,ぜひ,nhất định; chắc chắn (xin hãy…),,"duyệt theo ủy quyền tác giả 07/12/2026, chưa người bản ngữ soát",duyet
+vocab:1374550,N4,凄い,すごい,tuyệt vời; ghê gớm; kinh khủng,,"duyệt theo ủy quyền tác giả 07/12/2026, chưa người bản ngữ soát",duyet
+vocab:1375620,N4,なるべく,なるべく,càng... càng tốt; cố hết mức; nếu có thể,,"duyệt theo ủy quyền tác giả 07/12/2026, chưa người bản ngữ soát",duyet
+vocab:1375820,N4,なるほど,なるほど,ra vậy; quả thật; đúng là,,"duyệt theo ủy quyền tác giả 07/12/2026, chưa người bản ngữ soát",duyet
+vocab:1375970,N4,政治,せいじ,chính trị,,"duyệt theo ủy quyền tác giả 07/12/2026, chưa người bản ngữ soát",duyet
+vocab:1376310,N4,星,ほし,ngôi sao; sao,,"duyệt theo ủy quyền tác giả 07/12/2026, chưa người bản ngữ soát",duyet
+vocab:1376600,N4,正しい,ただしい,đúng; chính xác; chính trực,,"duyệt theo ủy quyền tác giả 07/12/2026, chưa người bản ngữ soát",duyet
+vocab:1378520,N4,生きる,いきる,sống; sinh sống; kiếm sống,,"duyệt theo ủy quyền tác giả 07/12/2026, chưa người bản ngữ soát",duyet
+vocab:1378860,N4,生活,せいかつ,cuộc sống; sinh hoạt,,"duyệt theo ủy quyền tác giả 07/12/2026, chưa người bản ngữ soát",duyet
+vocab:1378990,N4,生産,せいさん,sản xuất,,"duyệt theo ủy quyền tác giả 07/12/2026, chưa người bản ngữ soát",duyet
+vocab:1379750,N4,盛ん,さかん,thịnh vượng; phát triển; sôi nổi,,"duyệt theo ủy quyền tác giả 07/12/2026, chưa người bản ngữ soát",duyet
+vocab:1381100,N4,西洋,せいよう,phương Tây; Tây phương,,"duyệt theo ủy quyền tác giả 07/12/2026, chưa người bản ngữ soát",duyet
+vocab:1382250,N4,席,せき,chỗ ngồi; ghế,,"duyệt theo ủy quyền tác giả 07/12/2026, chưa người bản ngữ soát",duyet
+vocab:1382370,N4,昔,むかし,ngày xưa; thời xưa,,"duyệt theo ủy quyền tác giả 07/12/2026, chưa người bản ngữ soát",duyet
+vocab:1382440,N4,石,いし,đá; hòn đá,,"duyệt theo ủy quyền tác giả 07/12/2026, chưa người bản ngữ soát",duyet
+vocab:1382980,N4,つもり,つもり,định; ý định; tưởng là,,"duyệt theo ủy quyền tác giả 07/12/2026, chưa người bản ngữ soát",duyet
+vocab:1383260,N4,あかちゃん,あかちゃん,em bé,,"duyệt theo ủy quyền tác giả 07/12/2026, chưa người bản ngữ soát",duyet
+vocab:1383310,N4,赤ん坊,あかんぼう,em bé; trẻ sơ sinh,,"duyệt theo ủy quyền tác giả 07/12/2026, chưa người bản ngữ soát",duyet
+vocab:1385910,N4,折る,おる,bẻ gãy; gập; gấp,,"duyệt theo ủy quyền tác giả 07/12/2026, chưa người bản ngữ soát",duyet
+vocab:1385920,N4,折れる,おれる,gãy; bị gập; nhượng bộ,,"duyệt theo ủy quyền tác giả 07/12/2026, chưa người bản ngữ soát",duyet
+vocab:1386460,N4,説明,せつめい,giải thích; trình bày,,"duyệt theo ủy quyền tác giả 07/12/2026, chưa người bản ngữ soát",duyet
+vocab:1387240,N4,まず,まず,trước hết; trước tiên; có lẽ,,"duyệt theo ủy quyền tác giả 07/12/2026, chưa người bản ngữ soát",duyet
+vocab:1388410,N4,先輩,せんぱい,đàn anh; tiền bối,,"duyệt theo ủy quyền tác giả 07/12/2026, chưa người bản ngữ soát",duyet
+vocab:1390360,N4,戦争,せんそう,chiến tranh,,"duyệt theo ủy quyền tác giả 07/12/2026, chưa người bản ngữ soát",duyet
+vocab:1390800,N4,浅い,あさい,nông; cạn; sơ sài,,"duyệt theo ủy quyền tác giả 07/12/2026, chưa người bản ngữ soát",duyet
+vocab:1391780,N4,線,せん,đường; tuyến; dây,,"duyệt theo ủy quyền tác giả 07/12/2026, chưa người bản ngữ soát",duyet
+vocab:1395620,N4,ぜんぜん,ぜんぜん,hoàn toàn (không); hoàn toàn,thường đi với phủ định ('hoàn toàn không'),"duyệt theo ủy quyền tác giả 07/12/2026, chưa người bản ngữ soát",duyet
+vocab:1396840,N4,祖父,そふ,ông (nội/ngoại) của mình,khiêm xưng khi nói về ông của mình,"duyệt theo ủy quyền tác giả 07/12/2026, chưa người bản ngữ soát",duyet
+vocab:1396860,N4,祖母,そぼ,bà (nội/ngoại) của mình,khiêm xưng khi nói về bà của mình,"duyệt theo ủy quyền tác giả 07/12/2026, chưa người bản ngữ soát",duyet
+vocab:1397300,N4,すばらしい,すばらしい,tuyệt vời; tuyệt diệu,,"duyệt theo ủy quyền tác giả 07/12/2026, chưa người bản ngữ soát",duyet
+vocab:1401210,N4,相談,そうだん,bàn bạc; xin ý kiến,,"duyệt theo ủy quyền tác giả 07/12/2026, chưa người bản ngữ soát",duyet
+vocab:1401910,N4,草,くさ,cỏ; cây cỏ,,"duyệt theo ủy quyền tác giả 07/12/2026, chưa người bản ngữ soát",duyet
+vocab:1402730,N4,送る,おくる,gửi; tiễn; đưa,,"duyệt theo ủy quyền tác giả 07/12/2026, chưa người bản ngữ soát",duyet
+vocab:1403040,N4,騒ぐ,さわぐ,làm ồn; náo động; ồn ào,,"duyệt theo ủy quyền tác giả 07/12/2026, chưa người bản ngữ soát",duyet
+vocab:1404390,N4,息子,むすこ,con trai,,"duyệt theo ủy quyền tác giả 07/12/2026, chưa người bản ngữ soát",duyet
+vocab:1404700,N4,足す,たす,cộng; thêm vào,,"duyệt theo ủy quyền tác giả 07/12/2026, chưa người bản ngữ soát",duyet
+vocab:1404740,N4,足りる,たりる,đủ; xứng đáng,,"duyệt theo ủy quyền tác giả 07/12/2026, chưa người bản ngữ soát",duyet
+vocab:1405790,N4,続く,つづく,tiếp tục; kéo dài,,"duyệt theo ủy quyền tác giả 07/12/2026, chưa người bản ngữ soát",duyet
+vocab:1405800,N4,続ける,つづける,tiếp tục (làm); duy trì,,"duyệt theo ủy quyền tác giả 07/12/2026, chưa người bản ngữ soát",duyet
+vocab:1405890,N4,卒業,そつぎょう,tốt nghiệp,,"duyệt theo ủy quyền tác giả 07/12/2026, chưa người bản ngữ soát",duyet
+vocab:1408220,N4,太る,ふとる,béo lên; tăng cân,,"duyệt theo ủy quyền tác giả 07/12/2026, chưa người bản ngữ soát",duyet
+vocab:1408810,N4,打つ,うつ,đánh; đập; gõ,,"duyệt theo ủy quyền tác giả 07/12/2026, chưa người bản ngữ soát",duyet
+vocab:1409110,N4,だめ,だめ,không được; vô ích; hỏng; cấm,,"duyệt theo ủy quyền tác giả 07/12/2026, chưa người bản ngữ soát",duyet
+vocab:1411300,N4,退院,たいいん,xuất viện,,"duyệt theo ủy quyền tác giả 07/12/2026, chưa người bản ngữ soát",duyet
+vocab:1413260,N4,大学生,だいがくせい,sinh viên đại học,,"duyệt theo ủy quyền tác giả 07/12/2026, chưa người bản ngữ soát",duyet
+vocab:1413940,N4,大事,だいじ,quan trọng; quý giá; hệ trọng,,"duyệt theo ủy quyền tác giả 07/12/2026, chưa người bản ngữ soát",duyet
+vocab:1414470,N4,大体,だいたい,đại khái; nói chung; hầu hết,,"duyệt theo ủy quyền tác giả 07/12/2026, chưa người bản ngữ soát",duyet
+vocab:1414580,N4,たいてい,たいてい,thường; hầu hết; chắc là,,"duyệt theo ủy quyền tác giả 07/12/2026, chưa người bản ngữ soát",duyet
+vocab:1414920,N4,大分,だいぶ,khá nhiều; đáng kể,thường viết kana,"duyệt theo ủy quyền tác giả 07/12/2026, chưa người bản ngữ soát",duyet
+vocab:1416700,N4,棚,たな,cái kệ; giá,,"duyệt theo ủy quyền tác giả 07/12/2026, chưa người bản ngữ soát",duyet
+vocab:1419860,N4,暖房,だんぼう,máy sưởi; sưởi ấm,,"duyệt theo ủy quyền tác giả 07/12/2026, chưa người bản ngữ soát",duyet
+vocab:1420160,N4,男性,だんせい,nam giới; đàn ông,,"duyệt theo ủy quyền tác giả 07/12/2026, chưa người bản ngữ soát",duyet
+vocab:1420410,N4,知らせる,しらせる,báo; thông báo,,"duyệt theo ủy quyền tác giả 07/12/2026, chưa người bản ngữ soát",duyet
+vocab:1421210,N4,地震,じしん,động đất,,"duyệt theo ủy quyền tác giả 07/12/2026, chưa người bản ngữ soát",duyet
+vocab:1421540,N4,地理,ちり,địa lý,,"duyệt theo ủy quyền tác giả 07/12/2026, chưa người bản ngữ soát",duyet
+vocab:1421630,N4,恥ずかしい,はずかしい,xấu hổ; ngại; ngượng,,"duyệt theo ủy quyền tác giả 07/12/2026, chưa người bản ngữ soát",duyet
+vocab:1421900,N4,致す,いたす,làm (khiêm nhường ngữ),khiêm nhường ngữ của する,"duyệt theo ủy quyền tác giả 07/12/2026, chưa người bản ngữ soát",duyet
+vocab:1423240,N4,着物,きもの,kimono; quần áo,,"duyệt theo ủy quyền tác giả 07/12/2026, chưa người bản ngữ soát",duyet
+vocab:1423650,N4,中学校,ちゅうがっこう,trường cấp hai; trung học cơ sở,,"duyệt theo ủy quyền tác giả 07/12/2026, chưa người bản ngữ soát",duyet
+vocab:1426290,N4,昼休み,ひるやすみ,nghỉ trưa; giờ nghỉ trưa,,"duyệt theo ủy quyền tác giả 07/12/2026, chưa người bản ngữ soát",duyet
+vocab:1426530,N4,注意,ちゅうい,chú ý; cẩn thận; nhắc nhở,,"duyệt theo ủy quyền tác giả 07/12/2026, chưa người bản ngữ soát",duyet
+vocab:1426590,N4,注射,ちゅうしゃ,tiêm; mũi tiêm,,"duyệt theo ủy quyền tác giả 07/12/2026, chưa người bản ngữ soát",duyet
+vocab:1426680,N4,虫,むし,côn trùng; sâu bọ,,"duyệt theo ủy quyền tác giả 07/12/2026, chưa người bản ngữ soát",duyet
+vocab:1426920,N4,駐車場,ちゅうしゃじょう,bãi đỗ xe,,"duyệt theo ủy quyền tác giả 07/12/2026, chưa người bản ngữ soát",duyet
+vocab:1427360,N4,丁寧,ていねい,lịch sự; cẩn thận; chu đáo,,"duyệt theo ủy quyền tác giả 07/12/2026, chưa người bản ngữ soát",duyet
+vocab:1429060,N4,調べる,しらべる,tìm hiểu; kiểm tra; tra cứu,,"duyệt theo ủy quyền tác giả 07/12/2026, chưa người bản ngữ soát",duyet
+vocab:1431850,N4,珍しい,めずらしい,hiếm; lạ; hiếm thấy,,"duyệt theo ủy quyền tác giả 07/12/2026, chưa người bản ngữ soát",duyet
+vocab:1432850,N4,通う,かよう,đi lại; đi học/đi làm (đều đặn),,"duyệt theo ủy quyền tác giả 07/12/2026, chưa người bản ngữ soát",duyet
+vocab:1433030,N4,通る,とおる,đi qua; đi ngang qua; (tuyến xe/tàu) chạy qua,,"duyệt theo ủy quyền tác giả 07/12/2026, chưa người bản ngữ soát",duyet
+vocab:1433680,N4,漬ける,つける,ngâm; muối (dưa),,"duyệt theo ủy quyền tác giả 07/12/2026, chưa người bản ngữ soát",duyet
+vocab:1434120,N4,釣る,つる,câu cá; dụ dỗ,,"duyệt theo ủy quyền tác giả 07/12/2026, chưa người bản ngữ soát",duyet
+vocab:1436510,N4,ほど,ほど,khoảng; mức độ; đến mức,trợ từ chỉ mức độ; hay gặp trong 〜ほど〜ない,"duyệt theo ủy quyền tác giả 07/12/2026, chưa người bản ngữ soát",duyet
+vocab:1437450,N4,適当,てきとう,thích hợp; qua loa; tùy tiện,nghĩa 2 mang sắc thái 'cho có',"duyệt theo ủy quyền tác giả 07/12/2026, chưa người bản ngữ soát",duyet
+vocab:1438770,N4,天気予報,てんきよほう,dự báo thời tiết,,"duyệt theo ủy quyền tác giả 07/12/2026, chưa người bản ngữ soát",duyet
+vocab:1440660,N4,展覧会,てんらんかい,triển lãm,,"duyệt theo ủy quyền tác giả 07/12/2026, chưa người bản ngữ soát",duyet
+vocab:1440670,N4,店員,てんいん,nhân viên cửa hàng,,"duyệt theo ủy quyền tác giả 07/12/2026, chưa người bản ngữ soát",duyet
+vocab:1441390,N4,点,てん,điểm; chấm; điểm số,,"duyệt theo ủy quyền tác giả 07/12/2026, chưa người bản ngữ soát",duyet
+vocab:1441870,N4,伝える,つたえる,truyền đạt; nhắn lại; truyền lại,,"duyệt theo ủy quyền tác giả 07/12/2026, chưa người bản ngữ soát",duyet
+vocab:1442750,N4,田舎,いなか,quê; nông thôn; quê hương,,"duyệt theo ủy quyền tác giả 07/12/2026, chưa người bản ngữ soát",duyet
+vocab:1443660,N4,電灯,でんとう,đèn điện,,"duyệt theo ủy quyền tác giả 07/12/2026, chưa người bản ngữ soát",duyet
+vocab:1443760,N4,電報,でんぽう,bức điện báo,,"duyệt theo ủy quyền tác giả 07/12/2026, chưa người bản ngữ soát",duyet
+vocab:1444270,N4,塗る,ぬる,sơn; bôi; quét,,"duyệt theo ủy quyền tác giả 07/12/2026, chưa người bản ngữ soát",duyet
+vocab:1444980,N4,都合,つごう,hoàn cảnh; sự thuận tiện; lý do,,"duyệt theo ủy quyền tác giả 07/12/2026, chưa người bản ngữ soát",duyet
+vocab:1445690,N4,怒る,おこる,giận; nổi giận; mắng,,"duyệt theo ủy quyền tác giả 07/12/2026, chưa người bản ngữ soát",duyet
+vocab:1445790,N4,倒れる,たおれる,ngã; đổ; sụp; ngã bệnh,,"duyệt theo ủy quyền tác giả 07/12/2026, chưa người bản ngữ soát",duyet
+vocab:1446760,N4,島,しま,đảo; hòn đảo,,"duyệt theo ủy quyền tác giả 07/12/2026, chưa người bản ngữ soát",duyet
+vocab:1447000,N4,投げる,なげる,ném; quăng; bỏ cuộc,,"duyệt theo ủy quyền tác giả 07/12/2026, chưa người bản ngữ soát",duyet
+vocab:1448440,N4,盗む,ぬすむ,ăn trộm; lấy cắp,,"duyệt theo ủy quyền tác giả 07/12/2026, chưa người bản ngữ soát",duyet
+vocab:1448580,N4,湯,ゆ,nước nóng; nước sôi; bồn tắm nước nóng,,"duyệt theo ủy quyền tác giả 07/12/2026, chưa người bản ngữ soát",duyet
+vocab:1449530,N4,答え,こたえ,câu trả lời; đáp án,,"duyệt theo ủy quyền tác giả 07/12/2026, chưa người bản ngữ soát",duyet
+vocab:1449890,N4,とうとう,とうとう,cuối cùng; rốt cuộc,,"duyệt theo ủy quyền tác giả 07/12/2026, chưa người bản ngữ soát",duyet
+vocab:1450270,N4,踏む,ふむ,giẫm; đạp; đặt chân đến; trải qua,,"duyệt theo ủy quyền tác giả 07/12/2026, chưa người bản ngữ soát",duyet
+vocab:1450330,N4,逃げる,にげる,chạy trốn; trốn thoát; né tránh,,"duyệt theo ủy quyền tác giả 07/12/2026, chưa người bản ngữ soát",duyet
+vocab:1451210,N4,動く,うごく,chuyển động; hoạt động; di chuyển,,"duyệt theo ủy quyền tác giả 07/12/2026, chưa người bản ngữ soát",duyet
+vocab:1451490,N4,動物園,どうぶつえん,sở thú; vườn thú,,"duyệt theo ủy quyền tác giả 07/12/2026, chưa người bản ngữ soát",duyet
+vocab:1454180,N4,道具,どうぐ,dụng cụ; công cụ; đồ dùng,,"duyệt theo ủy quyền tác giả 07/12/2026, chưa người bản ngữ soát",duyet
+vocab:1454670,N4,特に,とくに,đặc biệt; nhất là,,"duyệt theo ủy quyền tác giả 07/12/2026, chưa người bản ngữ soát",duyet
+vocab:1454750,N4,特急,とっきゅう,tàu tốc hành đặc biệt; tàu nhanh ít dừng,,"duyệt theo ủy quyền tác giả 07/12/2026, chưa người bản ngữ soát",duyet
+vocab:1455280,N4,特別,とくべつ,đặc biệt; riêng biệt,,"duyệt theo ủy quyền tác giả 07/12/2026, chưa người bản ngữ soát",duyet
+vocab:1457210,N4,届ける,とどける,chuyển đến; giao tới; báo (cho cơ quan),,"duyệt theo ủy quyền tác giả 07/12/2026, chưa người bản ngữ soát",duyet
+vocab:1457730,N4,うち,うち,trong; trong lúc; trong số; nhà (của mình),"mục mơ hồ; うち còn nghĩa ""nhà"" (家), tác giả soát","duyệt theo ủy quyền tác giả 07/12/2026, chưa người bản ngữ soát",duyet
+vocab:1463770,N4,日,ひ,ngày; mặt trời; ánh nắng,,"duyệt theo ủy quyền tác giả 07/12/2026, chưa người bản ngữ soát",duyet
+vocab:1463930,N4,日記,にっき,nhật ký,,"duyệt theo ủy quyền tác giả 07/12/2026, chưa người bản ngữ soát",duyet
+vocab:1465720,N4,入院,にゅういん,nhập viện,,"duyệt theo ủy quyền tác giả 07/12/2026, chưa người bản ngữ soát",duyet
+vocab:1465850,N4,入学,にゅうがく,nhập học; vào trường,,"duyệt theo ủy quyền tác giả 07/12/2026, chưa người bản ngữ soát",duyet
+vocab:1467620,N4,ぬれる,ぬれる,bị ướt,thường viết 濡れる,"duyệt theo ủy quyền tác giả 07/12/2026, chưa người bản ngữ soát",duyet
+vocab:1467710,N4,熱,ねつ,sốt; nhiệt; nhiệt huyết,,"duyệt theo ủy quyền tác giả 07/12/2026, chưa người bản ngữ soát",duyet
+vocab:1467910,N4,ねっしん,ねっしん,nhiệt tình; hăng hái; chăm chú,thường viết 熱心,"duyệt theo ủy quyền tác giả 07/12/2026, chưa người bản ngữ soát",duyet
+vocab:1472270,N4,拝見,はいけん,xem (khiêm nhường),khiêm nhường ngữ của 見る,"duyệt theo ủy quyền tác giả 07/12/2026, chưa người bản ngữ soát",duyet
+vocab:1472800,N4,背中,せなか,lưng,,"duyệt theo ủy quyền tác giả 07/12/2026, chưa người bản ngữ soát",duyet
+vocab:1473230,N4,倍,ばい,gấp đôi; gấp (số lần),,"duyệt theo ủy quyền tác giả 07/12/2026, chưa người bản ngữ soát",duyet
+vocab:1474850,N4,泊まる,とまる,trọ; ở lại qua đêm (khách sạn),,"duyệt theo ủy quyền tác giả 07/12/2026, chưa người bản ngữ soát",duyet
+vocab:1476430,N4,はず,はず,chắc chắn là; hẳn là; theo dự kiến,mẫu ngữ pháp (V-るはず); đã bỏ nghĩa nock (cung tên) của JMdict,"duyệt theo ủy quyền tác giả 07/12/2026, chưa người bản ngữ soát",duyet
+vocab:1477170,N4,発音,はつおん,phát âm,,"duyệt theo ủy quyền tác giả 07/12/2026, chưa người bản ngữ soát",duyet
+vocab:1477950,N4,髪,かみ,tóc,,"duyệt theo ủy quyền tác giả 07/12/2026, chưa người bản ngữ soát",duyet
+vocab:1480670,N4,反対,はんたい,phản đối; ngược lại; đối diện,,"duyệt theo ủy quyền tác giả 07/12/2026, chưa người bản ngữ soát",duyet
+vocab:1482340,N4,番組,ばんぐみ,chương trình (TV/radio),,"duyệt theo ủy quyền tác giả 07/12/2026, chưa người bản ngữ soát",duyet
+vocab:1483070,N4,彼,かれ,anh ấy; bạn trai,,"duyệt theo ủy quyền tác giả 07/12/2026, chưa người bản ngữ soát",duyet
+vocab:1483090,N4,彼ら,かれら,họ; bọn họ,,"duyệt theo ủy quyền tác giả 07/12/2026, chưa người bản ngữ soát",duyet
+vocab:1483150,N4,彼女,かのじょ,cô ấy; bạn gái,,"duyệt theo ủy quyền tác giả 07/12/2026, chưa người bản ngữ soát",duyet
+vocab:1483190,N4,悲しい,かなしい,buồn; đau buồn,,"duyệt theo ủy quyền tác giả 07/12/2026, chưa người bản ngữ soát",duyet
+vocab:1483540,N4,比べる,くらべる,so sánh,,"duyệt theo ủy quyền tác giả 07/12/2026, chưa người bản ngữ soát",duyet
+vocab:1484930,N4,非常に,ひじょうに,rất; vô cùng,,"duyệt theo ủy quyền tác giả 07/12/2026, chưa người bản ngữ soát",duyet
+vocab:1485520,N4,飛行場,ひこうじょう,sân bay,,"duyệt theo ủy quyền tác giả 07/12/2026, chưa người bản ngữ soát",duyet
+vocab:1486360,N4,美しい,うつくしい,đẹp; xinh đẹp,,"duyệt theo ủy quyền tác giả 07/12/2026, chưa người bản ngữ soát",duyet
+vocab:1486460,N4,美術館,びじゅつかん,bảo tàng mỹ thuật,,"duyệt theo ủy quyền tác giả 07/12/2026, chưa người bản ngữ soát",duyet
+vocab:1487400,N4,必ず,かならず,nhất định; chắc chắn; luôn luôn,,"duyệt theo ủy quyền tác giả 07/12/2026, chưa người bản ngữ soát",duyet
+vocab:1487660,N4,必要,ひつよう,cần thiết; cần,,"duyệt theo ủy quyền tác giả 07/12/2026, chưa người bản ngữ soát",duyet
+vocab:1489340,N4,表,おもて,mặt trước; bề mặt; bên ngoài,,"duyệt theo ủy quyền tác giả 07/12/2026, chưa người bản ngữ soát",duyet
+vocab:1490670,N4,品物,しなもの,hàng hóa; đồ vật,,"duyệt theo ủy quyền tác giả 07/12/2026, chưa người bản ngữ soát",duyet
+vocab:1494860,N4,不便,ふべん,bất tiện,,"duyệt theo ủy quyền tác giả 07/12/2026, chưa người bản ngữ soát",duyet
+vocab:1495740,N4,付く,つく,dính; gắn; được kèm theo,,"duyệt theo ủy quyền tác giả 07/12/2026, chưa người bản ngữ soát",duyet
+vocab:1496480,N4,夫,おっと,chồng,,"duyệt theo ủy quyền tác giả 07/12/2026, chưa người bản ngữ soát",duyet
+vocab:1496890,N4,布団,ふとん,chăn đệm; nệm futon,,"duyệt theo ủy quyền tác giả 07/12/2026, chưa người bản ngữ soát",duyet
+vocab:1497190,N4,普通,ふつう,bình thường; thông thường; tàu thường (dừng mọi ga),,"duyệt theo ủy quyền tác giả 07/12/2026, chưa người bản ngữ soát",duyet
+vocab:1497980,N4,負ける,まける,thua; chịu thua; kém hơn,,"duyệt theo ủy quyền tác giả 07/12/2026, chưa người bản ngữ soát",duyet
+vocab:1499230,N4,ぶどう,ぶどう,nho,thường viết 葡萄,"duyệt theo ủy quyền tác giả 07/12/2026, chưa người bản ngữ soát",duyet
+vocab:1499460,N4,部長,ぶちょう,trưởng phòng; trưởng ban,,"duyệt theo ủy quyền tác giả 07/12/2026, chưa người bản ngữ soát",duyet
+vocab:1500800,N4,復習,ふくしゅう,ôn tập,,"duyệt theo ủy quyền tác giả 07/12/2026, chưa người bản ngữ soát",duyet
+vocab:1501350,N4,複雑,ふくざつ,phức tạp,,"duyệt theo ủy quyền tác giả 07/12/2026, chưa người bản ngữ soát",duyet
+vocab:1501620,N4,払う,はらう,trả (tiền); phủi; xua đi,,"duyệt theo ủy quyền tác giả 07/12/2026, chưa người bản ngữ soát",duyet
+vocab:1501660,N4,沸かす,わかす,đun sôi; đun (nước tắm),,"duyệt theo ủy quyền tác giả 07/12/2026, chưa người bản ngữ soát",duyet
+vocab:1505120,N4,文化,ぶんか,văn hóa,,"duyệt theo ủy quyền tác giả 07/12/2026, chưa người bản ngữ soát",duyet
+vocab:1505190,N4,文学,ぶんがく,văn học,,"duyệt theo ủy quyền tác giả 07/12/2026, chưa người bản ngữ soát",duyet
+vocab:1505600,N4,文法,ぶんぽう,ngữ pháp,,"duyệt theo ủy quyền tác giả 07/12/2026, chưa người bản ngữ soát",duyet
+vocab:1508750,N4,米,こめ,gạo,,"duyệt theo ủy quyền tác giả 07/12/2026, chưa người bản ngữ soát",duyet
+vocab:1509290,N4,壁,かべ,tường; vách; rào cản,,"duyệt theo ủy quyền tác giả 07/12/2026, chưa người bản ngữ soát",duyet
+vocab:1509430,N4,別,べつ,khác; riêng; sự phân biệt,,"duyệt theo ủy quyền tác giả 07/12/2026, chưa người bản ngữ soát",duyet
+vocab:1510640,N4,変,へん,lạ; kỳ lạ; kỳ quặc,,"duyệt theo ủy quyền tác giả 07/12/2026, chưa người bản ngữ soát",duyet
+vocab:1510650,N4,変える,かえる,thay đổi; đổi (tha động),,"duyệt theo ủy quyền tác giả 07/12/2026, chưa người bản ngữ soát",duyet
+vocab:1510790,N4,変わる,かわる,thay đổi; khác lạ (tự động),,"duyệt theo ủy quyền tác giả 07/12/2026, chưa người bản ngữ soát",duyet
+vocab:1511790,N4,片付ける,かたづける,dọn dẹp; sắp xếp; giải quyết,,"duyệt theo ủy quyền tác giả 07/12/2026, chưa người bản ngữ soát",duyet
+vocab:1512220,N4,返事,へんじ,trả lời; hồi âm,,"duyệt theo ủy quyền tác giả 07/12/2026, chưa người bản ngữ soát",duyet
+vocab:1514960,N4,暮れる,くれる,"trời tối; hết (ngày, năm)",,"duyệt theo ủy quyền tác giả 07/12/2026, chưa người bản ngữ soát",duyet
+vocab:1516750,N4,放送,ほうそう,phát sóng; chương trình phát thanh,,"duyệt theo ủy quyền tác giả 07/12/2026, chưa người bản ngữ soát",duyet
+vocab:1517480,N4,法律,ほうりつ,pháp luật; luật,,"duyệt theo ủy quyền tác giả 07/12/2026, chưa người bản ngữ soát",duyet
+vocab:1518070,N4,訪ねる,たずねる,thăm; đến thăm,,"duyệt theo ủy quyền tác giả 07/12/2026, chưa người bản ngữ soát",duyet
+vocab:1518540,N4,亡くなる,なくなる,mất; qua đời,cách nói tế nhị về người chết,"duyệt theo ủy quyền tác giả 07/12/2026, chưa người bản ngữ soát",duyet
+vocab:1519230,N4,忘れ物,わすれもの,đồ bỏ quên; đồ để quên,,"duyệt theo ủy quyền tác giả 07/12/2026, chưa người bản ngữ soát",duyet
+vocab:1520120,N4,貿易,ぼうえき,mậu dịch; thương mại quốc tế,,"duyệt theo ủy quyền tác giả 07/12/2026, chưa người bản ngữ soát",duyet
+vocab:1521400,N4,僕,ぼく,tôi; tớ (nam giới dùng),,"duyệt theo ủy quyền tác giả 07/12/2026, chưa người bản ngữ soát",duyet
+vocab:1522050,N4,ほとんど,ほとんど,hầu hết; gần như; hầu như không (đi với phủ định),,"duyệt theo ủy quyền tác giả 07/12/2026, chưa người bản ngữ soát",duyet
+vocab:1523400,N4,翻訳,ほんやく,dịch (văn bản); bản dịch,,"duyệt theo ủy quyền tác giả 07/12/2026, chưa người bản ngữ soát",duyet
+vocab:1524990,N4,または,または,hoặc; hay là,,"duyệt theo ủy quyền tác giả 07/12/2026, chưa người bản ngữ soát",duyet
+vocab:1526920,N4,漫画,まんが,truyện tranh; manga,,"duyệt theo ủy quyền tác giả 07/12/2026, chưa người bản ngữ soát",duyet
+vocab:1526960,N4,味,あじ,vị; mùi vị; sức hấp dẫn,,"duyệt theo ủy quyền tác giả 07/12/2026, chưa người bản ngữ soát",duyet
+vocab:1527040,N4,味噌,みそ,miso; tương miso,,"duyệt theo ủy quyền tác giả 07/12/2026, chưa người bản ngữ soát",duyet
+vocab:1529330,N4,眠い,ねむい,buồn ngủ,,"duyệt theo ủy quyền tác giả 07/12/2026, chưa người bản ngữ soát",duyet
+vocab:1529390,N4,眠る,ねむる,ngủ; ngủ say,,"duyệt theo ủy quyền tác giả 07/12/2026, chưa người bản ngữ soát",duyet
+vocab:1529410,N4,夢,ゆめ,giấc mơ; ước mơ,,"duyệt theo ủy quyền tác giả 07/12/2026, chưa người bản ngữ soát",duyet
+vocab:1529550,N4,無くなる,なくなる,mất; hết; biến mất,,"duyệt theo ủy quyền tác giả 07/12/2026, chưa người bản ngữ soát",duyet
+vocab:1530970,N4,無理,むり,vô lý; không thể; quá sức,,"duyệt theo ủy quyền tác giả 07/12/2026, chưa người bản ngữ soát",duyet
+vocab:1531190,N4,娘,むすめ,con gái; cô gái,,"duyệt theo ủy quyền tác giả 07/12/2026, chưa người bản ngữ soát",duyet
+vocab:1532910,N4,鳴る,なる,kêu; reo; vang lên,,"duyệt theo ủy quyền tác giả 07/12/2026, chưa người bản ngữ soát",duyet
+vocab:1533820,N4,毛,け,lông; tóc; len,,"duyệt theo ủy quyền tác giả 07/12/2026, chưa người bản ngữ soát",duyet
+vocab:1534870,N4,木綿,もめん,vải bông; cotton,,"duyệt theo ủy quyền tác giả 07/12/2026, chưa người bản ngữ soát",duyet
+vocab:1535780,N4,もちろん,もちろん,tất nhiên; dĩ nhiên,,"duyệt theo ủy quyền tác giả 07/12/2026, chưa người bản ngữ soát",duyet
+vocab:1293700,N4,最も,もっとも,nhất; hơn cả,,"duyệt theo ủy quyền tác giả 07/12/2026, chưa người bản ngữ soát",duyet
+vocab:1535880,N4,戻る,もどる,quay lại; trở về; lấy lại,,"duyệt theo ủy quyền tác giả 07/12/2026, chưa người bản ngữ soát",duyet
+vocab:1535910,N4,もらう,もらう,nhận; được (ai đó làm cho),,"duyệt theo ủy quyền tác giả 07/12/2026, chưa người bản ngữ soát",duyet
+vocab:1537980,N4,役に立つ,やくにたつ,có ích; hữu dụng,,"duyệt theo ủy quyền tác giả 07/12/2026, chưa người bản ngữ soát",duyet
+vocab:1538130,N4,約束,やくそく,hứa; lời hứa; cuộc hẹn,,"duyệt theo ủy quyền tác giả 07/12/2026, chưa người bản ngữ soát",duyet
+vocab:1538330,N4,訳,わけ,lý do; nghĩa; ý nghĩa,thường viết kana trong mẫu 〜わけだ/〜わけがない,"duyệt theo ủy quyền tác giả 07/12/2026, chưa người bản ngữ soát",duyet
+vocab:1538440,N4,踊る,おどる,nhảy; múa,,"duyệt theo ủy quyền tác giả 07/12/2026, chưa người bản ngữ soát",duyet
+vocab:1538820,N4,輸出,ゆしゅつ,xuất khẩu,,"duyệt theo ủy quyền tác giả 07/12/2026, chưa người bản ngữ soát",duyet
+vocab:1538870,N4,輸入,ゆにゅう,nhập khẩu,,"duyệt theo ủy quyền tác giả 07/12/2026, chưa người bản ngữ soát",duyet
+vocab:1539040,N4,優しい,やさしい,hiền; tốt bụng; dịu dàng,,"duyệt theo ủy quyền tác giả 07/12/2026, chưa người bản ngữ soát",duyet
+vocab:1542070,N4,遊び,あそび,trò chơi; sự vui chơi,,"duyệt theo ủy quyền tác giả 07/12/2026, chưa người bản ngữ soát",duyet
+vocab:1543070,N4,予習,よしゅう,chuẩn bị bài,,"duyệt theo ủy quyền tác giả 07/12/2026, chưa người bản ngữ soát",duyet
+vocab:1543240,N4,予定,よてい,dự định; kế hoạch; lịch trình,,"duyệt theo ủy quyền tác giả 07/12/2026, chưa người bản ngữ soát",duyet
+vocab:1543750,N4,予約,よやく,đặt trước; hẹn trước,,"duyệt theo ủy quyền tác giả 07/12/2026, chưa người bản ngữ soát",duyet
+vocab:1545710,N4,揺れる,ゆれる,rung; lắc; đung đưa,,"duyệt theo ủy quyền tác giả 07/12/2026, chưa người bản ngữ soát",duyet
+vocab:1546200,N4,用,よう,việc; việc cần làm; dùng cho,,"duyệt theo ủy quyền tác giả 07/12/2026, chưa người bản ngữ soát",duyet
+vocab:1546220,N4,用意,ようい,chuẩn bị,,"duyệt theo ủy quyền tác giả 07/12/2026, chưa người bản ngữ soát",duyet
+vocab:1546300,N4,用事,ようじ,việc cần làm; việc bận,,"duyệt theo ủy quyền tác giả 07/12/2026, chưa người bản ngữ soát",duyet
+vocab:1546550,N4,葉,は,lá,,"duyệt theo ủy quyền tác giả 07/12/2026, chưa người bản ngữ soát",duyet
+vocab:1546880,N4,踊り,おどり,điệu nhảy; múa,,"duyệt theo ủy quyền tác giả 07/12/2026, chưa người bản ngữ soát",duyet
+vocab:1548550,N4,落ちる,おちる,rơi; rớt; giảm sút,,"duyệt theo ủy quyền tác giả 07/12/2026, chưa người bản ngữ soát",duyet
+vocab:1549660,N4,利用,りよう,sử dụng; tận dụng,,"duyệt theo ủy quyền tác giả 07/12/2026, chưa người bản ngữ soát",duyet
+vocab:1550140,N4,理由,りゆう,lý do,,"duyệt theo ủy quyền tác giả 07/12/2026, chưa người bản ngữ soát",duyet
+vocab:1550190,N4,裏,うら,mặt sau; phía sau; mặt trái,,"duyệt theo ủy quyền tác giả 07/12/2026, chưa người bản ngữ soát",duyet
+vocab:1551530,N4,立てる,たてる,dựng lên; dựng đứng; tạo ra (tiếng động),,"duyệt theo ủy quyền tác giả 07/12/2026, chưa người bản ngữ soát",duyet
+vocab:1552760,N4,留守,るす,vắng nhà; đi vắng; trông nhà,,"duyệt theo ủy quyền tác giả 07/12/2026, chưa người bản ngữ soát",duyet
+vocab:1553130,N4,旅館,りょかん,lữ quán; nhà trọ kiểu Nhật,,"duyệt theo ủy quyền tác giả 07/12/2026, chưa người bản ngữ soát",duyet
+vocab:1554010,N4,両方,りょうほう,cả hai; cả hai bên,,"duyệt theo ủy quyền tác giả 07/12/2026, chưa người bản ngữ soát",duyet
+vocab:1554820,N4,力,ちから,sức lực; sức mạnh; năng lực,,"duyệt theo ủy quyền tác giả 07/12/2026, chưa người bản ngữ soát",duyet
+vocab:1555440,N4,林,はやし,rừng thưa; khu rừng nhỏ,cũng là họ Hayashi,"duyệt theo ủy quyền tác giả 07/12/2026, chưa người bản ngữ soát",duyet
+vocab:1556370,N4,例えば,たとえば,ví dụ; chẳng hạn,,"duyệt theo ủy quyền tác giả 07/12/2026, chưa người bản ngữ soát",duyet
+vocab:1556630,N4,冷える,ひえる,lạnh đi; nguội đi; se lạnh,,"duyệt theo ủy quyền tác giả 07/12/2026, chưa người bản ngữ soát",duyet
+vocab:1557290,N4,冷房,れいぼう,máy lạnh; điều hòa làm mát,,"duyệt theo ủy quyền tác giả 07/12/2026, chưa người bản ngữ soát",duyet
+vocab:1558050,N4,歴史,れきし,lịch sử,,"duyệt theo ủy quyền tác giả 07/12/2026, chưa người bản ngữ soát",duyet
+vocab:1559290,N4,連れる,つれる,dẫn theo; đưa đi cùng,,"duyệt theo ủy quyền tác giả 07/12/2026, chưa người bản ngữ soát",duyet
+vocab:1559900,N4,連絡,れんらく,liên lạc,,"duyệt theo ủy quyền tác giả 07/12/2026, chưa người bản ngữ soát",duyet
+vocab:1562850,N4,腕,うで,cánh tay; tài năng; kỹ năng,,"duyệt theo ủy quyền tác giả 07/12/2026, chưa người bản ngữ soát",duyet
+vocab:1567450,N4,すり,すり,kẻ móc túi,thường viết 掏摸/スリ,"duyệt theo ủy quyền tác giả 07/12/2026, chưa người bản ngữ soát",duyet
+vocab:1576250,N4,一度,いちど,một lần; một lúc,,"duyệt theo ủy quyền tác giả 07/12/2026, chưa người bản ngữ soát",duyet
+vocab:1576900,N4,音,おと,âm thanh; tiếng động,,"duyệt theo ủy quyền tác giả 07/12/2026, chưa người bản ngữ soát",duyet
+vocab:1578700,N4,工場,こうじょう,nhà máy; xưởng,,"duyệt theo ủy quyền tác giả 07/12/2026, chưa người bản ngữ soát",duyet
+vocab:1579720,N4,寂しい,さびしい,buồn; cô đơn; hiu quạnh,,"duyệt theo ủy quyền tác giả 07/12/2026, chưa người bản ngữ soát",duyet
+vocab:1581710,N4,昼間,ひるま,ban ngày,,"duyệt theo ủy quyền tác giả 07/12/2026, chưa người bản ngữ soát",duyet
+vocab:1582200,N4,途中,とちゅう,giữa đường; dọc đường; giữa chừng,,"duyệt theo ủy quyền tác giả 07/12/2026, chưa người bản ngữ soát",duyet
+vocab:1583630,N4,つき,つき,kèm theo; có gắn (〜付き),,"duyệt theo ủy quyền tác giả 07/12/2026, chưa người bản ngữ soát",duyet
+vocab:1584060,N4,包む,つつむ,gói; bọc; bao phủ,,"duyệt theo ủy quyền tác giả 07/12/2026, chưa người bản ngữ soát",duyet
+vocab:1586265,N4,すく,すく,vắng đi; bớt đông; đói bụng,thường viết 空く,"duyệt theo ủy quyền tác giả 07/12/2026, chưa người bản ngữ soát",duyet
+vocab:1587290,N4,いただく,いただく,nhận (khiêm nhường ngữ); ăn; uống,khiêm nhường ngữ; thường viết kana,"duyệt theo ủy quyền tác giả 07/12/2026, chưa người bản ngữ soát",duyet
+vocab:1588060,N4,受付,うけつけ,quầy lễ tân; sự tiếp nhận,,"duyệt theo ủy quyền tác giả 07/12/2026, chưa người bản ngữ soát",duyet
+vocab:1588320,N4,写す,うつす,chép; sao chép; chụp (ảnh),,"duyệt theo ủy quyền tác giả 07/12/2026, chưa người bản ngữ soát",duyet
+vocab:1588550,N4,売り場,うりば,quầy bán; nơi bán hàng,,"duyệt theo ủy quyền tác giả 07/12/2026, chưa người bản ngữ soát",duyet
+vocab:1588730,N4,選ぶ,えらぶ,chọn; lựa chọn,,"duyệt theo ủy quyền tác giả 07/12/2026, chưa người bản ngữ soát",duyet
+vocab:1589030,N4,贈り物,おくりもの,quà tặng; món quà,,"duyệt theo ủy quyền tác giả 07/12/2026, chưa người bản ngữ soát",duyet
+vocab:1589040,N4,遅れる,おくれる,trễ; chậm; tụt lại,,"duyệt theo ủy quyền tác giả 07/12/2026, chưa người bản ngữ soát",duyet
+vocab:1589060,N4,行う,おこなう,tiến hành; thực hiện; tổ chức,,"duyệt theo ủy quyền tác giả 07/12/2026, chưa người bản ngữ soát",duyet
+vocab:1589110,N4,押し入れ,おしいれ,tủ âm tường (để chăn đệm),,"duyệt theo ủy quyền tác giả 07/12/2026, chưa người bản ngữ soát",duyet
+vocab:1589260,N4,落とす,おとす,làm rơi; đánh rơi; đánh mất,,"duyệt theo ủy quyền tác giả 07/12/2026, chưa người bản ngữ soát",duyet
+vocab:1589350,N4,思う,おもう,nghĩ; cho rằng; định,,"duyệt theo ủy quyền tác giả 07/12/2026, chưa người bản ngữ soát",duyet
+vocab:1589590,N4,終わり,おわり,kết thúc; hồi kết,,"duyệt theo ủy quyền tác giả 07/12/2026, chưa người bản ngữ soát",duyet
+vocab:1590480,N4,格好,かっこう,dáng vẻ; hình dạng; cách ăn mặc,,"duyệt theo ủy quyền tác giả 07/12/2026, chưa người bản ngữ soát",duyet
+vocab:1590770,N4,代わり,かわり,sự thay thế; người thay thế; bù lại,,"duyệt theo ủy quyền tác giả 07/12/2026, chưa người bản ngữ soát",duyet
+vocab:1591150,N4,聞こえる,きこえる,nghe thấy; nghe có vẻ,,"duyệt theo ủy quyền tác giả 07/12/2026, chưa người bản ngữ soát",duyet
+vocab:1591420,N4,決まる,きまる,được quyết định; được định ra,,"duyệt theo ủy quyền tác giả 07/12/2026, chưa người bản ngữ soát",duyet
+vocab:1591430,N4,気持ち,きもち,cảm giác; tâm trạng; cảm xúc,,"duyệt theo ủy quyền tác giả 07/12/2026, chưa người bản ngữ soát",duyet
+vocab:1592270,N4,首,くび,cổ; cái đầu; bị sa thải,,"duyệt theo ủy quyền tác giả 07/12/2026, chưa người bản ngữ soát",duyet
+vocab:1592500,N4,具合,ぐあい,tình trạng; sức khỏe; cách thức,,"duyệt theo ủy quyền tác giả 07/12/2026, chưa người bản ngữ soát",duyet
+vocab:1593410,N4,込む,こむ,đông đúc; chật ních; (sau động từ) vào trong,,"duyệt theo ủy quyền tác giả 07/12/2026, chưa người bản ngữ soát",duyet
+vocab:1593480,N4,怖い,こわい,đáng sợ; sợ,,"duyệt theo ủy quyền tác giả 07/12/2026, chưa người bản ngữ soát",duyet
+vocab:1593570,N4,ご存じ,ごぞんじ,biết (kính ngữ); người quen,kính ngữ; thường dùng dạng ご存じです,"duyệt theo ủy quyền tác giả 07/12/2026, chưa người bản ngữ soát",duyet
+vocab:1593590,N4,ごちそう,ごちそう,bữa ăn ngon; bữa tiệc; khao (ăn uống),,"duyệt theo ủy quyền tác giả 07/12/2026, chưa người bản ngữ soát",duyet
+vocab:1593670,N4,探す,さがす,tìm; tìm kiếm,,"duyệt theo ủy quyền tác giả 07/12/2026, chưa người bản ngữ soát",duyet
+vocab:1594110,N4,仕方,しかた,cách làm; phương pháp,,"duyệt theo ủy quyền tác giả 07/12/2026, chưa người bản ngữ soát",duyet
+vocab:1594400,N4,しっかり,しっかり,chắc chắn; vững vàng; đàng hoàng,,"duyệt theo ủy quyền tác giả 07/12/2026, chưa người bản ngữ soát",duyet
+vocab:1595270,N4,辞典,じてん,từ điển,,"duyệt theo ủy quyền tác giả 07/12/2026, chưa người bản ngữ soát",duyet
+vocab:1596780,N4,台風,たいふう,bão; bão nhiệt đới,,"duyệt theo ủy quyền tác giả 07/12/2026, chưa người bản ngữ soát",duyet
+vocab:1596930,N4,確か,たしか,chắc chắn; xác thực; nếu tôi nhớ không nhầm,,"duyệt theo ủy quyền tác giả 07/12/2026, chưa người bản ngữ soát",duyet
+vocab:1597780,N4,捕まえる,つかまえる,bắt; tóm; nắm lấy,,"duyệt theo ủy quyền tác giả 07/12/2026, chưa người bản ngữ soát",duyet
+vocab:1599340,N4,泥棒,どろぼう,kẻ trộm; trộm cắp,,"duyệt theo ủy quyền tác giả 07/12/2026, chưa người bản ngữ soát",duyet
+vocab:1599390,N4,直す,なおす,sửa; sửa chữa; sửa lại (lỗi),,"duyệt theo ủy quyền tác giả 07/12/2026, chưa người bản ngữ soát",duyet
+vocab:1599400,N4,治る,なおる,khỏi (bệnh); lành,,"duyệt theo ủy quyền tác giả 07/12/2026, chưa người bản ngữ soát",duyet
+vocab:1599420,N4,中々,なかなか,khá; rất; (mãi mà) không... (đi với phủ định),thường viết なかなか; nghĩa mãi mà không đi với phủ định,"duyệt theo ủy quyền tác giả 07/12/2026, chưa người bản ngữ soát",duyet
+vocab:1599760,N4,におい,におい,mùi; hương,thường viết 匂い/臭い,"duyệt theo ủy quyền tác giả 07/12/2026, chưa người bản ngữ soát",duyet
+vocab:1599800,N4,二階建て,にかいだて,nhà hai tầng,,"duyệt theo ủy quyền tác giả 07/12/2026, chưa người bản ngữ soát",duyet
+vocab:1600160,N4,ねだん,ねだん,giá; giá cả,thường viết 値段,"duyệt theo ủy quyền tác giả 07/12/2026, chưa người bản ngữ soát",duyet
+vocab:1600280,N4,のど,のど,cổ họng; giọng hát,thường viết 喉,"duyệt theo ủy quyền tác giả 07/12/2026, chưa người bản ngữ soát",duyet
+vocab:1600470,N4,乗り換える,のりかえる,đổi (tàu/xe); chuyển sang (cái khác),,"duyệt theo ủy quyền tác giả 07/12/2026, chưa người bản ngữ soát",duyet
+vocab:1600530,N4,乗り物,のりもの,phương tiện giao thông; xe cộ,,"duyệt theo ủy quyền tác giả 07/12/2026, chưa người bản ngữ soát",duyet
+vocab:1601650,N4,引き出し,ひきだし,ngăn kéo; việc rút (tiền),,"duyệt theo ủy quyền tác giả 07/12/2026, chưa người bản ngữ soát",duyet
+vocab:1601660,N4,引き出す,ひきだす,rút ra; kéo ra; rút (tiền),,"duyệt theo ủy quyền tác giả 07/12/2026, chưa người bản ngữ soát",duyet
+vocab:1601810,N4,ひげ,ひげ,râu; ria,thường viết 髭,"duyệt theo ủy quyền tác giả 07/12/2026, chưa người bản ngữ soát",duyet
+vocab:1602060,N4,ひどい,ひどい,tồi tệ; tàn nhẫn; dữ dội,,"duyệt theo ủy quyền tác giả 07/12/2026, chưa người bản ngữ soát",duyet
+vocab:1602440,N4,増える,ふえる,tăng; tăng lên,,"duyệt theo ủy quyền tác giả 07/12/2026, chưa người bản ngữ soát",duyet
+vocab:1602800,N4,舟,ふね,thuyền; con thuyền,,"duyệt theo ủy quyền tác giả 07/12/2026, chưa người bản ngữ soát",duyet
+vocab:1603550,N4,ほめる,ほめる,khen; khen ngợi,thường viết 褒める,"duyệt theo ủy quyền tác giả 07/12/2026, chưa người bản ngữ soát",duyet
+vocab:1604135,N4,お祭り,おまつり,lễ hội,,"duyệt theo ủy quyền tác giả 07/12/2026, chưa người bản ngữ soát",duyet
+vocab:1604290,N4,周り,まわり,xung quanh; vòng quanh; người xung quanh,,"duyệt theo ủy quyền tác giả 07/12/2026, chưa người bản ngữ soát",duyet
+vocab:1604300,N4,回る,まわる,quay; xoay; đi vòng; đi một vòng (nhiều nơi),,"duyệt theo ủy quyền tác giả 07/12/2026, chưa người bản ngữ soát",duyet
+vocab:1604350,N4,真ん中,まんなか,chính giữa; ở giữa,,"duyệt theo ủy quyền tác giả 07/12/2026, chưa người bản ngữ soát",duyet
+vocab:1604550,N4,見つかる,みつかる,được tìm thấy; tìm ra,,"duyệt theo ủy quyền tác giả 07/12/2026, chưa người bản ngữ soát",duyet
+vocab:1604570,N4,見つける,みつける,tìm thấy; phát hiện,,"duyệt theo ủy quyền tác giả 07/12/2026, chưa người bản ngữ soát",duyet
+vocab:1604800,N4,向かう,むかう,hướng về; đi về phía; đối mặt,,"duyệt theo ủy quyền tác giả 07/12/2026, chưa người bản ngữ soát",duyet
+vocab:1605510,N4,痩せる,やせる,gầy đi; giảm cân,,"duyệt theo ủy quyền tác giả 07/12/2026, chưa người bản ngữ soát",duyet
+vocab:1605630,N4,柔らかい,やわらかい,mềm; dẻo; nhẹ nhàng,,"duyệt theo ủy quyền tác giả 07/12/2026, chưa người bản ngữ soát",duyet
+vocab:1606590,N4,別れる,わかれる,chia tay; chia xa; ly hôn,,"duyệt theo ủy quyền tác giả 07/12/2026, chưa người bản ngữ soát",duyet
+vocab:1606680,N4,沸く,わく,sôi; (nước) sôi lên; náo nhiệt,,"duyệt theo ủy quyền tác giả 07/12/2026, chưa người bản ngữ soát",duyet
+vocab:1606810,N4,割合,わりあい,tỉ lệ; tương đối,,"duyệt theo ủy quyền tác giả 07/12/2026, chưa người bản ngữ soát",duyet
+vocab:1612770,N4,お祝い,おいわい,chúc mừng; lễ mừng; quà mừng,,"duyệt theo ủy quyền tác giả 07/12/2026, chưa người bản ngữ soát",duyet
+vocab:1621470,N4,都,と,"đô (cấp hành chính, như Tokyo-to)",thường gặp trong 東京都 (Đô Tokyo),"duyệt theo ủy quyền tác giả 07/12/2026, chưa người bản ngữ soát",duyet
+vocab:1634500,N4,たまに,たまに,thỉnh thoảng; đôi khi,,"duyệt theo ủy quyền tác giả 07/12/2026, chưa người bản ngữ soát",duyet
+vocab:1929050,N4,アフリカ,アフリカ,châu Phi,,"duyệt theo ủy quyền tác giả 07/12/2026, chưa người bản ngữ soát",duyet
+vocab:2005990,N4,泳ぎ方,およぎかた,cách bơi,,"duyệt theo ủy quyền tác giả 07/12/2026, chưa người bản ngữ soát",duyet
+vocab:2008740,N4,そんなに,そんなに,đến mức đó; như thế,,"duyệt theo ủy quyền tác giả 07/12/2026, chưa người bản ngữ soát",duyet
+vocab:2015610,N4,もうすぐ,もうすぐ,sắp; chẳng bao lâu nữa,,"duyệt theo ủy quyền tác giả 07/12/2026, chưa người bản ngữ soát",duyet
+vocab:2085080,N4,ああ,ああ,như thế; như vậy,,"duyệt theo ủy quyền tác giả 07/12/2026, chưa người bản ngữ soát",duyet
+vocab:2217040,N4,ごらんになる,ごらんになる,xem; nhìn (kính ngữ),kính ngữ của 見る,"duyệt theo ủy quyền tác giả 07/12/2026, chưa người bản ngữ soát",duyet
+vocab:2394370,N4,あ,あ,à; ồ (thán từ); này!,,"duyệt theo ủy quyền tác giả 07/12/2026, chưa người bản ngữ soát",duyet
+vocab:2429350,N4,お金持ち,おかねもち,người giàu; người có tiền,,"duyệt theo ủy quyền tác giả 07/12/2026, chưa người bản ngữ soát",duyet
+vocab:2772770,N4,やはり,やはり,quả nhiên; rốt cuộc; cũng vậy,,"duyệt theo ủy quyền tác giả 07/12/2026, chưa người bản ngữ soát",duyet
+vocab:2846390,N4,直る,なおる,(được) sửa xong; (lỗi) được sửa; trở lại bình thường,,"duyệt theo ủy quyền tác giả 07/12/2026, chưa người bản ngữ soát",duyet
+vocab:2853889,N4,けれど,けれど,nhưng; tuy nhiên; dù,,"duyệt theo ủy quyền tác giả 07/12/2026, chưa người bản ngữ soát",duyet

@@ -2120,16 +2120,6 @@
     "tatoeba_id": null
   },
   {
-    "card_id": "vocab:1172230",
-    "jmdict_seq": 1172230,
-    "word": "うかがう",
-    "reading": "うかがう",
-    "meaning_vi": "hỏi; đến thăm; nghe (khiêm nhường ngữ)",
-    "example_ja": null,
-    "example_vi": null,
-    "tatoeba_id": null
-  },
-  {
     "card_id": "vocab:1172400",
     "jmdict_seq": 1172400,
     "word": "嘘",
@@ -2392,7 +2382,7 @@
   {
     "card_id": "vocab:1184160",
     "jmdict_seq": 1184160,
-    "word": "下る",
+    "word": "下がる",
     "reading": "さがる",
     "meaning_vi": "đi xuống; (giá) giảm; lùi lại",
     "example_ja": null,
@@ -2992,7 +2982,7 @@
   {
     "card_id": "vocab:1207270",
     "jmdict_seq": 1207270,
-    "word": "楽む",
+    "word": "楽しむ",
     "reading": "たのしむ",
     "meaning_vi": "thưởng thức; vui thích; mong đợi",
     "example_ja": null,
@@ -3372,7 +3362,7 @@
   {
     "card_id": "vocab:1223660",
     "jmdict_seq": 1223660,
-    "word": "起す",
+    "word": "起こす",
     "reading": "おこす",
     "meaning_vi": "đánh thức; dựng dậy; gây ra",
     "example_ja": null,
@@ -4850,6 +4840,16 @@
     "tatoeba_id": null
   },
   {
+    "card_id": "vocab:1293700",
+    "jmdict_seq": 1293700,
+    "word": "最も",
+    "reading": "もっとも",
+    "meaning_vi": "nhất; hơn cả",
+    "example_ja": null,
+    "example_vi": null,
+    "tatoeba_id": null
+  },
+  {
     "card_id": "vocab:1293780",
     "jmdict_seq": 1293780,
     "word": "最近",
@@ -5105,6 +5105,16 @@
     "word": "仕事",
     "reading": "しごと",
     "meaning_vi": "công việc",
+    "example_ja": null,
+    "example_vi": null,
+    "tatoeba_id": null
+  },
+  {
+    "card_id": "vocab:1305700",
+    "jmdict_seq": 1305700,
+    "word": "伺う",
+    "reading": "うかがう",
+    "meaning_vi": "hỏi; đến thăm; nghe (khiêm nhường ngữ)",
     "example_ja": null,
     "example_vi": null,
     "tatoeba_id": null
@@ -5862,7 +5872,7 @@
   {
     "card_id": "vocab:1333550",
     "jmdict_seq": 1333550,
-    "word": "集る",
+    "word": "集まる",
     "reading": "あつまる",
     "meaning_vi": "tụ họp; tập trung (tự động)",
     "example_ja": null,
@@ -6332,7 +6342,7 @@
   {
     "card_id": "vocab:1352290",
     "jmdict_seq": 1352290,
-    "word": "上る",
+    "word": "上がる",
     "reading": "あがる",
     "meaning_vi": "lên; đi lên; tăng lên; vào (nhà)",
     "example_ja": null,
@@ -8612,7 +8622,7 @@
   {
     "card_id": "vocab:1449530",
     "jmdict_seq": 1449530,
-    "word": "答",
+    "word": "答え",
     "reading": "こたえ",
     "meaning_vi": "câu trả lời; đáp án",
     "example_ja": null,
@@ -10370,16 +10380,6 @@
     "tatoeba_id": null
   },
   {
-    "card_id": "vocab:1535810",
-    "jmdict_seq": 1535810,
-    "word": "もっとも",
-    "reading": "もっとも",
-    "meaning_vi": "nhất; tuy nhiên; có điều",
-    "example_ja": null,
-    "example_vi": null,
-    "tatoeba_id": null
-  },
-  {
     "card_id": "vocab:1535880",
     "jmdict_seq": 1535880,
     "word": "戻る",
@@ -10772,7 +10772,7 @@
   {
     "card_id": "vocab:1548550",
     "jmdict_seq": 1548550,
-    "word": "落る",
+    "word": "落ちる",
     "reading": "おちる",
     "meaning_vi": "rơi; rớt; giảm sút",
     "example_ja": null,
@@ -11862,7 +11862,7 @@
   {
     "card_id": "vocab:1589260",
     "jmdict_seq": 1589260,
-    "word": "落す",
+    "word": "落とす",
     "reading": "おとす",
     "meaning_vi": "làm rơi; đánh rơi; đánh mất",
     "example_ja": null,
@@ -11962,7 +11962,7 @@
   {
     "card_id": "vocab:1591420",
     "jmdict_seq": 1591420,
-    "word": "決る",
+    "word": "決まる",
     "reading": "きまる",
     "meaning_vi": "được quyết định; được định ra",
     "example_ja": null,
@@ -12684,7 +12684,7 @@
     "jmdict_seq": 1621470,
     "word": "都",
     "reading": "と",
-    "meaning_vi": "thủ đô; đô (Tokyo)",
+    "meaning_vi": "đô (cấp hành chính, như Tokyo-to)",
     "example_ja": null,
     "example_vi": null,
     "tatoeba_id": null
