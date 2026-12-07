@@ -33,7 +33,7 @@
     { "speaker": "p", "ja": "いただきます。……おいしいです。", "ruby": "いただきます。……おいしいです。", "vi": "Xin phép ăn. ... Ngon quá." },
     { "speaker": "u", "options": [
       { "ja": "ごちそうさまでした。", "ruby": "ごちそうさまでした。", "vi": "Cảm ơn vì bữa ăn.", "correct": false, "feedback_vi": "Là câu của người ăn khi ăn xong." },
-      { "ja": "よかった。おかわりを ありますよ。", "ruby": "よかった。おかわりを ありますよ。", "vi": "May quá. Còn thêm suất (sai trợ từ).", "correct": false, "feedback_vi": "あります đi với が: おかわりが ありますよ." },
+      { "ja": "よかった。おかわりを ありますよ。", "ruby": "よかった。おかわりを ありますよ。", "vi": "May quá. Còn thêm suất.", "correct": false, "feedback_vi": "あります đi với が: おかわりが ありますよ." },
       { "ja": "よかった。おかわりが ありますよ。", "ruby": "よかった。おかわりが ありますよ。", "vi": "May quá. Còn suất thêm đấy.", "correct": true, "feedback_vi": "Đúng: đáp lời khen và mời ăn thêm; có đồ vật dùng N が あります." }
     ] }
   ],

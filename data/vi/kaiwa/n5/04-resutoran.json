@@ -20,7 +20,7 @@
     ] },
     { "speaker": "p", "ja": "こちらへ どうぞ。ごちゅうもんは？", "ruby": "こちらへ どうぞ。ごちゅうもんは？", "vi": "Mời đi lối này. Bạn gọi món gì?" },
     { "speaker": "u", "options": [
-      { "ja": "ラーメンが ひとつと、ぎょうざが ひとつ ください。", "ruby": "ラーメンが ひとつと、ぎょうざが ひとつ ください。", "vi": "Cho tôi một mì ramen và một há cảo (sai trợ từ).", "correct": false, "feedback_vi": "Gọi món dùng N を ください, không dùng が." },
+      { "ja": "ラーメンが ひとつと、ぎょうざが ひとつ ください。", "ruby": "ラーメンが ひとつと、ぎょうざが ひとつ ください。", "vi": "Cho tôi một mì ramen và một há cảo.", "correct": false, "feedback_vi": "Gọi món dùng N を ください, không dùng が." },
       { "ja": "ラーメンを いちまいと、ぎょうざを いちまい ください。", "ruby": "ラーメンを いちまいと、ぎょうざを いちまい ください。", "vi": "Cho tôi một tờ ramen và một tờ há cảo.", "correct": false, "feedback_vi": "Sai đếm: まい dùng cho vật mỏng dẹt. Món ăn đếm bằng ひとつ." },
       { "ja": "ラーメンを ひとつと、ぎょうざを ひとつ ください。", "ruby": "ラーメンを ひとつと、ぎょうざを ひとつ ください。", "vi": "Cho tôi một ramen và một há cảo.", "correct": true, "feedback_vi": "Đúng: N を 〜つ ください với trợ từ を và cách đếm ひとつ." }
     ] },

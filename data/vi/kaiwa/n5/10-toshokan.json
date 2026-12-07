@@ -14,7 +14,7 @@
   "turns": [
     { "speaker": "p", "ja": "こんにちは。どうしましたか。", "ruby": "こんにちは。どうしましたか。", "vi": "Chào bạn. Bạn cần gì ạ?" },
     { "speaker": "u", "options": [
-      { "ja": "すみません、としょかんを 何時から 何時までですか。", "ruby": "すみません、としょかんを 何時[なんじ]から 何時[なんじ]までですか。", "vi": "Xin lỗi, thư viện (sai trợ từ) mấy giờ đến mấy giờ?", "correct": false, "feedback_vi": "Chủ đề câu hỏi dùng は: としょかんは ... ですか." },
+      { "ja": "すみません、としょかんを 何時から 何時までですか。", "ruby": "すみません、としょかんを 何時[なんじ]から 何時[なんじ]までですか。", "vi": "Xin lỗi, thư viện mấy giờ đến mấy giờ?", "correct": false, "feedback_vi": "Chủ đề câu hỏi dùng は: としょかんは ... ですか." },
       { "ja": "すみません、としょかんは 何時から 何時までですか。", "ruby": "すみません、としょかんは 何時[なんじ]から 何時[なんじ]までですか。", "vi": "Xin lỗi, thư viện mở từ mấy giờ đến mấy giờ ạ?", "correct": true, "feedback_vi": "Đúng: 何時から 何時まで hỏi khoảng giờ mở cửa." },
       { "ja": "すみません、としょかんは いくらですか。", "ruby": "すみません、としょかんは いくらですか。", "vi": "Xin lỗi, thư viện giá bao nhiêu?", "correct": false, "feedback_vi": "Lạc ý: bạn muốn biết giờ mở cửa, không phải giá." }
     ] },

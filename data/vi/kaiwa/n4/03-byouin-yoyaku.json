@@ -21,7 +21,7 @@
     { "speaker": "p", "ja": "はい。どうなさいましたか。", "ruby": "はい。どうなさいましたか。", "vi": "Vâng. Anh/chị bị làm sao ạ?" },
     { "speaker": "u", "options": [
       { "ja": "きのうからおなかがいたくて、ごはんが食べられません。", "ruby": "きのうからおなかがいたくて、ごはんが食[た]べられません。", "vi": "Từ hôm qua tôi đau bụng và không ăn cơm được.", "correct": true, "feedback_vi": "Đúng: nêu triệu chứng rõ ràng, 食べられません là thể khả năng phủ định." },
-      { "ja": "きのうからおなかをいたくて、ごはんが食べられません。", "ruby": "きのうからおなかをいたくて、ごはんが食[た]べられません。", "vi": "Từ hôm qua tôi đau bụng (sai trợ từ).", "correct": false, "feedback_vi": "Sai trợ từ: おなかがいたい, không dùng を." },
+      { "ja": "きのうからおなかをいたくて、ごはんが食べられません。", "ruby": "きのうからおなかをいたくて、ごはんが食[た]べられません。", "vi": "Từ hôm qua tôi đau bụng.", "correct": false, "feedback_vi": "Sai trợ từ: おなかがいたい, không dùng を." },
       { "ja": "おなかがすいて、ごはんが食べたいです。", "ruby": "おなかがすいて、ごはんが食[た]べたいです。", "vi": "Tôi đói và muốn ăn cơm.", "correct": false, "feedback_vi": "Lạc ý: おなかがすく là đói, không phải đau bụng." }
     ] },
     { "speaker": "p", "ja": "いつがよろしいですか。明日の午前九時か、午後三時があいています。", "ruby": "いつがよろしいですか。明日[あした]の午前[ごぜん]九時[くじ]か、午後[ごご]三時[さんじ]があいています。", "vi": "Anh/chị muốn khi nào? Ngày mai còn trống 9 giờ sáng hoặc 3 giờ chiều." },

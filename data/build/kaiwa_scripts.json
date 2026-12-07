@@ -531,7 +531,7 @@
           {
             "ja": "きのうからおなかをいたくて、ごはんが食べられません。",
             "ruby": "きのうからおなかをいたくて、ごはんが食[た]べられません。",
-            "vi": "Từ hôm qua tôi đau bụng (sai trợ từ).",
+            "vi": "Từ hôm qua tôi đau bụng.",
             "correct": false,
             "feedback_vi": "Sai trợ từ: おなかがいたい, không dùng を."
           },
@@ -811,7 +811,7 @@
           {
             "ja": "このペットボトルは、どこをすてるの？",
             "ruby": "このペットボトルは、どこをすてるの？",
-            "vi": "Cái chai nhựa này, vứt (sai trợ từ) đâu?",
+            "vi": "Cái chai nhựa này, vứt đâu?",
             "correct": false,
             "feedback_vi": "Sai trợ từ: hỏi nơi chốn không dùng を. Nên hỏi どこにすてればいいの？"
           },
@@ -996,7 +996,7 @@
           {
             "ja": "わたしも、みなさんといっしょにごはんを食べたいが、いちばんの思い出です。",
             "ruby": "わたしも、みなさんといっしょにごはんを食[た]べたいが、いちばんの思[おも]い出[で]です。",
-            "vi": "Cháu cũng vậy, muốn ăn cơm cùng mọi người là kỷ niệm đẹp nhất ạ (sai cấu trúc).",
+            "vi": "Cháu cũng vậy, muốn ăn cơm cùng mọi người là kỷ niệm đẹp nhất ạ.",
             "correct": false,
             "feedback_vi": "～たい không dùng làm danh từ trước が. Muốn nói 'việc đã ăn' dùng ～たこと: 食べたことが…"
           },
@@ -1901,7 +1901,7 @@
           {
             "ja": "コンピューターの仕事がしてみたがっているんだ。",
             "ruby": "コンピューターの仕事[しごと]がしてみたがっているんだ。",
-            "vi": "Tớ đang muốn thử làm công việc máy tính (dùng sai ngôi).",
+            "vi": "Tớ đang muốn thử làm công việc máy tính.",
             "correct": false,
             "feedback_vi": "～たがる dùng cho người thứ ba. Nói mong muốn của chính mình dùng ～たい."
           }
@@ -2200,7 +2200,7 @@
           {
             "ja": "はい、きのうの夜からあたまがいたいでした。",
             "ruby": "はい、きのうの夜[よる]からあたまがいたいでした。",
-            "vi": "Vâng, từ tối qua đầu em đau (quá khứ).",
+            "vi": "Vâng, từ tối qua đầu em đau.",
             "correct": false,
             "feedback_vi": "Sai chia thì: tính từ い ở quá khứ là いたかったです, không phải いたいでした."
           },
@@ -2448,7 +2448,7 @@
           {
             "ja": "白いTシャツが さがして います。",
             "ruby": "白[しろ]い Tシャツが さがして います。",
-            "vi": "Áo thun trắng đang tìm (sai trợ từ).",
+            "vi": "Áo thun trắng đang tìm.",
             "correct": false,
             "feedback_vi": "Đối tượng của さがす dùng を, không dùng が."
           },
@@ -2473,7 +2473,7 @@
           {
             "ja": "ちょっと 高いですね。もう すこし やすいは ありますか。",
             "ruby": "ちょっと 高[たか]いですね。もう すこし やすいは ありますか。",
-            "vi": "Hơi đắt. Có cái rẻ hơn một chút không? (thiếu の)",
+            "vi": "Hơi đắt. Có cái rẻ hơn một chút không?",
             "correct": false,
             "feedback_vi": "Tính từ đứng một mình không làm danh từ. Cần やすいの (cái rẻ)."
           },
@@ -2512,7 +2512,7 @@
           {
             "ja": "あおが 見せて ください。",
             "ruby": "あおが 見[み]せて ください。",
-            "vi": "Màu xanh cho xem (sai trợ từ).",
+            "vi": "Màu xanh cho xem.",
             "correct": false,
             "feedback_vi": "N を 見せて ください, dùng を không dùng が."
           },
@@ -2544,7 +2544,7 @@
           {
             "ja": "いいですね。これに ください。",
             "ruby": "いいですね。これに ください。",
-            "vi": "Hay đấy. Cái này (sai trợ từ) cho tôi.",
+            "vi": "Hay đấy. Cái này cho tôi.",
             "correct": false,
             "feedback_vi": "Món cần mua đi với を: これを ください. に không dùng ở đây."
           },
@@ -2640,7 +2640,7 @@
           {
             "ja": "ベトナムで 来ました。",
             "ruby": "ベトナムで 来[き]ました。",
-            "vi": "Tôi đến ở Việt Nam (sai trợ từ).",
+            "vi": "Tôi đến ở Việt Nam.",
             "correct": false,
             "feedback_vi": "で chỉ nơi diễn ra hành động. Nơi xuất phát dùng から."
           }
@@ -2658,14 +2658,14 @@
           {
             "ja": "はい、むずかしいでした。",
             "ruby": "はい、むずかしいでした。",
-            "vi": "Vâng, đã khó (sai thể).",
+            "vi": "Vâng, đã khó.",
             "correct": false,
             "feedback_vi": "Tính từ い không thêm でした. Quá khứ là むずかしかったです."
           },
           {
             "ja": "いいえ、むずかしいじゃ ありません。",
             "ruby": "いいえ、むずかしいじゃ ありません。",
-            "vi": "Không, không khó (sai phủ định).",
+            "vi": "Không, không khó.",
             "correct": false,
             "feedback_vi": "Phủ định của tính từ い là むずかしくないです, không dùng じゃ ありません."
           },
@@ -2767,7 +2767,7 @@
           {
             "ja": "すみません、じしょが かして ください。",
             "ruby": "すみません、じしょが かして ください。",
-            "vi": "Từ điển cho mượn (sai trợ từ).",
+            "vi": "Từ điển cho mượn.",
             "correct": false,
             "feedback_vi": "Đối tượng của かす dùng を, không dùng が."
           }
@@ -2951,7 +2951,7 @@
           {
             "ja": "すみません、ごばんせんを どこですか。",
             "ruby": "すみません、ごばんせんを どこですか。",
-            "vi": "Xin lỗi, sân ga số 5 (sai trợ từ) ở đâu?",
+            "vi": "Xin lỗi, sân ga số 5 ở đâu?",
             "correct": false,
             "feedback_vi": "Hỏi vị trí dùng N は どこですか; を không đi với どこですか."
           },
@@ -3021,7 +3021,7 @@
           {
             "ja": "おはしを いります。",
             "ruby": "おはしを いります。",
-            "vi": "Tôi cần đũa (sai trợ từ).",
+            "vi": "Tôi cần đũa.",
             "correct": false,
             "feedback_vi": "いる (cần) đi với が/は, không dùng を. Và nên trả lời はい/いいえ trước."
           }
@@ -3071,7 +3071,7 @@
           {
             "ja": "いいえ、ふくろを いりません。",
             "ruby": "いいえ、ふくろを いりません。",
-            "vi": "Không, tôi không cần túi (sai trợ từ).",
+            "vi": "Không, tôi không cần túi.",
             "correct": false,
             "feedback_vi": "いる đi với は/が (ふくろは いりません), không dùng を."
           },
@@ -3134,14 +3134,14 @@
           {
             "ja": "あたまを いたいです。",
             "ruby": "あたまを いたいです。",
-            "vi": "Đầu đau (sai trợ từ).",
+            "vi": "Đầu đau.",
             "correct": false,
             "feedback_vi": "いたい đi với が: あたまが いたいです."
           },
           {
             "ja": "あたまが いたいでした。",
             "ruby": "あたまが いたいでした。",
-            "vi": "Đầu đã đau (sai thể).",
+            "vi": "Đầu đã đau.",
             "correct": false,
             "feedback_vi": "Tính từ い không thêm でした. Quá khứ là いたかったです."
           },
@@ -3198,7 +3198,7 @@
           {
             "ja": "いいえ、ねつは いません。",
             "ruby": "いいえ、ねつは いません。",
-            "vi": "Không, sốt không có (sai động từ).",
+            "vi": "Không, sốt không có.",
             "correct": false,
             "feedback_vi": "ねつ là vật, dùng ありません chứ không dùng いません."
           },
@@ -3287,7 +3287,7 @@
           {
             "ja": "すみません、えきを どこですか。",
             "ruby": "すみません、えきを どこですか。",
-            "vi": "Xin lỗi, ga (sai trợ từ) ở đâu?",
+            "vi": "Xin lỗi, ga ở đâu?",
             "correct": false,
             "feedback_vi": "Hỏi vị trí dùng は: えきは どこですか. を không đi với どこですか."
           },
@@ -3472,7 +3472,7 @@
           {
             "ja": "ラーメンが ひとつと、ぎょうざが ひとつ ください。",
             "ruby": "ラーメンが ひとつと、ぎょうざが ひとつ ください。",
-            "vi": "Cho tôi một mì ramen và một há cảo (sai trợ từ).",
+            "vi": "Cho tôi một mì ramen và một há cảo.",
             "correct": false,
             "feedback_vi": "Gọi món dùng N を ください, không dùng が."
           },
@@ -3696,7 +3696,7 @@
           {
             "ja": "よかった。おかわりを ありますよ。",
             "ruby": "よかった。おかわりを ありますよ。",
-            "vi": "May quá. Còn thêm suất (sai trợ từ).",
+            "vi": "May quá. Còn thêm suất.",
             "correct": false,
             "feedback_vi": "あります đi với が: おかわりが ありますよ."
           },
@@ -3753,7 +3753,7 @@
           {
             "ja": "しゅみは えいがを 見るです。",
             "ruby": "しゅみは えいがを 見[み]るです。",
-            "vi": "Sở thích xem phim (sai cấu trúc).",
+            "vi": "Sở thích xem phim.",
             "correct": false,
             "feedback_vi": "Động từ không nối thẳng với です. Nói しゅみは N です."
           },
@@ -3785,7 +3785,7 @@
           {
             "ja": "コメディーを すきです。",
             "ruby": "コメディーを すきです。",
-            "vi": "Thích phim hài (sai trợ từ).",
+            "vi": "Thích phim hài.",
             "correct": false,
             "feedback_vi": "すき đi với が: コメディーが すきです."
           },
@@ -3817,7 +3817,7 @@
           {
             "ja": "はい、えいがかんで ときどき 行きます。",
             "ruby": "はい、えいがかんで ときどき 行[い]きます。",
-            "vi": "Vâng, thỉnh thoảng đi (sai trợ từ) rạp phim.",
+            "vi": "Vâng, thỉnh thoảng đi rạp phim.",
             "correct": false,
             "feedback_vi": "で chỉ nơi diễn ra hành động; nơi đến của 行きます dùng に/へ: えいがかんに 行きます."
           },
@@ -3899,7 +3899,7 @@
           {
             "ja": "いいですね。何時で 行きますか。",
             "ruby": "いいですね。何時[なんじ]で 行[い]きますか。",
-            "vi": "Hay đấy. Đi bằng mấy giờ? (sai trợ từ)",
+            "vi": "Hay đấy. Đi bằng mấy giờ?",
             "correct": false,
             "feedback_vi": "Giờ hẹn dùng に (何時に), không dùng で."
           },
@@ -3970,7 +3970,7 @@
           {
             "ja": "はい、えきの 前であいませんか。",
             "ruby": "はい、えきの 前[まえ]で あいませんか。",
-            "vi": "Vâng, mình gặp nhau trước ga nhé? (rủ lại)",
+            "vi": "Vâng, mình gặp nhau trước ga nhé?",
             "correct": false,
             "feedback_vi": "Chính bạn kia vừa đề xuất. Bạn chỉ cần đồng ý."
           },
@@ -4026,7 +4026,7 @@
           {
             "ja": "すみません、としょかんを 何時から 何時までですか。",
             "ruby": "すみません、としょかんを 何時[なんじ]から 何時[なんじ]までですか。",
-            "vi": "Xin lỗi, thư viện (sai trợ từ) mấy giờ đến mấy giờ?",
+            "vi": "Xin lỗi, thư viện mấy giờ đến mấy giờ?",
             "correct": false,
             "feedback_vi": "Chủ đề câu hỏi dùng は: としょかんは ... ですか."
           },
@@ -4160,7 +4160,7 @@
           {
             "ja": "そうですね。たのしいでしたね。",
             "ruby": "そうですね。たのしいでしたね。",
-            "vi": "Đúng vậy. Đã vui nhỉ (sai thể).",
+            "vi": "Đúng vậy. Đã vui nhỉ.",
             "correct": false,
             "feedback_vi": "Tính từ い không thêm でした. Và cuộc nói về ngày mai."
           },
@@ -4192,7 +4192,7 @@
           {
             "ja": "ベトナムを かえります。",
             "ruby": "ベトナムを かえります。",
-            "vi": "Tôi về Việt Nam (sai trợ từ).",
+            "vi": "Tôi về Việt Nam.",
             "correct": false,
             "feedback_vi": "Nơi chốn đích dùng へ hoặc に, không dùng を."
           },
@@ -4217,7 +4217,7 @@
           {
             "ja": "あさってを かえります。",
             "ruby": "あさってを かえります。",
-            "vi": "Về ngày kia (sai trợ từ).",
+            "vi": "Về ngày kia.",
             "correct": false,
             "feedback_vi": "Từ chỉ thời gian đứng một mình, không thêm を."
           },
@@ -4313,7 +4313,7 @@
           {
             "ja": "この にもつを ベトナムを おくりたいです。",
             "ruby": "この にもつを ベトナムを おくりたいです。",
-            "vi": "Tôi muốn gửi gói hàng này (sai trợ từ) Việt Nam.",
+            "vi": "Tôi muốn gửi gói hàng này Việt Nam.",
             "correct": false,
             "feedback_vi": "Nơi đến của おくる dùng へ/に, không dùng を: ベトナムへ おくりたいです."
           },
@@ -4338,14 +4338,14 @@
           {
             "ja": "本と ふくが います。",
             "ruby": "本[ほん]と ふくが います。",
-            "vi": "Có sách và quần áo (sai động từ).",
+            "vi": "Có sách và quần áo.",
             "correct": false,
             "feedback_vi": "います dùng cho người/động vật. Đồ vật dùng あります."
           },
           {
             "ja": "本と ふくを あります。",
             "ruby": "本[ほん]と ふくを あります。",
-            "vi": "Sách và quần áo (sai trợ từ).",
+            "vi": "Sách và quần áo.",
             "correct": false,
             "feedback_vi": "Với あります, vật tồn tại đi với が, không dùng を."
           },

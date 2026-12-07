@@ -16,7 +16,7 @@
     { "speaker": "u", "options": [
       { "ja": "すみません、じしょを かりて ください。", "ruby": "すみません、じしょを かりて ください。", "vi": "Xin lỗi, hãy mượn từ điển đi.", "correct": false, "feedback_vi": "かりる là đi mượn. Nhờ người khác cho mượn dùng かして ください." },
       { "ja": "すみません、じしょを かして ください。", "ruby": "すみません、じしょを かして ください。", "vi": "Xin lỗi, cho tôi mượn từ điển với.", "correct": true, "feedback_vi": "Đúng: かして ください là nhờ cho mượn." },
-      { "ja": "すみません、じしょが かして ください。", "ruby": "すみません、じしょが かして ください。", "vi": "Từ điển cho mượn (sai trợ từ).", "correct": false, "feedback_vi": "Đối tượng của かす dùng を, không dùng が." }
+      { "ja": "すみません、じしょが かして ください。", "ruby": "すみません、じしょが かして ください。", "vi": "Từ điển cho mượn.", "correct": false, "feedback_vi": "Đối tượng của かす dùng を, không dùng が." }
     ] },
     { "speaker": "p", "ja": "いいですよ。いつまで つかいますか。", "ruby": "いいですよ。いつまで つかいますか。", "vi": "Được chứ. Bạn dùng đến khi nào?" },
     { "speaker": "u", "options": [

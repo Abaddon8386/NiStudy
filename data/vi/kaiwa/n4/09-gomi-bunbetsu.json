@@ -15,7 +15,7 @@
     { "speaker": "p", "ja": "ミンさん、ごみを持ってどうしたの？", "ruby": "ミンさん、ごみを持[も]ってどうしたの？", "vi": "Minh, cậu cầm rác làm gì thế?" },
     { "speaker": "u", "options": [
       { "ja": "このペットボトル、どこにすてたらいいか、わかる？", "ruby": "このペットボトル、どこにすてたらいいか、わかる？", "vi": "Cái chai nhựa này, cậu biết nên vứt ở đâu không?", "correct": true, "feedback_vi": "Đúng: ～たらいいか、わかる？ là cách hỏi xin lời khuyên thân mật." },
-      { "ja": "このペットボトルは、どこをすてるの？", "ruby": "このペットボトルは、どこをすてるの？", "vi": "Cái chai nhựa này, vứt (sai trợ từ) đâu?", "correct": false, "feedback_vi": "Sai trợ từ: hỏi nơi chốn không dùng を. Nên hỏi どこにすてればいいの？" },
+      { "ja": "このペットボトルは、どこをすてるの？", "ruby": "このペットボトルは、どこをすてるの？", "vi": "Cái chai nhựa này, vứt đâu?", "correct": false, "feedback_vi": "Sai trợ từ: hỏi nơi chốn không dùng を. Nên hỏi どこにすてればいいの？" },
       { "ja": "このペットボトルは、あした、もらうの？", "ruby": "このペットボトルは、あした、もらうの？", "vi": "Cái chai nhựa này, ngày mai cậu nhận à?", "correct": false, "feedback_vi": "Lạc ý: bạn đang hỏi nơi vứt, không phải chuyện nhận đồ." }
     ] },
     { "speaker": "p", "ja": "ああ、それはラベルとキャップをはずして、水でちょっとあらってから、青いふくろに入れるんだよ。", "ruby": "ああ、それはラベルとキャップをはずして、水[みず]でちょっとあらってから、青[あお]いふくろに入[い]れるんだよ。", "vi": "À, cái đó thì bóc nhãn và tháo nắp, rửa sơ bằng nước rồi bỏ vào túi màu xanh." },

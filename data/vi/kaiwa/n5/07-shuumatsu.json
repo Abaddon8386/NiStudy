@@ -14,7 +14,7 @@
   "turns": [
     { "speaker": "p", "ja": "どようびに えいがを 見に 行きませんか。", "ruby": "どようびに えいがを 見[み]に 行[い]きませんか。", "vi": "Thứ bảy này cùng đi xem phim nhé?" },
     { "speaker": "u", "options": [
-      { "ja": "いいですね。何時で 行きますか。", "ruby": "いいですね。何時[なんじ]で 行[い]きますか。", "vi": "Hay đấy. Đi bằng mấy giờ? (sai trợ từ)", "correct": false, "feedback_vi": "Giờ hẹn dùng に (何時に), không dùng で." },
+      { "ja": "いいですね。何時で 行きますか。", "ruby": "いいですね。何時[なんじ]で 行[い]きますか。", "vi": "Hay đấy. Đi bằng mấy giờ?", "correct": false, "feedback_vi": "Giờ hẹn dùng に (何時に), không dùng で." },
       { "ja": "いいですね。何時に 行きますか。", "ruby": "いいですね。何時[なんじ]に 行[い]きますか。", "vi": "Hay đấy. Mấy giờ đi?", "correct": true, "feedback_vi": "Đúng: nhận lời rồi hỏi giờ bằng 何時に." },
       { "ja": "いいですね。何時に 行きましたか。", "ruby": "いいですね。何時[なんじ]に 行[い]きましたか。", "vi": "Hay đấy. Đã đi lúc mấy giờ?", "correct": false, "feedback_vi": "Sai thì: việc này chưa xảy ra, dùng 行きますか." }
     ] },
@@ -27,7 +27,7 @@
     { "speaker": "p", "ja": "えきの 前は どうですか。", "ruby": "えきの 前[まえ]は どうですか。", "vi": "Trước ga thì sao?" },
     { "speaker": "u", "options": [
       { "ja": "はい、えきの 前であいました。", "ruby": "はい、えきの 前[まえ]で あいました。", "vi": "Vâng, đã gặp trước ga.", "correct": false, "feedback_vi": "Sai thì: cuộc hẹn ở tương lai, dùng あいましょう." },
-      { "ja": "はい、えきの 前であいませんか。", "ruby": "はい、えきの 前[まえ]で あいませんか。", "vi": "Vâng, mình gặp nhau trước ga nhé? (rủ lại)", "correct": false, "feedback_vi": "Chính bạn kia vừa đề xuất. Bạn chỉ cần đồng ý." },
+      { "ja": "はい、えきの 前であいませんか。", "ruby": "はい、えきの 前[まえ]で あいませんか。", "vi": "Vâng, mình gặp nhau trước ga nhé?", "correct": false, "feedback_vi": "Chính bạn kia vừa đề xuất. Bạn chỉ cần đồng ý." },
       { "ja": "はい、えきの 前であいましょう。", "ruby": "はい、えきの 前[まえ]で あいましょう。", "vi": "Vâng, gặp nhau trước ga nhé.", "correct": true, "feedback_vi": "Đúng: ましょう để chốt cuộc hẹn." }
     ] },
     { "speaker": "p", "ja": "じゃあ、どようびに。たのしみですね。", "ruby": "じゃあ、どようびに。たのしみですね。", "vi": "Vậy hẹn thứ bảy nhé. Mong quá nhỉ." }

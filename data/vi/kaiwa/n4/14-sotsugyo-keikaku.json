@@ -22,7 +22,7 @@
     { "speaker": "u", "options": [
       { "ja": "コンピューターの仕事をしてみたいんだ。", "ruby": "コンピューターの仕事[しごと]をしてみたいんだ。", "vi": "Tớ muốn thử làm công việc về máy tính.", "correct": true, "feedback_vi": "Đúng: ～てみたい là muốn thử làm; 仕事をしてみたい là muốn thử làm công việc đó." },
       { "ja": "コンピューターの仕事にしてみたいんだ。", "ruby": "コンピューターの仕事[しごと]にしてみたいんだ。", "vi": "Tớ muốn thử biến nó thành công việc máy tính.", "correct": false, "feedback_vi": "仕事にする nghĩa là 'biến thành nghề', không trả lời câu hỏi muốn làm công việc kiểu gì. Nên nói 仕事がしたい / 仕事をしてみたい." },
-      { "ja": "コンピューターの仕事がしてみたがっているんだ。", "ruby": "コンピューターの仕事[しごと]がしてみたがっているんだ。", "vi": "Tớ đang muốn thử làm công việc máy tính (dùng sai ngôi).", "correct": false, "feedback_vi": "～たがる dùng cho người thứ ba. Nói mong muốn của chính mình dùng ～たい." }
+      { "ja": "コンピューターの仕事がしてみたがっているんだ。", "ruby": "コンピューターの仕事[しごと]がしてみたがっているんだ。", "vi": "Tớ đang muốn thử làm công việc máy tính.", "correct": false, "feedback_vi": "～たがる dùng cho người thứ ba. Nói mong muốn của chính mình dùng ～たい." }
     ] },
     { "speaker": "p", "ja": "ふうん。でも、日本ではたらくには、日本語のテストにごうかくしなくちゃいけないよね。", "ruby": "ふうん。でも、日本[にほん]ではたらくには、日本語[にほんご]のテストにごうかくしなくちゃいけないよね。", "vi": "Ừm. Nhưng muốn làm việc ở Nhật thì phải đậu bài thi tiếng Nhật nhỉ." },
     { "speaker": "u", "options": [

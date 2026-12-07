@@ -14,7 +14,7 @@
   "turns": [
     { "speaker": "p", "ja": "はい、なんですか。", "ruby": "はい、なんですか。", "vi": "Vâng, có chuyện gì ạ?" },
     { "speaker": "u", "options": [
-      { "ja": "すみません、えきを どこですか。", "ruby": "すみません、えきを どこですか。", "vi": "Xin lỗi, ga (sai trợ từ) ở đâu?", "correct": false, "feedback_vi": "Hỏi vị trí dùng は: えきは どこですか. を không đi với どこですか." },
+      { "ja": "すみません、えきを どこですか。", "ruby": "すみません、えきを どこですか。", "vi": "Xin lỗi, ga ở đâu?", "correct": false, "feedback_vi": "Hỏi vị trí dùng は: えきは どこですか. を không đi với どこですか." },
       { "ja": "すみません、えきは なんですか。", "ruby": "すみません、えきは なんですか。", "vi": "Xin lỗi, ga là cái gì?", "correct": false, "feedback_vi": "なん hỏi 'cái gì'. Hỏi nơi chốn phải dùng どこ." },
       { "ja": "すみません、えきは どこですか。", "ruby": "すみません、えきは どこですか。", "vi": "Xin lỗi, ga ở đâu ạ?", "correct": true, "feedback_vi": "Đúng: すみません để gọi người lạ, N は どこですか để hỏi vị trí." }
     ] },

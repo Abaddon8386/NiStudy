@@ -14,8 +14,8 @@
   "turns": [
     { "speaker": "p", "ja": "いらっしゃいませ。どうしましたか。", "ruby": "いらっしゃいませ。どうしましたか。", "vi": "Xin mời. Bạn bị sao vậy?" },
     { "speaker": "u", "options": [
-      { "ja": "あたまを いたいです。", "ruby": "あたまを いたいです。", "vi": "Đầu đau (sai trợ từ).", "correct": false, "feedback_vi": "いたい đi với が: あたまが いたいです." },
-      { "ja": "あたまが いたいでした。", "ruby": "あたまが いたいでした。", "vi": "Đầu đã đau (sai thể).", "correct": false, "feedback_vi": "Tính từ い không thêm でした. Quá khứ là いたかったです." },
+      { "ja": "あたまを いたいです。", "ruby": "あたまを いたいです。", "vi": "Đầu đau.", "correct": false, "feedback_vi": "いたい đi với が: あたまが いたいです." },
+      { "ja": "あたまが いたいでした。", "ruby": "あたまが いたいでした。", "vi": "Đầu đã đau.", "correct": false, "feedback_vi": "Tính từ い không thêm でした. Quá khứ là いたかったです." },
       { "ja": "あたまが いたいです。", "ruby": "あたまが いたいです。", "vi": "Tôi bị đau đầu.", "correct": true, "feedback_vi": "Đúng: bộ phận cơ thể + が いたいです." }
     ] },
     { "speaker": "p", "ja": "いつから いたいですか。", "ruby": "いつから いたいですか。", "vi": "Bạn đau từ khi nào?" },
@@ -26,7 +26,7 @@
     ] },
     { "speaker": "p", "ja": "ねつは ありますか。", "ruby": "ねつは ありますか。", "vi": "Bạn có sốt không?" },
     { "speaker": "u", "options": [
-      { "ja": "いいえ、ねつは いません。", "ruby": "いいえ、ねつは いません。", "vi": "Không, sốt không có (sai động từ).", "correct": false, "feedback_vi": "ねつ là vật, dùng ありません chứ không dùng いません." },
+      { "ja": "いいえ、ねつは いません。", "ruby": "いいえ、ねつは いません。", "vi": "Không, sốt không có.", "correct": false, "feedback_vi": "ねつ là vật, dùng ありません chứ không dùng いません." },
       { "ja": "はい、ねつは ありません。", "ruby": "はい、ねつは ありません。", "vi": "Vâng, không có sốt.", "correct": false, "feedback_vi": "Mâu thuẫn: はい là có, nhưng ありません là không có." },
       { "ja": "いいえ、ねつは ありません。", "ruby": "いいえ、ねつは ありません。", "vi": "Không, tôi không sốt.", "correct": true, "feedback_vi": "Đúng: いいえ khớp ありません." }
     ] },

@@ -21,7 +21,7 @@
     { "speaker": "p", "ja": "ミンさん、だいじょうぶですか。ひどいんですか。", "ruby": "ミンさん、だいじょうぶですか。ひどいんですか。", "vi": "Minh, em có sao không? Có nặng không?" },
     { "speaker": "u", "options": [
       { "ja": "はい、きのうの夜からあたまがいたくて、ねつもあるんです。", "ruby": "はい、きのうの夜[よる]からあたまがいたくて、ねつもあるんです。", "vi": "Vâng, từ tối qua em đau đầu và còn bị sốt nữa ạ.", "correct": true, "feedback_vi": "Đúng: いたくて là cách nối tính từ い (bỏ い thêm くて)." },
-      { "ja": "はい、きのうの夜からあたまがいたいでした。", "ruby": "はい、きのうの夜[よる]からあたまがいたいでした。", "vi": "Vâng, từ tối qua đầu em đau (quá khứ).", "correct": false, "feedback_vi": "Sai chia thì: tính từ い ở quá khứ là いたかったです, không phải いたいでした." },
+      { "ja": "はい、きのうの夜からあたまがいたいでした。", "ruby": "はい、きのうの夜[よる]からあたまがいたいでした。", "vi": "Vâng, từ tối qua đầu em đau.", "correct": false, "feedback_vi": "Sai chia thì: tính từ い ở quá khứ là いたかったです, không phải いたいでした." },
       { "ja": "いいえ、元気です。", "ruby": "いいえ、元気[げんき]です。", "vi": "Không, em khỏe.", "correct": false, "feedback_vi": "Mâu thuẫn: bạn đang xin nghỉ vì ốm." }
     ] },
     { "speaker": "p", "ja": "そうですか。今日はゆっくり休んでください。病院には行きましたか。", "ruby": "そうですか。今日[きょう]はゆっくり休[やす]んでください。病院[びょういん]には行[い]きましたか。", "vi": "Vậy à. Hôm nay em nghỉ ngơi cho khỏe. Em đã đi bệnh viện chưa?" },

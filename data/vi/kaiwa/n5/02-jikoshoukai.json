@@ -22,12 +22,12 @@
     { "speaker": "u", "options": [
       { "ja": "ベトナムへ 行きます。", "ruby": "ベトナムへ 行[い]きます。", "vi": "Tôi sẽ đi Việt Nam.", "correct": false, "feedback_vi": "Sai động từ và thì: câu hỏi là đã đến từ đâu, không phải sẽ đi đâu." },
       { "ja": "ベトナムから 来ました。", "ruby": "ベトナムから 来[き]ました。", "vi": "Tôi đến từ Việt Nam.", "correct": true, "feedback_vi": "Đúng: から chỉ nơi xuất phát, 来ました khớp câu hỏi." },
-      { "ja": "ベトナムで 来ました。", "ruby": "ベトナムで 来[き]ました。", "vi": "Tôi đến ở Việt Nam (sai trợ từ).", "correct": false, "feedback_vi": "で chỉ nơi diễn ra hành động. Nơi xuất phát dùng から." }
+      { "ja": "ベトナムで 来ました。", "ruby": "ベトナムで 来[き]ました。", "vi": "Tôi đến ở Việt Nam.", "correct": false, "feedback_vi": "で chỉ nơi diễn ra hành động. Nơi xuất phát dùng から." }
     ] },
     { "speaker": "p", "ja": "日本語は むずかしいですか。", "ruby": "日本語[にほんご]は むずかしいですか。", "vi": "Tiếng Nhật có khó không?" },
     { "speaker": "u", "options": [
-      { "ja": "はい、むずかしいでした。", "ruby": "はい、むずかしいでした。", "vi": "Vâng, đã khó (sai thể).", "correct": false, "feedback_vi": "Tính từ い không thêm でした. Quá khứ là むずかしかったです." },
-      { "ja": "いいえ、むずかしいじゃ ありません。", "ruby": "いいえ、むずかしいじゃ ありません。", "vi": "Không, không khó (sai phủ định).", "correct": false, "feedback_vi": "Phủ định của tính từ い là むずかしくないです, không dùng じゃ ありません." },
+      { "ja": "はい、むずかしいでした。", "ruby": "はい、むずかしいでした。", "vi": "Vâng, đã khó.", "correct": false, "feedback_vi": "Tính từ い không thêm でした. Quá khứ là むずかしかったです." },
+      { "ja": "いいえ、むずかしいじゃ ありません。", "ruby": "いいえ、むずかしいじゃ ありません。", "vi": "Không, không khó.", "correct": false, "feedback_vi": "Phủ định của tính từ い là むずかしくないです, không dùng じゃ ありません." },
       { "ja": "はい、すこし むずかしいです。でも おもしろいです。", "ruby": "はい、すこし むずかしいです。でも おもしろいです。", "vi": "Vâng, hơi khó. Nhưng thú vị.", "correct": true, "feedback_vi": "Đúng: tính từ い + です ở thì hiện tại, khớp câu hỏi." }
     ] },
     { "speaker": "p", "ja": "あした、いっしょに ひるごはんを 食べませんか。", "ruby": "あした、いっしょに ひるごはんを 食[た]べませんか。", "vi": "Ngày mai cùng ăn trưa nhé?" },

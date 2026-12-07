@@ -21,7 +21,7 @@
     { "speaker": "p", "ja": "こちらこそ。ミンさんが来てくれて、家族みんなが楽しかったですよ。", "ruby": "こちらこそ。ミンさんが来[き]てくれて、家族[かぞく]みんなが楽[たの]しかったですよ。", "vi": "Cô mới phải cảm ơn. Nhờ Minh đến mà cả nhà đều vui." },
     { "speaker": "u", "options": [
       { "ja": "わたしも、みなさんといっしょにごはんを食べたことが、いちばんの思い出です。", "ruby": "わたしも、みなさんといっしょにごはんを食[た]べたことが、いちばんの思[おも]い出[で]です。", "vi": "Cháu cũng vậy, việc được cùng mọi người ăn cơm là kỷ niệm đẹp nhất ạ.", "correct": true, "feedback_vi": "Đúng: ～たことが + danh từ です để nói về kỷ niệm." },
-      { "ja": "わたしも、みなさんといっしょにごはんを食べたいが、いちばんの思い出です。", "ruby": "わたしも、みなさんといっしょにごはんを食[た]べたいが、いちばんの思[おも]い出[で]です。", "vi": "Cháu cũng vậy, muốn ăn cơm cùng mọi người là kỷ niệm đẹp nhất ạ (sai cấu trúc).", "correct": false, "feedback_vi": "～たい không dùng làm danh từ trước が. Muốn nói 'việc đã ăn' dùng ～たこと: 食べたことが…" },
+      { "ja": "わたしも、みなさんといっしょにごはんを食べたいが、いちばんの思い出です。", "ruby": "わたしも、みなさんといっしょにごはんを食[た]べたいが、いちばんの思[おも]い出[で]です。", "vi": "Cháu cũng vậy, muốn ăn cơm cùng mọi người là kỷ niệm đẹp nhất ạ.", "correct": false, "feedback_vi": "～たい không dùng làm danh từ trước が. Muốn nói 'việc đã ăn' dùng ～たこと: 食べたことが…" },
       { "ja": "わたしも、わたしの家族とごはんを食べたことがありません。", "ruby": "わたしも、わたしの家族[かぞく]とごはんを食[た]べたことがありません。", "vi": "Cháu cũng vậy, cháu chưa từng ăn cơm với gia đình cháu.", "correct": false, "feedback_vi": "Lạc ý: đang nói về kỷ niệm với gia đình homestay." }
     ] },
     { "speaker": "p", "ja": "また日本に来たら、いつでもうちに来てくださいね。", "ruby": "また日本[にほん]に来[き]たら、いつでもうちに来[き]てくださいね。", "vi": "Lần sau đến Nhật, cháu cứ đến nhà cô bất cứ lúc nào nhé." },
