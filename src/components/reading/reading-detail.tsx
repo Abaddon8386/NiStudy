@@ -109,11 +109,11 @@ function Body({ passage, prev, next }: { passage: ReadingPassage; prev: ReadingL
 
   return (
     <main id="noi-dung" tabIndex={-1} className={wrap}>
-      <Button href="/doc" variant="ghost" className="-ml-4 mb-1 self-start">
-        <span aria-hidden="true">←</span>
-        Về danh sách
-      </Button>
       <div className="mx-auto w-full lg:max-w-[760px]">
+        <Button href="/doc" variant="ghost" className="-ml-4 mb-1 self-start">
+          <span aria-hidden="true">←</span>
+          Về danh sách
+        </Button>
         <LessonHero
           skill="doc"
           ruby

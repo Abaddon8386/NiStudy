@@ -8,7 +8,7 @@ const kanaRows = [
   { id: "kana:hira:a", sort_order: 1, kana_details: { script: "hira", kana: "あ", romaji: "a", grp: "basic" } },
   { id: "kana:hira:ga", sort_order: 2, kana_details: { script: "hira", kana: "が", romaji: "ga", grp: "dakuten" } },
 ];
-const NAV_NAMES = ["Trang chính", "Ôn tập", "Trắc nghiệm", "Ngữ pháp", "Đọc", "Nghe", "Nói", "Kaiwa", "Bảng kana", "Cài đặt"];
+const NAV_NAMES = ["Hôm nay", "Ôn tập", "Kiểm tra", "Ngữ pháp", "Đọc", "Nghe", "Nói", "Kaiwa", "Bảng kana", "Cài đặt"];
 const BOTTOM_NAMES = ["Hôm nay", "Ôn tập", "Học", "Kiểm tra"];
 /** Mỗi mục điều hướng có một chữ Nhật (aria-hidden) đứng trước nhãn: so khớp phần đuôi là nhãn. */
 const endsWith = (names: string[]) => names.map((n) => new RegExp(`${n}$`));
@@ -36,7 +36,7 @@ test.describe("khung điều hướng (máy tính 1280px)", () => {
     const nav = page.getByRole("navigation", { name: "Điều hướng chính" });
     await expect(nav).toHaveCount(1);
     await expect(nav.getByRole("link")).toHaveText(endsWith(NAV_NAMES));
-    await expect(nav.getByRole("link", { name: "Trang chính" })).toHaveAttribute("aria-current", "page");
+    await expect(nav.getByRole("link", { name: "Hôm nay" })).toHaveAttribute("aria-current", "page");
     await expect(nav.locator("[aria-current]")).toHaveCount(1);
     expect((await nav.boundingBox())?.width).toBeLessThanOrEqual(224);
 

@@ -60,7 +60,7 @@ export function ResetForm() {
       <div className="flex flex-col gap-4">
         <Notice tone="error">Liên kết đặt lại mật khẩu đã hết hạn hoặc không hợp lệ.</Notice>
         <Button href="/quen-mat-khau" size="lg" variant="secondary" className="w-full">
-          Gửi lại liên kết đặt lại mật khẩu
+          Gửi lại liên kết<span className="sr-only"> đặt lại mật khẩu</span>
         </Button>
       </div>
     );

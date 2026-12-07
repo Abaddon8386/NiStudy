@@ -160,11 +160,11 @@ export function KaiwaPlayer({ script, renderRecord }: { script: KaiwaScript; ren
 
   return (
     <main id="noi-dung" tabIndex={-1} className="flex flex-col px-4 pt-4 pb-8 lg:px-10 lg:pt-10">
-      <Button href="/kaiwa" variant="ghost" className="-ml-4 mb-1 self-start">
-        <span aria-hidden="true">←</span>
-        Về danh sách
-      </Button>
       <div className="mx-auto w-full lg:max-w-[760px]">
+        <Button href="/kaiwa" variant="ghost" className="-ml-4 mb-1 self-start">
+          <span aria-hidden="true">←</span>
+          Về danh sách
+        </Button>
         <LessonHero
           skill="kaiwa"
           ruby

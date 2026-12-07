@@ -201,7 +201,7 @@ test.describe("trình bày mới", () => {
         expect(account!.x).toBeGreaterThan(learn!.x + 200); // cột phải thật, không để cột trái trống
         expect(Math.abs(account!.y - learn!.y)).toBeLessThan(4);
       } else {
-        await expect(page.getByRole("link", { name: "Trang chính" }).first()).toHaveAttribute("href", "/");
+        await expect(page.getByRole("link", { name: "Hôm nay" }).first()).toHaveAttribute("href", "/");
       }
       const r = await new AxeBuilder({ page }).withTags(AXE_TAGS).analyze();
       expect(r.violations.map((v) => `${v.id}: ${v.nodes.map((n) => n.target).join(" | ")}`)).toEqual([]);

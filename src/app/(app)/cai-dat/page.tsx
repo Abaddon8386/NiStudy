@@ -11,7 +11,7 @@ export default function SettingsPage() {
       <div className="lg:hidden">
         <Button href="/" variant="ghost" className="-ml-4 mb-1">
           <span aria-hidden="true">←</span>
-          Trang chính
+          Hôm nay
         </Button>
       </div>
       <PageHeader title="Cài đặt" mark="Cài đặt" />

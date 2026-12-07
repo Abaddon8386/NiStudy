@@ -41,18 +41,18 @@ export function BetaNote() {
     <aside
       aria-label="Ghi chú bản thử"
       data-testid="beta-note"
-      className="flex items-start gap-3 rounded-[16px] border-2 border-ring bg-paper py-2 pr-1 pl-4 text-base"
+      className="flex flex-wrap items-center gap-x-3 rounded-[16px] border-2 border-ring bg-paper py-0.5 pr-1 pl-4 text-base sm:flex-nowrap sm:items-start sm:py-2"
     >
-      <span className="mt-2.5 shrink-0 rounded-full bg-marker px-3 py-0.5 text-[14px] leading-[1.4] font-bold text-ink">
+      <span className="shrink-0 rounded-full bg-marker px-3 py-0.5 text-[14px] leading-[1.4] font-bold text-ink sm:mt-2.5">
         Bản thử
       </span>
-      <p className="min-w-0 flex-1 py-2 leading-[1.5]">
+      <p className="order-3 min-w-0 basis-full pb-3 leading-[1.5] sm:order-none sm:basis-0 sm:flex-1 sm:py-2">
         Nghĩa tiếng Việt và bài học đang được soạn, có thể còn sai. Thấy chỗ nào sai hay khó hiểu, hãy góp ý.{" "}
         <a
           href={FEEDBACK_URL}
           target="_blank"
           rel="noopener noreferrer"
-          className="press inline-flex min-h-11 items-center gap-1 font-bold underline underline-offset-4"
+          className="press inline-flex min-h-11 items-center gap-1 font-bold underline underline-offset-4 max-sm:-my-2.5"
         >
           Góp ý
           <span className="sr-only"> (mở tab mới)</span>
@@ -63,7 +63,7 @@ export function BetaNote() {
         type="button"
         onClick={close}
         aria-label="Ẩn ghi chú bản thử"
-        className="press inline-flex size-11 shrink-0 items-center justify-center rounded-full text-[22px] leading-none"
+        className="press order-2 ml-auto -mb-1 inline-flex size-11 shrink-0 sm:order-none sm:mb-0 sm:ml-0 items-center justify-center rounded-full text-[22px] leading-none"
       >
         <span aria-hidden="true">×</span>
       </button>

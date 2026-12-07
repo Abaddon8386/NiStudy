@@ -277,6 +277,13 @@ html.lenis body {
   color: #fff;
   text-shadow: none;
 }
+/* Điện thoại: góc trên phải (ngang hàng logo), không đè khối CTA ở đáy cảnh. */
+@media (max-width: 639px) {
+  .sc-vp {
+    top: 12px;
+    bottom: auto;
+  }
+}
 .sc-vp:hover {
   background: rgba(16, 18, 20, 0.82);
 }

@@ -2,7 +2,7 @@ export type ButtonVariant = "primary" | "onHero" | "secondary" | "ghost" | "dang
 export type ButtonSize = "lg" | "md";
 
 const BASE =
-  "press relative inline-flex select-none items-center justify-center gap-2 rounded-full font-bold " +
+  "press relative inline-flex select-none items-center justify-center gap-2 text-center rounded-full font-bold " +
   "aria-disabled:cursor-default disabled:cursor-default";
 
 const SIZE: Record<ButtonSize, string> = {

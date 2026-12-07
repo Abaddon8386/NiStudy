@@ -14,24 +14,27 @@ interface NavItem {
   also?: readonly string[];
 }
 
-const fromSkill = (id: SkillId, label?: string): NavItem => {
+const fromSkill = (id: SkillId, also?: readonly string[]): NavItem => {
   const s = skillById(id);
-  return { href: s.href, label: label ?? s.label, glyph: s.glyph, tone: s.tone };
+  return { href: s.href, label: s.label, glyph: s.glyph, tone: s.tone, also };
 };
 
-const HOME: NavItem = { href: "/", label: "Trang chính", glyph: "日", tone: "seal" };
+/** Thi thử là một phần của tab Kiểm tra. */
+const QUIZ_ALSO = ["/thi-thu"] as const;
+
+const HOME: NavItem = { href: "/", label: "Hôm nay", glyph: "日", tone: "seal" };
 const SETTINGS: NavItem = { href: "/cai-dat", label: "Cài đặt", glyph: "設", tone: "ink" };
 
 /** Thanh bên máy tính (≥1024px): ba nhóm — hôm nay, kỹ năng, cài đặt; mỗi mục có ô glyph màu theo kỹ năng. */
 const SIDE_GROUPS: readonly (readonly NavItem[])[] = [
-  [HOME, fromSkill("on-tap"), fromSkill("trac-nghiem", "Trắc nghiệm")],
+  [HOME, fromSkill("on-tap"), fromSkill("trac-nghiem", QUIZ_ALSO)],
   [
     fromSkill("ngu-phap"),
     fromSkill("doc"),
     fromSkill("nghe"),
     fromSkill("noi"),
     fromSkill("kaiwa"),
-    fromSkill("kana", "Bảng kana"),
+    { ...fromSkill("kana"), label: "Bảng kana" },
   ],
   [SETTINGS],
 ];
@@ -43,7 +46,7 @@ const BOTTOM_NAV: readonly NavItem[] = [
   { href: "/", label: "Hôm nay", glyph: "日", tone: "seal" },
   fromSkill("on-tap"),
   { href: "/hoc", label: "Học", glyph: "学", tone: "teal", also: LEARN_PATHS },
-  fromSkill("trac-nghiem", "Kiểm tra"),
+  fromSkill("trac-nghiem", QUIZ_ALSO),
 ];
 
 /** Chế độ tập trung (docs/03-design.md 3.4): không điều hướng chung, trang tự có nút thoát. */

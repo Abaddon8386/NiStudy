@@ -109,11 +109,11 @@ function Body({ passage, prev, next }: { passage: ReadingPassage; prev: ReadingL
 
   return (
     <main id="noi-dung" tabIndex={-1} className={wrap}>
-      <Button href="/noi" variant="ghost" className="-ml-4 mb-1 self-start">
-        <span aria-hidden="true">←</span>
-        Về danh sách
-      </Button>
       <div className="mx-auto w-full lg:max-w-[760px]">
+        <Button href="/noi" variant="ghost" className="-ml-4 mb-1 self-start">
+          <span aria-hidden="true">←</span>
+          Về danh sách
+        </Button>
         <LessonHero
           skill="noi"
           ruby
@@ -216,7 +216,7 @@ function Body({ passage, prev, next }: { passage: ReadingPassage; prev: ReadingL
             onSaved={() => mark(true)}
           />
 
-          <Button variant="ghost" className="self-start" aria-pressed={isDone} disabled={!userId} onClick={() => mark(!isDone)}>
+          <Button variant="ghost" className="-ml-4 self-start" aria-pressed={isDone} disabled={!userId} onClick={() => mark(!isDone)}>
             <span aria-hidden="true">{isDone ? "✓" : "○"}</span>
             {isDone ? "Đã luyện câu này" : "Đánh dấu đã luyện"}
           </Button>

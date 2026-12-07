@@ -109,11 +109,11 @@ function Body({ point, prev, next }: { point: GrammarDetails; prev: GrammarListI
   const hasPractice = point.exercises.length > 0;
   return (
     <main id="noi-dung" tabIndex={-1} className={wrap}>
-      <Button href="/ngu-phap" variant="ghost" className="-ml-4 mb-1 self-start">
-        <span aria-hidden="true">←</span>
-        Về danh sách
-      </Button>
       <div className="mx-auto w-full lg:max-w-[760px]">
+        <Button href="/ngu-phap" variant="ghost" className="-ml-4 mb-1 self-start">
+          <span aria-hidden="true">←</span>
+          Về danh sách
+        </Button>
         <LessonHero
           skill="ngu-phap"
           eyebrow={`${point.level} · Bài ${point.sort}`}
