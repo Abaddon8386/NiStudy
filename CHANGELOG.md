@@ -10,6 +10,9 @@ Mã trong ngoặc là mã commit ngắn. Nguồn: lịch sử commit và nhật 
 
 ## [Chưa phát hành]
 
+### Thêm
+- Lệnh `data:ruby-audit`: đối chiếu cách đọc furigana trong nội dung tự soạn với JMdict và KANJIDIC2 (kể cả biến âm, số đếm); báo cáo ghi ngoài repo. Lần chạy 08/12/2026: 3378 cụm, không có cách đọc sai rõ ràng.
+
 ---
 
 ## [0.10] - 2026-12-08
