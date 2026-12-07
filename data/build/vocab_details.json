@@ -124,7 +124,7 @@
     "jmdict_seq": 1001830,
     "word": "お兄さん",
     "reading": "おにいさん",
-    "meaning_vi": "anh trai; anh (gọi người trẻ hơn mình một chút)",
+    "meaning_vi": "anh trai (của người khác); anh (cách gọi thanh niên)",
     "example_ja": null,
     "example_vi": null,
     "tatoeba_id": null
@@ -704,7 +704,7 @@
     "jmdict_seq": 1013190,
     "word": "より",
     "reading": "より",
-    "meaning_vi": "hơn (so sánh); thay vì",
+    "meaning_vi": "hơn (so sánh); từ (mốc thời gian, nơi chốn)",
     "example_ja": null,
     "example_vi": null,
     "tatoeba_id": null
@@ -1624,7 +1624,7 @@
     "jmdict_seq": 1125150,
     "word": "ポスト",
     "reading": "ポスト",
-    "meaning_vi": "hòm thư; bưu điện",
+    "meaning_vi": "hòm thư; thùng thư",
     "example_ja": null,
     "example_vi": null,
     "tatoeba_id": null
@@ -1784,7 +1784,7 @@
     "jmdict_seq": 1153670,
     "word": "安い",
     "reading": "やすい",
-    "meaning_vi": "rẻ; yên bình",
+    "meaning_vi": "rẻ",
     "example_ja": null,
     "example_vi": null,
     "tatoeba_id": null
@@ -2074,7 +2074,7 @@
     "jmdict_seq": 1169250,
     "word": "引く",
     "reading": "ひく",
-    "meaning_vi": "kéo; chơi (kéo)",
+    "meaning_vi": "kéo; kẻ (đường); tra (từ điển); bị (cảm)",
     "example_ja": null,
     "example_vi": null,
     "tatoeba_id": null
@@ -4784,7 +4784,7 @@
     "jmdict_seq": 1291330,
     "word": "差す",
     "reading": "さす",
-    "meaning_vi": "chiếu (nắng); giương (ô); ánh lên",
+    "meaning_vi": "giương (ô); chiếu (nắng); ánh lên",
     "example_ja": null,
     "example_vi": null,
     "tatoeba_id": null
@@ -7494,7 +7494,7 @@
     "jmdict_seq": 1404975,
     "word": "早い",
     "reading": "はやい",
-    "meaning_vi": "nhanh; sớm",
+    "meaning_vi": "sớm; nhanh",
     "example_ja": null,
     "example_vi": null,
     "tatoeba_id": null
@@ -7794,7 +7794,7 @@
     "jmdict_seq": 1415000,
     "word": "たいへん",
     "reading": "たいへん",
-    "meaning_vi": "rất; vô cùng",
+    "meaning_vi": "vất vả; nghiêm trọng; rất",
     "example_ja": null,
     "example_vi": null,
     "tatoeba_id": null
@@ -9844,7 +9844,7 @@
     "jmdict_seq": 1512670,
     "word": "勉強",
     "reading": "べんきょう",
-    "meaning_vi": "học; học tập; chăm chỉ",
+    "meaning_vi": "học; học tập",
     "example_ja": null,
     "example_vi": null,
     "tatoeba_id": null

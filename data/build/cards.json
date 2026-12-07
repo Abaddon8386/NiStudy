@@ -2447,42 +2447,42 @@
     "kind": "kanji",
     "level": "N5",
     "sort_order": 2,
-    "published": false
+    "published": true
   },
   {
     "id": "kanji:七",
     "kind": "kanji",
     "level": "N5",
     "sort_order": 41,
-    "published": false
+    "published": true
   },
   {
     "id": "kanji:万",
     "kind": "kanji",
     "level": "N5",
     "sort_order": 67,
-    "published": false
+    "published": true
   },
   {
     "id": "kanji:三",
     "kind": "kanji",
     "level": "N5",
     "sort_order": 13,
-    "published": false
+    "published": true
   },
   {
     "id": "kanji:上",
     "kind": "kanji",
     "level": "N5",
     "sort_order": 23,
-    "published": false
+    "published": true
   },
   {
     "id": "kanji:下",
     "kind": "kanji",
     "level": "N5",
     "sort_order": 37,
-    "published": false
+    "published": true
   },
   {
     "id": "kanji:不",
@@ -2503,7 +2503,7 @@
     "kind": "kanji",
     "level": "N5",
     "sort_order": 10,
-    "published": false
+    "published": true
   },
   {
     "id": "kanji:主",
@@ -2517,7 +2517,7 @@
     "kind": "kanji",
     "level": "N5",
     "sort_order": 28,
-    "published": false
+    "published": true
   },
   {
     "id": "kanji:事",
@@ -2531,14 +2531,14 @@
     "kind": "kanji",
     "level": "N5",
     "sort_order": 8,
-    "published": false
+    "published": true
   },
   {
     "id": "kanji:五",
     "kind": "kanji",
     "level": "N5",
     "sort_order": 21,
-    "published": false
+    "published": true
   },
   {
     "id": "kanji:京",
@@ -2552,14 +2552,14 @@
     "kind": "kanji",
     "level": "N5",
     "sort_order": 4,
-    "published": false
+    "published": true
   },
   {
     "id": "kanji:今",
     "kind": "kanji",
     "level": "N5",
     "sort_order": 26,
-    "published": false
+    "published": true
   },
   {
     "id": "kanji:仕",
@@ -2587,7 +2587,7 @@
     "kind": "kanji",
     "level": "N5",
     "sort_order": 77,
-    "published": false
+    "published": true
   },
   {
     "id": "kanji:会",
@@ -2615,7 +2615,7 @@
     "kind": "kanji",
     "level": "N5",
     "sort_order": 65,
-    "published": false
+    "published": true
   },
   {
     "id": "kanji:作",
@@ -2657,21 +2657,21 @@
     "kind": "kanji",
     "level": "N5",
     "sort_order": 49,
-    "published": false
+    "published": true
   },
   {
     "id": "kanji:入",
     "kind": "kanji",
     "level": "N5",
     "sort_order": 29,
-    "published": false
+    "published": true
   },
   {
     "id": "kanji:八",
     "kind": "kanji",
     "level": "N5",
     "sort_order": 35,
-    "published": false
+    "published": true
   },
   {
     "id": "kanji:公",
@@ -2685,14 +2685,14 @@
     "kind": "kanji",
     "level": "N5",
     "sort_order": 36,
-    "published": false
+    "published": true
   },
   {
     "id": "kanji:円",
     "kind": "kanji",
     "level": "N5",
     "sort_order": 32,
-    "published": false
+    "published": true
   },
   {
     "id": "kanji:写",
@@ -2713,7 +2713,7 @@
     "kind": "kanji",
     "level": "N5",
     "sort_order": 12,
-    "published": false
+    "published": true
   },
   {
     "id": "kanji:切",
@@ -2734,7 +2734,7 @@
     "kind": "kanji",
     "level": "N5",
     "sort_order": 19,
-    "published": false
+    "published": true
   },
   {
     "id": "kanji:力",
@@ -2762,7 +2762,7 @@
     "kind": "kanji",
     "level": "N5",
     "sort_order": 45,
-    "published": false
+    "published": true
   },
   {
     "id": "kanji:医",
@@ -2776,35 +2776,35 @@
     "kind": "kanji",
     "level": "N5",
     "sort_order": 7,
-    "published": false
+    "published": true
   },
   {
     "id": "kanji:千",
     "kind": "kanji",
     "level": "N5",
     "sort_order": 52,
-    "published": false
+    "published": true
   },
   {
     "id": "kanji:午",
     "kind": "kanji",
     "level": "N5",
     "sort_order": 46,
-    "published": false
+    "published": true
   },
   {
     "id": "kanji:半",
     "kind": "kanji",
     "level": "N5",
     "sort_order": 54,
-    "published": false
+    "published": true
   },
   {
     "id": "kanji:南",
     "kind": "kanji",
     "level": "N5",
     "sort_order": 66,
-    "published": false
+    "published": true
   },
   {
     "id": "kanji:去",
@@ -2818,7 +2818,7 @@
     "kind": "kanji",
     "level": "N5",
     "sort_order": 75,
-    "published": false
+    "published": true
   },
   {
     "id": "kanji:口",
@@ -2846,7 +2846,7 @@
     "kind": "kanji",
     "level": "N5",
     "sort_order": 73,
-    "published": false
+    "published": true
   },
   {
     "id": "kanji:同",
@@ -2860,7 +2860,7 @@
     "kind": "kanji",
     "level": "N5",
     "sort_order": 50,
-    "published": false
+    "published": true
   },
   {
     "id": "kanji:味",
@@ -2895,7 +2895,7 @@
     "kind": "kanji",
     "level": "N5",
     "sort_order": 25,
-    "published": false
+    "published": true
   },
   {
     "id": "kanji:図",
@@ -2909,14 +2909,14 @@
     "kind": "kanji",
     "level": "N5",
     "sort_order": 3,
-    "published": false
+    "published": true
   },
   {
     "id": "kanji:土",
     "kind": "kanji",
     "level": "N5",
     "sort_order": 60,
-    "published": false
+    "published": true
   },
   {
     "id": "kanji:地",
@@ -2965,7 +2965,7 @@
     "kind": "kanji",
     "level": "N5",
     "sort_order": 34,
-    "published": false
+    "published": true
   },
   {
     "id": "kanji:多",
@@ -2986,21 +2986,21 @@
     "kind": "kanji",
     "level": "N5",
     "sort_order": 6,
-    "published": false
+    "published": true
   },
   {
     "id": "kanji:天",
     "kind": "kanji",
     "level": "N5",
     "sort_order": 70,
-    "published": false
+    "published": true
   },
   {
     "id": "kanji:女",
     "kind": "kanji",
     "level": "N5",
     "sort_order": 44,
-    "published": false
+    "published": true
   },
   {
     "id": "kanji:妹",
@@ -3028,7 +3028,7 @@
     "kind": "kanji",
     "level": "N5",
     "sort_order": 33,
-    "published": false
+    "published": true
   },
   {
     "id": "kanji:字",
@@ -3042,7 +3042,7 @@
     "kind": "kanji",
     "level": "N5",
     "sort_order": 30,
-    "published": false
+    "published": true
   },
   {
     "id": "kanji:安",
@@ -3070,7 +3070,7 @@
     "kind": "kanji",
     "level": "N5",
     "sort_order": 40,
-    "published": false
+    "published": true
   },
   {
     "id": "kanji:少",
@@ -3091,14 +3091,14 @@
     "kind": "kanji",
     "level": "N5",
     "sort_order": 42,
-    "published": false
+    "published": true
   },
   {
     "id": "kanji:川",
     "kind": "kanji",
     "level": "N5",
     "sort_order": 51,
-    "published": false
+    "published": true
   },
   {
     "id": "kanji:工",
@@ -3112,7 +3112,7 @@
     "kind": "kanji",
     "level": "N5",
     "sort_order": 76,
-    "published": false
+    "published": true
   },
   {
     "id": "kanji:帰",
@@ -3126,7 +3126,7 @@
     "kind": "kanji",
     "level": "N5",
     "sort_order": 5,
-    "published": false
+    "published": true
   },
   {
     "id": "kanji:広",
@@ -3182,7 +3182,7 @@
     "kind": "kanji",
     "level": "N5",
     "sort_order": 18,
-    "published": false
+    "published": true
   },
   {
     "id": "kanji:心",
@@ -3287,7 +3287,7 @@
     "kind": "kanji",
     "level": "N5",
     "sort_order": 1,
-    "published": false
+    "published": true
   },
   {
     "id": "kanji:早",
@@ -3329,7 +3329,7 @@
     "kind": "kanji",
     "level": "N5",
     "sort_order": 14,
-    "published": false
+    "published": true
   },
   {
     "id": "kanji:曜",
@@ -3343,14 +3343,14 @@
     "kind": "kanji",
     "level": "N5",
     "sort_order": 48,
-    "published": false
+    "published": true
   },
   {
     "id": "kanji:月",
     "kind": "kanji",
     "level": "N5",
     "sort_order": 17,
-    "published": false
+    "published": true
   },
   {
     "id": "kanji:有",
@@ -3378,35 +3378,35 @@
     "kind": "kanji",
     "level": "N5",
     "sort_order": 61,
-    "published": false
+    "published": true
   },
   {
     "id": "kanji:本",
     "kind": "kanji",
     "level": "N5",
     "sort_order": 9,
-    "published": false
+    "published": true
   },
   {
     "id": "kanji:来",
     "kind": "kanji",
     "level": "N5",
     "sort_order": 38,
-    "published": false
+    "published": true
   },
   {
     "id": "kanji:東",
     "kind": "kanji",
     "level": "N5",
     "sort_order": 24,
-    "published": false
+    "published": true
   },
   {
     "id": "kanji:校",
     "kind": "kanji",
     "level": "N5",
     "sort_order": 58,
-    "published": false
+    "published": true
   },
   {
     "id": "kanji:業",
@@ -3462,28 +3462,28 @@
     "kind": "kanji",
     "level": "N5",
     "sort_order": 71,
-    "published": false
+    "published": true
   },
   {
     "id": "kanji:毎",
     "kind": "kanji",
     "level": "N5",
     "sort_order": 68,
-    "published": false
+    "published": true
   },
   {
     "id": "kanji:気",
     "kind": "kanji",
     "level": "N5",
     "sort_order": 39,
-    "published": false
+    "published": true
   },
   {
     "id": "kanji:水",
     "kind": "kanji",
     "level": "N5",
     "sort_order": 53,
-    "published": false
+    "published": true
   },
   {
     "id": "kanji:注",
@@ -3518,14 +3518,14 @@
     "kind": "kanji",
     "level": "N5",
     "sort_order": 72,
-    "published": false
+    "published": true
   },
   {
     "id": "kanji:父",
     "kind": "kanji",
     "level": "N5",
     "sort_order": 78,
-    "published": false
+    "published": true
   },
   {
     "id": "kanji:牛",
@@ -3567,7 +3567,7 @@
     "kind": "kanji",
     "level": "N5",
     "sort_order": 20,
-    "published": false
+    "published": true
   },
   {
     "id": "kanji:用",
@@ -3588,7 +3588,7 @@
     "kind": "kanji",
     "level": "N5",
     "sort_order": 55,
-    "published": false
+    "published": true
   },
   {
     "id": "kanji:町",
@@ -3630,14 +3630,14 @@
     "kind": "kanji",
     "level": "N5",
     "sort_order": 69,
-    "published": false
+    "published": true
   },
   {
     "id": "kanji:百",
     "kind": "kanji",
     "level": "N5",
     "sort_order": 47,
-    "published": false
+    "published": true
   },
   {
     "id": "kanji:目",
@@ -3763,7 +3763,7 @@
     "kind": "kanji",
     "level": "N5",
     "sort_order": 62,
-    "published": false
+    "published": true
   },
   {
     "id": "kanji:肉",
@@ -3812,21 +3812,21 @@
     "kind": "kanji",
     "level": "N5",
     "sort_order": 15,
-    "published": false
+    "published": true
   },
   {
     "id": "kanji:西",
     "kind": "kanji",
     "level": "N5",
     "sort_order": 56,
-    "published": false
+    "published": true
   },
   {
     "id": "kanji:見",
     "kind": "kanji",
     "level": "N5",
     "sort_order": 16,
-    "published": false
+    "published": true
   },
   {
     "id": "kanji:親",
@@ -3861,21 +3861,21 @@
     "kind": "kanji",
     "level": "N5",
     "sort_order": 43,
-    "published": false
+    "published": true
   },
   {
     "id": "kanji:語",
     "kind": "kanji",
     "level": "N5",
     "sort_order": 59,
-    "published": false
+    "published": true
   },
   {
     "id": "kanji:読",
     "kind": "kanji",
     "level": "N5",
     "sort_order": 74,
-    "published": false
+    "published": true
   },
   {
     "id": "kanji:買",
@@ -3931,7 +3931,7 @@
     "kind": "kanji",
     "level": "N5",
     "sort_order": 64,
-    "published": false
+    "published": true
   },
   {
     "id": "kanji:転",
@@ -4001,7 +4001,7 @@
     "kind": "kanji",
     "level": "N5",
     "sort_order": 27,
-    "published": false
+    "published": true
   },
   {
     "id": "kanji:銀",
@@ -4015,7 +4015,7 @@
     "kind": "kanji",
     "level": "N5",
     "sort_order": 11,
-    "published": false
+    "published": true
   },
   {
     "id": "kanji:開",
@@ -4029,7 +4029,7 @@
     "kind": "kanji",
     "level": "N5",
     "sort_order": 22,
-    "published": false
+    "published": true
   },
   {
     "id": "kanji:院",
@@ -4050,14 +4050,14 @@
     "kind": "kanji",
     "level": "N5",
     "sort_order": 79,
-    "published": false
+    "published": true
   },
   {
     "id": "kanji:電",
     "kind": "kanji",
     "level": "N5",
     "sort_order": 57,
-    "published": false
+    "published": true
   },
   {
     "id": "kanji:青",
@@ -4092,7 +4092,7 @@
     "kind": "kanji",
     "level": "N5",
     "sort_order": 63,
-    "published": false
+    "published": true
   },
   {
     "id": "kanji:飯",
@@ -4134,7 +4134,7 @@
     "kind": "kanji",
     "level": "N5",
     "sort_order": 31,
-    "published": false
+    "published": true
   },
   {
     "id": "kanji:魚",
@@ -4162,28 +4162,28 @@
     "kind": "vocab",
     "level": "N5",
     "sort_order": 16,
-    "published": false
+    "published": true
   },
   {
     "id": "vocab:1000420",
     "kind": "vocab",
     "level": "N5",
     "sort_order": 29,
-    "published": false
+    "published": true
   },
   {
     "id": "vocab:1000430",
     "kind": "vocab",
     "level": "N5",
     "sort_order": 30,
-    "published": false
+    "published": true
   },
   {
     "id": "vocab:1000580",
     "kind": "vocab",
     "level": "N5",
     "sort_order": 41,
-    "published": false
+    "published": true
   },
   {
     "id": "vocab:1000590",
@@ -4211,7 +4211,7 @@
     "kind": "vocab",
     "level": "N5",
     "sort_order": 89,
-    "published": false
+    "published": true
   },
   {
     "id": "vocab:1001180",
@@ -4232,21 +4232,21 @@
     "kind": "vocab",
     "level": "N5",
     "sort_order": 99,
-    "published": false
+    "published": true
   },
   {
     "id": "vocab:1001820",
     "kind": "vocab",
     "level": "N5",
     "sort_order": 100,
-    "published": false
+    "published": true
   },
   {
     "id": "vocab:1001830",
     "kind": "vocab",
     "level": "N5",
     "sort_order": 122,
-    "published": false
+    "published": true
   },
   {
     "id": "vocab:1001870",
@@ -4260,21 +4260,21 @@
     "kind": "vocab",
     "level": "N5",
     "sort_order": 123,
-    "published": false
+    "published": true
   },
   {
     "id": "vocab:1002100",
     "kind": "vocab",
     "level": "N5",
     "sort_order": 112,
-    "published": false
+    "published": true
   },
   {
     "id": "vocab:1002120",
     "kind": "vocab",
     "level": "N5",
     "sort_order": 129,
-    "published": false
+    "published": true
   },
   {
     "id": "vocab:1002170",
@@ -4288,14 +4288,14 @@
     "kind": "vocab",
     "level": "N5",
     "sort_order": 106,
-    "published": false
+    "published": true
   },
   {
     "id": "vocab:1002330",
     "kind": "vocab",
     "level": "N5",
     "sort_order": 124,
-    "published": false
+    "published": true
   },
   {
     "id": "vocab:1002400",
@@ -4309,7 +4309,7 @@
     "kind": "vocab",
     "level": "N5",
     "sort_order": 111,
-    "published": false
+    "published": true
   },
   {
     "id": "vocab:1002500",
@@ -4323,21 +4323,21 @@
     "kind": "vocab",
     "level": "N5",
     "sort_order": 113,
-    "published": false
+    "published": true
   },
   {
     "id": "vocab:1002610",
     "kind": "vocab",
     "level": "N5",
     "sort_order": 120,
-    "published": false
+    "published": true
   },
   {
     "id": "vocab:1002650",
     "kind": "vocab",
     "level": "N5",
     "sort_order": 98,
-    "published": false
+    "published": true
   },
   {
     "id": "vocab:1003430",
@@ -4358,7 +4358,7 @@
     "kind": "vocab",
     "level": "N5",
     "sort_order": 241,
-    "published": false
+    "published": true
   },
   {
     "id": "vocab:1004690",
@@ -4386,14 +4386,14 @@
     "kind": "vocab",
     "level": "N5",
     "sort_order": 253,
-    "published": false
+    "published": true
   },
   {
     "id": "vocab:1005110",
     "kind": "vocab",
     "level": "N5",
     "sort_order": 255,
-    "published": false
+    "published": true
   },
   {
     "id": "vocab:1005180",
@@ -4407,7 +4407,7 @@
     "kind": "vocab",
     "level": "N5",
     "sort_order": 286,
-    "published": false
+    "published": true
   },
   {
     "id": "vocab:1006110",
@@ -4442,42 +4442,42 @@
     "kind": "vocab",
     "level": "N5",
     "sort_order": 333,
-    "published": false
+    "published": true
   },
   {
     "id": "vocab:1006730",
     "kind": "vocab",
     "level": "N5",
     "sort_order": 332,
-    "published": false
+    "published": true
   },
   {
     "id": "vocab:1006780",
     "kind": "vocab",
     "level": "N5",
     "sort_order": 334,
-    "published": false
+    "published": true
   },
   {
     "id": "vocab:1006830",
     "kind": "vocab",
     "level": "N5",
     "sort_order": 336,
-    "published": false
+    "published": true
   },
   {
     "id": "vocab:1006970",
     "kind": "vocab",
     "level": "N5",
     "sort_order": 339,
-    "published": false
+    "published": true
   },
   {
     "id": "vocab:1006980",
     "kind": "vocab",
     "level": "N5",
     "sort_order": 340,
-    "published": false
+    "published": true
   },
   {
     "id": "vocab:1007000",
@@ -4533,49 +4533,49 @@
     "kind": "vocab",
     "level": "N5",
     "sort_order": 387,
-    "published": false
+    "published": true
   },
   {
     "id": "vocab:1008450",
     "kind": "vocab",
     "level": "N5",
     "sort_order": 399,
-    "published": false
+    "published": true
   },
   {
     "id": "vocab:1008460",
     "kind": "vocab",
     "level": "N5",
     "sort_order": 401,
-    "published": false
+    "published": true
   },
   {
     "id": "vocab:1008630",
     "kind": "vocab",
     "level": "N5",
     "sort_order": 425,
-    "published": false
+    "published": true
   },
   {
     "id": "vocab:1008910",
     "kind": "vocab",
     "level": "N5",
     "sort_order": 411,
-    "published": false
+    "published": true
   },
   {
     "id": "vocab:1009000",
     "kind": "vocab",
     "level": "N5",
     "sort_order": 415,
-    "published": false
+    "published": true
   },
   {
     "id": "vocab:1009290",
     "kind": "vocab",
     "level": "N5",
     "sort_order": 437,
-    "published": false
+    "published": true
   },
   {
     "id": "vocab:1009320",
@@ -4589,7 +4589,7 @@
     "kind": "vocab",
     "level": "N5",
     "sort_order": 476,
-    "published": false
+    "published": true
   },
   {
     "id": "vocab:1010150",
@@ -4603,7 +4603,7 @@
     "kind": "vocab",
     "level": "N5",
     "sort_order": 606,
-    "published": false
+    "published": true
   },
   {
     "id": "vocab:1012500",
@@ -4617,7 +4617,7 @@
     "kind": "vocab",
     "level": "N5",
     "sort_order": 610,
-    "published": false
+    "published": true
   },
   {
     "id": "vocab:1012800",
@@ -4638,21 +4638,21 @@
     "kind": "vocab",
     "level": "N5",
     "sort_order": 622,
-    "published": false
+    "published": true
   },
   {
     "id": "vocab:1013050",
     "kind": "vocab",
     "level": "N5",
     "sort_order": 629,
-    "published": false
+    "published": true
   },
   {
     "id": "vocab:1013190",
     "kind": "vocab",
     "level": "N5",
     "sort_order": 667,
-    "published": false
+    "published": true
   },
   {
     "id": "vocab:1015220",
@@ -4680,7 +4680,7 @@
     "kind": "vocab",
     "level": "N5",
     "sort_order": 31,
-    "published": false
+    "published": true
   },
   {
     "id": "vocab:1019280",
@@ -4708,7 +4708,7 @@
     "kind": "vocab",
     "level": "N5",
     "sort_order": 91,
-    "published": false
+    "published": true
   },
   {
     "id": "vocab:1032030",
@@ -4729,28 +4729,28 @@
     "kind": "vocab",
     "level": "N5",
     "sort_order": 158,
-    "published": false
+    "published": true
   },
   {
     "id": "vocab:1038350",
     "kind": "vocab",
     "level": "N5",
     "sort_order": 164,
-    "published": false
+    "published": true
   },
   {
     "id": "vocab:1039140",
     "kind": "vocab",
     "level": "N5",
     "sort_order": 170,
-    "published": false
+    "published": true
   },
   {
     "id": "vocab:1039220",
     "kind": "vocab",
     "level": "N5",
     "sort_order": 171,
-    "published": false
+    "published": true
   },
   {
     "id": "vocab:1040060",
@@ -4785,42 +4785,42 @@
     "kind": "vocab",
     "level": "N5",
     "sort_order": 198,
-    "published": false
+    "published": true
   },
   {
     "id": "vocab:1042620",
     "kind": "vocab",
     "level": "N5",
     "sort_order": 199,
-    "published": false
+    "published": true
   },
   {
     "id": "vocab:1042650",
     "kind": "vocab",
     "level": "N5",
     "sort_order": 200,
-    "published": false
+    "published": true
   },
   {
     "id": "vocab:1042820",
     "kind": "vocab",
     "level": "N5",
     "sort_order": 181,
-    "published": false
+    "published": true
   },
   {
     "id": "vocab:1044070",
     "kind": "vocab",
     "level": "N5",
     "sort_order": 213,
-    "published": false
+    "published": true
   },
   {
     "id": "vocab:1046810",
     "kind": "vocab",
     "level": "N5",
     "sort_order": 214,
-    "published": false
+    "published": true
   },
   {
     "id": "vocab:1047860",
@@ -4834,28 +4834,28 @@
     "kind": "vocab",
     "level": "N5",
     "sort_order": 233,
-    "published": false
+    "published": true
   },
   {
     "id": "vocab:1049180",
     "kind": "vocab",
     "level": "N5",
     "sort_order": 234,
-    "published": false
+    "published": true
   },
   {
     "id": "vocab:1050390",
     "kind": "vocab",
     "level": "N5",
     "sort_order": 242,
-    "published": false
+    "published": true
   },
   {
     "id": "vocab:1050590",
     "kind": "vocab",
     "level": "N5",
     "sort_order": 248,
-    "published": false
+    "published": true
   },
   {
     "id": "vocab:1051970",
@@ -4897,14 +4897,14 @@
     "kind": "vocab",
     "level": "N5",
     "sort_order": 288,
-    "published": false
+    "published": true
   },
   {
     "id": "vocab:1061820",
     "kind": "vocab",
     "level": "N5",
     "sort_order": 289,
-    "published": false
+    "published": true
   },
   {
     "id": "vocab:1065680",
@@ -4932,7 +4932,7 @@
     "kind": "vocab",
     "level": "N5",
     "sort_order": 303,
-    "published": false
+    "published": true
   },
   {
     "id": "vocab:1068550",
@@ -4960,42 +4960,42 @@
     "kind": "vocab",
     "level": "N5",
     "sort_order": 309,
-    "published": false
+    "published": true
   },
   {
     "id": "vocab:1072590",
     "kind": "vocab",
     "level": "N5",
     "sort_order": 310,
-    "published": false
+    "published": true
   },
   {
     "id": "vocab:1073210",
     "kind": "vocab",
     "level": "N5",
     "sort_order": 311,
-    "published": false
+    "published": true
   },
   {
     "id": "vocab:1073900",
     "kind": "vocab",
     "level": "N5",
     "sort_order": 314,
-    "published": false
+    "published": true
   },
   {
     "id": "vocab:1074260",
     "kind": "vocab",
     "level": "N5",
     "sort_order": 312,
-    "published": false
+    "published": true
   },
   {
     "id": "vocab:1074270",
     "kind": "vocab",
     "level": "N5",
     "sort_order": 319,
-    "published": false
+    "published": true
   },
   {
     "id": "vocab:1075500",
@@ -5016,7 +5016,7 @@
     "kind": "vocab",
     "level": "N5",
     "sort_order": 351,
-    "published": false
+    "published": true
   },
   {
     "id": "vocab:1077550",
@@ -5030,21 +5030,21 @@
     "kind": "vocab",
     "level": "N5",
     "sort_order": 392,
-    "published": false
+    "published": true
   },
   {
     "id": "vocab:1078750",
     "kind": "vocab",
     "level": "N5",
     "sort_order": 391,
-    "published": false
+    "published": true
   },
   {
     "id": "vocab:1078810",
     "kind": "vocab",
     "level": "N5",
     "sort_order": 393,
-    "published": false
+    "published": true
   },
   {
     "id": "vocab:1079290",
@@ -5058,7 +5058,7 @@
     "kind": "vocab",
     "level": "N5",
     "sort_order": 398,
-    "published": false
+    "published": true
   },
   {
     "id": "vocab:1080000",
@@ -5072,63 +5072,63 @@
     "kind": "vocab",
     "level": "N5",
     "sort_order": 403,
-    "published": false
+    "published": true
   },
   {
     "id": "vocab:1083590",
     "kind": "vocab",
     "level": "N5",
     "sort_order": 400,
-    "published": false
+    "published": true
   },
   {
     "id": "vocab:1084810",
     "kind": "vocab",
     "level": "N5",
     "sort_order": 410,
-    "published": false
+    "published": true
   },
   {
     "id": "vocab:1087820",
     "kind": "vocab",
     "level": "N5",
     "sort_order": 409,
-    "published": false
+    "published": true
   },
   {
     "id": "vocab:1089890",
     "kind": "vocab",
     "level": "N5",
     "sort_order": 438,
-    "published": false
+    "published": true
   },
   {
     "id": "vocab:1091500",
     "kind": "vocab",
     "level": "N5",
     "sort_order": 462,
-    "published": false
+    "published": true
   },
   {
     "id": "vocab:1092820",
     "kind": "vocab",
     "level": "N5",
     "sort_order": 466,
-    "published": false
+    "published": true
   },
   {
     "id": "vocab:1093450",
     "kind": "vocab",
     "level": "N5",
     "sort_order": 469,
-    "published": false
+    "published": true
   },
   {
     "id": "vocab:1096420",
     "kind": "vocab",
     "level": "N5",
     "sort_order": 506,
-    "published": false
+    "published": true
   },
   {
     "id": "vocab:1096770",
@@ -5142,21 +5142,21 @@
     "kind": "vocab",
     "level": "N5",
     "sort_order": 488,
-    "published": false
+    "published": true
   },
   {
     "id": "vocab:1098620",
     "kind": "vocab",
     "level": "N5",
     "sort_order": 489,
-    "published": false
+    "published": true
   },
   {
     "id": "vocab:1100760",
     "kind": "vocab",
     "level": "N5",
     "sort_order": 475,
-    "published": false
+    "published": true
   },
   {
     "id": "vocab:1100810",
@@ -5177,7 +5177,7 @@
     "kind": "vocab",
     "level": "N5",
     "sort_order": 505,
-    "published": false
+    "published": true
   },
   {
     "id": "vocab:1106010",
@@ -5205,21 +5205,21 @@
     "kind": "vocab",
     "level": "N5",
     "sort_order": 527,
-    "published": false
+    "published": true
   },
   {
     "id": "vocab:1110110",
     "kind": "vocab",
     "level": "N5",
     "sort_order": 530,
-    "published": false
+    "published": true
   },
   {
     "id": "vocab:1115150",
     "kind": "vocab",
     "level": "N5",
     "sort_order": 529,
-    "published": false
+    "published": true
   },
   {
     "id": "vocab:1116840",
@@ -5233,7 +5233,7 @@
     "kind": "vocab",
     "level": "N5",
     "sort_order": 545,
-    "published": false
+    "published": true
   },
   {
     "id": "vocab:1120010",
@@ -5247,98 +5247,98 @@
     "kind": "vocab",
     "level": "N5",
     "sort_order": 543,
-    "published": false
+    "published": true
   },
   {
     "id": "vocab:1120990",
     "kind": "vocab",
     "level": "N5",
     "sort_order": 546,
-    "published": false
+    "published": true
   },
   {
     "id": "vocab:1121380",
     "kind": "vocab",
     "level": "N5",
     "sort_order": 549,
-    "published": false
+    "published": true
   },
   {
     "id": "vocab:1122650",
     "kind": "vocab",
     "level": "N5",
     "sort_order": 560,
-    "published": false
+    "published": true
   },
   {
     "id": "vocab:1123590",
     "kind": "vocab",
     "level": "N5",
     "sort_order": 553,
-    "published": false
+    "published": true
   },
   {
     "id": "vocab:1123880",
     "kind": "vocab",
     "level": "N5",
     "sort_order": 559,
-    "published": false
+    "published": true
   },
   {
     "id": "vocab:1124970",
     "kind": "vocab",
     "level": "N5",
     "sort_order": 555,
-    "published": false
+    "published": true
   },
   {
     "id": "vocab:1125150",
     "kind": "vocab",
     "level": "N5",
     "sort_order": 557,
-    "published": false
+    "published": true
   },
   {
     "id": "vocab:1128430",
     "kind": "vocab",
     "level": "N5",
     "sort_order": 578,
-    "published": false
+    "published": true
   },
   {
     "id": "vocab:1132570",
     "kind": "vocab",
     "level": "N5",
     "sort_order": 604,
-    "published": false
+    "published": true
   },
   {
     "id": "vocab:1138860",
     "kind": "vocab",
     "level": "N5",
     "sort_order": 643,
-    "published": false
+    "published": true
   },
   {
     "id": "vocab:1138900",
     "kind": "vocab",
     "level": "N5",
     "sort_order": 645,
-    "published": false
+    "published": true
   },
   {
     "id": "vocab:1138960",
     "kind": "vocab",
     "level": "N5",
     "sort_order": 644,
-    "published": false
+    "published": true
   },
   {
     "id": "vocab:1144940",
     "kind": "vocab",
     "level": "N5",
     "sort_order": 653,
-    "published": false
+    "published": true
   },
   {
     "id": "vocab:1145130",
@@ -5352,7 +5352,7 @@
     "kind": "vocab",
     "level": "N5",
     "sort_order": 654,
-    "published": false
+    "published": true
   },
   {
     "id": "vocab:1145990",
@@ -5373,7 +5373,7 @@
     "kind": "vocab",
     "level": "N5",
     "sort_order": 658,
-    "published": false
+    "published": true
   },
   {
     "id": "vocab:1149830",
@@ -5394,21 +5394,21 @@
     "kind": "vocab",
     "level": "N5",
     "sort_order": 666,
-    "published": false
+    "published": true
   },
   {
     "id": "vocab:1153520",
     "kind": "vocab",
     "level": "N5",
     "sort_order": 37,
-    "published": false
+    "published": true
   },
   {
     "id": "vocab:1153670",
     "kind": "vocab",
     "level": "N5",
     "sort_order": 617,
-    "published": false
+    "published": true
   },
   {
     "id": "vocab:1153890",
@@ -5429,7 +5429,7 @@
     "kind": "vocab",
     "level": "N5",
     "sort_order": 212,
-    "published": false
+    "published": true
   },
   {
     "id": "vocab:1154860",
@@ -5478,21 +5478,21 @@
     "kind": "vocab",
     "level": "N5",
     "sort_order": 66,
-    "published": false
+    "published": true
   },
   {
     "id": "vocab:1157000",
     "kind": "vocab",
     "level": "N5",
     "sort_order": 616,
-    "published": false
+    "published": true
   },
   {
     "id": "vocab:1157070",
     "kind": "vocab",
     "level": "N5",
     "sort_order": 53,
-    "published": false
+    "published": true
   },
   {
     "id": "vocab:1157080",
@@ -5513,7 +5513,7 @@
     "kind": "vocab",
     "level": "N5",
     "sort_order": 315,
-    "published": false
+    "published": true
   },
   {
     "id": "vocab:1158210",
@@ -5527,7 +5527,7 @@
     "kind": "vocab",
     "level": "N5",
     "sort_order": 370,
-    "published": false
+    "published": true
   },
   {
     "id": "vocab:1159810",
@@ -5541,7 +5541,7 @@
     "kind": "vocab",
     "level": "N5",
     "sort_order": 52,
-    "published": false
+    "published": true
   },
   {
     "id": "vocab:1160570",
@@ -5555,35 +5555,35 @@
     "kind": "vocab",
     "level": "N5",
     "sort_order": 56,
-    "published": false
+    "published": true
   },
   {
     "id": "vocab:1160820",
     "kind": "vocab",
     "level": "N5",
     "sort_order": 517,
-    "published": false
+    "published": true
   },
   {
     "id": "vocab:1162130",
     "kind": "vocab",
     "level": "N5",
     "sort_order": 518,
-    "published": false
+    "published": true
   },
   {
     "id": "vocab:1163400",
     "kind": "vocab",
     "level": "N5",
     "sort_order": 61,
-    "published": false
+    "published": true
   },
   {
     "id": "vocab:1163940",
     "kind": "vocab",
     "level": "N5",
     "sort_order": 377,
-    "published": false
+    "published": true
   },
   {
     "id": "vocab:1164010",
@@ -5604,14 +5604,14 @@
     "kind": "vocab",
     "level": "N5",
     "sort_order": 58,
-    "published": false
+    "published": true
   },
   {
     "id": "vocab:1169250",
     "kind": "vocab",
     "level": "N5",
     "sort_order": 511,
-    "published": false
+    "published": true
   },
   {
     "id": "vocab:1169340",
@@ -5625,21 +5625,21 @@
     "kind": "vocab",
     "level": "N5",
     "sort_order": 472,
-    "published": false
+    "published": true
   },
   {
     "id": "vocab:1171010",
     "kind": "vocab",
     "level": "N5",
     "sort_order": 584,
-    "published": false
+    "published": true
   },
   {
     "id": "vocab:1171900",
     "kind": "vocab",
     "level": "N5",
     "sort_order": 36,
-    "published": false
+    "published": true
   },
   {
     "id": "vocab:1172230",
@@ -5695,42 +5695,42 @@
     "kind": "vocab",
     "level": "N5",
     "sort_order": 86,
-    "published": false
+    "published": true
   },
   {
     "id": "vocab:1173750",
     "kind": "vocab",
     "level": "N5",
     "sort_order": 87,
-    "published": false
+    "published": true
   },
   {
     "id": "vocab:1174340",
     "kind": "vocab",
     "level": "N5",
     "sort_order": 132,
-    "published": false
+    "published": true
   },
   {
     "id": "vocab:1174420",
     "kind": "vocab",
     "level": "N5",
     "sort_order": 88,
-    "published": false
+    "published": true
   },
   {
     "id": "vocab:1175140",
     "kind": "vocab",
     "level": "N5",
     "sort_order": 90,
-    "published": false
+    "published": true
   },
   {
     "id": "vocab:1177800",
     "kind": "vocab",
     "level": "N5",
     "sort_order": 416,
-    "published": false
+    "published": true
   },
   {
     "id": "vocab:1177820",
@@ -5751,14 +5751,14 @@
     "kind": "vocab",
     "level": "N5",
     "sort_order": 92,
-    "published": false
+    "published": true
   },
   {
     "id": "vocab:1178940",
     "kind": "vocab",
     "level": "N5",
     "sort_order": 182,
-    "published": false
+    "published": true
   },
   {
     "id": "vocab:1179005",
@@ -5772,28 +5772,28 @@
     "kind": "vocab",
     "level": "N5",
     "sort_order": 103,
-    "published": false
+    "published": true
   },
   {
     "id": "vocab:1180470",
     "kind": "vocab",
     "level": "N5",
     "sort_order": 109,
-    "published": false
+    "published": true
   },
   {
     "id": "vocab:1180570",
     "kind": "vocab",
     "level": "N5",
     "sort_order": 633,
-    "published": false
+    "published": true
   },
   {
     "id": "vocab:1182030",
     "kind": "vocab",
     "level": "N5",
     "sort_order": 177,
-    "published": false
+    "published": true
   },
   {
     "id": "vocab:1182620",
@@ -5814,21 +5814,21 @@
     "kind": "vocab",
     "level": "N5",
     "sort_order": 465,
-    "published": false
+    "published": true
   },
   {
     "id": "vocab:1183720",
     "kind": "vocab",
     "level": "N5",
     "sort_order": 135,
-    "published": false
+    "published": true
   },
   {
     "id": "vocab:1184140",
     "kind": "vocab",
     "level": "N5",
     "sort_order": 275,
-    "published": false
+    "published": true
   },
   {
     "id": "vocab:1184160",
@@ -5849,7 +5849,7 @@
     "kind": "vocab",
     "level": "N5",
     "sort_order": 204,
-    "published": false
+    "published": true
   },
   {
     "id": "vocab:1184280",
@@ -5863,7 +5863,7 @@
     "kind": "vocab",
     "level": "N5",
     "sort_order": 544,
-    "published": false
+    "published": true
   },
   {
     "id": "vocab:1185290",
@@ -5884,35 +5884,35 @@
     "kind": "vocab",
     "level": "N5",
     "sort_order": 59,
-    "published": false
+    "published": true
   },
   {
     "id": "vocab:1188890",
     "kind": "vocab",
     "level": "N5",
     "sort_order": 63,
-    "published": false
+    "published": true
   },
   {
     "id": "vocab:1189130",
     "kind": "vocab",
     "level": "N5",
     "sort_order": 413,
-    "published": false
+    "published": true
   },
   {
     "id": "vocab:1189360",
     "kind": "vocab",
     "level": "N5",
     "sort_order": 424,
-    "published": false
+    "published": true
   },
   {
     "id": "vocab:1189370",
     "kind": "vocab",
     "level": "N5",
     "sort_order": 426,
-    "published": false
+    "published": true
   },
   {
     "id": "vocab:1190860",
@@ -5926,35 +5926,35 @@
     "kind": "vocab",
     "level": "N5",
     "sort_order": 444,
-    "published": false
+    "published": true
   },
   {
     "id": "vocab:1191420",
     "kind": "vocab",
     "level": "N5",
     "sort_order": 445,
-    "published": false
+    "published": true
   },
   {
     "id": "vocab:1191730",
     "kind": "vocab",
     "level": "N5",
     "sort_order": 46,
-    "published": false
+    "published": true
   },
   {
     "id": "vocab:1192150",
     "kind": "vocab",
     "level": "N5",
     "sort_order": 155,
-    "published": false
+    "published": true
   },
   {
     "id": "vocab:1192280",
     "kind": "vocab",
     "level": "N5",
     "sort_order": 159,
-    "published": false
+    "published": true
   },
   {
     "id": "vocab:1192420",
@@ -5975,14 +5975,14 @@
     "kind": "vocab",
     "level": "N5",
     "sort_order": 205,
-    "published": false
+    "published": true
   },
   {
     "id": "vocab:1193180",
     "kind": "vocab",
     "level": "N5",
     "sort_order": 78,
-    "published": false
+    "published": true
   },
   {
     "id": "vocab:1193610",
@@ -6003,14 +6003,14 @@
     "kind": "vocab",
     "level": "N5",
     "sort_order": 165,
-    "published": false
+    "published": true
   },
   {
     "id": "vocab:1194500",
     "kind": "vocab",
     "level": "N5",
     "sort_order": 494,
-    "published": false
+    "published": true
   },
   {
     "id": "vocab:1194660",
@@ -6024,7 +6024,7 @@
     "kind": "vocab",
     "level": "N5",
     "sort_order": 162,
-    "published": false
+    "published": true
   },
   {
     "id": "vocab:1195140",
@@ -6038,7 +6038,7 @@
     "kind": "vocab",
     "level": "N5",
     "sort_order": 461,
-    "published": false
+    "published": true
   },
   {
     "id": "vocab:1195840",
@@ -6059,7 +6059,7 @@
     "kind": "vocab",
     "level": "N5",
     "sort_order": 1,
-    "published": false
+    "published": true
   },
   {
     "id": "vocab:1198360",
@@ -6080,7 +6080,7 @@
     "kind": "vocab",
     "level": "N5",
     "sort_order": 140,
-    "published": false
+    "published": true
   },
   {
     "id": "vocab:1198660",
@@ -6122,7 +6122,7 @@
     "kind": "vocab",
     "level": "N5",
     "sort_order": 81,
-    "published": false
+    "published": true
   },
   {
     "id": "vocab:1201280",
@@ -6136,28 +6136,28 @@
     "kind": "vocab",
     "level": "N5",
     "sort_order": 477,
-    "published": false
+    "published": true
   },
   {
     "id": "vocab:1202150",
     "kind": "vocab",
     "level": "N5",
     "sort_order": 597,
-    "published": false
+    "published": true
   },
   {
     "id": "vocab:1202170",
     "kind": "vocab",
     "level": "N5",
     "sort_order": 593,
-    "published": false
+    "published": true
   },
   {
     "id": "vocab:1202270",
     "kind": "vocab",
     "level": "N5",
     "sort_order": 85,
-    "published": false
+    "published": true
   },
   {
     "id": "vocab:1202440",
@@ -6171,77 +6171,77 @@
     "kind": "vocab",
     "level": "N5",
     "sort_order": 9,
-    "published": false
+    "published": true
   },
   {
     "id": "vocab:1203090",
     "kind": "vocab",
     "level": "N5",
     "sort_order": 141,
-    "published": false
+    "published": true
   },
   {
     "id": "vocab:1203250",
     "kind": "vocab",
     "level": "N5",
     "sort_order": 335,
-    "published": false
+    "published": true
   },
   {
     "id": "vocab:1203260",
     "kind": "vocab",
     "level": "N5",
     "sort_order": 554,
-    "published": false
+    "published": true
   },
   {
     "id": "vocab:1203620",
     "kind": "vocab",
     "level": "N5",
     "sort_order": 138,
-    "published": false
+    "published": true
   },
   {
     "id": "vocab:1203650",
     "kind": "vocab",
     "level": "N5",
     "sort_order": 139,
-    "published": false
+    "published": true
   },
   {
     "id": "vocab:1206050",
     "kind": "vocab",
     "level": "N5",
     "sort_order": 128,
-    "published": false
+    "published": true
   },
   {
     "id": "vocab:1206110",
     "kind": "vocab",
     "level": "N5",
     "sort_order": 160,
-    "published": false
+    "published": true
   },
   {
     "id": "vocab:1206730",
     "kind": "vocab",
     "level": "N5",
     "sort_order": 157,
-    "published": false
+    "published": true
   },
   {
     "id": "vocab:1206900",
     "kind": "vocab",
     "level": "N5",
     "sort_order": 149,
-    "published": false
+    "published": true
   },
   {
     "id": "vocab:1207240",
     "kind": "vocab",
     "level": "N5",
     "sort_order": 356,
-    "published": false
+    "published": true
   },
   {
     "id": "vocab:1207250",
@@ -6262,14 +6262,14 @@
     "kind": "vocab",
     "level": "N5",
     "sort_order": 146,
-    "published": false
+    "published": true
   },
   {
     "id": "vocab:1207610",
     "kind": "vocab",
     "level": "N5",
     "sort_order": 150,
-    "published": false
+    "published": true
   },
   {
     "id": "vocab:1208020",
@@ -6290,7 +6290,7 @@
     "kind": "vocab",
     "level": "N5",
     "sort_order": 161,
-    "published": false
+    "published": true
   },
   {
     "id": "vocab:1209240",
@@ -6311,7 +6311,7 @@
     "kind": "vocab",
     "level": "N5",
     "sort_order": 264,
-    "published": false
+    "published": true
   },
   {
     "id": "vocab:1212670",
@@ -6325,14 +6325,14 @@
     "kind": "vocab",
     "level": "N5",
     "sort_order": 174,
-    "published": false
+    "published": true
   },
   {
     "id": "vocab:1213400",
     "kind": "vocab",
     "level": "N5",
     "sort_order": 34,
-    "published": false
+    "published": true
   },
   {
     "id": "vocab:1213870",
@@ -6388,7 +6388,7 @@
     "kind": "vocab",
     "level": "N5",
     "sort_order": 33,
-    "published": false
+    "published": true
   },
   {
     "id": "vocab:1218560",
@@ -6423,21 +6423,21 @@
     "kind": "vocab",
     "level": "N5",
     "sort_order": 49,
-    "published": false
+    "published": true
   },
   {
     "id": "vocab:1219980",
     "kind": "vocab",
     "level": "N5",
     "sort_order": 50,
-    "published": false
+    "published": true
   },
   {
     "id": "vocab:1220210",
     "kind": "vocab",
     "level": "N5",
     "sort_order": 383,
-    "published": false
+    "published": true
   },
   {
     "id": "vocab:1220800",
@@ -6458,7 +6458,7 @@
     "kind": "vocab",
     "level": "N5",
     "sort_order": 145,
-    "published": false
+    "published": true
   },
   {
     "id": "vocab:1221520",
@@ -6507,14 +6507,14 @@
     "kind": "vocab",
     "level": "N5",
     "sort_order": 26,
-    "published": false
+    "published": true
   },
   {
     "id": "vocab:1223640",
     "kind": "vocab",
     "level": "N5",
     "sort_order": 101,
-    "published": false
+    "published": true
   },
   {
     "id": "vocab:1223660",
@@ -6549,7 +6549,7 @@
     "kind": "vocab",
     "level": "N5",
     "sort_order": 183,
-    "published": false
+    "published": true
   },
   {
     "id": "vocab:1226630",
@@ -6570,21 +6570,21 @@
     "kind": "vocab",
     "level": "N5",
     "sort_order": 618,
-    "published": false
+    "published": true
   },
   {
     "id": "vocab:1227560",
     "kind": "vocab",
     "level": "N5",
     "sort_order": 619,
-    "published": false
+    "published": true
   },
   {
     "id": "vocab:1228260",
     "kind": "vocab",
     "level": "N5",
     "sort_order": 302,
-    "published": false
+    "published": true
   },
   {
     "id": "vocab:1228560",
@@ -6619,21 +6619,21 @@
     "kind": "vocab",
     "level": "N5",
     "sort_order": 188,
-    "published": false
+    "published": true
   },
   {
     "id": "vocab:1231590",
     "kind": "vocab",
     "level": "N5",
     "sort_order": 189,
-    "published": false
+    "published": true
   },
   {
     "id": "vocab:1231690",
     "kind": "vocab",
     "level": "N5",
     "sort_order": 193,
-    "published": false
+    "published": true
   },
   {
     "id": "vocab:1234140",
@@ -6647,14 +6647,14 @@
     "kind": "vocab",
     "level": "N5",
     "sort_order": 389,
-    "published": false
+    "published": true
   },
   {
     "id": "vocab:1236900",
     "kind": "vocab",
     "level": "N5",
     "sort_order": 107,
-    "published": false
+    "published": true
   },
   {
     "id": "vocab:1236950",
@@ -6675,21 +6675,21 @@
     "kind": "vocab",
     "level": "N5",
     "sort_order": 191,
-    "published": false
+    "published": true
   },
   {
     "id": "vocab:1237410",
     "kind": "vocab",
     "level": "N5",
     "sort_order": 482,
-    "published": false
+    "published": true
   },
   {
     "id": "vocab:1237680",
     "kind": "vocab",
     "level": "N5",
     "sort_order": 322,
-    "published": false
+    "published": true
   },
   {
     "id": "vocab:1238410",
@@ -6724,28 +6724,28 @@
     "kind": "vocab",
     "level": "N5",
     "sort_order": 571,
-    "published": false
+    "published": true
   },
   {
     "id": "vocab:1240825",
     "kind": "vocab",
     "level": "N5",
     "sort_order": 386,
-    "published": false
+    "published": true
   },
   {
     "id": "vocab:1242130",
     "kind": "vocab",
     "level": "N5",
     "sort_order": 369,
-    "published": false
+    "published": true
   },
   {
     "id": "vocab:1242160",
     "kind": "vocab",
     "level": "N5",
     "sort_order": 371,
-    "published": false
+    "published": true
   },
   {
     "id": "vocab:1242350",
@@ -6759,28 +6759,28 @@
     "kind": "vocab",
     "level": "N5",
     "sort_order": 202,
-    "published": false
+    "published": true
   },
   {
     "id": "vocab:1243490",
     "kind": "vocab",
     "level": "N5",
     "sort_order": 201,
-    "published": false
+    "published": true
   },
   {
     "id": "vocab:1243600",
     "kind": "vocab",
     "level": "N5",
     "sort_order": 238,
-    "published": false
+    "published": true
   },
   {
     "id": "vocab:1243850",
     "kind": "vocab",
     "level": "N5",
     "sort_order": 237,
-    "published": false
+    "published": true
   },
   {
     "id": "vocab:1244310",
@@ -6794,7 +6794,7 @@
     "kind": "vocab",
     "level": "N5",
     "sort_order": 338,
-    "published": false
+    "published": true
   },
   {
     "id": "vocab:1245470",
@@ -6822,14 +6822,14 @@
     "kind": "vocab",
     "level": "N5",
     "sort_order": 207,
-    "published": false
+    "published": true
   },
   {
     "id": "vocab:1246740",
     "kind": "vocab",
     "level": "N5",
     "sort_order": 208,
-    "published": false
+    "published": true
   },
   {
     "id": "vocab:1247250",
@@ -6850,14 +6850,14 @@
     "kind": "vocab",
     "level": "N5",
     "sort_order": 27,
-    "published": false
+    "published": true
   },
   {
     "id": "vocab:1249960",
     "kind": "vocab",
     "level": "N5",
     "sort_order": 192,
-    "published": false
+    "published": true
   },
   {
     "id": "vocab:1250220",
@@ -6899,7 +6899,7 @@
     "kind": "vocab",
     "level": "N5",
     "sort_order": 219,
-    "published": false
+    "published": true
   },
   {
     "id": "vocab:1252390",
@@ -6913,14 +6913,14 @@
     "kind": "vocab",
     "level": "N5",
     "sort_order": 169,
-    "published": false
+    "published": true
   },
   {
     "id": "vocab:1253020",
     "kind": "vocab",
     "level": "N5",
     "sort_order": 434,
-    "published": false
+    "published": true
   },
   {
     "id": "vocab:1253190",
@@ -6948,14 +6948,14 @@
     "kind": "vocab",
     "level": "N5",
     "sort_order": 222,
-    "published": false
+    "published": true
   },
   {
     "id": "vocab:1254790",
     "kind": "vocab",
     "level": "N5",
     "sort_order": 223,
-    "published": false
+    "published": true
   },
   {
     "id": "vocab:1255060",
@@ -6969,7 +6969,7 @@
     "kind": "vocab",
     "level": "N5",
     "sort_order": 224,
-    "published": false
+    "published": true
   },
   {
     "id": "vocab:1257040",
@@ -6990,7 +6990,7 @@
     "kind": "vocab",
     "level": "N5",
     "sort_order": 194,
-    "published": false
+    "published": true
   },
   {
     "id": "vocab:1257330",
@@ -7004,14 +7004,14 @@
     "kind": "vocab",
     "level": "N5",
     "sort_order": 355,
-    "published": false
+    "published": true
   },
   {
     "id": "vocab:1258330",
     "kind": "vocab",
     "level": "N5",
     "sort_order": 64,
-    "published": false
+    "published": true
   },
   {
     "id": "vocab:1258520",
@@ -7046,14 +7046,14 @@
     "kind": "vocab",
     "level": "N5",
     "sort_order": 588,
-    "published": false
+    "published": true
   },
   {
     "id": "vocab:1259290",
     "kind": "vocab",
     "level": "N5",
     "sort_order": 596,
-    "published": false
+    "published": true
   },
   {
     "id": "vocab:1260000",
@@ -7067,14 +7067,14 @@
     "kind": "vocab",
     "level": "N5",
     "sort_order": 147,
-    "published": false
+    "published": true
   },
   {
     "id": "vocab:1260720",
     "kind": "vocab",
     "level": "N5",
     "sort_order": 226,
-    "published": false
+    "published": true
   },
   {
     "id": "vocab:1261190",
@@ -7095,35 +7095,35 @@
     "kind": "vocab",
     "level": "N5",
     "sort_order": 225,
-    "published": false
+    "published": true
   },
   {
     "id": "vocab:1264540",
     "kind": "vocab",
     "level": "N5",
     "sort_order": 244,
-    "published": false
+    "published": true
   },
   {
     "id": "vocab:1265070",
     "kind": "vocab",
     "level": "N5",
     "sort_order": 540,
-    "published": false
+    "published": true
   },
   {
     "id": "vocab:1266440",
     "kind": "vocab",
     "level": "N5",
     "sort_order": 636,
-    "published": false
+    "published": true
   },
   {
     "id": "vocab:1266970",
     "kind": "vocab",
     "level": "N5",
     "sort_order": 408,
-    "published": false
+    "published": true
   },
   {
     "id": "vocab:1267180",
@@ -7144,35 +7144,35 @@
     "kind": "vocab",
     "level": "N5",
     "sort_order": 227,
-    "published": false
+    "published": true
   },
   {
     "id": "vocab:1268070",
     "kind": "vocab",
     "level": "N5",
     "sort_order": 62,
-    "published": false
+    "published": true
   },
   {
     "id": "vocab:1268570",
     "kind": "vocab",
     "level": "N5",
     "sort_order": 60,
-    "published": false
+    "published": true
   },
   {
     "id": "vocab:1268990",
     "kind": "vocab",
     "level": "N5",
     "sort_order": 236,
-    "published": false
+    "published": true
   },
   {
     "id": "vocab:1269060",
     "kind": "vocab",
     "level": "N5",
     "sort_order": 239,
-    "published": false
+    "published": true
   },
   {
     "id": "vocab:1269130",
@@ -7186,14 +7186,14 @@
     "kind": "vocab",
     "level": "N5",
     "sort_order": 25,
-    "published": false
+    "published": true
   },
   {
     "id": "vocab:1269410",
     "kind": "vocab",
     "level": "N5",
     "sort_order": 76,
-    "published": false
+    "published": true
   },
   {
     "id": "vocab:1270390",
@@ -7214,7 +7214,7 @@
     "kind": "vocab",
     "level": "N5",
     "sort_order": 247,
-    "published": false
+    "published": true
   },
   {
     "id": "vocab:1270810",
@@ -7235,7 +7235,7 @@
     "kind": "vocab",
     "level": "N5",
     "sort_order": 231,
-    "published": false
+    "published": true
   },
   {
     "id": "vocab:1272780",
@@ -7256,7 +7256,7 @@
     "kind": "vocab",
     "level": "N5",
     "sort_order": 228,
-    "published": false
+    "published": true
   },
   {
     "id": "vocab:1274820",
@@ -7270,28 +7270,28 @@
     "kind": "vocab",
     "level": "N5",
     "sort_order": 24,
-    "published": false
+    "published": true
   },
   {
     "id": "vocab:1275640",
     "kind": "vocab",
     "level": "N5",
     "sort_order": 206,
-    "published": false
+    "published": true
   },
   {
     "id": "vocab:1277140",
     "kind": "vocab",
     "level": "N5",
     "sort_order": 599,
-    "published": false
+    "published": true
   },
   {
     "id": "vocab:1277450",
     "kind": "vocab",
     "level": "N5",
     "sort_order": 304,
-    "published": false
+    "published": true
   },
   {
     "id": "vocab:1278040",
@@ -7305,7 +7305,7 @@
     "kind": "vocab",
     "level": "N5",
     "sort_order": 526,
-    "published": false
+    "published": true
   },
   {
     "id": "vocab:1279590",
@@ -7333,7 +7333,7 @@
     "kind": "vocab",
     "level": "N5",
     "sort_order": 230,
-    "published": false
+    "published": true
   },
   {
     "id": "vocab:1281020",
@@ -7375,14 +7375,14 @@
     "kind": "vocab",
     "level": "N5",
     "sort_order": 539,
-    "published": false
+    "published": true
   },
   {
     "id": "vocab:1283190",
     "kind": "vocab",
     "level": "N5",
     "sort_order": 349,
-    "published": false
+    "published": true
   },
   {
     "id": "vocab:1283500",
@@ -7424,42 +7424,42 @@
     "kind": "vocab",
     "level": "N5",
     "sort_order": 217,
-    "published": false
+    "published": true
   },
   {
     "id": "vocab:1287420",
     "kind": "vocab",
     "level": "N5",
     "sort_order": 218,
-    "published": false
+    "published": true
   },
   {
     "id": "vocab:1288810",
     "kind": "vocab",
     "level": "N5",
     "sort_order": 235,
-    "published": false
+    "published": true
   },
   {
     "id": "vocab:1288850",
     "kind": "vocab",
     "level": "N5",
     "sort_order": 65,
-    "published": false
+    "published": true
   },
   {
     "id": "vocab:1289100",
     "kind": "vocab",
     "level": "N5",
     "sort_order": 251,
-    "published": false
+    "published": true
   },
   {
     "id": "vocab:1289220",
     "kind": "vocab",
     "level": "N5",
     "sort_order": 252,
-    "published": false
+    "published": true
   },
   {
     "id": "vocab:1289370",
@@ -7473,7 +7473,7 @@
     "kind": "vocab",
     "level": "N5",
     "sort_order": 254,
-    "published": false
+    "published": true
   },
   {
     "id": "vocab:1289520",
@@ -7487,14 +7487,14 @@
     "kind": "vocab",
     "level": "N5",
     "sort_order": 249,
-    "published": false
+    "published": true
   },
   {
     "id": "vocab:1290800",
     "kind": "vocab",
     "level": "N5",
     "sort_order": 515,
-    "published": false
+    "published": true
   },
   {
     "id": "vocab:1291270",
@@ -7508,7 +7508,7 @@
     "kind": "vocab",
     "level": "N5",
     "sort_order": 261,
-    "published": false
+    "published": true
   },
   {
     "id": "vocab:1291500",
@@ -7522,14 +7522,14 @@
     "kind": "vocab",
     "level": "N5",
     "sort_order": 263,
-    "published": false
+    "published": true
   },
   {
     "id": "vocab:1291800",
     "kind": "vocab",
     "level": "N5",
     "sort_order": 316,
-    "published": false
+    "published": true
   },
   {
     "id": "vocab:1293640",
@@ -7550,7 +7550,7 @@
     "kind": "vocab",
     "level": "N5",
     "sort_order": 265,
-    "published": false
+    "published": true
   },
   {
     "id": "vocab:1293780",
@@ -7592,7 +7592,7 @@
     "kind": "vocab",
     "level": "N5",
     "sort_order": 558,
-    "published": false
+    "published": true
   },
   {
     "id": "vocab:1295530",
@@ -7606,14 +7606,14 @@
     "kind": "vocab",
     "level": "N5",
     "sort_order": 39,
-    "published": false
+    "published": true
   },
   {
     "id": "vocab:1296970",
     "kind": "vocab",
     "level": "N5",
     "sort_order": 256,
-    "published": false
+    "published": true
   },
   {
     "id": "vocab:1297110",
@@ -7627,56 +7627,56 @@
     "kind": "vocab",
     "level": "N5",
     "sort_order": 259,
-    "published": false
+    "published": true
   },
   {
     "id": "vocab:1297960",
     "kind": "vocab",
     "level": "N5",
     "sort_order": 260,
-    "published": false
+    "published": true
   },
   {
     "id": "vocab:1298790",
     "kind": "vocab",
     "level": "N5",
     "sort_order": 436,
-    "published": false
+    "published": true
   },
   {
     "id": "vocab:1299400",
     "kind": "vocab",
     "level": "N5",
     "sort_order": 262,
-    "published": false
+    "published": true
   },
   {
     "id": "vocab:1299685",
     "kind": "vocab",
     "level": "N5",
     "sort_order": 105,
-    "published": false
+    "published": true
   },
   {
     "id": "vocab:1299740",
     "kind": "vocab",
     "level": "N5",
     "sort_order": 591,
-    "published": false
+    "published": true
   },
   {
     "id": "vocab:1301330",
     "kind": "vocab",
     "level": "N5",
     "sort_order": 590,
-    "published": false
+    "published": true
   },
   {
     "id": "vocab:1301940",
     "kind": "vocab",
     "level": "N5",
     "sort_order": 151,
-    "published": false
+    "published": true
   },
   {
     "id": "vocab:1302070",
@@ -7690,14 +7690,14 @@
     "kind": "vocab",
     "level": "N5",
     "sort_order": 621,
-    "published": false
+    "published": true
   },
   {
     "id": "vocab:1303620",
     "kind": "vocab",
     "level": "N5",
     "sort_order": 267,
-    "published": false
+    "published": true
   },
   {
     "id": "vocab:1303770",
@@ -7732,35 +7732,35 @@
     "kind": "vocab",
     "level": "N5",
     "sort_order": 272,
-    "published": false
+    "published": true
   },
   {
     "id": "vocab:1305990",
     "kind": "vocab",
     "level": "N5",
     "sort_order": 379,
-    "published": false
+    "published": true
   },
   {
     "id": "vocab:1307040",
     "kind": "vocab",
     "level": "N5",
     "sort_order": 635,
-    "published": false
+    "published": true
   },
   {
     "id": "vocab:1307320",
     "kind": "vocab",
     "level": "N5",
     "sort_order": 634,
-    "published": false
+    "published": true
   },
   {
     "id": "vocab:1307500",
     "kind": "vocab",
     "level": "N5",
     "sort_order": 484,
-    "published": false
+    "published": true
   },
   {
     "id": "vocab:1307550",
@@ -7774,7 +7774,7 @@
     "kind": "vocab",
     "level": "N5",
     "sort_order": 28,
-    "published": false
+    "published": true
   },
   {
     "id": "vocab:1307770",
@@ -7788,7 +7788,7 @@
     "kind": "vocab",
     "level": "N5",
     "sort_order": 245,
-    "published": false
+    "published": true
   },
   {
     "id": "vocab:1308090",
@@ -7851,7 +7851,7 @@
     "kind": "vocab",
     "level": "N5",
     "sort_order": 430,
-    "published": false
+    "published": true
   },
   {
     "id": "vocab:1310640",
@@ -7879,14 +7879,14 @@
     "kind": "vocab",
     "level": "N5",
     "sort_order": 280,
-    "published": false
+    "published": true
   },
   {
     "id": "vocab:1311110",
     "kind": "vocab",
     "level": "N5",
     "sort_order": 663,
-    "published": false
+    "published": true
   },
   {
     "id": "vocab:1311450",
@@ -7900,7 +7900,7 @@
     "kind": "vocab",
     "level": "N5",
     "sort_order": 163,
-    "published": false
+    "published": true
   },
   {
     "id": "vocab:1312350",
@@ -7921,7 +7921,7 @@
     "kind": "vocab",
     "level": "N5",
     "sort_order": 474,
-    "published": false
+    "published": true
   },
   {
     "id": "vocab:1313080",
@@ -7970,7 +7970,7 @@
     "kind": "vocab",
     "level": "N5",
     "sort_order": 281,
-    "published": false
+    "published": true
   },
   {
     "id": "vocab:1315240",
@@ -7984,21 +7984,21 @@
     "kind": "vocab",
     "level": "N5",
     "sort_order": 609,
-    "published": false
+    "published": true
   },
   {
     "id": "vocab:1315920",
     "kind": "vocab",
     "level": "N5",
     "sort_order": 271,
-    "published": false
+    "published": true
   },
   {
     "id": "vocab:1316140",
     "kind": "vocab",
     "level": "N5",
     "sort_order": 419,
-    "published": false
+    "published": true
   },
   {
     "id": "vocab:1316300",
@@ -8012,35 +8012,35 @@
     "kind": "vocab",
     "level": "N5",
     "sort_order": 381,
-    "published": false
+    "published": true
   },
   {
     "id": "vocab:1317170",
     "kind": "vocab",
     "level": "N5",
     "sort_order": 595,
-    "published": false
+    "published": true
   },
   {
     "id": "vocab:1318290",
     "kind": "vocab",
     "level": "N5",
     "sort_order": 278,
-    "published": false
+    "published": true
   },
   {
     "id": "vocab:1318400",
     "kind": "vocab",
     "level": "N5",
     "sort_order": 279,
-    "published": false
+    "published": true
   },
   {
     "id": "vocab:1318610",
     "kind": "vocab",
     "level": "N5",
     "sort_order": 282,
-    "published": false
+    "published": true
   },
   {
     "id": "vocab:1318720",
@@ -8054,21 +8054,21 @@
     "kind": "vocab",
     "level": "N5",
     "sort_order": 273,
-    "published": false
+    "published": true
   },
   {
     "id": "vocab:1319210",
     "kind": "vocab",
     "level": "N5",
     "sort_order": 276,
-    "published": false
+    "published": true
   },
   {
     "id": "vocab:1319220",
     "kind": "vocab",
     "level": "N5",
     "sort_order": 447,
-    "published": false
+    "published": true
   },
   {
     "id": "vocab:1319580",
@@ -8089,14 +8089,14 @@
     "kind": "vocab",
     "level": "N5",
     "sort_order": 277,
-    "published": false
+    "published": true
   },
   {
     "id": "vocab:1321900",
     "kind": "vocab",
     "level": "N5",
     "sort_order": 287,
-    "published": false
+    "published": true
   },
   {
     "id": "vocab:1322320",
@@ -8131,7 +8131,7 @@
     "kind": "vocab",
     "level": "N5",
     "sort_order": 216,
-    "published": false
+    "published": true
   },
   {
     "id": "vocab:1323500",
@@ -8145,21 +8145,21 @@
     "kind": "vocab",
     "level": "N5",
     "sort_order": 168,
-    "published": false
+    "published": true
   },
   {
     "id": "vocab:1324300",
     "kind": "vocab",
     "level": "N5",
     "sort_order": 659,
-    "published": false
+    "published": true
   },
   {
     "id": "vocab:1324520",
     "kind": "vocab",
     "level": "N5",
     "sort_order": 639,
-    "published": false
+    "published": true
   },
   {
     "id": "vocab:1326830",
@@ -8173,21 +8173,21 @@
     "kind": "vocab",
     "level": "N5",
     "sort_order": 435,
-    "published": false
+    "published": true
   },
   {
     "id": "vocab:1327190",
     "kind": "vocab",
     "level": "N5",
     "sort_order": 390,
-    "published": false
+    "published": true
   },
   {
     "id": "vocab:1327720",
     "kind": "vocab",
     "level": "N5",
     "sort_order": 395,
-    "published": false
+    "published": true
   },
   {
     "id": "vocab:1328090",
@@ -8215,7 +8215,7 @@
     "kind": "vocab",
     "level": "N5",
     "sort_order": 104,
-    "published": false
+    "published": true
   },
   {
     "id": "vocab:1329590",
@@ -8229,7 +8229,7 @@
     "kind": "vocab",
     "level": "N5",
     "sort_order": 291,
-    "published": false
+    "published": true
   },
   {
     "id": "vocab:1332570",
@@ -8243,14 +8243,14 @@
     "kind": "vocab",
     "level": "N5",
     "sort_order": 7,
-    "published": false
+    "published": true
   },
   {
     "id": "vocab:1333070",
     "kind": "vocab",
     "level": "N5",
     "sort_order": 450,
-    "published": false
+    "published": true
   },
   {
     "id": "vocab:1333090",
@@ -8278,7 +8278,7 @@
     "kind": "vocab",
     "level": "N5",
     "sort_order": 313,
-    "published": false
+    "published": true
   },
   {
     "id": "vocab:1334080",
@@ -8292,7 +8292,7 @@
     "kind": "vocab",
     "level": "N5",
     "sort_order": 417,
-    "published": false
+    "published": true
   },
   {
     "id": "vocab:1335080",
@@ -8313,35 +8313,35 @@
     "kind": "vocab",
     "level": "N5",
     "sort_order": 130,
-    "published": false
+    "published": true
   },
   {
     "id": "vocab:1337270",
     "kind": "vocab",
     "level": "N5",
     "sort_order": 292,
-    "published": false
+    "published": true
   },
   {
     "id": "vocab:1338180",
     "kind": "vocab",
     "level": "N5",
     "sort_order": 352,
-    "published": false
+    "published": true
   },
   {
     "id": "vocab:1338240",
     "kind": "vocab",
     "level": "N5",
     "sort_order": 402,
-    "published": false
+    "published": true
   },
   {
     "id": "vocab:1338850",
     "kind": "vocab",
     "level": "N5",
     "sort_order": 397,
-    "published": false
+    "published": true
   },
   {
     "id": "vocab:1339460",
@@ -8362,7 +8362,7 @@
     "kind": "vocab",
     "level": "N5",
     "sort_order": 396,
-    "published": false
+    "published": true
   },
   {
     "id": "vocab:1340460",
@@ -8376,7 +8376,7 @@
     "kind": "vocab",
     "level": "N5",
     "sort_order": 499,
-    "published": false
+    "published": true
   },
   {
     "id": "vocab:1341670",
@@ -8390,49 +8390,49 @@
     "kind": "vocab",
     "level": "N5",
     "sort_order": 485,
-    "published": false
+    "published": true
   },
   {
     "id": "vocab:1342550",
     "kind": "vocab",
     "level": "N5",
     "sort_order": 486,
-    "published": false
+    "published": true
   },
   {
     "id": "vocab:1343100",
     "kind": "vocab",
     "level": "N5",
     "sort_order": 421,
-    "published": false
+    "published": true
   },
   {
     "id": "vocab:1343460",
     "kind": "vocab",
     "level": "N5",
     "sort_order": 22,
-    "published": false
+    "published": true
   },
   {
     "id": "vocab:1343950",
     "kind": "vocab",
     "level": "N5",
     "sort_order": 148,
-    "published": false
+    "published": true
   },
   {
     "id": "vocab:1344930",
     "kind": "vocab",
     "level": "N5",
     "sort_order": 136,
-    "published": false
+    "published": true
   },
   {
     "id": "vocab:1344970",
     "kind": "vocab",
     "level": "N5",
     "sort_order": 137,
-    "published": false
+    "published": true
   },
   {
     "id": "vocab:1345250",
@@ -8474,7 +8474,7 @@
     "kind": "vocab",
     "level": "N5",
     "sort_order": 367,
-    "published": false
+    "published": true
   },
   {
     "id": "vocab:1347870",
@@ -8502,14 +8502,14 @@
     "kind": "vocab",
     "level": "N5",
     "sort_order": 307,
-    "published": false
+    "published": true
   },
   {
     "id": "vocab:1348910",
     "kind": "vocab",
     "level": "N5",
     "sort_order": 305,
-    "published": false
+    "published": true
   },
   {
     "id": "vocab:1349410",
@@ -8537,7 +8537,7 @@
     "kind": "vocab",
     "level": "N5",
     "sort_order": 178,
-    "published": false
+    "published": true
   },
   {
     "id": "vocab:1350080",
@@ -8551,7 +8551,7 @@
     "kind": "vocab",
     "level": "N5",
     "sort_order": 221,
-    "published": false
+    "published": true
   },
   {
     "id": "vocab:1350600",
@@ -8586,7 +8586,7 @@
     "kind": "vocab",
     "level": "N5",
     "sort_order": 75,
-    "published": false
+    "published": true
   },
   {
     "id": "vocab:1352290",
@@ -8600,28 +8600,28 @@
     "kind": "vocab",
     "level": "N5",
     "sort_order": 10,
-    "published": false
+    "published": true
   },
   {
     "id": "vocab:1352570",
     "kind": "vocab",
     "level": "N5",
     "sort_order": 470,
-    "published": false
+    "published": true
   },
   {
     "id": "vocab:1353320",
     "kind": "vocab",
     "level": "N5",
     "sort_order": 293,
-    "published": false
+    "published": true
   },
   {
     "id": "vocab:1355120",
     "kind": "vocab",
     "level": "N5",
     "sort_order": 473,
-    "published": false
+    "published": true
   },
   {
     "id": "vocab:1355810",
@@ -8663,7 +8663,7 @@
     "kind": "vocab",
     "level": "N5",
     "sort_order": 73,
-    "published": false
+    "published": true
   },
   {
     "id": "vocab:1357980",
@@ -8677,14 +8677,14 @@
     "kind": "vocab",
     "level": "N5",
     "sort_order": 361,
-    "published": false
+    "published": true
   },
   {
     "id": "vocab:1358340",
     "kind": "vocab",
     "level": "N5",
     "sort_order": 360,
-    "published": false
+    "published": true
   },
   {
     "id": "vocab:1358490",
@@ -8698,7 +8698,7 @@
     "kind": "vocab",
     "level": "N5",
     "sort_order": 296,
-    "published": false
+    "published": true
   },
   {
     "id": "vocab:1358680",
@@ -8712,7 +8712,7 @@
     "kind": "vocab",
     "level": "N5",
     "sort_order": 468,
-    "published": false
+    "published": true
   },
   {
     "id": "vocab:1360320",
@@ -8740,14 +8740,14 @@
     "kind": "vocab",
     "level": "N5",
     "sort_order": 20,
-    "published": false
+    "published": true
   },
   {
     "id": "vocab:1362360",
     "kind": "vocab",
     "level": "N5",
     "sort_order": 300,
-    "published": false
+    "published": true
   },
   {
     "id": "vocab:1362400",
@@ -8817,7 +8817,7 @@
     "kind": "vocab",
     "level": "N5",
     "sort_order": 166,
-    "published": false
+    "published": true
   },
   {
     "id": "vocab:1365980",
@@ -8859,21 +8859,21 @@
     "kind": "vocab",
     "level": "N5",
     "sort_order": 423,
-    "published": false
+    "published": true
   },
   {
     "id": "vocab:1370760",
     "kind": "vocab",
     "level": "N5",
     "sort_order": 531,
-    "published": false
+    "published": true
   },
   {
     "id": "vocab:1371260",
     "kind": "vocab",
     "level": "N5",
     "sort_order": 586,
-    "published": false
+    "published": true
   },
   {
     "id": "vocab:1371320",
@@ -8894,7 +8894,7 @@
     "kind": "vocab",
     "level": "N5",
     "sort_order": 301,
-    "published": false
+    "published": true
   },
   {
     "id": "vocab:1372800",
@@ -8943,7 +8943,7 @@
     "kind": "vocab",
     "level": "N5",
     "sort_order": 453,
-    "published": false
+    "published": true
   },
   {
     "id": "vocab:1375620",
@@ -8978,14 +8978,14 @@
     "kind": "vocab",
     "level": "N5",
     "sort_order": 501,
-    "published": false
+    "published": true
   },
   {
     "id": "vocab:1376470",
     "kind": "vocab",
     "level": "N5",
     "sort_order": 502,
-    "published": false
+    "published": true
   },
   {
     "id": "vocab:1376600",
@@ -9006,7 +9006,7 @@
     "kind": "vocab",
     "level": "N5",
     "sort_order": 80,
-    "published": false
+    "published": true
   },
   {
     "id": "vocab:1378860",
@@ -9027,7 +9027,7 @@
     "kind": "vocab",
     "level": "N5",
     "sort_order": 318,
-    "published": false
+    "published": true
   },
   {
     "id": "vocab:1379750",
@@ -9041,14 +9041,14 @@
     "kind": "vocab",
     "level": "N5",
     "sort_order": 232,
-    "published": false
+    "published": true
   },
   {
     "id": "vocab:1380840",
     "kind": "vocab",
     "level": "N5",
     "sort_order": 459,
-    "published": false
+    "published": true
   },
   {
     "id": "vocab:1381100",
@@ -9062,21 +9062,21 @@
     "kind": "vocab",
     "level": "N5",
     "sort_order": 2,
-    "published": false
+    "published": true
   },
   {
     "id": "vocab:1381390",
     "kind": "vocab",
     "level": "N5",
     "sort_order": 3,
-    "published": false
+    "published": true
   },
   {
     "id": "vocab:1381820",
     "kind": "vocab",
     "level": "N5",
     "sort_order": 274,
-    "published": false
+    "published": true
   },
   {
     "id": "vocab:1382250",
@@ -9104,7 +9104,7 @@
     "kind": "vocab",
     "level": "N5",
     "sort_order": 320,
-    "published": false
+    "published": true
   },
   {
     "id": "vocab:1382980",
@@ -9118,7 +9118,7 @@
     "kind": "vocab",
     "level": "N5",
     "sort_order": 5,
-    "published": false
+    "published": true
   },
   {
     "id": "vocab:1383260",
@@ -9139,21 +9139,21 @@
     "kind": "vocab",
     "level": "N5",
     "sort_order": 195,
-    "published": false
+    "published": true
   },
   {
     "id": "vocab:1385070",
     "kind": "vocab",
     "level": "N5",
     "sort_order": 184,
-    "published": false
+    "published": true
   },
   {
     "id": "vocab:1385170",
     "kind": "vocab",
     "level": "N5",
     "sort_order": 185,
-    "published": false
+    "published": true
   },
   {
     "id": "vocab:1385910",
@@ -9181,14 +9181,14 @@
     "kind": "vocab",
     "level": "N5",
     "sort_order": 628,
-    "published": false
+    "published": true
   },
   {
     "id": "vocab:1387210",
     "kind": "vocab",
     "level": "N5",
     "sort_order": 258,
-    "published": false
+    "published": true
   },
   {
     "id": "vocab:1387240",
@@ -9202,21 +9202,21 @@
     "kind": "vocab",
     "level": "N5",
     "sort_order": 325,
-    "published": false
+    "published": true
   },
   {
     "id": "vocab:1387870",
     "kind": "vocab",
     "level": "N5",
     "sort_order": 326,
-    "published": false
+    "published": true
   },
   {
     "id": "vocab:1387990",
     "kind": "vocab",
     "level": "N5",
     "sort_order": 327,
-    "published": false
+    "published": true
   },
   {
     "id": "vocab:1388410",
@@ -9230,14 +9230,14 @@
     "kind": "vocab",
     "level": "N5",
     "sort_order": 324,
-    "published": false
+    "published": true
   },
   {
     "id": "vocab:1390020",
     "kind": "vocab",
     "level": "N5",
     "sort_order": 172,
-    "published": false
+    "published": true
   },
   {
     "id": "vocab:1390360",
@@ -9258,14 +9258,14 @@
     "kind": "vocab",
     "level": "N5",
     "sort_order": 38,
-    "published": false
+    "published": true
   },
   {
     "id": "vocab:1390980",
     "kind": "vocab",
     "level": "N5",
     "sort_order": 328,
-    "published": false
+    "published": true
   },
   {
     "id": "vocab:1391780",
@@ -9279,7 +9279,7 @@
     "kind": "vocab",
     "level": "N5",
     "sort_order": 570,
-    "published": false
+    "published": true
   },
   {
     "id": "vocab:1395620",
@@ -9293,7 +9293,7 @@
     "kind": "vocab",
     "level": "N5",
     "sort_order": 329,
-    "published": false
+    "published": true
   },
   {
     "id": "vocab:1396840",
@@ -9321,7 +9321,7 @@
     "kind": "vocab",
     "level": "N5",
     "sort_order": 330,
-    "published": false
+    "published": true
   },
   {
     "id": "vocab:1401210",
@@ -9335,7 +9335,7 @@
     "kind": "vocab",
     "level": "N5",
     "sort_order": 579,
-    "published": false
+    "published": true
   },
   {
     "id": "vocab:1401910",
@@ -9349,7 +9349,7 @@
     "kind": "vocab",
     "level": "N5",
     "sort_order": 487,
-    "published": false
+    "published": true
   },
   {
     "id": "vocab:1402730",
@@ -9370,7 +9370,7 @@
     "kind": "vocab",
     "level": "N5",
     "sort_order": 337,
-    "published": false
+    "published": true
   },
   {
     "id": "vocab:1404390",
@@ -9384,7 +9384,7 @@
     "kind": "vocab",
     "level": "N5",
     "sort_order": 14,
-    "published": false
+    "published": true
   },
   {
     "id": "vocab:1404700",
@@ -9405,7 +9405,7 @@
     "kind": "vocab",
     "level": "N5",
     "sort_order": 498,
-    "published": false
+    "published": true
   },
   {
     "id": "vocab:1405790",
@@ -9433,35 +9433,35 @@
     "kind": "vocab",
     "level": "N5",
     "sort_order": 341,
-    "published": false
+    "published": true
   },
   {
     "id": "vocab:1406820",
     "kind": "vocab",
     "level": "N5",
     "sort_order": 602,
-    "published": false
+    "published": true
   },
   {
     "id": "vocab:1407460",
     "kind": "vocab",
     "level": "N5",
     "sort_order": 94,
-    "published": false
+    "published": true
   },
   {
     "id": "vocab:1407980",
     "kind": "vocab",
     "level": "N5",
     "sort_order": 359,
-    "published": false
+    "published": true
   },
   {
     "id": "vocab:1408180",
     "kind": "vocab",
     "level": "N5",
     "sort_order": 537,
-    "published": false
+    "published": true
   },
   {
     "id": "vocab:1408220",
@@ -9489,21 +9489,21 @@
     "kind": "vocab",
     "level": "N5",
     "sort_order": 167,
-    "published": false
+    "published": true
   },
   {
     "id": "vocab:1410590",
     "kind": "vocab",
     "level": "N5",
     "sort_order": 576,
-    "published": false
+    "published": true
   },
   {
     "id": "vocab:1411160",
     "kind": "vocab",
     "level": "N5",
     "sort_order": 152,
-    "published": false
+    "published": true
   },
   {
     "id": "vocab:1411300",
@@ -9517,21 +9517,21 @@
     "kind": "vocab",
     "level": "N5",
     "sort_order": 347,
-    "published": false
+    "published": true
   },
   {
     "id": "vocab:1412890",
     "kind": "vocab",
     "level": "N5",
     "sort_order": 96,
-    "published": false
+    "published": true
   },
   {
     "id": "vocab:1413240",
     "kind": "vocab",
     "level": "N5",
     "sort_order": 342,
-    "published": false
+    "published": true
   },
   {
     "id": "vocab:1413260",
@@ -9545,14 +9545,14 @@
     "kind": "vocab",
     "level": "N5",
     "sort_order": 345,
-    "published": false
+    "published": true
   },
   {
     "id": "vocab:1413890",
     "kind": "vocab",
     "level": "N5",
     "sort_order": 343,
-    "published": false
+    "published": true
   },
   {
     "id": "vocab:1413940",
@@ -9566,28 +9566,28 @@
     "kind": "vocab",
     "level": "N5",
     "sort_order": 344,
-    "published": false
+    "published": true
   },
   {
     "id": "vocab:1414170",
     "kind": "vocab",
     "level": "N5",
     "sort_order": 119,
-    "published": false
+    "published": true
   },
   {
     "id": "vocab:1414220",
     "kind": "vocab",
     "level": "N5",
     "sort_order": 97,
-    "published": false
+    "published": true
   },
   {
     "id": "vocab:1414340",
     "kind": "vocab",
     "level": "N5",
     "sort_order": 346,
-    "published": false
+    "published": true
   },
   {
     "id": "vocab:1414470",
@@ -9615,21 +9615,21 @@
     "kind": "vocab",
     "level": "N5",
     "sort_order": 348,
-    "published": false
+    "published": true
   },
   {
     "id": "vocab:1415870",
     "kind": "vocab",
     "level": "N5",
     "sort_order": 350,
-    "published": false
+    "published": true
   },
   {
     "id": "vocab:1416400",
     "kind": "vocab",
     "level": "N5",
     "sort_order": 464,
-    "published": false
+    "published": true
   },
   {
     "id": "vocab:1416700",
@@ -9643,35 +9643,35 @@
     "kind": "vocab",
     "level": "N5",
     "sort_order": 363,
-    "published": false
+    "published": true
   },
   {
     "id": "vocab:1416840",
     "kind": "vocab",
     "level": "N5",
     "sort_order": 364,
-    "published": false
+    "published": true
   },
   {
     "id": "vocab:1418620",
     "kind": "vocab",
     "level": "N5",
     "sort_order": 585,
-    "published": false
+    "published": true
   },
   {
     "id": "vocab:1419110",
     "kind": "vocab",
     "level": "N5",
     "sort_order": 365,
-    "published": false
+    "published": true
   },
   {
     "id": "vocab:1419370",
     "kind": "vocab",
     "level": "N5",
     "sort_order": 512,
-    "published": false
+    "published": true
   },
   {
     "id": "vocab:1419860",
@@ -9685,14 +9685,14 @@
     "kind": "vocab",
     "level": "N5",
     "sort_order": 115,
-    "published": false
+    "published": true
   },
   {
     "id": "vocab:1420010",
     "kind": "vocab",
     "level": "N5",
     "sort_order": 116,
-    "published": false
+    "published": true
   },
   {
     "id": "vocab:1420160",
@@ -9713,14 +9713,14 @@
     "kind": "vocab",
     "level": "N5",
     "sort_order": 297,
-    "published": false
+    "published": true
   },
   {
     "id": "vocab:1420900",
     "kind": "vocab",
     "level": "N5",
     "sort_order": 372,
-    "published": false
+    "published": true
   },
   {
     "id": "vocab:1421210",
@@ -9734,7 +9734,7 @@
     "kind": "vocab",
     "level": "N5",
     "sort_order": 373,
-    "published": false
+    "published": true
   },
   {
     "id": "vocab:1421540",
@@ -9755,14 +9755,14 @@
     "kind": "vocab",
     "level": "N5",
     "sort_order": 51,
-    "published": false
+    "published": true
   },
   {
     "id": "vocab:1421850",
     "kind": "vocab",
     "level": "N5",
     "sort_order": 102,
-    "published": false
+    "published": true
   },
   {
     "id": "vocab:1421900",
@@ -9776,28 +9776,28 @@
     "kind": "vocab",
     "level": "N5",
     "sort_order": 110,
-    "published": false
+    "published": true
   },
   {
     "id": "vocab:1422720",
     "kind": "vocab",
     "level": "N5",
     "sort_order": 374,
-    "published": false
+    "published": true
   },
   {
     "id": "vocab:1422970",
     "kind": "vocab",
     "level": "N5",
     "sort_order": 382,
-    "published": false
+    "published": true
   },
   {
     "id": "vocab:1423000",
     "kind": "vocab",
     "level": "N5",
     "sort_order": 196,
-    "published": false
+    "published": true
   },
   {
     "id": "vocab:1423240",
@@ -9811,7 +9811,7 @@
     "kind": "vocab",
     "level": "N5",
     "sort_order": 439,
-    "published": false
+    "published": true
   },
   {
     "id": "vocab:1423650",
@@ -9825,7 +9825,7 @@
     "kind": "vocab",
     "level": "N5",
     "sort_order": 524,
-    "published": false
+    "published": true
   },
   {
     "id": "vocab:1426290",
@@ -9867,7 +9867,7 @@
     "kind": "vocab",
     "level": "N5",
     "sort_order": 376,
-    "published": false
+    "published": true
   },
   {
     "id": "vocab:1427360",
@@ -9881,14 +9881,14 @@
     "kind": "vocab",
     "level": "N5",
     "sort_order": 500,
-    "published": false
+    "published": true
   },
   {
     "id": "vocab:1428280",
     "kind": "vocab",
     "level": "N5",
     "sort_order": 11,
-    "published": false
+    "published": true
   },
   {
     "id": "vocab:1429060",
@@ -9902,28 +9902,28 @@
     "kind": "vocab",
     "level": "N5",
     "sort_order": 429,
-    "published": false
+    "published": true
   },
   {
     "id": "vocab:1429750",
     "kind": "vocab",
     "level": "N5",
     "sort_order": 440,
-    "published": false
+    "published": true
   },
   {
     "id": "vocab:1430250",
     "kind": "vocab",
     "level": "N5",
     "sort_order": 433,
-    "published": false
+    "published": true
   },
   {
     "id": "vocab:1430620",
     "kind": "vocab",
     "level": "N5",
     "sort_order": 306,
-    "published": false
+    "published": true
   },
   {
     "id": "vocab:1431850",
@@ -9937,7 +9937,7 @@
     "kind": "vocab",
     "level": "N5",
     "sort_order": 55,
-    "published": false
+    "published": true
   },
   {
     "id": "vocab:1432850",
@@ -9972,14 +9972,14 @@
     "kind": "vocab",
     "level": "N5",
     "sort_order": 513,
-    "published": false
+    "published": true
   },
   {
     "id": "vocab:1436130",
     "kind": "vocab",
     "level": "N5",
     "sort_order": 463,
-    "published": false
+    "published": true
   },
   {
     "id": "vocab:1436510",
@@ -9993,14 +9993,14 @@
     "kind": "vocab",
     "level": "N5",
     "sort_order": 283,
-    "published": false
+    "published": true
   },
   {
     "id": "vocab:1436570",
     "kind": "vocab",
     "level": "N5",
     "sort_order": 285,
-    "published": false
+    "published": true
   },
   {
     "id": "vocab:1437450",
@@ -10014,7 +10014,7 @@
     "kind": "vocab",
     "level": "N5",
     "sort_order": 404,
-    "published": false
+    "published": true
   },
   {
     "id": "vocab:1438770",
@@ -10063,14 +10063,14 @@
     "kind": "vocab",
     "level": "N5",
     "sort_order": 405,
-    "published": false
+    "published": true
   },
   {
     "id": "vocab:1443530",
     "kind": "vocab",
     "level": "N5",
     "sort_order": 406,
-    "published": false
+    "published": true
   },
   {
     "id": "vocab:1443660",
@@ -10091,7 +10091,7 @@
     "kind": "vocab",
     "level": "N5",
     "sort_order": 407,
-    "published": false
+    "published": true
   },
   {
     "id": "vocab:1444270",
@@ -10105,14 +10105,14 @@
     "kind": "vocab",
     "level": "N5",
     "sort_order": 664,
-    "published": false
+    "published": true
   },
   {
     "id": "vocab:1444680",
     "kind": "vocab",
     "level": "N5",
     "sort_order": 665,
-    "published": false
+    "published": true
   },
   {
     "id": "vocab:1444980",
@@ -10126,7 +10126,7 @@
     "kind": "vocab",
     "level": "N5",
     "sort_order": 432,
-    "published": false
+    "published": true
   },
   {
     "id": "vocab:1445690",
@@ -10147,7 +10147,7 @@
     "kind": "vocab",
     "level": "N5",
     "sort_order": 538,
-    "published": false
+    "published": true
   },
   {
     "id": "vocab:1446760",
@@ -10168,7 +10168,7 @@
     "kind": "vocab",
     "level": "N5",
     "sort_order": 510,
-    "published": false
+    "published": true
   },
   {
     "id": "vocab:1448440",
@@ -10196,7 +10196,7 @@
     "kind": "vocab",
     "level": "N5",
     "sort_order": 240,
-    "published": false
+    "published": true
   },
   {
     "id": "vocab:1449890",
@@ -10224,7 +10224,7 @@
     "kind": "vocab",
     "level": "N5",
     "sort_order": 491,
-    "published": false
+    "published": true
   },
   {
     "id": "vocab:1451210",
@@ -10238,7 +10238,7 @@
     "kind": "vocab",
     "level": "N5",
     "sort_order": 414,
-    "published": false
+    "published": true
   },
   {
     "id": "vocab:1451490",
@@ -10252,14 +10252,14 @@
     "kind": "vocab",
     "level": "N5",
     "sort_order": 121,
-    "published": false
+    "published": true
   },
   {
     "id": "vocab:1454080",
     "kind": "vocab",
     "level": "N5",
     "sort_order": 589,
-    "published": false
+    "published": true
   },
   {
     "id": "vocab:1454180",
@@ -10294,7 +10294,7 @@
     "kind": "vocab",
     "level": "N5",
     "sort_order": 637,
-    "published": false
+    "published": true
   },
   {
     "id": "vocab:1457210",
@@ -10308,14 +10308,14 @@
     "kind": "vocab",
     "level": "N5",
     "sort_order": 534,
-    "published": false
+    "published": true
   },
   {
     "id": "vocab:1457560",
     "kind": "vocab",
     "level": "N5",
     "sort_order": 211,
-    "published": false
+    "published": true
   },
   {
     "id": "vocab:1457730",
@@ -10329,49 +10329,49 @@
     "kind": "vocab",
     "level": "N5",
     "sort_order": 594,
-    "published": false
+    "published": true
   },
   {
     "id": "vocab:1460850",
     "kind": "vocab",
     "level": "N5",
     "sort_order": 600,
-    "published": false
+    "published": true
   },
   {
     "id": "vocab:1461140",
     "kind": "vocab",
     "level": "N5",
     "sort_order": 456,
-    "published": false
+    "published": true
   },
   {
     "id": "vocab:1461160",
     "kind": "vocab",
     "level": "N5",
     "sort_order": 533,
-    "published": false
+    "published": true
   },
   {
     "id": "vocab:1462900",
     "kind": "vocab",
     "level": "N5",
     "sort_order": 536,
-    "published": false
+    "published": true
   },
   {
     "id": "vocab:1463480",
     "kind": "vocab",
     "level": "N5",
     "sort_order": 457,
-    "published": false
+    "published": true
   },
   {
     "id": "vocab:1463520",
     "kind": "vocab",
     "level": "N5",
     "sort_order": 458,
-    "published": false
+    "published": true
   },
   {
     "id": "vocab:1463770",
@@ -10392,21 +10392,21 @@
     "kind": "vocab",
     "level": "N5",
     "sort_order": 460,
-    "published": false
+    "published": true
   },
   {
     "id": "vocab:1465590",
     "kind": "vocab",
     "level": "N5",
     "sort_order": 478,
-    "published": false
+    "published": true
   },
   {
     "id": "vocab:1465610",
     "kind": "vocab",
     "level": "N5",
     "sort_order": 72,
-    "published": false
+    "published": true
   },
   {
     "id": "vocab:1465720",
@@ -10427,7 +10427,7 @@
     "kind": "vocab",
     "level": "N5",
     "sort_order": 412,
-    "published": false
+    "published": true
   },
   {
     "id": "vocab:1467620",
@@ -10441,7 +10441,7 @@
     "kind": "vocab",
     "level": "N5",
     "sort_order": 467,
-    "published": false
+    "published": true
   },
   {
     "id": "vocab:1467710",
@@ -10455,7 +10455,7 @@
     "kind": "vocab",
     "level": "N5",
     "sort_order": 23,
-    "published": false
+    "published": true
   },
   {
     "id": "vocab:1467910",
@@ -10469,7 +10469,7 @@
     "kind": "vocab",
     "level": "N5",
     "sort_order": 422,
-    "published": false
+    "published": true
   },
   {
     "id": "vocab:1472270",
@@ -10483,7 +10483,7 @@
     "kind": "vocab",
     "level": "N5",
     "sort_order": 321,
-    "published": false
+    "published": true
   },
   {
     "id": "vocab:1472800",
@@ -10504,14 +10504,14 @@
     "kind": "vocab",
     "level": "N5",
     "sort_order": 143,
-    "published": false
+    "published": true
   },
   {
     "id": "vocab:1473950",
     "kind": "vocab",
     "level": "N5",
     "sort_order": 82,
-    "published": false
+    "published": true
   },
   {
     "id": "vocab:1474850",
@@ -10525,21 +10525,21 @@
     "kind": "vocab",
     "level": "N5",
     "sort_order": 298,
-    "published": false
+    "published": true
   },
   {
     "id": "vocab:1474910",
     "kind": "vocab",
     "level": "N5",
     "sort_order": 299,
-    "published": false
+    "published": true
   },
   {
     "id": "vocab:1475480",
     "kind": "vocab",
     "level": "N5",
     "sort_order": 77,
-    "published": false
+    "published": true
   },
   {
     "id": "vocab:1476430",
@@ -10553,14 +10553,14 @@
     "kind": "vocab",
     "level": "N5",
     "sort_order": 630,
-    "published": false
+    "published": true
   },
   {
     "id": "vocab:1476960",
     "kind": "vocab",
     "level": "N5",
     "sort_order": 614,
-    "published": false
+    "published": true
   },
   {
     "id": "vocab:1477170",
@@ -10581,14 +10581,14 @@
     "kind": "vocab",
     "level": "N5",
     "sort_order": 503,
-    "published": false
+    "published": true
   },
   {
     "id": "vocab:1479890",
     "kind": "vocab",
     "level": "N5",
     "sort_order": 509,
-    "published": false
+    "published": true
   },
   {
     "id": "vocab:1480670",
@@ -10602,21 +10602,21 @@
     "kind": "vocab",
     "level": "N5",
     "sort_order": 83,
-    "published": false
+    "published": true
   },
   {
     "id": "vocab:1482110",
     "kind": "vocab",
     "level": "N5",
     "sort_order": 504,
-    "published": false
+    "published": true
   },
   {
     "id": "vocab:1482290",
     "kind": "vocab",
     "level": "N5",
     "sort_order": 507,
-    "published": false
+    "published": true
   },
   {
     "id": "vocab:1482340",
@@ -10651,7 +10651,7 @@
     "kind": "vocab",
     "level": "N5",
     "sort_order": 21,
-    "published": false
+    "published": true
   },
   {
     "id": "vocab:1483190",
@@ -10672,7 +10672,7 @@
     "kind": "vocab",
     "level": "N5",
     "sort_order": 380,
-    "published": false
+    "published": true
   },
   {
     "id": "vocab:1484930",
@@ -10686,7 +10686,7 @@
     "kind": "vocab",
     "level": "N5",
     "sort_order": 514,
-    "published": false
+    "published": true
   },
   {
     "id": "vocab:1485520",
@@ -10714,14 +10714,14 @@
     "kind": "vocab",
     "level": "N5",
     "sort_order": 93,
-    "published": false
+    "published": true
   },
   {
     "id": "vocab:1486720",
     "kind": "vocab",
     "level": "N5",
     "sort_order": 495,
-    "published": false
+    "published": true
   },
   {
     "id": "vocab:1487400",
@@ -10742,7 +10742,7 @@
     "kind": "vocab",
     "level": "N5",
     "sort_order": 521,
-    "published": false
+    "published": true
   },
   {
     "id": "vocab:1489340",
@@ -10756,14 +10756,14 @@
     "kind": "vocab",
     "level": "N5",
     "sort_order": 522,
-    "published": false
+    "published": true
   },
   {
     "id": "vocab:1490230",
     "kind": "vocab",
     "level": "N5",
     "sort_order": 523,
-    "published": false
+    "published": true
   },
   {
     "id": "vocab:1490670",
@@ -10784,7 +10784,7 @@
     "kind": "vocab",
     "level": "N5",
     "sort_order": 572,
-    "published": false
+    "published": true
   },
   {
     "id": "vocab:1495740",
@@ -10798,7 +10798,7 @@
     "kind": "vocab",
     "level": "N5",
     "sort_order": 385,
-    "published": false
+    "published": true
   },
   {
     "id": "vocab:1496480",
@@ -10840,7 +10840,7 @@
     "kind": "vocab",
     "level": "N5",
     "sort_order": 547,
-    "published": false
+    "published": true
   },
   {
     "id": "vocab:1499460",
@@ -10854,21 +10854,21 @@
     "kind": "vocab",
     "level": "N5",
     "sort_order": 528,
-    "published": false
+    "published": true
   },
   {
     "id": "vocab:1499720",
     "kind": "vocab",
     "level": "N5",
     "sort_order": 153,
-    "published": false
+    "published": true
   },
   {
     "id": "vocab:1500100",
     "kind": "vocab",
     "level": "N5",
     "sort_order": 541,
-    "published": false
+    "published": true
   },
   {
     "id": "vocab:1500800",
@@ -10882,7 +10882,7 @@
     "kind": "vocab",
     "level": "N5",
     "sort_order": 532,
-    "published": false
+    "published": true
   },
   {
     "id": "vocab:1501350",
@@ -10910,7 +10910,7 @@
     "kind": "vocab",
     "level": "N5",
     "sort_order": 611,
-    "published": false
+    "published": true
   },
   {
     "id": "vocab:1505120",
@@ -10931,7 +10931,7 @@
     "kind": "vocab",
     "level": "N5",
     "sort_order": 542,
-    "published": false
+    "published": true
   },
   {
     "id": "vocab:1505600",
@@ -10945,28 +10945,28 @@
     "kind": "vocab",
     "level": "N5",
     "sort_order": 270,
-    "published": false
+    "published": true
   },
   {
     "id": "vocab:1508380",
     "kind": "vocab",
     "level": "N5",
     "sort_order": 451,
-    "published": false
+    "published": true
   },
   {
     "id": "vocab:1508390",
     "kind": "vocab",
     "level": "N5",
     "sort_order": 452,
-    "published": false
+    "published": true
   },
   {
     "id": "vocab:1508590",
     "kind": "vocab",
     "level": "N5",
     "sort_order": 284,
-    "published": false
+    "published": true
   },
   {
     "id": "vocab:1508750",
@@ -11022,14 +11022,14 @@
     "kind": "vocab",
     "level": "N5",
     "sort_order": 548,
-    "published": false
+    "published": true
   },
   {
     "id": "vocab:1512130",
     "kind": "vocab",
     "level": "N5",
     "sort_order": 144,
-    "published": false
+    "published": true
   },
   {
     "id": "vocab:1512220",
@@ -11043,28 +11043,28 @@
     "kind": "vocab",
     "level": "N5",
     "sort_order": 551,
-    "published": false
+    "published": true
   },
   {
     "id": "vocab:1512670",
     "kind": "vocab",
     "level": "N5",
     "sort_order": 550,
-    "published": false
+    "published": true
   },
   {
     "id": "vocab:1513065",
     "kind": "vocab",
     "level": "N5",
     "sort_order": 127,
-    "published": false
+    "published": true
   },
   {
     "id": "vocab:1514320",
     "kind": "vocab",
     "level": "N5",
     "sort_order": 40,
-    "published": false
+    "published": true
   },
   {
     "id": "vocab:1514960",
@@ -11085,14 +11085,14 @@
     "kind": "vocab",
     "level": "N5",
     "sort_order": 156,
-    "published": false
+    "published": true
   },
   {
     "id": "vocab:1516930",
     "kind": "vocab",
     "level": "N5",
     "sort_order": 668,
-    "published": false
+    "published": true
   },
   {
     "id": "vocab:1517480",
@@ -11120,14 +11120,14 @@
     "kind": "vocab",
     "level": "N5",
     "sort_order": 552,
-    "published": false
+    "published": true
   },
   {
     "id": "vocab:1519210",
     "kind": "vocab",
     "level": "N5",
     "sort_order": 661,
-    "published": false
+    "published": true
   },
   {
     "id": "vocab:1519230",
@@ -11141,7 +11141,7 @@
     "kind": "vocab",
     "level": "N5",
     "sort_order": 54,
-    "published": false
+    "published": true
   },
   {
     "id": "vocab:1520120",
@@ -11155,7 +11155,7 @@
     "kind": "vocab",
     "level": "N5",
     "sort_order": 180,
-    "published": false
+    "published": true
   },
   {
     "id": "vocab:1521400",
@@ -11176,21 +11176,21 @@
     "kind": "vocab",
     "level": "N5",
     "sort_order": 561,
-    "published": false
+    "published": true
   },
   {
     "id": "vocab:1522980",
     "kind": "vocab",
     "level": "N5",
     "sort_order": 562,
-    "published": false
+    "published": true
   },
   {
     "id": "vocab:1523060",
     "kind": "vocab",
     "level": "N5",
     "sort_order": 563,
-    "published": false
+    "published": true
   },
   {
     "id": "vocab:1523400",
@@ -11204,49 +11204,49 @@
     "kind": "vocab",
     "level": "N5",
     "sort_order": 583,
-    "published": false
+    "published": true
   },
   {
     "id": "vocab:1524590",
     "kind": "vocab",
     "level": "N5",
     "sort_order": 67,
-    "published": false
+    "published": true
   },
   {
     "id": "vocab:1524690",
     "kind": "vocab",
     "level": "N5",
     "sort_order": 566,
-    "published": false
+    "published": true
   },
   {
     "id": "vocab:1524700",
     "kind": "vocab",
     "level": "N5",
     "sort_order": 564,
-    "published": false
+    "published": true
   },
   {
     "id": "vocab:1524720",
     "kind": "vocab",
     "level": "N5",
     "sort_order": 567,
-    "published": false
+    "published": true
   },
   {
     "id": "vocab:1524730",
     "kind": "vocab",
     "level": "N5",
     "sort_order": 569,
-    "published": false
+    "published": true
   },
   {
     "id": "vocab:1524930",
     "kind": "vocab",
     "level": "N5",
     "sort_order": 573,
-    "published": false
+    "published": true
   },
   {
     "id": "vocab:1524990",
@@ -11260,7 +11260,7 @@
     "kind": "vocab",
     "level": "N5",
     "sort_order": 582,
-    "published": false
+    "published": true
   },
   {
     "id": "vocab:1526920",
@@ -11288,7 +11288,7 @@
     "kind": "vocab",
     "level": "N5",
     "sort_order": 574,
-    "published": false
+    "published": true
   },
   {
     "id": "vocab:1529330",
@@ -11316,7 +11316,7 @@
     "kind": "vocab",
     "level": "N5",
     "sort_order": 442,
-    "published": false
+    "published": true
   },
   {
     "id": "vocab:1529550",
@@ -11344,7 +11344,7 @@
     "kind": "vocab",
     "level": "N5",
     "sort_order": 449,
-    "published": false
+    "published": true
   },
   {
     "id": "vocab:1532350",
@@ -11358,7 +11358,7 @@
     "kind": "vocab",
     "level": "N5",
     "sort_order": 441,
-    "published": false
+    "published": true
   },
   {
     "id": "vocab:1532910",
@@ -11372,7 +11372,7 @@
     "kind": "vocab",
     "level": "N5",
     "sort_order": 131,
-    "published": false
+    "published": true
   },
   {
     "id": "vocab:1533820",
@@ -11386,7 +11386,7 @@
     "kind": "vocab",
     "level": "N5",
     "sort_order": 175,
-    "published": false
+    "published": true
   },
   {
     "id": "vocab:1534870",
@@ -11400,7 +11400,7 @@
     "kind": "vocab",
     "level": "N5",
     "sort_order": 608,
-    "published": false
+    "published": true
   },
   {
     "id": "vocab:1535780",
@@ -11435,21 +11435,21 @@
     "kind": "vocab",
     "level": "N5",
     "sort_order": 613,
-    "published": false
+    "published": true
   },
   {
     "id": "vocab:1536350",
     "kind": "vocab",
     "level": "N5",
     "sort_order": 638,
-    "published": false
+    "published": true
   },
   {
     "id": "vocab:1537370",
     "kind": "vocab",
     "level": "N5",
     "sort_order": 615,
-    "published": false
+    "published": true
   },
   {
     "id": "vocab:1537980",
@@ -11470,7 +11470,7 @@
     "kind": "vocab",
     "level": "N5",
     "sort_order": 203,
-    "published": false
+    "published": true
   },
   {
     "id": "vocab:1538330",
@@ -11512,14 +11512,14 @@
     "kind": "vocab",
     "level": "N5",
     "sort_order": 431,
-    "published": false
+    "published": true
   },
   {
     "id": "vocab:1541620",
     "kind": "vocab",
     "level": "N5",
     "sort_order": 627,
-    "published": false
+    "published": true
   },
   {
     "id": "vocab:1542070",
@@ -11533,28 +11533,28 @@
     "kind": "vocab",
     "level": "N5",
     "sort_order": 17,
-    "published": false
+    "published": true
   },
   {
     "id": "vocab:1542430",
     "kind": "vocab",
     "level": "N5",
     "sort_order": 625,
-    "published": false
+    "published": true
   },
   {
     "id": "vocab:1542640",
     "kind": "vocab",
     "level": "N5",
     "sort_order": 626,
-    "published": false
+    "published": true
   },
   {
     "id": "vocab:1542790",
     "kind": "vocab",
     "level": "N5",
     "sort_order": 623,
-    "published": false
+    "published": true
   },
   {
     "id": "vocab:1543070",
@@ -11589,7 +11589,7 @@
     "kind": "vocab",
     "level": "N5",
     "sort_order": 631,
-    "published": false
+    "published": true
   },
   {
     "id": "vocab:1546200",
@@ -11624,14 +11624,14 @@
     "kind": "vocab",
     "level": "N5",
     "sort_order": 479,
-    "published": false
+    "published": true
   },
   {
     "id": "vocab:1546640",
     "kind": "vocab",
     "level": "N5",
     "sort_order": 71,
-    "published": false
+    "published": true
   },
   {
     "id": "vocab:1546880",
@@ -11645,49 +11645,49 @@
     "kind": "vocab",
     "level": "N5",
     "sort_order": 556,
-    "published": false
+    "published": true
   },
   {
     "id": "vocab:1547450",
     "kind": "vocab",
     "level": "N5",
     "sort_order": 32,
-    "published": false
+    "published": true
   },
   {
     "id": "vocab:1547720",
     "kind": "vocab",
     "level": "N5",
     "sort_order": 215,
-    "published": false
+    "published": true
   },
   {
     "id": "vocab:1547900",
     "kind": "vocab",
     "level": "N5",
     "sort_order": 640,
-    "published": false
+    "published": true
   },
   {
     "id": "vocab:1548010",
     "kind": "vocab",
     "level": "N5",
     "sort_order": 641,
-    "published": false
+    "published": true
   },
   {
     "id": "vocab:1548220",
     "kind": "vocab",
     "level": "N5",
     "sort_order": 642,
-    "published": false
+    "published": true
   },
   {
     "id": "vocab:1548370",
     "kind": "vocab",
     "level": "N5",
     "sort_order": 357,
-    "published": false
+    "published": true
   },
   {
     "id": "vocab:1548550",
@@ -11701,7 +11701,7 @@
     "kind": "vocab",
     "level": "N5",
     "sort_order": 362,
-    "published": false
+    "published": true
   },
   {
     "id": "vocab:1549660",
@@ -11736,14 +11736,14 @@
     "kind": "vocab",
     "level": "N5",
     "sort_order": 646,
-    "published": false
+    "published": true
   },
   {
     "id": "vocab:1552750",
     "kind": "vocab",
     "level": "N5",
     "sort_order": 647,
-    "published": false
+    "published": true
   },
   {
     "id": "vocab:1552760",
@@ -11764,7 +11764,7 @@
     "kind": "vocab",
     "level": "N5",
     "sort_order": 650,
-    "published": false
+    "published": true
   },
   {
     "id": "vocab:1554010",
@@ -11778,14 +11778,14 @@
     "kind": "vocab",
     "level": "N5",
     "sort_order": 649,
-    "published": false
+    "published": true
   },
   {
     "id": "vocab:1554370",
     "kind": "vocab",
     "level": "N5",
     "sort_order": 308,
-    "published": false
+    "published": true
   },
   {
     "id": "vocab:1554820",
@@ -11799,7 +11799,7 @@
     "kind": "vocab",
     "level": "N5",
     "sort_order": 592,
-    "published": false
+    "published": true
   },
   {
     "id": "vocab:1555440",
@@ -11813,7 +11813,7 @@
     "kind": "vocab",
     "level": "N5",
     "sort_order": 427,
-    "published": false
+    "published": true
   },
   {
     "id": "vocab:1556370",
@@ -11834,14 +11834,14 @@
     "kind": "vocab",
     "level": "N5",
     "sort_order": 388,
-    "published": false
+    "published": true
   },
   {
     "id": "vocab:1557110",
     "kind": "vocab",
     "level": "N5",
     "sort_order": 652,
-    "published": false
+    "published": true
   },
   {
     "id": "vocab:1557290",
@@ -11855,7 +11855,7 @@
     "kind": "vocab",
     "level": "N5",
     "sort_order": 651,
-    "published": false
+    "published": true
   },
   {
     "id": "vocab:1558050",
@@ -11869,7 +11869,7 @@
     "kind": "vocab",
     "level": "N5",
     "sort_order": 655,
-    "published": false
+    "published": true
   },
   {
     "id": "vocab:1559290",
@@ -11890,21 +11890,21 @@
     "kind": "vocab",
     "level": "N5",
     "sort_order": 656,
-    "published": false
+    "published": true
   },
   {
     "id": "vocab:1561470",
     "kind": "vocab",
     "level": "N5",
     "sort_order": 598,
-    "published": false
+    "published": true
   },
   {
     "id": "vocab:1562350",
     "kind": "vocab",
     "level": "N5",
     "sort_order": 497,
-    "published": false
+    "published": true
   },
   {
     "id": "vocab:1562850",
@@ -11932,21 +11932,21 @@
     "kind": "vocab",
     "level": "N5",
     "sort_order": 117,
-    "published": false
+    "published": true
   },
   {
     "id": "vocab:1576060",
     "kind": "vocab",
     "level": "N5",
     "sort_order": 118,
-    "published": false
+    "published": true
   },
   {
     "id": "vocab:1576150",
     "kind": "vocab",
     "level": "N5",
     "sort_order": 519,
-    "published": false
+    "published": true
   },
   {
     "id": "vocab:1576250",
@@ -11960,21 +11960,21 @@
     "kind": "vocab",
     "level": "N5",
     "sort_order": 57,
-    "published": false
+    "published": true
   },
   {
     "id": "vocab:1576630",
     "kind": "vocab",
     "level": "N5",
     "sort_order": 269,
-    "published": false
+    "published": true
   },
   {
     "id": "vocab:1576760",
     "kind": "vocab",
     "level": "N5",
     "sort_order": 176,
-    "published": false
+    "published": true
   },
   {
     "id": "vocab:1576900",
@@ -11988,63 +11988,63 @@
     "kind": "vocab",
     "level": "N5",
     "sort_order": 455,
-    "published": false
+    "published": true
   },
   {
     "id": "vocab:1577120",
     "kind": "vocab",
     "level": "N5",
     "sort_order": 443,
-    "published": false
+    "published": true
   },
   {
     "id": "vocab:1577140",
     "kind": "vocab",
     "level": "N5",
     "sort_order": 420,
-    "published": false
+    "published": true
   },
   {
     "id": "vocab:1577200",
     "kind": "vocab",
     "level": "N5",
     "sort_order": 173,
-    "published": false
+    "published": true
   },
   {
     "id": "vocab:1577280",
     "kind": "vocab",
     "level": "N5",
     "sort_order": 520,
-    "published": false
+    "published": true
   },
   {
     "id": "vocab:1577670",
     "kind": "vocab",
     "level": "N5",
     "sort_order": 605,
-    "published": false
+    "published": true
   },
   {
     "id": "vocab:1577980",
     "kind": "vocab",
     "level": "N5",
     "sort_order": 70,
-    "published": false
+    "published": true
   },
   {
     "id": "vocab:1578010",
     "kind": "vocab",
     "level": "N5",
     "sort_order": 257,
-    "published": false
+    "published": true
   },
   {
     "id": "vocab:1578150",
     "kind": "vocab",
     "level": "N5",
     "sort_order": 187,
-    "published": false
+    "published": true
   },
   {
     "id": "vocab:1578700",
@@ -12058,56 +12058,56 @@
     "kind": "vocab",
     "level": "N5",
     "sort_order": 48,
-    "published": false
+    "published": true
   },
   {
     "id": "vocab:1579100",
     "kind": "vocab",
     "level": "N5",
     "sort_order": 220,
-    "published": false
+    "published": true
   },
   {
     "id": "vocab:1579110",
     "kind": "vocab",
     "level": "N5",
     "sort_order": 190,
-    "published": false
+    "published": true
   },
   {
     "id": "vocab:1579130",
     "kind": "vocab",
     "level": "N5",
     "sort_order": 243,
-    "published": false
+    "published": true
   },
   {
     "id": "vocab:1579260",
     "kind": "vocab",
     "level": "N5",
     "sort_order": 186,
-    "published": false
+    "published": true
   },
   {
     "id": "vocab:1579350",
     "kind": "vocab",
     "level": "N5",
     "sort_order": 266,
-    "published": false
+    "published": true
   },
   {
     "id": "vocab:1579470",
     "kind": "vocab",
     "level": "N5",
     "sort_order": 268,
-    "published": false
+    "published": true
   },
   {
     "id": "vocab:1579630",
     "kind": "vocab",
     "level": "N5",
     "sort_order": 448,
-    "published": false
+    "published": true
   },
   {
     "id": "vocab:1579720",
@@ -12121,35 +12121,35 @@
     "kind": "vocab",
     "level": "N5",
     "sort_order": 290,
-    "published": false
+    "published": true
   },
   {
     "id": "vocab:1580340",
     "kind": "vocab",
     "level": "N5",
     "sort_order": 84,
-    "published": false
+    "published": true
   },
   {
     "id": "vocab:1580480",
     "kind": "vocab",
     "level": "N5",
     "sort_order": 294,
-    "published": false
+    "published": true
   },
   {
     "id": "vocab:1580600",
     "kind": "vocab",
     "level": "N5",
     "sort_order": 577,
-    "published": false
+    "published": true
   },
   {
     "id": "vocab:1580640",
     "kind": "vocab",
     "level": "N5",
     "sort_order": 516,
-    "published": false
+    "published": true
   },
   {
     "id": "vocab:1581710",
@@ -12163,14 +12163,14 @@
     "kind": "vocab",
     "level": "N5",
     "sort_order": 114,
-    "published": false
+    "published": true
   },
   {
     "id": "vocab:1582120",
     "kind": "vocab",
     "level": "N5",
     "sort_order": 587,
-    "published": false
+    "published": true
   },
   {
     "id": "vocab:1582200",
@@ -12184,56 +12184,56 @@
     "kind": "vocab",
     "level": "N5",
     "sort_order": 446,
-    "published": false
+    "published": true
   },
   {
     "id": "vocab:1582310",
     "kind": "vocab",
     "level": "N5",
     "sort_order": 19,
-    "published": false
+    "published": true
   },
   {
     "id": "vocab:1582670",
     "kind": "vocab",
     "level": "N5",
     "sort_order": 535,
-    "published": false
+    "published": true
   },
   {
     "id": "vocab:1582820",
     "kind": "vocab",
     "level": "N5",
     "sort_order": 69,
-    "published": false
+    "published": true
   },
   {
     "id": "vocab:1582920",
     "kind": "vocab",
     "level": "N5",
     "sort_order": 246,
-    "published": false
+    "published": true
   },
   {
     "id": "vocab:1583090",
     "kind": "vocab",
     "level": "N5",
     "sort_order": 492,
-    "published": false
+    "published": true
   },
   {
     "id": "vocab:1583095",
     "kind": "vocab",
     "level": "N5",
     "sort_order": 620,
-    "published": false
+    "published": true
   },
   {
     "id": "vocab:1583250",
     "kind": "vocab",
     "level": "N5",
     "sort_order": 44,
-    "published": false
+    "published": true
   },
   {
     "id": "vocab:1583630",
@@ -12247,7 +12247,7 @@
     "kind": "vocab",
     "level": "N5",
     "sort_order": 154,
-    "published": false
+    "published": true
   },
   {
     "id": "vocab:1584060",
@@ -12261,77 +12261,77 @@
     "kind": "vocab",
     "level": "N5",
     "sort_order": 565,
-    "published": false
+    "published": true
   },
   {
     "id": "vocab:1584360",
     "kind": "vocab",
     "level": "N5",
     "sort_order": 568,
-    "published": false
+    "published": true
   },
   {
     "id": "vocab:1584460",
     "kind": "vocab",
     "level": "N5",
     "sort_order": 581,
-    "published": false
+    "published": true
   },
   {
     "id": "vocab:1584640",
     "kind": "vocab",
     "level": "N5",
     "sort_order": 13,
-    "published": false
+    "published": true
   },
   {
     "id": "vocab:1584660",
     "kind": "vocab",
     "level": "N5",
     "sort_order": 15,
-    "published": false
+    "published": true
   },
   {
     "id": "vocab:1584800",
     "kind": "vocab",
     "level": "N5",
     "sort_order": 612,
-    "published": false
+    "published": true
   },
   {
     "id": "vocab:1584910",
     "kind": "vocab",
     "level": "N5",
     "sort_order": 624,
-    "published": false
+    "published": true
   },
   {
     "id": "vocab:1584930",
     "kind": "vocab",
     "level": "N5",
     "sort_order": 35,
-    "published": false
+    "published": true
   },
   {
     "id": "vocab:1585310",
     "kind": "vocab",
     "level": "N5",
     "sort_order": 657,
-    "published": false
+    "published": true
   },
   {
     "id": "vocab:1585315",
     "kind": "vocab",
     "level": "N5",
     "sort_order": 601,
-    "published": false
+    "published": true
   },
   {
     "id": "vocab:1585650",
     "kind": "vocab",
     "level": "N5",
     "sort_order": 481,
-    "published": false
+    "published": true
   },
   {
     "id": "vocab:1586265",
@@ -12345,28 +12345,28 @@
     "kind": "vocab",
     "level": "N5",
     "sort_order": 8,
-    "published": false
+    "published": true
   },
   {
     "id": "vocab:1586330",
     "kind": "vocab",
     "level": "N5",
     "sort_order": 12,
-    "published": false
+    "published": true
   },
   {
     "id": "vocab:1586420",
     "kind": "vocab",
     "level": "N5",
     "sort_order": 18,
-    "published": false
+    "published": true
   },
   {
     "id": "vocab:1587040",
     "kind": "vocab",
     "level": "N5",
     "sort_order": 45,
-    "published": false
+    "published": true
   },
   {
     "id": "vocab:1587290",
@@ -12380,14 +12380,14 @@
     "kind": "vocab",
     "level": "N5",
     "sort_order": 68,
-    "published": false
+    "published": true
   },
   {
     "id": "vocab:1587850",
     "kind": "vocab",
     "level": "N5",
     "sort_order": 74,
-    "published": false
+    "published": true
   },
   {
     "id": "vocab:1588060",
@@ -12401,7 +12401,7 @@
     "kind": "vocab",
     "level": "N5",
     "sort_order": 79,
-    "published": false
+    "published": true
   },
   {
     "id": "vocab:1588320",
@@ -12429,7 +12429,7 @@
     "kind": "vocab",
     "level": "N5",
     "sort_order": 95,
-    "published": false
+    "published": true
   },
   {
     "id": "vocab:1589030",
@@ -12478,7 +12478,7 @@
     "kind": "vocab",
     "level": "N5",
     "sort_order": 133,
-    "published": false
+    "published": true
   },
   {
     "id": "vocab:1589590",
@@ -12499,7 +12499,7 @@
     "kind": "vocab",
     "level": "N5",
     "sort_order": 142,
-    "published": false
+    "published": true
   },
   {
     "id": "vocab:1590480",
@@ -12520,7 +12520,7 @@
     "kind": "vocab",
     "level": "N5",
     "sort_order": 179,
-    "published": false
+    "published": true
   },
   {
     "id": "vocab:1591150",
@@ -12548,14 +12548,14 @@
     "kind": "vocab",
     "level": "N5",
     "sort_order": 197,
-    "published": false
+    "published": true
   },
   {
     "id": "vocab:1592250",
     "kind": "vocab",
     "level": "N5",
     "sort_order": 209,
-    "published": false
+    "published": true
   },
   {
     "id": "vocab:1592270",
@@ -12569,7 +12569,7 @@
     "kind": "vocab",
     "level": "N5",
     "sort_order": 210,
-    "published": false
+    "published": true
   },
   {
     "id": "vocab:1592500",
@@ -12583,7 +12583,7 @@
     "kind": "vocab",
     "level": "N5",
     "sort_order": 229,
-    "published": false
+    "published": true
   },
   {
     "id": "vocab:1593410",
@@ -12639,7 +12639,7 @@
     "kind": "vocab",
     "level": "N5",
     "sort_order": 295,
-    "published": false
+    "published": true
   },
   {
     "id": "vocab:1595270",
@@ -12667,28 +12667,28 @@
     "kind": "vocab",
     "level": "N5",
     "sort_order": 353,
-    "published": false
+    "published": true
   },
   {
     "id": "vocab:1597150",
     "kind": "vocab",
     "level": "N5",
     "sort_order": 358,
-    "published": false
+    "published": true
   },
   {
     "id": "vocab:1597350",
     "kind": "vocab",
     "level": "N5",
     "sort_order": 366,
-    "published": false
+    "published": true
   },
   {
     "id": "vocab:1597530",
     "kind": "vocab",
     "level": "N5",
     "sort_order": 375,
-    "published": false
+    "published": true
   },
   {
     "id": "vocab:1597780",
@@ -12702,21 +12702,21 @@
     "kind": "vocab",
     "level": "N5",
     "sort_order": 384,
-    "published": false
+    "published": true
   },
   {
     "id": "vocab:1598550",
     "kind": "vocab",
     "level": "N5",
     "sort_order": 394,
-    "published": false
+    "published": true
   },
   {
     "id": "vocab:1598680",
     "kind": "vocab",
     "level": "N5",
     "sort_order": 418,
-    "published": false
+    "published": true
   },
   {
     "id": "vocab:1599340",
@@ -12779,7 +12779,7 @@
     "kind": "vocab",
     "level": "N5",
     "sort_order": 471,
-    "published": false
+    "published": true
   },
   {
     "id": "vocab:1600470",
@@ -12800,28 +12800,28 @@
     "kind": "vocab",
     "level": "N5",
     "sort_order": 490,
-    "published": false
+    "published": true
   },
   {
     "id": "vocab:1600850",
     "kind": "vocab",
     "level": "N5",
     "sort_order": 493,
-    "published": false
+    "published": true
   },
   {
     "id": "vocab:1600900",
     "kind": "vocab",
     "level": "N5",
     "sort_order": 496,
-    "published": false
+    "published": true
   },
   {
     "id": "vocab:1601340",
     "kind": "vocab",
     "level": "N5",
     "sort_order": 508,
-    "published": false
+    "published": true
   },
   {
     "id": "vocab:1601650",
@@ -12856,7 +12856,7 @@
     "kind": "vocab",
     "level": "N5",
     "sort_order": 525,
-    "published": false
+    "published": true
   },
   {
     "id": "vocab:1602440",
@@ -12870,7 +12870,7 @@
     "kind": "vocab",
     "level": "N5",
     "sort_order": 648,
-    "published": false
+    "published": true
   },
   {
     "id": "vocab:1602800",
@@ -12891,7 +12891,7 @@
     "kind": "vocab",
     "level": "N5",
     "sort_order": 575,
-    "published": false
+    "published": true
   },
   {
     "id": "vocab:1604135",
@@ -12905,7 +12905,7 @@
     "kind": "vocab",
     "level": "N5",
     "sort_order": 580,
-    "published": false
+    "published": true
   },
   {
     "id": "vocab:1604290",
@@ -12954,7 +12954,7 @@
     "kind": "vocab",
     "level": "N5",
     "sort_order": 603,
-    "published": false
+    "published": true
   },
   {
     "id": "vocab:1605510",
@@ -12975,21 +12975,21 @@
     "kind": "vocab",
     "level": "N5",
     "sort_order": 43,
-    "published": false
+    "published": true
   },
   {
     "id": "vocab:1605870",
     "kind": "vocab",
     "level": "N5",
     "sort_order": 632,
-    "published": false
+    "published": true
   },
   {
     "id": "vocab:1606560",
     "kind": "vocab",
     "level": "N5",
     "sort_order": 660,
-    "published": false
+    "published": true
   },
   {
     "id": "vocab:1606590",
@@ -13017,7 +13017,7 @@
     "kind": "vocab",
     "level": "N5",
     "sort_order": 480,
-    "published": false
+    "published": true
   },
   {
     "id": "vocab:1612770",
@@ -13031,7 +13031,7 @@
     "kind": "vocab",
     "level": "N5",
     "sort_order": 331,
-    "published": false
+    "published": true
   },
   {
     "id": "vocab:1621470",
@@ -13045,7 +13045,7 @@
     "kind": "vocab",
     "level": "N5",
     "sort_order": 250,
-    "published": false
+    "published": true
   },
   {
     "id": "vocab:1634500",
@@ -13059,7 +13059,7 @@
     "kind": "vocab",
     "level": "N5",
     "sort_order": 428,
-    "published": false
+    "published": true
   },
   {
     "id": "vocab:1929050",
@@ -13073,7 +13073,7 @@
     "kind": "vocab",
     "level": "N5",
     "sort_order": 607,
-    "published": false
+    "published": true
   },
   {
     "id": "vocab:2005990",
@@ -13094,7 +13094,7 @@
     "kind": "vocab",
     "level": "N5",
     "sort_order": 4,
-    "published": false
+    "published": true
   },
   {
     "id": "vocab:2015610",
@@ -13108,7 +13108,7 @@
     "kind": "vocab",
     "level": "N5",
     "sort_order": 354,
-    "published": false
+    "published": true
   },
   {
     "id": "vocab:2085080",
@@ -13122,14 +13122,14 @@
     "kind": "vocab",
     "level": "N5",
     "sort_order": 368,
-    "published": false
+    "published": true
   },
   {
     "id": "vocab:2147990",
     "kind": "vocab",
     "level": "N5",
     "sort_order": 317,
-    "published": false
+    "published": true
   },
   {
     "id": "vocab:2217040",
@@ -13143,28 +13143,28 @@
     "kind": "vocab",
     "level": "N5",
     "sort_order": 126,
-    "published": false
+    "published": true
   },
   {
     "id": "vocab:2225040",
     "kind": "vocab",
     "level": "N5",
     "sort_order": 378,
-    "published": false
+    "published": true
   },
   {
     "id": "vocab:2261490",
     "kind": "vocab",
     "level": "N5",
     "sort_order": 108,
-    "published": false
+    "published": true
   },
   {
     "id": "vocab:2261500",
     "kind": "vocab",
     "level": "N5",
     "sort_order": 125,
-    "published": false
+    "published": true
   },
   {
     "id": "vocab:2394370",
@@ -13192,28 +13192,28 @@
     "kind": "vocab",
     "level": "N5",
     "sort_order": 42,
-    "published": false
+    "published": true
   },
   {
     "id": "vocab:2839962",
     "kind": "vocab",
     "level": "N5",
     "sort_order": 323,
-    "published": false
+    "published": true
   },
   {
     "id": "vocab:2842390",
     "kind": "vocab",
     "level": "N5",
     "sort_order": 662,
-    "published": false
+    "published": true
   },
   {
     "id": "vocab:2845606",
     "kind": "vocab",
     "level": "N5",
     "sort_order": 47,
-    "published": false
+    "published": true
   },
   {
     "id": "vocab:2846390",
@@ -13227,7 +13227,7 @@
     "kind": "vocab",
     "level": "N5",
     "sort_order": 454,
-    "published": false
+    "published": true
   },
   {
     "id": "vocab:2853889",
