@@ -53,7 +53,7 @@
       "choices": ["らいしゅうの すいようび", "らいしゅうの げつようび", "こんしゅうの どようび", "らいげつの ついたち"],
       "choices_vi": ["Thứ Tư tuần sau", "Thứ Hai tuần sau", "Thứ Bảy tuần này", "Mùng 1 tháng sau"],
       "answer": 1,
-      "explain_vi": "Minh nói 来週の月曜日からはたらけます. Thứ Hai và thứ Tư đều là ngày em tan học lúc 3 giờ (月曜日と水曜日は三時に終わります), nên thứ Tư không phải ngày bắt đầu."
+      "explain_vi": "Minh nói 来週の月曜日からはたらけます (từ thứ Hai tuần sau). Các lựa chọn còn lại không được nhắc tới trong hội thoại."
     },
     {
       "prompt_ja": "ミンさんは何時まではたらくことになりましたか。",
@@ -62,9 +62,9 @@
       "choices": ["じゅうじまで", "ごじまで", "くじまで", "さんじまで"],
       "choices_vi": ["Đến 10 giờ", "Đến 5 giờ", "Đến 9 giờ", "Đến 3 giờ"],
       "answer": 2,
-      "explain_vi": "Cửa hàng trưởng đề nghị đến 十時 nhưng Minh nói 九時までならだいじょうぶ, và hai người chốt 九時までにしましょう."
+      "explain_vi": "Cửa hàng trưởng đề nghị đến 十時 nhưng Minh nói 九時までならだいじょうぶ, và hai người chốt 九時までということにしましょう."
     }
   ],
-  "trang_thai": "nhap",
-  "nguoi_bien_soan": "nháp tự động, chờ tác giả duyệt"
+  "trang_thai": "duyet",
+  "nguoi_bien_soan": "duyệt theo ủy quyền tác giả 07/12/2026, chưa người bản ngữ soát"
 }

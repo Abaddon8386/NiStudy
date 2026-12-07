@@ -6489,7 +6489,7 @@
           "Mùng 1 tháng sau"
         ],
         "answer": 1,
-        "explain_vi": "Minh nói 来週の月曜日からはたらけます. Thứ Hai và thứ Tư đều là ngày em tan học lúc 3 giờ (月曜日と水曜日は三時に終わります), nên thứ Tư không phải ngày bắt đầu."
+        "explain_vi": "Minh nói 来週の月曜日からはたらけます (từ thứ Hai tuần sau). Các lựa chọn còn lại không được nhắc tới trong hội thoại."
       },
       {
         "prompt_ja": "ミンさんは何時まではたらくことになりましたか。",
@@ -6508,10 +6508,10 @@
           "Đến 3 giờ"
         ],
         "answer": 2,
-        "explain_vi": "Cửa hàng trưởng đề nghị đến 十時 nhưng Minh nói 九時までならだいじょうぶ, và hai người chốt 九時までにしましょう."
+        "explain_vi": "Cửa hàng trưởng đề nghị đến 十時 nhưng Minh nói 九時までならだいじょうぶ, và hai người chốt 九時までということにしましょう."
       }
     ],
-    "published": false
+    "published": true
   },
   {
     "id": "nghe-n4-basu-kuukou",
@@ -6708,7 +6708,7 @@
         "explain_vi": "Chuyến bay 3 giờ chiều, cần đến trước 2 tiếng, tức là 1 giờ."
       }
     ],
-    "published": false
+    "published": true
   },
   {
     "id": "nghe-n4-byouin-shoujou",
@@ -6917,13 +6917,13 @@
         "explain_vi": "Hải hỏi tắm được không; bác sĩ đáp おふろは、やめたほうがいいですよ."
       }
     ],
-    "published": false
+    "published": true
   },
   {
     "id": "nghe-n4-byouin-yoyaku",
     "level": "N4",
     "sort": 2,
-    "title": "Đổi lịch hẹn với bác sĩ",
+    "title": "Gọi điện đến bệnh viện",
     "title_ja": "びょういんのよやく",
     "title_ruby": "びょういんのよやく",
     "topic": "bệnh viện",
@@ -7114,7 +7114,7 @@
         "explain_vi": "9 giờ thì sớm, 11 giờ không kịp họp, nên chọn 十時半, và lễ tân xác nhận 金曜日の十時半にかえます."
       }
     ],
-    "published": false
+    "published": true
   },
   {
     "id": "nghe-n4-eiga-kansou",
@@ -7305,7 +7305,7 @@
         "explain_vi": "Sakura rủ いっしょに行かない？ và Minh đồng ý; bạn của Minh đã từ chối vì bận."
       }
     ],
-    "published": false
+    "published": true
   },
   {
     "id": "nghe-n4-eigo-kyoushitsu",
@@ -7502,7 +7502,7 @@
         "explain_vi": "Cô ấy không đi được thứ bảy; nhân viên mời 来週の火曜日 học thử và cô ấy đồng ý."
       }
     ],
-    "published": false
+    "published": true
   },
   {
     "id": "nghe-n4-ginkou-kouza",
@@ -7699,7 +7699,7 @@
         "explain_vi": "Thẻ sẽ được gửi về nhà sau khoảng một tuần; Lý nói 早く使いたかったのに、ざんねんです."
       }
     ],
-    "published": false
+    "published": true
   },
   {
     "id": "nghe-n4-gomi-bunbetsu",
@@ -7908,7 +7908,7 @@
         "explain_vi": "Minh hỏi え、もえるごみといっしょじゃないの？ nên em tưởng đổ chung với rác cháy được."
       }
     ],
-    "published": false
+    "published": true
   },
   {
     "id": "nghe-n4-ibento-junbi",
@@ -8116,7 +8116,7 @@
         "explain_vi": "Trưởng nhóm nói 雨のときは、外のステージは使わないで、中のホールでやります."
       }
     ],
-    "published": false
+    "published": true
   },
   {
     "id": "nghe-n4-keitai-keiyaku",
@@ -8324,7 +8324,7 @@
         "explain_vi": "Minh chọn chiếc nhỏ (小さいほう), giá 月三千円. 5000 yên là giá chiếc to."
       }
     ],
-    "published": false
+    "published": true
   },
   {
     "id": "nghe-n4-kujou-shouhin",
@@ -8538,7 +8538,7 @@
         "explain_vi": "Vì để quên レシート ở nhà, không được hoàn tiền, nên Minh nói レシートを持ってまた来ます."
       }
     ],
-    "published": false
+    "published": true
   },
   {
     "id": "nghe-n4-michi-mayoi",
@@ -8764,7 +8764,7 @@
         "explain_vi": "Đi bộ mất khoảng 20 phút, xe buýt nhanh hơn (khoảng 5 phút), Minh chọn đi theo hướng dẫn tìm trạm xe buýt."
       }
     ],
-    "published": false
+    "published": true
   },
   {
     "id": "nghe-n4-resutoran-yoyaku",
@@ -8955,7 +8955,7 @@
         "explain_vi": "Tân nói có một người không ăn được thịt, nhân viên đáp rằng có món cá."
       }
     ],
-    "published": false
+    "published": true
   },
   {
     "id": "nghe-n4-sayonara-homestay",
@@ -9169,15 +9169,15 @@
         "explain_vi": "Máy bay 9 giờ sáng là giờ bay; bố chủ nhà nói 六時に家を出よう."
       }
     ],
-    "published": false
+    "published": true
   },
   {
     "id": "nghe-n4-sayonara-kai",
     "level": "N4",
     "sort": 7,
-    "title": "Bàn kế hoạch tiệc chia tay",
-    "title_ja": "さよならパーティーのそうだん",
-    "title_ruby": "さよならパーティーのそうだん",
+    "title": "Bàn kế hoạch tổ chức tiệc",
+    "title_ja": "パーティーのそうだん",
+    "title_ruby": "パーティーのそうだん",
     "topic": "bạn bè",
     "kind": "listening",
     "scene_vi": "Ba người bạn đang bàn một kế hoạch cho tháng sau.",
@@ -9388,7 +9388,7 @@
         "explain_vi": "Quán đồ Ý quá đắt (5000 yên), nên họ chọn いざかや (khoảng 3000 yên)."
       }
     ],
-    "published": false
+    "published": true
   },
   {
     "id": "nghe-n4-shigoto-tanomu",
@@ -9602,7 +9602,7 @@
         "explain_vi": "Minh nói 二時におきゃくさんの会社へ行かなければならない. 'Việc khác' chỉ là lý do tập màu đỏ không được động vào."
       }
     ],
-    "published": false
+    "published": true
   },
   {
     "id": "nghe-n4-shiken-hanashi",
@@ -9804,7 +9804,7 @@
         "explain_vi": "Yuki nói 雨がふったら、駅の近くのカフェでべんきょうしよう. Xem phim là kế hoạch sau khi thi xong."
       }
     ],
-    "published": false
+    "published": true
   },
   {
     "id": "nghe-n4-shukudai-wasure",
@@ -10007,7 +10007,7 @@
         "explain_vi": "Cô nói 今日中にスマホでしゃしんをとって、メールでおくってください."
       }
     ],
-    "published": false
+    "published": true
   },
   {
     "id": "nghe-n4-souji-touban",
@@ -10204,7 +10204,7 @@
         "explain_vi": "Jun định đi mua nhưng Hana nói わたしが買っておくよ."
       }
     ],
-    "published": false
+    "published": true
   },
   {
     "id": "nghe-n4-yama-nobori",
@@ -10401,7 +10401,7 @@
         "explain_vi": "Ken nói 雨ならやめて、来週にするよ."
       }
     ],
-    "published": false
+    "published": true
   },
   {
     "id": "nghe-n5-aisatsu",
@@ -10586,7 +10586,7 @@
         "explain_vi": "Câu cuối: いっしょに きょうしつへ 行きましょう."
       }
     ],
-    "published": false
+    "published": true
   },
   {
     "id": "nghe-n5-byouin-denwa",
@@ -10765,7 +10765,7 @@
         "explain_vi": "Minh hỏi 行っても いいですか về どようびの 十時ごろ, lễ tân đồng ý."
       }
     ],
-    "published": false
+    "published": true
   },
   {
     "id": "nghe-n5-eiga",
@@ -10950,7 +10950,7 @@
         "explain_vi": "Yuki rủ えいがの 前に ひるごはんを たべませんか và Minh đồng ý."
       }
     ],
-    "published": false
+    "published": true
   },
   {
     "id": "nghe-n5-eki-michi",
@@ -11129,7 +11129,7 @@
         "explain_vi": "Ga gần, đi bộ khoảng năm phút (あるいて ごふんぐらい)."
       }
     ],
-    "published": false
+    "published": true
   },
   {
     "id": "nghe-n5-hayakaeru",
@@ -11302,13 +11302,13 @@
         "explain_vi": "Thầy dặn おくすりを のんで、 ゆっくり やすんで ください và Minh đồng ý, nên Minh sẽ nghỉ ngơi."
       }
     ],
-    "published": false
+    "published": true
   },
   {
     "id": "nghe-n5-honya",
     "level": "N5",
     "sort": 12,
-    "title": "Tìm từ điển ở tiệm sách",
+    "title": "Ở tiệm sách",
     "title_ja": "本の みせで",
     "title_ruby": "本[ほん]の みせで",
     "topic": "mua sắm",
@@ -11469,7 +11469,7 @@
         "explain_vi": "Linh nói 小さくて いいですね, rồi これを ください, tức mua quyển nhỏ giá 1.500 yên."
       }
     ],
-    "published": false
+    "published": true
   },
   {
     "id": "nghe-n5-hoteru",
@@ -11515,8 +11515,8 @@
         },
         {
           "speaker": "b",
-          "ja": "はい。 へやは 何かいですか。",
-          "ruby": "はい。 へやは 何[なん]かいですか。",
+          "ja": "はい。 へやは 何がいですか。",
+          "ruby": "はい。 へやは 何[なん]がいですか。",
           "vi": "Vâng. Phòng ở tầng mấy ạ?"
         },
         {
@@ -11591,8 +11591,8 @@
     ],
     "questions": [
       {
-        "prompt_ja": "ミンさんは 何はく とまりますか。",
-        "prompt_ruby": "ミンさんは 何[なん]はく とまりますか。",
+        "prompt_ja": "ミンさんは 何ぱく とまりますか。",
+        "prompt_ruby": "ミンさんは 何[なん]ぱく とまりますか。",
         "prompt_vi": "Minh sẽ ở mấy đêm?",
         "choices": [
           "いっぱく",
@@ -11648,7 +11648,7 @@
         "explain_vi": "Lễ tân nói あちらの 右に あります."
       }
     ],
-    "published": false
+    "published": true
   },
   {
     "id": "nghe-n5-ichiba",
@@ -11839,7 +11839,7 @@
         "explain_vi": "Linh nói それなら、やすいですね sau khi người bán giảm giá khi mua năm quả."
       }
     ],
-    "published": false
+    "published": true
   },
   {
     "id": "nghe-n5-kazoku",
@@ -12016,7 +12016,7 @@
         "explain_vi": "Yuki nói あにが 一人 います, きょうだいは あにだけです."
       }
     ],
-    "published": false
+    "published": true
   },
   {
     "id": "nghe-n5-kippu",
@@ -12183,7 +12183,7 @@
         "explain_vi": "Nhân viên nói 三ばんせんです"
       }
     ],
-    "published": false
+    "published": true
   },
   {
     "id": "nghe-n5-konbini",
@@ -12368,7 +12368,7 @@
         "explain_vi": "Minh từ chối túi (ふくろは いりません) và nói かばんに いれます."
       }
     ],
-    "published": false
+    "published": true
   },
   {
     "id": "nghe-n5-natsuyasumi",
@@ -12540,7 +12540,7 @@
         "explain_vi": "Yuki nói ともだちと 山に のぼります."
       }
     ],
-    "published": false
+    "published": true
   },
   {
     "id": "nghe-n5-pen",
@@ -12707,7 +12707,7 @@
         "explain_vi": "Tarou hỏi bút của Linh đâu, Linh đáp うちに わすれました."
       }
     ],
-    "published": false
+    "published": true
   },
   {
     "id": "nghe-n5-purezento",
@@ -12907,7 +12907,7 @@
         "explain_vi": "Minh nói スカーフは きょねん あげました"
       }
     ],
-    "published": false
+    "published": true
   },
   {
     "id": "nghe-n5-restaurant",
@@ -13109,7 +13109,7 @@
         "explain_vi": "Yuki nói からい りょうりが ちょっと にがてです rồi hỏi ラーメンは からいですか."
       }
     ],
-    "published": false
+    "published": true
   },
   {
     "id": "nghe-n5-shuumatsu",
@@ -13294,7 +13294,7 @@
         "explain_vi": "Yuki đi núi vào Chủ nhật rồi nói でも、ちょっと つかれました."
       }
     ],
-    "published": false
+    "published": true
   },
   {
     "id": "nghe-n5-tenki",
@@ -13423,8 +13423,8 @@
         "explain_vi": "Takashi nói 午後は 雨ですよ."
       },
       {
-        "prompt_ja": "かさを いくつ もって いますか。",
-        "prompt_ruby": "かさを いくつ もって いますか。",
+        "prompt_ja": "たかしさんは かさを いくつ もって いますか。",
+        "prompt_ruby": "たかしさんは かさを いくつ もって いますか。",
         "prompt_vi": "Takashi có mấy cái ô?",
         "choices": [
           "ひとつ",
@@ -13461,7 +13461,7 @@
         "explain_vi": "Minh không có ô, Takashi nói かさを かしましょう và Minh nói かりて いきます, nên Minh sẽ mượn ô."
       }
     ],
-    "published": false
+    "published": true
   },
   {
     "id": "nghe-n5-wasuremono",
@@ -13645,7 +13645,7 @@
         "explain_vi": "Nhân viên bảo あちらの まどぐちで 名前を 書いて ください, nên Minh sẽ viết tên."
       }
     ],
-    "published": false
+    "published": true
   },
   {
     "id": "nghe-n5-yakusoku",
@@ -13836,13 +13836,13 @@
         "explain_vi": "Hai người nói えいがかんの 前で あいましょう."
       }
     ],
-    "published": false
+    "published": true
   },
   {
     "id": "nghe-n5-yuubinkyoku",
     "level": "N5",
     "sort": 8,
-    "title": "Gửi thư về Việt Nam ở bưu điện",
+    "title": "Gửi đồ về Việt Nam ở bưu điện",
     "title_ja": "ゆうびんきょくで",
     "title_ruby": "ゆうびんきょくで",
     "topic": "dịch vụ",
@@ -14027,6 +14027,6 @@
         "explain_vi": "Minh nói ははの たんじょうびが 来月なので、はやい ほうが いいです."
       }
     ],
-    "published": false
+    "published": true
   }
 ]

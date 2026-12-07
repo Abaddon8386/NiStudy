@@ -2,7 +2,7 @@
   "id": "nghe-n5-honya",
   "level": "N5",
   "order": 12,
-  "title": "Tìm từ điển ở tiệm sách",
+  "title": "Ở tiệm sách",
   "title_ja": "本の みせで",
   "title_ruby": "本[ほん]の みせで",
   "topic": "mua sắm",
@@ -60,6 +60,6 @@
       "explain_vi": "Linh nói 小さくて いいですね, rồi これを ください, tức mua quyển nhỏ giá 1.500 yên."
     }
   ],
-  "trang_thai": "nhap",
-  "nguoi_bien_soan": "nháp tự động, chờ tác giả duyệt"
+  "trang_thai": "duyet",
+  "nguoi_bien_soan": "duyệt theo ủy quyền tác giả 07/12/2026, chưa người bản ngữ soát"
 }

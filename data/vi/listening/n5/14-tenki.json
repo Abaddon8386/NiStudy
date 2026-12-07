@@ -42,8 +42,8 @@
       "explain_vi": "Takashi nói 午後は 雨ですよ."
     },
     {
-      "prompt_ja": "かさを いくつ もって いますか。",
-      "prompt_ruby": "かさを いくつ もって いますか。",
+      "prompt_ja": "たかしさんは かさを いくつ もって いますか。",
+      "prompt_ruby": "たかしさんは かさを いくつ もって いますか。",
       "prompt_vi": "Takashi có mấy cái ô?",
       "choices": ["ひとつ", "ふたつ", "みっつ", "もって いない"],
       "choices_vi": ["1 cái", "2 cái", "3 cái", "Không có cái nào"],
@@ -60,6 +60,6 @@
       "explain_vi": "Minh không có ô, Takashi nói かさを かしましょう và Minh nói かりて いきます, nên Minh sẽ mượn ô."
     }
   ],
-  "trang_thai": "nhap",
-  "nguoi_bien_soan": "nháp tự động, chờ tác giả duyệt"
+  "trang_thai": "duyet",
+  "nguoi_bien_soan": "duyệt theo ủy quyền tác giả 07/12/2026, chưa người bản ngữ soát"
 }

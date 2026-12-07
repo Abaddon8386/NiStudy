@@ -2,7 +2,7 @@
   "id": "nghe-n5-yuubinkyoku",
   "level": "N5",
   "order": 8,
-  "title": "Gửi thư về Việt Nam ở bưu điện",
+  "title": "Gửi đồ về Việt Nam ở bưu điện",
   "title_ja": "ゆうびんきょくで",
   "title_ruby": "ゆうびんきょくで",
   "topic": "dịch vụ",
@@ -64,6 +64,6 @@
       "explain_vi": "Minh nói ははの たんじょうびが 来月なので、はやい ほうが いいです."
     }
   ],
-  "trang_thai": "nhap",
-  "nguoi_bien_soan": "nháp tự động, chờ tác giả duyệt"
+  "trang_thai": "duyet",
+  "nguoi_bien_soan": "duyệt theo ủy quyền tác giả 07/12/2026, chưa người bản ngữ soát"
 }

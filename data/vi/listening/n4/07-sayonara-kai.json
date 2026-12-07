@@ -2,9 +2,9 @@
   "id": "nghe-n4-sayonara-kai",
   "level": "N4",
   "order": 7,
-  "title": "Bàn kế hoạch tiệc chia tay",
-  "title_ja": "さよならパーティーのそうだん",
-  "title_ruby": "さよならパーティーのそうだん",
+  "title": "Bàn kế hoạch tổ chức tiệc",
+  "title_ja": "パーティーのそうだん",
+  "title_ruby": "パーティーのそうだん",
   "topic": "bạn bè",
   "scene_vi": "Ba người bạn đang bàn một kế hoạch cho tháng sau.",
   "speakers": [
@@ -69,6 +69,6 @@
       "explain_vi": "Quán đồ Ý quá đắt (5000 yên), nên họ chọn いざかや (khoảng 3000 yên)."
     }
   ],
-  "trang_thai": "nhap",
-  "nguoi_bien_soan": "nháp tự động, chờ tác giả duyệt"
+  "trang_thai": "duyet",
+  "nguoi_bien_soan": "duyệt theo ủy quyền tác giả 07/12/2026, chưa người bản ngữ soát"
 }

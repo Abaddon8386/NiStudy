@@ -16,7 +16,7 @@
       { "speaker": "a", "ja": "いらっしゃいませ。", "ruby": "いらっしゃいませ。", "vi": "Xin mời quý khách." },
       { "speaker": "b", "ja": "こんばんは。 よやくした ミンです。", "ruby": "こんばんは。 よやくした ミンです。", "vi": "Chào buổi tối. Tôi là Minh, đã đặt phòng." },
       { "speaker": "a", "ja": "ミンさんですね。 にはくの よやくですね。", "ruby": "ミンさんですね。 にはくの よやくですね。", "vi": "Anh Minh phải không. Anh đặt hai đêm nhỉ." },
-      { "speaker": "b", "ja": "はい。 へやは 何かいですか。", "ruby": "はい。 へやは 何[なん]かいですか。", "vi": "Vâng. Phòng ở tầng mấy ạ?" },
+      { "speaker": "b", "ja": "はい。 へやは 何がいですか。", "ruby": "はい。 へやは 何[なん]がいですか。", "vi": "Vâng. Phòng ở tầng mấy ạ?" },
       { "speaker": "a", "ja": "五かいです。", "ruby": "五[ご]かいです。", "vi": "Tầng năm ạ." },
       { "speaker": "b", "ja": "あさごはんは 何時からですか。", "ruby": "あさごはんは 何時[なんじ]からですか。", "vi": "Bữa sáng từ mấy giờ ạ?" },
       { "speaker": "a", "ja": "六時半から 九時までです。", "ruby": "六時半[ろくじはん]から 九時[くじ]までです。", "vi": "Từ sáu giờ rưỡi đến chín giờ ạ." },
@@ -35,8 +35,8 @@
   ],
   "questions": [
     {
-      "prompt_ja": "ミンさんは 何はく とまりますか。",
-      "prompt_ruby": "ミンさんは 何[なん]はく とまりますか。",
+      "prompt_ja": "ミンさんは 何ぱく とまりますか。",
+      "prompt_ruby": "ミンさんは 何[なん]ぱく とまりますか。",
       "prompt_vi": "Minh sẽ ở mấy đêm?",
       "choices": ["いっぱく", "にはく", "さんぱく", "よんはく"],
       "choices_vi": ["1 đêm", "2 đêm", "3 đêm", "4 đêm"],
@@ -62,6 +62,6 @@
       "explain_vi": "Lễ tân nói あちらの 右に あります."
     }
   ],
-  "trang_thai": "nhap",
-  "nguoi_bien_soan": "nháp tự động, chờ tác giả duyệt"
+  "trang_thai": "duyet",
+  "nguoi_bien_soan": "duyệt theo ủy quyền tác giả 07/12/2026, chưa người bản ngữ soát"
 }
