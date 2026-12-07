@@ -91,7 +91,7 @@ Hai project Supabase cloud (ADR-0007):
 | `nihongo-prod` | Người dùng thật, chỉ ra mắt từ giai đoạn 7 |
 
 - Không Docker, không Supabase local.
-- Migration viết bằng SQL trong `supabase/migrations/`. Áp dụng bằng Supabase CLI: `supabase link` (trỏ tới project) rồi `supabase db push`. Quy trình: push lên `nihongo-dev`, kiểm thử, sau đó push lên `nihongo-prod`.
+- Migration viết bằng SQL trong `supabase/migrations/`. Dự kiến ban đầu áp bằng Supabase CLI (`supabase link` rồi `supabase db push`); thực tế từ sprint 1 áp tay bằng SQL editor của dashboard vì máy không cài Supabase chạy cục bộ. Quy trình: áp lên `nihongo-dev`, kiểm thử (CI chạy mọi migration và `supabase/tests/*.sql` trên Supabase local, workflow `sql-tests.yml`), sau đó áp lên `nihongo-prod` theo `docs/10-prod-setup.md`.
 - Vercel có hai nhóm biến môi trường: Preview/Development trỏ `nihongo-dev`, Production trỏ `nihongo-prod`.
 
 ### 3.1 Biến môi trường
