@@ -6,9 +6,9 @@ Kanji có kèm âm Hán Việt, vì người Việt có sẵn âm này để nh�
 
 ## Trạng thái
 
-- Bản 0.9, chưa ra mắt chính thức (1.0 dành cho ra mắt). Xem [CHANGELOG.md](CHANGELOG.md).
+- Bản 0.10, chưa ra mắt chính thức (1.0 dành cho ra mắt). Xem [CHANGELOG.md](CHANGELOG.md).
 - Bản thử: https://nihongo-one-red.vercel.app
-- Nội dung học (nghĩa tiếng Việt, ngữ pháp, bài đọc, bài nghe, kịch bản kaiwa) là bản NHÁP, chưa được duyệt và cần người bản ngữ soát. Có thể sai. Đừng dùng làm nguồn duy nhất để ôn thi.
+- Nội dung học (nghĩa tiếng Việt, ngữ pháp, bài đọc, bài nghe, kịch bản kaiwa) N5–N4 đã được duyệt theo ủy quyền của tác giả (07–08/12/2026) qua nhiều lượt rà soát, nhưng chưa có người bản ngữ soát. Có thể sai. Đừng dùng làm nguồn duy nhất để ôn thi.
 - Nhiều thứ chưa thử trên máy thật: giọng đọc, ghi âm, cài PWA, Safari iOS, Android, trình đọc màn hình.
 
 ## Tính năng hiện có
@@ -81,7 +81,7 @@ Yêu cầu: Node 20.9 trở lên. Không cần cài pnpm toàn cục: dùng core
    corepack pnpm@12.17.0 data:import
    ```
 
-   `data/build/` là bản đã build, chỉ gồm mục đã duyệt. Bản nháp nằm trong `data/vi/`; dựng lại bằng `data:build` (cần tải nguồn JMdict, KANJIDIC2, danh sách tanos; xem `scripts/data/` và [data/LICENSE.md](data/LICENSE.md)), kiểm bằng `data:check`.
+   `data/build/` là bản đã build, chứa toàn bộ nội dung N5–N4 đã duyệt (không còn bản nháp). Nội dung tự soạn nằm trong `data/vi/`; dựng lại bằng `data:build` (cần tải nguồn JMdict, KANJIDIC2, danh sách tanos; xem `scripts/data/` và [data/LICENSE.md](data/LICENSE.md)), kiểm bằng `data:check`.
 
 5. Các lệnh thường dùng:
 

@@ -2,7 +2,7 @@
 
 Tài liệu này ghi các mốc phiên bản của NiStudy. Trước 07/12/2026 sản phẩm có tên làm việc là Nihongo. Các bản 0.x là trước ngày ra mắt; bản 1.0 dành cho ra mắt ở giai đoạn 7 của `docs/00-plan.md`. Mỗi mốc ứng với một thẻ (tag) đặt ở commit cuối của mốc.
 
-Lưu ý quan trọng: nội dung học (nghĩa tiếng Việt, ngữ pháp, bài đọc, bài nghe, kịch bản kaiwa) vẫn là bản NHÁP, chờ tác giả duyệt qua `/dev/duyet` và chờ người bản ngữ soát. Chưa có mục nào được duyệt (0/1164 tại 01/12/2026).
+Lưu ý quan trọng: từ mốc 0.10 (08/12/2026), toàn bộ nội dung học N5–N4 đã chuyển sang trạng thái đã duyệt: kana 208, kanji 245, từ vựng 1297 (N5 668, N4 629), ngữ pháp 141 điểm (N5 69, N4 72), 40 bài đọc, 40 bài nghe, 30 kịch bản kaiwa. Mỗi mục ghi "duyệt theo ủy quyền tác giả 07/12/2026, chưa người bản ngữ soát": tác giả ủy quyền cho quy trình soát (nhiều lượt rà soát độc lập, rồi người điều phối soát lại và sửa). Chưa có người bản ngữ soát, nên nội dung vẫn có thể sai. Các mốc 0.1–0.9 vẫn là bản nháp.
 
 Mã trong ngoặc là mã commit ngắn. Nguồn: lịch sử commit và nhật ký làm việc của dự án.
 
@@ -10,8 +10,26 @@ Mã trong ngoặc là mã commit ngắn. Nguồn: lịch sử commit và nhật 
 
 ## [Chưa phát hành]
 
+---
+
+## [0.10] - 2026-12-08
+
+Đổi tên NiStudy, chuẩn bị beta, rà soát chất lượng và duyệt toàn bộ nội dung N5–N4.
+
 ### Thêm
 - Bản nháp case study `docs/06-case-study.md` (bb1a442) và ảnh minh họa (b0bd518).
+- Tài liệu chuẩn bị public: tag phiên bản, README, ghi nguồn font OFL trên `/nguon-du-lieu` (632c490, 9ba5ad3, e5a3278).
+- Bộ chuẩn bị beta `docs/07-beta.md` và ghi chú "Bản thử" trên trang chính, người thử có thể ẩn (e6dccf1). Mẫu issue góp ý tự gắn nhãn `beta` (96dadc3).
+- Mẫu email xác nhận và đặt lại mật khẩu `supabase/templates/`, so sánh SMTP ở `docs/08-email.md` (f02c9e7).
+- Dependabot và checklist bảo mật GitHub `docs/09-github-security.md` (53f201f).
+- Hướng dẫn dựng Supabase production `docs/10-prod-setup.md`.
+- CI chạy các SQL test trên Supabase CLI local, workflow `sql-tests.yml` (4c8050b, 0989974).
+- Chữ ký đề cho thi thử: tải lại không phát lại nhầm đề cũ (1b8fdb4).
+- Nội dung đã duyệt, gom theo nhóm (duyệt theo ủy quyền tác giả 07/12/2026, chưa người bản ngữ soát):
+  - Kanji và từ vựng N5, kanji và từ vựng N4 (c755065, 765cf5d, c7dcbd3).
+  - Ngữ pháp N5 và N4 (6f2e441, 68b684a).
+  - Bài đọc, bài nghe, kịch bản kaiwa (855524a, 17a6184, a455167).
+  - `data/build/` nay chứa toàn bộ nội dung, không còn bản nháp.
 - Vercel Web Analytics không cookie, chỉ ở production, bỏ query/hash và bỏ các đường dẫn `/dev`, `/api`, `/auth/`. Chính sách riêng tư thêm mục thống kê, hiệu lực 06/12/2026 (2a9e540).
 - Báo lỗi Sentry tùy chọn: chỉ bật khi có DSN, nạp SDK muộn sau khi trang tải, làm sạch URL/email/cookie trước khi gửi. Production chưa bật (ad15997).
 - Trang lỗi chung, trang lỗi trong app (báo lượt ôn chưa gửi vẫn giữ), trang lỗi toàn cục và trang 404 tiếng Việt (1d6ec9a).
@@ -19,6 +37,24 @@ Mã trong ngoặc là mã commit ngắn. Nguồn: lịch sử commit và nhật 
 
 ### Sửa
 - Đổi tên hiển thị sang NiStudy, mô tả sản phẩm mới (a8c2d8d).
+- Ghi chú "Bản thử" và điều khoản nay nói nội dung chưa được người bản ngữ soát, thay cho "đang soạn".
+- Lượt ôn có `reviewed_at` ở tương lai bị kẹp về giờ máy chủ; outbox báo lượt bị từ chối; phiên ôn chờ outbox tối đa 3 giây (1b8fdb4, ab98fde). Chấm điểm, outbox và đăng xuất bền hơn (ab98fde).
+- Rà soát giao diện: các chỉnh nhỏ về bố cục, nhãn, nút (3e81bc3, 39f3c75).
+- Link trong email mở trang trung gian, chỉ xác nhận khi bấm nút, tránh trình quét link làm mất token (0a4cb22).
+- Sửa nội dung trong quá trình duyệt:
+  - Ghép nhầm JMdict: はし thành 箸, 明い thành 明るい, 終る thành 終わる, うかがう thành 伺う, もっとも thành 最も, và 9 từ okurigana cũ ở N4.
+  - Thay lựa chọn nhiễu cũng đúng trong bài tập ngữ pháp (N5 7 chỗ, N4 32 chỗ).
+  - Sửa cách đọc máy phát ở bài nghe n5/18 (何階 なんがい, 何泊 なんぱく); 4 tiêu đề bài nghe lộ đáp án.
+  - 6 lựa chọn kaiwa "sai" thực ra chấp nhận được; bỏ 34 nhãn lỗi "(sai …)" trong bản dịch lựa chọn kaiwa vì lộ đáp án khi bật Dịch (197e77a).
+
+### Bảo mật
+- Header bảo mật cho production (1b8fdb4).
+- Người dùng chỉ đọc được thẻ đã published; import gỡ thẻ bị rút khỏi bản build (d44a08f, migration `20261207000002`).
+- Cập nhật `cross-spawn` 7.1.2 (ca07ee6), gộp cập nhật actions (f721026), ghim `zod`, `glob`, `minimatch` bằng `overrides` để đóng 7 cảnh báo Dependabot (ed6c326).
+
+### Hạn chế của mốc
+- Migration `20261207000001` (kẹp giờ ôn) và `20261207000002` (ẩn nội dung chưa published) chưa áp lên Supabase dev; tác giả tự áp.
+- Chưa người bản ngữ soát nội dung; chưa cấu hình SMTP riêng; chưa có `nihongo-prod`.
 
 ---
 

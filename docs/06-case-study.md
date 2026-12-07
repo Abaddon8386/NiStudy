@@ -32,7 +32,7 @@ Giới hạn: ba ý trên là giả định, chưa qua phỏng vấn hay khảo 
 
 Câu hỏi đầu tiên là có đủ dữ liệu hợp pháp để làm app không. Kết quả kiểm chứng ngày 17–18/11/2026 (`docs/01-vision.md`, mục 10):
 
-- **JMdict không có nghĩa tiếng Việt.** Nghĩa tiếng Việt của kanji và từ vựng phải tự biên soạn. Mọi nghĩa là bản nháp cho đến khi tác giả duyệt.
+- **JMdict không có nghĩa tiếng Việt.** Nghĩa tiếng Việt của kanji và từ vựng phải tự biên soạn. Nghĩa tự soạn được duyệt theo ủy quyền của tác giả (07/12/2026) sau nhiều lượt rà soát; chưa có người bản ngữ soát.
 - **KANJIDIC2 có âm Hán Việt** (thẻ `r_type="vietnam"`). Trường JLPT của nó theo 4 cấp cũ trước 2010, nên không dùng.
 - **Danh sách theo cấp lấy từ tanos.co.uk** (Jonathan Waller, CC BY). Tên miền gốc không truy cập được lúc kiểm, nên dữ liệu lấy qua một repo mirror và ghi rõ ngày tải.
 
@@ -88,7 +88,7 @@ Next.js (App Router) + TypeScript + Tailwind, Supabase bản cloud (Auth, Postgr
 
 ### Pipeline nội dung
 
-Script `scripts/data/` build dữ liệu từ JMdict, KANJIDIC2 và danh sách tanos, rồi kiểm và import ([ADR-0005](adr/0005-pipeline-du-lieu-giay-phep.md)). Bản build chỉ đưa lên production những mục đã duyệt (`trang_thai=duyet`).
+Script `scripts/data/` build dữ liệu từ JMdict, KANJIDIC2 và danh sách tanos, rồi kiểm và import ([ADR-0005](adr/0005-pipeline-du-lieu-giay-phep.md)). Bản build chỉ đưa lên production những mục đã duyệt (`trang_thai=duyet`); từ 08/12/2026 mọi nội dung N5–N4 đều đã duyệt.
 
 ## 6. Kết quả
 
@@ -121,10 +121,10 @@ Script `scripts/data/` build dữ liệu từ JMdict, KANJIDIC2 và danh sách t
 
 ### Chưa làm hoặc chưa kiểm
 
-- **Nội dung còn là bản nháp.** Không mục nào được duyệt (0/1164 mục ở thời điểm 01/12/2026, chưa tính 629 từ N4 soạn sau đó). Chưa có người bản ngữ soát.
+- **Nội dung đã duyệt theo ủy quyền, chưa người bản ngữ soát.** Từ 07–08/12/2026 toàn bộ nội dung N5–N4 đã được duyệt sau nhiều lượt rà soát độc lập rồi soát lại và sửa; quá trình đó bắt được lỗi như ghép nhầm JMdict, lựa chọn nhiễu cũng đúng, tiêu đề bài nghe lộ đáp án. Chưa có người bản ngữ soát nên nội dung vẫn có thể sai.
 - **Chưa thử trên máy thật:** giọng đọc, ghi âm (Safari iOS), cài PWA, mở app offline với phiên thật, trình đọc màn hình, Safari, Firefox, Android. Mục 6.2 của [`05-test-plan.md`](05-test-plan.md) liệt kê 16 việc kiểm tay trên máy thật; chỉ việc 3 (đăng nhập Google trên máy tính) và một phần việc 13 đã làm.
 - **Chưa thử email thật** (chưa có SMTP riêng) và chưa xóa thật một tài khoản Google.
-- **E2E dùng RPC giả.** Giao ước với Supabase thật được kiểm bằng 8 file SQL chạy tay trên project dev, không nằm trong CI.
+- **E2E dùng RPC giả.** Giao ước với Supabase thật được kiểm bằng 9 file SQL; từ 07/12/2026 chúng chạy trong CI trên Supabase local (workflow `sql-tests.yml`).
 - **Chưa có project prod, chưa cài Sentry**, chưa kiểm cấu hình rate limit của Supabase.
 - **LCP trong app trượt 2,5 s.** Đo local (CPU chậm 4 lần, RTT 150 ms): trang chính 3164–3468 ms, phiên ôn 3712–3740 ms. Chưa đo production sau đăng nhập, chưa đo điện thoại thật. Lý do ở mục 7.
 - NFR-03 đo trên CPU giả lập và dữ liệu giả, chưa đo điện thoại thật.
