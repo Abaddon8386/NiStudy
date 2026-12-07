@@ -1,0 +1,25 @@
+version: 2
+updates:
+  # Cập nhật phiên bản action trong workflow (mục đích: lên bản chạy Node mới).
+  - package-ecosystem: "github-actions"
+    directory: "/"
+    schedule:
+      interval: "weekly"
+    open-pull-requests-limit: 2
+    groups:
+      actions:
+        patterns:
+          - "*"
+    commit-message:
+      prefix: "ci"
+
+  # npm (pnpm dùng ecosystem này, pnpm-lock.yaml được hỗ trợ). Không cập nhật phiên bản
+  # thường lệ: limit 0 tắt PR version updates; PR cập nhật bảo mật (Dependabot security
+  # updates) có giới hạn riêng nên vẫn chạy khi bật trong Settings.
+  - package-ecosystem: "npm"
+    directory: "/"
+    schedule:
+      interval: "weekly"
+    open-pull-requests-limit: 0
+    commit-message:
+      prefix: "chore(deps)"

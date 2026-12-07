@@ -28,3 +28,5 @@ Ngoài phạm vi:
 ## Cam kết
 
 Đây là dự án cá nhân, chưa ra mắt chính thức. Không có chương trình thưởng (bug bounty) và không có cam kết thời gian phản hồi.
+
+Các bước bật tính năng bảo mật trên GitHub cho repo: xem `docs/09-github-security.md`.
