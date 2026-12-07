@@ -36,6 +36,6 @@
       { "ja": "わかりました。じゃあ、タクシーで行きます。", "ruby": "わかりました。じゃあ、タクシーで行[い]きます。", "vi": "Tôi hiểu rồi. Vậy tôi đi taxi.", "correct": false, "feedback_vi": "Lạc ý: người kia vừa chỉ cách đi xe buýt, bạn không cần đổi sang taxi." }
     ] }
   ],
-  "trang_thai": "nhap",
-  "nguoi_bien_soan": "nháp tự động, chờ tác giả duyệt"
+  "trang_thai": "duyet",
+  "nguoi_bien_soan": "duyệt theo ủy quyền tác giả 07/12/2026, chưa người bản ngữ soát"
 }

@@ -37,6 +37,6 @@
       { "ja": "はい、また 九月に あいません。", "ruby": "はい、また 九月[くがつ]に あいません。", "vi": "Vâng, tháng 9 không gặp.", "correct": false, "feedback_vi": "Mâu thuẫn: はい mà lại phủ định." }
     ] }
   ],
-  "trang_thai": "nhap",
-  "nguoi_bien_soan": "nháp tự động, chờ tác giả duyệt"
+  "trang_thai": "duyet",
+  "nguoi_bien_soan": "duyệt theo ủy quyền tác giả 07/12/2026, chưa người bản ngữ soát"
 }

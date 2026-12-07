@@ -20,14 +20,14 @@
     ] },
     { "speaker": "p", "ja": "へえ、いいね。どんな仕事がしたいの？", "ruby": "へえ、いいね。どんな仕事[しごと]がしたいの？", "vi": "Ồ, hay đấy. Cậu muốn làm công việc kiểu gì?" },
     { "speaker": "u", "options": [
-      { "ja": "コンピューターの仕事がしてみたいんだ。", "ruby": "コンピューターの仕事[しごと]がしてみたいんだ。", "vi": "Tớ muốn thử làm công việc về máy tính.", "correct": true, "feedback_vi": "Đúng: ～てみたい là muốn thử, và 仕事がしたい dùng が với たい." },
+      { "ja": "コンピューターの仕事をしてみたいんだ。", "ruby": "コンピューターの仕事[しごと]をしてみたいんだ。", "vi": "Tớ muốn thử làm công việc về máy tính.", "correct": true, "feedback_vi": "Đúng: ～てみたい là muốn thử làm; 仕事をしてみたい là muốn thử làm công việc đó." },
       { "ja": "コンピューターの仕事にしてみたいんだ。", "ruby": "コンピューターの仕事[しごと]にしてみたいんだ。", "vi": "Tớ muốn thử biến nó thành công việc máy tính.", "correct": false, "feedback_vi": "仕事にする nghĩa là 'biến thành nghề', không trả lời câu hỏi muốn làm công việc kiểu gì. Nên nói 仕事がしたい / 仕事をしてみたい." },
       { "ja": "コンピューターの仕事がしてみたがっているんだ。", "ruby": "コンピューターの仕事[しごと]がしてみたがっているんだ。", "vi": "Tớ đang muốn thử làm công việc máy tính (dùng sai ngôi).", "correct": false, "feedback_vi": "～たがる dùng cho người thứ ba. Nói mong muốn của chính mình dùng ～たい." }
     ] },
     { "speaker": "p", "ja": "ふうん。でも、日本ではたらくには、日本語のテストにごうかくしなくちゃいけないよね。", "ruby": "ふうん。でも、日本[にほん]ではたらくには、日本語[にほんご]のテストにごうかくしなくちゃいけないよね。", "vi": "Ừm. Nhưng muốn làm việc ở Nhật thì phải đậu bài thi tiếng Nhật nhỉ." },
     { "speaker": "u", "options": [
       { "ja": "うん。だから、今、毎日べんきょうしているよ。", "ruby": "うん。だから、今[いま]、毎日[まいにち]べんきょうしているよ。", "vi": "Ừ. Nên bây giờ ngày nào tớ cũng học.", "correct": true, "feedback_vi": "Đúng: ～ている diễn tả việc đang làm đều đặn." },
-      { "ja": "うん。だから、毎日べんきょうしたよ。", "ruby": "うん。だから、毎日[まいにち]べんきょうしたよ。", "vi": "Ừ. Nên ngày nào tớ cũng đã học.", "correct": false, "feedback_vi": "Dùng quá khứ nghe như đã thi xong. Việc đang làm đều đặn nên dùng ～ている." },
+      { "ja": "うん。だから、毎日ゲームをしているよ。", "ruby": "うん。だから、毎日[まいにち]ゲームをしているよ。", "vi": "Ừ. Nên ngày nào tớ cũng chơi game.", "correct": false, "feedback_vi": "Lạc ý: đang nói về việc phải đậu kỳ thi tiếng Nhật để làm việc ở Nhật, nên chơi game mỗi ngày không nối với \"だから\"." },
       { "ja": "うん。だから、毎日べんきょうしなくてもいいよ。", "ruby": "うん。だから、毎日[まいにち]べんきょうしなくてもいいよ。", "vi": "Ừ. Nên không cần học hằng ngày cũng được.", "correct": false, "feedback_vi": "Ngược nghĩa: vì phải thi nên cần học, không phải 'không cần'." }
     ] },
     { "speaker": "p", "ja": "えらいね。わたしもおうえんするよ。がんばってね！", "ruby": "えらいね。わたしもおうえんするよ。がんばってね！", "vi": "Giỏi quá. Tớ cũng cổ vũ cậu. Cố lên nhé!" },
@@ -37,6 +37,6 @@
       { "ja": "ありがとう。ごうかくするのに、いっしょにごはんを食べに行こうね。", "ruby": "ありがとう。ごうかくするのに、いっしょにごはんを食[た]べに行[い]こうね。", "vi": "Cảm ơn. Mặc dù đậu, mình cùng đi ăn nhé.", "correct": false, "feedback_vi": "のに diễn tả điều trái kỳ vọng. Muốn nói 'nếu đậu' phải dùng ～たら." }
     ] }
   ],
-  "trang_thai": "nhap",
-  "nguoi_bien_soan": "nháp tự động, chờ tác giả duyệt"
+  "trang_thai": "duyet",
+  "nguoi_bien_soan": "duyệt theo ủy quyền tác giả 07/12/2026, chưa người bản ngữ soát"
 }

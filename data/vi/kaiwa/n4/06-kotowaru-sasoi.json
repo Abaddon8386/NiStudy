@@ -31,6 +31,6 @@
       { "ja": "うん、二時に会おうと思います。駅へは行きません。", "ruby": "うん、二時[にじ]に会[あ]おうと思[おも]います。駅[えき]へは行[い]きません。", "vi": "Ừ, tôi định gặp lúc 2 giờ. Tôi sẽ không đến ga.", "correct": false, "feedback_vi": "Lạc ý: nói không đến ga, mâu thuẫn với lời hẹn." }
     ] }
   ],
-  "trang_thai": "nhap",
-  "nguoi_bien_soan": "nháp tự động, chờ tác giả duyệt"
+  "trang_thai": "duyet",
+  "nguoi_bien_soan": "duyệt theo ủy quyền tác giả 07/12/2026, chưa người bản ngữ soát"
 }

@@ -38,6 +38,6 @@
     ] },
     { "speaker": "p", "ja": "かしこまりました。明日、七時半にお待ちしております。", "ruby": "かしこまりました。明日[あした]、七時半[しちじはん]にお待[ま]ちしております。", "vi": "Vâng ạ. Chúng tôi xin chờ quý khách lúc 7 giờ rưỡi ngày mai." }
   ],
-  "trang_thai": "nhap",
-  "nguoi_bien_soan": "nháp tự động, chờ tác giả duyệt"
+  "trang_thai": "duyet",
+  "nguoi_bien_soan": "duyệt theo ủy quyền tác giả 07/12/2026, chưa người bản ngữ soát"
 }

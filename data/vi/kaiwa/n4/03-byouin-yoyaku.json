@@ -38,6 +38,6 @@
     ] },
     { "speaker": "p", "ja": "ミンさんですね。では、明日の午後三時にお待ちしています。", "ruby": "ミンさんですね。では、明日[あした]の午後[ごご]三時[さんじ]にお待[ま]ちしています。", "vi": "Anh Minh nhỉ. Vậy 3 giờ chiều mai chúng tôi đợi anh." }
   ],
-  "trang_thai": "nhap",
-  "nguoi_bien_soan": "nháp tự động, chờ tác giả duyệt"
+  "trang_thai": "duyet",
+  "nguoi_bien_soan": "duyệt theo ủy quyền tác giả 07/12/2026, chưa người bản ngữ soát"
 }

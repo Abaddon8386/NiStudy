@@ -37,6 +37,6 @@
       { "ja": "はい、うちにいてあげます。", "ruby": "はい、うちにいてあげます。", "vi": "Vâng, tôi sẽ ở nhà cho ông.", "correct": false, "feedback_vi": "～てあげる như ban ơn, không hợp với chủ nhà." }
     ] }
   ],
-  "trang_thai": "nhap",
-  "nguoi_bien_soan": "nháp tự động, chờ tác giả duyệt"
+  "trang_thai": "duyet",
+  "nguoi_bien_soan": "duyệt theo ủy quyền tác giả 07/12/2026, chưa người bản ngữ soát"
 }

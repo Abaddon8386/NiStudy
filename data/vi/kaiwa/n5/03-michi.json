@@ -14,7 +14,7 @@
   "turns": [
     { "speaker": "p", "ja": "はい、なんですか。", "ruby": "はい、なんですか。", "vi": "Vâng, có chuyện gì ạ?" },
     { "speaker": "u", "options": [
-      { "ja": "すみません、えきが どこですか。", "ruby": "すみません、えきが どこですか。", "vi": "Xin lỗi, ga (là) ở đâu? (sai trợ từ)", "correct": false, "feedback_vi": "Hỏi vị trí thường dùng は: えきは どこですか." },
+      { "ja": "すみません、えきを どこですか。", "ruby": "すみません、えきを どこですか。", "vi": "Xin lỗi, ga (sai trợ từ) ở đâu?", "correct": false, "feedback_vi": "Hỏi vị trí dùng は: えきは どこですか. を không đi với どこですか." },
       { "ja": "すみません、えきは なんですか。", "ruby": "すみません、えきは なんですか。", "vi": "Xin lỗi, ga là cái gì?", "correct": false, "feedback_vi": "なん hỏi 'cái gì'. Hỏi nơi chốn phải dùng どこ." },
       { "ja": "すみません、えきは どこですか。", "ruby": "すみません、えきは どこですか。", "vi": "Xin lỗi, ga ở đâu ạ?", "correct": true, "feedback_vi": "Đúng: すみません để gọi người lạ, N は どこですか để hỏi vị trí." }
     ] },
@@ -26,7 +26,7 @@
     ] },
     { "speaker": "p", "ja": "はい。まがると、えきが ありますよ。", "ruby": "はい。まがると、えきが ありますよ。", "vi": "Vâng. Rẽ xong là có ga đấy." },
     { "speaker": "u", "options": [
-      { "ja": "えきまで なんじかん ですか。", "ruby": "えきまで なんじかん ですか。", "vi": "Đến ga là mấy tiếng?", "correct": false, "feedback_vi": "なんじかん hỏi tổng số giờ, nghe lạ với quãng đường ngắn. Hỏi thời gian: どのくらい かかりますか." },
+      { "ja": "えきまで なんにん ですか。", "ruby": "えきまで なんにん ですか。", "vi": "Đến ga là mấy người?", "correct": false, "feedback_vi": "なんにん hỏi số người. Hỏi khoảng thời gian dùng どのくらい かかりますか." },
       { "ja": "えきまで あるいて どのくらい かかりますか。", "ruby": "えきまで あるいて どのくらい かかりますか。", "vi": "Đi bộ đến ga mất khoảng bao lâu?", "correct": true, "feedback_vi": "Đúng: どのくらい かかりますか để hỏi thời gian." },
       { "ja": "えきまで 何時ですか。", "ruby": "えきまで 何時[なんじ]ですか。", "vi": "Đến ga là mấy giờ?", "correct": false, "feedback_vi": "何時 hỏi giờ trên đồng hồ, không phải khoảng thời gian." }
     ] },
@@ -37,6 +37,6 @@
       { "ja": "わかりました。どうも ありがとうございました。", "ruby": "わかりました。どうも ありがとうございました。", "vi": "Tôi hiểu rồi. Cảm ơn bạn nhiều.", "correct": true, "feedback_vi": "Đúng: lịch sự với người lạ, báo đã hiểu rồi cảm ơn." }
     ] }
   ],
-  "trang_thai": "nhap",
-  "nguoi_bien_soan": "nháp tự động, chờ tác giả duyệt"
+  "trang_thai": "duyet",
+  "nguoi_bien_soan": "duyệt theo ủy quyền tác giả 07/12/2026, chưa người bản ngữ soát"
 }

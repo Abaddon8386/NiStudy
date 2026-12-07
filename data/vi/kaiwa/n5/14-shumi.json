@@ -37,6 +37,6 @@
       { "ja": "はい、ぜひ 行きましょう。", "ruby": "はい、ぜひ 行[い]きましょう。", "vi": "Vâng, nhất định cùng đi nhé.", "correct": true, "feedback_vi": "Đúng: đáp ましょう bằng ましょう." }
     ] }
   ],
-  "trang_thai": "nhap",
-  "nguoi_bien_soan": "nháp tự động, chờ tác giả duyệt"
+  "trang_thai": "duyet",
+  "nguoi_bien_soan": "duyệt theo ủy quyền tác giả 07/12/2026, chưa người bản ngữ soát"
 }

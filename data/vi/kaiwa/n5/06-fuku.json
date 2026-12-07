@@ -33,10 +33,10 @@
     { "speaker": "p", "ja": "はい、どうぞ。これは どうですか。", "ruby": "はい、どうぞ。これは どうですか。", "vi": "Của bạn đây. Cái này thì sao?" },
     { "speaker": "u", "options": [
       { "ja": "いいね。これ ちょうだい。", "ruby": "いいね。これ ちょうだい。", "vi": "Được đấy. Cho mình cái này.", "correct": false, "feedback_vi": "Quá thân mật với nhân viên. Dùng いいですね。これを ください." },
-      { "ja": "いいですね。これは ください。", "ruby": "いいですね。これは ください。", "vi": "Hay đấy. Cái này thì cho tôi.", "correct": false, "feedback_vi": "Chốt mua món này: これを ください." },
+      { "ja": "いいですね。これに ください。", "ruby": "いいですね。これに ください。", "vi": "Hay đấy. Cái này (sai trợ từ) cho tôi.", "correct": false, "feedback_vi": "Món cần mua đi với を: これを ください. に không dùng ở đây." },
       { "ja": "いいですね。これを ください。", "ruby": "いいですね。これを ください。", "vi": "Hay đấy. Cho tôi cái này.", "correct": true, "feedback_vi": "Đúng: lịch sự và là cách mua hàng chuẩn." }
     ] }
   ],
-  "trang_thai": "nhap",
-  "nguoi_bien_soan": "nháp tự động, chờ tác giả duyệt"
+  "trang_thai": "duyet",
+  "nguoi_bien_soan": "duyệt theo ủy quyền tác giả 07/12/2026, chưa người bản ngữ soát"
 }

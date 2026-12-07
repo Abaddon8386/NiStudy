@@ -27,11 +27,11 @@
     { "speaker": "p", "ja": "六百四十円の おつりです。ごばんせんから でます。", "ruby": "六百四十[ろっぴゃくよんじゅう]円[えん]の おつりです。ごばんせんから でます。", "vi": "Tiền thối 640 yên. Tàu chạy từ sân ga số 5." },
     { "speaker": "u", "options": [
       { "ja": "すみません、ごばんせんは いつですか。", "ruby": "すみません、ごばんせんは いつですか。", "vi": "Xin lỗi, sân ga số 5 là khi nào?", "correct": false, "feedback_vi": "いつ hỏi thời điểm. Hỏi vị trí dùng どこ." },
-      { "ja": "すみません、ごばんせんが どこですか。", "ruby": "すみません、ごばんせんが どこですか。", "vi": "Sân ga số 5 (sai trợ từ) ở đâu?", "correct": false, "feedback_vi": "Hỏi vị trí thường dùng N は どこですか." },
+      { "ja": "すみません、ごばんせんを どこですか。", "ruby": "すみません、ごばんせんを どこですか。", "vi": "Xin lỗi, sân ga số 5 (sai trợ từ) ở đâu?", "correct": false, "feedback_vi": "Hỏi vị trí dùng N は どこですか; を không đi với どこですか." },
       { "ja": "すみません、ごばんせんは どこですか。", "ruby": "すみません、ごばんせんは どこですか。", "vi": "Xin lỗi, sân ga số 5 ở đâu ạ?", "correct": true, "feedback_vi": "Đúng: N は どこですか để hỏi vị trí." }
     ] },
     { "speaker": "p", "ja": "あの かいだんを 上がって、左ですよ。", "ruby": "あの かいだんを 上[あ]がって、左[ひだり]ですよ。", "vi": "Bạn lên cầu thang kia, bên trái nhé." }
   ],
-  "trang_thai": "nhap",
-  "nguoi_bien_soan": "nháp tự động, chờ tác giả duyệt"
+  "trang_thai": "duyet",
+  "nguoi_bien_soan": "duyệt theo ủy quyền tác giả 07/12/2026, chưa người bản ngữ soát"
 }

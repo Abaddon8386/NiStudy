@@ -37,6 +37,6 @@
       { "ja": "八時からだね。わかった。", "ruby": "八時[はちじ]からだね。わかった。", "vi": "Từ 8 giờ nhỉ. Hiểu rồi.", "correct": false, "feedback_vi": "Nhầm: までに là 'trước/chậm nhất', không phải 'bắt đầu từ'." }
     ] }
   ],
-  "trang_thai": "nhap",
-  "nguoi_bien_soan": "nháp tự động, chờ tác giả duyệt"
+  "trang_thai": "duyet",
+  "nguoi_bien_soan": "duyệt theo ủy quyền tác giả 07/12/2026, chưa người bản ngữ soát"
 }

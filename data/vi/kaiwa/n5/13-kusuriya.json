@@ -37,6 +37,6 @@
       { "ja": "ごはんの 後でした。わかりました。", "ruby": "ごはんの 後[あと]でした。わかりました。", "vi": "Đã là sau bữa ăn. Tôi hiểu rồi.", "correct": false, "feedback_vi": "Sai thì: hướng dẫn là việc sắp làm, dùng ですね." }
     ] }
   ],
-  "trang_thai": "nhap",
-  "nguoi_bien_soan": "nháp tự động, chờ tác giả duyệt"
+  "trang_thai": "duyet",
+  "nguoi_bien_soan": "duyệt theo ủy quyền tác giả 07/12/2026, chưa người bản ngữ soát"
 }

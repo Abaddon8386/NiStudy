@@ -34,10 +34,10 @@
     { "speaker": "u", "options": [
       { "ja": "土曜日はだいじょうぶですが、日曜日は学校があるので、ちょっと…。", "ruby": "土曜日[どようび]はだいじょうぶですが、日曜日[にちようび]は学校[がっこう]があるので、ちょっと…。", "vi": "Thứ Bảy thì được, nhưng Chủ nhật em có việc ở trường nên hơi...", "correct": true, "feedback_vi": "Đúng: nêu lý do và nói nhẹ 'ちょっと…' thay vì từ chối thẳng." },
       { "ja": "日曜日はいやです。", "ruby": "日曜日[にちようび]はいやです。", "vi": "Chủ nhật thì em không thích.", "correct": false, "feedback_vi": "Quá thẳng và thiếu lý do. Khi phỏng vấn cần từ chối khéo kèm lý do." },
-      { "ja": "はい、土曜日と日曜日をはたらけます。", "ruby": "はい、土曜日[どようび]と日曜日[にちようび]をはたらけます。", "vi": "Vâng, em làm được thứ Bảy và Chủ nhật.", "correct": false, "feedback_vi": "Sai trợ từ: ngày trong tuần không đi với を (nên nói 土曜日も日曜日もはたらけます). Ngoài ra nội dung không khớp việc Chủ nhật bạn có lịch học." }
+      { "ja": "はい、土曜日と日曜日をはたらけます。", "ruby": "はい、土曜日[どようび]と日曜日[にちようび]をはたらけます。", "vi": "Vâng, em làm được thứ Bảy và Chủ nhật.", "correct": false, "feedback_vi": "Sai trợ từ: ngày trong tuần không đi với を (nên nói 土曜日も日曜日もはたらけます). Ngoài ra câu này không đáp đúng ý hỏi khéo về từng ngày: người học cần nêu ngày nào được, ngày nào không." }
     ] },
     { "speaker": "p", "ja": "そうですか。じゃあ、土曜日だけおねがいします。来週から来てください。", "ruby": "そうですか。じゃあ、土曜日[どようび]だけおねがいします。来週[らいしゅう]から来[き]てください。", "vi": "Vậy à. Thế thì nhờ em chỉ làm thứ Bảy thôi. Từ tuần sau em đến nhé." }
   ],
-  "trang_thai": "nhap",
-  "nguoi_bien_soan": "nháp tự động, chờ tác giả duyệt"
+  "trang_thai": "duyet",
+  "nguoi_bien_soan": "duyệt theo ủy quyền tác giả 07/12/2026, chưa người bản ngữ soát"
 }

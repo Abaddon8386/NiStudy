@@ -37,6 +37,6 @@
       { "ja": "お大事にしてください。", "ruby": "お大事[だいじ]にしてください。", "vi": "Anh hãy giữ gìn sức khỏe nhé.", "correct": false, "feedback_vi": "Lạc ý và sai vai: người ốm là bạn, và không trả lời câu hỏi về ngày mai." }
     ] }
   ],
-  "trang_thai": "nhap",
-  "nguoi_bien_soan": "nháp tự động, chờ tác giả duyệt"
+  "trang_thai": "duyet",
+  "nguoi_bien_soan": "duyệt theo ủy quyền tác giả 07/12/2026, chưa người bản ngữ soát"
 }

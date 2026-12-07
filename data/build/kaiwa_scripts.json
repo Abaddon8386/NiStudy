@@ -150,7 +150,7 @@
         ]
       }
     ],
-    "published": false
+    "published": true
   },
   {
     "id": "kaiwa-n4-baito-mensetsu",
@@ -298,7 +298,7 @@
             "ruby": "はい、土曜日[どようび]と日曜日[にちようび]をはたらけます。",
             "vi": "Vâng, em làm được thứ Bảy và Chủ nhật.",
             "correct": false,
-            "feedback_vi": "Sai trợ từ: ngày trong tuần không đi với を (nên nói 土曜日も日曜日もはたらけます). Ngoài ra nội dung không khớp việc Chủ nhật bạn có lịch học."
+            "feedback_vi": "Sai trợ từ: ngày trong tuần không đi với を (nên nói 土曜日も日曜日もはたらけます). Ngoài ra câu này không đáp đúng ý hỏi khéo về từng ngày: người học cần nêu ngày nào được, ngày nào không."
           }
         ]
       },
@@ -309,7 +309,7 @@
         "vi": "Vậy à. Thế thì nhờ em chỉ làm thứ Bảy thôi. Từ tuần sau em đến nhé."
       }
     ],
-    "published": false
+    "published": true
   },
   {
     "id": "kaiwa-n4-basu-michi",
@@ -456,7 +456,7 @@
         ]
       }
     ],
-    "published": false
+    "published": true
   },
   {
     "id": "kaiwa-n4-byouin-yoyaku",
@@ -615,7 +615,7 @@
         "vi": "Anh Minh nhỉ. Vậy 3 giờ chiều mai chúng tôi đợi anh."
       }
     ],
-    "published": false
+    "published": true
   },
   {
     "id": "kaiwa-n4-doryo-tetsudai",
@@ -768,7 +768,7 @@
         ]
       }
     ],
-    "published": false
+    "published": true
   },
   {
     "id": "kaiwa-n4-gomi-bunbetsu",
@@ -921,7 +921,7 @@
         ]
       }
     ],
-    "published": false
+    "published": true
   },
   {
     "id": "kaiwa-n4-homestay-orei",
@@ -1074,7 +1074,7 @@
         ]
       }
     ],
-    "published": false
+    "published": true
   },
   {
     "id": "kaiwa-n4-joshi-enkai",
@@ -1227,7 +1227,7 @@
         ]
       }
     ],
-    "published": false
+    "published": true
   },
   {
     "id": "kaiwa-n4-kotowaru-sasoi",
@@ -1348,7 +1348,7 @@
         ]
       }
     ],
-    "published": false
+    "published": true
   },
   {
     "id": "kaiwa-n4-kuremu-mise",
@@ -1501,7 +1501,7 @@
         ]
       }
     ],
-    "published": false
+    "published": true
   },
   {
     "id": "kaiwa-n4-resutoran-yoyaku",
@@ -1660,7 +1660,7 @@
         "vi": "Vâng ạ. Chúng tôi xin chờ quý khách lúc 7 giờ rưỡi ngày mai."
       }
     ],
-    "published": false
+    "published": true
   },
   {
     "id": "kaiwa-n4-shiyakusho-jusho",
@@ -1819,7 +1819,7 @@
         "vi": "Làm ngay được thôi. Mời quý khách ngồi bên đó và đợi một chút."
       }
     ],
-    "published": false
+    "published": true
   },
   {
     "id": "kaiwa-n4-sotsugyo-keikaku",
@@ -1885,11 +1885,11 @@
         "speaker": "u",
         "options": [
           {
-            "ja": "コンピューターの仕事がしてみたいんだ。",
-            "ruby": "コンピューターの仕事[しごと]がしてみたいんだ。",
+            "ja": "コンピューターの仕事をしてみたいんだ。",
+            "ruby": "コンピューターの仕事[しごと]をしてみたいんだ。",
             "vi": "Tớ muốn thử làm công việc về máy tính.",
             "correct": true,
-            "feedback_vi": "Đúng: ～てみたい là muốn thử, và 仕事がしたい dùng が với たい."
+            "feedback_vi": "Đúng: ～てみたい là muốn thử làm; 仕事をしてみたい là muốn thử làm công việc đó."
           },
           {
             "ja": "コンピューターの仕事にしてみたいんだ。",
@@ -1924,11 +1924,11 @@
             "feedback_vi": "Đúng: ～ている diễn tả việc đang làm đều đặn."
           },
           {
-            "ja": "うん。だから、毎日べんきょうしたよ。",
-            "ruby": "うん。だから、毎日[まいにち]べんきょうしたよ。",
-            "vi": "Ừ. Nên ngày nào tớ cũng đã học.",
+            "ja": "うん。だから、毎日ゲームをしているよ。",
+            "ruby": "うん。だから、毎日[まいにち]ゲームをしているよ。",
+            "vi": "Ừ. Nên ngày nào tớ cũng chơi game.",
             "correct": false,
-            "feedback_vi": "Dùng quá khứ nghe như đã thi xong. Việc đang làm đều đặn nên dùng ～ている."
+            "feedback_vi": "Lạc ý: đang nói về việc phải đậu kỳ thi tiếng Nhật để làm việc ở Nhật, nên chơi game mỗi ngày không nối với \"だから\"."
           },
           {
             "ja": "うん。だから、毎日べんきょうしなくてもいいよ。",
@@ -1972,7 +1972,7 @@
         ]
       }
     ],
-    "published": false
+    "published": true
   },
   {
     "id": "kaiwa-n4-yanushi-eakon",
@@ -2125,7 +2125,7 @@
         ]
       }
     ],
-    "published": false
+    "published": true
   },
   {
     "id": "kaiwa-n4-yasumi-denwa",
@@ -2278,7 +2278,7 @@
         ]
       }
     ],
-    "published": false
+    "published": true
   },
   {
     "id": "kaiwa-n5-chikoku",
@@ -2405,7 +2405,7 @@
         "vi": "Vậy chúng ta bắt đầu thôi."
       }
     ],
-    "published": false
+    "published": true
   },
   {
     "id": "kaiwa-n5-fuku",
@@ -2542,11 +2542,11 @@
             "feedback_vi": "Quá thân mật với nhân viên. Dùng いいですね。これを ください."
           },
           {
-            "ja": "いいですね。これは ください。",
-            "ruby": "いいですね。これは ください。",
-            "vi": "Hay đấy. Cái này thì cho tôi.",
+            "ja": "いいですね。これに ください。",
+            "ruby": "いいですね。これに ください。",
+            "vi": "Hay đấy. Cái này (sai trợ từ) cho tôi.",
             "correct": false,
-            "feedback_vi": "Chốt mua món này: これを ください."
+            "feedback_vi": "Món cần mua đi với を: これを ください. に không dùng ở đây."
           },
           {
             "ja": "いいですね。これを ください。",
@@ -2558,7 +2558,7 @@
         ]
       }
     ],
-    "published": false
+    "published": true
   },
   {
     "id": "kaiwa-n5-jikoshoukai",
@@ -2717,7 +2717,7 @@
         "vi": "Vậy hẹn ngày mai nhé."
       }
     ],
-    "published": false
+    "published": true
   },
   {
     "id": "kaiwa-n5-kariru",
@@ -2844,7 +2844,7 @@
         "vi": "Vâng, nhớ trả nhé."
       }
     ],
-    "published": false
+    "published": true
   },
   {
     "id": "kaiwa-n5-kippu",
@@ -2949,11 +2949,11 @@
             "feedback_vi": "いつ hỏi thời điểm. Hỏi vị trí dùng どこ."
           },
           {
-            "ja": "すみません、ごばんせんが どこですか。",
-            "ruby": "すみません、ごばんせんが どこですか。",
-            "vi": "Sân ga số 5 (sai trợ từ) ở đâu?",
+            "ja": "すみません、ごばんせんを どこですか。",
+            "ruby": "すみません、ごばんせんを どこですか。",
+            "vi": "Xin lỗi, sân ga số 5 (sai trợ từ) ở đâu?",
             "correct": false,
-            "feedback_vi": "Hỏi vị trí thường dùng N は どこですか."
+            "feedback_vi": "Hỏi vị trí dùng N は どこですか; を không đi với どこですか."
           },
           {
             "ja": "すみません、ごばんせんは どこですか。",
@@ -2971,7 +2971,7 @@
         "vi": "Bạn lên cầu thang kia, bên trái nhé."
       }
     ],
-    "published": false
+    "published": true
   },
   {
     "id": "kaiwa-n5-konbini",
@@ -3098,7 +3098,7 @@
         "vi": "Cảm ơn quý khách. Mời quý khách lại ghé."
       }
     ],
-    "published": false
+    "published": true
   },
   {
     "id": "kaiwa-n5-kusuriya",
@@ -3251,7 +3251,7 @@
         ]
       }
     ],
-    "published": false
+    "published": true
   },
   {
     "id": "kaiwa-n5-michi",
@@ -3285,11 +3285,11 @@
         "speaker": "u",
         "options": [
           {
-            "ja": "すみません、えきが どこですか。",
-            "ruby": "すみません、えきが どこですか。",
-            "vi": "Xin lỗi, ga (là) ở đâu? (sai trợ từ)",
+            "ja": "すみません、えきを どこですか。",
+            "ruby": "すみません、えきを どこですか。",
+            "vi": "Xin lỗi, ga (sai trợ từ) ở đâu?",
             "correct": false,
-            "feedback_vi": "Hỏi vị trí thường dùng は: えきは どこですか."
+            "feedback_vi": "Hỏi vị trí dùng は: えきは どこですか. を không đi với どこですか."
           },
           {
             "ja": "すみません、えきは なんですか。",
@@ -3349,11 +3349,11 @@
         "speaker": "u",
         "options": [
           {
-            "ja": "えきまで なんじかん ですか。",
-            "ruby": "えきまで なんじかん ですか。",
-            "vi": "Đến ga là mấy tiếng?",
+            "ja": "えきまで なんにん ですか。",
+            "ruby": "えきまで なんにん ですか。",
+            "vi": "Đến ga là mấy người?",
             "correct": false,
-            "feedback_vi": "なんじかん hỏi tổng số giờ, nghe lạ với quãng đường ngắn. Hỏi thời gian: どのくらい かかりますか."
+            "feedback_vi": "なんにん hỏi số người. Hỏi khoảng thời gian dùng どのくらい かかりますか."
           },
           {
             "ja": "えきまで あるいて どのくらい かかりますか。",
@@ -3404,7 +3404,7 @@
         ]
       }
     ],
-    "published": false
+    "published": true
   },
   {
     "id": "kaiwa-n5-resutoran",
@@ -3557,7 +3557,7 @@
         ]
       }
     ],
-    "published": false
+    "published": true
   },
   {
     "id": "kaiwa-n5-shoutai",
@@ -3710,7 +3710,7 @@
         ]
       }
     ],
-    "published": false
+    "published": true
   },
   {
     "id": "kaiwa-n5-shumi",
@@ -3863,7 +3863,7 @@
         ]
       }
     ],
-    "published": false
+    "published": true
   },
   {
     "id": "kaiwa-n5-shuumatsu",
@@ -3897,11 +3897,11 @@
         "speaker": "u",
         "options": [
           {
-            "ja": "いいですね。何で 行きますか。",
-            "ruby": "いいですね。何[なに]で 行[い]きますか。",
-            "vi": "Hay đấy. Đi bằng gì?",
+            "ja": "いいですね。何時で 行きますか。",
+            "ruby": "いいですね。何時[なんじ]で 行[い]きますか。",
+            "vi": "Hay đấy. Đi bằng mấy giờ? (sai trợ từ)",
             "correct": false,
-            "feedback_vi": "Lạc ý: cần hỏi giờ hẹn (何時に), chưa phải phương tiện."
+            "feedback_vi": "Giờ hẹn dùng に (何時に), không dùng で."
           },
           {
             "ja": "いいですね。何時に 行きますか。",
@@ -3990,7 +3990,7 @@
         "vi": "Vậy hẹn thứ bảy nhé. Mong quá nhỉ."
       }
     ],
-    "published": false
+    "published": true
   },
   {
     "id": "kaiwa-n5-toshokan",
@@ -4060,7 +4060,7 @@
             "ruby": "どようびも あいて いません。",
             "vi": "Thứ Bảy cũng không mở cửa.",
             "correct": false,
-            "feedback_vi": "Đây là câu khẳng định (phủ định), không phải câu hỏi; cần hỏi: どようびも あいて いますか."
+            "feedback_vi": "Đây là câu khẳng định rằng thứ bảy thư viện đóng cửa, trong khi bạn chưa biết. Cần hỏi: どようびも あいて いますか."
           },
           {
             "ja": "どようびも あいて いましたか。",
@@ -4117,7 +4117,7 @@
         "vi": "Vâng, mời bạn đến nhé."
       }
     ],
-    "published": false
+    "published": true
   },
   {
     "id": "kaiwa-n5-wakare",
@@ -4270,7 +4270,7 @@
         ]
       }
     ],
-    "published": false
+    "published": true
   },
   {
     "id": "kaiwa-n5-yuubinkyoku",
@@ -4397,6 +4397,6 @@
         "vi": "Cảm ơn bạn. Khoảng 5 ngày sẽ tới nơi."
       }
     ],
-    "published": false
+    "published": true
   }
 ]

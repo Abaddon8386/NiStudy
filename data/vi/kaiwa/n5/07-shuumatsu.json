@@ -14,7 +14,7 @@
   "turns": [
     { "speaker": "p", "ja": "どようびに えいがを 見に 行きませんか。", "ruby": "どようびに えいがを 見[み]に 行[い]きませんか。", "vi": "Thứ bảy này cùng đi xem phim nhé?" },
     { "speaker": "u", "options": [
-      { "ja": "いいですね。何で 行きますか。", "ruby": "いいですね。何[なに]で 行[い]きますか。", "vi": "Hay đấy. Đi bằng gì?", "correct": false, "feedback_vi": "Lạc ý: cần hỏi giờ hẹn (何時に), chưa phải phương tiện." },
+      { "ja": "いいですね。何時で 行きますか。", "ruby": "いいですね。何時[なんじ]で 行[い]きますか。", "vi": "Hay đấy. Đi bằng mấy giờ? (sai trợ từ)", "correct": false, "feedback_vi": "Giờ hẹn dùng に (何時に), không dùng で." },
       { "ja": "いいですね。何時に 行きますか。", "ruby": "いいですね。何時[なんじ]に 行[い]きますか。", "vi": "Hay đấy. Mấy giờ đi?", "correct": true, "feedback_vi": "Đúng: nhận lời rồi hỏi giờ bằng 何時に." },
       { "ja": "いいですね。何時に 行きましたか。", "ruby": "いいですね。何時[なんじ]に 行[い]きましたか。", "vi": "Hay đấy. Đã đi lúc mấy giờ?", "correct": false, "feedback_vi": "Sai thì: việc này chưa xảy ra, dùng 行きますか." }
     ] },
@@ -32,6 +32,6 @@
     ] },
     { "speaker": "p", "ja": "じゃあ、どようびに。たのしみですね。", "ruby": "じゃあ、どようびに。たのしみですね。", "vi": "Vậy hẹn thứ bảy nhé. Mong quá nhỉ." }
   ],
-  "trang_thai": "nhap",
-  "nguoi_bien_soan": "nháp tự động, chờ tác giả duyệt"
+  "trang_thai": "duyet",
+  "nguoi_bien_soan": "duyệt theo ủy quyền tác giả 07/12/2026, chưa người bản ngữ soát"
 }

@@ -37,6 +37,6 @@
       { "ja": "じゃあ、お金をおかえしします。", "ruby": "じゃあ、お金[かね]をおかえしします。", "vi": "Vậy tôi sẽ trả tiền lại cho anh.", "correct": false, "feedback_vi": "Đảo vai: người trả tiền là nhân viên, không phải bạn." }
     ] }
   ],
-  "trang_thai": "nhap",
-  "nguoi_bien_soan": "nháp tự động, chờ tác giả duyệt"
+  "trang_thai": "duyet",
+  "nguoi_bien_soan": "duyệt theo ủy quyền tác giả 07/12/2026, chưa người bản ngữ soát"
 }

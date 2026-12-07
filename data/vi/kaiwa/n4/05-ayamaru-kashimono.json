@@ -37,6 +37,6 @@
       { "ja": "うん、ありがとう。じゃあ、ゆきさんもこわさないでね。", "ruby": "うん、ありがとう。じゃあ、ゆきさんもこわさないでね。", "vi": "Ừ, cảm ơn. Vậy Yuki cũng đừng làm hỏng nhé.", "correct": false, "feedback_vi": "Lạc ý: người làm hỏng là bạn, không phải Yuki." }
     ] }
   ],
-  "trang_thai": "nhap",
-  "nguoi_bien_soan": "nháp tự động, chờ tác giả duyệt"
+  "trang_thai": "duyet",
+  "nguoi_bien_soan": "duyệt theo ủy quyền tác giả 07/12/2026, chưa người bản ngữ soát"
 }

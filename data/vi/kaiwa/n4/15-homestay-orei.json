@@ -37,6 +37,6 @@
       { "ja": "ありがとうございます。それをおかあさんにあげます。", "ruby": "ありがとうございます。それをおかあさんにあげます。", "vi": "Cháu cảm ơn cô. Cháu sẽ đưa nó cho mẹ cháu.", "correct": false, "feedback_vi": "Lạc ý: món quà là của cô tặng bạn, còn bạn chỉ cần chuyển lời hỏi thăm. Ngoài ra khi nói với người ngoài về mẹ mình dùng はは." }
     ] }
   ],
-  "trang_thai": "nhap",
-  "nguoi_bien_soan": "nháp tự động, chờ tác giả duyệt"
+  "trang_thai": "duyet",
+  "nguoi_bien_soan": "duyệt theo ủy quyền tác giả 07/12/2026, chưa người bản ngữ soát"
 }

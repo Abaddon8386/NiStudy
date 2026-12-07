@@ -37,6 +37,6 @@
       { "ja": "そうですか。おきゃくさんに会わなくてもいいですよ。", "ruby": "そうですか。おきゃくさんに会[あ]わなくてもいいですよ。", "vi": "Vậy ạ. Trưởng phòng không cần gặp khách cũng được.", "correct": false, "feedback_vi": "Thiếu tôn trọng: ngụ ý bỏ công việc quan trọng để dự tiệc." }
     ] }
   ],
-  "trang_thai": "nhap",
-  "nguoi_bien_soan": "nháp tự động, chờ tác giả duyệt"
+  "trang_thai": "duyet",
+  "nguoi_bien_soan": "duyệt theo ủy quyền tác giả 07/12/2026, chưa người bản ngữ soát"
 }

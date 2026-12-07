@@ -20,7 +20,7 @@
     ] },
     { "speaker": "p", "ja": "午前 九時から 午後 八時までです。", "ruby": "午前[ごぜん] 九時[くじ]から 午後[ごご] 八時[はちじ]までです。", "vi": "Từ 9 giờ sáng đến 8 giờ tối." },
     { "speaker": "u", "options": [
-      { "ja": "どようびも あいて いません。", "ruby": "どようびも あいて いません。", "vi": "Thứ Bảy cũng không mở cửa.", "correct": false, "feedback_vi": "Đây là câu khẳng định (phủ định), không phải câu hỏi; cần hỏi: どようびも あいて いますか." },
+      { "ja": "どようびも あいて いません。", "ruby": "どようびも あいて いません。", "vi": "Thứ Bảy cũng không mở cửa.", "correct": false, "feedback_vi": "Đây là câu khẳng định rằng thứ bảy thư viện đóng cửa, trong khi bạn chưa biết. Cần hỏi: どようびも あいて いますか." },
       { "ja": "どようびも あいて いましたか。", "ruby": "どようびも あいて いましたか。", "vi": "Thứ bảy đã mở cửa chưa?", "correct": false, "feedback_vi": "Sai thì: bạn muốn biết thứ bảy sắp tới, không phải đã qua." },
       { "ja": "どようびも あいて いますか。", "ruby": "どようびも あいて いますか。", "vi": "Thứ bảy cũng mở cửa không ạ?", "correct": true, "feedback_vi": "Đúng: 〜て います hỏi trạng thái đang mở, も nghĩa là 'cũng'." }
     ] },
@@ -32,6 +32,6 @@
     ] },
     { "speaker": "p", "ja": "はい、ぜひ 来て ください。", "ruby": "はい、ぜひ 来[き]て ください。", "vi": "Vâng, mời bạn đến nhé." }
   ],
-  "trang_thai": "nhap",
-  "nguoi_bien_soan": "nháp tự động, chờ tác giả duyệt"
+  "trang_thai": "duyet",
+  "nguoi_bien_soan": "duyệt theo ủy quyền tác giả 07/12/2026, chưa người bản ngữ soát"
 }
