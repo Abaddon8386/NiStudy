@@ -1,8 +1,8 @@
 # Kế hoạch kiểm thử và chất lượng — Nihongo
 
-Trạng thái: Bản nháp — 04/12/2026
+Trạng thái: Bản nháp — 08/12/2026
 
-Phiên bản: 0.7
+Phiên bản: 0.8
 
 Tài liệu này là sản phẩm của giai đoạn 6 (Kiểm thử và chất lượng) của `docs/00-plan.md`.
 
@@ -101,6 +101,7 @@ Dùng pnpm 12.17.0 qua corepack (không cài toàn cục):
 | Build | `corepack pnpm@12.17.0 build` |
 | E2E | `corepack pnpm@12.17.0 test:e2e` |
 | Dữ liệu | `data:build`, `data:check`, `data:import` (cùng tiền tố) |
+| Kiểm furigana | `data:ruby-audit -- --raw <thư mục nguồn thô>` (cùng tiền tố; chỉ chạy tay, mục 5.8) |
 
 Cài Chromium lần đầu: `corepack pnpm@12.17.0 exec playwright install chromium`.
 
@@ -376,6 +377,44 @@ Kiểm: 4 unit test mới đỏ với code cũ (4/17), xanh sau sửa; e2e hai t
 
 Còn lại: một cửa sổ rất nhỏ giữa lần kiểm cuối và lúc request rời trình duyệt (chặn tuyệt đối cần phía máy chủ; RPC dùng `auth.uid()`); request đã bay đúng lúc đổi tài khoản vẫn có thể ghi vào Y; chưa thử Safari.
 
+### 5.8 Kiểm cách đọc furigana của nội dung tự soạn (08/12/2026)
+
+Lý do: giọng đọc (TTS) đọc theo furigana, nên cách đọc sai trong `漢字[かな]` làm máy phát sai.
+
+Lệnh: `corepack pnpm@12.17.0 data:ruby-audit -- --raw <thư mục nguồn thô>`. Script `scripts/data/ruby-audit.mjs`, lõi `scripts/data/lib/ruby-audit.mjs`, 5 unit test `tests/unit/ruby-audit.test.ts`.
+
+Cách làm: đối chiếu mỗi cụm `漢字[かな]` với JMdict (có `re_restr`) và âm on/kun của KANJIDIC2. Cho phép biến âm (rendaku, xúc âm), bảng số đếm (本 杯 匹 分 泊 回 階 個 冊 歳 với 一–十 và 何) và từ ngoại lệ (今日, 一日, 二十日, 大人…). Phân mức:
+- A: gần chắc sai.
+- B: cần người xem (số đếm).
+- C: không tra được.
+
+Không chạy trong CI vì CI không có JMdict thô.
+
+Kết quả lần chạy 08/12/2026: 251 file, 1619 chuỗi ruby, 3378 cụm; 3376 đạt, A 0, B 2, C 0. Hai cụm mức B là `二十[にじゅっ]ぷん` và `何[なん]がい` ở bài nghe n5/18; xem tay, cả hai đều đúng.
+
+Giới hạn: không bắt được cách đọc ghép từ on/kun hợp lệ nhưng không phải từ có thật (ví dụ `友[ゆう]だち` vẫn qua).
+
+Sửa kèm theo: CodeQL (quét mặc định) báo 3 cảnh báo "Overly permissive regular expression range" ở `scripts/data/lib/ruby-audit.mjs`. Lớp ký tự Hán có khoảng thứ ba bắt đầu nhầm ở U+8C48 thay vì U+F900, nên khớp cả Hangul và vùng ký tự riêng. Sửa c22272b bằng `\p{Script=Han}`; kết quả audit không đổi.
+
+### 5.9 Hồi quy toàn bộ và test chập chờn (08/12/2026)
+
+Hồi quy trên `main` f75ed11 (máy dev, `.env.local`):
+
+| Hạng mục | Kết quả |
+|---|---|
+| Lint, typecheck | Đạt |
+| Unit | 474/474, 54 file |
+| `data:check` | 60/60 |
+| Build | Đạt |
+| E2E cả bộ | 424 test: 422 đạt, 2 skip, 0 đỏ; 8,7 phút, 6 worker |
+
+CI #91 (chạy do push tag v0.10 trên commit đã xanh ở #89) đỏ ở `auth-guard.spec.ts` test (j) "đổi trang trong app: guard không kiểm lại hồ sơ mỗi lần": đếm 2 request `profiles` thay vì 1.
+- Nguyên nhân là test: sau đăng nhập URL đã là `/` nhưng request `profiles` của trang cũ còn bay lúc test bắt đầu đếm. AuthGuard không gọi thừa (`verifyProfile` có cờ một lần).
+- Tái hiện 2/40 với host Supabase giả và 6 worker.
+- Sửa cb4ebf6: chờ dấu `nihongo:onboarded:<userId>` (chỉ ghi sau khi guard nhận phản hồi) rồi mới đếm; thêm timeout 15 s cho bước điều hướng. Sau sửa 40/40 đạt.
+
+Thử không giữ: cho `a11y-size.spec.ts` chạy song song trong file. File chạy riêng 176 s → 83 s nhưng cả bộ không nhanh hơn (9,3 phút so với 8,7) vì máy đã bão hòa. Đã hoàn tác, không đáng thêm độ phức tạp. Con số 8,6 phút của file khi chạy cả bộ là do tranh tài nguyên; chạy riêng chỉ 2,9 phút.
+
 ### 5.3 Đánh giá theo NFR
 
 | NFR | Ngưỡng | Kết quả | Kết luận |
@@ -496,3 +535,4 @@ Ghi kết quả bằng ngày, thiết bị, phiên bản hệ điều hành và 
 | 0.5 | 04/12/2026 | Thêm `a11y-size.spec.ts` rà NFR-07, NFR-08 trên 27 màn (0 vi phạm); cập nhật 4.6 và 7.2 việc 7 |
 | 0.6 | 04/12/2026 | Thêm 5.6 độ phủ mã unit (`test:coverage`); 7.2 việc 9 xong |
 | 0.7 | 04/12/2026 | Thêm 5.7 sửa lỗi đổi tài khoản ở tab khác (AuthGuard, ReviewOutbox) |
+| 0.8 | 08/12/2026 | Thêm 5.8 (kiểm furigana `data:ruby-audit`, sửa cảnh báo CodeQL c22272b), 5.9 (hồi quy 08/12: unit 474, e2e 422 + 2 skip; sửa test chập chờn `auth-guard` (j) cb4ebf6; thử song song `a11y-size` đã hoàn tác); thêm lệnh vào 3.1 |
