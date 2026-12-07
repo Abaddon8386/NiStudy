@@ -87,7 +87,7 @@
         "を",
         "に"
       ],
-      "vi": "Đây là ô của bạn à?"
+      "vi": "Là ô của bạn phải không?"
     },
     {
       "type": "cloze",
@@ -102,6 +102,6 @@
       "vi": "Ông Yamada là giảng viên đại học."
     }
   ],
-  "trang_thai": "nhap",
-  "nguoi_bien_soan": "nháp tự động, chờ tác giả duyệt"
+  "trang_thai": "duyet",
+  "nguoi_bien_soan": "duyệt theo ủy quyền tác giả 07/12/2026, chưa người bản ngữ soát"
 }

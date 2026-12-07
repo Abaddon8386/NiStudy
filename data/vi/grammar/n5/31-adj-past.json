@@ -32,7 +32,7 @@
     {
       "ja": "パーティーは にぎやかでした。",
       "ruby": "パーティーは にぎやかでした。",
-      "vi": "Bữa tiệc đã rất náo nhiệt."
+      "vi": "Bữa tiệc đã náo nhiệt."
     },
     {
       "ja": "テストは あまり むずかしくなかったです。",
@@ -119,6 +119,6 @@
       "vi": "Khách sạn đã không yên tĩnh."
     }
   ],
-  "trang_thai": "nhap",
-  "nguoi_bien_soan": "nháp tự động, chờ tác giả duyệt"
+  "trang_thai": "duyet",
+  "nguoi_bien_soan": "duyệt theo ủy quyền tác giả 07/12/2026, chưa người bản ngữ soát"
 }

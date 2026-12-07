@@ -46,7 +46,7 @@
       "prompt_ja": "しゅくだいを ＿＿から、テレビを みます。",
       "answer": "して",
       "choices": [
-        "した",
+        "したり",
         "します",
         "する",
         "して"
@@ -60,7 +60,7 @@
       "choices": [
         "あらって",
         "あらいて",
-        "あらった",
+        "あらったり",
         "あらう"
       ],
       "vi": "Tôi rửa tay rồi mới ăn cơm."
@@ -82,7 +82,7 @@
       "prompt_ja": "だいがくを ＿＿から、ぎんこうに つとめています。",
       "answer": "でて",
       "choices": [
-        "でた",
+        "でたり",
         "でる",
         "でて",
         "でます"
@@ -102,6 +102,6 @@
       "vi": "Ăn tối xong tôi đi dạo."
     }
   ],
-  "trang_thai": "nhap",
-  "nguoi_bien_soan": "nháp tự động, chờ tác giả duyệt"
+  "trang_thai": "duyet",
+  "nguoi_bien_soan": "duyệt theo ủy quyền tác giả 07/12/2026, chưa người bản ngữ soát"
 }

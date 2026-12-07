@@ -94,7 +94,7 @@
       "prompt_ja": "どこ＿＿ いきますか。",
       "answer": "へ",
       "choices": [
-        "を",
+        "の",
         "で",
         "へ",
         "が"
@@ -102,6 +102,6 @@
       "vi": "Bạn đi đâu?"
     }
   ],
-  "trang_thai": "nhap",
-  "nguoi_bien_soan": "nháp tự động, chờ tác giả duyệt"
+  "trang_thai": "duyet",
+  "nguoi_bien_soan": "duyệt theo ủy quyền tác giả 07/12/2026, chưa người bản ngữ soát"
 }
