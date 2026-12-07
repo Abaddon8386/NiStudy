@@ -13,6 +13,7 @@ import {
   type DashboardData,
   type DashboardView,
 } from "@/lib/domain/dashboard-view";
+import { BetaNote } from "./beta-note";
 import { Button } from "@/ui/Button";
 import { Card } from "@/ui/Card";
 import { Mark } from "@/ui/Mark";
@@ -417,6 +418,8 @@ export function Dashboard() {
           </Notice>
         )}
       </header>
+
+      <BetaNote />
 
       {!loaded && !failed && <Skeleton />}
 
