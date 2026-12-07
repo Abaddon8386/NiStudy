@@ -1,0 +1,52 @@
+name: SQL tests
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - "supabase/**"
+      - ".github/workflows/sql-tests.yml"
+  pull_request:
+    paths:
+      - "supabase/**"
+      - ".github/workflows/sql-tests.yml"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  sql-tests:
+    name: Migration và test SQL (Supabase local)
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: supabase/setup-cli@v1
+        with:
+          version: 2.54.11
+      - name: Khởi động Supabase local (áp toàn bộ migration)
+        run: supabase start
+      - name: Chạy test SQL
+        env:
+          PGCONN: postgresql://postgres:postgres@127.0.0.1:54322/postgres
+        run: |
+          # Mỗi file tự seed trong transaction và ROLLBACK; DB sau khi migrate là rỗng (không seed nội dung).
+          # ON_ERROR_STOP: mọi `raise exception 'FAIL ...'` làm psql thoát khác 0. Chạy hết rồi mới báo đỏ.
+          command -v psql >/dev/null || { sudo apt-get update -qq && sudo apt-get install -y -qq postgresql-client; }
+          shopt -s nullglob
+          files=(supabase/tests/*.sql)
+          if [ ${#files[@]} -eq 0 ]; then echo "::error::Không có test SQL"; exit 1; fi
+          failed=0
+          for f in $(printf '%s\n' "${files[@]}" | LC_ALL=C sort); do
+            echo "::group::$f"
+            if ! psql "$PGCONN" -X -v ON_ERROR_STOP=1 -f "$f"; then
+              echo "::error file=$f::Test SQL thất bại"
+              failed=1
+            fi
+            echo "::endgroup::"
+          done
+          exit $failed
+      - name: Dừng Supabase local
+        if: always()
+        run: supabase stop --no-backup

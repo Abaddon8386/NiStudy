@@ -1,0 +1,39 @@
+# Cấu hình Supabase CLI chỉ dùng cho CI (.github/workflows/sql-tests.yml): chạy migration + test SQL
+# trên DB local của runner. Không dùng cho project cloud và không chứa khóa nào.
+project_id = "nistudy-ci"
+
+[api]
+enabled = true
+port = 54321
+schemas = ["public"]
+
+[db]
+port = 54322
+major_version = 17
+
+[db.seed]
+# Test SQL tự seed dữ liệu trong transaction và ROLLBACK; không nạp seed nào khi start.
+enabled = false
+
+[studio]
+enabled = false
+
+[inbucket]
+enabled = false
+
+[storage]
+enabled = false
+
+[realtime]
+enabled = false
+
+[edge_runtime]
+enabled = false
+
+[analytics]
+enabled = false
+
+# Cần GoTrue để có schema auth (test chèn vào auth.users).
+[auth]
+enabled = true
+site_url = "http://127.0.0.1:3000"
