@@ -143,6 +143,94 @@ test.describe("/auth/confirm", () => {
   });
 });
 
+test.describe("trang trung gian /xac-nhan-email (chống trình quét link)", () => {
+  const SIGNUP = "token_hash=abc123&type=email";
+  const RECOVERY = "luong=dat-lai&token_hash=abc123&type=recovery";
+
+  test("GET liên kết email chỉ chuyển hướng 303, chưa verify (không tới đích đăng nhập/lỗi)", async ({ request }) => {
+    for (const [q, expected] of [
+      [SIGNUP, "/xac-nhan-email?token_hash=abc123&type=email"],
+      [`${RECOVERY}&next=https://evil.example`, "/xac-nhan-email?token_hash=abc123&type=recovery&luong=dat-lai"],
+    ]) {
+      const res = await request.get(`/auth/confirm?${q}`, { maxRedirects: 0 });
+      expect(res.status()).toBe(303);
+      expect(new URL(res.headers()["location"]).pathname + new URL(res.headers()["location"]).search).toBe(expected);
+    }
+  });
+
+  // Server-side verifyOtp không chặn được bằng page.route (và không được gọi Supabase thật): chặn POST ở trình duyệt,
+  // kiểm form gửi đúng trường; đích sau verify do unit test route.test.ts phủ.
+  async function expectFormPost(page: Page, buttonName: string, fields: Record<string, string>) {
+    let posted: { body: string; origin?: string } | null = null;
+    await page.route("**/auth/confirm", (route) => {
+      const req = route.request();
+      if (req.method() !== "POST") return route.continue();
+      posted = { body: req.postData() ?? "", origin: req.headers()["origin"] };
+      return route.fulfill({ status: 303, headers: { location: "/dang-nhap?loi=xac-nhan" } });
+    });
+    await page.getByRole("button", { name: buttonName }).click();
+    await expect(page).toHaveURL(/\/dang-nhap\?loi=xac-nhan$/);
+    const sent = posted as { body: string; origin?: string } | null;
+    expect(Object.fromEntries(new URLSearchParams(sent?.body))).toEqual(fields);
+    expect(sent?.origin).toBe("http://localhost:3100");
+  }
+
+  test("đăng ký: trang có nút, noindex; chỉ bấm nút mới gửi POST", async ({ page }) => {
+    await page.goto(`/auth/confirm?${SIGNUP}`);
+    await expect(page).toHaveURL(/\/xac-nhan-email\?token_hash=abc123&type=email$/);
+    await expect(page.getByRole("heading", { level: 1 })).toHaveText("Xác nhận email");
+    await expect(page.locator('meta[name="robots"]')).toHaveAttribute("content", /noindex/);
+    await expect(page.locator('meta[name="referrer"]')).toHaveAttribute("content", "same-origin");
+    await expectFormPost(page, "Xác nhận và bắt đầu", { token_hash: "abc123", type: "email" });
+  });
+
+  test("recovery: nút riêng, form mang luong=dat-lai", async ({ page }) => {
+    await page.goto(`/auth/confirm?${RECOVERY}`);
+    await expect(page.getByRole("heading", { level: 1 })).toHaveText("Đặt lại mật khẩu");
+    await expectFormPost(page, "Tiếp tục đặt mật khẩu mới", { token_hash: "abc123", type: "recovery", luong: "dat-lai" });
+  });
+
+  test("tắt JavaScript: form POST vẫn gửi được", async ({ browser }) => {
+    const ctx = await browser.newContext({ javaScriptEnabled: false });
+    const page = await ctx.newPage();
+    await page.goto(`/auth/confirm?${SIGNUP}`);
+    await expectFormPost(page, "Xác nhận và bắt đầu", { token_hash: "abc123", type: "email" });
+    await ctx.close();
+  });
+
+  test("tham số thiếu/sai: báo liên kết không hợp lệ, có đường về đăng nhập", async ({ page }) => {
+    for (const q of ["", "?token_hash=abc", "?type=email", "?token_hash=abc&type=magiclink"]) {
+      await page.goto(`/xac-nhan-email${q}`);
+      await expect(page.locator("main").getByRole("alert")).toContainText("thiếu thông tin");
+      await expect(page.getByRole("button", { name: /Xác nhận|Tiếp tục/ })).toHaveCount(0);
+      await expect(page.getByRole("link", { name: /Về đăng nhập/ })).toHaveAttribute("href", "/dang-nhap");
+    }
+  });
+
+  test("POST sai hoặc thiếu Origin: 403", async ({ request }) => {
+    const form = { token_hash: "abc123", type: "email" };
+    expect((await request.post("/auth/confirm", { form, maxRedirects: 0 })).status()).toBe(403);
+    expect((await request.post("/auth/confirm", { form, headers: { origin: "https://evil.example" }, maxRedirects: 0 })).status()).toBe(403);
+  });
+
+  for (const width of [375, 1280]) {
+    for (const q of [SIGNUP, RECOVERY]) {
+      test(`axe, nút >= 44px, không tràn ngang @${width}px (${q.includes("recovery") ? "recovery" : "đăng ký"})`, async ({ page }) => {
+        await page.setViewportSize({ width, height: width === 375 ? 812 : 800 });
+        await page.goto(`/auth/confirm?${q}`);
+        const button = page.locator("form button[type=submit]");
+        await expect(button).toBeVisible();
+        await page.waitForTimeout(800);
+        const box = await button.boundingBox();
+        expect(box?.height ?? 0).toBeGreaterThanOrEqual(44);
+        const results = await new AxeBuilder({ page }).withTags(["wcag2a", "wcag2aa", "wcag21a", "wcag21aa"]).analyze();
+        expect(results.violations.map((v) => `${v.id}: ${v.nodes.map((n) => n.target).join(" | ")}`)).toEqual([]);
+        expect(await page.evaluate(() => document.documentElement.scrollWidth - innerWidth)).toBeLessThanOrEqual(0);
+      });
+    }
+  }
+});
+
 test.describe("chặn trang cần đăng nhập", () => {
   test("chưa đăng nhập mở / thì tới trang giới thiệu", async ({ page }) => {
     await page.goto("/");

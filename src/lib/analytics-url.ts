@@ -13,7 +13,7 @@ export function sanitizeAnalyticsUrl(url: string): string | null {
   }
 }
 
-const EXCLUDED_PREFIXES = ["/dev", "/api", "/auth/"];
+const EXCLUDED_PREFIXES = ["/dev", "/api", "/auth/", "/xac-nhan-email"];
 
 /** Đường dẫn không bao giờ gửi: trang dev, API, route callback auth. */
 export function isExcludedAnalyticsPath(pathname: string): boolean {

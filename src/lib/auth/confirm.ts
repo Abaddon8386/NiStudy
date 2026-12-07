@@ -69,3 +69,35 @@ export function planConfirm(params: URLSearchParams): ConfirmPlan {
   }
   return { kind: "fail", onFail };
 }
+
+/** Trang trung gian: link trong email chỉ mở trang này, `verifyOtp` chạy khi người dùng bấm nút (chống trình quét link tiêu token). */
+export const CONFIRM_PAGE = "/xac-nhan-email";
+
+/** Chỉ giữ ba tham số đã kiểm hợp lệ; trả null nếu không phải liên kết `token_hash` + `type`. */
+export function confirmPageUrl(params: URLSearchParams): string | null {
+  const plan = planConfirm(params);
+  if (plan.kind !== "verify_otp") return null;
+  const q = new URLSearchParams({ token_hash: plan.tokenHash, type: plan.type });
+  if (params.get("luong") === "dat-lai") q.set("luong", "dat-lai");
+  return `${CONFIRM_PAGE}?${q.toString()}`;
+}
+
+/** Lấy đúng ba trường từ form POST rồi lập kế hoạch; chỉ nhánh `verify_otp` được chấp nhận. */
+export function planConfirmForm(form: FormData): Extract<ConfirmPlan, { kind: "verify_otp" }> | null {
+  const params = new URLSearchParams();
+  for (const key of ["token_hash", "type", "luong"]) {
+    const v = form.get(key);
+    if (typeof v === "string") params.set(key, v);
+  }
+  const plan = planConfirm(params);
+  return plan.kind === "verify_otp" ? plan : null;
+}
+
+/** Cùng nguồn gốc: header Origin phải có và trùng origin của request (chống login CSRF). */
+export function isSameOrigin(requestUrl: string, origin: string | null): boolean {
+  try {
+    return !!origin && origin === new URL(requestUrl).origin;
+  } catch {
+    return false;
+  }
+}

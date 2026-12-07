@@ -437,7 +437,7 @@ Trả `{status, correct, total}` với `status` là `'accepted'` hoặc `'duplic
 
 ### 6.3 Route Handler (chạy trên Vercel)
 
-**`GET /auth/confirm`**: xác nhận email và đặt lại mật khẩu. Dùng `verifyOtp` với `token_hash` từ liên kết trong email (mẫu chuẩn của `@supabase/ssr`), rồi chuyển hướng.
+**`GET /auth/confirm`** và **`POST /auth/confirm`**: xác nhận email và đặt lại mật khẩu. Liên kết trong email (`token_hash` + `type`) chỉ chuyển hướng 303 tới trang trung gian `/xac-nhan-email`, không verify (trình quét link trong hộp thư có thể mở trước và tiêu token dùng một lần). Nút trên trang đó gửi `POST /auth/confirm` (kiểm Origin cùng nguồn) và `verifyOtp` chạy ở đây, rồi chuyển hướng 303. Nhánh `code` (PKCE/OAuth) vẫn xử lý ở GET.
 
 **`POST /api/account/delete`** (ADR-0006)
 
@@ -604,7 +604,7 @@ sequenceDiagram
     participant C as Client
     participant S as Supabase Auth
     participant M as Hộp thư
-    participant RH as GET /auth/confirm
+    participant RH as /auth/confirm
 
     U->>C: Nhập email, mật khẩu (tối thiểu 8 ký tự)
     C->>S: signUp
@@ -612,6 +612,8 @@ sequenceDiagram
     C-->>U: "Hãy kiểm tra hộp thư" (cùng thông báo dù email đã tồn tại, FR-01)
     U->>M: Bấm liên kết
     M->>RH: GET /auth/confirm?token_hash=...&type=...
+    RH-->>U: 303 tới trang trung gian /xac-nhan-email (chưa verify)
+    U->>RH: Bấm nút: POST /auth/confirm
     RH->>S: verifyOtp(token_hash, type)
     S-->>RH: Phiên đăng nhập
     RH-->>U: Chuyển hướng tới màn Khởi đầu (S-05)

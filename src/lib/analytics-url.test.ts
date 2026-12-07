@@ -18,7 +18,7 @@ describe("sanitizeAnalyticsUrl", () => {
 
 describe("isExcludedAnalyticsPath", () => {
   it("loại /dev, /api, /auth/", () => {
-    for (const p of ["/dev", "/dev/duyet", "/api/account/delete", "/api", "/auth/confirm"]) {
+    for (const p of ["/dev", "/dev/duyet", "/api/account/delete", "/api", "/auth/confirm", "/xac-nhan-email"]) {
       expect(isExcludedAnalyticsPath(p)).toBe(true);
     }
   });
