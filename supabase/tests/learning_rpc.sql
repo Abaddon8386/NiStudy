@@ -99,8 +99,8 @@ begin
     raise notice 'OK anon không gọi được card_payload';
   end;
   select count(*) into n from public.cards;
-  if n < 12 then raise exception 'FAIL anon không đọc được cards (%)', n; end if;
-  raise notice 'OK anon đọc được cards';
+  if n <> 10 then raise exception 'FAIL anon phải thấy đúng 10 thẻ published (%)', n; end if;
+  raise notice 'OK anon chỉ đọc được thẻ published';
   begin
     insert into public.cards (id, kind, sort_order) values ('vocab:evil', 'vocab', 1);
     raise exception 'FAIL anon ghi được cards';
