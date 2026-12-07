@@ -269,6 +269,9 @@ test.describe("AuthGuard: dấu đã qua Khởi đầu", () => {
   test("(j) đổi trang trong app: guard không kiểm lại hồ sơ mỗi lần (một request profiles của guard)", async ({ page }) => {
     await mockLoggedInBackend(page, true);
     await loginAndWaitHome(page);
+    // URL đã là "/" nhưng guard của trang vừa đăng nhập có thể chưa gửi request profiles (hoặc còn bay). Dấu chỉ được
+    // ghi sau khi guard nhận phản hồi, nên chờ dấu rồi mới đếm; không thì request muộn đó bị tính vào lần tải lại.
+    await expect.poll(() => getMark(page, USER_ID), { timeout: 15_000 }).toBe("1");
     let guardHits = 0;
     page.on("request", (r) => {
       if (r.url().includes("/rest/v1/profiles") && r.url().includes("select=onboarded_at")) guardHits++;
@@ -279,7 +282,7 @@ test.describe("AuthGuard: dấu đã qua Khởi đầu", () => {
     // Điều hướng phía client qua thanh điều hướng (không tải lại trang).
     for (const href of ["/cai-dat", "/", "/kana"]) {
       await page.locator(`a[href="${href}"]:visible`).first().click();
-      await expect(page).toHaveURL(new RegExp(`${href === "/" ? "/$" : href + "$"}`));
+      await expect(page).toHaveURL(new RegExp(`${href === "/" ? "/$" : href + "$"}`), { timeout: 15_000 });
       await page.waitForTimeout(400);
     }
     expect(guardHits).toBe(1);
