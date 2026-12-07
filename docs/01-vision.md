@@ -212,6 +212,10 @@ Sau khi tác giả chạy thử app và yêu cầu app đa dạng hơn ("đặt 
 16. **Mốc.** Mốc MVP 9/3/2027 giữ cho giai đoạn A + B (+ C nếu kịp). D–G sau MVP, ước lượng thô theo 10–15 giờ/tuần của tác giả (`docs/00-plan.md`). Nội dung ngữ pháp, bài đọc, kịch bản nghe tự soạn nháp và tác giả duyệt; không chép đề JLPT.
 17. **Thẻ "nghe → chọn nghĩa" không vào FSRS.** Đây là dạng luyện tập như trắc nghiệm (FR-19/FR-20): chỉ cộng XP theo số câu đúng, không đổi `card_states`, không ghi `review_logs`. Lý do: tránh nhân đôi khối lượng ôn. (Chốt 19/11/2026, cho giai đoạn C.)
 
+### Quyết định bổ sung (07/12/2026)
+
+18. **Tên sản phẩm.** Tên chính thức là NiStudy, khớp repo GitHub `Abaddon8386/NiStudy`. "Nihongo" là tên làm việc trước đó; tài liệu cũ giữ nguyên tên cũ. Định danh lưu trữ nội bộ (`nihongo:*` trong localStorage, IndexedDB `nihongo`) và tên miền Vercel hiện tại giữ nguyên để không mất dữ liệu người dùng. Mô tả sản phẩm: học tiếng Nhật toàn diện N5–N4 cho người Việt. Kanji qua âm Hán Việt là một điểm mạnh, không phải khẩu hiệu chính. (Chốt 07/12/2026.)
+
 ### Kết quả kiểm chứng nguồn dữ liệu (17/11/2026)
 
 - **KANJIDIC2 có âm Hán Việt.** File dữ liệu hiện hành có thẻ `<reading r_type="vietnam">`, ví dụ 毎 → "Mỗi", 敬 → "Kính" (thấy trong các bản trích KANJIDIC2 trên GitHub). Tài liệu DTD cũ trên trang EDRDG chưa liệt kê giá trị này. Chữ đầu viết hoa, cần chuẩn hóa khi nhập.

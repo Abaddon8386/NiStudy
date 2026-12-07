@@ -1,10 +1,24 @@
-# Nhật ký thay đổi — Nihongo
+# Nhật ký thay đổi — NiStudy
 
-Tài liệu này ghi các mốc phiên bản của Nihongo. Các bản 0.x là trước ngày ra mắt; bản 1.0 dành cho ra mắt ở giai đoạn 7 của `docs/00-plan.md`. Mỗi mốc ứng với một thẻ (tag) đặt ở commit cuối của mốc.
+Tài liệu này ghi các mốc phiên bản của NiStudy. Trước 07/12/2026 sản phẩm có tên làm việc là Nihongo. Các bản 0.x là trước ngày ra mắt; bản 1.0 dành cho ra mắt ở giai đoạn 7 của `docs/00-plan.md`. Mỗi mốc ứng với một thẻ (tag) đặt ở commit cuối của mốc.
 
 Lưu ý quan trọng: nội dung học (nghĩa tiếng Việt, ngữ pháp, bài đọc, bài nghe, kịch bản kaiwa) vẫn là bản NHÁP, chờ tác giả duyệt qua `/dev/duyet` và chờ người bản ngữ soát. Chưa có mục nào được duyệt (0/1164 tại 01/12/2026).
 
 Mã trong ngoặc là mã commit ngắn. Nguồn: lịch sử commit và nhật ký làm việc của dự án.
+
+---
+
+## [Chưa phát hành]
+
+### Thêm
+- Bản nháp case study `docs/06-case-study.md` (bb1a442) và ảnh minh họa (b0bd518).
+- Vercel Web Analytics không cookie, chỉ ở production, bỏ query/hash và bỏ các đường dẫn `/dev`, `/api`, `/auth/`. Chính sách riêng tư thêm mục thống kê, hiệu lực 06/12/2026 (2a9e540).
+- Báo lỗi Sentry tùy chọn: chỉ bật khi có DSN, nạp SDK muộn sau khi trang tải, làm sạch URL/email/cookie trước khi gửi. Production chưa bật (ad15997).
+- Trang lỗi chung, trang lỗi trong app (báo lượt ôn chưa gửi vẫn giữ), trang lỗi toàn cục và trang 404 tiếng Việt (1d6ec9a).
+- Mẫu issue "Góp ý dùng thử" và link Góp ý ở Cài đặt, chân trang giới thiệu, trang pháp lý (a8c2d8d).
+
+### Sửa
+- Đổi tên hiển thị sang NiStudy, mô tả sản phẩm mới (a8c2d8d).
 
 ---
 

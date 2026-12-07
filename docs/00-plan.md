@@ -98,10 +98,10 @@ Sản phẩm: `docs/05-test-plan.md`
 
 ## Giai đoạn 7: Ra mắt và hồ sơ (tuần 16, khoảng 9/3/2027)
 
-- Chốt tên sản phẩm; chuyển repo sang public.
-- Deploy Vercel, tên miền, Sentry, thống kê truy cập không dùng cookie theo dõi.
-- 10–20 người dùng beta, góp ý chuyển thành issue.
-- Case study: vấn đề → nghiên cứu → thiết kế → kỹ thuật → kết quả → bài học.
+- Chốt tên sản phẩm; chuyển repo sang public. Trạng thái (07/12/2026): tên đã chốt là NiStudy (07/12); repo đã public.
+- Deploy Vercel, tên miền, Sentry, thống kê truy cập không dùng cookie theo dõi. Trạng thái (07/12/2026): Vercel đã deploy; Vercel Web Analytics không cookie đã bật (06/12); Sentry chỉ báo lỗi đã có mã nhưng chưa bật (chờ DSN); tên miền chưa có.
+- 10–20 người dùng beta, góp ý chuyển thành issue. Trạng thái (07/12/2026): đã có kênh góp ý qua mẫu issue GitHub "Góp ý dùng thử" và link trong Cài đặt/chân trang (07/12); chưa mời người thử.
+- Case study: vấn đề → nghiên cứu → thiết kế → kỹ thuật → kết quả → bài học. Trạng thái (07/12/2026): bản nháp `docs/06-case-study.md`, còn mục beta.
 
 ## Mở rộng phạm vi (19/11/2026)
 
@@ -122,7 +122,7 @@ Sau khi chạy thử app, tác giả yêu cầu app đa dạng hơn: học đư�
 | D | Ngữ pháp N5 rồi N4 | Mỗi điểm ngữ pháp có bài giải thích tiếng Việt, mẫu câu, ví dụ (tự soạn, hoặc Tatoeba CC BY nếu đưa vào dữ liệu), bài tập điền/chọn đưa vào lịch ôn FSRS như loại thẻ mới. Nội dung soạn nháp, tác giả duyệt. | Lược đồ đã chốt ở ADR-0009 (`docs/adr/0009-ngu-phap.md`; `docs/04-architecture.md` mục 5.2, 17). Khối soạn nội dung lớn nhất. | N5: 4–6 tuần; N4: 4–6 tuần | Sau MVP; đang làm (28/11/2026). Nội dung N5 và N4 nháp xong 29/11/2026, chờ tác giả duyệt |
 | E | Đọc | Đoạn ngắn tự soạn theo cấp, furigana bật/tắt, câu hỏi hiểu bài. Không chép đề JLPT. | Lược đồ đã chốt ở ADR-0010 (`docs/adr/0010-doc-hieu.md`; `docs/04-architecture.md` mục 5.2, 5.3, 6.2). Furigana theo cú pháp `漢字[かな]`. Nội dung tự soạn. | 4–6 tuần | Sau MVP; code xong 30/11/2026, nội dung nháp |
 | F | Nghe hội thoại | Kịch bản hội thoại tự soạn, đọc bằng TTS (giai đoạn C), kèm câu hỏi. | Giai đoạn C. Dùng chung bảng và RPC đọc hiểu; lược đồ ở ADR-0011 (`docs/adr/0011-nghe-hoi-thoai.md`). Chất lượng giọng TTS đủ cho bài nghe (cần thử Windows, Android, iOS). | 3–4 tuần | Sau MVP; code xong 30/11/2026, nội dung nháp |
-| G | Nói/kaiwa bản miễn phí | Shadowing: nghe mẫu bằng TTS, ghi âm bằng MediaRecorder, lưu cục bộ để tự nghe lại, không tải lên. Hội thoại theo kịch bản, người học chọn câu trả lời. | ADR-0008. Quyền micro. Giai đoạn C. Lược đồ ở ADR-0012 (`docs/adr/0012-noi-kaiwa.md`). | 3–4 tuần | Sau MVP; đang làm (30/11/2026) |
+| G | Nói/kaiwa bản miễn phí | Shadowing: nghe mẫu bằng TTS, ghi âm bằng MediaRecorder, lưu cục bộ để tự nghe lại, không tải lên. Hội thoại theo kịch bản, người học chọn câu trả lời. | ADR-0008. Quyền micro. Giai đoạn C. Lược đồ ở ADR-0012 (`docs/adr/0012-noi-kaiwa.md`). | 3–4 tuần | Sau MVP; code xong 30/11/2026, nội dung nháp |
 
 Phương án TƯƠNG LAI, chưa làm, cần quyết định riêng về chi phí và quyền riêng tư: nhận dạng giọng nói (Chrome gửi âm thanh lên Google) và hội thoại với AI (API trả phí, khóa phía máy chủ). Xem ADR-0008.
 
