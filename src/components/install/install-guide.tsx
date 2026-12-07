@@ -14,7 +14,7 @@ import { Card } from "@/ui/Card";
 
 const noopSubscribe = () => () => {};
 
-/** Hình điện thoại có biểu tượng Nihongo trên màn hình chính (trang trí). */
+/** Hình điện thoại có biểu tượng NiStudy trên màn hình chính (trang trí). */
 function PhoneArt() {
   return (
     <svg aria-hidden="true" viewBox="0 0 72 112" className="h-[112px] w-[72px] shrink-0 lg:h-32 lg:w-[82px]">
@@ -90,7 +90,7 @@ export function InstallGuide() {
     const outcome = await promptInstall();
     setMessage(
       outcome === "accepted"
-        ? "Đã cài. Mở Nihongo từ màn hình chính hoặc danh sách ứng dụng."
+        ? "Đã cài. Mở NiStudy từ màn hình chính hoặc danh sách ứng dụng."
         : outcome === "dismissed"
           ? "Bạn đã bỏ qua hộp thoại cài. Có thể thử lại bất cứ lúc nào."
           : "Trình duyệt chưa cho phép cài lúc này. Hãy xem hướng dẫn bên dưới.",
@@ -108,11 +108,11 @@ export function InstallGuide() {
           <p className="text-base">Đang kiểm tra trình duyệt của bạn…</p>
         ) : standalone ? (
           <p className="text-base font-bold">
-            {env === "standalone" ? "Bạn đang dùng Nihongo dạng ứng dụng." : "Đã cài xong Nihongo."}
+            {env === "standalone" ? "Bạn đang dùng NiStudy dạng ứng dụng." : "Đã cài xong NiStudy."}
           </p>
         ) : store.deferred ? (
           <>
-            <p className="text-base">Cài Nihongo lên máy, mở như một ứng dụng.</p>
+            <p className="text-base">Cài NiStudy lên máy, mở như một ứng dụng.</p>
             <Button variant="onHero" className="mt-4" onClick={onInstall}>
               Cài ứng dụng
             </Button>
@@ -134,7 +134,7 @@ export function InstallGuide() {
           </>
         ) : (
           <p className="text-base">
-            Trình duyệt này chưa hỗ trợ cài trực tiếp (ví dụ Firefox trên máy tính). Hãy mở Nihongo bằng
+            Trình duyệt này chưa hỗ trợ cài trực tiếp (ví dụ Firefox trên máy tính). Hãy mở NiStudy bằng
             Chrome hoặc Edge để cài; trên iPhone/iPad dùng Safari.
           </p>
         )}
@@ -147,7 +147,7 @@ export function InstallGuide() {
         <Guide
           title="Chrome trên Android"
           items={[
-            "Mở Nihongo bằng Chrome, đăng nhập như bình thường.",
+            "Mở NiStudy bằng Chrome, đăng nhập như bình thường.",
             "Bấm nút \"Cài ứng dụng\" ở trên, hoặc mở menu ba chấm của Chrome.",
             "Chọn \"Cài đặt ứng dụng\" (hoặc \"Thêm vào màn hình chính\"), rồi bấm \"Cài đặt\".",
           ]}
@@ -155,7 +155,7 @@ export function InstallGuide() {
         <Guide
           title="Safari trên iPhone/iPad"
           items={[
-            "Mở Nihongo bằng Safari (bắt buộc dùng Safari).",
+            "Mở NiStudy bằng Safari (bắt buộc dùng Safari).",
             "Bấm nút Chia sẻ (hình vuông có mũi tên hướng lên).",
             "Chọn \"Thêm vào Màn hình chính\", rồi bấm \"Thêm\".",
           ]}
@@ -163,9 +163,9 @@ export function InstallGuide() {
         <Guide
           title="Chrome hoặc Edge trên máy tính"
           items={[
-            "Mở Nihongo bằng Chrome hoặc Edge.",
+            "Mở NiStudy bằng Chrome hoặc Edge.",
             "Bấm nút \"Cài ứng dụng\" ở trên, hoặc biểu tượng cài ở cuối thanh địa chỉ.",
-            "Xác nhận \"Cài đặt\". Nihongo mở trong cửa sổ riêng.",
+            "Xác nhận \"Cài đặt\". NiStudy mở trong cửa sổ riêng.",
           ]}
         />
       </div>

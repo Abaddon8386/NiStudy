@@ -4,7 +4,7 @@ import { ContactLink, LEGAL_EFFECTIVE, LegalPage, LegalSection } from "@/compone
 
 export const metadata: Metadata = {
   title: "Điều khoản sử dụng",
-  description: "Điều khoản khi dùng Nihongo, ứng dụng học tiếng Nhật miễn phí cho người Việt.",
+  description: "Điều khoản khi dùng NiStudy, ứng dụng học tiếng Nhật miễn phí cho người Việt.",
 };
 
 const ul = "list-disc space-y-2 pl-6";
@@ -14,11 +14,11 @@ export default function TermsPage() {
     <LegalPage
       title="Điều khoản sử dụng"
       mark="điều khoản"
-      meta={`Có hiệu lực từ ${LEGAL_EFFECTIVE}. Khi dùng Nihongo, bạn đồng ý với các điều khoản dưới đây.`}
+      meta={`Có hiệu lực từ ${LEGAL_EFFECTIVE}. Khi dùng NiStudy, bạn đồng ý với các điều khoản dưới đây.`}
     >
       <LegalSection id="muc-dich" title="Mục đích">
         <p>
-          Nihongo là ứng dụng học tiếng Nhật miễn phí, dùng cho mục đích học tập cá nhân. Dự án do một cá nhân vận hành và
+          NiStudy là ứng dụng học tiếng Nhật miễn phí, dùng cho mục đích học tập cá nhân. Dự án do một cá nhân vận hành và
           không thu phí.
         </p>
       </LegalSection>
@@ -48,7 +48,7 @@ export default function TermsPage() {
             thể còn sai sót; chúng tôi không bảo đảm đúng tuyệt đối. Nếu thấy lỗi, bạn báo qua <ContactLink />.
           </li>
           <li>
-            Nihongo không có liên kết chính thức với kỳ thi JLPT hay đơn vị tổ chức thi. Danh sách theo cấp N5, N4 là danh
+            NiStudy không có liên kết chính thức với kỳ thi JLPT hay đơn vị tổ chức thi. Danh sách theo cấp N5, N4 là danh
             sách không chính thức, câu hỏi luyện tập do dự án tự soạn, không bảo đảm kết quả thi.
           </li>
           <li>

@@ -17,7 +17,7 @@ test("manifest đủ điều kiện cài", async ({ request }) => {
   expect(m).toMatchObject({
     id: "/",
     name: expect.any(String),
-    short_name: "Nihongo",
+    short_name: "NiStudy",
     description: expect.stringMatching(/[À-ỹ]/),
     start_url: "/",
     scope: "/",
@@ -52,7 +52,7 @@ test("beforeinstallprompt: hiện nút Cài ứng dụng và gọi prompt()", as
   await expect(button).toBeVisible();
   await button.click();
   await expect.poll(() => page.evaluate(() => (window as unknown as { __prompted: number }).__prompted)).toBe(1);
-  await expect(page.getByText("Đã cài. Mở Nihongo từ màn hình chính")).toBeVisible();
+  await expect(page.getByText("Đã cài. Mở NiStudy từ màn hình chính")).toBeVisible();
   await expect(button).toHaveCount(0);
 });
 
@@ -78,7 +78,7 @@ test("beforeinstallprompt bắn ở trang khác vẫn được giữ cho /cai-ap
 test("sự kiện appinstalled: báo đã cài", async ({ page }) => {
   await openInstall(page);
   await page.evaluate(() => window.dispatchEvent(new Event("appinstalled")));
-  await expect(page.getByText("Đã cài xong Nihongo.")).toBeVisible();
+  await expect(page.getByText("Đã cài xong NiStudy.")).toBeVisible();
 });
 
 test.describe("iPhone Safari", () => {
@@ -108,7 +108,7 @@ test("đang chạy dạng ứng dụng (standalone)", async ({ page }) => {
     };
   });
   await openInstall(page);
-  await expect(page.getByText("Bạn đang dùng Nihongo dạng ứng dụng.")).toBeVisible();
+  await expect(page.getByText("Bạn đang dùng NiStudy dạng ứng dụng.")).toBeVisible();
   await expect(page.getByRole("button", { name: "Cài ứng dụng" })).toHaveCount(0);
 });
 

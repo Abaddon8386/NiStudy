@@ -1,4 +1,4 @@
-# Case study: Nihongo, web học tiếng Nhật cho người Việt
+# Case study: NiStudy, web học tiếng Nhật cho người Việt
 
 Bản nháp 0.1, 05/12/2026
 
@@ -8,7 +8,7 @@ Trạng thái: chưa có người dùng beta. Mục 8 để trống cho đến k
 
 ## 1. Tóm tắt
 
-Nihongo là web học tiếng Nhật cho người Việt ở trình độ N5–N4. App có thẻ ôn lặp lại ngắt quãng (FSRS) cho kana, kanji và từ vựng, cùng ngữ pháp, đọc, nghe, nói, kaiwa và thi thử JLPT. Giao diện và lời giải thích hoàn toàn bằng tiếng Việt. Một người làm: thiết kế, viết yêu cầu, lập trình, kiểm thử và triển khai. Bản thử chạy tại https://nihongo-one-red.vercel.app. Mã nguồn dưới giấy phép MIT; dữ liệu có giấy phép riêng (xem `data/LICENSE.md`).
+NiStudy là web học tiếng Nhật cho người Việt ở trình độ N5–N4. App có thẻ ôn lặp lại ngắt quãng (FSRS) cho kana, kanji và từ vựng, cùng ngữ pháp, đọc, nghe, nói, kaiwa và thi thử JLPT. Giao diện và lời giải thích hoàn toàn bằng tiếng Việt. Một người làm: thiết kế, viết yêu cầu, lập trình, kiểm thử và triển khai. Bản thử chạy tại https://nihongo-one-red.vercel.app. Mã nguồn dưới giấy phép MIT; dữ liệu có giấy phép riêng (xem `data/LICENSE.md`).
 
 Case study này kể lại quá trình từ vấn đề đến kết quả đo được, gồm cả những gì chưa làm hoặc chưa kiểm.
 

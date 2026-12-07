@@ -22,6 +22,7 @@ import { SectionTitle } from "@/ui/SectionTitle";
 import { Switch } from "@/ui/Switch";
 import { SoundSettings } from "./sound-settings";
 import { RecordingSettings } from "@/components/speaking/recording-settings";
+import { FEEDBACK_URL } from "@/components/legal/legal-page";
 import { ChipRow, DateRow, NumberRow } from "./fields";
 import { SaveStatus, type SaveState } from "./save-status";
 
@@ -223,6 +224,25 @@ export function SettingsForm() {
           <SectionTitle id="app-h">Ứng dụng</SectionTitle>
           <Panel rows>
             <LinkRow href="/cai-app" label="Cài ứng dụng lên thiết bị" />
+          </Panel>
+        </section>
+
+        <section aria-labelledby="feedback-h" className="flex flex-col gap-4">
+          <SectionTitle id="feedback-h">Góp ý</SectionTitle>
+          <Panel>
+            <p className="text-base">
+              Gặp lỗi hay có ý kiến? Gửi góp ý trên GitHub (cần tài khoản GitHub; trang công khai, đừng ghi thông tin cá nhân).
+            </p>
+            <a
+              href={FEEDBACK_URL}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="press mt-2 inline-flex min-h-11 items-center gap-2 text-base font-medium underline underline-offset-4"
+            >
+              Gửi góp ý
+              <span className="sr-only">(mở tab mới)</span>
+              <span aria-hidden="true">↗</span>
+            </a>
           </Panel>
         </section>
 

@@ -7,7 +7,7 @@ const PRIVACY_EFFECTIVE = "06/12/2026";
 
 export const metadata: Metadata = {
   title: "Chính sách quyền riêng tư",
-  description: "Nihongo thu thập, lưu trữ và bảo vệ dữ liệu của bạn như thế nào, và cách bạn xóa dữ liệu đó.",
+  description: "NiStudy thu thập, lưu trữ và bảo vệ dữ liệu của bạn như thế nào, và cách bạn xóa dữ liệu đó.",
 };
 
 const ul = "list-disc space-y-2 pl-6";
@@ -17,11 +17,11 @@ export default function PrivacyPage() {
     <LegalPage
       title="Chính sách quyền riêng tư"
       mark="riêng tư"
-      meta={`Có hiệu lực từ ${PRIVACY_EFFECTIVE}. Nihongo là dự án cá nhân, miễn phí, không quảng cáo.`}
+      meta={`Có hiệu lực từ ${PRIVACY_EFFECTIVE}. NiStudy là dự án cá nhân, miễn phí, không quảng cáo.`}
     >
       <LegalSection id="ai" title="Ai vận hành">
         <p>
-          Nihongo là dự án cá nhân học tiếng Nhật cho người Việt, do một cá nhân vận hành, không phải công ty. Mọi câu hỏi
+          NiStudy là dự án cá nhân học tiếng Nhật cho người Việt, do một cá nhân vận hành, không phải công ty. Mọi câu hỏi
           về dữ liệu, bạn gửi qua <ContactLink />.
         </p>
       </LegalSection>
@@ -30,11 +30,11 @@ export default function PrivacyPage() {
         <ul className={ul}>
           <li>
             Tài khoản: email và mật khẩu khi đăng ký bằng email. Mật khẩu do dịch vụ đăng nhập Supabase Auth giữ ở dạng
-            băm, Nihongo không đọc được mật khẩu gốc.
+            băm, NiStudy không đọc được mật khẩu gốc.
           </li>
           <li>
-            Đăng nhập bằng Google: Nihongo chỉ yêu cầu quyền cơ bản (openid, email, profile). Dịch vụ đăng nhập nhận email
-            và có thể kèm tên, ảnh đại diện từ Google. Nihongo chỉ dùng email để nhận ra tài khoản; tên và ảnh không được
+            Đăng nhập bằng Google: NiStudy chỉ yêu cầu quyền cơ bản (openid, email, profile). Dịch vụ đăng nhập nhận email
+            và có thể kèm tên, ảnh đại diện từ Google. NiStudy chỉ dùng email để nhận ra tài khoản; tên và ảnh không được
             hiển thị hay dùng trong ứng dụng.
           </li>
           <li>Hồ sơ học: cấp độ (N5/N4), đã biết kana hay chưa, số thẻ mới mỗi ngày, giới hạn ôn mỗi ngày, ngày thi.</li>
@@ -103,7 +103,7 @@ export default function PrivacyPage() {
 
       <LegalSection id="cookie" title="Cookie">
         <p>
-          Nihongo chỉ dùng cookie phiên đăng nhập cần thiết để giữ bạn đăng nhập. Cookie này có hạn tối đa 400 ngày và bị
+          NiStudy chỉ dùng cookie phiên đăng nhập cần thiết để giữ bạn đăng nhập. Cookie này có hạn tối đa 400 ngày và bị
           xóa khi bạn đăng xuất. Không có cookie quảng cáo hay theo dõi.
         </p>
       </LegalSection>

@@ -105,7 +105,7 @@ test("offline không có phiên: vỏ được phục vụ rồi chuyển /dang-
   await page.waitForFunction(() => !!navigator.serviceWorker.controller);
   await context.setOffline(true);
   await page.goto("/");
-  // Không có phiên: guard không hiện nội dung "Nihongo" của trang chính.
+  // Không có phiên: guard không hiện nội dung "NiStudy" của trang chính.
   await expect(page.getByRole("link", { name: "Bắt đầu ôn" })).toHaveCount(0);
 });
 });

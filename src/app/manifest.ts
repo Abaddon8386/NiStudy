@@ -2,9 +2,9 @@ import type { MetadataRoute } from "next";
 
 export default function manifest(): MetadataRoute.Manifest {
   return {
-    name: "Nihongo: học kanji qua âm Hán Việt",
-    short_name: "Nihongo",
-    description: "Học kanji qua âm Hán Việt, ôn tập theo FSRS, bám lộ trình JLPT N5–N4.",
+    name: "NiStudy: học tiếng Nhật cho người Việt",
+    short_name: "NiStudy",
+    description: "Học tiếng Nhật N5–N4 cho người Việt: kana, từ vựng, kanji qua âm Hán Việt, ngữ pháp, đọc, nghe, nói. Ôn tập theo FSRS.",
     id: "/",
     lang: "vi",
     start_url: "/",

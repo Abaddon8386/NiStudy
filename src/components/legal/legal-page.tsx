@@ -6,6 +6,7 @@ import { SectionTitle } from "@/ui/SectionTitle";
 
 export const LEGAL_EFFECTIVE = "01/12/2026";
 export const ISSUES_URL = "https://github.com/Abaddon8386/NiStudy/issues";
+export const FEEDBACK_URL = "https://github.com/Abaddon8386/NiStudy/issues/new?template=beta-feedback.yml";
 
 const navCls = "inline-flex min-h-11 items-center underline underline-offset-4";
 
@@ -44,6 +45,9 @@ export function LegalPage({
           <Link className={navCls} href="/nguon-du-lieu">
             Nguồn dữ liệu
           </Link>
+          <a className={navCls} href={FEEDBACK_URL} target="_blank" rel="noopener noreferrer">
+            Góp ý<span className="sr-only"> (mở tab mới)</span>
+          </a>
         </nav>
       </main>
     </div>

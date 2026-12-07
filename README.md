@@ -1,6 +1,6 @@
-# Nihongo
+# NiStudy
 
-Web học tiếng Nhật toàn diện cho người Việt, phạm vi JLPT N5–N4. Có kana, từ vựng, kanji, ngữ pháp, đọc hiểu, nghe, nói (shadowing), kaiwa và thi thử JLPT. Thẻ ôn theo thuật toán FSRS. Cài được như ứng dụng (PWA) và vẫn học được khi mất mạng.
+NiStudy là web học tiếng Nhật toàn diện cho người Việt, phạm vi JLPT N5–N4. Có kana, từ vựng, kanji, ngữ pháp, đọc hiểu, nghe, nói (shadowing), kaiwa và thi thử JLPT. Thẻ ôn theo thuật toán FSRS. Cài được như ứng dụng (PWA) và vẫn học được khi mất mạng.
 
 Kanji có kèm âm Hán Việt, vì người Việt có sẵn âm này để nhớ chữ. Đó là một điểm mạnh, không phải toàn bộ ứng dụng.
 

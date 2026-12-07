@@ -1,0 +1,37 @@
+name: Góp ý dùng thử
+description: Báo lỗi hoặc góp ý khi dùng thử NiStudy
+title: "[Góp ý] "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Repo này công khai: ai cũng đọc được nội dung bạn gửi. **Không ghi email, mật khẩu hay thông tin cá nhân.** Nếu đính kèm ảnh chụp màn hình, hãy che email và tên của bạn.
+  - type: input
+    id: screen
+    attributes:
+      label: Màn hình hoặc chức năng
+      description: Ví dụ "Ôn tập", "Ngữ pháp", "Nghe".
+  - type: textarea
+    id: what
+    attributes:
+      label: Chuyện gì xảy ra hoặc điều bạn muốn góp ý
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: Bạn mong đợi điều gì
+  - type: input
+    id: device
+    attributes:
+      label: Thiết bị và trình duyệt
+      placeholder: iPhone 13, Safari
+  - type: dropdown
+    id: severity
+    attributes:
+      label: Mức độ
+      options:
+        - Lỗi chặn không dùng được
+        - Lỗi khó chịu
+        - Góp ý cải thiện
+        - Khen

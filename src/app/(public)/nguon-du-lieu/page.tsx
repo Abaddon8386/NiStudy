@@ -10,7 +10,7 @@ import { SectionTitle } from "@/ui/SectionTitle";
 
 export const metadata: Metadata = {
   title: "Nguồn dữ liệu",
-  description: "Nguồn và giấy phép của dữ liệu từ vựng, kanji và câu ví dụ trong Nihongo.",
+  description: "Nguồn và giấy phép của dữ liệu từ vựng, kanji và câu ví dụ trong NiStudy.",
 };
 
 const BY_SA = "https://creativecommons.org/licenses/by-sa/4.0/";
@@ -78,7 +78,7 @@ export default function DataSourcesPage() {
         <PageHeader
           title="Nguồn dữ liệu"
           mark="dữ liệu"
-          meta="Dữ liệu mở mà Nihongo đang dùng. Cảm ơn những người đã tạo ra chúng."
+          meta="Dữ liệu mở mà NiStudy đang dùng. Cảm ơn những người đã tạo ra chúng."
         />
 
         <ul className="mt-8 flex flex-col gap-4">
@@ -183,7 +183,7 @@ export default function DataSourcesPage() {
           <section>
             <SectionTitle>Mã nguồn và dữ liệu tách giấy phép</SectionTitle>
             <p className="mt-3 text-base">
-              Mã nguồn của Nihongo dùng giấy phép MIT. Giấy phép MIT không áp dụng cho thư mục dữ liệu <code>data/</code>: dữ
+              Mã nguồn của NiStudy dùng giấy phép MIT. Giấy phép MIT không áp dụng cho thư mục dữ liệu <code>data/</code>: dữ
               liệu ở đó theo CC BY-SA 4.0, tách khỏi MIT. Câu ví dụ Tatoeba (CC BY) chưa được dùng; nếu thêm sau này sẽ ghi ở
               trang này.
             </p>

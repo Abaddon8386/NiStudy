@@ -6,6 +6,7 @@ import vocabDetails from "../../../../data/build/vocab_details.json";
 import { buildHanVietData } from "@/components/landing/hanviet";
 import { AppDemo } from "@/components/landing/app-demo";
 import { HanVietLookup } from "@/components/landing/hanviet-lookup";
+import { FEEDBACK_URL } from "@/components/legal/legal-page";
 import { JaRuby } from "@/components/landing/ja-ruby";
 import { LandingShell } from "@/components/landing/landing-shell";
 import { ListenButton } from "@/components/landing/listen-button";
@@ -19,7 +20,7 @@ import "@/components/landing/landing.css";
 
 export const metadata: Metadata = {
   title: "Giới thiệu",
-  description: "Nihongo: học tiếng Nhật miễn phí cho người Việt. Nghe, nói, đọc, kanji qua âm Hán Việt.",
+  description: "NiStudy: học tiếng Nhật miễn phí cho người Việt. Nghe, nói, đọc, kanji qua âm Hán Việt.",
 };
 
 // Dựng lúc build từ dữ liệu thật; chỉ âm Hán Việt + cách đọc (không có nghĩa nháp).
@@ -216,6 +217,9 @@ export default function LandingPage() {
             <Link href="/nguon-du-lieu">Nguồn dữ liệu</Link>
             <Link href="/chinh-sach-rieng-tu">Chính sách quyền riêng tư</Link>
             <Link href="/dieu-khoan">Điều khoản</Link>
+            <a href={FEEDBACK_URL} target="_blank" rel="noopener noreferrer">
+              Góp ý<span className="sr-only"> (mở tab mới)</span>
+            </a>
             <Link href="/dang-ky">Đăng ký</Link>
             <Link href="/dang-nhap">Đăng nhập</Link>
           </nav>

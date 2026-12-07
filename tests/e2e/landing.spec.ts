@@ -143,10 +143,10 @@ test.describe("điều hướng", () => {
     await expect(page.locator("main").getByRole("link", { name: "Học miễn phí" })).toHaveCount(0);
   });
 
-  test("màn đăng nhập và đăng ký có liên kết Tìm hiểu Nihongo", async ({ page }) => {
+  test("màn đăng nhập và đăng ký có liên kết Tìm hiểu NiStudy", async ({ page }) => {
     for (const path of ["/dang-nhap", "/dang-ky"]) {
       await page.goto(path);
-      await expect(page.getByRole("link", { name: "Tìm hiểu Nihongo" })).toHaveAttribute("href", "/gioi-thieu");
+      await expect(page.getByRole("link", { name: "Tìm hiểu NiStudy" })).toHaveAttribute("href", "/gioi-thieu");
     }
   });
 });

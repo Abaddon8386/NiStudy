@@ -15,9 +15,9 @@ const beVietnam = Be_Vietnam_Pro({
 });
 
 export const metadata: Metadata = {
-  title: { default: "Nihongo", template: "%s | Nihongo" },
-  description: "Học kanji qua âm Hán Việt, ôn tập theo FSRS, bám lộ trình JLPT N5–N4.",
-  applicationName: "Nihongo",
+  title: { default: "NiStudy", template: "%s | NiStudy" },
+  description: "Học tiếng Nhật N5–N4 cho người Việt: kana, từ vựng, kanji qua âm Hán Việt, ngữ pháp, đọc, nghe, nói. Ôn tập theo FSRS.",
+  applicationName: "NiStudy",
 };
 
 export const viewport: Viewport = {

@@ -78,7 +78,7 @@ export function AuthLink({ href, strong, children }: { href: string; strong?: bo
 export function SourceLink() {
   return (
     <p className="mt-2 flex flex-wrap justify-center gap-x-3">
-      <AuthLink href="/gioi-thieu">Tìm hiểu Nihongo</AuthLink>
+      <AuthLink href="/gioi-thieu">Tìm hiểu NiStudy</AuthLink>
       <AuthLink href="/nguon-du-lieu">Nguồn dữ liệu</AuthLink>
       <AuthLink href="/chinh-sach-rieng-tu">Chính sách quyền riêng tư</AuthLink>
       <AuthLink href="/dieu-khoan">Điều khoản</AuthLink>
