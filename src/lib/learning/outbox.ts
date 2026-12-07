@@ -1,7 +1,7 @@
 "use client";
 
 import { useSyncExternalStore } from "react";
-import { ReviewOutbox } from "@/lib/domain/review-outbox";
+import { ReviewOutbox, settleOutbox } from "@/lib/domain/review-outbox";
 import { idbOutboxStore } from "@/lib/offline/db";
 import { createClient } from "@/lib/supabase/client";
 import { submitReviews } from "./api";
@@ -60,6 +60,19 @@ export function useOutboxFailing(): boolean {
   );
 }
 
+/** Số lượt bị máy chủ từ chối (không lưu được) chưa được người dùng đóng thông báo. */
+export function useRejectedCount(): number {
+  return useSyncExternalStore(
+    subscribe,
+    () => getOutbox().rejectedCount,
+    () => 0,
+  );
+}
+
+export function dismissRejected(): void {
+  outbox?.dismissRejected();
+}
+
 /** Số lượt chưa gửi và chưa có bản bền (để cảnh báo khi đóng tab). */
 export function useUnpersistedCount(): number {
   return useSyncExternalStore(
@@ -91,4 +104,11 @@ export function pendingNow(): number {
 /** Thử gửi một lần ngay (bỏ qua backoff). */
 export async function flushOutbox(): Promise<void> {
   if (outbox) await outbox.flush(true);
+}
+
+/** Chờ (tối đa 3 giây) gửi nốt lượt còn trong hàng chờ trước khi tải hàng đợi hôm nay; xem `settleOutbox`. */
+export async function settleOutboxBeforeLoad(): Promise<void> {
+  if (typeof navigator !== "undefined" && !navigator.onLine) return;
+  await hydrateOutbox(); // nạp lượt còn trong IndexedDB nếu guard chưa kịp nạp
+  if (outbox) await settleOutbox(outbox, typeof navigator === "undefined" || navigator.onLine);
 }

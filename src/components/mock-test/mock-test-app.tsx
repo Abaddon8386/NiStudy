@@ -14,6 +14,8 @@ import {
   newSeed,
   saveProgress,
   scoreMockTest,
+  signatureMatches,
+  testSignature,
   type Answers,
   type HistoryEntry,
   type MockLevel,
@@ -35,6 +37,9 @@ type Phase =
   | { k: "result"; test: MockTest; answers: Answers; timedOut: boolean }
   | { k: "error"; retry: () => void; discard?: () => void };
 
+const CHANGED_NOTICE = "Đề đã thay đổi do cập nhật nội dung, bài đang làm không mở lại được. Bạn có thể làm đề mới.";
+const NO_REVIEW_NOTICE = "Không xem lại chi tiết được vì nội dung đã cập nhật.";
+
 const shell = "mx-auto flex min-h-dvh w-full max-w-[640px] flex-col justify-center px-4 py-10";
 
 export function MockTestApp() {
@@ -44,6 +49,8 @@ export function MockTestApp() {
   const [plan, setPlan] = useState<PlanState>({ status: "loading" });
   const [history, setHistory] = useState<HistoryEntry[]>([]);
   const [starting, setStarting] = useState(false);
+  /** Thông báo trên màn bắt đầu (đề đổi do cập nhật nội dung, không xem lại chi tiết được). */
+  const [notice, setNotice] = useState<string | null>(null);
   const sources = useRef(new Map<MockLevel, MockSource>());
   const uid = useRef("local");
 
@@ -70,6 +77,7 @@ export function MockTestApp() {
       total: score.total,
       timedOut: p.timedOut,
       sections: score.sections.map((s) => ({ id: s.id, correct: s.correct, total: s.total })),
+      sig: testSignature(test),
     });
     clearProgress(st, uid.current);
     setHistory(next);
@@ -97,6 +105,13 @@ export function MockTestApp() {
         try {
           const test = buildMockTest(saved.level, saved.seed, await source(saved.level));
           if (!alive) return;
+          if (!signatureMatches(saved.sig, test)) {
+            // Nội dung đã cập nhật: đề dựng lại khác đề đã làm, không gán đáp án cũ cho câu khác.
+            clearProgress(st, id);
+            setNotice(CHANGED_NOTICE);
+            setPhase({ k: "start" });
+            return;
+          }
           if (isExpired(saved.startedAt, Date.now())) finalize(test, saved, { answers: saved.answers, plays: saved.plays, timedOut: true });
           else setPhase({ k: "taking", test, progress: saved });
         } catch {
@@ -146,7 +161,7 @@ export function MockTestApp() {
   /** Dựng đề mới theo seed mới và vào làm bài ngay. */
   async function begin(l: MockLevel) {
     const test = buildMockTest(l, newSeed(), await source(l));
-    const progress: MockProgress = { v: 1, level: l, seed: test.seed, startedAt: Date.now(), answers: {}, plays: {}, section: 0 };
+    const progress: MockProgress = { v: 1, level: l, seed: test.seed, startedAt: Date.now(), answers: {}, plays: {}, section: 0, sig: testSignature(test) };
     saveProgress(browserStorage(), uid.current, progress);
     setPhase({ k: "taking", test, progress });
   }
@@ -165,6 +180,11 @@ export function MockTestApp() {
   async function review(e: HistoryEntry) {
     try {
       const test = buildMockTest(e.level, e.seed, await source(e.level));
+      if (!signatureMatches(e.sig, test)) {
+        setNotice(`${NO_REVIEW_NOTICE} Điểm đã lưu: ${e.correct}/${e.total} câu đúng.`);
+        return;
+      }
+      setNotice(null);
       setPhase({ k: "result", test, answers: e.answers, timedOut: e.timedOut });
     } catch {
       setPlan({ status: "error" });
@@ -212,6 +232,7 @@ export function MockTestApp() {
         timedOut={phase.timedOut}
         onNew={() => {
           setLevel(phase.test.level);
+          setNotice(null);
           void begin(phase.test.level).catch(() => setPhase({ k: "start" }));
         }}
         onBack={() => setPhase({ k: "start" })}
@@ -229,6 +250,7 @@ export function MockTestApp() {
       starting={starting}
       history={history}
       onReview={(e) => void review(e)}
+      notice={notice}
     />
   );
 }

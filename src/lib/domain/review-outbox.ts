@@ -55,6 +55,7 @@ export interface OutboxOptions {
 export class ReviewOutbox {
   private items: Item[] = [];
   private failures = 0;
+  private rejected = 0;
   private retryAt = 0;
   private inflight: Promise<void> | null = null;
   private readonly store?: OutboxStore;
@@ -96,6 +97,17 @@ export class ReviewOutbox {
   /** Đang có lỗi gửi liên tiếp (mất mạng hoặc máy chủ không phản hồi): dùng cho dải báo trạng thái (FR-26). */
   get failing(): boolean {
     return this.failures > 0;
+  }
+
+  /** Số lượt máy chủ từ chối (không lưu được, bị bỏ) kể từ lần `dismissRejected()`: UI báo người dùng thay vì mất im lặng. */
+  get rejectedCount(): number {
+    return this.rejected;
+  }
+
+  dismissRejected(): void {
+    if (this.rejected === 0) return;
+    this.rejected = 0;
+    this.onChange();
   }
 
   /**
@@ -148,6 +160,7 @@ export class ReviewOutbox {
     this.epoch++;
     this.items = [];
     this.failures = 0;
+    this.rejected = 0;
     this.retryAt = 0;
     this.onChange();
   }
@@ -209,6 +222,7 @@ export class ReviewOutbox {
       } catch (e) {
         if (e instanceof SubmitError && e.permanent) {
           this.warn("submit_reviews: lô bị từ chối, bỏ", e.message);
+          this.rejected += batch.length;
           this.drop(batch.map((b) => b.review_id));
           continue;
         }
@@ -221,7 +235,10 @@ export class ReviewOutbox {
       if (hadFailures) this.onChange();
       const done: string[] = [];
       for (const r of results) {
-        if (r.status === "rejected") this.warn("submit_reviews: lượt bị từ chối", r.review_id);
+        if (r.status === "rejected") {
+          this.warn("submit_reviews: lượt bị từ chối", r.review_id);
+          this.rejected++;
+        }
         if (r.status === "accepted" || r.status === "duplicate" || r.status === "rejected") done.push(r.review_id);
       }
       // Lượt không có trong kết quả (máy chủ bỏ sót) giữ lại; không có tiến triển thì dừng, tránh vòng lặp vô hạn.
@@ -242,5 +259,29 @@ export class ReviewOutbox {
     if (store && ids.length > 0) {
       void (async () => store.remove(ids))().catch((e) => this.warn("outbox: không xóa được khỏi IndexedDB", e));
     }
+  }
+}
+
+/**
+ * Trước khi tải hàng đợi hôm nay: nếu còn lượt chưa gửi và đang online thì chờ gửi xong, tối đa `maxMs`,
+ * để thẻ vừa ôn không hiện lại như đến hạn. Offline hoặc hàng chờ rỗng thì không chờ gì.
+ * Hết hạn chờ thì cứ tiếp tục (lượt vẫn ở hàng chờ, gửi sau).
+ */
+export async function settleOutbox(
+  outbox: { size: number; flush(force?: boolean): Promise<void> },
+  online: boolean,
+  maxMs = 3000,
+): Promise<void> {
+  if (!online || outbox.size === 0) return;
+  let timer: ReturnType<typeof setTimeout> | undefined;
+  try {
+    await Promise.race([
+      outbox.flush(true).catch(() => {}),
+      new Promise<void>((resolve) => {
+        timer = setTimeout(resolve, maxMs);
+      }),
+    ]);
+  } finally {
+    clearTimeout(timer);
   }
 }

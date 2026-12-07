@@ -31,6 +31,7 @@ export function StartScreen({
   starting,
   history,
   onReview,
+  notice,
 }: {
   level: MockLevel;
   onLevel: (l: MockLevel) => void;
@@ -40,6 +41,7 @@ export function StartScreen({
   starting: boolean;
   history: HistoryEntry[];
   onReview: (e: HistoryEntry) => void;
+  notice?: string | null;
 }) {
   const short = plan.status === "ready" ? shortfalls(plan.test) : [];
   const empty = plan.status === "ready" && plan.test.sections.every((s) => s.questions.length === 0);
@@ -59,6 +61,12 @@ export function StartScreen({
           title="Thi thử"
           subtitle="Một bài tổng hợp 40 phút, chấm theo từng phần. Không phải đề chính thức."
         />
+
+        {notice ? (
+          <Notice tone="info" role="status" className="mt-6">
+            <span data-testid="mock-notice">{notice}</span>
+          </Notice>
+        ) : null}
 
         <div className="mt-6">
           <ChipGroup legend="Chọn cấp" name="mock-level" value={level} options={LEVELS} onChange={onLevel} />

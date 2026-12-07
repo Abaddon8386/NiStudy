@@ -191,11 +191,14 @@ begin
   end if;
   raise notice 'OK lượt cũ hơn: log được ghi, card_states giữ nguyên';
 
-  -- reviewed_at tương lai +10 phút -> rejected.
+  -- reviewed_at tương lai +1 giờ (đồng hồ máy nhanh; migration 20261207000001) -> accepted, reviewed_at lưu bị kẹp <= now().
   select s.status into st from public.submit_reviews(
-    jsonb_build_array(public.t_mk(gen_random_uuid(), 'vocab:6', 3, now() + interval '10 minutes', today, due1, 1))) s;
-  if st is distinct from 'rejected' then raise exception 'FAIL tương lai: %', st; end if;
-  raise notice 'OK reviewed_at +10 phút bị rejected';
+    jsonb_build_array(public.t_mk('11111111-1111-1111-1111-111111111199', 'vocab:1', 3, now() + interval '1 hour', today, due1, 1))) s;
+  if st is distinct from 'accepted' then raise exception 'FAIL tương lai +1 giờ: %', st; end if;
+  if (select reviewed_at from public.review_logs where review_id = '11111111-1111-1111-1111-111111111199') > now() then
+    raise exception 'FAIL reviewed_at tương lai không bị kẹp';
+  end if;
+  raise notice 'OK reviewed_at +1 giờ được chấp nhận và kẹp <= now()';
 
   -- study_date lệch 3 ngày -> rejected.
   select s.status into st from public.submit_reviews(

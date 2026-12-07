@@ -29,6 +29,8 @@ export interface MockProgress {
   plays: Record<string, number>;
   /** Chỉ số phần đang xem. */
   section: number;
+  /** Chữ ký đề lúc bắt đầu (`testSignature`); thiếu = bản cũ, coi như không khớp. */
+  sig?: string;
 }
 
 export interface HistoryEntry {
@@ -42,6 +44,8 @@ export interface HistoryEntry {
   total: number;
   timedOut: boolean;
   sections: { id: SectionId; correct: number; total: number }[];
+  /** Chữ ký đề lúc nộp (`testSignature`); thiếu = bản cũ, chỉ hiện điểm, không xem lại chi tiết. */
+  sig?: string;
 }
 
 export const progressKey = (userId: string) => `${MOCK_STORAGE_PREFIX}progress:${userId}`;
@@ -80,7 +84,16 @@ export function parseProgress(v: unknown): MockProgress | null {
   if (typeof o.startedAt !== "number" || !Number.isFinite(o.startedAt)) return null;
   if (!isRecordOfInts(o.answers) || !isRecordOfInts(o.plays)) return null;
   const section = typeof o.section === "number" && Number.isInteger(o.section) && o.section >= 0 ? o.section : 0;
-  return { v: 1, level: o.level, seed: o.seed, startedAt: o.startedAt, answers: o.answers, plays: o.plays, section };
+  return {
+    v: 1,
+    level: o.level,
+    seed: o.seed,
+    startedAt: o.startedAt,
+    answers: o.answers,
+    plays: o.plays,
+    section,
+    ...(typeof o.sig === "string" && o.sig ? { sig: o.sig } : {}),
+  };
 }
 
 export function loadProgress(storage: StorageLike | null, userId: string): MockProgress | null {
@@ -120,6 +133,7 @@ function parseEntry(v: unknown): HistoryEntry | null {
     total: o.total,
     timedOut: o.timedOut === true,
     sections,
+    ...(typeof o.sig === "string" && o.sig ? { sig: o.sig } : {}),
   };
 }
 

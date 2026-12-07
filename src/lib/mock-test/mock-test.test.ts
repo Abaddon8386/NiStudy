@@ -17,6 +17,8 @@ import {
   saveProgress,
   scoreMockTest,
   shortfalls,
+  signatureMatches,
+  testSignature,
   MOCK_DURATION_MS,
   MOCK_STORAGE_PREFIX,
   type HistoryEntry,
@@ -371,5 +373,44 @@ describe("lưu trữ", () => {
       expect(loadHistory(st, "u")).toEqual([]);
       expect(addHistory(st, "u", entry(1))).toHaveLength(1);
     }
+  });
+});
+
+describe("chữ ký đề (nội dung đổi)", () => {
+  it("cùng nội dung + seed thì cùng chữ ký; chữ ký ổn định", () => {
+    const a = buildMockTest("N5", "seed-1", source());
+    const b = buildMockTest("N5", "seed-1", source());
+    expect(testSignature(a)).toBe(testSignature(b));
+    expect(testSignature(a)).toMatch(/^[0-9a-f]{8}$/);
+    expect(signatureMatches(testSignature(a), b)).toBe(true);
+  });
+
+  it("nội dung đổi (bớt bài, sửa đáp án) thì không khớp", () => {
+    const base = buildMockTest("N5", "seed-1", source());
+    const sig = testSignature(base);
+    const fewer = buildMockTest("N5", "seed-1", source({ readings: ["r1", "r2"].map((id) => passage(id, "reading")) }));
+    expect(signatureMatches(sig, fewer)).toBe(false);
+    // Sửa nội dung đáp án một bài đọc.
+    const edited = source();
+    edited.readings[0].questions[0].choices = ["x", "y", "z", "w"];
+    expect(signatureMatches(sig, buildMockTest("N5", "seed-1", edited))).toBe(false);
+  });
+
+  it("thiếu chữ ký (bản lưu cũ) coi như không khớp", () => {
+    expect(signatureMatches(undefined, buildMockTest("N5", "s", source()))).toBe(false);
+  });
+
+  it("sig được lưu/đọc cùng tiến độ và lịch sử; bản cũ không có sig vẫn đọc được", () => {
+    const st = fakeStorage();
+    const p = { v: 1 as const, level: "N5" as const, seed: "a", startedAt: 1, answers: {}, plays: {}, section: 0, sig: "abcd1234" };
+    saveProgress(st, "u", p);
+    expect(loadProgress(st, "u")?.sig).toBe("abcd1234");
+    st.setItem(progressKey("u"), JSON.stringify({ ...p, sig: undefined }));
+    expect(loadProgress(st, "u")?.sig).toBeUndefined();
+    addHistory(st, "u", { ...entry(1), sig: "ff" });
+    addHistory(st, "u", entry(2));
+    const h = loadHistory(st, "u");
+    expect(h[0].sig).toBeUndefined();
+    expect(h[1].sig).toBe("ff");
   });
 });

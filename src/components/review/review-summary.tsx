@@ -1,6 +1,7 @@
 import type { SessionSummary } from "@/lib/domain/session";
 import { Button } from "@/ui/Button";
 import { Notice } from "@/ui/Notice";
+import { RejectedNotice } from "./rejected-notice";
 import { Art } from "@/components/art/Art";
 import { Seal } from "@/ui/Seal";
 import { CountUp } from "@/ui/motion/CountUp";
@@ -26,7 +27,17 @@ const CONFETTI = [
 ] as const;
 
 /** Tổng kết phiên ôn (S-08): khối teal có dấu triện, XP phiên (= số lượt) thật lớn, phân bố Quên/Khó nhớ/Nhớ/Dễ. */
-export function ReviewSummary({ summary, pending }: { summary: SessionSummary; pending: number }) {
+export function ReviewSummary({
+  summary,
+  pending,
+  rejected = 0,
+  onDismissRejected,
+}: {
+  summary: SessionSummary;
+  pending: number;
+  rejected?: number;
+  onDismissRejected?: () => void;
+}) {
   return (
     <main
       id="noi-dung"
@@ -68,6 +79,8 @@ export function ReviewSummary({ summary, pending }: { summary: SessionSummary; p
       <div data-testid="send-status" role="status">
         {pending > 0 ? <Notice tone="warn">{`Còn ${pending} lượt chưa gửi, sẽ thử lại.`}</Notice> : null}
       </div>
+
+      <RejectedNotice count={rejected} onDismiss={onDismissRejected} />
 
       <div className="flex flex-col gap-3">
         <Button href="/" size="lg">

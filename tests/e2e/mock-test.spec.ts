@@ -360,21 +360,63 @@ test.describe("Thi thử", () => {
   test("mở lại khi đã quá 40 phút thì nộp luôn", async ({ page }) => {
     await mockContent(page);
     await loginAndWaitHome(page);
+    await startN5(page);
+    // Lùi giờ bắt đầu của bài đang làm (giữ nguyên seed và chữ ký đề).
     await page.evaluate(
       ([uid]) => {
-        localStorage.setItem(
-          `nihongo:mock-test:progress:${uid}`,
-          JSON.stringify({ v: 1, level: "N5", seed: "qua-gio", startedAt: Date.now() - 41 * 60 * 1000, answers: {}, plays: {}, section: 0 }),
-        );
+        const k = `nihongo:mock-test:progress:${uid}`;
+        const p = JSON.parse(localStorage.getItem(k) ?? "{}");
+        localStorage.setItem(k, JSON.stringify({ ...p, startedAt: Date.now() - 41 * 60 * 1000 }));
       },
       [USER_ID],
     );
+    page.on("dialog", (d) => void d.accept());
     await page.goto("/thi-thu");
     await expect(page.getByTestId("mock-total")).toHaveText("Đúng 0/32 câu (0%)");
     await expect(page.getByText("Đã hết 40 phút, bài được tự động nộp.")).toBeVisible();
     // Bài dở đã xóa, lịch sử ghi nhận hết giờ.
     await page.getByRole("button", { name: "Về màn bắt đầu" }).click();
     await expect(page.getByTestId("mock-history")).toContainText("(hết giờ)");
+  });
+
+  test("nội dung đã đổi: bài đang làm cũ (không khớp chữ ký) không mở lại, báo ngắn và cho làm đề mới", async ({ page }) => {
+    await mockContent(page);
+    await loginAndWaitHome(page);
+    await page.evaluate(
+      ([uid]) => {
+        localStorage.setItem(
+          `nihongo:mock-test:progress:${uid}`,
+          JSON.stringify({ v: 1, level: "N5", seed: "doi", startedAt: Date.now(), answers: { "v-r:vocab:1": 0 }, plays: {}, section: 0, sig: "00000000" }),
+        );
+      },
+      [USER_ID],
+    );
+    await page.goto("/thi-thu");
+    await expect(page.getByTestId("mock-notice")).toContainText("Đề đã thay đổi do cập nhật nội dung");
+    await expect(page.getByRole("button", { name: "Bắt đầu" })).toBeEnabled();
+    const left = await page.evaluate(([uid]) => localStorage.getItem(`nihongo:mock-test:progress:${uid}`), [USER_ID]);
+    expect(left).toBeNull();
+  });
+
+  test("nội dung đã đổi: xem lại lịch sử cũ chỉ hiện điểm đã lưu", async ({ page }) => {
+    await mockContent(page);
+    await loginAndWaitHome(page);
+    await page.evaluate(
+      ([uid]) => {
+        localStorage.setItem(
+          `nihongo:mock-test:history:${uid}`,
+          JSON.stringify([
+            { level: "N5", seed: "cu", startedAt: 1, finishedAt: 2, answers: {}, plays: {}, correct: 20, total: 32, timedOut: false, sections: [] },
+          ]),
+        );
+      },
+      [USER_ID],
+    );
+    await page.goto("/thi-thu");
+    await page.getByTestId("mock-history").getByRole("button", { name: "Xem lại" }).click();
+    await expect(page.getByTestId("mock-notice")).toContainText("Không xem lại chi tiết được vì nội dung đã cập nhật");
+    await expect(page.getByTestId("mock-notice")).toContainText("20/32");
+    await expect(page.getByTestId("review-question")).toHaveCount(0);
   });
 
   test("hết giờ trong lúc làm: đồng hồ báo mốc 5 phút, 1 phút rồi tự nộp", async ({ page }) => {

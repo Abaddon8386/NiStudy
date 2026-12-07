@@ -1,6 +1,6 @@
 import { describe, expect, it, vi } from "vitest";
 import type { ReviewPayload } from "./review";
-import { ReviewOutbox, SubmitError, type OutboxStore, type SubmitResult } from "./review-outbox";
+import { ReviewOutbox, SubmitError, settleOutbox, type OutboxStore, type SubmitResult } from "./review-outbox";
 
 const U = "u1";
 const mk = (n: number) => ({ review_id: `r${n}` }) as unknown as ReviewPayload;
@@ -42,6 +42,34 @@ describe("ReviewOutbox", () => {
     await outbox.flush();
     expect(warn).toHaveBeenCalledTimes(1);
     expect(outbox.size).toBe(1); // r2 bị bỏ sót nên còn
+  });
+
+  it("đếm lượt bị từ chối (cả lô bị từ chối vĩnh viễn), báo qua onChange, đóng được và clear() đặt lại", async () => {
+    let permanent = false;
+    const onChange = vi.fn();
+    const outbox = new ReviewOutbox(
+      async (b) => {
+        if (permanent) throw new SubmitError("22023", true);
+        return b.map((x) => ({ review_id: x.review_id, status: x.review_id === "r1" ? "rejected" : "accepted" }));
+      },
+      { schedule: () => {}, warn: () => {}, onChange },
+    );
+    expect(outbox.rejectedCount).toBe(0);
+    outbox.enqueue(mk(1), U);
+    outbox.enqueue(mk(2), U);
+    await vi.waitFor(() => expect(outbox.size).toBe(0));
+    expect(outbox.rejectedCount).toBe(1);
+    const calls = onChange.mock.calls.length;
+    outbox.dismissRejected();
+    expect(outbox.rejectedCount).toBe(0);
+    expect(onChange.mock.calls.length).toBeGreaterThan(calls);
+    permanent = true;
+    outbox.enqueue(mk(3), U);
+    outbox.enqueue(mk(4), U);
+    await vi.waitFor(() => expect(outbox.size).toBe(0));
+    expect(outbox.rejectedCount).toBeGreaterThanOrEqual(2);
+    outbox.clear();
+    expect(outbox.rejectedCount).toBe(0);
   });
 
   it("lỗi mạng: giữ lượt, backoff gấp đôi có trần, thành công thì đặt lại", async () => {
@@ -392,5 +420,42 @@ describe("ReviewOutbox với kho bền", () => {
     expect(bad.size).toBe(1);
     expect(bad.unpersistedCount).toBe(1);
     expect(hold().unpersistedCount).toBe(0);
+  });
+});
+
+describe("settleOutbox", () => {
+  it("hàng chờ rỗng hoặc offline: không chờ, không gửi", async () => {
+    const flush = vi.fn(async () => {});
+    await settleOutbox({ size: 0, flush }, true);
+    await settleOutbox({ size: 3, flush }, false);
+    expect(flush).not.toHaveBeenCalled();
+  });
+
+  it("còn lượt và online: chờ flush xong", async () => {
+    let done = false;
+    const flush = vi.fn(async () => {
+      await new Promise((r) => setTimeout(r, 10));
+      done = true;
+    });
+    await settleOutbox({ size: 2, flush }, true, 1000);
+    expect(flush).toHaveBeenCalledWith(true);
+    expect(done).toBe(true);
+  });
+
+  it("flush treo: dừng chờ sau maxMs; flush lỗi cũng không ném", async () => {
+    vi.useFakeTimers();
+    try {
+      const hang = vi.fn(() => new Promise<void>(() => {}));
+      let resolved = false;
+      const p = settleOutbox({ size: 1, flush: hang }, true, 3000).then(() => (resolved = true));
+      await vi.advanceTimersByTimeAsync(2999);
+      expect(resolved).toBe(false);
+      await vi.advanceTimersByTimeAsync(2);
+      await p;
+      expect(resolved).toBe(true);
+    } finally {
+      vi.useRealTimers();
+    }
+    await expect(settleOutbox({ size: 1, flush: async () => Promise.reject(new Error("x")) }, true)).resolves.toBeUndefined();
   });
 });

@@ -11,7 +11,7 @@ import { canResume } from "@/lib/domain/session-resume";
 import { studyDate } from "@/lib/domain/study-day";
 import { deviceTimeZone, loadTodaySession } from "@/lib/learning/api";
 import { createClient } from "@/lib/supabase/client";
-import { getOutbox, useOutboxFailing, usePendingCount, useUnpersistedCount } from "@/lib/learning/outbox";
+import { dismissRejected, getOutbox, settleOutboxBeforeLoad, useOutboxFailing, usePendingCount, useRejectedCount, useUnpersistedCount } from "@/lib/learning/outbox";
 import { deleteSnapshot, loadSnapshot, saveSnapshot } from "@/lib/offline/db";
 import { useOnline } from "@/lib/offline/network-status";
 import { speak, speechTextForCard, useAutoSpeak, useJapaneseVoice } from "@/lib/speech";
@@ -19,6 +19,7 @@ import { CardBack, CardFront } from "./card-faces";
 import { KindBand } from "./kind-band";
 import { ReviewSummary } from "./review-summary";
 import { Notice } from "@/ui/Notice";
+import { RejectedNotice } from "./rejected-notice";
 import { RatingButton } from "@/ui/RatingButton";
 
 const RATING_LABELS: { rating: FsrsRating; label: string }[] = [
@@ -49,6 +50,7 @@ export function ReviewSession() {
   const online = useOnline();
   const failing = useOutboxFailing();
   const unpersisted = useUnpersistedCount();
+  const rejected = useRejectedCount();
 
   const start = useCallback(async () => {
     setLoad({ kind: "loading" });
@@ -81,6 +83,8 @@ export function ReviewSession() {
     }
     sessionId.current = crypto.randomUUID();
     studyDay.current = today;
+    // Còn lượt chưa gửi thì chờ gửi nốt (tối đa 3 giây) để thẻ vừa ôn không quay lại như đến hạn.
+    await settleOutboxBeforeLoad();
     const r = await loadTodaySession();
     if (!r.ok) {
       setLoad({ kind: navigator.onLine ? "error" : "offline" });
@@ -299,7 +303,7 @@ export function ReviewSession() {
   }
 
   if (isFinished(s) || !card || !summary) {
-    return <ReviewSummary summary={summary ?? summarize([])} pending={pending} />;
+    return <ReviewSummary summary={summary ?? summarize([])} pending={pending} rejected={rejected} onDismissRejected={dismissRejected} />;
   }
 
   const total = s.cards.length;
@@ -317,6 +321,7 @@ export function ReviewSession() {
           </Notice>
         ) : null}
       </div>
+      <RejectedNotice count={rejected} onDismiss={dismissRejected} className="mb-2" />
       <header className="flex items-center gap-3">
         <Link href="/" className="inline-flex min-h-11 min-w-11 items-center rounded-full px-2 text-base font-medium">
           Thoát
