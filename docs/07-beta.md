@@ -34,7 +34,7 @@ Nếu sau 2 tuần chưa đủ 10 người: kéo dài thêm một tuần một l
 
 Tick từng mục trước khi gửi lời mời.
 
-- [ ] **Email đăng ký.** Dịch vụ email mặc định của Supabase giới hạn rất thấp số email mỗi giờ và chỉ để thử nghiệm. Có hai cách: cấu hình SMTP riêng trước khi mời nhiều người, hoặc mời theo đợt nhỏ (mỗi đợt vài người, cách nhau vài giờ). Nếu người thử gặp lỗi 429 khi đăng ký, bảo họ thử lại sau một giờ.
+- [ ] **Email đăng ký.** Dịch vụ email mặc định của Supabase giới hạn rất thấp số email mỗi giờ và chỉ để thử nghiệm. Có hai cách: cấu hình SMTP riêng trước khi mời nhiều người (hướng dẫn, mẫu thư tiếng Việt và cách kiểm: `docs/08-email.md`), hoặc mời theo đợt nhỏ (mỗi đợt vài người, cách nhau vài giờ). Nếu người thử gặp lỗi 429 khi đăng ký, bảo họ thử lại sau một giờ.
 - [ ] **Đăng nhập Google.** Ứng dụng OAuth đang ở chế độ Testing: chỉ tài khoản trong danh sách Test users đăng nhập được. Thêm email người thử vào danh sách đó, hoặc bảo họ đăng ký bằng email và mật khẩu. Không ghi email người thử vào repo.
 - [ ] **Nội dung.** Nội dung học còn là bản nháp chưa duyệt. Nên duyệt trước nhóm người thử hay gặp nhất: kana, kanji và từ vựng N5 (qua trang duyệt khi chạy `pnpm dev`). Trang chính có ghi chú "Bản thử" báo nội dung đang soạn, kèm link Góp ý; người thử có thể ẩn ghi chú.
 - [ ] **Link Góp ý.** Mở link Góp ý (Cài đặt và chân trang). Phải ra form "Góp ý dùng thử" khi đã đăng nhập GitHub. Kiểm cả khi chưa đăng nhập GitHub: GitHub sẽ yêu cầu đăng nhập.

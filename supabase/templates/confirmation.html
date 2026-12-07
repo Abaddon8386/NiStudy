@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="vi" xmlns="http://www.w3.org/1999/xhtml">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<meta name="supported-color-schemes" content="light dark">
+<title>Xác nhận email NiStudy</title>
+<style>
+  @media (prefers-color-scheme: dark) {
+    .bg { background-color: #1f201d !important; }
+    .card { background-color: #2b2c28 !important; }
+    .t1 { color: #f3f1ec !important; }
+    .t2 { color: #c9c8c2 !important; }
+    .btn { background-color: #ffd84a !important; }
+    .btn a { color: #1f201d !important; }
+    .lnk { color: #ffd84a !important; }
+    .rule { border-top-color: #4a4b46 !important; }
+  }
+</style>
+</head>
+<body class="bg" style="margin:0;padding:0;background-color:#f3f1ec;">
+<table role="presentation" class="bg" width="100%" cellpadding="0" cellspacing="0" border="0" style="background-color:#f3f1ec;">
+<tr><td align="center" style="padding:24px 12px;">
+  <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" style="max-width:560px;">
+    <tr><td style="padding:0 4px 16px 4px;font-family:'Be Vietnam Pro',Arial,Helvetica,sans-serif;font-size:20px;line-height:28px;font-weight:700;color:#1f201d;" class="t1">
+      <span style="background-color:#ffd84a;color:#1f201d;padding:0 6px;border-radius:4px;">Ni</span>Study
+    </td></tr>
+    <tr><td class="card" style="background-color:#ffffff;border-radius:16px;padding:32px 28px;font-family:'Be Vietnam Pro',Arial,Helvetica,sans-serif;">
+      <h1 class="t1" style="margin:0 0 16px 0;font-size:24px;line-height:32px;font-weight:700;color:#1f201d;">Xác nhận email của bạn</h1>
+      <p class="t1" style="margin:0 0 24px 0;font-size:16px;line-height:26px;color:#1f201d;">Chào bạn, cảm ơn bạn đã đăng ký NiStudy. Bấm nút bên dưới để xác nhận email và bắt đầu học tiếng Nhật.</p>
+      <table role="presentation" cellpadding="0" cellspacing="0" border="0" style="margin:0 0 24px 0;">
+        <tr><td class="btn" align="center" bgcolor="#1b6e66" style="background-color:#1b6e66;border-radius:26px;">
+          <a href="{{ .RedirectTo }}?token_hash={{ .TokenHash }}&amp;type=email" style="display:inline-block;min-height:52px;line-height:52px;padding:0 32px;font-family:'Be Vietnam Pro',Arial,Helvetica,sans-serif;font-size:18px;font-weight:700;color:#ffffff;text-decoration:none;">Xác nhận email</a>
+        </td></tr>
+      </table>
+      <p class="t2" style="margin:0 0 8px 0;font-size:14px;line-height:22px;color:#636361;">Nếu nút không bấm được, hãy sao chép liên kết này vào trình duyệt:</p>
+      <p style="margin:0 0 24px 0;font-size:14px;line-height:22px;word-break:break-all;"><a class="lnk" href="{{ .RedirectTo }}?token_hash={{ .TokenHash }}&amp;type=email" style="color:#1b6e66;text-decoration:underline;">{{ .RedirectTo }}?token_hash={{ .TokenHash }}&amp;type=email</a></p>
+      <div class="rule" style="border-top:1px solid #e7e3da;font-size:0;line-height:0;height:0;">&nbsp;</div>
+      <p class="t2" style="margin:16px 0 0 0;font-size:14px;line-height:22px;color:#636361;">Liên kết có hiệu lực trong 1 giờ và chỉ dùng được một lần. Nếu bạn không đăng ký NiStudy, hãy bỏ qua email này; không có tài khoản nào được kích hoạt.</p>
+    </td></tr>
+    <tr><td class="t2" style="padding:16px 4px 0 4px;font-family:'Be Vietnam Pro',Arial,Helvetica,sans-serif;font-size:14px;line-height:22px;color:#636361;">
+      Email tự động từ NiStudy. Vui lòng không trả lời thư này.
+    </td></tr>
+  </table>
+</td></tr>
+</table>
+</body>
+</html>
