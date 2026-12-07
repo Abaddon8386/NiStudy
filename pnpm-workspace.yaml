@@ -1,3 +1,10 @@
 allowBuilds:
   esbuild: true
   "@swc/core": true
+
+# Vá lỗ hổng ở gói gián tiếp mà gói cha ghim cứng (@serwist/build ghim zod 4.6.5, glob 13.0.6).
+# Gỡ khi @serwist/build và @typescript-eslint tự nâng lên bản đã vá.
+overrides:
+  "zod@<4.6.6": "4.6.7"
+  "glob@<14.0.6": "14.0.7"
+  "minimatch@>=11.0.6 <11.0.10": "11.0.10"
