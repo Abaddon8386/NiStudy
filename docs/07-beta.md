@@ -132,7 +132,7 @@ Nhắc người thử:
 ### 6.1 Từng bước
 
 1. **Mỗi góp ý một issue.** Một tin nhắn có nhiều ý thì tách nhiều issue. Issue từ tin nhắn trực tiếp: dùng mẫu "Góp ý dùng thử", không ghi tên, chỉ ghi mã người thử.
-2. **Phân loại** theo trường "Mức độ" của mẫu. Gắn nhãn tương ứng (tạo nhãn trên GitHub trước đợt thử, ví dụ `beta`, `loi-chan`).
+2. **Phân loại** theo trường "Mức độ" của mẫu. Mẫu "Góp ý dùng thử" tự gắn nhãn `beta`; lỗi chặn thì gắn thêm nhãn `loi-chan` (hai nhãn đã có trên GitHub).
 3. **Gộp trùng.** Nhiều người báo cùng một lỗi thì giữ một issue, ghi các mã người thử đã gặp, đóng các issue trùng và trỏ về issue chính.
 4. **Thời hạn.** Lỗi chặn: sửa trong 48 giờ kể từ khi nhận (hoặc ghi rõ lý do chưa sửa trong issue). Lỗi khó chịu: xếp vào backlog. Góp ý cải thiện: xét sau đợt thử.
 5. **Phản hồi.** Khi sửa xong, báo lại người thử (qua kênh họ đã gửi).

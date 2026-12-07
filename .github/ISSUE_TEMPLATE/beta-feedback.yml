@@ -1,6 +1,7 @@
 name: Góp ý dùng thử
 description: Báo lỗi hoặc góp ý khi dùng thử NiStudy
 title: "[Góp ý] "
+labels: ["beta"]
 body:
   - type: markdown
     attributes:
