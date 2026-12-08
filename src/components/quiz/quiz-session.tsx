@@ -252,7 +252,7 @@ export function QuizSession() {
 
   if (phase.kind === "menu") {
     const modes: { value: QuizMode; title: string; glyph: string; hint: string; locked: boolean }[] = [
-      { value: "read", title: "Đọc", glyph: "読", hint: "Xem chữ, chọn nghĩa", locked: false },
+      { value: "read", title: "Đọc", glyph: "読", hint: "Chọn nghĩa, chữ hoặc âm Hán Việt", locked: false },
       { value: "listen", title: "Nghe", glyph: "聞", hint: "Nghe từ, chọn nghĩa", locked: !listenOk },
     ];
     const noVoice = voiceStatus === "unsupported" || voiceStatus === "no-voice";

@@ -429,6 +429,7 @@ test.describe("trắc nghiệm nghe (FR-C3)", () => {
     await openQuiz(page, false);
     await expect(page.getByRole("radio", { name: /Nghe/ })).toBeDisabled();
     await expect(page.getByRole("radio", { name: /Đọc/ })).toBeChecked();
+    await expect(page.getByText("Chọn nghĩa, chữ hoặc âm Hán Việt")).toBeVisible();
     await expect(page.getByTestId("listen-locked")).toContainText("Thiết bị chưa có giọng tiếng Nhật");
     await expect(page.getByRole("link", { name: /Cài đặt/ })).toHaveAttribute("href", "/cai-dat");
     await axe(page);
