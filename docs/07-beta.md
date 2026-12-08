@@ -1,8 +1,8 @@
 # Kế hoạch dùng thử (beta) — NiStudy
 
-Trạng thái: Bản nháp — 07/12/2026
+Trạng thái: Bản nháp — 07/12/2026, soát theo app 08/12/2026
 
-Phiên bản: 0.1
+Phiên bản: 0.2
 
 Tài liệu này phục vụ mục "10–20 người dùng beta" của giai đoạn 7 trong `docs/00-plan.md`. Nó gồm: mục tiêu, việc cần làm trước khi mời, lời mời mẫu, kịch bản thử, cách góp ý và quy trình xử lý góp ý. Kịch bản bám checklist điện thoại ở `docs/05-test-plan.md` mục 6.2.
 
@@ -41,6 +41,7 @@ Tick từng mục trước khi gửi lời mời.
 - [ ] **Môi trường.** Bản đang chạy dùng môi trường phát triển. Dữ liệu người thử (tài khoản, tiến độ ôn) có thể bị xóa khi chuyển sang môi trường chính thức. Phải nói trước với người thử (đã có trong lời mời mẫu).
 - [ ] **Sentry.** Nếu bật Sentry trước đợt thử, cập nhật `/chinh-sach-rieng-tu` trước (xem `docs/05-test-plan.md` mục 5.7).
 - [ ] **Bảng theo dõi** (mục 6.3) đã chuẩn bị, lưu ngoài repo nếu có thông tin liên lạc.
+- [ ] **Trắc nghiệm với người mới.** Kana không tính vào điều kiện 10 thẻ (FR-19), nên người chưa biết kana chưa mở được trắc nghiệm ngày đầu. Kịch bản bước 5 đã tính trường hợp này; quyết định có đổi hay không ghi ở đây.
 
 ---
 
@@ -50,13 +51,13 @@ Gửi riêng từng người qua Messenger hoặc Zalo. Sửa phần trong ngo�
 
 ### 3.1 Bản có GitHub
 
-> Chào [tên], mình đang làm một web học tiếng Nhật cho người Việt (N5–N4), tên NiStudy. Mình cần bạn dùng thử khoảng 20 phút và cho mình biết chỗ nào lỗi hoặc khó hiểu.
+> Chào [tên], mình đang làm một web học tiếng Nhật cho người Việt (N5–N4), tên NiStudy. Mình cần bạn dùng thử khoảng 20–30 phút và cho mình biết chỗ nào lỗi hoặc khó hiểu.
 >
 > Link app: https://nihongo-one-red.vercel.app
 >
-> Bạn không cần biết tiếng Nhật trước. Dùng được trên điện thoại hoặc máy tính. Mình có gửi kịch bản từng bước ở dưới, bạn làm theo là được.
+> Bạn không cần biết tiếng Nhật trước. Nếu chưa biết chữ Nhật, ở màn đầu bạn chọn "Chưa biết" kana; phiên đầu sẽ học bảng chữ. Dùng được trên điện thoại hoặc máy tính. Mình có gửi kịch bản từng bước ở dưới, bạn làm theo là được.
 >
-> Góp ý: bấm "Góp ý" trong Cài đặt rồi điền form (cần tài khoản GitHub). Đừng ghi email hay thông tin cá nhân, và che email nếu chụp ảnh màn hình, vì trang góp ý công khai.
+> Góp ý: trong Cài đặt, mục Góp ý, bấm "Gửi góp ý" rồi điền form (cần tài khoản GitHub). Đừng ghi email hay thông tin cá nhân, và che email nếu chụp ảnh màn hình, vì trang góp ý công khai.
 >
 > Lưu ý: đây là bản thử. Nội dung có thể còn sai, và dữ liệu của bạn có thể bị xóa sau đợt thử. Bạn có thể tự xóa tài khoản trong Cài đặt bất cứ lúc nào.
 >
@@ -64,11 +65,11 @@ Gửi riêng từng người qua Messenger hoặc Zalo. Sửa phần trong ngo�
 
 ### 3.2 Bản cho người không có GitHub
 
-> Chào [tên], mình đang làm một web học tiếng Nhật cho người Việt (N5–N4), tên NiStudy. Mình cần bạn dùng thử khoảng 20 phút và cho mình biết chỗ nào lỗi hoặc khó hiểu.
+> Chào [tên], mình đang làm một web học tiếng Nhật cho người Việt (N5–N4), tên NiStudy. Mình cần bạn dùng thử khoảng 20–30 phút và cho mình biết chỗ nào lỗi hoặc khó hiểu.
 >
 > Link app: https://nihongo-one-red.vercel.app
 >
-> Bạn không cần biết tiếng Nhật trước. Dùng được trên điện thoại hoặc máy tính. Mình có gửi kịch bản từng bước ở dưới.
+> Bạn không cần biết tiếng Nhật trước. Nếu chưa biết chữ Nhật, ở màn đầu bạn chọn "Chưa biết" kana; phiên đầu sẽ học bảng chữ. Dùng được trên điện thoại hoặc máy tính. Mình có gửi kịch bản từng bước ở dưới.
 >
 > Bạn không cần tài khoản GitHub. Cứ nhắn góp ý trực tiếp cho mình qua tin nhắn này (ghi rõ màn nào, chuyện gì xảy ra, máy gì). Mình sẽ tự ghi lại, không kèm tên bạn. Nếu gửi ảnh chụp màn hình, nhớ che email.
 >
@@ -82,24 +83,24 @@ Gửi thêm kịch bản ở mục 4 (dán vào tin nhắn hoặc gửi file). N
 
 ---
 
-## 4. Kịch bản thử (15–20 phút)
+## 4. Kịch bản thử (khoảng 20–30 phút)
 
 Mỗi bước một việc. Sau mỗi bước có một câu hỏi nhỏ: người thử ghi nhanh (có/không, hoặc một câu). Nếu gặp lỗi, ghi lại bước nào và gửi góp ý (mục 5), rồi làm tiếp bước sau.
 
 | # | Việc | Câu hỏi ghi nhận |
 |---|---|---|
-| 1 | Mở link app. Đăng ký bằng email hoặc đăng nhập Google. Nếu đăng ký email: mở hộp thư, bấm liên kết xác nhận | Có vào được màn "Khởi đầu" không? Mất bao lâu để nhận email? |
-| 2 | Ở màn Khởi đầu, chọn cấp học (N5 hoặc N4) | Các lựa chọn có dễ hiểu không? |
-| 3 | Mở "Ôn tập", làm một phiên ôn thẻ (ít nhất 5 thẻ). Chấm bằng các nút Quên, Khó nhớ, Nhớ, Dễ | Bạn có hiểu mỗi nút nghĩa là gì không? Thẻ có hiện đủ nhanh không? |
-| 4 | Bật âm thanh: bấm nút loa trên một thẻ để nghe phát âm | Có nghe được tiếng Nhật không? Giọng có dễ nghe không? Ghi thiết bị (Windows/Android/iPhone) |
-| 5 | Mở tab "Kiểm tra", làm một bài trắc nghiệm | Câu hỏi và đáp án có rõ ràng không? Có câu nào sai hoặc lạ không? |
-| 6 | Mở "Học", vào một bài ngữ pháp, đọc và làm bài tập | Phần giải thích tiếng Việt có dễ hiểu không? |
-| 7 | Mở một bài đọc. Thử bật/tắt furigana và bản dịch, bấm nghe một câu | Furigana và bản dịch có hoạt động không? |
-| 8 | Mở một bài nghe. Bấm phát cả hội thoại, thử đổi tốc độ, ẩn/hiện lời thoại | Giọng có chạy hết bài, không dừng giữa chừng không? |
-| 9 | Mở "Nói", chọn một bài shadowing. Bấm ghi âm, cho phép micro khi trình duyệt hỏi, ghi, nghe lại | Ghi và nghe lại được không? Trình duyệt xin micro lúc nào? Ghi thiết bị |
-| 10 | Mở "Kaiwa", làm một kịch bản hội thoại | Lựa chọn và phản hồi có dễ hiểu không? |
-| 11 | (Tùy chọn) Cài app lên màn hình chính: Android bấm lời mời cài; iPhone làm theo trang hướng dẫn cài app | Có làm theo được không? Có biểu tượng trên màn hình chính không? |
-| 12 | (Tùy chọn, 40 phút) Làm một bài thi thử | Đồng hồ, lần phát nghe và nộp bài có đúng như bạn hiểu không? |
+| 1 | Mở link app, vào trang giới thiệu. Bấm "Học miễn phí". Đăng ký bằng email ("Tạo tài khoản", rồi mở hộp thư bấm liên kết xác nhận) hoặc bấm "Tiếp tục với Google" | Có vào được màn "Khởi đầu" không? Mất bao lâu để nhận email? |
+| 2 | Màn Khởi đầu có 3 câu: cấp học (N5/N4), "Bạn đã thuộc bảng chữ kana?" (Chưa biết/Đã biết), mục tiêu và ngày thi. Trả lời rồi bấm "Bắt đầu học" | Các câu hỏi có dễ hiểu không? |
+| 3 | Mở "Ôn tập", làm một phiên ôn thẻ (ít nhất 5 thẻ). Bấm "Lật thẻ" trước, rồi chấm bằng các nút Quên, Khó nhớ, Nhớ, Dễ (mỗi nút có ghi thời gian ôn lại) | Bạn có hiểu mỗi nút nghĩa là gì không? Thẻ có hiện đủ nhanh không? |
+| 4 | Bấm nút loa tròn cạnh chữ Nhật trên thẻ để nghe. Nếu không thấy nút loa, mở Cài đặt, mục Âm thanh, bấm "Nghe thử" và ghi lại thông báo | Có nghe được tiếng Nhật không? Giọng có dễ nghe không? Ghi thiết bị (Windows/Android/iPhone) |
+| 5 | Mở tab "Kiểm tra". Nếu thấy "Chưa đủ thẻ…", ghi lại thông báo có dễ hiểu không rồi sang bước 6. Nếu mở được: chọn "Đọc" hoặc "Nghe", bấm "Bắt đầu", làm 10 câu | Có làm được bài không, hay gặp thông báo chưa đủ thẻ? Câu hỏi và đáp án có rõ ràng không? Có câu nào sai hoặc lạ không? |
+| 6 | Mở mục Ngữ pháp, vào một bài, đọc và làm bài tập. (Các mục Ngữ pháp, Đọc, Nghe, Nói, Kaiwa: trên điện thoại nằm trong tab "Học"; trên máy tính nằm thẳng ở thanh bên trái, không có mục "Học".) | Phần giải thích tiếng Việt có dễ hiểu không? |
+| 7 | Mở một bài đọc. Furigana mặc định đã bật, Bản dịch mặc định tắt: tắt rồi bật lại Furigana, bật Bản dịch, bấm loa ở một câu | Furigana và bản dịch có hoạt động không? |
+| 8 | Mở một bài nghe. Bấm "▶ Phát hội thoại", thử đổi tốc độ "Chậm/Thường", bấm nút "Lời thoại" để ẩn/hiện lời thoại | Giọng có chạy hết bài, không dừng giữa chừng không? |
+| 9 | Mở "Nói", chọn một bài shadowing. Làm theo từng câu: bấm "♪ Nghe mẫu", bấm "Ghi" (trình duyệt hỏi micro lúc này), bấm "Dừng", rồi "▶ Nghe lại". Bản ghi chỉ lưu trên máy của bạn | Ghi và nghe lại được không? Trình duyệt xin micro lúc nào? Ghi thiết bị |
+| 10 | Mở "Kaiwa", chọn một kịch bản, bấm "▶ Bắt đầu", chọn câu trả lời. Nếu chọn sai, app có giải thích và cho thử lại | Lựa chọn và phản hồi có dễ hiểu không? |
+| 11 | (Tùy chọn) Vào Cài đặt, bấm "Cài ứng dụng lên thiết bị". Android/máy tính: bấm "Cài ứng dụng" nếu có. iPhone: trong Safari bấm Chia sẻ, "Thêm vào Màn hình chính" | Có làm theo được không? Có biểu tượng trên màn hình chính không? |
+| 12 | (Tùy chọn, 40 phút) Làm một bài thi thử: chọn N5 hoặc N4, bấm "Bắt đầu"; có thể nộp sớm bằng "Nộp bài" | Đồng hồ, lần phát nghe và nộp bài có đúng như bạn hiểu không? |
 
 Câu hỏi cảm nhận cuối cùng (làm sau khi xong kịch bản):
 
@@ -109,7 +110,7 @@ Câu hỏi cảm nhận cuối cùng (làm sau khi xong kịch bản):
 4. Điều bạn thích nhất (một câu).
 5. Điều khó chịu nhất (một câu).
 
-Người thử trả lời trong tin nhắn hoặc form góp ý. Tác giả ghi điểm vào bảng ở mục 6.3.
+Người thử trả lời trong tin nhắn cho tác giả. Tác giả ghi điểm vào bảng ở mục 6.3.
 
 ---
 
@@ -117,7 +118,7 @@ Người thử trả lời trong tin nhắn hoặc form góp ý. Tác giả ghi 
 
 Có hai đường:
 
-1. **Có GitHub.** Bấm "Góp ý" trong Cài đặt hoặc ở chân trang. Trang mở form "Góp ý dùng thử". Các ô: màn hình hoặc chức năng, chuyện gì xảy ra, mong đợi gì, thiết bị và trình duyệt, mức độ (Lỗi chặn không dùng được, Lỗi khó chịu, Góp ý cải thiện, Khen).
+1. **Có GitHub.** Bấm "Góp ý" trong Cài đặt hoặc ở chân trang. Trang mở form "Góp ý dùng thử". Các ô: màn hình hoặc chức năng, bước trong kịch bản (tùy chọn, số 1–12), chuyện gì xảy ra, mong đợi gì, thiết bị và trình duyệt, mức độ (Lỗi chặn không dùng được, Lỗi khó chịu, Góp ý cải thiện, Khen).
 2. **Không có GitHub.** Nhắn trực tiếp cho tác giả. Tác giả chép thành issue theo mẫu, không ghi tên người thử.
 
 Nhắc người thử:

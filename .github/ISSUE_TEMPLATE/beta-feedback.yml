@@ -12,6 +12,11 @@ body:
     attributes:
       label: Màn hình hoặc chức năng
       description: Ví dụ "Ôn tập", "Ngữ pháp", "Nghe".
+  - type: input
+    id: step
+    attributes:
+      label: Bước trong kịch bản
+      description: Số bước (1–12) nếu bạn đang làm theo kịch bản thử. Bỏ trống nếu không.
   - type: textarea
     id: what
     attributes:
@@ -36,3 +41,5 @@ body:
         - Lỗi khó chịu
         - Góp ý cải thiện
         - Khen
+    validations:
+      required: true
