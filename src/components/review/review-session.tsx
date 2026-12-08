@@ -340,13 +340,12 @@ export function ReviewSession() {
         >
           <div className="progress-fill h-full rounded-full bg-teal" style={{ width: `${(s.index / total) * 100}%` }} />
         </div>
+        <NoVoiceHint variant="compact" className="-mx-1" />
         <p aria-live="polite" className="min-w-14 text-right text-base font-bold tabular-nums">
           <span className="sr-only">Thẻ </span>
           {s.index + 1} / {total}
         </p>
       </header>
-
-      <NoVoiceHint className="mt-2" />
 
       <div className="relative mt-4 flex min-h-[420px] flex-1 flex-col lg:min-h-[520px]">
         {card.isNew ? (

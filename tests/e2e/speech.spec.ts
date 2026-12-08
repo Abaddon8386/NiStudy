@@ -333,8 +333,15 @@ test.describe("gợi ý khi không có giọng tiếng Nhật", () => {
       await fakeSpeech(page, EN);
       await sc.open(page);
       await expect(hint(page)).toHaveCount(1, { timeout: 5000 });
-      await expect(hint(page)).toContainText("Thiết bị chưa có giọng tiếng Nhật nên chưa phát âm được.");
-      await expect(hint(page).getByRole("link", { name: "Cách cài giọng" })).toHaveAttribute("href", "/cai-dat#am-thanh");
+      if (sc.name === "/on-tap") {
+        await expect(page.locator("header").getByTestId("no-voice-hint")).toHaveCount(1);
+        await expect(hint(page)).toHaveAttribute("href", "/cai-dat#am-thanh");
+      } else {
+        await expect(hint(page)).toContainText("Thiết bị chưa có giọng tiếng Nhật nên chưa phát âm được.");
+      }
+      if (sc.name !== "/on-tap") {
+        await expect(hint(page).getByRole("link", { name: "Cách cài giọng" })).toHaveAttribute("href", "/cai-dat#am-thanh");
+      }
       await expect(page.getByRole("button", { name: /^Phát âm/ })).toHaveCount(0);
     });
 
@@ -345,6 +352,28 @@ test.describe("gợi ý khi không có giọng tiếng Nhật", () => {
       await expect(hint(page)).toHaveCount(0);
     });
   }
+
+  test("/on-tap 375px: gợi ý hiện muộn không làm thẻ nhích", async ({ page }) => {
+    await page.setViewportSize({ width: 375, height: 800 });
+    await fakeSpeech(page, EN);
+    await openReview(page);
+    const flip = page.getByRole("button", { name: /Lật thẻ/ });
+    await expect(flip).toBeVisible();
+    await page.waitForTimeout(500); // chờ hiệu ứng vào của thẻ xong rồi mới đo
+    const before = await flip.boundingBox();
+    await expect(hint(page)).toHaveCount(0);
+    await expect(hint(page)).toHaveCount(1, { timeout: 5000 });
+    const after = await flip.boundingBox();
+    expect(Math.abs(after!.y - before!.y)).toBeLessThanOrEqual(1);
+    // Mô phỏng bộ đếm 2 chữ số ("12 / 20") rồi đo thanh tiến độ.
+    await page.evaluate(() => {
+      const c = document.querySelector("header [aria-live]");
+      if (c) c.innerHTML = `<span class="sr-only">Thẻ </span>12 / 20`;
+    });
+    const bar = await page.getByRole("progressbar").boundingBox();
+    expect(bar!.width).toBeGreaterThanOrEqual(64);
+    expect(await page.evaluate(() => document.documentElement.scrollWidth <= window.innerWidth)).toBe(true);
+  });
 
   test("bấm Cách cài giọng về Cài đặt, mục Âm thanh nằm trong khung nhìn", async ({ page }) => {
     await page.setViewportSize({ width: 375, height: 700 });
