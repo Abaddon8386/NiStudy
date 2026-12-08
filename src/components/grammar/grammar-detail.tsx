@@ -12,6 +12,7 @@ import { Fold } from "@/ui/Fold";
 import { LessonHero, heroButtonVariant } from "@/ui/LessonHero";
 import { ToggleChip } from "@/ui/ToggleChip";
 import { SpeakButton } from "@/ui/SpeakButton";
+import { NoVoiceHint } from "@/ui/NoVoiceHint";
 import { Cloze } from "./cloze";
 import type { GrammarExercise } from "@/lib/domain/queue";
 import { getGrammar, listGrammar, type GrammarDetails, type GrammarListItem } from "@/lib/learning/grammar";
@@ -155,6 +156,8 @@ function Body({ point, prev, next }: { point: GrammarDetails; prev: GrammarListI
               </ul>
             </Fold>
           ) : null}
+
+          {point.examples.length > 0 ? <NoVoiceHint className="mt-3" /> : null}
 
           {point.examples.length > 0 ? (
             <Fold id="g-ex" title="Ví dụ" hint={`${point.examples.length} câu`} defaultOpen>

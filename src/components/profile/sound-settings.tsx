@@ -1,5 +1,6 @@
 "use client";
 
+import { useEffect } from "react";
 import { SectionTitle } from "@/ui/SectionTitle";
 import { Notice } from "@/ui/Notice";
 import { Panel } from "@/ui/Panel";
@@ -13,8 +14,13 @@ export function SoundSettings() {
   const [autoSpeak, setAutoSpeak] = useAutoSpeak();
   const ready = status === "ready";
 
+  // Mục này hiện sau khi hồ sơ tải xong nên trình duyệt không tự cuộn tới #am-thanh.
+  useEffect(() => {
+    if (window.location.hash === "#am-thanh") document.getElementById("am-thanh")?.scrollIntoView();
+  }, []);
+
   return (
-    <section aria-labelledby="sound-h" className="flex flex-col gap-4">
+    <section id="am-thanh" aria-labelledby="sound-h" className="flex scroll-mt-20 flex-col gap-4">
       <SectionTitle id="sound-h">Âm thanh</SectionTitle>
       <Panel rows>
         <div className="py-4" data-testid="voice-status">

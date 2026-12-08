@@ -14,6 +14,7 @@ import { createClient } from "@/lib/supabase/client";
 import { dismissRejected, getOutbox, settleOutboxBeforeLoad, useOutboxFailing, usePendingCount, useRejectedCount, useUnpersistedCount } from "@/lib/learning/outbox";
 import { deleteSnapshot, loadSnapshot, saveSnapshot } from "@/lib/offline/db";
 import { useOnline } from "@/lib/offline/network-status";
+import { NoVoiceHint } from "@/ui/NoVoiceHint";
 import { speak, speechTextForCard, useAutoSpeak, useJapaneseVoice } from "@/lib/speech";
 import { CardBack, CardFront } from "./card-faces";
 import { KindBand } from "./kind-band";
@@ -344,6 +345,8 @@ export function ReviewSession() {
           {s.index + 1} / {total}
         </p>
       </header>
+
+      <NoVoiceHint className="mt-2" />
 
       <div className="relative mt-4 flex min-h-[420px] flex-1 flex-col lg:min-h-[520px]">
         {card.isNew ? (

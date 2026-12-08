@@ -1,5 +1,5 @@
 import AxeBuilder from "@axe-core/playwright";
-import { expect, test, type Page } from "@playwright/test";
+import { expect, test, type Locator, type Page } from "@playwright/test";
 import { readFileSync } from "node:fs";
 import { loginAndWaitHome, mockLoggedInBackend } from "./helpers";
 
@@ -226,5 +226,132 @@ test.describe("phát âm tiếng Nhật (FR-C1, FR-C2)", () => {
     await expect(page.getByRole("button", { name: "Phát âm: がくせい" })).toBeVisible();
     await page.waitForTimeout(300);
     expect(await spoken(page)).toEqual(["ja-JP|がくせい"]);
+  });
+});
+
+const EN = [{ name: "English", lang: "en-US" }];
+const hint = (page: Page) => page.getByTestId("no-voice-hint");
+
+const kanaRows = [
+  ["あ", "a", 1],
+  ["か", "ka", 2],
+].map(([kana, romaji, sort_order]) => ({
+  id: `kana:hira:${kana}`,
+  sort_order,
+  kana_details: { script: "hira", kana, romaji, grp: "basic" },
+}));
+const grammarRow = {
+  point_id: "wa-desu",
+  card_id: "grammar:wa-desu",
+  cards: { published: true },
+  level: "N5",
+  sort: 1,
+  title: "AはBです",
+  pattern: "A は B です",
+  meaning_vi: "A là B",
+  explanation: [{ heading: "Cách dùng", body: "Dùng để nói A là B." }],
+  notes: [],
+  examples: [{ ja: "私は学生です。", ruby: "私[わたし]は学生[がくせい]です。", vi: "Tôi là sinh viên." }],
+  exercises: [{ type: "cloze", prompt_ja: "私＿＿学生です。", answer: "は", choices: ["は", "が", "を", "に"], vi: "Tôi là sinh viên." }],
+};
+const passageRow = {
+  id: "n5-a",
+  level: "N5",
+  sort: 1,
+  title: "Bài A",
+  title_ja: "私の名前",
+  title_ruby: "私[わたし]の 名前[なまえ]",
+  topic: "bản thân",
+  paragraphs: [[{ ja: "私は学生です。", ruby: "私[わたし]は学生[がくせい]です。", vi: "Tôi là sinh viên." }]],
+  glossary: [],
+  questions: [
+    {
+      prompt_ja: "しつもん",
+      prompt_ruby: "しつもん",
+      prompt_vi: "Câu hỏi?",
+      choices: ["a", "b", "c", "d"],
+      choices_vi: ["a", "b", "c", "d"],
+      answer: 0,
+      explain_vi: "Giải thích.",
+    },
+  ],
+};
+const one = (row: object) => (r: import("@playwright/test").Route) =>
+  r.fulfill({ contentType: "application/vnd.pgrst.object+json", json: row });
+
+/** Mở từng màn trong 4 màn có nút loa; trả về chỗ chờ nút/loa xuất hiện khi có giọng. */
+const SCREENS: { name: string; open: (page: Page) => Promise<void>; speakBtn: (page: Page) => Locator }[] = [
+  {
+    name: "/on-tap",
+    open: async (page) => {
+      await openReview(page);
+      await page.keyboard.press("Space");
+      await expect(page.getByText("がくせい").first()).toBeVisible();
+    },
+    speakBtn: (page) => page.getByRole("button", { name: "Phát âm: がくせい" }),
+  },
+  {
+    name: "/kana",
+    open: async (page) => {
+      await mockLoggedInBackend(page);
+      await page.route("**/rest/v1/cards**", (r) => r.fulfill({ json: kanaRows }));
+      await loginAndWaitHome(page);
+      await page.goto("/kana");
+      await page.getByRole("button", { name: "か, ka" }).click();
+    },
+    speakBtn: (page) => page.getByTestId("kana-detail").getByRole("button", { name: "Phát âm: か" }),
+  },
+  {
+    name: "/ngu-phap/[id]",
+    open: async (page) => {
+      await mockLoggedInBackend(page);
+      await page.route("**/rest/v1/grammar_details**", one(grammarRow));
+      await page.route("**/rest/v1/card_states**", (r) => r.fulfill({ json: [] }));
+      await loginAndWaitHome(page);
+      await page.goto("/ngu-phap/wa-desu");
+      await expect(page.getByRole("heading", { name: "Ví dụ" })).toBeVisible();
+    },
+    speakBtn: (page) => page.getByRole("button", { name: /^Phát âm/ }),
+  },
+  {
+    name: "/doc/[id]",
+    open: async (page) => {
+      await mockLoggedInBackend(page);
+      await page.route("**/rest/v1/reading_passages**", one(passageRow));
+      await page.route("**/rest/v1/reading_attempts**", (r) => r.fulfill({ json: [] }));
+      await loginAndWaitHome(page);
+      await page.goto("/doc/n5-a");
+      await expect(page.getByRole("button", { name: "Furigana" })).toBeVisible();
+    },
+    speakBtn: (page) => page.getByRole("button", { name: /^Phát âm/ }).first(),
+  },
+];
+
+test.describe("gợi ý khi không có giọng tiếng Nhật", () => {
+  for (const sc of SCREENS) {
+    test(`${sc.name}: không có giọng thì hiện đúng một dòng gợi ý, không có nút phát âm`, async ({ page }) => {
+      await fakeSpeech(page, EN);
+      await sc.open(page);
+      await expect(hint(page)).toHaveCount(1, { timeout: 5000 });
+      await expect(hint(page)).toContainText("Thiết bị chưa có giọng tiếng Nhật nên chưa phát âm được.");
+      await expect(hint(page).getByRole("link", { name: "Cách cài giọng" })).toHaveAttribute("href", "/cai-dat#am-thanh");
+      await expect(page.getByRole("button", { name: /^Phát âm/ })).toHaveCount(0);
+    });
+
+    test(`${sc.name}: có giọng thì không có gợi ý`, async ({ page }) => {
+      await fakeSpeech(page, JA);
+      await sc.open(page);
+      await expect(sc.speakBtn(page)).toBeVisible();
+      await expect(hint(page)).toHaveCount(0);
+    });
+  }
+
+  test("bấm Cách cài giọng về Cài đặt, mục Âm thanh nằm trong khung nhìn", async ({ page }) => {
+    await page.setViewportSize({ width: 375, height: 700 });
+    await fakeSpeech(page, EN);
+    await SCREENS[1].open(page);
+    await hint(page).getByRole("link", { name: "Cách cài giọng" }).click();
+    await expect(page).toHaveURL(/\/cai-dat#am-thanh$/);
+    await expect(page.getByRole("heading", { name: "Âm thanh" })).toBeInViewport({ timeout: 5000 });
   });
 });

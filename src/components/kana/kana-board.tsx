@@ -6,6 +6,7 @@ import { Button } from "@/ui/Button";
 import { Notice } from "@/ui/Notice";
 import { PageHeader } from "@/ui/PageHeader";
 import { SpeakButton } from "@/ui/SpeakButton";
+import { NoVoiceHint } from "@/ui/NoVoiceHint";
 import { SectionTitle } from "@/ui/SectionTitle";
 
 type Script = "hira" | "kata";
@@ -208,6 +209,8 @@ export function KanaBoard() {
           );
         })}
       </div>
+
+      <NoVoiceHint className="mt-3" />
 
       <div
         id="kana-panel"

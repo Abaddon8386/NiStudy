@@ -12,6 +12,7 @@ import { Fold } from "@/ui/Fold";
 import { LessonHero, heroButtonVariant } from "@/ui/LessonHero";
 import { ToggleChip } from "@/ui/ToggleChip";
 import { SpeakButton } from "@/ui/SpeakButton";
+import { NoVoiceHint } from "@/ui/NoVoiceHint";
 import { speak, stopSpeaking, useJapaneseVoice } from "@/lib/speech";
 import { FURIGANA_KEY, TRANSLATION_KEY, readFlag, writeFlag } from "./flags";
 import { Questions } from "./questions";
@@ -123,6 +124,8 @@ function Body({ passage, prev, next }: { passage: ReadingPassage; prev: ReadingL
         >
           <ListenAll passage={passage} />
         </LessonHero>
+
+        <NoVoiceHint className="mt-3" />
 
         <div role="group" aria-label="Tùy chọn đọc" className="mt-5 flex flex-wrap gap-3">
           <ToggleChip
