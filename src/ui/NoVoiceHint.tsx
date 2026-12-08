@@ -24,10 +24,10 @@ export function NoVoiceHint({ className, variant = "line" }: { className?: strin
         href="/cai-dat#am-thanh"
         data-testid="no-voice-hint"
         aria-label="Thiết bị chưa có giọng tiếng Nhật nên chưa phát âm được. Cách cài giọng"
-        className={`inline-flex min-h-11 shrink-0 items-center gap-1.5 text-[14px] text-ink-2 underline underline-offset-2 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-ink ${className ?? ""}`.trim()}
+        className={`inline-flex min-h-11 min-w-11 shrink-0 items-center justify-center gap-1.5 text-[14px] text-ink-2 underline underline-offset-2 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-ink ${className ?? ""}`.trim()}
       >
         {icon("shrink-0")}
-        Chưa có giọng
+        <span className="hidden sm:inline">Chưa có giọng</span>
       </Link>
     );
   }

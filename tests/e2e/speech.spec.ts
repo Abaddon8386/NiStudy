@@ -371,8 +371,16 @@ test.describe("gợi ý khi không có giọng tiếng Nhật", () => {
       if (c) c.innerHTML = `<span class="sr-only">Thẻ </span>12 / 20`;
     });
     const bar = await page.getByRole("progressbar").boundingBox();
-    expect(bar!.width).toBeGreaterThanOrEqual(64);
+    expect(bar!.width).toBeGreaterThanOrEqual(130);
+    // Ở 375px chỉ còn biểu tượng: chữ ẩn, tên truy cập đầy đủ, vùng bấm >= 44x44.
+    await expect(hint(page).getByText("Chưa có giọng")).toBeHidden();
+    await expect(hint(page)).toHaveAttribute("aria-label", /chưa có giọng tiếng Nhật/i);
+    const hb = await hint(page).boundingBox();
+    expect(hb!.width).toBeGreaterThanOrEqual(44);
+    expect(hb!.height).toBeGreaterThanOrEqual(44);
     expect(await page.evaluate(() => document.documentElement.scrollWidth <= window.innerWidth)).toBe(true);
+    await page.setViewportSize({ width: 1280, height: 800 });
+    await expect(hint(page).getByText("Chưa có giọng")).toBeVisible();
   });
 
   test("bấm Cách cài giọng về Cài đặt, mục Âm thanh nằm trong khung nhìn", async ({ page }) => {
