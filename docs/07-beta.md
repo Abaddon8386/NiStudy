@@ -41,7 +41,7 @@ Tick từng mục trước khi gửi lời mời.
 - [ ] **Môi trường.** Bản đang chạy dùng môi trường phát triển. Dữ liệu người thử (tài khoản, tiến độ ôn) có thể bị xóa khi chuyển sang môi trường chính thức. Phải nói trước với người thử (đã có trong lời mời mẫu).
 - [ ] **Sentry.** Nếu bật Sentry trước đợt thử, cập nhật `/chinh-sach-rieng-tu` trước (xem `docs/05-test-plan.md` mục 5.7).
 - [ ] **Bảng theo dõi** (mục 6.3) đã chuẩn bị, lưu ngoài repo nếu có thông tin liên lạc.
-- [ ] **Trắc nghiệm với người mới.** Kana không tính vào điều kiện 10 thẻ (FR-19), nên người chưa biết kana chưa mở được trắc nghiệm ngày đầu. Kịch bản bước 5 đã tính trường hợp này; quyết định có đổi hay không ghi ở đây.
+- [x] **Trắc nghiệm với người mới.** Kana không tính vào điều kiện 10 thẻ (FR-19), nên người chưa biết kana chưa mở được trắc nghiệm ngày đầu. Kịch bản bước 5 đã tính trường hợp này. Quyết định 08/12/2026: giữ nguyên FR-19 cho đợt thử; xem lại theo góp ý của người thử ở bước 5.
 
 ---
 
