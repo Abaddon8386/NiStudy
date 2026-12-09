@@ -255,8 +255,8 @@ const one = (id: string, sort: number, title: string) =>
   });
 
 test("phiên ôn: thẻ đã học là câu điền, thẻ mới có bài học ngắn; mặt sau đúng; chấm bằng RPC thường", async ({ page }) => {
-  const learned = one("wa-desu", 1, "AはBです");
-  const fresh = one("no-possessive", 2, "AのB");
+  const learned = { ...one("wa-desu", 1, "AはBです"), meaning_vi: "N1 là N2" };
+  const fresh = { ...one("no-possessive", 2, "AのB"), meaning_vi: "N1 của N2" };
   const ctl = await mockGrammar(page, {
     queue: {
       due: [{ card: { id: "grammar:wa-desu", kind: "grammar", level: "N5" }, details: learned, state: state(2) }],
@@ -277,6 +277,8 @@ test("phiên ôn: thẻ đã học là câu điền, thẻ mới có bài học 
   await expect(page.getByTestId("grammar-answer")).toContainText("私は学生です。");
   await expect(page.getByTestId("grammar-answer").locator(".ui-mark")).toHaveText("は");
   await expect(page.getByText("A は B です").last()).toBeVisible();
+  await expect(page.getByText("A là B", { exact: true })).toBeVisible();
+  await expect(page.getByText(/N[12]/)).toHaveCount(0);
   await expect(page.getByRole("link", { name: "Xem bài" })).toHaveAttribute("href", "/ngu-phap/wa-desu");
   await axe(page);
   await page.keyboard.press("3");
@@ -284,6 +286,8 @@ test("phiên ôn: thẻ đã học là câu điền, thẻ mới có bài học 
   // Thẻ mới: bài học ngắn rồi câu điền
   await expect(page.getByText("Thẻ mới")).toBeVisible();
   await expect(page.getByTestId("grammar-lesson")).toContainText("AのB");
+  await expect(page.getByTestId("grammar-lesson")).toContainText("A của B");
+  await expect(page.getByTestId("grammar-lesson")).not.toContainText(/N[12]/);
   await expect(page.locator("[data-testid=grammar-lesson] ruby rt").first()).toHaveText("わたし");
   await expect(page.getByTestId("grammar-cloze")).toBeVisible();
   await axe(page);

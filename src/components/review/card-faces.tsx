@@ -101,7 +101,7 @@ function GrammarPrompt({ card, g }: { card: SessionCard; g: GrammarPoint }) {
           <p lang="ja" className={patternChip}>
             {displayPattern(g.pattern)}
           </p>
-          <p className="text-[18px] leading-[1.35] font-semibold">{g.meaning_vi}</p>
+          <p className="text-[18px] leading-[1.35] font-semibold">{displayPattern(g.meaning_vi)}</p>
           {example ? (
             <div className={exampleBox}>
               <p className="text-[20px] leading-[2.1]">
@@ -166,7 +166,7 @@ function GrammarBack({ card, g }: { card: SessionCard; g: GrammarPoint }) {
         <p lang="ja" className={patternChip}>
           {displayPattern(g.pattern)}
         </p>
-        <p className="text-[22px] leading-[1.3] font-bold lg:text-[26px]">{g.meaning_vi}</p>
+        <p className="text-[22px] leading-[1.3] font-bold lg:text-[26px]">{displayPattern(g.meaning_vi)}</p>
       </div>
       {usage ? (
         <Zone label="Cách dùng">
