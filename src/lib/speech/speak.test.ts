@@ -1,5 +1,6 @@
 import { afterEach, beforeEach, describe, expect, it, vi } from "vitest";
 import { speak, speakSequence, stopSpeaking, watchdogMs } from "./speak";
+import { resetVoicePrefMemoryForTest, writeVoiceStyleId } from "./preference";
 
 class FakeUtterance {
   text: string;
@@ -30,7 +31,35 @@ beforeEach(() => {
 });
 
 afterEach(() => {
+  resetVoicePrefMemoryForTest();
   vi.unstubAllGlobals();
+});
+
+describe("kiểu giọng áp lên utterance", () => {
+  it("Tự nhiên: giữ tốc độ 0.9 và không đặt cao độ", () => {
+    speak("あ", null);
+    expect(spoken[0].rate).toBe(0.9);
+    expect(spoken[0].pitch).toBeUndefined();
+  });
+
+  it("speak nhân kiểu vào cao độ và tốc độ", () => {
+    writeVoiceStyleId("cute");
+    speak("あ", null);
+    expect(spoken[0].pitch).toBeCloseTo(1.25);
+    expect(spoken[0].rate).toBeCloseTo(0.9 * 0.95);
+  });
+
+  it("speakSequence: nhân kiểu với cao độ từng người nói và tốc độ trang nghe; giọng riêng của câu thắng giọng chung", () => {
+    writeVoiceStyleId("clear");
+    const own = { voiceURI: "own" } as unknown as SpeechSynthesisVoice;
+    const shared = { voiceURI: "shared" } as unknown as SpeechSynthesisVoice;
+    speakSequence([{ text: "あ", pitch: 1.3, rate: 0.75, voice: own }, { text: "い", pitch: 1.0, rate: 0.75 }], shared);
+    expect(spoken[0].voice).toBe(own);
+    expect(spoken[0].pitch).toBeCloseTo(1.3);
+    expect(spoken[0].rate).toBeCloseTo(0.6);
+    spoken[0].onend?.();
+    expect(spoken[1].voice).toBe(shared);
+  });
 });
 
 describe("speak", () => {

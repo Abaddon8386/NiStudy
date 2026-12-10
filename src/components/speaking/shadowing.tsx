@@ -11,7 +11,7 @@ import { LessonHero } from "@/ui/LessonHero";
 import { Ruby } from "@/ui/Ruby";
 import { SpeedChips } from "@/ui/SpeedChips";
 import { ToggleChip } from "@/ui/ToggleChip";
-import { speak, stopSpeaking, useJapaneseVoice } from "@/lib/speech";
+import { speak, stopSpeaking, useJapaneseVoice, useSpeakerVoices } from "@/lib/speech";
 import { SPEED_RATE, flattenSentences, pitchFor, speakerIndex, type ListeningSpeed } from "@/lib/learning/listening";
 import { getReading, listReading, type ReadingListItem, type ReadingPassage } from "@/lib/learning/reading";
 import { recordingKey } from "@/lib/recording/key";
@@ -40,7 +40,7 @@ function writeSpeed(v: ListeningSpeed) {
 }
 function Body({ passage, prev, next }: { passage: ReadingPassage; prev: ReadingListItem | null; next: ReadingListItem | null }) {
   const userId = useRecordingUserId();
-  const { status, voice } = useJapaneseVoice();
+  const { status } = useJapaneseVoice();
   const noVoice = status === "no-voice" || status === "unsupported";
   const [showRuby, setShowRuby] = useState(() => readFlag(FURIGANA_KEY, true));
   const [showVi, setShowVi] = useState(() => readFlag(TRANSLATION_KEY, false));
@@ -53,8 +53,10 @@ function Body({ passage, prev, next }: { passage: ReadingPassage; prev: ReadingL
   const lines = flattenSentences(passage.paragraphs);
   const line = lines[idx];
   const who = speakers[speakerIndex(speakers, line?.speaker)];
+  const voiceFor = useSpeakerVoices(speakers.map((s) => s.id));
+  const lineVoice = voiceFor(who?.id);
   const sample = line
-    ? { text: rubyToReading(line.ruby || line.ja), pitch: pitchFor(speakers, line.speaker), rate: SPEED_RATE[speed] }
+    ? { text: rubyToReading(line.ruby || line.ja), pitch: pitchFor(speakers, line.speaker), rate: SPEED_RATE[speed], voice: lineVoice }
     : null;
 
   useEffect(() => {
@@ -77,7 +79,7 @@ function Body({ passage, prev, next }: { passage: ReadingPassage; prev: ReadingL
       return;
     }
     let ended = false;
-    speak(sample.text, voice, {
+    speak(sample.text, sample.voice, {
       pitch: sample.pitch,
       rate: sample.rate,
       onEnd: () => {

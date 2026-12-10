@@ -21,4 +21,12 @@ describe("listening", () => {
     ]);
     expect(buildSequence(flat, speakers, "normal")[1].rate).toBe(0.95);
   });
+
+  it("gắn giọng theo nhân vật khi có voiceFor; id lạ dùng nhân vật đầu", () => {
+    const flat = [s("a", "あ"), s("b", "い"), s("z", "う")];
+    const voiceFor = (id: string | undefined) => ({ voiceURI: `v-${id}` }) as unknown as SpeechSynthesisVoice;
+    const seq = buildSequence(flat, speakers, "normal", voiceFor);
+    expect(seq.map((i) => (i.voice as unknown as { voiceURI: string }).voiceURI)).toEqual(["v-a", "v-b", "v-a"]);
+    expect(buildSequence(flat, speakers, "normal")[0]).not.toHaveProperty("voice");
+  });
 });

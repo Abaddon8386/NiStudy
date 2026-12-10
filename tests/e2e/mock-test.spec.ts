@@ -1,6 +1,7 @@
 import AxeBuilder from "@axe-core/playwright";
 import { expect, test, type Locator, type Page } from "@playwright/test";
 import { loginAndWaitHome, mockLoggedInBackend } from "./helpers";
+import { fakeVoices, utterances } from "./voices";
 
 const USER_ID = "00000000-0000-4000-8000-000000000001";
 
@@ -438,6 +439,21 @@ test.describe("Thi thử", () => {
     await page.clock.fastForward("01:05");
     await expect(page.getByTestId("mock-total")).toHaveText("Đúng 12/32 câu (38%)");
     await expect(page.getByText("Đã hết 40 phút, bài được tự động nộp.")).toBeVisible();
+  });
+
+  test("bài nghe thi thử: hai người nói dùng hai giọng khi máy có 2 giọng ja", async ({ page }) => {
+    await fakeVoices(page, [{ name: "Kyoko giả" }, { name: "Otoya giả" }]);
+    await mockContent(page);
+    await loginAndWaitHome(page);
+    await startN5(page);
+    await goSection(page, /Phần 4: Nghe/);
+    const player = page.getByTestId("mock-listening").first();
+    await player.getByRole("button", { name: /Phát hội thoại/ }).click();
+    await expect(player.getByRole("button", { name: /Phát hội thoại/ })).toBeVisible({ timeout: 5000 });
+    const u = await utterances(page);
+    expect(u).toHaveLength(2);
+    expect(new Set(u.map((x) => x.voiceURI)).size).toBe(2);
+    expect(u[0].voiceURI).toBe("Kyoko giả");
   });
 
   test("bài nghe: tối đa 2 lần phát, hết lượt thì khóa; lời thoại hiện sau khi nộp", async ({ page }) => {

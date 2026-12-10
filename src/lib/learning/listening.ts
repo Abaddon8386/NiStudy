@@ -24,10 +24,20 @@ export function flattenSentences(paragraphs: ReadingSentence[][]): ReadingSenten
 }
 
 /** Dãy câu để `speakSequence` phát: đọc bằng kana (bỏ ruby), cao độ theo người nói. */
-export function buildSequence(sentences: ReadingSentence[], speakers: Pick<ReadingSpeaker, "id">[], speed: ListeningSpeed): SpeakItem[] {
-  return sentences.map((s) => ({
-    text: rubyToReading(s.ruby || s.ja),
-    pitch: pitchFor(speakers, s.speaker),
-    rate: SPEED_RATE[speed],
-  }));
+export function buildSequence(
+  sentences: ReadingSentence[],
+  speakers: Pick<ReadingSpeaker, "id">[],
+  speed: ListeningSpeed,
+  /** Giọng theo nhân vật (xem `useSpeakerVoices`); bỏ trống thì mọi câu dùng giọng của `speakSequence`. */
+  voiceFor?: (speakerId: string | undefined) => SpeechSynthesisVoice | null,
+): SpeakItem[] {
+  return sentences.map((s) => {
+    const item: SpeakItem = {
+      text: rubyToReading(s.ruby || s.ja),
+      pitch: pitchFor(speakers, s.speaker),
+      rate: SPEED_RATE[speed],
+    };
+    if (voiceFor) item.voice = voiceFor(speakers[speakerIndex(speakers, s.speaker)]?.id);
+    return item;
+  });
 }

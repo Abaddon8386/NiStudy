@@ -10,7 +10,7 @@ import { Ruby } from "@/ui/Ruby";
 import { SpeedChips } from "@/ui/SpeedChips";
 import { ToggleChip } from "@/ui/ToggleChip";
 import { SpeakButton } from "@/ui/SpeakButton";
-import { speak, stopSpeaking, useJapaneseVoice } from "@/lib/speech";
+import { speak, stopSpeaking, useJapaneseVoice, useSpeakerVoices } from "@/lib/speech";
 import { SPEED_RATE, type ListeningSpeed } from "@/lib/learning/listening";
 import {
   choiceTurnCount,
@@ -37,12 +37,14 @@ function readSpeed(): ListeningSpeed {
 export type RenderRecord = (ctx: { itemId: string; lineIndex: number; text: string; rate: number }) => ReactNode;
 
 export function KaiwaPlayer({ script, renderRecord }: { script: KaiwaScript; renderRecord?: RenderRecord }) {
-  const { status, voice } = useJapaneseVoice();
+  const { status } = useJapaneseVoice();
   const noVoice = status === "no-voice" || status === "unsupported";
   const [showRuby, setShowRuby] = useState(() => readFlag(FURIGANA_KEY, true));
   const [showVi, setShowVi] = useState(() => readFlag(TRANSLATION_KEY, false));
   const [speed, setSpeed] = useState<ListeningSpeed>(readSpeed);
   const rate = SPEED_RATE[speed];
+  // Đối tác "p" và người học "u" mỗi bên một giọng khi máy có từ 2 giọng ja.
+  const voiceFor = useSpeakerVoices(script.speakers.length > 0 ? script.speakers.map((s) => s.id) : ["p", "u"]);
 
   const { turns } = script;
   const total = choiceTurnCount(turns);
@@ -93,8 +95,8 @@ export function KaiwaPlayer({ script, renderRecord }: { script: KaiwaScript; ren
     if (el && typeof el.scrollIntoView === "function") el.scrollIntoView({ block: "nearest" });
   }, [shown, choosing, finished]);
 
-  function say(ruby: string) {
-    speak(rubyToReading(ruby), voice, { pitch: PITCH, rate });
+  function say(ruby: string, speaker: string) {
+    speak(rubyToReading(ruby), voiceFor(speaker), { pitch: PITCH, rate });
   }
 
   /** Hiện lượt `i` (gọi trong thao tác bấm để iOS cho phép phát tiếng). */
@@ -110,7 +112,7 @@ export function KaiwaPlayer({ script, renderRecord }: { script: KaiwaScript; ren
       setChoosing(i);
       return;
     }
-    say(t.ruby || t.ja);
+    say(t.ruby || t.ja, t.speaker);
     setShown(i + 1);
     setChoosing(turns[i + 1]?.speaker === "u" ? i + 1 : null);
   }
@@ -133,7 +135,7 @@ export function KaiwaPlayer({ script, renderRecord }: { script: KaiwaScript; ren
     }
     setLastFeedback({ ok: true, text: opt.feedback_vi });
     setFocusReq((n) => n + 1);
-    say(opt.ruby || opt.ja);
+    say(opt.ruby || opt.ja, "u");
     setShown(turnIndex + 1);
     setChoosing(null);
   }
@@ -259,7 +261,7 @@ export function KaiwaPlayer({ script, renderRecord }: { script: KaiwaScript; ren
                       </div>
                     ) : null}
                   </div>
-                  <SpeakButton text={rubyToReading(line.ruby || line.ja)} label={line.ja} pitch={PITCH} rate={rate} className="mt-1" />
+                  <SpeakButton text={rubyToReading(line.ruby || line.ja)} label={line.ja} pitch={PITCH} rate={rate} voice={voiceFor(t.speaker)} className="mt-1" />
                 </div>
               );
             })}

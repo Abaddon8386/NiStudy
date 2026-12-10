@@ -1,9 +1,12 @@
+import { readVoiceStyleId } from "./preference";
+import { applyVoiceStyle } from "./voice-style";
+
 export interface SpeakOptions {
   /** Gọi khi phát xong, bị cắt (lượt khác thay thế) hoặc lỗi. */
   onEnd?: () => void;
-  /** Cao độ (0..2); bỏ trống thì dùng mặc định của giọng. */
+  /** Cao độ gốc (0..2); bỏ trống thì dùng mặc định của giọng. Kiểu giọng đã chọn được NHÂN vào (xem `applyVoiceStyle`). */
   pitch?: number;
-  /** Tốc độ; mặc định 0.9. */
+  /** Tốc độ gốc; mặc định 0.9. Kiểu giọng đã chọn được NHÂN vào. */
   rate?: number;
 }
 
@@ -12,6 +15,8 @@ export interface SpeakItem {
   text: string;
   pitch?: number;
   rate?: number;
+  /** Giọng riêng của câu (nhân vật); bỏ trống thì dùng giọng truyền cho `speakSequence`. */
+  voice?: SpeechSynthesisVoice | null;
 }
 
 export interface SequenceOptions {
@@ -21,7 +26,6 @@ export interface SequenceOptions {
   onEnd?: () => void;
 }
 
-const DEFAULT_RATE = 0.9;
 
 interface Turn {
   id: number;
@@ -69,8 +73,9 @@ export function speak(text: string, voice: SpeechSynthesisVoice | null, options:
     const u = new SpeechSynthesisUtterance(text);
     u.lang = "ja-JP";
     if (voice) u.voice = voice;
-    u.rate = options.rate ?? DEFAULT_RATE;
-    if (options.pitch !== undefined) u.pitch = options.pitch;
+    const p = applyVoiceStyle(readVoiceStyleId(), options);
+    u.rate = p.rate;
+    if (p.pitch !== undefined) u.pitch = p.pitch;
     u.onend = () => finish(turn);
     u.onerror = () => finish(turn);
     synth.speak(u);
@@ -105,10 +110,12 @@ export function speakSequence(items: SpeakItem[], voice: SpeechSynthesisVoice | 
       options.onItem?.(index);
       const u = new SpeechSynthesisUtterance(it.text);
       u.lang = "ja-JP";
-      if (voice) u.voice = voice;
-      const rate = it.rate ?? DEFAULT_RATE;
+      const v = it.voice === undefined ? voice : it.voice;
+      if (v) u.voice = v;
+      const p = applyVoiceStyle(readVoiceStyleId(), it);
+      const rate = p.rate;
       u.rate = rate;
-      if (it.pitch !== undefined) u.pitch = it.pitch;
+      if (p.pitch !== undefined) u.pitch = p.pitch;
       // Mỗi câu chỉ tiến một lần: onend, hoặc đồng hồ canh khi onend không bắn (Safari).
       let advanced = false;
       const next = () => {

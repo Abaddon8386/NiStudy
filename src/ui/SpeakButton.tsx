@@ -14,6 +14,7 @@ export function SpeakButton({
   className,
   pitch,
   rate,
+  voice: voiceOverride,
 }: {
   text: string;
   label?: string;
@@ -21,8 +22,11 @@ export function SpeakButton({
   /** Cao độ riêng (bài nghe: theo người nói). */
   pitch?: number;
   rate?: number;
+  /** Giọng riêng (bài nghe/kaiwa: theo nhân vật); bỏ trống thì dùng giọng đã chọn ở Cài đặt. */
+  voice?: SpeechSynthesisVoice | null;
 }) {
-  const { status, voice } = useJapaneseVoice();
+  const { status, voice: chosen } = useJapaneseVoice();
+  const voice = voiceOverride === undefined ? chosen : voiceOverride;
   const [playing, setPlaying] = useState(false);
   const alive = useRef(true);
   useEffect(() => {

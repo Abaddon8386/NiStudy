@@ -13,7 +13,7 @@ export interface RecordControlsProps {
   recordKey: string | null;
   maxMs?: number;
   /** Có thì hiện nút "So sánh": đọc mẫu (TTS) rồi phát bản của người học. */
-  compare?: { text: string; pitch?: number; rate?: number } | null;
+  compare?: { text: string; pitch?: number; rate?: number; voice?: SpeechSynthesisVoice | null } | null;
   /** Gọi sau khi lưu bản ghi mới / xóa bản ghi. */
   onSaved?: () => void;
   onDeleted?: () => void;
@@ -134,7 +134,7 @@ export function RecordControls({ recordKey, maxMs = MAX_RECORD_MS, compare, onSa
     const my = token.current;
     setPlaying("compare");
     let ended = false;
-    speak(compare.text, voice, {
+    speak(compare.text, compare.voice === undefined ? voice : compare.voice, {
       pitch: compare.pitch,
       rate: compare.rate,
       onEnd: () => {

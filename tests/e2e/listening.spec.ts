@@ -1,6 +1,7 @@
 import AxeBuilder from "@axe-core/playwright";
 import { expect, test, type Page } from "@playwright/test";
 import { loginAndWaitHome, mockLoggedInBackend } from "./helpers";
+import { fakeVoices, utterances } from "./voices";
 
 const line = (speaker: string, ja: string, ruby: string, vi: string) => ({ speaker, ja, ruby, vi });
 const question = (n: number, answer: number) => ({
@@ -492,3 +493,50 @@ for (const [w, h] of [
     expect(await overflow(page)).toBeLessThanOrEqual(0);
   });
 }
+
+// ---- Mỗi nhân vật một giọng (V1) ----
+test.describe("giọng theo nhân vật", () => {
+  const TWO = [{ name: "Kyoko giả" }, { name: "Otoya giả" }];
+
+  async function playAll(page: Page) {
+    await page.goto("/nghe/nghe-n5-a");
+    await page.getByRole("button", { name: "Phát hội thoại" }).click();
+    await expect.poll(async () => (await utterances(page)).length).toBe(3);
+    return utterances(page);
+  }
+
+  test("máy có 2 giọng ja: nhân vật đầu dùng giọng đã chọn, nhân vật sau giọng khác, cao độ vẫn theo người nói", async ({ page }) => {
+    await fakeVoices(page, TWO, { prefs: { "nihongo:voice": JSON.stringify({ voiceURI: "Otoya giả", name: "Otoya giả" }) } });
+    await mockListening(page);
+    await loginAndWaitHome(page);
+    const u = await playAll(page);
+    expect(u.map((x) => x.voiceURI)).toEqual(["Otoya giả", "Kyoko giả", "Otoya giả"]); // a, b, a
+    expect(u.map((x) => x.pitch)).toEqual([1, 1.3, 1]);
+  });
+
+  test("tắt công tắc hoặc chỉ có 1 giọng: mọi nhân vật một giọng, phân biệt bằng cao độ", async ({ page }) => {
+    await fakeVoices(page, TWO, { prefs: { "nihongo:voice-per-speaker": "0" } });
+    await mockListening(page);
+    await loginAndWaitHome(page);
+    expect(new Set((await playAll(page)).map((x) => x.voiceURI)).size).toBe(1);
+  });
+
+  test("một giọng ja duy nhất: một giọng, cao độ khác nhau", async ({ page }) => {
+    await fakeVoices(page, [{ name: "Kyoko giả" }]);
+    await mockListening(page);
+    await loginAndWaitHome(page);
+    const u = await playAll(page);
+    expect(new Set(u.map((x) => x.voiceURI))).toEqual(new Set(["Kyoko giả"]));
+    expect(u.map((x) => x.pitch)).toEqual([1, 1.3, 1]);
+  });
+
+  test("nút phát âm từng câu dùng giọng của người nói câu đó", async ({ page }) => {
+    await fakeVoices(page, TWO);
+    await mockListening(page);
+    await loginAndWaitHome(page);
+    await page.goto("/nghe/nghe-n5-a");
+    await page.getByRole("button", { name: "Lời thoại" }).click();
+    await page.getByRole("button", { name: "Phát âm: パンをください。" }).click();
+    expect((await utterances(page)).at(-1)).toMatchObject({ pitch: 1.3, voiceURI: "Otoya giả" });
+  });
+});

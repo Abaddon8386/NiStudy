@@ -1,6 +1,7 @@
 import AxeBuilder from "@axe-core/playwright";
 import { expect, test, type Page } from "@playwright/test";
 import { loginAndWaitHome, mockLoggedInBackend } from "./helpers";
+import { fakeVoices, utterances } from "./voices";
 
 const opt = (ja: string, ruby: string, correct: boolean, fb: string) => ({ ja, ruby, vi: `Dịch: ${ja}`, correct, feedback_vi: fb });
 const script = (id: string, level: string, sort: number, title: string) => ({
@@ -257,4 +258,17 @@ test("chọn lượt nói đầu theo vị trí, giọng đọc thật: nhận c
   await first.click({ timeout: 5000 });
   expect(Date.now() - t0).toBeLessThan(3000);
   await expect(page.getByRole("button", { name: /^Tiếp/ })).toBeVisible();
+});
+
+test("kaiwa: đối tác và người học mỗi bên một giọng khi máy có 2 giọng ja", async ({ page }) => {
+  await fakeVoices(page, [{ name: "Kyoko giả" }, { name: "Otoya giả" }]);
+  await mockKaiwa(page);
+  await loginAndWaitHome(page);
+  await page.goto("/kaiwa/kaiwa-n5-a");
+  await page.getByRole("button", { name: "Bắt đầu" }).click();
+  await expect.poll(async () => (await utterances(page)).length).toBe(1);
+  expect((await utterances(page))[0]).toMatchObject({ text: "いらっしゃいませ。", voiceURI: "Kyoko giả" });
+  await choose(page, "ちゃ を ください").first().click();
+  await expect.poll(async () => (await utterances(page)).length).toBe(2);
+  expect((await utterances(page))[1]).toMatchObject({ text: "この おちゃを ください。", voiceURI: "Otoya giả" });
 });

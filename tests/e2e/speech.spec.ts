@@ -129,19 +129,20 @@ test.describe("phát âm tiếng Nhật (FR-C1, FR-C2)", () => {
     await page.goto("/cai-dat");
     await expect(page.getByText("Thiết bị chưa có giọng tiếng Nhật.")).toBeVisible({ timeout: 5000 });
     await expect(page.getByText("Mọi bài học vẫn dùng được, không cần âm thanh.")).toBeVisible();
-    await expect(page.getByRole("button", { name: "Nghe thử" })).toBeDisabled();
+    await expect(page.getByRole("button", { name: /Nghe thử/ })).toHaveCount(0);
+    await expect(page.getByTestId("voice-install-help")).toBeVisible();
     await expect(page.getByRole("switch", { name: "Tự phát âm khi lật thẻ" })).toBeDisabled();
     await axe(page);
   });
 
-  test("Cài đặt: có giọng thì nghe thử phát こんにちは và công tắc lưu trên thiết bị", async ({ page }) => {
+  test("Cài đặt: có giọng thì nghe thử phát câu mẫu và công tắc lưu trên thiết bị", async ({ page }) => {
     await fakeSpeech(page, JA);
     await mockLoggedInBackend(page);
     await loginAndWaitHome(page);
     await page.goto("/cai-dat");
-    await expect(page.getByText("Kyoko giả")).toBeVisible();
-    await page.getByRole("button", { name: "Nghe thử" }).click();
-    expect(await spoken(page)).toEqual(["ja-JP|こんにちは"]);
+    await expect(page.getByTestId("voice-status")).toContainText("Kyoko giả");
+    await page.getByRole("button", { name: "Nghe thử giọng Kyoko giả" }).click();
+    expect(await spoken(page)).toEqual(["ja-JP|こんにちは、いっしょに べんきょうしましょう"]);
     const sw = page.getByRole("switch", { name: "Tự phát âm khi lật thẻ" });
     await expect(sw).toBeEnabled();
     await expect(sw).not.toBeChecked();

@@ -5,19 +5,37 @@ import { SectionTitle } from "@/ui/SectionTitle";
 import { Notice } from "@/ui/Notice";
 import { Panel } from "@/ui/Panel";
 import { Switch } from "@/ui/Switch";
-import { Button } from "@/ui/Button";
-import { speak, useAutoSpeak, useJapaneseVoice } from "@/lib/speech";
+import { ChipGroup } from "@/ui/ChipGroup";
+import {
+  VOICE_SAMPLE_TEXT,
+  VOICE_STYLES,
+  needsNetwork,
+  speak,
+  useAutoSpeak,
+  useJapaneseVoice,
+  usePerSpeakerVoices,
+  useVoiceStyle,
+  writeVoiceRef,
+  type VoiceStyleId,
+} from "@/lib/speech";
 
-/** Mục "Âm thanh" của Cài đặt (FR-C2): trạng thái giọng, nghe thử, tự phát khi lật thẻ. Tùy chọn chỉ lưu trên thiết bị. */
+/**
+ * Mục "Âm thanh" của Cài đặt (FR-C2, V1): chọn giọng tiếng Nhật có sẵn trên thiết bị, kiểu giọng (cao độ/tốc độ),
+ * mỗi nhân vật một giọng, tự phát khi lật thẻ. Mọi tùy chọn chỉ lưu trên thiết bị này.
+ */
 export function SoundSettings() {
-  const { status, voice } = useJapaneseVoice();
+  const { status, voice, voices } = useJapaneseVoice();
   const [autoSpeak, setAutoSpeak] = useAutoSpeak();
+  const [styleId, setStyle] = useVoiceStyle();
+  const [perSpeaker, setPerSpeaker] = usePerSpeakerVoices();
   const ready = status === "ready";
 
   // Mục này hiện sau khi hồ sơ tải xong nên trình duyệt không tự cuộn tới #am-thanh.
   useEffect(() => {
     if (window.location.hash === "#am-thanh") document.getElementById("am-thanh")?.scrollIntoView();
   }, []);
+
+  const styleHint = VOICE_STYLES.find((s) => s.id === styleId)?.hint ?? "";
 
   return (
     <section id="am-thanh" aria-labelledby="sound-h" className="flex scroll-mt-20 flex-col gap-4">
@@ -40,11 +58,12 @@ export function SoundSettings() {
                   : "Thiết bị chưa có giọng tiếng Nhật."}{" "}
                 Mọi bài học vẫn dùng được, không cần âm thanh.
               </Notice>
-              <details className="text-base">
+              <details className="text-base" open data-testid="voice-install-help">
                 <summary className="min-h-11 cursor-pointer py-2 font-medium">Cách cài giọng tiếng Nhật</summary>
                 <ul className="mt-1 list-disc space-y-2 pl-5 text-[14px] leading-[1.5] text-ink-2">
                   <li>
-                    Windows: Cài đặt, Thời gian và ngôn ngữ, Ngôn ngữ và khu vực, thêm tiếng Nhật rồi chọn tải gói giọng nói.
+                    Windows: Cài đặt, Thời gian và ngôn ngữ, Giọng nói (hoặc Ngôn ngữ và khu vực), thêm tiếng Nhật rồi tải gói giọng
+                    nói.
                   </li>
                   <li>
                     Android: Cài đặt, Quản lý chung, Ngôn ngữ, Chuyển văn bản thành giọng nói, tải dữ liệu giọng tiếng Nhật.
@@ -58,11 +77,96 @@ export function SoundSettings() {
             </div>
           )}
         </div>
-        <div className="py-3">
-          <Button variant="secondary" disabled={!ready} onClick={() => speak("こんにちは", voice)}>
-            Nghe thử
-          </Button>
-        </div>
+
+        {ready ? (
+          <>
+            <div className="py-4">
+              <fieldset className="min-w-0">
+                <legend className="p-0 text-base font-bold">Giọng đọc</legend>
+                <p className="mt-1 text-[14px] leading-[1.4] text-ink-2">
+                  {voices.length > 1
+                    ? `Thiết bị có ${voices.length} giọng tiếng Nhật. Chọn giọng mặc định cho mọi bài.`
+                    : "Thiết bị có 1 giọng tiếng Nhật. Cài thêm giọng trong cài đặt hệ thống để có lựa chọn."}
+                </p>
+                <ul className="mt-3 flex flex-col gap-3" data-testid="voice-list">
+                  {voices.map((v) => {
+                    const selected = v.voiceURI === voice?.voiceURI;
+                    return (
+                      <li
+                        key={v.voiceURI}
+                        className={`slab flex items-center gap-2 rounded-[18px] py-1 pr-2 has-[input:focus-visible]:outline-2 has-[input:focus-visible]:outline-offset-2 has-[input:focus-visible]:outline-ink ${
+                          selected ? "bg-marker" : "bg-paper"
+                        }`}
+                      >
+                        <label className="flex min-h-11 min-w-0 flex-1 cursor-pointer items-center gap-3 py-2 pl-4">
+                          <input
+                            type="radio"
+                            name="voice"
+                            value={v.voiceURI}
+                            checked={selected}
+                            onChange={() => writeVoiceRef({ voiceURI: v.voiceURI, name: v.name })}
+                            className="peer sr-only"
+                          />
+                          <span
+                            aria-hidden="true"
+                            className="size-5 shrink-0 rounded-full border-2 border-ink bg-paper peer-checked:bg-ink peer-checked:shadow-[inset_0_0_0_3px_var(--paper,#fff)]"
+                          />
+                          <span className="min-w-0">
+                            <span className="block text-base font-bold [overflow-wrap:anywhere]">{v.name}</span>
+                            <span className={`block text-[14px] leading-[1.4] ${selected ? "text-ink" : "text-ink-2"}`}>
+                              {v.lang}
+                              {needsNetwork(v) ? " · Cần mạng" : " · Chạy trên máy"}
+                            </span>
+                          </span>
+                        </label>
+                        <button
+                          type="button"
+                          aria-label={`Nghe thử giọng ${v.name}`}
+                          onClick={() => speak(VOICE_SAMPLE_TEXT, v)}
+                          className="press min-h-11 shrink-0 rounded-full border-2 border-ink bg-paper px-4 text-base font-bold hover:bg-sand"
+                        >
+                          Nghe thử
+                        </button>
+                      </li>
+                    );
+                  })}
+                </ul>
+              </fieldset>
+            </div>
+
+            <div className="py-4">
+              <ChipGroup<VoiceStyleId>
+                legend="Kiểu giọng"
+                name="voice-style"
+                value={styleId}
+                options={VOICE_STYLES.map((s) => ({ value: s.id, label: s.label }))}
+                onChange={(id) => {
+                  setStyle(id);
+                  // Kiểu mới đã được ghi nên câu mẫu nghe đúng kiểu vừa chọn.
+                  speak(VOICE_SAMPLE_TEXT, voice);
+                }}
+                hint="Kiểu giọng chỉ chỉnh cao độ và tốc độ của giọng đã chọn, nên mỗi máy nghe khác nhau."
+              />
+              <p className="mt-2 text-[14px] leading-[1.4] text-ink-2" data-testid="voice-style-hint">
+                {styleHint}
+              </p>
+            </div>
+
+            <div className="py-2">
+              <Switch
+                label="Mỗi nhân vật một giọng"
+                description={
+                  voices.length > 1
+                    ? "Bài nghe và kaiwa: nhân vật đầu dùng giọng đã chọn, nhân vật sau dùng giọng khác."
+                    : "Máy chỉ có 1 giọng tiếng Nhật nên nhân vật được phân biệt bằng cao độ."
+                }
+                checked={perSpeaker}
+                onChange={setPerSpeaker}
+              />
+            </div>
+          </>
+        ) : null}
+
         <div className="py-2">
           <Switch
             label="Tự phát âm khi lật thẻ"

@@ -10,7 +10,7 @@ import { LessonHero, heroButtonVariant } from "@/ui/LessonHero";
 import { SpeedChips } from "@/ui/SpeedChips";
 import { ToggleChip } from "@/ui/ToggleChip";
 import { SpeakButton } from "@/ui/SpeakButton";
-import { speakSequence, stopSpeaking, useJapaneseVoice } from "@/lib/speech";
+import { speakSequence, stopSpeaking, useJapaneseVoice, useSpeakerVoices } from "@/lib/speech";
 import {
   SPEED_RATE,
   buildSequence,
@@ -68,6 +68,7 @@ export function ListeningBody({
   const sentences = flattenSentences(passage.paragraphs);
   const transcriptShown = noVoice || transcriptPref || opened;
   const rate = SPEED_RATE[speed];
+  const voiceFor = useSpeakerVoices(speakers.map((s) => s.id));
 
   useEffect(() => {
     alive.current = true;
@@ -91,7 +92,7 @@ export function ListeningBody({
       return;
     }
     let ended = false;
-    speakSequence(buildSequence(sentences, speakers, speed), voice, {
+    speakSequence(buildSequence(sentences, speakers, speed, voiceFor), voice, {
       onItem: (i) => {
         if (alive.current) setCurrent(i);
       },
@@ -271,6 +272,7 @@ export function ListeningBody({
                             label={s.ja}
                             pitch={pitchFor(speakers, s.speaker)}
                             rate={rate}
+                            voice={voiceFor(speakers[who]?.id)}
                             className="mt-1"
                           />
                         </div>

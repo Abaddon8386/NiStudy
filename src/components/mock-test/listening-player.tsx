@@ -4,7 +4,7 @@ import { useEffect, useRef, useState } from "react";
 import { LISTEN_MAX_PLAYS } from "@/lib/mock-test";
 import { buildSequence, flattenSentences } from "@/lib/learning/listening";
 import type { ReadingPassage } from "@/lib/learning/reading";
-import { speakSequence, stopSpeaking, useJapaneseVoice } from "@/lib/speech";
+import { speakSequence, stopSpeaking, useJapaneseVoice, useSpeakerVoices } from "@/lib/speech";
 import { Button } from "@/ui/Button";
 import { Card } from "@/ui/Card";
 import { Notice } from "@/ui/Notice";
@@ -31,6 +31,7 @@ export function ListeningPlayer({
   const alive = useRef(true);
   const playingRef = useRef(false);
   const left = Math.max(0, LISTEN_MAX_PLAYS - used);
+  const voiceFor = useSpeakerVoices(passage.speakers.map((s) => s.id));
 
   useEffect(() => {
     alive.current = true;
@@ -49,7 +50,7 @@ export function ListeningPlayer({
     if (left <= 0) return;
     let ended = false;
     onPlay();
-    speakSequence(buildSequence(flattenSentences(passage.paragraphs), passage.speakers, "normal"), voice, {
+    speakSequence(buildSequence(flattenSentences(passage.paragraphs), passage.speakers, "normal", voiceFor), voice, {
       onEnd: () => {
         ended = true;
         playingRef.current = false;
