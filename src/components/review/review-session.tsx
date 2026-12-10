@@ -24,6 +24,8 @@ import { ReviewSummary } from "./review-summary";
 import { Notice } from "@/ui/Notice";
 import { RejectedNotice } from "./rejected-notice";
 import { ReviewEmpty } from "./review-empty";
+import { ReviewStart } from "./review-start";
+import { summarizeStart } from "./start-summary";
 import { RatingButton } from "@/ui/RatingButton";
 
 const RATING_LABELS: { rating: FsrsRating; label: string }[] = [
@@ -33,7 +35,13 @@ const RATING_LABELS: { rating: FsrsRating; label: string }[] = [
   { rating: 4, label: "Dễ" },
 ];
 
-type Load = { kind: "loading" } | { kind: "error" } | { kind: "offline" } | { kind: "ready"; session: SessionState };
+type Load =
+  | { kind: "loading" }
+  | { kind: "error" }
+  | { kind: "offline" }
+  // Màn "Hôm nay ôn": hàng chờ đã tải, chưa vào thẻ đầu (phiên khôi phục từ snapshot bỏ qua màn này).
+  | { kind: "intro"; session: SessionState; userId?: string }
+  | { kind: "ready"; session: SessionState };
 
 const shell = "mx-auto flex min-h-dvh w-full max-w-[440px] flex-col px-4 pt-3 pb-6 lg:max-w-[640px] lg:px-0 lg:pt-6";
 
@@ -118,13 +126,21 @@ export function ReviewSession() {
       return;
     }
     const session = startSession(r.cards);
-    setLoad({ kind: "ready", session });
-    if (userId && r.cards.length > 0) {
-      saveSnapshot({ userId, sessionId: sessionId.current, studyDate: today, state: session }).catch((e) =>
+    // Hết thẻ thì vào thẳng màn "hết thẻ"; còn thẻ thì cho xem tóm tắt rồi mới bắt đầu.
+    setLoad(r.cards.length > 0 ? { kind: "intro", session, userId } : { kind: "ready", session });
+  }, []);
+
+  // Bấm "Bắt đầu ôn": thẻ đầu hiện ngay; snapshot ghi nền sau đó (khôi phục phiên FR-28 không đổi).
+  const begin = useCallback(() => {
+    if (load.kind !== "intro") return;
+    const { session: s0, userId } = load;
+    setLoad({ kind: "ready", session: s0 });
+    if (userId) {
+      saveSnapshot({ userId, sessionId: sessionId.current, studyDate: studyDay.current, state: s0 }).catch((e) =>
         console.warn("review: không lưu được phiên", e),
       );
     }
-  }, []);
+  }, [load]);
 
   useEffect(() => {
     // Tải dữ liệu khi vào trang.
@@ -261,6 +277,21 @@ export function ReviewSession() {
     return () => window.removeEventListener("beforeunload", h);
   }, [unpersisted]);
 
+  // Màn bắt đầu: Enter hoặc Space bắt đầu khi focus không ở nút/liên kết (nút đang focus tự xử lý).
+  const isIntro = load.kind === "intro";
+  useEffect(() => {
+    if (!isIntro) return;
+    const onKey = (e: KeyboardEvent) => {
+      if (e.metaKey || e.ctrlKey || e.altKey || e.repeat) return;
+      if (e.key !== "Enter" && e.key !== " ") return;
+      if ((e.target as HTMLElement | null)?.closest("button, a, input, select, textarea")) return;
+      e.preventDefault();
+      begin();
+    };
+    window.addEventListener("keydown", onKey);
+    return () => window.removeEventListener("keydown", onKey);
+  }, [isIntro, begin]);
+
   // Có mạng lại khi đang ở màn "không có mạng" (chưa có phiên): tự thử tải lại (FR-26).
   const isOffline = load.kind === "offline";
   useEffect(() => {
@@ -278,6 +309,8 @@ export function ReviewSession() {
   }, [streak]);
 
   const summary = useMemo(() => (session ? summarize(session.results) : null), [session]);
+  const introCards = load.kind === "intro" ? load.session.cards : null;
+  const startSummary = useMemo(() => (introCards ? summarizeStart(introCards) : null), [introCards]);
 
   if (load.kind === "loading") {
     return (
@@ -328,6 +361,14 @@ export function ReviewSession() {
             </Link>
           </p>
         </div>
+      </Page>
+    );
+  }
+
+  if (load.kind === "intro" && startSummary) {
+    return (
+      <Page>
+        <ReviewStart summary={startSummary} onStart={begin} />
       </Page>
     );
   }
@@ -389,7 +430,7 @@ export function ReviewSession() {
       </header>
 
       <div
-        className="relative mt-5 flex min-h-[420px] flex-1 flex-col lg:min-h-[520px]"
+        className="relative mt-5 flex min-h-[420px] flex-1 flex-col lg:min-h-[480px] lg:flex-none"
         style={{ "--slab-shadow": kindShadow(card) } as CSSProperties}
       >
         {card.isNew ? (

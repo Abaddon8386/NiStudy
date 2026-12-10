@@ -1,7 +1,7 @@
 import AxeBuilder from "@axe-core/playwright";
 import { expect, test, type Page } from "@playwright/test";
 import { readFileSync } from "node:fs";
-import { loginAndWaitHome, mockLoggedInBackend } from "./helpers";
+import { loginAndWaitHome, mockLoggedInBackend, beginReview } from "./helpers";
 
 const sample = JSON.parse(readFileSync("tests/fixtures/queue-sample.json", "utf8")) as {
   due: { card: { id: string; kind: string } }[];
@@ -84,7 +84,7 @@ test.describe("chuyển động (1280px)", () => {
     await page.route("**/rest/v1/rpc/get_today_queue", (r) => r.fulfill({ json: many }));
     await loginAndWaitHome(page);
     await page.getByRole("link", { name: "Bắt đầu ôn" }).click();
-    await expect(page.getByRole("button", { name: /Lật thẻ/ })).toBeVisible();
+    await beginReview(page);
 
     // Đo ngay trong trang bằng performance.now(): từ lúc phát keydown tới khi DOM (số thẻ trên header) đổi.
     // Cách này chỉ đo thời gian xử lý của ứng dụng, không gồm độ trễ vòng lặp Playwright/CDP khi máy bận
@@ -130,7 +130,7 @@ test.describe("chuyển động (1280px)", () => {
     await openHome(page);
     await axe(page);
     await page.getByRole("link", { name: "Bắt đầu ôn" }).click();
-    await expect(page.getByRole("button", { name: /Lật thẻ/ })).toBeVisible();
+    await beginReview(page);
     await axe(page);
   });
 });
@@ -142,7 +142,7 @@ test.describe("chuyển động (375px)", () => {
     await openHome(page);
     await axe(page);
     await page.getByRole("link", { name: "Bắt đầu ôn" }).click();
-    await expect(page.getByRole("button", { name: /Lật thẻ/ })).toBeVisible();
+    await beginReview(page);
     await axe(page);
   });
 });

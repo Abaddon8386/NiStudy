@@ -1,7 +1,7 @@
 import AxeBuilder from "@axe-core/playwright";
 import { expect, test, type BrowserContext, type Page } from "@playwright/test";
 import { readFileSync } from "node:fs";
-import { loginAndWaitHome, mockLoggedInBackend } from "./helpers";
+import { loginAndWaitHome, mockLoggedInBackend, beginReview } from "./helpers";
 
 /**
  * Lưu bền lượt ôn và phiên ôn khi mất mạng (FR-27, FR-28, FR-30, NFR-19).
@@ -105,7 +105,7 @@ async function waitShell(page: Page) {
 
 const progress = (page: Page, text: string) => expect(page.locator("header p[aria-live]")).toContainText(text);
 const gradeGood = async (page: Page) => {
-  await expect(page.getByRole("button", { name: /Lật thẻ/ })).toBeVisible();
+  await beginReview(page);
   await page.keyboard.press("Space");
   await expect(page.getByRole("button", { name: /^Nhớ/ })).toBeVisible();
   await page.keyboard.press("3");
@@ -138,6 +138,7 @@ test.describe("ôn tập khi mất mạng (FR-27, FR-28)", () => {
     await waitShell(page);
     await page.getByRole("link", { name: "Bắt đầu ôn" }).click();
     await expect(page).toHaveURL(/\/on-tap$/);
+    await beginReview(page);
     await progress(page, "1 / 4");
     await expect(page.getByTestId("network-banner")).toHaveText("");
     // Tải lại khi còn mạng để chunk của trang được service worker cache; phiên đã lưu được tiếp tục.
@@ -261,6 +262,7 @@ test.describe("ôn tập khi mất mạng (FR-27, FR-28)", () => {
 
     // Có mạng lại: tự tải thẻ.
     await goOffline(context, ctl, false);
+    await beginReview(page);
     await progress(page, "1 / 2");
   });
 });

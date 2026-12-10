@@ -1,6 +1,6 @@
 import AxeBuilder from "@axe-core/playwright";
 import { expect, test, type Page } from "@playwright/test";
-import { loginAndWaitHome, mockLoggedInBackend } from "./helpers";
+import { loginAndWaitHome, mockLoggedInBackend, beginReview } from "./helpers";
 
 const point = (point_id: string, sort: number, title: string, extra: object = {}) => ({
   point_id,
@@ -267,6 +267,7 @@ test("phiên ôn: thẻ đã học là câu điền, thẻ mới có bài học 
   await loginAndWaitHome(page);
   await page.getByRole("link", { name: "Bắt đầu ôn" }).click();
   await expect(page).toHaveURL(/\/on-tap$/);
+  await beginReview(page);
 
   // Thẻ đã học
   await expect(page.getByTestId("grammar-cloze")).toBeVisible();

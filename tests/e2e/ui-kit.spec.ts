@@ -1,7 +1,7 @@
 import AxeBuilder from "@axe-core/playwright";
 import { expect, test, type Page } from "@playwright/test";
 import { readFileSync } from "node:fs";
-import { loginAndWaitHome, mockLoggedInBackend } from "./helpers";
+import { loginAndWaitHome, mockLoggedInBackend, beginReview } from "./helpers";
 
 interface Item {
   card: { id: string; kind: string };
@@ -34,6 +34,7 @@ test.describe("font kanji", () => {
   test("chữ kanji ở thẻ ôn dùng Klee One, không bị :lang(ja) đè", async ({ page }) => {
     await login(page);
     await page.goto("/on-tap");
+    await beginReview(page);
     const kanji = page.locator(".flip-card .font-kanji").first();
     await expect(kanji).toBeVisible();
     // Font Nhật nạp sau khi trang load xong và rảnh: chờ tới khi biến --font-klee có giá trị.

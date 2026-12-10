@@ -153,3 +153,15 @@ export async function dumpLocalDb(page: Page) {
     return out;
   });
 }
+
+/**
+ * Vào thẻ đầu của phiên ôn ở /on-tap: bấm "Bắt đầu ôn" ở màn tóm tắt (nếu hiện),
+ * rồi chờ nút "Lật thẻ". Phiên khôi phục từ snapshot không có màn tóm tắt nên chỉ chờ thẻ.
+ */
+export async function beginReview(page: Page) {
+  const start = page.getByRole("button", { name: "Bắt đầu ôn" });
+  const flip = page.getByRole("button", { name: /Lật thẻ/ });
+  await expect(start.or(flip)).toBeVisible();
+  if (await start.isVisible()) await start.click();
+  await expect(flip).toBeVisible();
+}

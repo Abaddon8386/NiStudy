@@ -1,7 +1,7 @@
 import { expect, test, type Page } from "@playwright/test";
 import { mkdirSync, readFileSync, writeFileSync } from "node:fs";
 import { dirname } from "node:path";
-import { loginAndWaitHome, loginAndWaitOnboarding, mockLoggedInBackend } from "./helpers";
+import { loginAndWaitHome, loginAndWaitOnboarding, mockLoggedInBackend, beginReview } from "./helpers";
 
 /**
  * Rà NFR-07 (chữ thân 16px, chữ phụ >= 14px) và NFR-08 (vùng bấm >= 44x44) trên mọi màn, ở 375x812 và 1280x800.
@@ -314,12 +314,12 @@ const SCREENS: Screen[] = [
   { route: "/hoc", auth: "app" },
   {
     route: "/on-tap", label: "/on-tap (mặt trước)", auth: "app",
-    after: async (p) => { await expect(p.getByRole("button", { name: /Lật thẻ/ })).toBeVisible(); },
+    after: async (p) => { await beginReview(p); },
   },
   {
     route: "/on-tap", label: "/on-tap (sau khi lật)", auth: "app",
     after: async (p) => {
-      await expect(p.getByRole("button", { name: /Lật thẻ/ })).toBeVisible();
+      await beginReview(p);
       await p.keyboard.press("Space");
       await expect(p.getByRole("button", { name: /^Nhớ/ })).toBeVisible();
     },

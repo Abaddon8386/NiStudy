@@ -1,6 +1,6 @@
 import { expect, test, type Page } from "@playwright/test";
 import { readFileSync } from "node:fs";
-import { loginAndWaitHome, mockLoggedInBackend } from "./helpers";
+import { loginAndWaitHome, mockLoggedInBackend, beginReview } from "./helpers";
 
 const sample = JSON.parse(readFileSync("tests/fixtures/queue-sample.json", "utf8")) as {
   due: unknown[];
@@ -13,7 +13,7 @@ const queue1 = { ...sample, due: [sample.due[0]], new_candidates: [], new_done_t
 async function gradeOne(page: Page) {
   await page.getByRole("link", { name: "Bắt đầu ôn" }).click();
   await expect(page).toHaveURL(/\/on-tap$/);
-  await expect(page.getByRole("button", { name: /Lật thẻ/ })).toBeVisible();
+  await beginReview(page);
   await page.keyboard.press("Space");
   await expect(page.getByRole("button", { name: /^Nhớ/ })).toBeVisible();
   await page.keyboard.press("3");
@@ -59,7 +59,7 @@ test("mở phiên ôn khi còn lượt chưa gửi: chờ gửi xong rồi mới
   order.length = 0;
   await page.getByRole("link", { name: "Về trang chính" }).click();
   await page.getByRole("link", { name: "Bắt đầu ôn" }).click();
-  await expect(page.getByRole("button", { name: /Lật thẻ/ })).toBeVisible();
+  await beginReview(page);
   expect(order).toEqual(["submit-done", "queue"]);
 });
 

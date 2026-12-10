@@ -1,7 +1,7 @@
 import AxeBuilder from "@axe-core/playwright";
 import { expect, test, type Page } from "@playwright/test";
 import { readFileSync } from "node:fs";
-import { loginAndWaitHome, mockLoggedInBackend } from "./helpers";
+import { loginAndWaitHome, mockLoggedInBackend, beginReview } from "./helpers";
 
 interface Item {
   card: { id: string; kind: string; level?: string | null };
@@ -63,6 +63,7 @@ async function openReview(page: Page, queue: Queue) {
   await loginAndWaitHome(page);
   await page.getByRole("link", { name: "Bắt đầu ôn" }).click();
   await expect(page).toHaveURL(/\/on-tap$/);
+  if (queue.due.length + queue.new_candidates.length > 0) await beginReview(page);
   return m;
 }
 
@@ -159,6 +160,7 @@ test.describe("phiên ôn (S-07, S-08)", () => {
     ctl.failSubmit = true;
     await loginAndWaitHome(page);
     await page.getByRole("link", { name: "Bắt đầu ôn" }).click();
+    await beginReview(page);
     await flip(page);
     await page.keyboard.press("3");
     await expect(page.getByRole("heading", { name: "Xong rồi." })).toBeVisible();
@@ -176,6 +178,7 @@ test.describe("phiên ôn (S-07, S-08)", () => {
     ctl.failSubmit = true;
     await loginAndWaitHome(page);
     await page.getByRole("link", { name: "Bắt đầu ôn" }).click();
+    await beginReview(page);
     await flip(page);
     await page.keyboard.press("3");
     await expect(page.getByTestId("send-status")).toHaveText("Còn 1 lượt chưa gửi, sẽ thử lại.");

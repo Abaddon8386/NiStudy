@@ -1,4 +1,4 @@
-import type { SessionCard } from "@/lib/domain/queue";
+import type { CardKind, SessionCard } from "@/lib/domain/queue";
 import { skillById, toneClass, type SkillTone } from "@/ui/skills";
 
 interface Kind {
@@ -9,7 +9,12 @@ interface Kind {
 
 /** Nhận diện loại thẻ: kana và ngữ pháp lấy từ skills.ts; kanji (seal) và từ vựng (ink) có dải riêng. */
 export function kindOf(card: SessionCard): Kind {
-  switch (card.card.kind) {
+  return kindInfo(card.card.kind);
+}
+
+/** Nhận diện theo loại thẻ (không cần thẻ cụ thể), dùng cho màn bắt đầu. */
+export function kindInfo(kind: CardKind): Kind {
+  switch (kind) {
     case "kana": {
       const s = skillById("kana");
       return { label: "Kana", glyph: s.glyph, tone: s.tone };

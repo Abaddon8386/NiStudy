@@ -1,7 +1,7 @@
 import AxeBuilder from "@axe-core/playwright";
 import { expect, test, type Locator, type Page } from "@playwright/test";
 import { readFileSync } from "node:fs";
-import { loginAndWaitHome, mockLoggedInBackend } from "./helpers";
+import { loginAndWaitHome, mockLoggedInBackend, beginReview } from "./helpers";
 
 interface Queue {
   due: unknown[];
@@ -79,7 +79,7 @@ async function openReview(page: Page, q: Queue = queue) {
   await loginAndWaitHome(page);
   await page.getByRole("link", { name: "Bắt đầu ôn" }).click();
   await expect(page).toHaveURL(/\/on-tap$/);
-  await expect(page.getByRole("button", { name: /Lật thẻ/ })).toBeVisible();
+  await beginReview(page);
 }
 
 const axe = async (page: Page) => {
