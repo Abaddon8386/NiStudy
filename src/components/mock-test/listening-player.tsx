@@ -2,9 +2,10 @@
 
 import { useEffect, useRef, useState } from "react";
 import { LISTEN_MAX_PLAYS } from "@/lib/mock-test";
-import { buildSequence, flattenSentences } from "@/lib/learning/listening";
+import { buildClipSequence, flattenSentences } from "@/lib/learning/listening";
 import type { ReadingPassage } from "@/lib/learning/reading";
-import { speakSequence, stopSpeaking, useJapaneseVoice, useSpeakerVoices } from "@/lib/speech";
+import { clipText, playClipSequence, stopSpeaking, useClipSet, useJapaneseVoice, useSpeakerVoices } from "@/lib/speech";
+import { VoiceCredit } from "@/ui/VoiceCredit";
 import { Button } from "@/ui/Button";
 import { Card } from "@/ui/Card";
 import { Notice } from "@/ui/Notice";
@@ -25,8 +26,14 @@ export function ListeningPlayer({
   used: number;
   onPlay: () => void;
 }) {
-  const { status, voice } = useJapaneseVoice();
-  const noVoice = status === "no-voice" || status === "unsupported";
+  const { status } = useJapaneseVoice();
+  const sentences = flattenSentences(passage.paragraphs);
+  const { set: clips } = useClipSet(
+    passage.id,
+    sentences.map((s) => clipText(s.ja, s.ruby)),
+    passage.speakers.map((s) => s.id),
+  );
+  const noVoice = !clips && (status === "no-voice" || status === "unsupported");
   const [playing, setPlaying] = useState(false);
   const alive = useRef(true);
   const playingRef = useRef(false);
@@ -50,7 +57,7 @@ export function ListeningPlayer({
     if (left <= 0) return;
     let ended = false;
     onPlay();
-    speakSequence(buildSequence(flattenSentences(passage.paragraphs), passage.speakers, "normal", voiceFor), voice, {
+    playClipSequence(buildClipSequence(sentences, passage.speakers, "normal", voiceFor, clips ? (i) => clips.url(i) : undefined), undefined, {
       onEnd: () => {
         ended = true;
         playingRef.current = false;
@@ -78,7 +85,7 @@ export function ListeningPlayer({
               variant="primary"
               aria-pressed={playing}
               data-playing={playing ? "true" : "false"}
-              disabled={status !== "ready" || (!playing && left <= 0)}
+              disabled={(!clips && status !== "ready") || (!playing && left <= 0)}
               onClick={toggle}
             >
               <span aria-hidden="true">{playing ? "■" : "▶"}</span>
@@ -89,6 +96,7 @@ export function ListeningPlayer({
             </p>
           </div>
           <p className="text-base text-ink-2">Lời thoại chỉ hiện sau khi nộp bài.</p>
+          {clips ? <VoiceCredit credits={clips.credits} /> : null}
         </>
       )}
     </Card>

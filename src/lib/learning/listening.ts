@@ -1,5 +1,5 @@
 import { rubyToReading } from "@/ui/ruby-parse";
-import type { SpeakItem } from "@/lib/speech";
+import type { ClipItem, SpeakItem } from "@/lib/speech";
 import type { ReadingSentence, ReadingSpeaker } from "./reading";
 
 /** Cao độ theo thứ tự người nói trong `speakers` (đặc tả F mục 4): người 1, 2, 3. */
@@ -40,4 +40,18 @@ export function buildSequence(
     if (voiceFor) item.voice = voiceFor(speakers[speakerIndex(speakers, s.speaker)]?.id);
     return item;
   });
+}
+
+/**
+ * Dãy câu cho `playClipSequence`: mỗi câu có file dựng sẵn (nếu bài có bộ clip) và cách đọc dự phòng bằng giọng máy
+ * (đúng như `buildSequence`). `clipFor(i)` trả đường dẫn file của câu thứ i hoặc null.
+ */
+export function buildClipSequence(
+  sentences: ReadingSentence[],
+  speakers: Pick<ReadingSpeaker, "id">[],
+  speed: ListeningSpeed,
+  voiceFor: ((speakerId: string | undefined) => SpeechSynthesisVoice | null) | undefined,
+  clipFor: ((index: number) => string | null) | undefined,
+): ClipItem[] {
+  return buildSequence(sentences, speakers, speed, voiceFor).map((fallback, i) => ({ url: clipFor ? clipFor(i) : null, fallback }));
 }

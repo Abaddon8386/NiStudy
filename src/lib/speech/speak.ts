@@ -32,6 +32,8 @@ interface Turn {
   onEnd?: () => void;
   /** Đồng hồ canh câu đang phát (chuỗi nghe), xóa khi lượt kết thúc. */
   timer?: ReturnType<typeof setTimeout>;
+  /** Lượt phát file âm thanh (clip-player): dừng phần đang phát khi lượt kết thúc/bị thay. */
+  cancel?: () => void;
 }
 
 const WATCHDOG_MIN_MS = 4000;
@@ -51,7 +53,84 @@ function finish(turn: Turn) {
   if (current?.id !== turn.id) return;
   current = null;
   clearTimeout(turn.timer);
+  try {
+    turn.cancel?.();
+  } catch {
+    /* bỏ qua */
+  }
   turn.onEnd?.();
+}
+
+/** Lượt phát do nơi khác (file âm thanh) điều khiển nhưng dùng chung quy tắc một lượt tại một thời điểm với giọng máy. */
+export interface TurnHandle {
+  isCurrent: () => boolean;
+  /** Kết thúc lượt (gọi onEnd đúng một lần). */
+  end: () => void;
+  /** Đăng ký hàm dừng phần đang phát; chạy khi lượt kết thúc hoặc bị thay/Dừng. */
+  setCancel: (fn: () => void) => void;
+}
+
+/** Mở một lượt mới: lượt đang phát (nếu có) được báo kết thúc ngay, giọng máy bị hủy. */
+export function openTurn(onEnd?: () => void): TurnHandle {
+  if (current) finish(current);
+  try {
+    if (typeof window !== "undefined") window.speechSynthesis?.cancel();
+  } catch {
+    /* bỏ qua */
+  }
+  const turn: Turn = { id: ++nextId, onEnd };
+  current = turn;
+  return {
+    isCurrent: () => current?.id === turn.id,
+    end: () => finish(turn),
+    setCancel: (fn) => {
+      turn.cancel = fn;
+    },
+  };
+}
+
+/**
+ * Đọc một câu bằng giọng máy BÊN TRONG lượt do `openTurn` giữ (dự phòng khi file âm thanh lỗi). Gọi `done` đúng một lần
+ * (xong, lỗi, quá hạn, hoặc không có giọng máy); trả hàm hủy.
+ */
+export function speakItemOnce(it: SpeakItem, voice: SpeechSynthesisVoice | null, done: () => void): () => void {
+  const synth = typeof window === "undefined" ? undefined : window.speechSynthesis;
+  if (!synth || !it.text) {
+    done();
+    return () => {};
+  }
+  let over = false;
+  let timer: ReturnType<typeof setTimeout> | undefined;
+  const end = () => {
+    if (over) return;
+    over = true;
+    clearTimeout(timer);
+    done();
+  };
+  try {
+    const u = new SpeechSynthesisUtterance(it.text);
+    u.lang = "ja-JP";
+    const v = it.voice === undefined ? voice : it.voice;
+    if (v) u.voice = v;
+    const p = applyVoiceStyle(readVoiceStyleId(), it);
+    u.rate = p.rate;
+    if (p.pitch !== undefined) u.pitch = p.pitch;
+    u.onend = end;
+    u.onerror = end;
+    timer = setTimeout(end, watchdogMs(it.text, p.rate));
+    synth.speak(u);
+  } catch {
+    end();
+  }
+  return () => {
+    over = true;
+    clearTimeout(timer);
+    try {
+      synth.cancel();
+    } catch {
+      /* bỏ qua */
+    }
+  };
 }
 
 /**

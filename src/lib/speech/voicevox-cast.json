@@ -1,0 +1,26 @@
+{
+  "_note": "Cấu hình duy nhất cho giọng nhân vật VOICEVOX: script dựng (scripts/audio) và app (Cài đặt, credit) đều đọc file này. Đổi bảng gán thì chạy lại `pnpm audio:build` (chỉ dựng câu có giọng/văn bản thay đổi).",
+  "voices": {
+    "tsumugi": { "speaker": 8, "credit": "春日部つむぎ", "gender": "f" },
+    "himari": { "speaker": 14, "credit": "冥鳴ひまり", "gender": "f" },
+    "zundamon": { "speaker": 3, "credit": "ずんだもん", "gender": "f" },
+    "metan": { "speaker": 2, "credit": "四国めたん", "gender": "f" },
+    "takehiro": { "speaker": 11, "credit": "玄野武宏", "gender": "m" },
+    "ryusei": { "speaker": 13, "credit": "青山龍星", "gender": "m" }
+  },
+  "casts": {
+    "a": { "label": "Dàn A", "hint": "Cô gái vui tươi và chàng trai sảng khoái.", "f": ["tsumugi", "himari", "metan"], "m": ["takehiro", "ryusei"], "rotateF": false, "show": ["tsumugi", "takehiro"] },
+    "b": { "label": "Dàn B", "hint": "Giọng trẻ con dí dỏm và giọng nam trầm.", "f": ["zundamon", "metan", "tsumugi"], "m": ["ryusei", "takehiro"], "rotateF": false, "show": ["zundamon", "ryusei"] },
+    "c": { "label": "Dàn C", "hint": "Hai giọng nữ điềm tĩnh, thêm giọng nam khi bài cần.", "f": ["himari", "metan", "tsumugi"], "m": ["takehiro", "ryusei"], "rotateF": 2, "show": ["himari", "metan", "takehiro"] }
+  },
+  "defaultCast": "a",
+  "sampleText": "こんにちは、いっしょに べんきょうしましょう",
+  "genderByName": {
+    "ミン": "m", "ケン": "m", "ハイ": "m", "ナム": "m", "タン": "m", "ジュン": "m", "リー": "m", "たかし": "m", "たろう": "m", "たなか": "m",
+    "ゆき": "f", "リン": "f", "タオ": "f", "ユイ": "f", "ハナ": "f", "マイ": "f", "リサ": "f", "さくら": "f", "あやか": "f"
+  },
+  "genderHints": [
+    { "pattern": "Thầy|Anh |Bố |Ông ", "gender": "m" },
+    { "pattern": "Cô giáo|Mẹ |phụ nữ|một bà|Bà |Chị ", "gender": "f" }
+  ]
+}

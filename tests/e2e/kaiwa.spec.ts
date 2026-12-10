@@ -2,6 +2,7 @@ import AxeBuilder from "@axe-core/playwright";
 import { expect, test, type Page } from "@playwright/test";
 import { loginAndWaitHome, mockLoggedInBackend } from "./helpers";
 import { fakeVoices, utterances } from "./voices";
+import { fakeAudio, playedClips, routeManifest } from "./clips";
 
 const opt = (ja: string, ruby: string, correct: boolean, fb: string) => ({ ja, ruby, vi: `Dịch: ${ja}`, correct, feedback_vi: fb });
 const script = (id: string, level: string, sort: number, title: string) => ({
@@ -271,4 +272,33 @@ test("kaiwa: đối tác và người học mỗi bên một giọng khi máy c�
   await choose(page, "ちゃ を ください").first().click();
   await expect.poll(async () => (await utterances(page)).length).toBe(2);
   expect((await utterances(page))[1]).toMatchObject({ text: "この おちゃを ください。", voiceURI: "Otoya giả" });
+});
+
+test("kaiwa bằng file giọng nhân vật: lượt đối tác và câu đúng của người học phát file theo chỉ số lượt; câu sai không phát", async ({ page }) => {
+  await fakeSpeech(page);
+  await fakeAudio(page);
+  await routeManifest(page, {
+    "kaiwa-n5-a": {
+      speakers: ["p", "u"],
+      texts: ["いらっしゃいませ。", "このおちゃをください。", "ひゃくえんです。", "はい、どうぞ。"],
+    },
+  });
+  await mockKaiwa(page);
+  await loginAndWaitHome(page);
+  await page.goto("/kaiwa/kaiwa-n5-a");
+  await expect(page.getByTestId("voice-credit")).toHaveText("Giọng: VOICEVOX:春日部つむぎ, VOICEVOX:玄野武宏");
+  await page.getByRole("button", { name: "Bắt đầu" }).click();
+  await expect.poll(async () => (await playedClips(page)).length).toBe(1);
+  expect((await playedClips(page))[0].src).toBe("/audio/vv/a/kaiwa-n5-a/0.mp3");
+  // Chọn sai: không phát gì.
+  await choose(page, "ちゃ は ください").click();
+  await expect(page.getByText("Chưa đúng.").first()).toBeVisible();
+  expect(await playedClips(page)).toHaveLength(1);
+  await choose(page, "ちゃ を ください").first().click();
+  await expect.poll(async () => (await playedClips(page)).length).toBe(2);
+  expect((await playedClips(page))[1]).toEqual({ src: "/audio/vv/a/kaiwa-n5-a/1.mp3", rate: 0.95, preservesPitch: true });
+  await page.getByRole("button", { name: /^Tiếp/ }).click();
+  await expect.poll(async () => (await playedClips(page)).length).toBe(3);
+  expect((await playedClips(page))[2].src).toBe("/audio/vv/a/kaiwa-n5-a/2.mp3");
+  expect(await (page.evaluate(() => (window as unknown as { __spoken: unknown[] }).__spoken))).toEqual([]);
 });

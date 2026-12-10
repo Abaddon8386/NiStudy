@@ -39,11 +39,16 @@ export function writeAutoSpeak(value: boolean, storage: StorageLike | null = def
 export const VOICE_KEY = "nihongo:voice";
 export const VOICE_STYLE_KEY = "nihongo:voice-style";
 export const PER_SPEAKER_KEY = "nihongo:voice-per-speaker";
+/** Dàn giọng nhân vật VOICEVOX cho Nghe/Kaiwa: "a" | "b" | "c" hoặc "device" (giọng của máy). Tùy chọn thiết bị. */
+export const VOICE_CAST_KEY = "nihongo:voice-cast";
+export type VoiceCastChoice = "a" | "b" | "c" | "device";
+export const DEFAULT_VOICE_CAST: VoiceCastChoice = "a";
+export const isVoiceCastChoice = (v: unknown): v is VoiceCastChoice => v === "a" || v === "b" || v === "c" || v === "device";
 /** Sự kiện cùng tab khi đổi một tùy chọn giọng (sự kiện `storage` chỉ bắn ở tab khác). */
 export const VOICE_PREF_EVENT = "nihongo:voice-pref-change";
 
 // Bản trong bộ nhớ khi localStorage không ghi được, để lựa chọn vẫn có tác dụng trong phiên.
-const memory: { voice?: VoiceRef | null; style?: VoiceStyleId; perSpeaker?: boolean } = {};
+const memory: { voice?: VoiceRef | null; style?: VoiceStyleId; perSpeaker?: boolean; cast?: VoiceCastChoice } = {};
 
 function rawGet(key: string): string | null {
   try {
@@ -115,9 +120,21 @@ export function writePerSpeaker(on: boolean): void {
   notify();
 }
 
+export function readVoiceCast(): VoiceCastChoice {
+  if (memory.cast !== undefined) return memory.cast;
+  const raw = rawGet(VOICE_CAST_KEY);
+  return isVoiceCastChoice(raw) ? raw : DEFAULT_VOICE_CAST;
+}
+
+export function writeVoiceCast(cast: VoiceCastChoice): void {
+  memory.cast = rawSet(VOICE_CAST_KEY, cast) ? undefined : cast;
+  notify();
+}
+
 /** CHỈ CHO TEST. */
 export function resetVoicePrefMemoryForTest() {
   delete memory.voice;
   delete memory.style;
   delete memory.perSpeaker;
+  delete memory.cast;
 }

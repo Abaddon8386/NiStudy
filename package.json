@@ -19,7 +19,8 @@
     "data:build": "node scripts/data/build.mjs",
     "data:check": "node scripts/data/check.mjs",
     "data:import": "node scripts/data/import.mjs",
-    "data:ruby-audit": "node scripts/data/ruby-audit.mjs"
+    "data:ruby-audit": "node scripts/data/ruby-audit.mjs",
+    "audio:build": "node scripts/audio/voicevox-build.mjs"
   },
   "dependencies": {
     "@sentry/nextjs": "11.23.0",

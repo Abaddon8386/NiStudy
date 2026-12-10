@@ -1,7 +1,7 @@
 "use client";
 
 import { useEffect, useRef, useState } from "react";
-import { speak, useJapaneseVoice } from "@/lib/speech";
+import { playClip, speak, useJapaneseVoice } from "@/lib/speech";
 
 /**
  * Nút tròn biểu tượng loa phát `text` bằng giọng tiếng Nhật của thiết bị (FR-C1).
@@ -15,6 +15,7 @@ export function SpeakButton({
   pitch,
   rate,
   voice: voiceOverride,
+  clipUrl,
 }: {
   text: string;
   label?: string;
@@ -24,6 +25,8 @@ export function SpeakButton({
   rate?: number;
   /** Giọng riêng (bài nghe/kaiwa: theo nhân vật); bỏ trống thì dùng giọng đã chọn ở Cài đặt. */
   voice?: SpeechSynthesisVoice | null;
+  /** File âm thanh dựng sẵn (giọng nhân vật); có thì phát file, lỗi thì rơi về giọng máy. Nút hiện cả khi máy không có giọng. */
+  clipUrl?: string | null;
 }) {
   const { status, voice: chosen } = useJapaneseVoice();
   const voice = voiceOverride === undefined ? chosen : voiceOverride;
@@ -36,7 +39,7 @@ export function SpeakButton({
     };
   }, []);
 
-  if (status !== "ready") return null;
+  if (status !== "ready" && !clipUrl) return null;
 
   return (
     <button
@@ -47,14 +50,12 @@ export function SpeakButton({
         // speak() báo kết thúc lượt trước (có thể là chính nút này) ngay trong lời gọi, nên bật sau cùng,
         // và chỉ khi lượt mới chưa kết thúc đồng bộ (không có giọng/lỗi).
         let ended = false;
-        speak(text, voice, {
-          pitch,
-          rate,
-          onEnd: () => {
-            ended = true;
-            if (alive.current) setPlaying(false);
-          },
-        });
+        const onEnd = () => {
+          ended = true;
+          if (alive.current) setPlaying(false);
+        };
+        if (clipUrl) playClip({ url: clipUrl, fallback: { text, pitch, rate, voice } }, rate, onEnd);
+        else speak(text, voice, { pitch, rate, onEnd });
         if (!ended && alive.current) setPlaying(true);
       }}
       className={`ui-speak press inline-flex size-11 shrink-0 items-center justify-center rounded-full border-2 border-ink text-ink ${

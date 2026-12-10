@@ -10,7 +10,8 @@ import { Ruby } from "@/ui/Ruby";
 import { SpeedChips } from "@/ui/SpeedChips";
 import { ToggleChip } from "@/ui/ToggleChip";
 import { SpeakButton } from "@/ui/SpeakButton";
-import { speak, stopSpeaking, useJapaneseVoice, useSpeakerVoices } from "@/lib/speech";
+import { VoiceCredit } from "@/ui/VoiceCredit";
+import { kaiwaClipTexts, playClip, speak, stopSpeaking, useClipSet, useJapaneseVoice, useSpeakerVoices } from "@/lib/speech";
 import { SPEED_RATE, type ListeningSpeed } from "@/lib/learning/listening";
 import {
   choiceTurnCount,
@@ -34,11 +35,10 @@ function readSpeed(): ListeningSpeed {
 }
 
 /** Chỗ cắm ghi âm "Ghi lại câu này" (module `src/lib/recording`, source = 'kaiwa'). */
-export type RenderRecord = (ctx: { itemId: string; lineIndex: number; text: string; rate: number }) => ReactNode;
+export type RenderRecord = (ctx: { itemId: string; lineIndex: number; text: string; rate: number; clipUrl?: string | null }) => ReactNode;
 
 export function KaiwaPlayer({ script, renderRecord }: { script: KaiwaScript; renderRecord?: RenderRecord }) {
   const { status } = useJapaneseVoice();
-  const noVoice = status === "no-voice" || status === "unsupported";
   const [showRuby, setShowRuby] = useState(() => readFlag(FURIGANA_KEY, true));
   const [showVi, setShowVi] = useState(() => readFlag(TRANSLATION_KEY, false));
   const [speed, setSpeed] = useState<ListeningSpeed>(readSpeed);
@@ -47,6 +47,13 @@ export function KaiwaPlayer({ script, renderRecord }: { script: KaiwaScript; ren
   const voiceFor = useSpeakerVoices(script.speakers.length > 0 ? script.speakers.map((s) => s.id) : ["p", "u"]);
 
   const { turns } = script;
+  // Giọng nhân vật dựng sẵn (VOICEVOX): lượt đối tác và câu đúng của người học; không có thì giọng máy.
+  const { set: clips } = useClipSet(
+    script.id,
+    kaiwaClipTexts(turns),
+    script.speakers.length > 0 ? script.speakers.map((s) => s.id) : ["p", "u"],
+  );
+  const noVoice = !clips && (status === "no-voice" || status === "unsupported");
   const total = choiceTurnCount(turns);
   const [started, setStarted] = useState(false);
   // Số lượt đã hiện đầy đủ trong khung chat, và lượt u đang chờ chọn (nếu có).
@@ -95,8 +102,10 @@ export function KaiwaPlayer({ script, renderRecord }: { script: KaiwaScript; ren
     if (el && typeof el.scrollIntoView === "function") el.scrollIntoView({ block: "nearest" });
   }, [shown, choosing, finished]);
 
-  function say(ruby: string, speaker: string) {
-    speak(rubyToReading(ruby), voiceFor(speaker), { pitch: PITCH, rate });
+  function say(ruby: string, speaker: string, turnIndex: number) {
+    const text = rubyToReading(ruby);
+    if (clips) playClip({ url: clips.url(turnIndex), fallback: { text, pitch: PITCH, rate, voice: voiceFor(speaker) } }, rate);
+    else speak(text, voiceFor(speaker), { pitch: PITCH, rate });
   }
 
   /** Hiện lượt `i` (gọi trong thao tác bấm để iOS cho phép phát tiếng). */
@@ -112,7 +121,7 @@ export function KaiwaPlayer({ script, renderRecord }: { script: KaiwaScript; ren
       setChoosing(i);
       return;
     }
-    say(t.ruby || t.ja, t.speaker);
+    say(t.ruby || t.ja, t.speaker, i);
     setShown(i + 1);
     setChoosing(turns[i + 1]?.speaker === "u" ? i + 1 : null);
   }
@@ -135,7 +144,7 @@ export function KaiwaPlayer({ script, renderRecord }: { script: KaiwaScript; ren
     }
     setLastFeedback({ ok: true, text: opt.feedback_vi });
     setFocusReq((n) => n + 1);
-    say(opt.ruby || opt.ja, "u");
+    say(opt.ruby || opt.ja, "u", turnIndex);
     setShown(turnIndex + 1);
     setChoosing(null);
   }
@@ -236,6 +245,8 @@ export function KaiwaPlayer({ script, renderRecord }: { script: KaiwaScript; ren
           ) : null}
         </div>
 
+        {clips ? <VoiceCredit credits={clips.credits} className="mt-3" /> : null}
+
         {started ? (
           <section aria-label="Hội thoại" className="mt-6 flex flex-col gap-3">
             {turns.slice(0, shown).map((t, i) => {
@@ -257,11 +268,19 @@ export function KaiwaPlayer({ script, renderRecord }: { script: KaiwaScript; ren
                     {showVi ? <p className="text-base text-ink-2">{line.vi}</p> : null}
                     {mine && i === lastU && renderRecord ? (
                       <div className="mt-2">
-                        {renderRecord({ itemId: script.id, lineIndex: i, text: rubyToReading(line.ruby || line.ja), rate })}
+                        {renderRecord({ itemId: script.id, lineIndex: i, text: rubyToReading(line.ruby || line.ja), rate, clipUrl: clips ? clips.url(i) : null })}
                       </div>
                     ) : null}
                   </div>
-                  <SpeakButton text={rubyToReading(line.ruby || line.ja)} label={line.ja} pitch={PITCH} rate={rate} voice={voiceFor(t.speaker)} className="mt-1" />
+                  <SpeakButton
+                    text={rubyToReading(line.ruby || line.ja)}
+                    label={line.ja}
+                    pitch={PITCH}
+                    rate={rate}
+                    voice={voiceFor(t.speaker)}
+                    clipUrl={clips ? clips.url(i) : null}
+                    className="mt-1"
+                  />
                 </div>
               );
             })}

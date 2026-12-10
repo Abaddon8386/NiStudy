@@ -1,6 +1,7 @@
 import AxeBuilder from "@axe-core/playwright";
 import { expect, test, type Page } from "@playwright/test";
 import { loginAndWaitHome, mockLoggedInBackend } from "./helpers";
+import { fakeAudio, playedClips, routeManifest } from "./clips";
 
 const USER_ID = "00000000-0000-4000-8000-000000000001";
 const line = (speaker: string, ja: string, ruby: string, vi: string) => ({ speaker, ja, ruby, vi });
@@ -454,4 +455,19 @@ test("nâng cấp DB v1 lên v2 giữ nguyên dữ liệu outbox cũ", async ({ 
   expect(info.version).toBe(2);
   expect(info.stores).toEqual(["outbox", "recordings", "session"]);
   expect(info.row).toMatchObject({ review_id: "old-1", userId: "someone-else" });
+});
+
+test("nghe mẫu bằng file giọng nhân vật: đúng file của câu, tốc độ Chậm, credit; không dùng giọng máy", async ({ page }) => {
+  await fakeSpeech(page);
+  await fakeMedia(page);
+  await fakeAudio(page);
+  await routeManifest(page, { "nghe-n5-a": { speakers: ["a", "b"], texts: ["いらっしゃいませ。", "パンをください。", "ひゃくえんです。"] } });
+  await openLine(page);
+  await expect(page.getByTestId("voice-credit")).toHaveText("Giọng: VOICEVOX:春日部つむぎ, VOICEVOX:玄野武宏");
+  await page.getByRole("button", { name: "Câu sau" }).click();
+  await page.getByRole("button", { name: /Chậm/ }).click();
+  await page.getByRole("button", { name: "Nghe mẫu" }).click();
+  await expect.poll(async () => (await playedClips(page)).length).toBe(1);
+  expect((await playedClips(page))[0]).toEqual({ src: "/audio/vv/a/nghe-n5-a/1.mp3", rate: 0.75, preservesPitch: true });
+  expect(await spoken(page)).toEqual([]);
 });

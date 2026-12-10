@@ -2,6 +2,7 @@ import AxeBuilder from "@axe-core/playwright";
 import { expect, test, type Page } from "@playwright/test";
 import { loginAndWaitHome, mockLoggedInBackend } from "./helpers";
 import { fakeVoices, utterances } from "./voices";
+import { advanceClip, fakeAudio, playedClips, routeManifest } from "./clips";
 
 const line = (speaker: string, ja: string, ruby: string, vi: string) => ({ speaker, ja, ruby, vi });
 const question = (n: number, answer: number) => ({
@@ -539,4 +540,138 @@ test.describe("giọng theo nhân vật", () => {
     await page.getByRole("button", { name: "Phát âm: パンをください。" }).click();
     expect((await utterances(page)).at(-1)).toMatchObject({ pitch: 1.3, voiceURI: "Otoya giả" });
   });
+});
+
+// ---- Giọng nhân vật dựng sẵn (VOICEVOX) ----
+const CLIP_TEXTS = ["いらっしゃいませ。", "パンをください。", "ひゃくえんです。"];
+const CLIP_ITEMS = { "nghe-n5-a": { speakers: ["a", "b"], texts: CLIP_TEXTS } };
+
+test("giọng nhân vật: phát chuỗi file đúng thứ tự theo dàn mặc định (A), tốc độ qua playbackRate, credit, không dùng giọng máy, Dừng", async ({ page }) => {
+  await fakeSpeech(page);
+  await fakeAudio(page, { hold: true });
+  await routeManifest(page, CLIP_ITEMS);
+  await mockListening(page);
+  await loginAndWaitHome(page);
+  await page.goto("/nghe/nghe-n5-a");
+  await expect(page.getByTestId("voice-credit")).toHaveText("Giọng: VOICEVOX:春日部つむぎ, VOICEVOX:玄野武宏");
+  const credit = await page.getByTestId("voice-credit").evaluate((el) => parseFloat(getComputedStyle(el).fontSize));
+  expect(credit).toBeGreaterThanOrEqual(14);
+
+  await page.getByRole("button", { name: "Phát hội thoại" }).click();
+  await expect(page.getByRole("button", { name: "Dừng" })).toHaveAttribute("aria-pressed", "true");
+  await expect(page.getByText(/Đang nói:/)).toContainText("てんいん");
+  await expect.poll(async () => (await playedClips(page)).length).toBe(1);
+  expect((await playedClips(page))[0]).toEqual({ src: "/audio/vv/a/nghe-n5-a/0.mp3", rate: 0.95, preservesPitch: true });
+  await advanceClip(page);
+  await expect(page.getByText(/Đang nói:/)).toContainText("ミン");
+  await advanceClip(page);
+  await advanceClip(page);
+  await expect(page.getByRole("button", { name: "Phát hội thoại" })).toBeVisible();
+  expect((await playedClips(page)).map((c) => c.src)).toEqual([0, 1, 2].map((i) => `/audio/vv/a/nghe-n5-a/${i}.mp3`));
+  expect(await spoken(page)).toEqual([]);
+
+  // Dừng giữa chừng: không phát tiếp.
+  await page.getByRole("button", { name: "Phát hội thoại" }).click();
+  await expect.poll(async () => (await playedClips(page)).length).toBe(4);
+  await page.getByRole("button", { name: "Dừng" }).click();
+  await expect(page.getByRole("button", { name: "Phát hội thoại" })).toHaveAttribute("aria-pressed", "false");
+  await advanceClip(page);
+  expect((await playedClips(page)).length).toBe(4);
+  expect(await spoken(page)).toEqual([]);
+});
+
+test("giọng nhân vật: đổi dàn ở Cài đặt (B) thì phát file của dàn B; tốc độ Chậm = playbackRate 0.75", async ({ page }) => {
+  await page.addInitScript(() => localStorage.setItem("nihongo:voice-cast", "b"));
+  await fakeSpeech(page);
+  await fakeAudio(page);
+  await routeManifest(page, CLIP_ITEMS);
+  await mockListening(page);
+  await loginAndWaitHome(page);
+  await page.goto("/nghe/nghe-n5-a");
+  await expect(page.getByTestId("voice-credit")).toHaveText("Giọng: VOICEVOX:ずんだもん, VOICEVOX:青山龍星");
+  await page.getByRole("button", { name: "Chậm" }).click();
+  await page.getByRole("button", { name: "Phát hội thoại" }).click();
+  await expect(page.getByRole("button", { name: "Phát hội thoại" })).toBeVisible();
+  await expect.poll(async () => (await playedClips(page)).length).toBe(3);
+  const clips = await playedClips(page);
+  expect(clips.map((c) => c.src)).toEqual([0, 1, 2].map((i) => `/audio/vv/b/nghe-n5-a/${i}.mp3`));
+  expect(clips.every((c) => c.rate === 0.75 && c.preservesPitch)).toBe(true);
+});
+
+test("giọng nhân vật: file lỗi thì câu đó rơi về giọng máy và chuỗi vẫn chạy tới hết", async ({ page }) => {
+  await fakeSpeech(page);
+  await fakeAudio(page, { fail: ["/1.mp3"] });
+  await routeManifest(page, CLIP_ITEMS);
+  await mockListening(page);
+  await loginAndWaitHome(page);
+  await page.goto("/nghe/nghe-n5-a");
+  await expect(page.getByTestId("voice-credit")).toBeVisible();
+  await page.getByRole("button", { name: "Phát hội thoại" }).click();
+  await expect(page.getByRole("button", { name: "Phát hội thoại" })).toBeVisible({ timeout: 8000 });
+  expect((await playedClips(page)).map((c) => c.src)).toEqual(["/audio/vv/a/nghe-n5-a/0.mp3", "/audio/vv/a/nghe-n5-a/2.mp3"]);
+  expect((await spoken(page)).map((u) => u.text)).toEqual(["パンをください。"]);
+});
+
+test("giọng nhân vật: không có manifest, chọn Giọng của máy, hoặc nội dung đã đổi thì dùng giọng máy và không hiện credit", async ({ page }) => {
+  // 1) manifest 404.
+  await fakeSpeech(page);
+  await fakeAudio(page);
+  await routeManifest(page, CLIP_ITEMS, 404);
+  await mockListening(page);
+  await loginAndWaitHome(page);
+  await page.goto("/nghe/nghe-n5-a");
+  await page.getByRole("button", { name: "Phát hội thoại" }).click();
+  await expect.poll(async () => (await spoken(page)).length).toBe(3);
+  expect(await playedClips(page)).toEqual([]);
+  await expect(page.getByTestId("voice-credit")).toHaveCount(0);
+});
+
+test("giọng nhân vật: chọn Giọng của máy, hoặc chữ ký không khớp, thì giọng máy", async ({ page }) => {
+  await fakeSpeech(page);
+  await fakeAudio(page);
+  await routeManifest(page, { "nghe-n5-a": { speakers: ["a", "b"], texts: ["khác.", "パンをください。", "ひゃくえんです。"] } });
+  await mockListening(page);
+  await loginAndWaitHome(page);
+  await page.goto("/nghe/nghe-n5-a");
+  await page.getByRole("button", { name: "Phát hội thoại" }).click();
+  await expect.poll(async () => (await spoken(page)).length).toBe(3);
+  expect(await playedClips(page)).toEqual([]);
+  await expect(page.getByTestId("voice-credit")).toHaveCount(0);
+});
+
+test("giọng nhân vật: chọn Giọng của máy thì phát bằng giọng máy", async ({ page }) => {
+  await page.addInitScript(() => localStorage.setItem("nihongo:voice-cast", "device"));
+  await fakeSpeech(page);
+  await fakeAudio(page);
+  await routeManifest(page, CLIP_ITEMS);
+  await mockListening(page);
+  await loginAndWaitHome(page);
+  await page.goto("/nghe/nghe-n5-a");
+  await page.getByRole("button", { name: "Phát hội thoại" }).click();
+  await expect.poll(async () => (await spoken(page)).length).toBe(3);
+  expect(await playedClips(page)).toEqual([]);
+  await expect(page.getByTestId("voice-credit")).toHaveCount(0);
+});
+
+test("giọng nhân vật: máy không có giọng ja nhưng bài có file vẫn phát được, nút phát từng câu dùng file", async ({ page }) => {
+  await page.addInitScript(() => {
+    Object.defineProperty(window, "speechSynthesis", {
+      configurable: true,
+      value: { getVoices: () => [], speak() {}, cancel() {}, addEventListener() {}, removeEventListener() {} },
+    });
+  });
+  await fakeAudio(page);
+  await routeManifest(page, CLIP_ITEMS);
+  await mockListening(page);
+  await loginAndWaitHome(page);
+  await page.goto("/nghe/nghe-n5-a");
+  await expect(page.getByText(/Thiết bị chưa có giọng tiếng Nhật/)).toHaveCount(0);
+  const play = page.getByRole("button", { name: "Phát hội thoại" });
+  await expect(play).toBeEnabled();
+  await play.click();
+  await expect.poll(async () => (await playedClips(page)).length).toBe(3);
+  await page.getByRole("button", { name: "Lời thoại" }).click();
+  await page.getByRole("button", { name: "Phát âm: パンをください。" }).click();
+  await expect.poll(async () => (await playedClips(page)).length).toBe(4);
+  expect((await playedClips(page))[3].src).toBe("/audio/vv/a/nghe-n5-a/1.mp3");
 });

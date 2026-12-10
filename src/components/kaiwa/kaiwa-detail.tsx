@@ -11,13 +11,13 @@ import { KaiwaPlayer, type RenderRecord } from "./kaiwa-player";
 /** "Ghi lại câu này": ghi âm cục bộ qua module dùng chung (source = 'kaiwa'). */
 const recordSlot: RenderRecord = (ctx) => <KaiwaRecord {...ctx} />;
 
-function KaiwaRecord({ itemId, lineIndex, text, rate }: { itemId: string; lineIndex: number; text: string; rate: number }) {
+function KaiwaRecord({ itemId, lineIndex, text, rate, clipUrl }: { itemId: string; lineIndex: number; text: string; rate: number; clipUrl?: string | null }) {
   const userId = useRecordingUserId();
   const recordKey = userId ? recordingKey(userId, "kaiwa", itemId, lineIndex) : null;
   return (
     <div>
       <p className="mb-2 text-[14px] font-bold text-ink-2">Ghi lại câu này</p>
-      <RecordControls key={recordKey ?? "none"} recordKey={recordKey} compare={{ text, rate }} />
+      <RecordControls key={recordKey ?? "none"} recordKey={recordKey} compare={{ text, rate, clipUrl }} />
     </div>
   );
 }

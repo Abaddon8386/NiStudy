@@ -7,7 +7,16 @@ import { Panel } from "@/ui/Panel";
 import { Switch } from "@/ui/Switch";
 import { ChipGroup } from "@/ui/ChipGroup";
 import {
+  CAST_KEYS,
   VOICE_SAMPLE_TEXT,
+  castInfo,
+  castShowcase,
+  creditLabel,
+  playClipSequence,
+  sampleUrl,
+  stopSpeaking,
+  useVoiceCast,
+  type VoiceCastChoice,
   VOICE_STYLES,
   needsNetwork,
   speak,
@@ -28,6 +37,7 @@ export function SoundSettings() {
   const [autoSpeak, setAutoSpeak] = useAutoSpeak();
   const [styleId, setStyle] = useVoiceStyle();
   const [perSpeaker, setPerSpeaker] = usePerSpeakerVoices();
+  const [castChoice, setCast] = useVoiceCast();
   const ready = status === "ready";
 
   // Mục này hiện sau khi hồ sơ tải xong nên trình duyệt không tự cuộn tới #am-thanh.
@@ -41,6 +51,93 @@ export function SoundSettings() {
     <section id="am-thanh" aria-labelledby="sound-h" className="flex scroll-mt-20 flex-col gap-4">
       <SectionTitle id="sound-h">Âm thanh</SectionTitle>
       <Panel rows>
+        <div className="py-4" data-testid="cast-settings">
+          <fieldset className="min-w-0">
+            <legend className="p-0 text-base font-bold">Giọng nhân vật cho Nghe và Kaiwa</legend>
+            <p className="mt-1 text-[14px] leading-[1.4] text-ink-2">
+              Giọng nhân vật VOICEVOX dựng sẵn, nghe giống nhau trên mọi thiết bị. Thẻ, từ vựng, bài đọc và ngữ pháp vẫn dùng giọng
+              của máy.
+            </p>
+            <ul className="mt-3 flex flex-col gap-3" data-testid="cast-list">
+              {CAST_KEYS.map((k) => {
+                const selected = castChoice === k;
+                const show = castShowcase(k);
+                const info = castInfo(k);
+                return (
+                  <li
+                    key={k}
+                    className={`slab flex items-center gap-2 rounded-[18px] py-1 pr-2 has-[input:focus-visible]:outline-2 has-[input:focus-visible]:outline-offset-2 has-[input:focus-visible]:outline-ink ${
+                      selected ? "bg-marker" : "bg-paper"
+                    }`}
+                  >
+                    <label className="flex min-h-11 min-w-0 flex-1 cursor-pointer items-center gap-3 py-2 pl-4">
+                      <input
+                        type="radio"
+                        name="voice-cast"
+                        value={k}
+                        checked={selected}
+                        onChange={() => setCast(k)}
+                        className="peer sr-only"
+                      />
+                      <span
+                        aria-hidden="true"
+                        className="size-5 shrink-0 rounded-full border-2 border-ink bg-paper peer-checked:bg-ink peer-checked:shadow-[inset_0_0_0_3px_var(--paper,#fff)]"
+                      />
+                      <span className="min-w-0">
+                        <span className="block text-base font-bold">{info.label}</span>
+                        <span className={`block text-[14px] leading-[1.4] ${selected ? "text-ink" : "text-ink-2"}`}>{info.hint}</span>
+                        <span lang="ja" className={`block text-[14px] leading-[1.4] [overflow-wrap:anywhere] ${selected ? "text-ink" : "text-ink-2"}`}>
+                          {show.map((v) => creditLabel(v.key)).join(", ")}
+                        </span>
+                      </span>
+                    </label>
+                    <button
+                      type="button"
+                      aria-label={`Nghe thử ${info.label}`}
+                      onClick={() => {
+                        stopSpeaking();
+                        playClipSequence(show.map((v) => ({ url: sampleUrl(v.key), fallback: { text: "" } })), 1);
+                      }}
+                      className="press min-h-11 shrink-0 rounded-full border-2 border-ink bg-paper px-4 text-base font-bold hover:bg-sand"
+                    >
+                      Nghe thử
+                    </button>
+                  </li>
+                );
+              })}
+              <li
+                className={`slab flex items-center gap-2 rounded-[18px] py-1 pr-2 has-[input:focus-visible]:outline-2 has-[input:focus-visible]:outline-offset-2 has-[input:focus-visible]:outline-ink ${
+                  castChoice === "device" ? "bg-marker" : "bg-paper"
+                }`}
+              >
+                <label className="flex min-h-11 min-w-0 flex-1 cursor-pointer items-center gap-3 py-2 pl-4">
+                  <input
+                    type="radio"
+                    name="voice-cast"
+                    value="device"
+                    checked={castChoice === "device"}
+                    onChange={() => setCast("device" satisfies VoiceCastChoice)}
+                    className="peer sr-only"
+                  />
+                  <span
+                    aria-hidden="true"
+                    className="size-5 shrink-0 rounded-full border-2 border-ink bg-paper peer-checked:bg-ink peer-checked:shadow-[inset_0_0_0_3px_var(--paper,#fff)]"
+                  />
+                  <span className="min-w-0">
+                    <span className="block text-base font-bold">Giọng của máy</span>
+                    <span className={`block text-[14px] leading-[1.4] ${castChoice === "device" ? "text-ink" : "text-ink-2"}`}>
+                      Dùng giọng tiếng Nhật có sẵn trên thiết bị, kèm kiểu giọng bên dưới.
+                    </span>
+                  </span>
+                </label>
+              </li>
+            </ul>
+            <p className="mt-2 text-[14px] leading-[1.4] text-ink-2" data-testid="cast-note">
+              Kiểu giọng và &quot;Mỗi nhân vật một giọng&quot; chỉ áp dụng cho giọng của máy, không đổi giọng nhân vật.
+            </p>
+          </fieldset>
+        </div>
+
         <div className="py-4" data-testid="voice-status">
           {status === "checking" ? (
             <p role="status" className="text-base text-ink-2">

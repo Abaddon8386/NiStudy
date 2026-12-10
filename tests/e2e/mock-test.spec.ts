@@ -2,6 +2,7 @@ import AxeBuilder from "@axe-core/playwright";
 import { expect, test, type Locator, type Page } from "@playwright/test";
 import { loginAndWaitHome, mockLoggedInBackend } from "./helpers";
 import { fakeVoices, utterances } from "./voices";
+import { fakeAudio, playedClips, routeManifest } from "./clips";
 
 const USER_ID = "00000000-0000-4000-8000-000000000001";
 
@@ -537,4 +538,33 @@ test.describe("Thi thử", () => {
     // fieldset có tên từ legend
     await expect(page.getByRole("group", { name: /^Câu 1\./ })).toHaveCount(1);
   });
+});
+
+test("thi thử, phần Nghe dùng file giọng nhân vật: giữ giới hạn 2 lần, credit, không dùng giọng máy", async ({ page }) => {
+  await fakeSpeech(page);
+  await fakeAudio(page);
+  const texts = ["いらっしゃいませ。", "パンをください。"];
+  await routeManifest(page, {
+    "l-a": { speakers: ["a", "b"], texts },
+    "l-b": { speakers: ["a", "b"], texts },
+    "l-c": { speakers: ["a", "b"], texts },
+  });
+  await mockContent(page);
+  await loginAndWaitHome(page);
+  await startN5(page);
+  await goSection(page, /Phần 4: Nghe/);
+  const player = page.getByTestId("mock-listening").first();
+  await expect(player.getByTestId("voice-credit")).toHaveText("Giọng: VOICEVOX:春日部つむぎ, VOICEVOX:玄野武宏");
+  await expect(player.getByTestId("plays-left")).toHaveText("Còn 2/2 lần nghe");
+  await player.getByRole("button", { name: /Phát hội thoại/ }).click();
+  await expect(player.getByTestId("plays-left")).toHaveText("Còn 1/2 lần nghe");
+  await expect.poll(async () => (await playedClips(page)).length).toBe(2);
+  await expect(player.getByRole("button", { name: /Phát hội thoại/ })).toBeVisible({ timeout: 5000 });
+  await player.getByRole("button", { name: /Phát hội thoại/ }).click();
+  await expect(player.getByRole("button", { name: /Hết lượt nghe/ })).toBeDisabled({ timeout: 5000 });
+  await expect(player.getByTestId("plays-left")).toHaveText("Còn 0/2 lần nghe");
+  const clips = await playedClips(page);
+  expect(clips).toHaveLength(4);
+  expect(clips.every((c) => c.rate === 0.95 && c.preservesPitch && /^\/audio\/vv\/a\/l-[abc]\/[01]\.mp3$/.test(c.src))).toBe(true);
+  expect(await spokenCount(page)).toBe(0);
 });

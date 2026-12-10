@@ -22,7 +22,8 @@ export const { dynamic, dynamicParams, revalidate, generateStaticParams, GET } =
     { url: "/cai-app", revision },
   ],
   // Mặc định Serwist precache mọi tệp trong public/: loại ảnh/clip trang giới thiệu (ADR-0004).
-  globIgnores: ["**/node_modules/**/*", "public/media/**/*"],
+  // Âm thanh nhân vật dựng sẵn (public/audio, vài chục MB) cũng không precache: chỉ tải khi nghe.
+  globIgnores: ["**/node_modules/**/*", "public/media/**/*", "public/audio/**/*"],
   swSrc: "src/sw.ts",
   useNativeEsbuild: true,
 });

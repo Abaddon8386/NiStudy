@@ -10,10 +10,11 @@ import { LessonHero, heroButtonVariant } from "@/ui/LessonHero";
 import { SpeedChips } from "@/ui/SpeedChips";
 import { ToggleChip } from "@/ui/ToggleChip";
 import { SpeakButton } from "@/ui/SpeakButton";
-import { speakSequence, stopSpeaking, useJapaneseVoice, useSpeakerVoices } from "@/lib/speech";
+import { VoiceCredit } from "@/ui/VoiceCredit";
+import { clipText, playClipSequence, stopSpeaking, useClipSet, useJapaneseVoice, useSpeakerVoices } from "@/lib/speech";
 import {
   SPEED_RATE,
-  buildSequence,
+  buildClipSequence,
   flattenSentences,
   pitchFor,
   speakerIndex,
@@ -51,8 +52,7 @@ export function ListeningBody({
   prev: ReadingListItem | null;
   next: ReadingListItem | null;
 }) {
-  const { status, voice } = useJapaneseVoice();
-  const noVoice = status === "no-voice" || status === "unsupported";
+  const { status } = useJapaneseVoice();
   const [showRuby, setShowRuby] = useState(() => readFlag(FURIGANA_KEY, true));
   const [showVi, setShowVi] = useState(() => readFlag(TRANSLATION_KEY, false));
   const [transcriptPref, setTranscriptPref] = useState(() => readFlag(TRANSCRIPT_KEY, false));
@@ -66,6 +66,13 @@ export function ListeningBody({
 
   const { speakers } = passage;
   const sentences = flattenSentences(passage.paragraphs);
+  // Giọng nhân vật dựng sẵn (VOICEVOX) nếu bài có và còn khớp; không thì giọng máy như trước.
+  const { set: clips } = useClipSet(
+    passage.id,
+    sentences.map((s) => clipText(s.ja, s.ruby)),
+    speakers.map((s) => s.id),
+  );
+  const noVoice = !clips && (status === "no-voice" || status === "unsupported");
   const transcriptShown = noVoice || transcriptPref || opened;
   const rate = SPEED_RATE[speed];
   const voiceFor = useSpeakerVoices(speakers.map((s) => s.id));
@@ -92,7 +99,7 @@ export function ListeningBody({
       return;
     }
     let ended = false;
-    speakSequence(buildSequence(sentences, speakers, speed, voiceFor), voice, {
+    playClipSequence(buildClipSequence(sentences, speakers, speed, voiceFor, clips ? (i) => clips.url(i) : undefined), rate, {
       onItem: (i) => {
         if (alive.current) setCurrent(i);
       },
@@ -134,7 +141,7 @@ export function ListeningBody({
               className="w-full sm:w-auto sm:min-w-[260px]"
               aria-pressed={playing}
               data-playing={playing ? "true" : "false"}
-              disabled={status !== "ready"}
+              disabled={!clips && status !== "ready"}
               onClick={togglePlay}
             >
               <span aria-hidden="true">{playing ? "■" : "▶"}</span>
@@ -192,10 +199,11 @@ export function ListeningBody({
                   </span>{" "}
                   <span>({speaking.name_vi})</span>
                 </>
-              ) : status === "checking" ? (
+              ) : !clips && status === "checking" ? (
                 <span>Đang kiểm tra giọng tiếng Nhật…</span>
               ) : null}
             </p>
+            {clips ? <VoiceCredit credits={clips.credits} className="w-full" /> : null}
           </div>
         )}
 
@@ -273,6 +281,7 @@ export function ListeningBody({
                             pitch={pitchFor(speakers, s.speaker)}
                             rate={rate}
                             voice={voiceFor(speakers[who]?.id)}
+                            clipUrl={clips ? clips.url(idx) : null}
                             className="mt-1"
                           />
                         </div>

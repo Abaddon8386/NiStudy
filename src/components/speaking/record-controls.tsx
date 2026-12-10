@@ -3,7 +3,7 @@
 import { useCallback, useEffect, useRef, useState } from "react";
 import { Button } from "@/ui/Button";
 import { Notice } from "@/ui/Notice";
-import { speak, stopSpeaking, useJapaneseVoice } from "@/lib/speech";
+import { playClip, speak, stopSpeaking, useJapaneseVoice } from "@/lib/speech";
 import { MAX_RECORD_MS, type Clip } from "@/lib/recording/recorder";
 import { useRecorder } from "@/lib/recording/hooks";
 import { deleteRecording, getRecording, saveRecording, type SavedRecording } from "@/lib/recording/store";
@@ -13,7 +13,7 @@ export interface RecordControlsProps {
   recordKey: string | null;
   maxMs?: number;
   /** Có thì hiện nút "So sánh": đọc mẫu (TTS) rồi phát bản của người học. */
-  compare?: { text: string; pitch?: number; rate?: number; voice?: SpeechSynthesisVoice | null } | null;
+  compare?: { text: string; pitch?: number; rate?: number; voice?: SpeechSynthesisVoice | null; clipUrl?: string | null } | null;
   /** Gọi sau khi lưu bản ghi mới / xóa bản ghi. */
   onSaved?: () => void;
   onDeleted?: () => void;
@@ -134,17 +134,19 @@ export function RecordControls({ recordKey, maxMs = MAX_RECORD_MS, compare, onSa
     const my = token.current;
     setPlaying("compare");
     let ended = false;
-    speak(compare.text, compare.voice === undefined ? voice : compare.voice, {
-      pitch: compare.pitch,
-      rate: compare.rate,
-      onEnd: () => {
-        ended = true;
-        if (token.current !== my || !alive.current) return;
-        const a = audioRef.current;
-        if (a) return;
-        playMine("compare", my);
-      },
-    });
+    const onEnd = () => {
+      ended = true;
+      if (token.current !== my || !alive.current) return;
+      const a = audioRef.current;
+      if (a) return;
+      playMine("compare", my);
+    };
+    const sampleVoice = compare.voice === undefined ? voice : compare.voice;
+    if (compare.clipUrl) {
+      playClip({ url: compare.clipUrl, fallback: { text: compare.text, pitch: compare.pitch, rate: compare.rate, voice: sampleVoice } }, compare.rate, onEnd);
+    } else {
+      speak(compare.text, sampleVoice, { pitch: compare.pitch, rate: compare.rate, onEnd });
+    }
     // Không phát được mẫu (onEnd đồng bộ) thì onEnd ở trên đã chuyển sang bản của người học.
     void ended;
   }
@@ -169,7 +171,7 @@ export function RecordControls({ recordKey, maxMs = MAX_RECORD_MS, compare, onSa
     void rec.start();
   }
 
-  const showCompare = !!compare && voiceStatus === "ready" && !!saved;
+  const showCompare = !!compare && (voiceStatus === "ready" || !!compare.clipUrl) && !!saved;
   const busy = rec.state === "requesting";
 
   const recLabel = recording ? "Dừng" : busy ? "Đang xin micro…" : saved ? "Ghi lại" : "Ghi";

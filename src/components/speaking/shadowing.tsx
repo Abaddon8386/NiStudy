@@ -11,7 +11,8 @@ import { LessonHero } from "@/ui/LessonHero";
 import { Ruby } from "@/ui/Ruby";
 import { SpeedChips } from "@/ui/SpeedChips";
 import { ToggleChip } from "@/ui/ToggleChip";
-import { speak, stopSpeaking, useJapaneseVoice, useSpeakerVoices } from "@/lib/speech";
+import { VoiceCredit } from "@/ui/VoiceCredit";
+import { clipText, playClip, speak, stopSpeaking, useClipSet, useJapaneseVoice, useSpeakerVoices } from "@/lib/speech";
 import { SPEED_RATE, flattenSentences, pitchFor, speakerIndex, type ListeningSpeed } from "@/lib/learning/listening";
 import { getReading, listReading, type ReadingListItem, type ReadingPassage } from "@/lib/learning/reading";
 import { recordingKey } from "@/lib/recording/key";
@@ -41,7 +42,6 @@ function writeSpeed(v: ListeningSpeed) {
 function Body({ passage, prev, next }: { passage: ReadingPassage; prev: ReadingListItem | null; next: ReadingListItem | null }) {
   const userId = useRecordingUserId();
   const { status } = useJapaneseVoice();
-  const noVoice = status === "no-voice" || status === "unsupported";
   const [showRuby, setShowRuby] = useState(() => readFlag(FURIGANA_KEY, true));
   const [showVi, setShowVi] = useState(() => readFlag(TRANSLATION_KEY, false));
   const [speed, setSpeed] = useState<ListeningSpeed>(readSpeed);
@@ -51,12 +51,25 @@ function Body({ passage, prev, next }: { passage: ReadingPassage; prev: ReadingL
 
   const { speakers } = passage;
   const lines = flattenSentences(passage.paragraphs);
+  // Câu mẫu dùng giọng nhân vật dựng sẵn (dùng chung bộ clip của bài nghe cùng id); không có thì giọng máy.
+  const { set: clips } = useClipSet(
+    passage.id,
+    lines.map((l) => clipText(l.ja, l.ruby)),
+    speakers.map((s) => s.id),
+  );
+  const noVoice = !clips && (status === "no-voice" || status === "unsupported");
   const line = lines[idx];
   const who = speakers[speakerIndex(speakers, line?.speaker)];
   const voiceFor = useSpeakerVoices(speakers.map((s) => s.id));
   const lineVoice = voiceFor(who?.id);
   const sample = line
-    ? { text: rubyToReading(line.ruby || line.ja), pitch: pitchFor(speakers, line.speaker), rate: SPEED_RATE[speed], voice: lineVoice }
+    ? {
+        text: rubyToReading(line.ruby || line.ja),
+        pitch: pitchFor(speakers, line.speaker),
+        rate: SPEED_RATE[speed],
+        voice: lineVoice,
+        clipUrl: clips ? clips.url(idx) : null,
+      }
     : null;
 
   useEffect(() => {
@@ -79,14 +92,15 @@ function Body({ passage, prev, next }: { passage: ReadingPassage; prev: ReadingL
       return;
     }
     let ended = false;
-    speak(sample.text, sample.voice, {
-      pitch: sample.pitch,
-      rate: sample.rate,
-      onEnd: () => {
-        ended = true;
-        setPlaying(false);
-      },
-    });
+    const onEnd = () => {
+      ended = true;
+      setPlaying(false);
+    };
+    if (sample.clipUrl) {
+      playClip({ url: sample.clipUrl, fallback: { text: sample.text, pitch: sample.pitch, rate: sample.rate, voice: sample.voice } }, sample.rate, onEnd);
+    } else {
+      speak(sample.text, sample.voice, { pitch: sample.pitch, rate: sample.rate, onEnd });
+    }
     if (!ended) setPlaying(true);
   }
 
@@ -202,12 +216,13 @@ function Body({ passage, prev, next }: { passage: ReadingPassage; prev: ReadingL
                 variant="secondary"
                 aria-pressed={playing}
                 data-playing={playing ? "true" : "false"}
-                disabled={status !== "ready"}
+                disabled={!clips && status !== "ready"}
                 onClick={listen}
               >
                 <span aria-hidden="true">{playing ? "■" : "♪"}</span>
                 {playing ? "Dừng mẫu" : "Nghe mẫu"}
               </Button>
+              {clips ? <VoiceCredit credits={clips.credits} className="mt-2" /> : null}
             </div>
           )}
 

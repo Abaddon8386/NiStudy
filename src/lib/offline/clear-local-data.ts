@@ -18,7 +18,7 @@ export async function clearLocalData(userId?: string | null): Promise<void> {
   if (userId) {
     try {
       // Khóa localStorage gắn userId: dấu "đã luyện" của /noi, tiến độ kaiwa, thi thử (bài đang làm + lịch sử), dấu Khởi đầu.
-      // Tùy chọn thiết bị dùng chung (auto-speak, voice, voice-style, voice-per-speaker, reading-*, listening-*, quiz-mode, home-stamped) được giữ.
+      // Tùy chọn thiết bị dùng chung (auto-speak, voice, voice-style, voice-per-speaker, voice-cast, reading-*, listening-*, quiz-mode, home-stamped) được giữ.
       for (let i = localStorage.length - 1; i >= 0; i--) {
         const k = localStorage.key(i);
         if (!k) continue;

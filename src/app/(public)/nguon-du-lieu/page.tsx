@@ -3,6 +3,7 @@ import Image from "next/image";
 import Link from "next/link";
 import sources from "../../../../data/build/data_sources.json";
 import media from "../../../../public/media/credits.json";
+import voiceCast from "@/lib/speech/voicevox-cast.json";
 import { Button } from "@/ui/Button";
 import { Logo } from "@/ui/Logo";
 import { PageHeader } from "@/ui/PageHeader";
@@ -40,6 +41,16 @@ const FONTS = [
   { name: "Noto Sans JP", use: "chữ Nhật", href: "https://fonts.google.com/noto/specimen/Noto+Sans+JP" },
   { name: "Klee One", use: "chữ kanji lớn, nét bút", href: "https://fonts.google.com/specimen/Klee+One" },
 ];
+
+/** Điều khoản dùng giọng của từng nhân vật VOICEVOX (đã đọc 10/12/2026). */
+const VOICE_TERMS: Record<string, string> = {
+  tsumugi: "https://tsumugi-official.studio.site/rule",
+  himari: "https://www.meimeihimari.com/terms-of-use",
+  zundamon: "https://zunko.jp/con_ongen_kiyaku.html",
+  metan: "https://zunko.jp/con_ongen_kiyaku.html",
+  takehiro: "https://voicevox.hiroshiba.jp/term/",
+  ryusei: "https://voicevox.hiroshiba.jp/term/",
+};
 
 const linkCls = "inline-flex min-h-11 items-center break-all text-base underline underline-offset-4";
 const cardCls = "rounded-[28px] bg-sand p-5 lg:bg-paper";
@@ -213,6 +224,33 @@ export default function DataSourcesPage() {
           </ul>
           <a className={linkCls} href="https://openfontlicense.org" rel="noopener noreferrer">
             Văn bản giấy phép SIL Open Font License 1.1
+          </a>
+        </section>
+
+        <section aria-labelledby="giong-noi" className="mt-12" data-testid="voice-credits">
+          <SectionTitle id="giong-noi">Giọng nói nhân vật</SectionTitle>
+          <p className="mt-3 text-base">
+            Hội thoại ở các bài Nghe, Kaiwa, Nói theo và phần Nghe của thi thử có thể dùng âm thanh dựng sẵn bằng phần mềm{" "}
+            <a className="underline underline-offset-4" href="https://voicevox.hiroshiba.jp/" rel="noopener noreferrer">
+              VOICEVOX
+            </a>
+            . Các tệp âm thanh chỉ để nghe trong ứng dụng, không cung cấp để tải về. Mỗi giọng theo điều khoản của nhân vật
+            tương ứng.
+          </p>
+          <ul className="mt-3 flex flex-col">
+            {Object.entries(voiceCast.voices).map(([key, v]) => (
+              <li key={key} className="flex flex-col py-1">
+                <span className="text-base">
+                  <strong lang="ja">VOICEVOX:{v.credit}</strong>
+                </span>
+                <a className={linkCls} href={VOICE_TERMS[key] ?? "https://voicevox.hiroshiba.jp/term/"} rel="noopener noreferrer">
+                  Điều khoản sử dụng giọng {v.credit}
+                </a>
+              </li>
+            ))}
+          </ul>
+          <a className={linkCls} href="https://voicevox.hiroshiba.jp/term/" rel="noopener noreferrer">
+            Điều khoản của phần mềm VOICEVOX
           </a>
         </section>
 
