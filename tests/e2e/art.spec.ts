@@ -30,10 +30,10 @@ for (const [w, h] of [
   test.describe(`${w}px`, () => {
     test.use({ viewport: { width: w, height: h } });
 
-    test("/hoc: sáu ô kỹ năng đều có tranh trang trí, axe 0 vi phạm, không tràn ngang", async ({ page }) => {
+    test("/hoc: bảy tấm tranh kỹ năng (cả Ôn tập) đều có tranh trang trí, axe 0 vi phạm, không tràn ngang", async ({ page }) => {
       await login(page);
       await page.goto("/hoc");
-      await expect(page.locator("main [data-art]")).toHaveCount(6);
+      await expect(page.locator("main [data-art]")).toHaveCount(7);
       for (const a of await page.locator("main [data-art]").all()) await expect(a).toHaveAttribute("aria-hidden", "true");
       await expect(page.locator("main").getByRole("link", { name: /Ngữ pháp/ })).toBeVisible();
       await page.waitForTimeout(1000); // chờ Reveal (700ms) xong: axe đo tương phản trên nền đã hiện đủ

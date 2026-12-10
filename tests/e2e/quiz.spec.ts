@@ -63,7 +63,7 @@ async function setup(page: Page, learned: { card_id: string }[] = ALL_LEARNED): 
 /** Mở trang; `start` false thì dừng ở màn chọn chế độ (hoặc màn lỗi), không bấm "Bắt đầu". */
 async function openQuiz(page: Page, start = true) {
   await loginViaForm(page);
-  await expect(page).toHaveURL(/\/($|\?)|\/khoi-dau/);
+  await expect(page).toHaveURL(/\/($|\?)|\/khoi-dau/, { timeout: 15_000 });
   await page.goto("/trac-nghiem");
   if (start) await page.getByRole("button", { name: "Bắt đầu" }).click();
 }

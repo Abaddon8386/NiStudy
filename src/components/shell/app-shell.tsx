@@ -2,6 +2,9 @@
 
 import Link from "next/link";
 import { usePathname } from "next/navigation";
+import "./shell.css";
+import { SkyStrip } from "@/components/sky/SkyScene";
+import { useDayPhase } from "@/components/sky/use-day-phase";
 import { Logo } from "@/ui/Logo";
 import { skillById, toneClass, type SkillId, type SkillTone } from "@/ui/skills";
 
@@ -57,14 +60,14 @@ function isActive(item: Pick<NavItem, "href" | "also">, pathname: string) {
   return match(item.href) || (item.also ?? []).some(match);
 }
 
-/** Ô glyph vuông bo tròn; `size` theo ngữ cảnh (thanh bên 32px, thanh đáy 28px). */
-function GlyphTile({ item, className, active }: { item: NavItem; className: string; active?: boolean }) {
+/** Ô glyph vuông bo tròn; `size` theo ngữ cảnh. `onTone`: mục đang chọn đã có nền màu kỹ năng nên glyph nằm trên nền giấy. */
+function GlyphTile({ item, className, active, onTone }: { item: NavItem; className: string; active?: boolean; onTone?: boolean }) {
   return (
     <span
       aria-hidden="true"
       lang="ja"
       className={`inline-flex shrink-0 items-center justify-center font-kanji leading-none font-semibold ${
-        active === false ? "bg-hair text-ink" : toneClass[item.tone]
+        onTone ? "bg-paper text-ink" : active === false ? "bg-hair text-ink" : toneClass[item.tone]
       } ${className}`}
     >
       {item.glyph}
@@ -75,16 +78,21 @@ function GlyphTile({ item, className, active }: { item: NavItem; className: stri
 /**
  * Khung của nhóm (app): từ 1024px là thanh bên trái 224px, nội dung trên nền ground (không có panel trắng lồng);
  * dưới 1024px là cột 480px trắng, header (logo + Cài đặt) và thanh điều hướng đáy cố định (docs/03-design.md mục 3).
+ * v3: trên logo có dải trời nhỏ theo giờ; mục đang chọn là khối màu kỹ năng (thanh bên: bóng lệch .slab);
+ * trang Hôm nay nền giấy washi. Nhấn mục điều hướng lún 80ms (shell.css).
  */
 export function AppShell({ children }: { children: React.ReactNode }) {
   const pathname = usePathname();
+  const phase = useDayPhase();
   if (FOCUS_PATHS.includes(pathname)) return <>{children}</>;
   const settingsActive = isActive(SETTINGS, pathname);
+  const home = pathname === "/";
 
   return (
     <>
       <aside className="fixed inset-y-0 left-0 z-20 hidden w-56 flex-col overflow-y-auto px-4 py-6 lg:flex">
-        <div className="px-2">
+        <SkyStrip phase={phase} className="h-14 rounded-2xl border-2 border-ink" />
+        <div className="mt-3 px-2">
           <Logo />
         </div>
         <nav aria-label="Điều hướng chính" className="mt-6">
@@ -97,11 +105,11 @@ export function AppShell({ children }: { children: React.ReactNode }) {
                     <Link
                       href={n.href}
                       aria-current={active ? "page" : undefined}
-                      className={`flex min-h-12 items-center gap-3 rounded-full border-2 py-1 pr-4 pl-1.5 text-base ${
-                        active ? "border-ink bg-paper font-bold" : "border-transparent font-medium hover:bg-hair"
+                      className={`nav-press flex min-h-12 items-center gap-3 rounded-full border-2 py-1 pr-4 pl-1.5 text-base ${
+                        active ? `slab ${toneClass[n.tone]} font-bold` : "border-transparent font-medium hover:bg-hair"
                       }`}
                     >
-                      <GlyphTile item={n} className="size-9 rounded-full text-[18px]" />
+                      <GlyphTile item={n} onTone={active} className="size-9 rounded-full text-[18px]" />
                       {n.label}
                     </Link>
                   </li>
@@ -113,7 +121,9 @@ export function AppShell({ children }: { children: React.ReactNode }) {
       </aside>
 
       <div className="lg:pl-56">
-        <div data-app-body className="mx-auto min-h-dvh w-full max-w-[480px] bg-paper pb-[calc(5.5rem+env(safe-area-inset-bottom))] lg:max-w-none lg:bg-ground lg:pb-0">
+        <div data-app-body className={`mx-auto min-h-dvh w-full max-w-[480px] pb-[calc(5.5rem+env(safe-area-inset-bottom))] lg:max-w-none lg:pb-0 ${
+            home ? "bg-washi" : "bg-paper lg:bg-ground"
+          }`}>
           <header className="flex h-14 items-center justify-between px-4 min-[480px]:px-5 lg:hidden">
             <Logo />
             <Link
@@ -143,11 +153,11 @@ export function AppShell({ children }: { children: React.ReactNode }) {
                 <Link
                   href={n.href}
                   aria-current={active ? "page" : undefined}
-                  className={`press flex min-h-14 flex-col items-center justify-center gap-0.5 rounded-2xl px-1 py-1 text-center text-[14px] leading-[1.2] whitespace-nowrap ${
-                    active ? "bg-sand font-bold" : "font-medium hover:bg-hair"
+                  className={`nav-press flex min-h-14 flex-col items-center justify-center gap-0.5 rounded-2xl border-2 px-1 py-1 text-center text-[14px] leading-[1.2] whitespace-nowrap ${
+                    active ? `border-ink ${toneClass[n.tone]} font-bold` : "border-transparent font-medium hover:bg-hair"
                   }`}
                 >
-                  <GlyphTile item={n} active={active} className="size-8 rounded-full text-[18px]" />
+                  <GlyphTile item={n} active={active} onTone={active} className="size-8 rounded-full text-[18px]" />
                   {n.label}
                 </Link>
               </li>

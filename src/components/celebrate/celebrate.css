@@ -1,0 +1,166 @@
+/*
+ * Ăn mừng sau phiên (chỉ chạy SAU khi xong phiên/bài, có nút bỏ qua). Trạng thái nghỉ (data-state="rest") là
+ * khung cuối tĩnh: pháo hoa mờ, không cánh hoa. Reduced-motion và html.low-power: luôn ở trạng thái nghỉ.
+ * Chỉ animate transform, opacity, stroke-dashoffset.
+ */
+.hanabi {
+  pointer-events: none;
+  position: absolute;
+  inset: 0;
+  overflow: hidden;
+}
+.hanabi > svg {
+  display: block;
+}
+.hanabi-stars circle {
+  fill: #ffffff;
+  opacity: 0.75;
+}
+.hanabi-burst {
+  opacity: 0.2;
+}
+.hanabi-burst line {
+  stroke: currentColor;
+  stroke-width: 2.4;
+  stroke-linecap: round;
+  stroke-dasharray: 1;
+  stroke-dashoffset: 0;
+}
+.hanabi-spark {
+  fill: currentColor;
+  opacity: 0;
+}
+.hanabi[data-state="play"] .hanabi-burst {
+  animation: hb-burst 950ms var(--ease-out) var(--d) both;
+}
+.hanabi[data-state="play"] .hanabi-burst line {
+  animation: hb-ray 520ms cubic-bezier(0.2, 0.7, 0.3, 1) var(--d) both;
+}
+.hanabi[data-state="play"] .hanabi-spark {
+  animation: hb-spark 700ms ease-out calc(var(--d) + 360ms) both;
+}
+@keyframes hb-burst {
+  0% {
+    opacity: 0;
+    transform: scale(0.45);
+  }
+  8% {
+    opacity: 1;
+  }
+  62% {
+    opacity: 1;
+    transform: scale(1);
+  }
+  100% {
+    opacity: 0.2;
+    transform: scale(1.04);
+  }
+}
+@keyframes hb-ray {
+  from {
+    stroke-dashoffset: 1;
+  }
+  to {
+    stroke-dashoffset: 0;
+  }
+}
+@keyframes hb-spark {
+  0% {
+    opacity: 0;
+    transform: translateY(0);
+  }
+  30% {
+    opacity: 1;
+  }
+  100% {
+    opacity: 0;
+    transform: translateY(8px);
+  }
+}
+
+.hanabi-petals {
+  position: absolute;
+  inset: 0;
+}
+.hanabi-petal {
+  position: absolute;
+  top: -16px;
+  width: calc(14px * var(--s, 1));
+  height: calc(10px * var(--s, 1));
+  border-radius: 80% 0 80% 0;
+  background: var(--sakura);
+  opacity: 0;
+  animation: hb-petal 1200ms linear var(--d) both;
+}
+@keyframes hb-petal {
+  0% {
+    opacity: 0;
+    transform: translate(0, 0) rotate(0deg);
+  }
+  12% {
+    opacity: 1;
+  }
+  80% {
+    opacity: 1;
+  }
+  100% {
+    opacity: 0;
+    transform: translate(var(--dx), 300px) rotate(var(--rot));
+  }
+}
+
+/* Nút bỏ qua: góc trên phải khối trời đêm, ≥44px, chữ 14px trắng trên nền đêm (≥16:1). */
+.hanabi-skip {
+  position: absolute;
+  top: 12px;
+  right: 12px;
+  z-index: 5;
+  display: inline-flex;
+  min-height: 44px;
+  align-items: center;
+  padding: 0 16px;
+  border: 2px solid #ffffff;
+  border-radius: 9999px;
+  background: rgb(20 26 58 / 0.88);
+  color: #ffffff;
+  font-size: 14px;
+  font-weight: 700;
+}
+.hanabi-skip:focus-visible {
+  outline: 3px solid var(--marker);
+  outline-offset: 2px;
+}
+
+/* Dấu triện chữ nhật viết dọc (がんばれ). Trang trí, aria-hidden. */
+.hanko {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 10px 7px;
+  border: 3px solid var(--seal);
+  border-radius: 10px;
+  background: var(--paper);
+  color: var(--seal);
+  font-size: 26px;
+  line-height: 1.05;
+  writing-mode: vertical-rl;
+  transform: rotate(6deg);
+  box-shadow: inset 0 0 0 2px var(--paper), inset 0 0 0 4px var(--seal);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .hanabi *,
+  .hanabi {
+    animation: none !important;
+  }
+  .hanabi-petals {
+    display: none;
+  }
+}
+html.low-power .hanabi *,
+html.low-power .hanabi {
+  animation: none !important;
+}
+html.low-power .hanabi-petals {
+  display: none;
+}

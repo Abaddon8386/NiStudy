@@ -4,10 +4,11 @@ import Link from "next/link";
 import type { ReactNode } from "react";
 import { Reveal } from "./motion/Reveal";
 import { skillById, toneClass, type SkillId } from "./skills";
+import "./lesson.css";
 
 /**
- * Thẻ một bài trong danh sách: ô số theo màu kỹ năng, tiêu đề Nhật lớn, nghĩa Việt, dòng phụ.
- * `done` hiện dấu tích "Đã học" nhỏ (không dùng vòng số đỏ). Là một <li>; vùng bấm là cả thẻ.
+ * Thẻ một bài: giấy dày (viền mực, bóng đáy đặc, nhấn lún), dải màu kỹ năng chứa số thứ tự lớn, tiêu đề Nhật, nghĩa Việt.
+ * `done` hiện nhãn "Đã học" và dấu triện nhỏ 済 ở góc. Là một <li>; vùng bấm là cả thẻ.
  */
 export function LessonCard({
   href,
@@ -34,18 +35,19 @@ export function LessonCard({
 }) {
   const s = skillById(skill);
   return (
-    <Reveal as="li" index={Math.min(index, 6)}>
+    <Reveal as="li" index={Math.min(index, 6)} className="flex">
       <Link
         href={href}
-        className="press flex min-h-[104px] items-start gap-4 rounded-[22px] bg-sand p-4 hover:bg-hair lg:h-full lg:bg-paper lg:hover:bg-sand"
+        className="lesson-card press-3d relative flex min-h-[112px] w-full items-stretch overflow-hidden rounded-[22px] border-2 border-ink bg-paper"
       >
+        {/* Dải màu kỹ năng chứa số thứ tự lớn. */}
         <span
           aria-hidden="true"
-          className={`flex size-12 shrink-0 items-center justify-center rounded-2xl text-[22px] leading-none font-extrabold tabular-nums ${toneClass[s.tone]}`}
+          className={`lesson-card-num flex w-16 shrink-0 items-start justify-center pt-4 text-[30px] leading-none font-extrabold lg:w-[72px] lg:text-[34px] ${toneClass[s.tone]}`}
         >
           {index}
         </span>
-        <span className="min-w-0 flex-1">
+        <span className={`min-w-0 flex-1 p-4 ${done ? "pr-14" : "pr-5"}`}>
           <span className="block text-[22px] leading-[1.9] font-bold [overflow-wrap:anywhere]">{title}</span>
           {note ? (
             <span lang="ja" className="font-jp block text-base leading-[1.5] text-ink-2 [overflow-wrap:anywhere]">
@@ -65,6 +67,13 @@ export function LessonCard({
             </span>
           ) : null}
         </span>
+        {done ? (
+          <span
+            aria-hidden="true"
+            data-glyph="済"
+            className="lesson-seal font-kanji pointer-events-none absolute top-3 right-3 grid size-10 place-items-center rounded-[10px] border-2 border-seal text-[22px] leading-none font-semibold text-seal after:content-[attr(data-glyph)]"
+          />
+        ) : null}
       </Link>
     </Reveal>
   );

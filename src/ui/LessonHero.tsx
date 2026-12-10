@@ -2,6 +2,7 @@ import type { ReactNode } from "react";
 import { Art } from "@/components/art/Art";
 import type { ButtonVariant } from "./button-styles";
 import { skillById, toneClass, type SkillId } from "./skills";
+import "./lesson.css";
 
 /** Nút chính trên khối màu: nền marker thì dùng nút ink, còn lại dùng nút vàng onHero. */
 export function heroButtonVariant(skill: SkillId): ButtonVariant {
@@ -44,18 +45,18 @@ export function LessonHero({
   return (
     <header
       data-skill={skill}
-      className={`relative isolate overflow-hidden rounded-[28px] p-6 lg:p-8 ${list ? "pt-[176px] lg:min-h-[260px]" : "pt-[132px]"} lg:pt-8 ${toneClass[s.tone]}`}
+      className={`lesson-hero slab relative isolate overflow-hidden rounded-[28px] p-6 lg:p-8 ${list ? "pt-[176px] lg:min-h-[280px]" : "pt-[132px]"} lg:pt-8 ${toneClass[s.tone]}`}
     >
       {/* Tranh vẽ của kỹ năng: dải trên ở điện thoại, nửa phải ở máy tính; mờ dần vào nền khối màu để chữ luôn đọc rõ. */}
       <Art
         scene={skill}
-        className={`art-fade-hero absolute inset-x-0 top-0 -z-10 ${list ? "h-[156px]" : "h-[112px]"} lg:inset-y-0 lg:right-0 lg:left-auto lg:h-auto ${list ? "lg:w-[48%]" : "lg:w-[40%]"}`}
+        className={`art-fade-hero absolute inset-x-0 top-0 -z-10 ${list ? "h-[156px]" : "h-[112px]"} lg:inset-y-0 lg:right-0 lg:left-auto lg:h-auto ${list ? "lg:w-[52%]" : "lg:w-[44%]"}`}
       />
-      {/* Dấu triện chữ Nhật của kỹ năng: vẽ bằng pseudo-element nên không thành văn bản trên trang. */}
+      {/* Chữ Nhật khổng lồ mờ làm nền (pseudo-element: không thành văn bản trên trang). */}
       <span
         aria-hidden="true"
         data-glyph={s.glyph}
-        className={`font-kanji pointer-events-none absolute right-4 grid size-12 place-items-center rounded-[14px] text-[30px] leading-none font-semibold ring-2 ring-white/40 select-none after:content-[attr(data-glyph)] ${toneClass[s.tone]} ${list ? "top-[108px] lg:top-auto lg:right-6 lg:bottom-6 lg:size-[68px] lg:rounded-[18px] lg:text-[42px]" : "top-[64px] lg:hidden"}`}
+        className={`lesson-hero-glyph font-kanji pointer-events-none absolute -z-10 leading-none font-semibold select-none after:content-[attr(data-glyph)] ${list ? "lesson-hero-glyph-list" : ""}`}
       />
       <div className={`relative ${list ? "lg:max-w-[54%]" : "lg:max-w-[60%]"}`}>
         {eyebrow ? <p className="text-[14px] leading-[1.4] font-bold tracking-wide">{eyebrow}</p> : null}

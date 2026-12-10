@@ -18,6 +18,7 @@ import type { GrammarExercise } from "@/lib/domain/queue";
 import { getGrammar, listGrammar, type GrammarDetails, type GrammarListItem } from "@/lib/learning/grammar";
 import { fillCloze, shuffleChoices } from "./pick-exercise";
 import { displayPattern } from "./pattern-display";
+import { PatternDiagram } from "./pattern-diagram";
 
 const wrap = "flex flex-col px-4 pt-4 pb-8 lg:px-10 lg:pt-10";
 
@@ -122,12 +123,7 @@ function Body({ point, prev, next }: { point: GrammarDetails; prev: GrammarListI
           titleLang="ja"
         >
           <div className="flex w-full flex-col gap-3">
-            <p
-              lang="ja"
-              className="font-kanji inline-block self-start rounded-2xl bg-white/15 px-4 py-2 text-[24px] leading-[1.4] font-semibold [overflow-wrap:anywhere]"
-            >
-              {displayPattern(point.pattern)}
-            </p>
+            <PatternDiagram pattern={point.pattern} />
             <p className="text-[20px] leading-[1.35] font-semibold">{displayPattern(point.meaning_vi)}</p>
             {hasPractice ? (
               <div>

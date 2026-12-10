@@ -41,12 +41,28 @@
     }
   }
 
+  /* Pha đêm: tối và lạnh hơn, hiện sao, ẩn chim. Không có data-phase = tranh gốc (sao ẩn). */
+  .art-night {
+    display: none;
+  }
+  .art[data-phase="night"] .art-night {
+    display: inline;
+  }
+  .art[data-phase="night"] .art-day {
+    display: none;
+  }
+  .art[data-phase="night"] .art-svg {
+    filter: brightness(0.7) saturate(1.15) hue-rotate(-10deg);
+  }
+
   .art-petal,
   .art-drift,
   .art-steam,
   .art-sway,
   .art-sound,
-  .art-shimmer {
+  .art-shimmer,
+  .art-twinkle,
+  .art-fly {
     animation-play-state: paused;
   }
   .art[data-live] .art-petal,
@@ -54,8 +70,16 @@
   .art[data-live] .art-steam,
   .art[data-live] .art-sway,
   .art[data-live] .art-sound,
-  .art[data-live] .art-shimmer {
+  .art[data-live] .art-shimmer,
+  .art[data-live] .art-twinkle,
+  .art[data-live] .art-fly {
     animation-play-state: running;
+  }
+  .art-twinkle {
+    animation: art-twinkle 2.8s ease-in-out infinite alternate;
+  }
+  .art-fly {
+    animation: art-fly 26s linear infinite;
   }
   .art-petal {
     animation: art-fall linear infinite;
@@ -146,6 +170,28 @@
       opacity: 1;
     }
   }
+  @keyframes art-twinkle {
+    from {
+      opacity: 0.25;
+    }
+    to {
+      opacity: 1;
+    }
+  }
+  @keyframes art-fly {
+    0% {
+      transform: translate(-260px, 20px);
+      opacity: 0;
+    }
+    10%,
+    80% {
+      opacity: 1;
+    }
+    100% {
+      transform: translate(520px, -30px);
+      opacity: 0;
+    }
+  }
   @keyframes art-train {
     from {
       transform: translateX(-680px);
@@ -155,15 +201,14 @@
     }
   }
 
+  /* Chỉ reset các lớp có chuyển động: `transform` CSS sẽ đè thuộc tính transform của SVG (vị trí núi, cổng, đèn). */
   @media (prefers-reduced-motion: reduce) {
-    .art *,
-    .art .art-train {
+    .art :is(.art-petal, .art-drift, .art-steam, .art-sway, .art-sound, .art-shimmer, .art-twinkle, .art-fly, .art-train) {
       animation: none !important;
       transform: none !important;
     }
   }
-  html.low-power .art *,
-  html.low-power .art .art-train {
+  html.low-power .art :is(.art-petal, .art-drift, .art-steam, .art-sway, .art-sound, .art-shimmer, .art-twinkle, .art-fly, .art-train) {
     animation: none !important;
     transform: none !important;
   }

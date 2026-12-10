@@ -1,0 +1,34 @@
+/*
+ * Ô kỹ năng cỡ nhỏ (v3, trang chính). Tranh kỹ năng nằm góc trên phải, mờ dần sang trái và xuống dưới
+ * (giao hai mặt nạ) nên chữ Nhật lớn và tên kỹ năng luôn nằm trên nền màu đặc của kỹ năng.
+ */
+.skill-tile-art {
+  position: absolute;
+  top: 0;
+  right: 0;
+  width: 72%;
+  height: 78%;
+  -webkit-mask-image:
+    linear-gradient(to right, transparent 0, #000 62%),
+    linear-gradient(to bottom, #000 30%, transparent 92%);
+  -webkit-mask-composite: source-in;
+  mask-image:
+    linear-gradient(to right, transparent 0, #000 62%),
+    linear-gradient(to bottom, #000 30%, transparent 92%);
+  mask-composite: intersect;
+  opacity: 0.92;
+}
+/* Hover nhấc 2px (mặc định .press-3d nhấc 1px). */
+.skill-tile.press-3d:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 calc(var(--press-depth) + 2px) 0 var(--press-edge, var(--ink));
+}
+.skill-tile.press-3d:active {
+  transform: translateY(calc(var(--press-depth) - 1px));
+  box-shadow: 0 1px 0 var(--press-edge, var(--ink));
+}
+@media (prefers-reduced-motion: reduce) {
+  .skill-tile.press-3d:hover {
+    transform: none;
+  }
+}

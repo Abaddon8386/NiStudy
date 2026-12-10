@@ -1,0 +1,124 @@
+/*
+ * Bầu trời theo giờ (SkyScene). Chỉ animate transform/opacity; chạy khi [data-live] (trong khung nhìn, tab hiện).
+ * Reduced-motion và html.low-power: tĩnh hẳn. Nằm trong @layer components để utility (vd. `absolute inset-0`) thắng.
+ */
+@layer components {
+.sky {
+  position: relative;
+  overflow: hidden;
+  pointer-events: none;
+}
+.sky-svg {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  display: block;
+}
+
+/* Parallax: --sky-p (0..1) do JS ghi khi cuộn; mỗi lớp trượt tối đa --d (≤24px). */
+.sky-par {
+  transform: translate3d(0, calc(var(--sky-p, 0) * var(--d, 0px)), 0);
+}
+
+.sky-drift,
+.sky-birds,
+.sky-star,
+.sky-shimmer,
+.sky-glow {
+  animation-play-state: paused;
+}
+.sky[data-live] .sky-drift,
+.sky[data-live] .sky-birds,
+.sky[data-live] .sky-star,
+.sky[data-live] .sky-shimmer,
+.sky[data-live] .sky-glow {
+  animation-play-state: running;
+}
+.sky-drift {
+  animation: sky-drift 60s ease-in-out infinite alternate;
+}
+.sky-birds {
+  animation: sky-birds 16s linear infinite;
+  animation-delay: -4s;
+}
+.sky-star {
+  transform-box: fill-box;
+  transform-origin: center;
+  animation: sky-twinkle 3.2s ease-in-out infinite alternate;
+}
+.sky-shimmer {
+  animation: sky-shimmer 4s ease-in-out infinite alternate;
+}
+.sky-glow {
+  transform-box: fill-box;
+  transform-origin: center;
+  animation: sky-glow 3.6s ease-in-out infinite alternate;
+}
+
+@keyframes sky-drift {
+  to {
+    transform: translateX(80px);
+  }
+}
+/* Chim chỉ bay ở nửa phải (sau tiêu đề), không cắt ngang chữ; ô hẹp thì tiêu đề phủ cả bề ngang nên ẩn chim. */
+@media (max-width: 1023px) {
+  .sky-birds {
+    display: none;
+  }
+}
+@keyframes sky-birds {
+  from {
+    transform: translate(780px, 30px);
+  }
+  to {
+    transform: translate(1300px, -10px);
+  }
+}
+@keyframes sky-twinkle {
+  from {
+    opacity: 0.35;
+  }
+  to {
+    opacity: 1;
+  }
+}
+@keyframes sky-shimmer {
+  from {
+    transform: translateX(-8px);
+    opacity: 0.6;
+  }
+  to {
+    transform: translateX(8px);
+    opacity: 1;
+  }
+}
+@keyframes sky-glow {
+  from {
+    opacity: 0.7;
+    transform: scale(0.94);
+  }
+  to {
+    opacity: 1;
+    transform: scale(1.04);
+  }
+}
+
+/* Chỉ nhắm các lớp có chuyển động: `transform: none` trên phần tử SVG khác sẽ đè thuộc tính transform của hình. */
+@media (prefers-reduced-motion: reduce) {
+  .sky :is(.sky-drift, .sky-birds, .sky-star, .sky-shimmer, .sky-glow, .sky-par) {
+    animation: none !important;
+    transform: none !important;
+  }
+  .sky .sky-birds {
+    display: none;
+  }
+}
+html.low-power .sky :is(.sky-drift, .sky-birds, .sky-star, .sky-shimmer, .sky-glow, .sky-par) {
+  animation: none !important;
+  transform: none !important;
+}
+html.low-power .sky .sky-birds {
+  display: none;
+}
+}

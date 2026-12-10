@@ -25,6 +25,12 @@ export function kindOf(card: SessionCard): Kind {
   }
 }
 
+/** Màu bóng lệch của thẻ (CSS) theo loại thẻ; marker dùng vàng đậm hơn để còn thấy trên nền washi. */
+export function kindShadow(card: SessionCard): string {
+  const t = kindOf(card).tone;
+  return t === "marker" ? "#d9a91a" : `var(--${t})`;
+}
+
 /** Dải màu đầu thẻ: chữ Nhật đại diện + nhãn loại ≥14px. */
 export function KindBand({ card }: { card: SessionCard }) {
   const k = kindOf(card);

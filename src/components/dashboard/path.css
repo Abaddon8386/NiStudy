@@ -1,0 +1,175 @@
+/*
+ * "Đường đi hôm nay". Điện thoại: zíc zắc dọc (trạm trái/phải xen kẽ, nét đứt đi xuống - ngang - xuống).
+ * Từ 1024px: một hàng ngang, nét đứt nối tâm các trạm. Chỉ animate transform (trạm kế nhấp nhô 4px, 2s);
+ * chạy khi [data-live]; reduced-motion và low-power đứng yên.
+ */
+.path {
+  --node: 64px;
+  --gap: 28px;
+  --line: 2.5px dashed var(--ink);
+  display: flex;
+  flex-direction: column;
+  gap: var(--gap);
+}
+.path-stop {
+  position: relative;
+}
+.path-link {
+  position: relative;
+  z-index: 1;
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  min-height: 44px;
+  border-radius: 9999px;
+}
+.path-stop[data-side="r"] .path-link {
+  flex-direction: row-reverse;
+  text-align: right;
+}
+.path-text {
+  min-width: 0;
+}
+.path-node {
+  position: relative;
+  flex: none;
+  width: var(--node);
+  height: var(--node);
+}
+.path-dot {
+  display: flex;
+  width: 100%;
+  height: 100%;
+  align-items: center;
+  justify-content: center;
+  border: 2px solid var(--ink);
+  border-radius: 9999px;
+  font-size: 28px;
+  font-weight: 600;
+  line-height: 1;
+  box-shadow: 0 4px 0 var(--ink);
+}
+.path-stop[data-status="todo"] .path-dot {
+  border: 2.5px dashed var(--tone);
+  box-shadow: none;
+}
+.path-stop[data-status="next"] .path-dot {
+  box-shadow:
+    0 4px 0 var(--ink),
+    0 0 0 7px color-mix(in srgb, var(--tone) 28%, transparent);
+}
+.path-ring {
+  position: absolute;
+  inset: -10px;
+  width: calc(100% + 20px);
+  height: calc(100% + 20px);
+}
+.path-check {
+  position: absolute;
+  right: -4px;
+  bottom: -2px;
+  display: inline-flex;
+  width: 24px;
+  height: 24px;
+  align-items: center;
+  justify-content: center;
+  border-radius: 9999px;
+  background: var(--ink);
+  color: var(--paper);
+  border: 2px solid var(--paper);
+}
+.path-link:active .path-dot {
+  transform: translateY(3px);
+  box-shadow: 0 1px 0 var(--ink);
+  transition: transform 80ms var(--ease-out);
+}
+
+/* Nét đứt (điện thoại): xuống tới giữa khe, ngang sang phía bên kia, xuống tới tâm trạm kế. */
+.path-stop:not(:last-child)::before,
+.path-stop:not(:last-child)::after {
+  content: "";
+  position: absolute;
+  left: calc(var(--node) / 2 - 1px);
+  right: calc(var(--node) / 2 - 1px);
+  pointer-events: none;
+}
+.path-stop:not(:last-child)::before {
+  top: calc(var(--node) / 2);
+  height: calc(var(--node) / 2 + var(--gap) / 2);
+  border-bottom: var(--line);
+}
+.path-stop:not(:last-child)::after {
+  top: calc(var(--node) + var(--gap) / 2);
+  height: calc(var(--node) / 2 + var(--gap) / 2);
+}
+.path-stop[data-side="l"]:not(:last-child)::before {
+  border-left: var(--line);
+  border-bottom-left-radius: 18px;
+}
+.path-stop[data-side="l"]:not(:last-child)::after {
+  border-right: var(--line);
+}
+.path-stop[data-side="r"]:not(:last-child)::before {
+  border-right: var(--line);
+  border-bottom-right-radius: 18px;
+}
+.path-stop[data-side="r"]:not(:last-child)::after {
+  border-left: var(--line);
+}
+
+@media (min-width: 1024px) {
+  .path {
+    --node: 72px;
+    display: grid;
+    grid-template-columns: repeat(var(--n, 4), minmax(0, 1fr));
+    gap: 0;
+  }
+  .path-link,
+  .path-stop[data-side="r"] .path-link {
+    flex-direction: column;
+    gap: 12px;
+    text-align: center;
+    border-radius: 24px;
+    padding: 6px 8px 8px;
+  }
+  .path-dot {
+    font-size: 32px;
+  }
+  .path-stop:not(:last-child)::before {
+    top: calc(6px + var(--node) / 2);
+    left: 50%;
+    right: auto;
+    width: 100%;
+    height: 0;
+    border: 0;
+    border-top: var(--line);
+    border-radius: 0 !important;
+  }
+  .path-stop:not(:last-child)::after {
+    display: none;
+  }
+}
+
+.path-stop[data-status="next"] .path-node {
+  animation: path-bob 2s ease-in-out infinite alternate;
+  animation-play-state: paused;
+}
+.path[data-live] .path-stop[data-status="next"] .path-node {
+  animation-play-state: running;
+}
+@keyframes path-bob {
+  to {
+    transform: translateY(-4px);
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .path-stop .path-node,
+  .path-link:active .path-dot {
+    animation: none !important;
+    transform: none !important;
+    transition: none !important;
+  }
+}
+html.low-power .path-stop .path-node {
+  animation: none !important;
+}

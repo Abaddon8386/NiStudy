@@ -1,0 +1,222 @@
+/*
+ * Phiên ôn v3 "thẻ giấy dày". Luồng học: mọi chuyển động trong lúc chấm ≤160ms (thẻ bay 120ms, thẻ kế 150ms),
+ * không chặn phím/nút (lớp trang trí đều pointer-events:none). Vẽ nét kanji chạy SAU khi lật (≤600ms tổng) và
+ * không chặn chấm điểm. Reduced-motion và html.low-power: tĩnh hoàn toàn.
+ */
+
+/* Nền: giấy washi + sóng seigaiha rất nhạt (SVG nội tuyến, không thêm request). */
+.rv-stage {
+  overflow-x: clip; /* thẻ bay ra ngoài không tạo thanh cuộn ngang */
+  background-color: var(--washi);
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='48' height='24' viewBox='0 0 48 24'%3E%3Cg fill='none' stroke='%231f201d' stroke-opacity='.055' stroke-width='1.2'%3E%3Cpath d='M0 24a24 24 0 0 1 48 0M8 24a16 16 0 0 1 32 0M16 24a8 8 0 0 1 16 0M-24 12a24 24 0 0 1 48 0M24 12a24 24 0 0 1 48 0M-16 12a16 16 0 0 1 32 0M32 12a16 16 0 0 1 32 0M-8 12a8 8 0 0 1 16 0M40 12a8 8 0 0 1 16 0'/%3E%3C/g%3E%3C/svg%3E");
+  background-size: 48px 24px;
+}
+
+/* Mặt thẻ: giấy dày, viền mực, bóng lệch đặc theo màu loại thẻ (--slab-shadow đặt ở .flip-card). */
+.rv-face {
+  box-shadow: 6px 6px 0 var(--slab-shadow, var(--ink));
+}
+
+/* Thẻ vừa chấm bay đi theo hướng chấm: bản sao trống (không có chữ trong DOM, chữ vẽ bằng ::after). */
+.rv-ghost {
+  pointer-events: none;
+  position: absolute;
+  inset: 0;
+  z-index: 30;
+  overflow: hidden;
+  border: 2px solid var(--ink);
+  border-radius: 32px;
+  background: var(--paper);
+  box-shadow: 6px 6px 0 var(--slab-shadow, var(--ink));
+  animation: rv-fly-right 120ms cubic-bezier(0.55, 0, 0.75, 0.4) forwards;
+}
+.rv-ghost::before {
+  content: "";
+  position: absolute;
+  inset: 0 0 auto;
+  height: 48px;
+  background: var(--slab-shadow, var(--ink));
+}
+.rv-ghost::after {
+  content: attr(data-text);
+  position: absolute;
+  inset: 48px 0 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-family: var(--font-kanji);
+  font-size: 140px;
+  line-height: 1;
+  color: var(--ink);
+  white-space: nowrap;
+}
+.rv-ghost[data-dir="left"] {
+  animation-name: rv-fly-left;
+}
+.rv-ghost[data-dir="down"] {
+  animation-name: rv-fly-down;
+}
+.rv-ghost[data-dir="up"] {
+  animation-name: rv-fly-up;
+}
+@keyframes rv-fly-right {
+  to {
+    opacity: 0;
+    transform: translateX(70%) rotate(9deg);
+  }
+}
+@keyframes rv-fly-left {
+  to {
+    opacity: 0;
+    transform: translateX(-70%) rotate(-9deg);
+  }
+}
+@keyframes rv-fly-down {
+  to {
+    opacity: 0;
+    transform: translateY(40%) rotate(-3deg) scale(0.96);
+  }
+}
+@keyframes rv-fly-up {
+  to {
+    opacity: 0;
+    transform: translateY(-60%) rotate(4deg) scale(1.02);
+  }
+}
+
+/* Kanji tự vẽ nét (BigKanji draw): mặc định lớp SVG ẩn, chữ thật hiện bình thường. */
+.bk-draw-svg {
+  display: none;
+}
+@media (prefers-reduced-motion: no-preference) {
+  html.motion-ready:not(.low-power) .flip-inner[data-flipped="true"] .bk-draw-svg {
+    display: block;
+    position: absolute;
+    inset: 0;
+    overflow: visible;
+    pointer-events: none;
+    animation: bk-out 120ms linear 470ms forwards;
+  }
+  html.motion-ready:not(.low-power) .flip-inner[data-flipped="true"] .bk-draw-svg text {
+    fill: transparent;
+    stroke: var(--ink);
+    stroke-width: 1.6px;
+    stroke-linejoin: round;
+    stroke-dasharray: 1400;
+    animation: bk-stroke 380ms cubic-bezier(0.45, 0, 0.3, 1) 150ms both;
+  }
+  /* Chữ thật "đổ mực" từ trên xuống sau khi viền gần xong. */
+  html.motion-ready:not(.low-power) .flip-inner[data-flipped="true"] .bk-draw-fill {
+    animation: bk-fill 230ms var(--ease-out) 360ms both;
+  }
+}
+@keyframes bk-stroke {
+  from {
+    stroke-dashoffset: 1400;
+  }
+  to {
+    stroke-dashoffset: 0;
+  }
+}
+@keyframes bk-out {
+  to {
+    opacity: 0;
+  }
+}
+@keyframes bk-fill {
+  from {
+    clip-path: inset(0 0 100% 0);
+  }
+  to {
+    clip-path: inset(0 0 0 0);
+  }
+}
+
+/* Thanh tiến độ "con đường": vạch đứt nét, đoạn đã đi tô teal, chấm trạm, người đi ở đầu đoạn đã đi. */
+.rv-road {
+  position: relative;
+  height: 16px;
+}
+.rv-road::before {
+  content: "";
+  position: absolute;
+  inset: 6px 0;
+  border-radius: 9999px;
+  background: repeating-linear-gradient(90deg, var(--control) 0 8px, transparent 8px 14px);
+}
+.rv-road-fill {
+  position: absolute;
+  inset: 4px 0;
+  border-radius: 9999px;
+  background: var(--teal);
+  transition: clip-path 150ms var(--ease-out);
+}
+/* Lớp rộng bằng thanh, dịch bằng transform theo % chính nó (= % thanh); người đi ở mép trái lớp này. */
+.rv-road-track {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  transition: transform 150ms var(--ease-out);
+}
+.rv-road-walker {
+  position: absolute;
+  top: 50%;
+  left: 0;
+  width: 18px;
+  height: 18px;
+  margin: -9px 0 0 -9px;
+  border: 2px solid var(--ink);
+  border-radius: 9999px;
+  background: var(--marker);
+}
+.rv-road-stop {
+  position: absolute;
+  top: 50%;
+  width: 6px;
+  height: 6px;
+  margin: -3px 0 0 -3px;
+  border-radius: 9999px;
+  background: var(--ink);
+}
+.rv-road-stop[data-done] {
+  background: var(--paper);
+}
+
+/* Nhãn "連続 5": nảy vào 120ms, đứng yên, mờ đi; tổng 1,2s. Không bắt sự kiện. */
+.rv-streak {
+  pointer-events: none;
+  animation: rv-streak 1200ms var(--ease-out) forwards;
+}
+@keyframes rv-streak {
+  0% {
+    opacity: 0;
+    transform: translateY(6px) scale(0.85) rotate(-6deg);
+  }
+  10% {
+    opacity: 1;
+    transform: none;
+  }
+  82% {
+    opacity: 1;
+    transform: none;
+  }
+  100% {
+    opacity: 0;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .rv-ghost {
+    display: none;
+  }
+  .rv-road-fill,
+  .rv-road-track {
+    transition: none;
+  }
+  .rv-streak {
+    animation: none;
+  }
+}
+html.low-power .rv-ghost {
+  display: none;
+}

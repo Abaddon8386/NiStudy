@@ -17,6 +17,13 @@ describe("buttonClasses", () => {
     expect(buttonClasses("danger")).toContain("border-bad");
     expect(buttonClasses("danger")).toContain("text-bad");
   });
+  it("lift là nút lún: vàng, viền mực, .press-3d và không kèm press (cùng ghi transform)", () => {
+    const c = buttonClasses("lift", "xl").split(" ");
+    expect(c).toEqual(expect.arrayContaining(["press-3d", "border-ink", "bg-marker", "text-ink", "min-h-16"]));
+    expect(c).not.toContain("press");
+    expect(buttonClasses("primary").split(" ")).toContain("press");
+    expect(buttonClasses("primary").split(" ")).not.toContain("press-3d");
+  });
   it("nối thêm class tùy chọn", () => {
     expect(buttonClasses("primary", "md", "w-full")).toMatch(/w-full$/);
   });

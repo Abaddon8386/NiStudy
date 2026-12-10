@@ -1,0 +1,47 @@
+/*
+ * Thi thử v3: phiếu dự thi (màn vào) và phiếu điểm (kết quả). Viền + bóng vẽ bằng drop-shadow ở lớp ngoài
+ * để bám theo hai khía vé (mask ở lớp trong). Dấu triện đóng xuống một lần; reduced-motion/low-power: tĩnh.
+ */
+.mt-ticket-wrap {
+  filter: drop-shadow(2px 0 0 var(--ink)) drop-shadow(-2px 0 0 var(--ink)) drop-shadow(0 2px 0 var(--ink))
+    drop-shadow(0 -2px 0 var(--ink)) drop-shadow(5px 5px 0 var(--ink));
+}
+.mt-ticket {
+  --stub: 104px;
+  -webkit-mask:
+    radial-gradient(circle 14px at 0 calc(100% - var(--stub)), #0000 97%, #000) left / 51% 100% no-repeat,
+    radial-gradient(circle 14px at 100% calc(100% - var(--stub)), #0000 97%, #000) right / 51% 100% no-repeat;
+  mask:
+    radial-gradient(circle 14px at 0 calc(100% - var(--stub)), #0000 97%, #000) left / 51% 100% no-repeat,
+    radial-gradient(circle 14px at 100% calc(100% - var(--stub)), #0000 97%, #000) right / 51% 100% no-repeat;
+}
+.mt-perf {
+  border-top: 3px dashed var(--control);
+}
+.mt-stub {
+  min-height: var(--stub);
+}
+.mt-stamp {
+  transform: rotate(-10deg);
+}
+.motion-ready .mt-stamp {
+  animation: mt-stamp 320ms var(--ease-out) 200ms both;
+}
+@keyframes mt-stamp {
+  from {
+    transform: rotate(-10deg) scale(1.5);
+    opacity: 0;
+  }
+  to {
+    transform: rotate(-10deg) scale(1);
+    opacity: 1;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .motion-ready .mt-stamp {
+    animation: none;
+  }
+}
+html.low-power .mt-stamp {
+  animation: none !important;
+}

@@ -13,7 +13,9 @@ async function openSettings(page: Page) {
   await loginAndWaitHome(page);
   await expect(page).toHaveURL(/\/$/);
   await page.getByRole("link", { name: "Cài đặt" }).click();
-  await expect(page.getByLabel("Thẻ mới mỗi ngày")).toBeVisible();
+  // Lần đầu mở /cai-dat lúc server vừa khởi động (nhiều worker song song) có thể quá 5s.
+  await expect(page).toHaveURL(/\/cai-dat/, { timeout: 15_000 });
+  await expect(page.getByLabel("Thẻ mới mỗi ngày")).toBeVisible({ timeout: 15_000 });
 }
 
 async function openDialog(page: Page) {

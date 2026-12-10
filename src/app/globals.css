@@ -20,6 +20,14 @@
   --track: rgba(255, 255, 255, 0.25);
   --seal-edge: rgba(255, 255, 255, 0.15);
   --control: #8c8c88;
+  /* v3: mỗi kỹ năng một màu riêng; chữ trắng trên các màu này đạt AA (≥4,5:1). */
+  --indigo: #2b3a67;
+  --umber: #7a4a2a;
+  --sky: #1f6493;
+  --plum: #7e3672;
+  --night: #141a3a;
+  --washi: #f4efe6;
+  --sakura: #f3b6c2;
 }
 
 @theme inline {
@@ -38,6 +46,13 @@
   --color-track: var(--track);
   --color-seal-edge: var(--seal-edge);
   --color-control: var(--control);
+  --color-indigo: var(--indigo);
+  --color-umber: var(--umber);
+  --color-sky: var(--sky);
+  --color-plum: var(--plum);
+  --color-night: var(--night);
+  --color-washi: var(--washi);
+  --color-sakura: var(--sakura);
 
   --font-sans: var(--font-be-vietnam), system-ui, sans-serif;
   --font-jp: var(--font-noto-jp, "Hiragino Sans"), "Hiragino Sans", "Yu Gothic", sans-serif;

@@ -3,9 +3,9 @@ import type { AnchorHTMLAttributes, ButtonHTMLAttributes, ReactNode } from "reac
 import { buttonClasses, isInternalHref, type ButtonSize, type ButtonVariant } from "./button-styles";
 
 interface CommonProps {
-  /** primary (ink) | onHero (vàng, chỉ trên khối teal) | secondary (viền ink) | ghost (chỉ chữ) | danger (viền đỏ). */
+  /** primary (ink) | onHero (vàng, chỉ trên khối teal) | secondary (viền ink) | ghost (chỉ chữ) | danger (viền đỏ) | lift (vàng, lún khi nhấn). */
   variant?: ButtonVariant;
-  /** lg 56px (hành động chính) | md 44px. */
+  /** xl 64px (hành động chính lớn nhất màn) | lg 56px (hành động chính) | md 44px. */
   size?: ButtonSize;
   /** Đang xử lý: giữ nguyên kích thước, vô hiệu hóa, `aria-busy`. Chỉ áp cho <button>. */
   loading?: boolean;

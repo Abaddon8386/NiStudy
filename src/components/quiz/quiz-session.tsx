@@ -12,6 +12,8 @@ import { EmptyState } from "@/ui/EmptyState";
 import { Notice } from "@/ui/Notice";
 import { skillById, toneClass } from "@/ui/skills";
 import { QuizResult, type SaveState } from "./quiz-result";
+import "@/components/review/review-v3.css";
+import "./quiz-v3.css";
 
 type Phase =
   | { kind: "loading" }
@@ -39,9 +41,9 @@ function writeMode(m: QuizMode) {
 const quizSkill = skillById("trac-nghiem");
 
 const shell =
-  "mx-auto flex min-h-dvh w-full max-w-[440px] flex-col bg-ground px-4 pt-3 pb-6 lg:max-w-[640px] lg:px-0 lg:pt-6";
+  "mx-auto flex min-h-dvh w-full max-w-[440px] flex-col px-4 pt-3 pb-6 lg:max-w-[640px] lg:px-0 lg:pt-6";
 const primaryBtn =
-  "inline-flex min-h-14 items-center justify-center rounded-full bg-ink px-8 text-[18px] font-bold text-paper";
+  "press-3d inline-flex min-h-14 items-center justify-center rounded-full border-2 border-ink bg-marker px-8 text-[18px] font-bold text-ink";
 const linkBtn = "inline-flex min-h-11 items-center text-base underline underline-offset-4";
 
 function subscribeOnline(cb: () => void) {
@@ -423,7 +425,8 @@ export function QuizSession() {
       : "text-[18px] leading-[1.3] font-medium";
 
   return (
-    <main id="noi-dung" tabIndex={-1} className={shell}>
+    <div className="rv-stage min-h-dvh w-full">
+      <main id="noi-dung" tabIndex={-1} className={shell}>
       <h1 className="sr-only">Trắc nghiệm</h1>
       <header className="flex items-center gap-3">
         <Link href="/" className="inline-flex min-h-11 min-w-11 items-center rounded-full px-2 text-base font-medium">
@@ -435,9 +438,12 @@ export function QuizSession() {
           aria-valuemin={0}
           aria-valuemax={total}
           aria-valuenow={index}
-          className="h-2 min-w-0 flex-1 overflow-hidden rounded-full bg-hair"
+          className="rv-road min-w-0 flex-1"
         >
-          <div className="progress-fill h-full rounded-full bg-teal" style={{ width: `${(index / total) * 100}%` }} />
+          <div className="rv-road-fill" style={{ clipPath: `inset(0 ${100 - (index / total) * 100}% 0 0 round 9999px)` }} />
+          <span aria-hidden="true" className="rv-road-track" style={{ transform: `translateX(${(index / total) * 100}%)` }}>
+            <span className="rv-road-walker" />
+          </span>
         </div>
         <p aria-live="polite" className="min-w-14 text-right text-base font-bold tabular-nums">
           <span className="sr-only">Câu </span>
@@ -457,7 +463,7 @@ export function QuizSession() {
           tabIndex={-1}
           role="group"
           aria-label={`Câu ${index + 1} trên ${total}`}
-          className="card-in flex flex-col items-center rounded-[24px] border-2 border-ink bg-paper px-3 py-4 text-center focus-visible:outline-none! lg:py-6"
+          className="card-in q-prompt flex flex-col items-center rounded-[28px] bg-paper px-3 py-4 text-center focus-visible:outline-none! lg:py-6"
         >
           <p className="text-[15px] font-bold text-ink-2">
             {listen
@@ -501,7 +507,7 @@ export function QuizSession() {
           ) : null}
         </div>
 
-        <div role="group" aria-label="Các lựa chọn" className="grid gap-3">
+        <div role="group" aria-label="Các lựa chọn" className="grid gap-3.5">
           {q.options.map((opt, i) => {
             const isRight = answered && i === q.correctIndex;
             const isWrong = answered && i === chosen && i !== q.correctIndex;
@@ -512,15 +518,8 @@ export function QuizSession() {
                 onClick={() => choose(i)}
                 aria-disabled={answered}
                 aria-keyshortcuts={String(i + 1)}
-                className={`press flex ${hanViet ? "min-h-16" : "min-h-14"} w-full items-center gap-3 rounded-[20px] border-2 px-4 py-2 text-left ${
-                  isRight
-                    ? "border-ink bg-marker"
-                    : isWrong
-                      ? "border-bad bg-paper text-bad"
-                      : answered
-                        ? "border-ring bg-paper text-ink-2"
-                        : "border-ink bg-paper hover:bg-sand"
-                } ${answered ? "cursor-default" : ""}`}
+                data-state={isRight ? "right" : isWrong ? "wrong" : answered ? "muted" : undefined}
+                className={`q-opt flex ${hanViet ? "min-h-16" : "min-h-14"} w-full items-center gap-3 rounded-[20px] px-4 py-2 text-left ${answered ? "cursor-default" : ""}`}
               >
                 <span
                   aria-hidden="true"
@@ -591,6 +590,7 @@ export function QuizSession() {
           </>
         ) : null}
       </p>
-    </main>
+      </main>
+    </div>
   );
 }

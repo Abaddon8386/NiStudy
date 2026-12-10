@@ -24,7 +24,10 @@ const SCENES: Record<SkillId, () => React.JSX.Element> = {
  * tắt hẳn (xem art.css). Luôn `aria-hidden`: chỉ là hình trang trí.
  */
 /** `narrow`: chỉ là cờ cho CSS của nơi dùng (vd. hero trang chính thu hẹp tranh khi chữ dài). */
-export function Art({ scene, className, narrow = false }: { scene: SkillId; className?: string; narrow?: boolean }) {
+/** `phase`: pha trong ngày (tùy chọn). `night` làm tối tranh, hiện sao và ẩn chim (xem art.css); bỏ trống = tranh gốc. */
+export type ArtPhase = "dawn" | "day" | "dusk" | "night";
+
+export function Art({ scene, className, narrow = false, phase }: { scene: SkillId; className?: string; narrow?: boolean; phase?: ArtPhase }) {
   const ref = useRef<HTMLDivElement>(null);
   const [live, setLive] = useState(false);
   const [played, setPlayed] = useState(false);
@@ -52,6 +55,7 @@ export function Art({ scene, className, narrow = false }: { scene: SkillId; clas
       data-live={live ? "" : undefined}
       data-played={played ? "" : undefined}
       data-narrow={narrow ? "" : undefined}
+      data-phase={phase}
       className={`art ${className ?? ""}`.trim()}
     >
       <Scene />

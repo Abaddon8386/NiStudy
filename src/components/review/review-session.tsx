@@ -1,7 +1,7 @@
 "use client";
 
 import Link from "next/link";
-import { useCallback, useEffect, useMemo, useRef, useState } from "react";
+import { useCallback, useEffect, useMemo, useRef, useState, type CSSProperties, type ReactNode } from "react";
 import { grade, newCardState, type FsrsRating } from "@/lib/domain/fsrs";
 import { formatInterval } from "@/lib/domain/interval";
 import type { SessionCard } from "@/lib/domain/queue";
@@ -16,8 +16,10 @@ import { deleteSnapshot, loadSnapshot, saveSnapshot } from "@/lib/offline/db";
 import { useOnline } from "@/lib/offline/network-status";
 import { NoVoiceHint } from "@/ui/NoVoiceHint";
 import { speak, speechTextForCard, useAutoSpeak, useJapaneseVoice } from "@/lib/speech";
-import { CardBack, CardFront } from "./card-faces";
-import { KindBand } from "./kind-band";
+import { CardBack, CardFront, mainText } from "./card-faces";
+import { KindBand, kindShadow } from "./kind-band";
+import { flyDirection, roadStops, streakMilestone, type FlyDirection } from "./review-motion";
+import "./review-v3.css";
 import { ReviewSummary } from "./review-summary";
 import { Notice } from "@/ui/Notice";
 import { RejectedNotice } from "./rejected-notice";
@@ -33,7 +35,26 @@ const RATING_LABELS: { rating: FsrsRating; label: string }[] = [
 
 type Load = { kind: "loading" } | { kind: "error" } | { kind: "offline" } | { kind: "ready"; session: SessionState };
 
-const shell = "mx-auto flex min-h-dvh w-full max-w-[440px] flex-col bg-ground px-4 pt-3 pb-6 lg:max-w-[640px] lg:px-0 lg:pt-6";
+const shell = "mx-auto flex min-h-dvh w-full max-w-[440px] flex-col px-4 pt-3 pb-6 lg:max-w-[640px] lg:px-0 lg:pt-6";
+
+/** Nền washi toàn trang (chế độ tập trung không có khung app), nội dung trong cột giữa. */
+function Page({ children, busy = false }: { children: ReactNode; busy?: boolean }) {
+  return (
+    <div className="rv-stage min-h-dvh w-full">
+      <main id="noi-dung" tabIndex={-1} aria-busy={busy || undefined} className={shell}>
+        {children}
+      </main>
+    </div>
+  );
+}
+
+/** Thẻ vừa chấm đang bay đi (trang trí, 120ms). */
+interface Fly {
+  id: number;
+  dir: FlyDirection;
+  text: string;
+  shadow: string;
+}
 const OFFLINE_MESSAGE =
   "Không có mạng. Không tải được thẻ mới; các lượt đã chấm sẽ được gửi khi có mạng.";
 const primaryBtn =
@@ -54,6 +75,9 @@ export function ReviewSession() {
   const failing = useOutboxFailing();
   const unpersisted = useUnpersistedCount();
   const rejected = useRejectedCount();
+  const [fly, setFly] = useState<Fly | null>(null);
+  const flyId = useRef(0);
+  const [streak, setStreak] = useState<{ id: number; n: number } | null>(null);
 
   const start = useCallback(async () => {
     setLoad({ kind: "loading" });
@@ -192,6 +216,9 @@ export function ReviewSession() {
           .catch((e) => console.warn("review: không lưu được phiên", e));
         setPreviews(null);
         setFlipped(false);
+        setFly({ id: ++flyId.current, dir: flyDirection(rating), text: mainText(c), shadow: kindShadow(c) });
+        const m = isFinished(next) ? null : streakMilestone(next.results);
+        if (m) setStreak({ id: flyId.current, n: m });
         setLoad({ kind: "ready", session: next });
       } catch (e) {
         // Lỗi bất ngờ (đọc phiên, tính lịch...): báo ngắn, không kẹt nút chấm; thẻ giữ nguyên để chấm lại.
@@ -243,22 +270,29 @@ export function ReviewSession() {
     return () => window.removeEventListener("online", retry);
   }, [isOffline, start]);
 
+  // Nhãn "連続 N" tự ẩn sau 1,2 giây (không chặn gì; chỉ là trang trí).
+  useEffect(() => {
+    if (!streak) return;
+    const t = setTimeout(() => setStreak(null), 1200);
+    return () => clearTimeout(t);
+  }, [streak]);
+
   const summary = useMemo(() => (session ? summarize(session.results) : null), [session]);
 
   if (load.kind === "loading") {
     return (
-      <main id="noi-dung" tabIndex={-1} className={shell} aria-busy="true">
+      <Page busy>
         <h1 className="sr-only">Phiên ôn</h1>
         <p role="status" className="my-auto text-center text-base text-ink-2">
           Đang tải thẻ…
         </p>
-      </main>
+      </Page>
     );
   }
 
   if (load.kind === "offline") {
     return (
-      <main id="noi-dung" tabIndex={-1} className={shell}>
+      <Page>
         <h1 className="sr-only">Phiên ôn</h1>
         <div className="my-auto text-center">
           <p role="status" className="text-[20px] leading-snug">
@@ -273,13 +307,13 @@ export function ReviewSession() {
             </Link>
           </p>
         </div>
-      </main>
+      </Page>
     );
   }
 
   if (load.kind === "error") {
     return (
-      <main id="noi-dung" tabIndex={-1} className={shell}>
+      <Page>
         <h1 className="sr-only">Phiên ôn</h1>
         <div className="my-auto text-center">
           <p role="alert" className="text-[20px] leading-snug">
@@ -294,7 +328,7 @@ export function ReviewSession() {
             </Link>
           </p>
         </div>
-      </main>
+      </Page>
     );
   }
 
@@ -306,10 +340,11 @@ export function ReviewSession() {
   }
 
   const total = s.cards.length;
-  const face = "flip-face flex flex-col overflow-hidden rounded-[32px] border-2 border-ink bg-paper";
+  const face = "flip-face rv-face flex flex-col overflow-hidden rounded-[32px] border-2 border-ink bg-paper";
   const body = "flex flex-1 flex-col p-6 lg:p-10";
+  const pct = (s.index / total) * 100;
   return (
-    <main id="noi-dung" tabIndex={-1} className={shell}>
+    <Page>
       <h1 className="sr-only">Phiên ôn</h1>
       <div role="status" data-testid="network-banner">
         {!online || failing ? (
@@ -336,9 +371,15 @@ export function ReviewSession() {
           aria-valuemin={0}
           aria-valuemax={total}
           aria-valuenow={s.index}
-          className="h-2 min-w-0 flex-1 overflow-hidden rounded-full bg-hair"
+          className="rv-road min-w-0 flex-1"
         >
-          <div className="progress-fill h-full rounded-full bg-teal" style={{ width: `${(s.index / total) * 100}%` }} />
+          <div className="rv-road-fill" style={{ clipPath: `inset(0 ${100 - pct}% 0 0 round 9999px)` }} />
+          {roadStops(total).map((p) => (
+            <span key={p} aria-hidden="true" className="rv-road-stop" data-done={p <= pct ? "" : undefined} style={{ left: `${p}%` }} />
+          ))}
+          <span aria-hidden="true" className="rv-road-track" style={{ transform: `translateX(${pct}%)` }}>
+            <span className="rv-road-walker" />
+          </span>
         </div>
         <NoVoiceHint variant="compact" />
         <p aria-live="polite" className="min-w-14 text-right text-base font-bold tabular-nums">
@@ -347,13 +388,27 @@ export function ReviewSession() {
         </p>
       </header>
 
-      <div className="relative mt-4 flex min-h-[420px] flex-1 flex-col lg:min-h-[520px]">
+      <div
+        className="relative mt-5 flex min-h-[420px] flex-1 flex-col lg:min-h-[520px]"
+        style={{ "--slab-shadow": kindShadow(card) } as CSSProperties}
+      >
         {card.isNew ? (
           <span className="absolute top-2 right-4 z-20 rounded-lg bg-paper px-2 py-0.5 text-[14px] font-bold text-ink lg:right-6">
             Thẻ mới
           </span>
         ) : null}
-        <div key={cardKey} className="flip-card card-in relative z-10 flex-1">
+        {streak ? (
+          <span
+            key={`streak-${streak.id}`}
+            aria-hidden="true"
+            lang="ja"
+            data-testid="streak-badge"
+            className="rv-streak absolute -top-3 left-4 z-40 rounded-lg border-2 border-ink bg-marker px-2.5 py-0.5 font-kanji text-[18px] leading-tight font-semibold text-ink lg:left-6"
+          >
+            連続 {streak.n}
+          </span>
+        ) : null}
+        <div key={`card-${cardKey}`} className="flip-card card-in relative z-10 flex-1">
           <div className="flip-inner" data-flipped={flipped}>
             <div className={face} data-active={!flipped} inert={flipped} aria-hidden={flipped}>
               <KindBand card={card} />
@@ -378,11 +433,22 @@ export function ReviewSession() {
             </div>
           </div>
         </div>
+        {fly ? (
+          <div
+            key={`fly-${fly.id}`}
+            aria-hidden="true"
+            className="rv-ghost"
+            data-dir={fly.dir}
+            data-text={fly.text}
+            style={{ "--slab-shadow": fly.shadow } as CSSProperties}
+            onAnimationEnd={() => setFly((f) => (f && f.id === fly.id ? null : f))}
+          />
+        ) : null}
       </div>
 
-      <div className="mt-4 min-h-[144px] sm:min-h-[68px]">
+      <div className="mt-5 min-h-[152px] sm:min-h-[74px]">
         {flipped ? (
-          <div className="rating-in grid grid-cols-2 gap-2 sm:grid-cols-4">
+          <div className="rating-in grid grid-cols-2 gap-x-2 gap-y-3 sm:grid-cols-4">
             {RATING_LABELS.map(({ rating, label }) => (
               <RatingButton
                 key={rating}
@@ -400,6 +466,6 @@ export function ReviewSession() {
         Quên · <kbd className="font-sans font-bold">2</kbd> Khó nhớ · <kbd className="font-sans font-bold">3</kbd> Nhớ ·{" "}
         <kbd className="font-sans font-bold">4</kbd> Dễ
       </p>
-    </main>
+    </Page>
   );
 }

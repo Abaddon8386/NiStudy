@@ -101,3 +101,33 @@ dialog.ui-dialog::backdrop {
     animation: none !important;
   }
 }
+
+/*
+ * v3: khối "dày như giấy" và nút lún khi nhấn.
+ * .slab: viền mực 2px + bóng lệch đặc (không mờ), dùng cho thẻ học, ô kỹ năng.
+ * .press-3d: bóng đáy đặc màu --press-edge (mặc định mực); nhấn thì lún xuống 80ms. Chỉ transform + box-shadow nhỏ.
+ */
+.slab {
+  border: 2px solid var(--ink);
+  box-shadow: 4px 4px 0 var(--slab-shadow, var(--ink));
+}
+.press-3d {
+  --press-depth: 5px;
+  box-shadow: 0 var(--press-depth) 0 var(--press-edge, var(--ink));
+  transition:
+    transform 80ms var(--ease-out),
+    box-shadow 80ms var(--ease-out);
+}
+.press-3d:hover {
+  transform: translateY(-1px);
+  box-shadow: 0 calc(var(--press-depth) + 1px) 0 var(--press-edge, var(--ink));
+}
+.press-3d:active {
+  transform: translateY(calc(var(--press-depth) - 1px));
+  box-shadow: 0 1px 0 var(--press-edge, var(--ink));
+}
+@media (prefers-reduced-motion: reduce) {
+  .press-3d {
+    transition: none;
+  }
+}

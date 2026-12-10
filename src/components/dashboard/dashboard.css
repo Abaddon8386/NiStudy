@@ -1,4 +1,4 @@
-/* Trang chính S-06 (docs/03-design.md mục 4, 5). Chỉ animate transform/scale/opacity; ≤ 450ms mỗi chuyển động. */
+/* Trang chính S-06 (docs/03-design.md mục 4, 5; brief UI v3). Chỉ animate transform/scale/opacity; ≤ 450ms mỗi chuyển động một lần, chuyển động lặp chỉ chạy khi trong khung nhìn. */
 
 /* Khối hiện dần trên trang này dùng 450ms thay cho 700ms mặc định của Reveal. */
 .motion-ready .dash [data-motion] {
@@ -17,33 +17,9 @@
   }
 }
 
-/* ---- Hero: tranh Phú Sĩ bình minh vẽ bằng code. Điện thoại: dải trên, tràn mép khối; máy tính: nửa phải, mờ dần
-   vào nền teal (chữ trắng nằm ở nửa trái nên vẫn đạt tương phản AA). ---- */
+/* ---- Hero v3: dải trời (SkyScene) bo tròn, khối số liệu nổi đè lên mép dưới. ---- */
 .dash-hero {
   position: relative;
-  isolation: isolate;
-  overflow: hidden;
-}
-.dash-hero > * {
-  position: relative;
-}
-.dash-hero > .dash-art {
-  flex: none;
-  height: 116px;
-  margin: -24px -24px 20px;
-}
-@media (min-width: 1024px) {
-  .dash-hero > .dash-art {
-    position: absolute;
-    inset: 0 0 0 auto;
-    z-index: -1;
-    width: 42%;
-    height: auto;
-    margin: 0;
-  }
-  .dash-hero > .dash-art[data-narrow] {
-    width: 34%;
-  }
 }
 
 /* ---- Dải ngày học: dấu triện đóng so le khi khối hiện ---- */
@@ -61,7 +37,87 @@
   border: 1.5px solid var(--ring);
 }
 .dash-cell-today {
+  position: relative;
   border: 2px dashed var(--ink);
+}
+/* Hôm nay chưa học: vòng đứt nét quay chậm (chỉ khi lưới trong khung nhìn và tab hiện). */
+.dash-cell-today::after {
+  content: "";
+  position: absolute;
+  inset: -5px;
+  border: 2px dashed var(--seal);
+  border-radius: 9999px;
+  animation: dash-spin 14s linear infinite;
+  animation-play-state: paused;
+}
+.dash-grid[data-live] .dash-cell-today::after {
+  animation-play-state: running;
+}
+@keyframes dash-spin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+/* ---- Vé tàu (ô thi JLPT): chữ dọc ở cuống, hai khấc tròn ở đường xé. ---- */
+.dash-vertical {
+  writing-mode: vertical-rl;
+  letter-spacing: 0.25em;
+}
+.dash-notch {
+  position: absolute;
+  left: calc(3.5rem - 11px);
+  width: 22px;
+  height: 22px;
+  border: 2px solid var(--ink);
+  border-radius: 9999px;
+  background: var(--washi);
+}
+.dash-notch-t {
+  top: -13px;
+  clip-path: inset(11px 0 0 0);
+}
+.dash-notch-b {
+  bottom: -13px;
+  clip-path: inset(0 0 11px 0);
+}
+@media (min-width: 1024px) {
+  .dash-notch {
+    left: calc(4rem - 11px);
+  }
+}
+
+/* ---- Tem thư (ô XP): răng cưa = lỗ tròn trong suốt trên nền mận, ruột giấy đè giữa. ---- */
+.dash-stamp {
+  padding: 9px;
+  background: radial-gradient(circle, transparent 4px, var(--plum) 4.5px) -6px -6px / 12px 12px;
+  filter: drop-shadow(3px 3px 0 var(--ink));
+}
+.dash-postmark {
+  position: absolute;
+  right: -10px;
+  bottom: -14px;
+  display: flex;
+  width: 88px;
+  height: 88px;
+  align-items: center;
+  justify-content: center;
+  border: 3px double rgb(126 54 114 / 0.45);
+  border-radius: 9999px;
+  color: rgb(126 54 114 / 0.4);
+  font-size: 40px;
+  transform: rotate(-14deg);
+}
+@media (max-width: 1023px) {
+  .dash-postmark {
+    /* Ô hẹp: dấu lên góc trên (nhãn "Điểm XP" ngắn) để không đè dòng "hôm nay +N". */
+    width: 60px;
+    height: 60px;
+    top: -14px;
+    right: -14px;
+    bottom: auto;
+    font-size: 28px;
+  }
 }
 .dash-cell .dash-seal {
   width: 100%;
@@ -109,7 +165,14 @@ html.low-power .dash-days.is-in .dash-seal[data-fresh] {
   }
 }
 
+html.low-power .dash-cell-today::after {
+  animation: none !important;
+}
+
 @media (prefers-reduced-motion: reduce) {
+  .dash-cell-today::after {
+    animation: none !important;
+  }
   .dash-line,
   .dash-seal,
   .dash-seal-big {

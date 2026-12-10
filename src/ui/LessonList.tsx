@@ -94,7 +94,7 @@ export function LessonList({
         ) : !hasItems ? (
           empty
         ) : (
-          <ol className="m-0 grid list-none grid-cols-1 gap-3 p-0 lg:grid-cols-2 min-[1360px]:grid-cols-3">{children}</ol>
+          <ol className="m-0 grid list-none grid-cols-1 gap-4 p-0 pb-1.5 lg:grid-cols-2 lg:gap-5 min-[1360px]:grid-cols-3">{children}</ol>
         )}
       </div>
       {below}

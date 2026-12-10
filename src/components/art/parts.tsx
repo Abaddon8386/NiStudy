@@ -129,3 +129,53 @@ export function Steam({ x, y, color = "#ffffff", w = 14, h = 34 }: { x: number; 
     </g>
   );
 }
+
+/** Sao lấp lánh: chỉ hiện khi tranh ở pha đêm (`data-phase="night"`), xem art.css. */
+export function Stars({ n, seed, box }: { n: number; seed: number; box: [number, number, number, number] }) {
+  const r = rng(seed);
+  const [x0, y0, x1, y1] = box;
+  return (
+    <g className="art-night" fill="#fff8e0">
+      {Array.from({ length: n }, (_, i) => (
+        <circle
+          key={i}
+          className="art-twinkle"
+          style={{ animationDelay: `${(-r() * 4).toFixed(1)}s` }}
+          cx={Math.round(x0 + r() * (x1 - x0))}
+          cy={Math.round(y0 + r() * (y1 - y0))}
+          r={(0.8 + r() * 1.4).toFixed(1)}
+        />
+      ))}
+    </g>
+  );
+}
+
+/** Đàn chim nhỏ bay ngang (chỉ ban ngày; ẩn ở pha đêm). */
+export function Birds({ x, y, n = 3, color = A.ink2 }: { x: number; y: number; n?: number; color?: string }) {
+  return (
+    <g className="art-day art-fly" fill="none" stroke={color} strokeWidth="2.4" strokeLinecap="round">
+      {Array.from({ length: n }, (_, i) => {
+        const bx = x + i * 22 - (i % 2) * 8;
+        const by = y + (i % 2) * 10 - i * 3;
+        return <path key={i} d={`M${bx - 7} ${by - 3} q 4 -3 7 2 q 3 -5 7 -2`} />;
+      })}
+    </g>
+  );
+}
+
+/** Đèn lồng đỏ treo (akachōchin), đung đưa nhẹ. */
+export function Lantern({ x, y, s = 1, glow }: { x: number; y: number; s?: number; glow?: string }) {
+  return (
+    <g transform={`translate(${x} ${y}) scale(${s})`}>
+      {glow ? <circle cx="0" cy="34" r="56" fill={glow} opacity=".6" /> : null}
+      <g className="art-sway">
+      <path d="M0 -40 V6" stroke={A.ink} strokeWidth="2" />
+      <rect x="-10" y="6" width="20" height="6" fill={A.ink} />
+      <ellipse cx="0" cy="34" rx="22" ry="26" fill={A.toriiLight} />
+      <path d="M-17 22 H17 M-21 34 H21 M-17 46 H17" stroke={A.toriiDark} strokeWidth="2" />
+      <ellipse cx="-8" cy="28" rx="5" ry="12" fill="#fff" opacity=".18" />
+      <rect x="-10" y="58" width="20" height="6" fill={A.ink} />
+      </g>
+    </g>
+  );
+}

@@ -1,6 +1,6 @@
 import { createElement, type HTMLAttributes, type ReactNode } from "react";
 
-export type CardTone = "outlined" | "sand" | "hero" | "plain";
+export type CardTone = "outlined" | "sand" | "hero" | "plain" | "slab";
 
 const TONE: Record<CardTone, string> = {
   outlined: "rounded-[28px] border-2 border-ink bg-paper p-5",
@@ -8,9 +8,11 @@ const TONE: Record<CardTone, string> = {
   sand: "rounded-[22px] bg-sand p-4 lg:bg-paper",
   hero: "rounded-[28px] bg-teal p-6 text-white",
   plain: "bg-paper",
+  // v3: thẻ dày như giấy (viền mực 2px + bóng lệch đặc, xem .slab trong ui.css).
+  slab: "slab rounded-[28px] bg-paper p-5",
 };
 
-/** Khối nội dung: outlined (viền ink 2px, bo 28) | sand (nền sand, bo 22, không viền) | hero (teal, chữ trắng) | plain. */
+/** Khối nội dung: outlined (viền ink 2px, bo 28) | sand (nền sand, bo 22, không viền) | hero (teal, chữ trắng) | plain | slab (giấy dày, bóng lệch). */
 export function Card({
   tone = "outlined",
   as = "div",

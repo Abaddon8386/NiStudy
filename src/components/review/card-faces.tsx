@@ -50,7 +50,9 @@ export function mainText(card: SessionCard): string {
 }
 
 function Big({ card, variant }: { card: SessionCard; variant: "front" | "back" }) {
-  return <BigKanji text={mainText(card)} variant={variant} kanji={card.card.kind === "kanji"} />;
+  const kanji = card.card.kind === "kanji";
+  // Mặt sau thẻ kanji: chữ "tự vẽ nét" sau khi lật (CSS trong review-v3.css, chỉ trang trí).
+  return <BigKanji text={mainText(card)} variant={variant} kanji={kanji} draw={kanji && variant === "back"} />;
 }
 
 /** Mặt trước: chữ lớn giữa thẻ, nút "Lật thẻ" nằm ở đáy thẻ. */

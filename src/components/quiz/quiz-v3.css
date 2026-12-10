@@ -1,0 +1,69 @@
+/*
+ * Trắc nghiệm v3: lựa chọn là thẻ giấy dày (viền mực + bóng lệch đặc). Đúng: viền/bóng teal và lún xuống;
+ * sai (lựa chọn của người học): rung ngang 120ms + màu bad. Chỉ transform/opacity; ≤160ms; không chặn phím.
+ */
+.q-opt {
+  --q-shadow: var(--ink);
+  border: 2px solid var(--ink);
+  background: var(--paper);
+  box-shadow: 4px 4px 0 var(--q-shadow);
+  transition:
+    transform 80ms var(--ease-out),
+    box-shadow 80ms var(--ease-out);
+}
+.q-opt:not([aria-disabled="true"]):hover {
+  background: var(--sand);
+  transform: translate(-1px, -1px);
+  box-shadow: 5px 5px 0 var(--q-shadow);
+}
+.q-opt:not([aria-disabled="true"]):active {
+  transform: translate(3px, 3px);
+  box-shadow: 1px 1px 0 var(--q-shadow);
+}
+.q-opt[data-state="right"] {
+  --q-shadow: var(--teal);
+  border-color: var(--teal);
+  background: #e4f0ee;
+  transform: translate(3px, 3px);
+  box-shadow: 1px 1px 0 var(--q-shadow);
+}
+.q-opt[data-state="wrong"] {
+  --q-shadow: var(--bad);
+  border-color: var(--bad);
+  color: var(--bad);
+  animation: q-shake 120ms linear;
+}
+.q-opt[data-state="muted"] {
+  --q-shadow: var(--ring);
+  border-color: var(--ring);
+  color: var(--ink-2);
+}
+@keyframes q-shake {
+  25% {
+    transform: translateX(-6px);
+  }
+  50% {
+    transform: translateX(5px);
+  }
+  75% {
+    transform: translateX(-3px);
+  }
+}
+
+/* Khung đề: thẻ giấy dày, bóng màu kỹ năng kiểm tra. */
+.q-prompt {
+  border: 2px solid var(--ink);
+  box-shadow: 6px 6px 0 var(--seal);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .q-opt {
+    transition: none;
+  }
+  .q-opt[data-state="wrong"] {
+    animation: none;
+  }
+}
+html.low-power .q-opt[data-state="wrong"] {
+  animation: none;
+}

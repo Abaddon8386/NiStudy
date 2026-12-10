@@ -1,0 +1,15 @@
+/* Khung app v3: nhấn mục điều hướng lún xuống trong 80ms (chỉ transform). */
+.nav-press {
+  transition: transform 80ms var(--ease-out);
+}
+.nav-press:active {
+  transform: translateY(2px) scale(0.98);
+}
+@media (prefers-reduced-motion: reduce) {
+  .nav-press {
+    transition: none;
+  }
+  .nav-press:active {
+    transform: none;
+  }
+}

@@ -1,15 +1,22 @@
+import type { CSSProperties } from "react";
 import type { FsrsRating } from "@/lib/domain/fsrs";
 
-const TONE: Record<FsrsRating, string> = {
-  1: "border-bad bg-paper text-bad",
-  2: "border-ink bg-paper text-ink",
-  3: "border-teal bg-teal text-white",
-  4: "border-ink bg-marker text-ink",
+/**
+ * Màu nút theo mức (v3): Quên đỏ son, Khó nhớ nâu umber, Nhớ teal, Dễ vàng marker.
+ * Chữ trên nền đạt AA: trắng/seal 4,8:1, trắng/umber 7,4:1, trắng/teal 6,1:1, mực/marker 11,8:1.
+ * `edge`: màu bóng đáy đặc (.press-3d), tối hơn nền.
+ */
+const TONE: Record<FsrsRating, { cls: string; edge: string }> = {
+  1: { cls: "bg-seal text-white", edge: "#8a2219" },
+  2: { cls: "bg-umber text-white", edge: "#45291a" },
+  3: { cls: "bg-teal text-white", edge: "#0e4440" },
+  4: { cls: "bg-marker text-ink", edge: "#a07f12" },
 };
 
 /**
- * Nút chấm thẻ (Quên / Khó nhớ / Nhớ / Dễ). Nhãn 18px, dòng phụ 14px "ôn lại sau 10 phút",
- * số phím ở góc (14px) chỉ hiện khi có bàn phím (hover:hover và pointer:fine). Vùng bấm ≥64px.
+ * Nút chấm thẻ (Quên / Khó nhớ / Nhớ / Dễ): khối màu có bóng đáy đặc, nhấn thì lún (.press-3d, 80ms).
+ * Nhãn 18px, dòng phụ 14px "ôn lại sau 10 phút", số phím ở góc (14px) chỉ hiện khi có bàn phím
+ * (hover:hover và pointer:fine). Vùng bấm ≥68px.
  */
 export function RatingButton({
   rating,
@@ -23,16 +30,19 @@ export function RatingButton({
   interval: string | null;
   onClick: () => void;
 }) {
+  const t = TONE[rating];
   return (
     <button
       type="button"
       onClick={onClick}
       aria-keyshortcuts={String(rating)}
-      className={`press relative flex min-h-[68px] flex-col items-center justify-center rounded-[20px] border-2 px-2 pt-3 pb-2 ${TONE[rating]}`}
+      data-rating={rating}
+      style={{ "--press-edge": t.edge } as CSSProperties}
+      className={`press-3d relative flex min-h-[68px] flex-col items-center justify-center rounded-[20px] border-2 border-ink px-2 pt-3 pb-2 ${t.cls}`}
     >
       <span
         aria-hidden="true"
-        className="absolute top-1.5 left-2.5 hidden text-[14px] leading-none font-bold opacity-80 [@media(hover:hover)_and_(pointer:fine)]:block"
+        className="absolute top-1.5 left-2.5 hidden text-[14px] leading-none font-bold [@media(hover:hover)_and_(pointer:fine)]:block"
       >
         {rating}
       </span>

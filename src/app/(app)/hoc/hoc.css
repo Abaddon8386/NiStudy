@@ -1,0 +1,92 @@
+/*
+ * /hoc: cuộn tranh emaki. Điện thoại: các tấm xếp dọc cao 184–200px. Máy tính: lưới bento 6 cột không đều
+ * (Ôn tập và Ngữ pháp to hơn). Hover: tranh phóng 1.03 trong 150ms; nhấn lún (press-3d). Reduced-motion/low-power: tĩnh.
+ */
+.emaki {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 18px;
+  padding-bottom: 6px;
+}
+.emaki-tile {
+  min-height: 184px;
+  --press-depth: 6px;
+  --press-edge: var(--ink);
+}
+.emaki-tile.emaki-big {
+  min-height: 200px;
+}
+.emaki-tile[data-skill="kaiwa"] {
+  --press-edge: var(--seal);
+}
+.emaki-art {
+  transition: transform 150ms var(--ease-out);
+}
+.emaki-tile:hover .emaki-art {
+  transform: scale(1.03);
+}
+.emaki-glyph {
+  left: -10px;
+  bottom: -40px;
+  font-size: 180px;
+  opacity: 0.14;
+}
+.emaki-big .emaki-glyph {
+  font-size: 210px;
+}
+
+@media (min-width: 1024px) {
+  .emaki {
+    grid-template-columns: repeat(6, minmax(0, 1fr));
+    grid-auto-rows: 210px;
+    grid-template-areas:
+      "a a a a b b"
+      "a a a a b b"
+      "c c d d e e"
+      "f f f g g g";
+    gap: 22px;
+  }
+  .emaki-a { grid-area: a; }
+  .emaki-b { grid-area: b; }
+  .emaki-c { grid-area: c; }
+  .emaki-d { grid-area: d; }
+  .emaki-e { grid-area: e; }
+  .emaki-f { grid-area: f; }
+  .emaki-g { grid-area: g; }
+  .emaki-tile,
+  .emaki-tile.emaki-big {
+    min-height: 0;
+  }
+  .emaki-glyph {
+    font-size: 240px;
+    bottom: -56px;
+  }
+  .emaki-big .emaki-glyph {
+    font-size: 400px;
+    bottom: -96px;
+  }
+  /* Ô lớn: tranh phủ rộng hơn, ô Ngữ pháp dựng đứng nên tranh nằm trên, chữ dưới. */
+  .emaki-a .emaki-art {
+    width: 74%;
+  }
+  .emaki-b .emaki-art {
+    width: 100%;
+    -webkit-mask-image: linear-gradient(to bottom, #000 45%, transparent 78%);
+    mask-image: linear-gradient(to bottom, #000 45%, transparent 78%);
+  }
+  .emaki-b .emaki-tile > span:not([aria-hidden]) {
+    max-width: 100%;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .emaki-art {
+    transition: none;
+  }
+  .emaki-tile:hover .emaki-art {
+    transform: none;
+  }
+}
+html.low-power .emaki-tile:hover .emaki-art {
+  transform: none;
+}

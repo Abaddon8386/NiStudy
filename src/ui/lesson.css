@@ -1,0 +1,47 @@
+/*
+ * v3: đầu trang bài học (LessonHero) và thẻ bài (LessonCard). Khối dày như giấy: viền mực + bóng đặc.
+ * Chuyển động chỉ transform; reduced-motion/low-power giữ tĩnh (press-3d tự tắt transition).
+ */
+.lesson-hero.slab {
+  box-shadow: 6px 6px 0 var(--slab-shadow, var(--ink));
+}
+.lesson-hero[data-skill="kaiwa"] {
+  --slab-shadow: var(--seal);
+}
+/* Chữ Nhật khổng lồ: góc dưới phải ở điện thoại, đè mép tranh ở máy tính. */
+.lesson-hero-glyph {
+  right: -12px;
+  bottom: -36px;
+  font-size: 168px;
+  opacity: 0.13;
+}
+.lesson-hero-glyph-list {
+  font-size: 220px;
+  bottom: -52px;
+}
+@media (min-width: 1024px) {
+  .lesson-hero-glyph {
+    right: auto;
+    left: 50%;
+    bottom: -64px;
+    font-size: 260px;
+  }
+  .lesson-hero-glyph-list {
+    left: 42%;
+    font-size: 330px;
+    bottom: -96px;
+  }
+}
+
+/* Thẻ bài: giấy dày, dải màu kỹ năng bên trái chứa số thứ tự, nhấn lún. */
+.lesson-card {
+  --press-depth: 5px;
+  --press-edge: var(--ink);
+}
+.lesson-card-num {
+  font-variant-numeric: tabular-nums;
+}
+/* Dấu triện "済" (đã học) nghiêng nhẹ ở góc. */
+.lesson-seal {
+  transform: rotate(-8deg);
+}

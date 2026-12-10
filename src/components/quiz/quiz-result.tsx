@@ -1,4 +1,3 @@
-import { Art } from "@/components/art/Art";
 import type { QuizScore } from "@/lib/domain/quiz";
 import { Button } from "@/ui/Button";
 import { Card } from "@/ui/Card";
@@ -6,7 +5,10 @@ import { Notice } from "@/ui/Notice";
 import { Seal } from "@/ui/Seal";
 import { CountUp } from "@/ui/motion/CountUp";
 import { Reveal } from "@/ui/motion/Reveal";
-import "@/components/review/celebrate.css";
+import { Hanko } from "@/components/celebrate/Hanko";
+import { NightSky } from "@/components/celebrate/NightSky";
+import { isCelebrationScore } from "@/components/celebrate/geometry";
+import "@/components/review/review-v3.css";
 
 export type SaveState = "saving" | "saved" | "failed";
 
@@ -23,31 +25,36 @@ export function QuizResult({
   onAgain: () => void;
 }) {
   const perfect = score.total > 0 && score.correct === score.total;
+  const great = isCelebrationScore(score.correct, score.total);
+  const body = (
+    <>
+      <h1 className="text-[32px] leading-[1.15] font-extrabold">Xong bài</h1>
+      <p className="mt-3 text-[88px] leading-none font-extrabold tabular-nums" data-testid="quiz-score">
+        <CountUp value={score.correct} />/{score.total}
+      </p>
+      <p className="mt-2 text-[18px]">câu đúng</p>
+      <p className="mt-4 inline-block rounded-full border-2 border-ink bg-marker px-4 py-1 text-[20px] font-bold text-ink" data-testid="quiz-xp">
+        +{score.correct} XP
+      </p>
+    </>
+  );
   return (
-    <main
-      id="noi-dung"
-      tabIndex={-1}
-      className="mx-auto flex min-h-dvh w-full max-w-[440px] flex-col bg-paper px-4 py-8 lg:max-w-[640px] lg:bg-ground lg:px-0"
-    >
-      <section className="relative overflow-hidden rounded-[32px] bg-seal p-6 text-paper lg:p-8">
-        <div aria-hidden="true" className="celebrate">
-          {perfect
-            ? [8, 22, 36, 50, 64, 78, 92].map((l, i) => (
-                <span key={l} className={`confetti ${i % 2 ? "confetti-marker" : "confetti-paper"}`} style={{ left: `${l}%`, animationDelay: `${i * 40}ms` }} />
-              ))
-            : null}
-        </div>
-        <Art scene="trac-nghiem" className="art-fade-b -mx-6 -mt-6 mb-4 h-[112px] lg:-mx-8 lg:-mt-8 lg:h-[150px]" />
-        {perfect ? <Seal char="満" size={72} rotate={-8} stamp className="absolute top-4 right-4 !bg-paper !text-seal" /> : null}
-        <h1 className="relative text-[32px] leading-[1.15] font-extrabold">Xong bài</h1>
-        <p className="relative mt-3 text-[88px] leading-none font-extrabold tabular-nums" data-testid="quiz-score">
-          <CountUp value={score.correct} />/{score.total}
-        </p>
-        <p className="relative mt-2 text-[18px]">câu đúng</p>
-        <p className="relative mt-4 inline-block rounded-full bg-marker px-4 py-1 text-[20px] font-bold text-ink" data-testid="quiz-xp">
-          +{score.correct} XP
-        </p>
-      </section>
+    <div className="rv-stage min-h-dvh w-full">
+      <main id="noi-dung" tabIndex={-1} className="mx-auto flex min-h-dvh w-full max-w-[440px] flex-col px-4 py-8 lg:max-w-[640px] lg:px-0">
+      {great ? (
+        // Từ 8/10: trời đêm có pháo hoa (chạy một lần, có nút bỏ qua). Đúng hết thêm dấu 満.
+        <NightSky fireworks shadow="var(--seal)">
+          {perfect ? <Seal char="満" size={72} rotate={-8} stamp className="absolute right-6 bottom-16 lg:right-10" /> : null}
+          {body}
+        </NightSky>
+      ) : (
+        // Dưới 8: không phạt, chỉ một dấu がんばれ ("cố lên") nhẹ nhàng.
+        <section className="slab relative overflow-hidden rounded-[32px] bg-paper p-6 text-ink [--slab-shadow:var(--seal)] lg:p-8">
+          <Hanko text="がんばれ" stamp className="absolute top-5 right-5 lg:top-7 lg:right-8" />
+          {body}
+          <p className="mt-4 max-w-[30ch] text-base">Cố lên. Xem lại vài câu bên dưới rồi làm bài khác nhé.</p>
+        </section>
+      )}
 
       <div data-testid="save-status" role="status" className="mt-4 empty:mt-0">
         {save === "saving" ? <Notice tone="info">Đang lưu kết quả…</Notice> : null}
@@ -104,13 +111,14 @@ export function QuizResult({
       )}
 
       <div className="mt-8 flex flex-col gap-3">
-        <Button href="/" size="lg">
+        <Button href="/" variant="lift" size="lg">
           Về trang chính
         </Button>
         <Button variant="secondary" size="lg" onClick={onAgain}>
           Làm bài khác
         </Button>
       </div>
-    </main>
+      </main>
+    </div>
   );
 }

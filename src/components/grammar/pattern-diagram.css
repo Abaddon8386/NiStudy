@@ -1,0 +1,26 @@
+/* Nét đứt nối các ô của sơ đồ mẫu câu: vẽ dần bằng scaleX khi vào khung nhìn; reduced-motion/low-power hiện sẵn. */
+.pd-link {
+  display: inline-block;
+  width: 18px;
+  height: 0;
+  border-top: 2px dashed currentColor;
+  opacity: 0.85;
+  transform-origin: left center;
+}
+.motion-ready .pattern-diagram .pd-link {
+  transform: scaleX(0);
+  transition: transform 400ms var(--ease-out);
+}
+.motion-ready .pattern-diagram.is-in .pd-link {
+  transform: scaleX(1);
+}
+@media (prefers-reduced-motion: reduce) {
+  .motion-ready .pattern-diagram .pd-link {
+    transform: none;
+    transition: none;
+  }
+}
+html.low-power .pattern-diagram .pd-link {
+  transform: none !important;
+  transition: none !important;
+}
