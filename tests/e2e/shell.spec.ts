@@ -1,7 +1,7 @@
 import AxeBuilder from "@axe-core/playwright";
 import { expect, test, type Page } from "@playwright/test";
 import { readFileSync } from "node:fs";
-import { loginAndWaitHome, mockLoggedInBackend } from "./helpers";
+import { loginAndWaitHome, mockLoggedInBackend, beginReview } from "./helpers";
 
 const sample = JSON.parse(readFileSync("tests/fixtures/queue-sample.json", "utf8")) as object;
 const kanaRows = [
@@ -10,8 +10,11 @@ const kanaRows = [
 ];
 const NAV_NAMES = ["Hôm nay", "Ôn tập", "Kiểm tra", "Ngữ pháp", "Đọc", "Nghe", "Nói", "Kaiwa", "Bảng kana", "Cài đặt"];
 const BOTTOM_NAMES = ["Hôm nay", "Ôn tập", "Học", "Kiểm tra"];
-/** Mỗi mục điều hướng có một chữ Nhật (aria-hidden) đứng trước nhãn: so khớp phần đuôi là nhãn. */
-const endsWith = (names: string[]) => names.map((n) => new RegExp(`${n}$`));
+/**
+ * Mỗi mục điều hướng có một chữ Nhật (aria-hidden) đứng trước nhãn: so khớp phần đuôi là nhãn,
+ * cho phép huy hiệu số thẻ ("Ôn tập5") hoặc vòng thẻ mới ("Hôm nay0/10") theo sau.
+ */
+const endsWith = (names: string[]) => names.map((n) => new RegExp(`${n}(\\d+\\+?|\\d+/\\d+)?$`));
 
 async function login(page: Page) {
   await mockLoggedInBackend(page);
@@ -54,7 +57,7 @@ test.describe("khung điều hướng (máy tính 1280px)", () => {
     await login(page);
     await page.getByRole("link", { name: "Bắt đầu ôn" }).click();
     await expect(page).toHaveURL(/\/on-tap$/);
-    await expect(page.getByRole("button", { name: /Lật thẻ/ })).toBeVisible();
+    await beginReview(page);
     await expect(page.getByRole("navigation")).toHaveCount(0);
     const main = await page.locator("main").boundingBox();
     expect(main?.width).toBeLessThanOrEqual(640);
@@ -80,7 +83,7 @@ test.describe("khung điều hướng (máy tính 1280px)", () => {
   test("axe /on-tap không có vi phạm A/AA", async ({ page }) => {
     await login(page);
     await page.goto("/on-tap");
-    await expect(page.getByRole("button", { name: /Lật thẻ/ })).toBeVisible();
+    await beginReview(page);
     await page.waitForTimeout(700);
     const r = await new AxeBuilder({ page }).withTags(["wcag2a", "wcag2aa", "wcag21a", "wcag21aa"]).analyze();
     expect(r.violations.map((v) => `${v.id}: ${v.nodes.map((n) => n.target).join(" | ")}`)).toEqual([]);
@@ -116,7 +119,7 @@ test.describe("khung điều hướng (điện thoại 375px)", () => {
   test("/on-tap không hiện điều hướng chung", async ({ page }) => {
     await login(page);
     await page.goto("/on-tap");
-    await expect(page.getByRole("button", { name: /Lật thẻ/ })).toBeVisible();
+    await beginReview(page);
     await expect(page.getByRole("navigation")).toHaveCount(0);
     await expect(page.getByTestId("shortcut-hint")).toBeHidden();
     expect(await overflow(page)).toBeLessThanOrEqual(0);

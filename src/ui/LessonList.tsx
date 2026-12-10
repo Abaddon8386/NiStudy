@@ -3,11 +3,12 @@
 import type { ReactNode } from "react";
 import { Button } from "./Button";
 import { LessonHero } from "./LessonHero";
+import { LevelTabs } from "./LevelTabs";
 import { Notice } from "./Notice";
+import type { LessonLevel } from "./level-tabs-model";
 import type { SkillId } from "./skills";
 
-export type LessonLevel = "N5" | "N4";
-export const LESSON_LEVELS: LessonLevel[] = ["N5", "N4"];
+export type { LessonLevel } from "./level-tabs-model";
 
 /**
  * Khung dùng chung cho 5 trang danh sách bài: khối màu kỹ năng (h1, tiến độ), tab cấp độ có số bài,
@@ -51,33 +52,9 @@ export function LessonList({
   const hasItems = status === "ready" && counts !== null && counts[level] > 0;
   return (
     <main id="noi-dung" tabIndex={-1} className="mx-auto flex w-full flex-col px-4 pt-4 pb-8 lg:max-w-[1180px] lg:px-10 lg:pt-10">
-      <LessonHero skill={skill} size="list" title={title} subtitle={hint} progress={hasItems ? progress : null} />
+      <LessonHero skill={skill} size="list" title={title} subtitle={hint} progress={hasItems ? progress : null} progressLabel={level} />
 
-      <div role="tablist" aria-label="Cấp độ" className="mt-5 flex gap-2 lg:max-w-[460px]">
-        {LESSON_LEVELS.map((l) => {
-          const active = l === level;
-          const n = counts?.[l];
-          return (
-            <button
-              key={l}
-              role="tab"
-              type="button"
-              aria-selected={active}
-              onClick={() => onLevel(l)}
-              className={`press flex min-h-11 flex-1 items-baseline justify-center gap-2 rounded-full border-2 border-ink px-4 py-2 text-base font-bold ${
-                active ? "bg-ink text-paper" : "bg-paper text-ink hover:bg-sand"
-              }`}
-            >
-              {l}
-              {n === 0 && l === "N4" ? (
-                <span className="text-[14px] font-medium">Sắp có</span>
-              ) : n ? (
-                <span className="text-[14px] font-medium tabular-nums">{n} bài</span>
-              ) : null}
-            </button>
-          );
-        })}
-      </div>
+      <LevelTabs skill={skill} level={level} onLevel={onLevel} counts={counts} done={progress?.done ?? null} />
 
       <div role="tabpanel" aria-label={panelLabel} className="mt-5">
         {status === "error" ? (

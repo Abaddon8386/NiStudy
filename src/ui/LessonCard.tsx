@@ -50,7 +50,11 @@ export function LessonCard({
         <span className={`min-w-0 flex-1 p-4 ${done ? "pr-14" : "pr-5"}`}>
           <span className="block text-[22px] leading-[1.9] font-bold [overflow-wrap:anywhere]">{title}</span>
           {note ? (
-            <span lang="ja" className="font-jp block text-base leading-[1.5] text-ink-2 [overflow-wrap:anywhere]">
+            <span
+              lang="ja"
+              title={typeof note === "string" ? note : undefined}
+              className="font-jp line-clamp-2 text-base leading-[1.5] text-ink-2 [overflow-wrap:anywhere]"
+            >
               {note}
             </span>
           ) : null}

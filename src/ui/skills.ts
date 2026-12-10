@@ -38,3 +38,15 @@ export const toneClass: Record<SkillTone, string> = {
   sky: "bg-sky text-paper",
   plum: "bg-plum text-paper",
 };
+
+/** Màu bóng đáy (`--press-edge`) của khối lún theo tone: màu kỹ năng pha đậm hơn. Dùng với `.press-3d`. */
+export const toneEdge: Record<SkillTone, string> = {
+  teal: "color-mix(in srgb, var(--teal) 60%, #000)",
+  ink: "#000",
+  seal: "color-mix(in srgb, var(--seal) 60%, #000)",
+  marker: "color-mix(in srgb, var(--marker) 55%, #000)",
+  indigo: "color-mix(in srgb, var(--indigo) 55%, #000)",
+  umber: "color-mix(in srgb, var(--umber) 55%, #000)",
+  sky: "color-mix(in srgb, var(--sky) 60%, #000)",
+  plum: "color-mix(in srgb, var(--plum) 55%, #000)",
+};

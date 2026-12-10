@@ -1,6 +1,7 @@
 import type { ReactNode } from "react";
 import { Art } from "@/components/art/Art";
 import type { ButtonVariant } from "./button-styles";
+import { heroProgressText } from "./level-tabs-model";
 import { skillById, toneClass, type SkillId } from "./skills";
 import "./lesson.css";
 
@@ -23,6 +24,7 @@ export function LessonHero({
   size = "detail",
   ruby = false,
   progress,
+  progressLabel,
   children,
 }: {
   skill: SkillId;
@@ -33,6 +35,8 @@ export function LessonHero({
   size?: "list" | "detail";
   ruby?: boolean;
   progress?: { done: number; total: number } | null;
+  /** Nhãn trước tiến độ, ví dụ cấp đang xem: "N5 · 1/20 bài". */
+  progressLabel?: string;
   children?: ReactNode;
 }) {
   const s = skillById(skill);
@@ -67,7 +71,7 @@ export function LessonHero({
         {progress ? (
           <div className="mt-5 max-w-[420px]">
             <p className="text-base font-bold tabular-nums">
-              {progress.done}/{progress.total} bài
+              {heroProgressText(progress.done, progress.total, progressLabel)}
             </p>
             <div
               role="progressbar"

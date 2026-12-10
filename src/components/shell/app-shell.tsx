@@ -5,8 +5,10 @@ import { usePathname } from "next/navigation";
 import "./shell.css";
 import { SkyStrip } from "@/components/sky/SkyScene";
 import { useDayPhase } from "@/components/sky/use-day-phase";
+import { dueBadgeText, newRingFraction, type NavStats } from "@/lib/domain/nav-stats";
 import { Logo } from "@/ui/Logo";
-import { skillById, toneClass, type SkillId, type SkillTone } from "@/ui/skills";
+import { skillById, toneClass, toneEdge, type SkillId, type SkillTone } from "@/ui/skills";
+import { useNavStats } from "./use-nav-stats";
 
 interface NavItem {
   href: string;
@@ -25,28 +27,37 @@ const fromSkill = (id: SkillId, also?: readonly string[]): NavItem => {
 /** Thi thử là một phần của tab Kiểm tra. */
 const QUIZ_ALSO = ["/thi-thu"] as const;
 
-const HOME: NavItem = { href: "/", label: "Hôm nay", glyph: "日", tone: "seal" };
+const HOME: NavItem = { href: "/", label: "Hôm nay", glyph: "日", tone: "marker" };
 const SETTINGS: NavItem = { href: "/cai-dat", label: "Cài đặt", glyph: "設", tone: "ink" };
 
-/** Thanh bên máy tính (≥1024px): ba nhóm — hôm nay, kỹ năng, cài đặt; mỗi mục có ô glyph màu theo kỹ năng. */
-const SIDE_GROUPS: readonly (readonly NavItem[])[] = [
-  [HOME, fromSkill("on-tap"), fromSkill("trac-nghiem", QUIZ_ALSO)],
-  [
-    fromSkill("ngu-phap"),
-    fromSkill("doc"),
-    fromSkill("nghe"),
-    fromSkill("noi"),
-    fromSkill("kaiwa"),
-    { ...fromSkill("kana"), label: "Bảng kana" },
-  ],
-  [SETTINGS],
+/**
+ * Thanh bên máy tính (≥1024px): ba nhóm — hằng ngày, kỹ năng, cài đặt; mỗi mục có ô glyph màu theo kỹ năng.
+ * Hôm nay dùng marker (mặt trời 日) để khác logo và Kiểm tra (đỏ seal như mọi nơi trong app).
+ */
+const SIDE_GROUPS: readonly { heading?: string; items: readonly NavItem[] }[] = [
+  {
+    heading: "Hằng ngày",
+    items: [HOME, fromSkill("on-tap"), fromSkill("trac-nghiem", QUIZ_ALSO)],
+  },
+  {
+    heading: "Kỹ năng",
+    items: [
+      fromSkill("ngu-phap"),
+      fromSkill("doc"),
+      fromSkill("nghe"),
+      fromSkill("noi"),
+      fromSkill("kaiwa"),
+      { ...fromSkill("kana"), label: "Bảng kana" },
+    ],
+  },
+  { items: [SETTINGS] },
 ];
 
 const LEARN_PATHS = ["/hoc", "/ngu-phap", "/doc", "/nghe", "/noi", "/kaiwa", "/kana"] as const;
 
 /** Thanh đáy điện thoại: 4 mục, glyph nhỏ + nhãn ngắn một dòng. "Cài đặt" nằm ở header. */
 const BOTTOM_NAV: readonly NavItem[] = [
-  { href: "/", label: "Hôm nay", glyph: "日", tone: "seal" },
+  HOME,
   fromSkill("on-tap"),
   { href: "/hoc", label: "Học", glyph: "学", tone: "teal", also: LEARN_PATHS },
   fromSkill("trac-nghiem", QUIZ_ALSO),
@@ -75,48 +86,148 @@ function GlyphTile({ item, className, active, onTone }: { item: NavItem; classNa
   );
 }
 
+/** Huy hiệu số thẻ đến hạn. `onTone`: mục đang chọn có nền màu nên huy hiệu đổi sang nền giấy. */
+function DueBadge({ text, onTone, className }: { text: string; onTone?: boolean; className?: string }) {
+  return (
+    <span
+      aria-hidden="true"
+      data-testid="due-badge"
+      className={`inline-flex h-6 min-w-6 items-center justify-center rounded-full border-2 px-1.5 text-[14px] leading-none font-bold tabular-nums ${
+        onTone ? "border-ink bg-paper text-ink" : "border-paper bg-seal text-paper"
+      } ${className ?? ""}`.trim()}
+    >
+      {text}
+    </span>
+  );
+}
+
+/** Vòng tiến độ thẻ mới hôm nay: cung tô theo tỉ lệ, kèm "3/10" ≥14px. Màu theo chữ của mục (currentColor). */
+function NewRing({ done, goal, fraction }: { done: number; goal: number; fraction: number }) {
+  const r = 8;
+  const c = 2 * Math.PI * r;
+  return (
+    <span aria-hidden="true" data-testid="new-ring" className="ml-auto inline-flex items-center gap-1 text-[14px] leading-none font-bold tabular-nums">
+      <svg viewBox="0 0 22 22" width="20" height="20" focusable="false" className="-rotate-90">
+        <circle cx="11" cy="11" r={r} fill="none" stroke="currentColor" strokeOpacity="0.28" strokeWidth="3.5" />
+        <circle
+          cx="11"
+          cy="11"
+          r={r}
+          fill="none"
+          stroke="currentColor"
+          strokeWidth="3.5"
+          strokeLinecap="round"
+          strokeDasharray={c}
+          strokeDashoffset={c * (1 - fraction)}
+        />
+      </svg>
+      {done}/{goal}
+    </span>
+  );
+}
+
+/** Khối logo trên thanh bên: dải trời theo giờ làm nền, logo trong chip giấy, chuỗi ngày và XP hôm nay bên dưới. */
+function SideBrand({ stats }: { stats: NavStats | null }) {
+  const phase = useDayPhase();
+  const lines = stats
+    ? [
+        stats.streak > 0 ? { k: "streak", label: "Chuỗi", value: `${stats.streak} ngày` } : null,
+        { k: "xp", label: "XP hôm nay", value: String(stats.xpToday) },
+      ].filter((x): x is { k: string; label: string; value: string } => x !== null)
+    : [];
+  return (
+    <div data-testid="side-brand" className="overflow-hidden rounded-2xl border-2 border-ink bg-paper">
+      <div className="relative h-[84px]">
+        <SkyStrip phase={phase} className="absolute inset-0 h-full" />
+        <span className="absolute bottom-2 left-2 inline-flex items-center rounded-full border-2 border-ink bg-paper py-0.5 pr-3 pl-0.5">
+          <Logo />
+        </span>
+      </div>
+      {lines.length > 0 ? (
+        <dl data-testid="side-stats" className="m-0 flex flex-col gap-0.5 border-t-2 border-ink px-3 py-2 text-[14px] leading-[1.4]">
+          {lines.map((l) => (
+            <div key={l.k} className="flex items-baseline justify-between gap-2">
+              <dt className="text-ink-2">{l.label}</dt>
+              <dd className="m-0 font-bold tabular-nums">{l.value}</dd>
+            </div>
+          ))}
+        </dl>
+      ) : null}
+    </div>
+  );
+}
+
 /**
  * Khung của nhóm (app): từ 1024px là thanh bên trái 224px, nội dung trên nền ground (không có panel trắng lồng);
  * dưới 1024px là cột 480px trắng, header (logo + Cài đặt) và thanh điều hướng đáy cố định (docs/03-design.md mục 3).
- * v3: trên logo có dải trời nhỏ theo giờ; mục đang chọn là khối màu kỹ năng (thanh bên: bóng lệch .slab);
- * trang Hôm nay nền giấy washi. Nhấn mục điều hướng lún 80ms (shell.css).
+ * v3: khối logo có dải trời theo giờ + chuỗi ngày/XP; mục đang chọn là thẻ lún (.press-3d) màu kỹ năng;
+ * Ôn tập có huy hiệu số thẻ đến hạn, Hôm nay có vòng thẻ mới; trang Hôm nay nền giấy washi. Số liệu lấy từ
+ * get_dashboard (use-nav-stats), thiếu thì ẩn. Nhấn mục điều hướng lún 80ms (shell.css).
  */
 export function AppShell({ children }: { children: React.ReactNode }) {
   const pathname = usePathname();
-  const phase = useDayPhase();
-  if (FOCUS_PATHS.includes(pathname)) return <>{children}</>;
+  const focus = FOCUS_PATHS.includes(pathname);
+  const stats = useNavStats(focus);
+  if (focus) return <>{children}</>;
   const settingsActive = isActive(SETTINGS, pathname);
   const home = pathname === "/";
+  const badge = stats ? dueBadgeText(stats.due) : null;
+  const ring = stats ? newRingFraction(stats.newDone, stats.newGoal) : null;
 
   return (
     <>
       <aside className="fixed inset-y-0 left-0 z-20 hidden w-56 flex-col overflow-y-auto px-4 py-6 lg:flex">
-        <SkyStrip phase={phase} className="h-14 rounded-2xl border-2 border-ink" />
-        <div className="mt-3 px-2">
-          <Logo />
-        </div>
-        <nav aria-label="Điều hướng chính" className="mt-6">
-          <ul className="flex list-none flex-col gap-1 p-0">
-            {SIDE_GROUPS.flatMap((group, g) =>
-              group.map((n, i) => {
-                const active = isActive(n, pathname);
-                return (
-                  <li key={n.href} className={g > 0 && i === 0 ? "mt-3 border-t-2 border-hair pt-4" : undefined}>
-                    <Link
-                      href={n.href}
-                      aria-current={active ? "page" : undefined}
-                      className={`nav-press flex min-h-12 items-center gap-3 rounded-full border-2 py-1 pr-4 pl-1.5 text-base ${
-                        active ? `slab ${toneClass[n.tone]} font-bold` : "border-transparent font-medium hover:bg-hair"
-                      }`}
-                    >
-                      <GlyphTile item={n} onTone={active} className="size-9 rounded-full text-[18px]" />
-                      {n.label}
-                    </Link>
-                  </li>
-                );
-              }),
-            )}
-          </ul>
+        <SideBrand stats={stats} />
+        <nav aria-label="Điều hướng chính" className="mt-5">
+          {SIDE_GROUPS.map((group, g) => (
+            <div key={g} className={g > 0 ? "mt-3 border-t-2 border-hair pt-3" : undefined}>
+              {group.heading ? (
+                <p id={`nav-group-${g}`} className="mb-1 px-3 text-[14px] leading-[1.4] font-bold text-ink-2">
+                  {group.heading}
+                </p>
+              ) : null}
+              <ul aria-labelledby={group.heading ? `nav-group-${g}` : undefined} className="m-0 flex list-none flex-col gap-1.5 p-0">
+                {group.items.map((n) => {
+                  const active = isActive(n, pathname);
+                  const isReview = n.href === "/on-tap";
+                  const isHome = n.href === "/";
+                  const showBadge = isReview && badge !== null;
+                  const showRing = isHome && stats !== null && ring !== null;
+                  const descId = showBadge ? "nav-due-desc" : showRing ? "nav-new-desc" : undefined;
+                  return (
+                    <li key={n.href}>
+                      <Link
+                        href={n.href}
+                        aria-current={active ? "page" : undefined}
+                        aria-describedby={descId}
+                        style={active ? ({ "--press-edge": toneEdge[n.tone] } as React.CSSProperties) : undefined}
+                        className={`flex min-h-12 items-center gap-2.5 rounded-2xl border-2 py-1 pr-2 pl-1 text-base whitespace-nowrap ${
+                          active
+                            ? `press-3d border-ink ${toneClass[n.tone]} font-bold`
+                            : "nav-press border-transparent font-medium hover:bg-hair"
+                        }`}
+                      >
+                        <GlyphTile item={n} onTone={active} className="size-9 rounded-full text-[18px]" />
+                        {n.label}
+                        {showBadge ? <DueBadge text={badge} onTone={active} className="ml-auto" /> : null}
+                        {showRing ? <NewRing done={stats.newDone} goal={stats.newGoal} fraction={ring} /> : null}
+                      </Link>
+                      {showBadge ? (
+                        <span id="nav-due-desc" className="sr-only">
+                          {stats?.due} thẻ đến hạn hôm nay
+                        </span>
+                      ) : null}
+                      {showRing ? (
+                        <span id="nav-new-desc" className="sr-only">
+                          Đã học {stats.newDone} trên {stats.newGoal} thẻ mới hôm nay
+                        </span>
+                      ) : null}
+                    </li>
+                  );
+                })}
+              </ul>
+            </div>
+          ))}
         </nav>
       </aside>
 
@@ -148,18 +259,28 @@ export function AppShell({ children }: { children: React.ReactNode }) {
         <ul className="mx-auto flex max-w-[480px] list-none gap-1 px-3 pt-1.5 pb-2">
           {BOTTOM_NAV.map((n) => {
             const active = isActive(n, pathname);
+            const showBadge = n.href === "/on-tap" && badge !== null;
             return (
               <li key={n.href} className="min-w-0 flex-1">
                 <Link
                   href={n.href}
                   aria-current={active ? "page" : undefined}
+                  aria-describedby={showBadge ? "nav-due-desc-m" : undefined}
                   className={`nav-press flex min-h-14 flex-col items-center justify-center gap-0.5 rounded-2xl border-2 px-1 py-1 text-center text-[14px] leading-[1.2] whitespace-nowrap ${
                     active ? `border-ink ${toneClass[n.tone]} font-bold` : "border-transparent font-medium hover:bg-hair"
                   }`}
                 >
-                  <GlyphTile item={n} active={active} onTone={active} className="size-8 rounded-full text-[18px]" />
+                  <span className="relative inline-flex">
+                    <GlyphTile item={n} active={active} onTone={active} className="size-8 rounded-full text-[18px]" />
+                    {showBadge ? <DueBadge text={badge} onTone={active} className="absolute -top-2 -right-4" /> : null}
+                  </span>
                   {n.label}
                 </Link>
+                {showBadge ? (
+                  <span id="nav-due-desc-m" className="sr-only">
+                    {stats?.due} thẻ đến hạn hôm nay
+                  </span>
+                ) : null}
               </li>
             );
           })}
