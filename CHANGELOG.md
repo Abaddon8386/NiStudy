@@ -12,6 +12,19 @@ Mã trong ngoặc là mã commit ngắn. Nguồn: lịch sử commit và nhật 
 
 ### Thêm
 - Lệnh `data:ruby-audit`: đối chiếu cách đọc furigana trong nội dung tự soạn với JMdict và KANJIDIC2 (kể cả biến âm, số đếm); báo cáo ghi ngoài repo. Lần chạy 08/12/2026: 3378 cụm, không có cách đọc sai rõ ràng.
+- Màn "Hôm nay ôn" trước phiên ôn: số thẻ đến hạn và thẻ mới, chia theo loại, vài thẻ mẫu không lộ đáp án, thời gian ước tính; màn hết thẻ gợi ý Đọc, Nghe, Kiểm tra (cea49dc).
+- Chọn giọng đọc: giọng tiếng Nhật có trên thiết bị, 5 kiểu giọng (Tự nhiên, Trẻ con, Dễ thương, Trầm, Chậm rõ, chỉnh cao độ và tốc độ), mỗi nhân vật một giọng ở bài nghe và kaiwa; tùy chọn chỉ lưu trên thiết bị (2c3252b).
+- Giọng nhân vật VOICEVOX (839c8da):
+  - Âm thanh dựng sẵn cho 40 bài nghe và 30 kịch bản kaiwa, 3 dàn giọng (A: 春日部つむぎ + 玄野武宏, mặc định; B: ずんだもん + 青山龍星; C: 冥鳴ひまり + 四国めたん) hoặc giọng của máy.
+  - Ghi nguồn "VOICEVOX:<tên>" dưới trình phát và trên `/nguon-du-lieu`.
+  - File lỗi hoặc mất mạng thì đọc bằng giọng máy; service worker không lưu sẵn các file này.
+  - Lệnh `audio:build` dựng lại câu đã đổi (cần VOICEVOX engine chạy trên máy).
+
+### Thay đổi
+- Giao diện trong app v3 (383fcd0): bầu trời đổi theo giờ (đêm thay cho chế độ tối), "đường đi hôm nay" trên trang chính, nút lún, màn ăn mừng (pháo hoa, trời sao, dấu triện) sau phiên ôn và trắc nghiệm, màu riêng cho từng kỹ năng, sơ đồ mẫu câu ngữ pháp, dấu 合格 ở kết quả thi thử.
+- Thanh bên (a4ba4f1):
+  - Khối logo có chuỗi ngày học và XP hôm nay; số thẻ đến hạn ở mục Ôn tập (cả thanh đáy điện thoại); vòng tiến độ thẻ mới ở Hôm nay; nhóm "Hằng ngày" và "Kỹ năng".
+  - Tab cấp N5/N4 dạng con dấu dùng chung cho Ngữ pháp, Đọc, Nghe, Nói, Kaiwa; đầu trang ghi "N5 · x/y bài".
 
 ---
 

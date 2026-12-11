@@ -81,7 +81,7 @@ Yêu cầu: Node 20.9 trở lên. Không cần cài pnpm toàn cục: dùng core
    corepack pnpm@12.17.0 data:import
    ```
 
-   `data/build/` là bản đã build, chứa toàn bộ nội dung N5–N4 đã duyệt (không còn bản nháp). Nội dung tự soạn nằm trong `data/vi/`; dựng lại bằng `data:build` (cần tải nguồn JMdict, KANJIDIC2, danh sách tanos; xem `scripts/data/` và [data/LICENSE.md](data/LICENSE.md)), kiểm bằng `data:check`.
+   `data/build/` là bản đã build, chứa toàn bộ nội dung N5–N4 đã duyệt (không còn bản nháp). Nội dung tự soạn nằm trong `data/vi/`; dựng lại bằng `data:build` (cần tải nguồn JMdict, KANJIDIC2, danh sách tanos; xem `scripts/data/` và [data/LICENSE.md](data/LICENSE.md)), kiểm bằng `data:check`. Âm thanh giọng nhân vật cho bài Nghe và Kaiwa nằm ở `public/audio/vv/`, dựng lại bằng `audio:build` (cần VOICEVOX engine chạy trên máy); xem `scripts/audio/README.md`.
 
 5. Các lệnh thường dùng:
 
@@ -120,6 +120,7 @@ Yêu cầu: Node 20.9 trở lên. Không cần cài pnpm toàn cục: dùng core
 - Nghĩa tiếng Việt, ngữ pháp, bài đọc, bài nghe, kịch bản kaiwa: do dự án tự soạn, CC BY-SA 4.0.
 - Ảnh và video: theo `public/media/credits.json`.
 - Font Be Vietnam Pro, Noto Sans JP, Klee One: SIL Open Font License 1.1, nạp qua Google Fonts.
+- Giọng nhân vật: dựng bằng phần mềm VOICEVOX (https://voicevox.hiroshiba.jp/) với 6 giọng: VOICEVOX:春日部つむぎ, VOICEVOX:玄野武宏, VOICEVOX:ずんだもん, VOICEVOX:青山龍星, VOICEVOX:冥鳴ひまり, VOICEVOX:四国めたん. Dùng theo điều khoản của từng nhân vật. File âm thanh chỉ dùng trong app, không phát hành lại thành gói.
 - Không dùng đề JLPT thật.
 
 Trang [/nguon-du-lieu](https://nihongo-one-red.vercel.app/nguon-du-lieu) trong ứng dụng cũng ghi các nguồn này.
