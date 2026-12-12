@@ -317,6 +317,60 @@ test.describe("Thi thử", () => {
     await expect(page.getByTestId("mock-clock")).toHaveText(/^(39:5\d|40:00)$/);
   });
 
+  test("phiếu điểm ở 375px: tiêu đề tối đa 2 dòng, không chồng lên con dấu", async ({ page }) => {
+    await page.setViewportSize({ width: 375, height: 812 });
+    await fakeSpeech(page);
+    await mockContent(page);
+    await loginAndWaitHome(page);
+    await startN5(page);
+    expect(await answerSection(page, true)).toBe(12);
+    await page.getByRole("button", { name: "Phần sau" }).click();
+    expect(await answerSection(page, false)).toBe(8);
+    await page.getByRole("button", { name: "Phần sau" }).click();
+    expect(await answerSection(page, true)).toBe(6);
+    await page.getByRole("button", { name: "Phần sau" }).click();
+    expect(await answerSection(page, true)).toBe(6);
+    const dialog = await submit(page);
+    await dialog.getByRole("button", { name: "Nộp bài" }).click();
+    const total = page.getByTestId("mock-total");
+    await expect(total).toHaveText("Đúng 24/32 câu (75%)");
+    await page.screenshot({ path: process.env.MOCK_SHOT_DIR ? `${process.env.MOCK_SHOT_DIR}/pass-375.png` : undefined });
+    const hb = (await total.boundingBox())!;
+    const sb = (await page.getByTestId("mock-stamp").boundingBox())!;
+    const lh = await total.evaluate((el) => parseFloat(getComputedStyle(el).lineHeight));
+    const m = {
+      h: hb.height,
+      lh,
+      overlap: hb.x < sb.x + sb.width && hb.x + hb.width > sb.x && hb.y < sb.y + sb.height && hb.y + hb.height > sb.y,
+    };
+    expect(m.h).toBeLessThanOrEqual(2 * m.lh + 1);
+    expect(m.overlap).toBe(false);
+  });
+
+  test("phiếu điểm ở 375px: dấu がんばれ nằm trên một dòng", async ({ page }) => {
+    await page.setViewportSize({ width: 375, height: 812 });
+    await mockContent(page);
+    await loginAndWaitHome(page);
+    await startN5(page);
+    const dialog = await submit(page);
+    await dialog.getByRole("button", { name: "Nộp bài" }).click();
+    await expect(page.getByTestId("mock-total")).toHaveText("Đúng 0/32 câu (0%)");
+    const glyph = page.locator('[data-testid="mock-stamp"] [data-glyph]');
+    await expect(glyph).toHaveAttribute("data-glyph", "がんばれ");
+    // Một dòng: bề rộng chữ không vượt vùng nội dung của dấu, và không cho xuống dòng.
+    const m = await glyph.evaluate((el) => {
+      const after = getComputedStyle(el, "::after");
+      const cs = getComputedStyle(el);
+      const ctx = document.createElement("canvas").getContext("2d")!;
+      ctx.font = `${after.fontWeight} ${after.fontSize} ${after.fontFamily}`;
+      const text = ctx.measureText(el.getAttribute("data-glyph") ?? "").width;
+      const room = el.clientWidth - parseFloat(cs.paddingLeft) - parseFloat(cs.paddingRight);
+      return { text, room, ws: after.whiteSpace };
+    });
+    expect(m.text).toBeLessThanOrEqual(m.room);
+    expect(m.ws).toBe("nowrap");
+  });
+
   test("nộp khi còn câu chưa làm: hộp xác nhận nêu số câu, câu trống tính sai", async ({ page }) => {
     await mockContent(page);
     await loginAndWaitHome(page);

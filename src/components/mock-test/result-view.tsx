@@ -138,9 +138,9 @@ export function ResultView({
     <main id="noi-dung" tabIndex={-1} className="mx-auto flex w-full max-w-[760px] flex-col gap-6 px-4 pt-4 pb-10 lg:px-0 lg:pt-10">
       <div className="mt-ticket-wrap">
         <div className="mt-ticket relative overflow-hidden rounded-[24px] bg-paper [--stub:96px]">
-          <div className="flex min-h-[136px] flex-col gap-2 p-5 pr-[132px] lg:min-h-[168px] lg:p-7 lg:pr-[168px]">
+          <div className="flex min-h-[136px] flex-col gap-2 p-5 pr-[112px] lg:min-h-[168px] lg:p-7 lg:pr-[168px]">
             <p className="text-[14px] font-bold tracking-wide text-ink-2">PHIẾU ĐIỂM · THI THỬ {test.level}</p>
-            <h1 ref={headRef} tabIndex={-1} className="text-[32px] leading-[1.2] font-extrabold outline-none lg:text-[40px]" data-testid="mock-total">
+            <h1 ref={headRef} tabIndex={-1} className="text-[24px] leading-[1.2] font-extrabold outline-none lg:text-[40px]" data-testid="mock-total">
           Đúng {score.correct}/{score.total} câu ({score.pct}%)
             </h1>
           </div>
@@ -148,8 +148,8 @@ export function ResultView({
             <span
               aria-hidden="true"
               data-glyph={stamp.glyph}
-              className={`mt-stamp font-kanji grid size-[104px] place-items-center rounded-[14px] border-4 text-center leading-[1.05] font-semibold after:content-[attr(data-glyph)] lg:size-[120px] ${
-                stamp.pass ? "border-seal text-[40px] text-seal lg:text-[46px]" : "border-ink-2 px-1 text-[22px] text-ink-2 lg:text-[26px]"
+              className={`mt-stamp font-kanji grid size-[88px] place-items-center rounded-[14px] border-4 text-center leading-[1.05] font-semibold after:content-[attr(data-glyph)] lg:size-[120px] ${
+                stamp.pass ? "border-seal text-[34px] text-seal lg:text-[46px]" : "border-ink-2 px-1 text-[17px] whitespace-nowrap text-ink-2 lg:text-[26px]"
               }`}
             />
           </div>
