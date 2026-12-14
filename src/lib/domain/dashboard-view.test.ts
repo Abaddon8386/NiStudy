@@ -31,9 +31,15 @@ describe("buildDashboardView", () => {
     expect(buildDashboardView({ ...base, medianSeconds: 30 }, "2026-11-19").minutes).toBe(14);
   });
   it("đếm ngược ngày thi", () => {
-    expect(buildDashboardView({ ...base, examDate: "2026-12-19" }, "2026-11-19").exam).toEqual({ kind: "days", days: 30 });
-    expect(buildDashboardView({ ...base, examDate: "2026-11-19" }, "2026-11-19").exam).toEqual({ kind: "today" });
-    expect(buildDashboardView({ ...base, examDate: "2026-11-01" }, "2026-11-19").exam).toEqual({ kind: "past" });
+    const noon = new Date(2026, 10, 19, 12);
+    expect(buildDashboardView({ ...base, examDate: "2026-12-19" }, "2026-11-19", noon).exam).toEqual({ kind: "days", days: 30 });
+    expect(buildDashboardView({ ...base, examDate: "2026-11-19" }, "2026-11-19", noon).exam).toEqual({ kind: "today" });
+    expect(buildDashboardView({ ...base, examDate: "2026-11-01" }, "2026-11-19", noon).exam).toEqual({ kind: "past" });
+  });
+  it("01:00 sáng ngày thi (ngày học còn là hôm trước) vẫn là 'Hôm nay thi'", () => {
+    const oneAm = new Date(2026, 11, 19, 1, 0); // ngày học = 2026-12-18
+    expect(buildDashboardView({ ...base, examDate: "2026-12-19" }, "2026-12-18", oneAm).exam).toEqual({ kind: "today" });
+    expect(buildDashboardView({ ...base, examDate: "2026-12-20" }, "2026-12-18", oneAm).exam).toEqual({ kind: "days", days: 1 });
   });
 });
 

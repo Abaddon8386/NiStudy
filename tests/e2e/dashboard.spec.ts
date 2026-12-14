@@ -8,6 +8,14 @@ function dayOffset(n: number) {
   return studyDate(new Date(Date.now() + n * 86_400_000), tz);
 }
 
+// Ngày thi tính theo ngày lịch địa phương (không theo mốc 04:00 của ngày học).
+function calendarOffset(n: number) {
+  const d = new Date();
+  d.setDate(d.getDate() + n);
+  const p = (x: number) => String(x).padStart(2, "0");
+  return `${d.getFullYear()}-${p(d.getMonth() + 1)}-${p(d.getDate())}`;
+}
+
 // 12 ngày học trong 35 ngày gần nhất, tính cả hôm nay (tăng dần như RPC).
 const studied = [0, 1, 2, 3, 4, 5, 8, 9, 13, 20, 27, 34].map((n) => dayOffset(-n)).reverse();
 
@@ -117,19 +125,19 @@ test.describe("trang chính", () => {
   });
 
   test("ngày thi: Thi JLPT N4 còn 30 ngày", async ({ page }) => {
-    await open(page, { ...base, exam_date: dayOffset(30) });
+    await open(page, { ...base, exam_date: calendarOffset(30) });
     const exam = page.getByRole("region", { name: "Thi JLPT N4 còn" });
     await expect(exam).toContainText("30");
     await expect(exam).toContainText("ngày");
   });
 
   test("ngày thi: hôm nay thi", async ({ page }) => {
-    await open(page, { ...base, exam_date: dayOffset(0) });
+    await open(page, { ...base, exam_date: calendarOffset(0) });
     await expect(page.getByRole("region", { name: "Thi JLPT N4" })).toContainText("Hôm nay thi");
   });
 
   test("ngày thi: quá hạn mời đặt lại, liên kết tới cài đặt", async ({ page }) => {
-    await open(page, { ...base, exam_date: dayOffset(-10) });
+    await open(page, { ...base, exam_date: calendarOffset(-10) });
     const link = page.getByRole("region", { name: "Thi JLPT N4" }).getByRole("link");
     await expect(link).toHaveAttribute("href", "/cai-dat");
   });
@@ -176,7 +184,7 @@ test.describe("trang chính", () => {
   });
 
   const states = [
-    ["thường", { ...base, exam_date: dayOffset(30) }],
+    ["thường", { ...base, exam_date: calendarOffset(30) }],
     ["đã xong", { ...base, due_count: 0, new_done_today: 10 }],
   ] as const;
 
@@ -193,7 +201,7 @@ test.describe("trang chính", () => {
   for (const width of [1280, 1440]) {
     test(`không tràn ngang ở ${width}px`, async ({ page }) => {
       await page.setViewportSize({ width, height: 900 });
-      await open(page, { ...base, exam_date: dayOffset(30) });
+      await open(page, { ...base, exam_date: calendarOffset(30) });
       await expect(grid(page)).toBeVisible();
       expect(await overflow(page)).toBeLessThanOrEqual(0);
     });
@@ -204,7 +212,7 @@ test.describe("trang chính (điện thoại 375px)", () => {
   test.use({ viewport: { width: 375, height: 812 } });
 
   const states = [
-    ["thường", { ...base, exam_date: dayOffset(30) }],
+    ["thường", { ...base, exam_date: calendarOffset(30) }],
     ["đã xong", { ...base, due_count: 0, new_done_today: 10 }],
   ] as const;
 

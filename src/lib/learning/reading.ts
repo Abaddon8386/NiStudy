@@ -1,6 +1,7 @@
 import { studyDate } from "@/lib/domain/study-day";
 import { createClient } from "@/lib/supabase/client";
 import { deviceTimeZone } from "./api";
+import { fetchAllPages } from "./fetch-all";
 
 export type ReadingLevel = "N5" | "N4";
 /** Bài đọc hay bài nghe (cùng bảng `reading_passages`, giai đoạn F). */
@@ -152,10 +153,14 @@ export async function getReading(id: string): Promise<ReadingPassage | null> {
 
 /** Điểm tốt nhất và ngày làm gần nhất của người dùng cho từng bài (RLS chỉ trả hàng của chính họ). */
 export async function myReadingResults(): Promise<Map<string, ReadingResult>> {
-  const { data, error } = await createClient().from("reading_attempts").select("passage_id,study_date,correct,total");
-  if (error) throw new Error(error.message);
+  type Row = { passage_id: string; study_date: string; correct: number; total: number };
+  const db = createClient();
+  // Phân trang (PostgREST cắt ở 1000 hàng); thứ tự cố định để các trang không chồng/hụt.
+  const rows = await fetchAllPages<Row>((a, b) =>
+    db.from("reading_attempts").select("passage_id,study_date,correct,total").order("passage_id").order("study_date").range(a, b),
+  );
   const out = new Map<string, ReadingResult>();
-  for (const r of (data ?? []) as { passage_id: string; study_date: string; correct: number; total: number }[]) {
+  for (const r of rows) {
     const prev = out.get(r.passage_id);
     out.set(r.passage_id, {
       best: Math.max(prev?.best ?? 0, r.correct),

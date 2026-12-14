@@ -3,6 +3,7 @@
 import Link from "next/link";
 import type { CSSProperties, ReactNode } from "react";
 import { useCallback, useEffect, useRef, useState } from "react";
+import { useCurrentUserId } from "@/components/auth/current-user";
 import { SkyScene, skyBase } from "@/components/sky/SkyScene";
 import { phaseIsDark } from "@/components/sky/day-phase";
 import { useDayPhase } from "@/components/sky/use-day-phase";
@@ -38,21 +39,21 @@ interface Loaded {
   fresh: boolean;
 }
 
-const STAMP_KEY = "nihongo:home-stamped";
+const STAMP_KEY_PREFIX = "nihongo:home-stamped:";
 const nf = new Intl.NumberFormat("vi-VN");
 // Độ nghiêng của từng dấu triện (cố định theo vị trí để không nhảy giữa các lần vẽ).
 const ROTS = [-8, 5, -3, 9, -6, 2, 7, -10, 4, -2, 8, -5, 3, -9, 6, -4, 10, -1];
 
-function readStamped(): string | null {
+function readStamped(userId: string): string | null {
   try {
-    return localStorage.getItem(STAMP_KEY);
+    return localStorage.getItem(`${STAMP_KEY_PREFIX}${userId}`);
   } catch {
     return null;
   }
 }
-function writeStamped(today: string) {
+function writeStamped(userId: string, today: string) {
   try {
-    localStorage.setItem(STAMP_KEY, today);
+    localStorage.setItem(`${STAMP_KEY_PREFIX}${userId}`, today);
   } catch {
     /* không lưu được thì lần sau đóng lại, không sao */
   }
@@ -397,6 +398,7 @@ export function Dashboard() {
   const [failed, setFailed] = useState(false);
   const [reloadKey, setReloadKey] = useState(0);
   const pending = usePendingCount();
+  const userId = useCurrentUserId();
   const phase = useDayPhase();
   const dark = phaseIsDark(phase);
   const seq = useRef(0);
@@ -421,8 +423,9 @@ export function Dashboard() {
       if (id !== seq.current) return;
       if (r.ok) {
         hasData.current = true;
-        const fresh = shouldStamp(r.data.studiedToday, r.today, readStamped());
-        if (fresh) writeStamped(r.today);
+        // Không biết người dùng thì không đóng dấu (khóa gắn userId, tránh người khác trên cùng máy thấy dấu của nhau).
+        const fresh = userId ? shouldStamp(r.data.studiedToday, r.today, readStamped(userId)) : false;
+        if (fresh && userId) writeStamped(userId, r.today);
         setLoaded((prev) => ({
           data: r.data,
           today: r.today,
@@ -434,7 +437,7 @@ export function Dashboard() {
         setFailed(true);
       }
     });
-  }, [pending, reloadKey]);
+  }, [pending, reloadKey, userId]);
 
   const view = loaded ? buildDashboardView(loaded.data, loaded.today) : null;
   const d = loaded?.data;

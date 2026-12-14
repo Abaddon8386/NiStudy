@@ -31,7 +31,14 @@ export interface DashboardView {
   exam: ExamCountdown;
 }
 
-export function buildDashboardView(d: DashboardData, today: string): DashboardView {
+/** Ngày lịch địa phương "YYYY-MM-DD" (không dùng mốc 04:00 của ngày học: ngày thi tính theo lịch). */
+function calendarDate(now: Date): string {
+  const p = (n: number, w = 2) => String(n).padStart(w, "0");
+  return `${p(now.getFullYear(), 4)}-${p(now.getMonth() + 1)}-${p(now.getDate())}`;
+}
+
+/** `today` = ngày học (mốc 04:00); đếm ngược ngày thi dùng ngày lịch địa phương của `now`. */
+export function buildDashboardView(d: DashboardData, today: string, now: Date = new Date()): DashboardView {
   const dueToday = Math.max(0, Math.min(d.dueCount, d.reviewLimit));
   const newRemaining = Math.max(0, d.newPerDay - d.newDoneToday);
   const total = dueToday + newRemaining;
@@ -47,7 +54,7 @@ export function buildDashboardView(d: DashboardData, today: string): DashboardVi
       goal,
       pct: goal > 0 ? Math.min(100, Math.round((d.newDoneToday / goal) * 100)) : 0,
     },
-    exam: examCountdown(d.examDate, today),
+    exam: examCountdown(d.examDate, calendarDate(now)),
   };
 }
 

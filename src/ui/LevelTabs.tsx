@@ -1,7 +1,12 @@
 "use client";
 
+import { useRef } from "react";
 import { LESSON_LEVELS, levelTabCaption, type LessonLevel } from "./level-tabs-model";
 import { skillById, toneClass, toneEdge, type SkillId } from "./skills";
+
+/** Id tab/panel để `aria-controls` ↔ `aria-labelledby` khớp nhau (mỗi trang chỉ có một bộ tab cấp). */
+export const LEVEL_PANEL_ID = "level-panel";
+export const levelTabId = (l: LessonLevel) => `level-tab-${l}`;
 
 /**
  * Tab cấp N5/N4 dùng chung cho Ngữ pháp, Đọc, Nghe, Nói, Kaiwa. Mỗi tab là một con dấu: tên cấp to đậm trong khung
@@ -21,17 +26,36 @@ export function LevelTabs({
   done: number | null;
 }) {
   const tone = skillById(skill).tone;
+  const refs = useRef<Partial<Record<LessonLevel, HTMLButtonElement | null>>>({});
+  // Mẫu WAI-ARIA tabs: ←/→ vòng quanh, Home/End nhảy đầu/cuối; chuyển tab đồng thời kích hoạt (panel đổi theo).
+  const onKeyDown = (e: React.KeyboardEvent) => {
+    const i = LESSON_LEVELS.indexOf(level);
+    const n = LESSON_LEVELS.length;
+    const next =
+      e.key === "ArrowRight" ? (i + 1) % n : e.key === "ArrowLeft" ? (i - 1 + n) % n : e.key === "Home" ? 0 : e.key === "End" ? n - 1 : -1;
+    if (next < 0) return;
+    e.preventDefault();
+    const l = LESSON_LEVELS[next];
+    onLevel(l);
+    refs.current[l]?.focus();
+  };
   return (
-    <div role="tablist" aria-label="Cấp độ" className="mt-5 mb-1.5 flex gap-3 lg:max-w-[460px]">
+    <div role="tablist" aria-label="Cấp độ" onKeyDown={onKeyDown} className="mt-5 mb-1.5 flex gap-3 lg:max-w-[460px]">
       {LESSON_LEVELS.map((l) => {
         const active = l === level;
         const caption = levelTabCaption(l, counts?.[l], active ? done : null);
         return (
           <button
             key={l}
+            ref={(el) => {
+              refs.current[l] = el;
+            }}
+            id={levelTabId(l)}
             role="tab"
             type="button"
             aria-selected={active}
+            aria-controls={LEVEL_PANEL_ID}
+            tabIndex={active ? 0 : -1}
             onClick={() => onLevel(l)}
             style={active ? ({ "--press-edge": toneEdge[tone] } as React.CSSProperties) : undefined}
             className={`min-h-11 flex-1 rounded-[20px] border-2 border-ink p-1 text-center ${

@@ -17,6 +17,12 @@ describe("planConfirm", () => {
   it("token_hash + type recovery -> /dat-lai-mat-khau", () => {
     expect(plan("token_hash=h&type=recovery")).toMatchObject({ kind: "verify_otp", target: "/dat-lai-mat-khau" });
   });
+  it("type trùng thuộc tính Object.prototype không được coi là hợp lệ", () => {
+    for (const t of ["constructor", "__proto__", "toString", "hasOwnProperty"]) {
+      expect(plan(`token_hash=h&type=${t}`)).toEqual({ kind: "fail", onFail: CONFIRM_EMAIL_FAILED });
+    }
+    expect(plan("token_hash=h&type=constructor&code=abc")).toMatchObject({ kind: "exchange_code" });
+  });
   it("code mặc định -> exchange tới /khoi-dau", () => {
     expect(plan("code=abc")).toEqual({ kind: "exchange_code", code: "abc", target: "/khoi-dau", onFail: CONFIRM_EMAIL_FAILED });
   });

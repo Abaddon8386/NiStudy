@@ -3,7 +3,7 @@
 import type { ReactNode } from "react";
 import { Button } from "./Button";
 import { LessonHero } from "./LessonHero";
-import { LevelTabs } from "./LevelTabs";
+import { LEVEL_PANEL_ID, LevelTabs, levelTabId } from "./LevelTabs";
 import { Notice } from "./Notice";
 import type { LessonLevel } from "./level-tabs-model";
 import type { SkillId } from "./skills";
@@ -56,7 +56,7 @@ export function LessonList({
 
       <LevelTabs skill={skill} level={level} onLevel={onLevel} counts={counts} done={progress?.done ?? null} />
 
-      <div role="tabpanel" aria-label={panelLabel} className="mt-5">
+      <div role="tabpanel" id={LEVEL_PANEL_ID} aria-labelledby={levelTabId(level)} aria-label={panelLabel} className="mt-5">
         {status === "error" ? (
           <div>
             <Notice tone="error">{failText}</Notice>

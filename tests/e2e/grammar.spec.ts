@@ -370,3 +370,38 @@ test("hồ sơ cấp N4: tab N4 được chọn sẵn khi có điểm N4", async
   await expect(page.getByRole("tab", { name: /N4/ })).toHaveAttribute("aria-selected", "true");
   await expect(page.getByRole("tabpanel").getByRole("listitem")).toHaveCount(2);
 });
+
+test("tab cấp độ theo mẫu WAI-ARIA: roving tabindex, ←/→/Home/End, aria-controls ↔ tabpanel", async ({ page }) => {
+  await mockGrammar(page);
+  await loginAndWaitHome(page);
+  await page.goto("/ngu-phap");
+  const n5 = page.getByRole("tab", { name: /N5/ });
+  const n4 = page.getByRole("tab", { name: /N4/ });
+  await expect(page.getByRole("tabpanel").getByRole("listitem")).toHaveCount(3);
+
+  await expect(n5).toHaveAttribute("tabindex", "0");
+  await expect(n4).toHaveAttribute("tabindex", "-1");
+  const panel = page.getByRole("tabpanel");
+  const panelId = await panel.getAttribute("id");
+  expect(panelId).toBeTruthy();
+  await expect(n5).toHaveAttribute("aria-controls", panelId!);
+  await expect(panel).toHaveAttribute("aria-labelledby", (await n5.getAttribute("id"))!);
+
+  await n5.focus();
+  await page.keyboard.press("ArrowRight");
+  await expect(n4).toHaveAttribute("aria-selected", "true");
+  await expect(n4).toBeFocused();
+  await expect(n4).toHaveAttribute("tabindex", "0");
+  await expect(n5).toHaveAttribute("tabindex", "-1");
+  await expect(panel).toHaveAttribute("aria-labelledby", (await n4.getAttribute("id"))!);
+  await page.keyboard.press("ArrowRight"); // vòng về N5
+  await expect(n5).toBeFocused();
+  await expect(n5).toHaveAttribute("aria-selected", "true");
+  await page.keyboard.press("End");
+  await expect(n4).toBeFocused();
+  await page.keyboard.press("Home");
+  await expect(n5).toBeFocused();
+  await page.keyboard.press("ArrowLeft");
+  await expect(n4).toHaveAttribute("aria-selected", "true");
+  await axe(page);
+});

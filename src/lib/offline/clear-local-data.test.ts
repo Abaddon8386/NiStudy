@@ -79,12 +79,15 @@ describe("clearLocalData: localStorage", () => {
       "nihongo:listening-speed",
       "nihongo:listening-transcript",
       "nihongo:quiz-mode",
-      "nihongo:home-stamped",
     ];
     for (const k of device) s.setItem(k, "1");
+    s.setItem("nihongo:home-stamped:a", "2026-12-01");
+    s.setItem("nihongo:home-stamped:b", "2026-12-01");
     await clearLocalData("a");
     s.m.delete(`${KAIWA_DONE_PREFIX}b`);
     s.m.delete(`${ONBOARDED_MARK_PREFIX}b`);
+    expect(s.m.has("nihongo:home-stamped:a")).toBe(false);
+    s.m.delete("nihongo:home-stamped:b");
     expect([...s.m.keys()].sort()).toEqual([...device].sort());
   });
 });

@@ -53,7 +53,7 @@ export function planConfirm(params: URLSearchParams): ConfirmPlan {
   if (params.has("error") || params.has("error_code")) return { kind: "fail", onFail };
 
   const tokenHash = params.get("token_hash");
-  const otpTarget = type ? OTP_TARGETS[type] : undefined;
+  const otpTarget = type && Object.hasOwn(OTP_TARGETS, type) ? OTP_TARGETS[type] : undefined;
   if (tokenHash && type && otpTarget) {
     return { kind: "verify_otp", tokenHash, type, target: otpTarget, onFail };
   }
