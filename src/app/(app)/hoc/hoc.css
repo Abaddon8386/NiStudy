@@ -71,8 +71,8 @@
   }
   .emaki-b .emaki-art {
     width: 100%;
-    -webkit-mask-image: linear-gradient(to bottom, #000 45%, transparent 78%);
-    mask-image: linear-gradient(to bottom, #000 45%, transparent 78%);
+    -webkit-mask-image: linear-gradient(to bottom, #000 56%, transparent 74%);
+    mask-image: linear-gradient(to bottom, #000 56%, transparent 74%);
   }
   .emaki-b .emaki-tile > span:not([aria-hidden]) {
     max-width: 100%;

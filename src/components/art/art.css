@@ -18,26 +18,26 @@
   }
   /* Mờ dần vào nền khối màu: trái (máy tính, tranh nằm bên phải chữ) hoặc đáy (điện thoại, dải phía trên). */
   .art-fade-l {
-    -webkit-mask-image: linear-gradient(to right, transparent 0, #000 42%);
-    mask-image: linear-gradient(to right, transparent 0, #000 42%);
+    -webkit-mask-image: linear-gradient(to right, transparent 0, #000 16%);
+    mask-image: linear-gradient(to right, transparent 0, #000 16%);
   }
   .art-fade-b {
-    -webkit-mask-image: linear-gradient(to bottom, #000 72%, transparent 100%);
-    mask-image: linear-gradient(to bottom, #000 72%, transparent 100%);
+    -webkit-mask-image: linear-gradient(to bottom, #000 84%, transparent 100%);
+    mask-image: linear-gradient(to bottom, #000 84%, transparent 100%);
   }
   .art-fade-t {
-    -webkit-mask-image: linear-gradient(to top, #000 55%, transparent 100%);
-    mask-image: linear-gradient(to top, #000 55%, transparent 100%);
+    -webkit-mask-image: linear-gradient(to top, #000 84%, transparent 100%);
+    mask-image: linear-gradient(to top, #000 84%, transparent 100%);
   }
   /* Hero: dải trên (mờ đáy) ở điện thoại, nửa phải (mờ trái) từ 1024px. */
   .art-fade-hero {
-    -webkit-mask-image: linear-gradient(to bottom, #000 62%, transparent 100%);
-    mask-image: linear-gradient(to bottom, #000 62%, transparent 100%);
+    -webkit-mask-image: linear-gradient(to bottom, #000 82%, transparent 100%);
+    mask-image: linear-gradient(to bottom, #000 82%, transparent 100%);
   }
   @media (min-width: 1024px) {
     .art-fade-hero {
-      -webkit-mask-image: linear-gradient(to right, transparent 0, #000 42%);
-      mask-image: linear-gradient(to right, transparent 0, #000 42%);
+      -webkit-mask-image: linear-gradient(to right, transparent 0, #000 16%);
+      mask-image: linear-gradient(to right, transparent 0, #000 16%);
     }
   }
 
