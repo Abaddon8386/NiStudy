@@ -14,6 +14,7 @@ import { useCurrentUserId } from "@/components/auth/current-user";
 import { dismissRejected, getOutbox, settleOutboxBeforeLoad, useOutboxFailing, usePendingCount, useRejectedCount, useUnpersistedCount } from "@/lib/learning/outbox";
 import { deleteSnapshot, loadSnapshot, saveSnapshot } from "@/lib/offline/db";
 import { useOnline } from "@/lib/offline/network-status";
+import { ExitLink } from "@/ui/ExitLink";
 import { NoVoiceHint } from "@/ui/NoVoiceHint";
 import { speak, speechTextForCard, useAutoSpeak, useJapaneseVoice } from "@/lib/speech";
 import { CardBack, CardFront, mainText } from "./card-faces";
@@ -27,6 +28,9 @@ import { ReviewEmpty } from "./review-empty";
 import { ReviewStart } from "./review-start";
 import { summarizeStart } from "./start-summary";
 import { RatingButton } from "@/ui/RatingButton";
+import { Button } from "@/ui/Button";
+import { EmptyState } from "@/ui/EmptyState";
+import { loadDashboard } from "@/lib/learning/dashboard";
 
 const RATING_LABELS: { rating: FsrsRating; label: string }[] = [
   { rating: 1, label: "Quên" },
@@ -308,7 +312,23 @@ export function ReviewSession() {
 
   const summary = useMemo(() => (session ? summarize(session.results) : null), [session]);
   const introCards = load.kind === "intro" ? load.session.cards : null;
-  const startSummary = useMemo(() => (introCards ? summarizeStart(introCards) : null), [introCards]);
+  // Trung vị giây/thẻ 7 ngày từ get_dashboard (đã có sẵn), tải nền khi ở màn bắt đầu; chưa có thì dùng mặc định.
+  const [medianSeconds, setMedianSeconds] = useState<number | null>(null);
+  const inIntro = load.kind === "intro";
+  useEffect(() => {
+    if (!inIntro) return;
+    let cancelled = false;
+    void loadDashboard().then((r) => {
+      if (!cancelled && r.ok) setMedianSeconds(r.data.medianSeconds);
+    });
+    return () => {
+      cancelled = true;
+    };
+  }, [inIntro]);
+  const startSummary = useMemo(
+    () => (introCards ? summarizeStart(introCards, medianSeconds) : null),
+    [introCards, medianSeconds],
+  );
 
   if (load.kind === "loading") {
     return (
@@ -346,18 +366,22 @@ export function ReviewSession() {
     return (
       <Page>
         <h1 className="sr-only">Phiên ôn</h1>
-        <div className="my-auto text-center">
-          <p role="alert" className="text-[20px] leading-snug">
-            Chưa tải được thẻ hôm nay.
-          </p>
-          <button type="button" onClick={() => void start()} className={`mt-4 ${primaryBtn}`}>
-            Thử lại
-          </button>
-          <p className="mt-4">
-            <Link href="/" className="inline-flex min-h-11 items-center text-base underline underline-offset-4">
-              Về trang chính
-            </Link>
-          </p>
+        <div className="my-auto" role="alert">
+          <EmptyState
+            scene="on-tap"
+            title="Chưa tải được thẻ hôm nay."
+            body="Có thể do mạng chập chờn. Bạn thử lại nhé."
+            action={
+              <div className="flex flex-wrap gap-3">
+                <Button variant="lift" size="lg" onClick={() => void start()}>
+                  Thử lại
+                </Button>
+                <Button href="/" variant="secondary" size="lg">
+                  Về trang chính
+                </Button>
+              </div>
+            }
+          />
         </div>
       </Page>
     );
@@ -401,9 +425,7 @@ export function ReviewSession() {
       ) : null}
       <RejectedNotice count={rejected} onDismiss={dismissRejected} className="mb-2" />
       <header className="flex items-center gap-3">
-        <Link href="/" className="inline-flex min-h-11 min-w-11 items-center rounded-full px-2 text-base font-medium">
-          Thoát
-        </Link>
+        <ExitLink compact />
         <div
           role="progressbar"
           aria-label="Tiến độ phiên ôn"
@@ -508,7 +530,7 @@ export function ReviewSession() {
           </div>
         ) : null}
       </div>
-      <p className="mt-3 hidden text-center text-[14px] text-ink-2 md:block" data-testid="shortcut-hint">
+      <p className="mt-3 hidden text-center text-[14px] text-ink-2 [@media(min-width:768px)_and_(hover:hover)_and_(pointer:fine)]:block" data-testid="shortcut-hint">
         Phím tắt: <kbd className="font-sans font-bold">Space</kbd> lật thẻ · <kbd className="font-sans font-bold">1</kbd>{" "}
         Quên · <kbd className="font-sans font-bold">2</kbd> Khó nhớ · <kbd className="font-sans font-bold">3</kbd> Nhớ ·{" "}
         <kbd className="font-sans font-bold">4</kbd> Dễ

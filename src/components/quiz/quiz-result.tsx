@@ -1,3 +1,4 @@
+import { useState } from "react";
 import type { QuizScore } from "@/lib/domain/quiz";
 import { Button } from "@/ui/Button";
 import { Card } from "@/ui/Card";
@@ -9,6 +10,9 @@ import { Hanko } from "@/components/celebrate/Hanko";
 import { NightSky } from "@/components/celebrate/NightSky";
 import { isCelebrationScore } from "@/components/celebrate/geometry";
 import "@/components/review/review-v3.css";
+
+/** Số câu sai hiện sẵn; còn lại gập sau nút "Xem thêm". */
+const WRONG_SHOWN = 5;
 
 export type SaveState = "saving" | "saved" | "failed";
 
@@ -24,6 +28,9 @@ export function QuizResult({
   onRetry: () => void;
   onAgain: () => void;
 }) {
+  const [showAll, setShowAll] = useState(false);
+  const hidden = showAll ? 0 : Math.max(0, score.wrong.length - WRONG_SHOWN);
+  const shownWrong = hidden > 0 ? score.wrong.slice(0, WRONG_SHOWN) : score.wrong;
   const perfect = score.total > 0 && score.correct === score.total;
   const great = isCelebrationScore(score.correct, score.total);
   const body = (
@@ -76,7 +83,7 @@ export function QuizResult({
             Câu cần xem lại
           </h2>
           <ul className="mt-3 flex list-none flex-col gap-3 p-0" data-testid="wrong-list">
-            {score.wrong.map(({ question: q, chosen }, i) => (
+            {shownWrong.map(({ question: q, chosen }, i) => (
               <Reveal as="li" index={i} key={q.cardId}>
                 <Card tone="sand">
                   <p lang={q.promptIsJapanese ? "ja" : undefined} className="text-[24px] leading-snug font-bold">
@@ -105,6 +112,11 @@ export function QuizResult({
               </Reveal>
             ))}
           </ul>
+          {hidden > 0 ? (
+            <Button variant="secondary" size="md" className="mt-3 w-full" data-testid="wrong-more" onClick={() => setShowAll(true)}>
+              Xem thêm {hidden} câu
+            </Button>
+          ) : null}
         </section>
       ) : (
         <p className="mt-5 text-[20px] leading-snug">Bạn trả lời đúng cả {score.total} câu.</p>

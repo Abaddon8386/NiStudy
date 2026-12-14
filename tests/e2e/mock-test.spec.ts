@@ -229,6 +229,22 @@ test.describe("Thi thử", () => {
     expect(await page.getByTestId("mock-question").count()).toBe(3);
   });
 
+  test("đang làm bài ở 1440px: ẩn thanh bên và thanh đáy; ở 375px ẩn thanh đáy; phiếu dự thi vẫn có thanh bên", async ({ page }) => {
+    await fakeSpeech(page);
+    await mockContent(page);
+    await page.setViewportSize({ width: 1440, height: 900 });
+    await loginAndWaitHome(page);
+    await page.goto("/thi-thu");
+    await expect(page.locator("[data-app-side]")).toBeVisible();
+    await page.getByRole("button", { name: "Bắt đầu" }).click();
+    await expect(page.getByRole("heading", { level: 1, name: /Phần 1\/4/ })).toBeVisible();
+    await expect(page.locator("[data-app-side]")).toBeHidden();
+    await expect(page.locator("[data-app-bottom-nav]")).toBeHidden();
+    expect(await page.locator("[data-app-pad]").evaluate((el) => parseFloat(getComputedStyle(el).paddingLeft))).toBe(0);
+    await page.setViewportSize({ width: 375, height: 812 });
+    await expect(page.locator("[data-app-bottom-nav]")).toBeHidden();
+  });
+
   test("làm hết 4 phần, nộp có hộp xác nhận, kết quả theo phần, xem lại, không hiện đúng/sai khi làm", async ({ page }) => {
     await fakeSpeech(page);
     await mockContent(page);
@@ -608,7 +624,7 @@ test("thi thử, phần Nghe dùng file giọng nhân vật: giữ giới hạn 
   await startN5(page);
   await goSection(page, /Phần 4: Nghe/);
   const player = page.getByTestId("mock-listening").first();
-  await expect(player.getByTestId("voice-credit")).toHaveText("Giọng: VOICEVOX:春日部つむぎ, VOICEVOX:玄野武宏");
+  await expect(player.getByTestId("voice-credit")).toHaveText("Giọng: VOICEVOX:春日部つむぎ · VOICEVOX:玄野武宏");
   await expect(player.getByTestId("plays-left")).toHaveText("Còn 2/2 lần nghe");
   await player.getByRole("button", { name: /Phát hội thoại/ }).click();
   await expect(player.getByTestId("plays-left")).toHaveText("Còn 1/2 lần nghe");

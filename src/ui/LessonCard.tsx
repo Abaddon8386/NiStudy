@@ -63,10 +63,8 @@ export function LessonCard({
             <span className="mt-2 flex flex-wrap items-center gap-x-3 gap-y-1.5 text-[14px] leading-[1.4] text-ink-2">
               {meta}
               {done ? (
-                <span className="inline-flex items-center gap-1 rounded-lg bg-marker px-2 py-0.5 font-bold text-ink">
-                  <span aria-hidden="true">✓</span>
-                  {done}
-                </span>
+                // Dấu 済 đã báo "xong"; chữ chỉ hiện khi mang thêm thông tin (điểm, số câu), còn lại để trình đọc màn hình.
+                <span className={/\d/.test(done) ? "rounded-lg bg-marker px-2 py-0.5 font-bold text-ink" : "sr-only"}>{done}</span>
               ) : null}
             </span>
           ) : null}

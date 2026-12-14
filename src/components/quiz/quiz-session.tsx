@@ -11,6 +11,7 @@ import { Button } from "@/ui/Button";
 import { LessonHero } from "@/ui/LessonHero";
 import { buttonClasses } from "@/ui/button-styles";
 import { EmptyState } from "@/ui/EmptyState";
+import { ExitLink } from "@/ui/ExitLink";
 import { Notice } from "@/ui/Notice";
 import { skillById, toneClass } from "@/ui/skills";
 import { QuizResult, type SaveState } from "./quiz-result";
@@ -262,9 +263,7 @@ export function QuizSession() {
     return (
       <main id="noi-dung" tabIndex={-1} className={`${shell} lg:max-w-[760px]`}>
         <header>
-          <Link href="/" className="inline-flex min-h-11 min-w-11 items-center rounded-full px-2 text-base font-medium">
-            Thoát
-          </Link>
+          <ExitLink />
         </header>
         <div className="my-auto flex flex-col gap-5 py-4">
           <LessonHero skill="trac-nghiem" size="list" title="Trắc nghiệm" subtitle="10 câu nhanh, mỗi câu đúng +1 XP." />
@@ -422,9 +421,7 @@ export function QuizSession() {
       <main id="noi-dung" tabIndex={-1} className={shell}>
       <h1 className="sr-only">Trắc nghiệm</h1>
       <header className="flex items-center gap-3">
-        <Link href="/" className="inline-flex min-h-11 min-w-11 items-center rounded-full px-2 text-base font-medium">
-          Thoát
-        </Link>
+        <ExitLink compact />
         <div
           role="progressbar"
           aria-label="Tiến độ trắc nghiệm"
@@ -573,7 +570,7 @@ export function QuizSession() {
           </button>
         ) : null}
       </div>
-      <p className="mt-2 hidden text-center text-[14px] text-ink-2 md:block" data-testid="shortcut-hint">
+      <p className="mt-2 hidden text-center text-[14px] text-ink-2 [@media(min-width:768px)_and_(hover:hover)_and_(pointer:fine)]:block" data-testid="shortcut-hint">
         Phím tắt: <kbd className="font-sans font-bold">1</kbd> đến <kbd className="font-sans font-bold">4</kbd> chọn ·{" "}
         <kbd className="font-sans font-bold">Enter</kbd> câu tiếp
         {listen ? (

@@ -1,6 +1,5 @@
 "use client";
 
-import Link from "next/link";
 import { useEffect, useMemo, useRef, useState } from "react";
 import { FURIGANA_KEY, readFlag, writeFlag } from "@/components/reading/flags";
 import {
@@ -15,6 +14,7 @@ import {
   type MockTest,
 } from "@/lib/mock-test";
 import { Button } from "@/ui/Button";
+import { ExitLink } from "@/ui/ExitLink";
 import { Dialog } from "@/ui/Dialog";
 import { Ruby } from "@/ui/Ruby";
 import { ToggleChip } from "@/ui/ToggleChip";
@@ -165,9 +165,7 @@ export function TestView({
       <header className="sticky top-0 z-10 -mx-4 bg-ground px-4 pt-3 pb-3 shadow-[0_2px_0_0_var(--color-ink)] lg:mx-0 lg:px-0">
         <div className="flex items-center justify-between gap-3">
           <div className="flex min-w-0 items-center gap-1">
-            <Link href="/trac-nghiem" className="inline-flex min-h-11 items-center rounded-full px-2 text-base font-medium underline underline-offset-4">
-              Thoát
-            </Link>
+            <ExitLink href="/trac-nghiem" compact />
             <p className="text-base font-bold">Thi thử {test.level}</p>
           </div>
           <p

@@ -140,6 +140,7 @@ test.describe("phát âm tiếng Nhật (FR-C1, FR-C2)", () => {
     await mockLoggedInBackend(page);
     await loginAndWaitHome(page);
     await page.goto("/cai-dat");
+    await page.getByRole("button", { name: "Tùy chỉnh giọng máy" }).click();
     await expect(page.getByTestId("voice-status")).toContainText("Kyoko giả");
     await page.getByRole("button", { name: "Nghe thử giọng Kyoko giả" }).click();
     expect(await spoken(page)).toEqual(["ja-JP|こんにちは、いっしょに べんきょうしましょう"]);

@@ -16,7 +16,7 @@ export interface StartSummary {
   kinds: { kind: CardKind; count: number }[];
   /** Mặt trước của vài thẻ đầu (chữ/tên mẫu câu), không lộ nghĩa hay cách đọc. */
   samples: { id: string; kind: CardKind; text: string }[];
-  /** Ước tính theo mặc định FR-21 (20 giây mỗi thẻ), vì hàng chờ không mang thời gian trung vị. */
+  /** Ước tính theo trung vị giây/thẻ 7 ngày nếu có (như trang chính), không thì mặc định FR-21 (20 giây mỗi thẻ). */
   minutes: number;
 }
 
@@ -24,7 +24,7 @@ export interface StartSummary {
  * Tổng hợp hàng chờ của phiên cho màn "Hôm nay ôn". Hàm thuần, dùng đúng dữ liệu đã tải
  * (không thêm request). Mẫu: các thẻ đầu theo thứ tự phiên, bỏ thẻ trùng chữ, chỉ lấy mặt trước.
  */
-export function summarizeStart(cards: readonly SessionCard[]): StartSummary {
+export function summarizeStart(cards: readonly SessionCard[], medianSeconds: number | null = null): StartSummary {
   const counts = new Map<CardKind, number>();
   let fresh = 0;
   for (const c of cards) {
@@ -46,6 +46,6 @@ export function summarizeStart(cards: readonly SessionCard[]): StartSummary {
     fresh,
     kinds: START_KIND_ORDER.filter((k) => counts.has(k)).map((kind) => ({ kind, count: counts.get(kind)! })),
     samples,
-    minutes: estimateMinutes(cards.length, null),
+    minutes: estimateMinutes(cards.length, medianSeconds),
   };
 }

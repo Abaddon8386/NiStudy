@@ -99,6 +99,25 @@ async function answer(page: Page, wrong: boolean) {
 test.describe("trắc nghiệm (máy tính 1280px)", () => {
   test.use({ viewport: { width: 1280, height: 800 } });
 
+  test("sai 7 câu: hiện 5 câu, nút Xem thêm 2 câu mở nốt", async ({ page }) => {
+    await setup(page);
+    await openQuiz(page);
+    const wrongAt = new Set([0, 1, 2, 3, 4, 5, 6]);
+    for (let i = 0; i < 10; i++) {
+      await expect(page.getByText(`${i + 1} / 10`)).toBeVisible();
+      await answer(page, wrongAt.has(i));
+      await page.keyboard.press("Enter");
+    }
+    await expect(page.getByRole("heading", { level: 1, name: "Xong bài" })).toBeVisible();
+    const items = page.getByTestId("wrong-list").getByRole("listitem");
+    await expect(items).toHaveCount(5);
+    const more = page.getByRole("button", { name: "Xem thêm 2 câu" });
+    expect((await more.boundingBox())?.height).toBeGreaterThanOrEqual(44);
+    await more.click();
+    await expect(items).toHaveCount(7);
+    await expect(more).toHaveCount(0);
+  });
+
   test("làm đủ 10 câu bằng phím, gửi submit_quiz đúng, không đụng submit_reviews", async ({ page }) => {
     const ctl = await setup(page);
     await openQuiz(page);

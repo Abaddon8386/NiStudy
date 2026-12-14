@@ -2,6 +2,7 @@
 
 import { ChipGroup } from "@/ui/ChipGroup";
 import { Button } from "@/ui/Button";
+import { ExitLink } from "@/ui/ExitLink";
 import { LessonHero } from "@/ui/LessonHero";
 import { Notice } from "@/ui/Notice";
 import { shortfalls, type HistoryEntry, type MockLevel, type MockTest } from "@/lib/mock-test";
@@ -50,10 +51,7 @@ export function StartScreen({
 
   return (
     <main id="noi-dung" tabIndex={-1} className="flex flex-col px-4 pt-4 pb-10 lg:px-10 lg:pt-10">
-      <Button href="/trac-nghiem" variant="ghost" className="-ml-4 mb-1 self-start">
-        <span aria-hidden="true">←</span>
-        Về Kiểm tra
-      </Button>
+      <ExitLink href="/trac-nghiem" className="mb-1 self-start" />
       <div className="mx-auto w-full lg:max-w-[760px]">
         <LessonHero
           skill="trac-nghiem"

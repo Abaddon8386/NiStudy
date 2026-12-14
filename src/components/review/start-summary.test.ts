@@ -72,3 +72,15 @@ describe("summarizeStart", () => {
     expect(summarizeStart(many.slice(0, 1)).minutes).toBe(1);
   });
 });
+
+describe("summarizeStart: ước tính phút theo trung vị", () => {
+  const cards = Array.from({ length: 30 }, (_, i) => card("vocab", `w${i}`, false));
+  it("không có trung vị: mặc định 20 giây/thẻ", () => {
+    expect(summarizeStart(cards).minutes).toBe(10);
+  });
+  it("có trung vị: dùng như trang chính (kẹp 10-60 giây)", () => {
+    expect(summarizeStart(cards, 12).minutes).toBe(6);
+    expect(summarizeStart(cards, 2).minutes).toBe(5);
+    expect(summarizeStart(cards, 500).minutes).toBe(30);
+  });
+});

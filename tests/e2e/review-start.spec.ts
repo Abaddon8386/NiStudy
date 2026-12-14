@@ -44,6 +44,7 @@ test.describe("màn Hôm nay ôn", () => {
     await expect(page.getByTestId("start-due")).toHaveText("1 đến hạn");
     await expect(page.getByTestId("start-new")).toHaveText("2 thẻ mới");
     await expect(page.getByTestId("start-minutes")).toHaveText("Khoảng 1 phút");
+    await expect(page.getByTestId("start-forget-note")).toContainText("Quên");
     for (const k of ["kana", "kanji", "vocab"]) await expect(page.getByTestId(`start-kind-${k}`)).toContainText("1");
     await expect(page.getByTestId("start-kind-grammar")).toHaveCount(0);
     const samples = page.getByTestId("start-samples");

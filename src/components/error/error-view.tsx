@@ -5,6 +5,7 @@ import { reportError } from "@/lib/observability/report-error";
 import { Button } from "@/ui/Button";
 import { Logo } from "@/ui/Logo";
 import { PageHeader } from "@/ui/PageHeader";
+import { Seal } from "@/ui/Seal";
 
 /**
  * Nội dung chung của error boundary. Không hiển thị message/stack; chỉ mã lỗi (digest) nếu có.
@@ -41,10 +42,13 @@ export function ErrorView({
       role="alert"
       className={`mx-auto flex w-full max-w-xl flex-col justify-center gap-4 px-5 py-10 ${standalone ? "min-h-dvh" : "min-h-[60dvh]"}`}
     >
-      {standalone && (
-        <div className="mb-4">
+      {standalone ? (
+        <div className="mb-4 flex items-center justify-between gap-4">
           <Logo />
+          <Seal char="困" size={56} rotate={-8} stamp />
         </div>
+      ) : (
+        <Seal char="困" size={48} rotate={-8} stamp />
       )}
       <div ref={headingRef}>
         <PageHeader title="Đã có lỗi" mark="lỗi" meta="Có gì đó trục trặc khi hiển thị trang này. Bạn thử lại nhé." />
