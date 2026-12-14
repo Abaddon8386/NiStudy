@@ -2,10 +2,21 @@
 
 export const DEFAULT_SECONDS_PER_REVIEW = 20;
 
-/** Phút ước tính = ceil(số thẻ x giây mỗi lượt / 60); 0 khi hàng đợi rỗng. */
+/**
+ * Kẹp số giây mỗi thẻ lấy từ trung vị thật: dưới 10 s là bấm lướt (một thẻ cần lật, nhớ lại, chấm) nên ước tính
+ * sẽ quá thấp ("40 thẻ, 1 phút"); trên 60 s thường là bỏ dở giữa chừng nên quá cao.
+ */
+export const MIN_SECONDS_PER_REVIEW = 10;
+export const MAX_SECONDS_PER_REVIEW = 60;
+
+/** Phút ước tính = ceil(số thẻ x giây mỗi lượt / 60); 0 khi hàng đợi rỗng. Giây mỗi lượt (trung vị) được kẹp [10, 60]. */
 export function estimateMinutes(queueSize: number, medianSeconds: number | null): number {
   if (queueSize <= 0) return 0;
-  return Math.ceil((queueSize * (medianSeconds ?? DEFAULT_SECONDS_PER_REVIEW)) / 60);
+  const sec =
+    medianSeconds === null || !Number.isFinite(medianSeconds)
+      ? DEFAULT_SECONDS_PER_REVIEW
+      : Math.min(MAX_SECONDS_PER_REVIEW, Math.max(MIN_SECONDS_PER_REVIEW, medianSeconds));
+  return Math.ceil((queueSize * sec) / 60);
 }
 
 export type ExamCountdown =

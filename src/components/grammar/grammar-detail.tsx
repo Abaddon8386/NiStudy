@@ -134,7 +134,7 @@ function Body({ point, prev, next }: { point: GrammarDetails; prev: GrammarListI
         <div className="mt-6 flex flex-col">
           {point.explanation.map((s, i) => (
             <Fold key={i} id={`g-exp-${i}`} title={s.heading ?? (i === 0 ? "Giải thích" : "Giải thích thêm")} defaultOpen={i === 0}>
-              <p className="pt-1 pb-3 text-base leading-[1.6] whitespace-pre-line">{s.body}</p>
+              <p className="pt-1 pb-3 text-base leading-[1.6] whitespace-pre-line">{displayPattern(s.body)}</p>
             </Fold>
           ))}
 
@@ -142,7 +142,7 @@ function Body({ point, prev, next }: { point: GrammarDetails; prev: GrammarListI
             <Fold id="g-notes" title="Ghi nhớ nhanh" hint={`${point.notes.length} ý`}>
               <ul className="mt-1 mb-3 list-disc space-y-2 pl-5 text-base leading-[1.6]">
                 {point.notes.map((n, i) => (
-                  <li key={i}>{n}</li>
+                  <li key={i}>{displayPattern(n)}</li>
                 ))}
               </ul>
             </Fold>

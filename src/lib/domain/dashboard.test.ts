@@ -11,8 +11,13 @@ describe("estimateMinutes", () => {
     expect(estimateMinutes(4, null)).toBe(2); // 80s
   });
   it("dùng trung vị và làm tròn lên", () => {
-    expect(estimateMinutes(10, 7.5)).toBe(2); // 75s
+    expect(estimateMinutes(10, 12)).toBe(2); // 120s
     expect(estimateMinutes(1, 1)).toBe(1);
+    expect(estimateMinutes(40, 1)).toBe(7); // trung vị quá nhỏ kẹp lên 10s: 400s, không còn "1 phút"
+    expect(estimateMinutes(40, 7.5)).toBe(7);
+    expect(estimateMinutes(40, 600)).toBe(40); // trung vị quá lớn kẹp xuống 60s
+    expect(estimateMinutes(40, Number.NaN)).toBe(14); // không hợp lệ: mặc định 20s
+    expect(estimateMinutes(40, null)).toBe(14);
   });
 });
 

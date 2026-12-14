@@ -47,6 +47,20 @@ test.describe("xóa tài khoản (S-13)", () => {
     await expect(page.getByRole("button", { name: "Xóa tài khoản" })).toBeFocused();
   });
 
+  test("bấm vào lề trong hộp không đóng; bấm nền mờ (ngoài hộp) thì đóng", async ({ page }) => {
+    await openSettings(page);
+    const dialog = await openDialog(page);
+    const box = (await dialog.boundingBox())!;
+    // Lề p-6 (24px) của chính <dialog>: góc trong hộp, cách mép 4px.
+    await page.mouse.click(box.x + 4, box.y + 4);
+    await expect(dialog).toBeVisible();
+    await page.mouse.click(box.x + box.width - 4, box.y + box.height - 4);
+    await expect(dialog).toBeVisible();
+    // Nền mờ: ngoài hộp.
+    await page.mouse.click(Math.max(2, box.x - 12), Math.max(2, box.y - 12));
+    await expect(dialog).toBeHidden();
+  });
+
   test("đang gửi: nút bận (disabled + aria-busy), khác với trạng thái chưa nhập", async ({ page }) => {
     await openSettings(page);
     await page.route("**/api/account/delete", async (route) => {

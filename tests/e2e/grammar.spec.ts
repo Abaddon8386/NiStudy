@@ -1,6 +1,7 @@
 import AxeBuilder from "@axe-core/playwright";
 import { expect, test, type Page } from "@playwright/test";
 import { loginAndWaitHome, mockLoggedInBackend, beginReview } from "./helpers";
+import { expectJapaneseWrapsByPhrase } from "./jp-wrap";
 
 const point = (point_id: string, sort: number, title: string, extra: object = {}) => ({
   point_id,
@@ -227,6 +228,32 @@ for (const [w, h] of [
     expect(await overflow(page)).toBeLessThanOrEqual(0);
   });
 }
+
+test("375px: câu Nhật ngắt theo cụm, dấu câu không đứng đầu dòng, văn xuôi không còn N1/N2", async ({ page }) => {
+  await page.setViewportSize({ width: 375, height: 812 });
+  const long = point("wa-desu", 1, "AはBです", {
+    explanation: [{ heading: "Cách dùng", body: "Mẫu N1 は N2 です: N1 là N2. Mẫu này thuộc N5." }],
+    examples: [
+      {
+        ja: "x",
+        ruby: "きのう わたしは ともだちと いっしょに デパートで 四百五十[よんひゃくごじゅう] 円[えん]の おみやげを 買[か]いました。 来[き]ましたか。",
+        vi: "Hôm qua tôi đã mua quà.",
+      },
+    ],
+    exercises: [
+      { type: "cloze", prompt_ja: "わたしは だいがくの せん＿＿せいです。 どうぞ よろしく。", answer: "は", choices: ["は", "が", "を", "に"], vi: "Tôi là giáo viên." },
+    ],
+  });
+  await mockGrammar(page, { points: [long] });
+  await loginAndWaitHome(page);
+  await page.goto("/ngu-phap/wa-desu");
+  await expect(page.getByRole("heading", { level: 1 })).toContainText("AはBです");
+  await expect(page.getByText("Mẫu A は B です: A là B. Mẫu này thuộc N5.")).toBeVisible();
+  await expect(page.getByText("N1", { exact: false })).toHaveCount(0);
+  await page.getByRole("heading", { name: "Ví dụ" }).scrollIntoViewIfNeeded();
+  await expectJapaneseWrapsByPhrase(page.locator("main"));
+  expect(await overflow(page)).toBeLessThanOrEqual(0);
+});
 
 test("bài không tồn tại: báo không tìm thấy", async ({ page }) => {
   await mockGrammar(page);

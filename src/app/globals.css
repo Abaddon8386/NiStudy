@@ -79,6 +79,27 @@ body {
   }
 }
 
+/* Câu Nhật (src/ui/Ruby.tsx): dấu câu không đứng đầu dòng; mỗi cụm giữa hai khoảng trắng không gãy giữa chừng,
+   trừ khi dài hơn cả dòng (inline-block co theo dòng, max-width 100%). */
+:lang(ja) {
+  line-break: strict;
+}
+.jp-phrase {
+  display: inline-block;
+  max-width: 100%;
+  vertical-align: baseline;
+}
+/* Furigana: căn giữa (không giãn chữ gốc), rt gọn một dòng để dòng có ruby không phình lệch dòng không ruby. */
+.jp-ruby ruby {
+  ruby-align: center;
+  ruby-overhang: auto;
+}
+.jp-ruby rt {
+  font-size: 0.65em;
+  line-height: 1;
+  white-space: nowrap;
+}
+
 :focus-visible {
   outline: 2px solid var(--ink); /* tương phản ≥3:1 với nền sáng; nền teal dùng focus-visible:outline-paper */
   outline-offset: 2px;

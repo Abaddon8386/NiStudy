@@ -1,5 +1,6 @@
 import { Mark } from "@/ui/Mark";
 import { Ruby } from "@/ui/Ruby";
+import { joinWithSlot, splitPhrases } from "@/ui/ruby-phrases";
 import { splitCloze } from "./pick-exercise";
 
 /**
@@ -21,19 +22,23 @@ export function Cloze({
   if (!parts) {
     return <Ruby text={prompt} hide={hideRuby} className={className} />;
   }
-  return (
-    <span lang="ja" className={`font-jp ${className ?? ""}`.trim()}>
-      <Ruby text={parts.before} hide={hideRuby} />
-      {fill !== undefined ? (
-        <span className="mx-2 inline-block"><Mark solid>{fill}</Mark></span>
-      ) : (
-        <span className="mx-1 inline-block h-[1.1em] min-w-[3.2em] translate-y-[0.2em] rounded-md border-b-4 border-ink bg-marker/50 align-baseline">
-          <span lang="vi" className="sr-only">
-            chỗ trống
-          </span>
+  const blank =
+    fill !== undefined ? (
+      <span className="mx-2 inline-block"><Mark solid>{fill}</Mark></span>
+    ) : (
+      <span className="mx-1 inline-block h-[1.1em] min-w-[3.2em] translate-y-[0.2em] rounded-md border-b-4 border-ink bg-marker/50 align-baseline">
+        <span lang="vi" className="sr-only">
+          chỗ trống
         </span>
-      )}
-      <Ruby text={parts.after} hide={hideRuby} />
-    </span>
+      </span>
+    );
+  // Ô trống dính với chữ liền kề: "せん＿＿せい" không gãy dòng ở hai bên ô trống.
+  return (
+    <Ruby
+      items={joinWithSlot(splitPhrases(parts.before), splitPhrases(parts.after))}
+      slot={blank}
+      hide={hideRuby}
+      className={className}
+    />
   );
 }

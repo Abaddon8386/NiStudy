@@ -21,4 +21,10 @@ describe("displayPattern", () => {
   it("không đổi khi N1 nằm trong từ dài hơn", () => {
     expect(displayPattern("N10 hay AN1")).toBe("N10 hay AN1");
   });
+
+  it("áp được cho văn xuôi giải thích: giữ cấp JLPT N5/N4", () => {
+    expect(displayPattern("Cách dùng: N1 là N2. Bài này thuộc N5, mẫu N4 đi với N1 の N2.")).toBe(
+      "Cách dùng: A là B. Bài này thuộc N5, mẫu N4 đi với A の B.",
+    );
+  });
 });

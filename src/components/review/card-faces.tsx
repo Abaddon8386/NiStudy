@@ -3,6 +3,7 @@ import type { Ref } from "react";
 import { Cloze } from "@/components/grammar/cloze";
 import { fillCloze, pickExercise } from "@/components/grammar/pick-exercise";
 import { displayPattern } from "@/components/grammar/pattern-display";
+import { formatKanjiReadings } from "@/lib/domain/kanji-reading";
 import type { GrammarCardDetails as GrammarPoint, GrammarExercise } from "@/lib/domain/queue";
 import type { KanaDetails, KanjiDetails, SessionCard, VocabDetails } from "@/lib/domain/queue";
 import { buttonClasses } from "@/ui/button-styles";
@@ -172,7 +173,7 @@ function GrammarBack({ card, g }: { card: SessionCard; g: GrammarPoint }) {
       </div>
       {usage ? (
         <Zone label="Cách dùng">
-          <p className="line-clamp-4 text-base leading-[1.5]">{usage}</p>
+          <p className="line-clamp-4 text-base leading-[1.5]">{displayPattern(usage)}</p>
         </Zone>
       ) : null}
       <Link
@@ -258,12 +259,12 @@ export function CardBack({ card }: { card: SessionCard }) {
           <div className="grid grid-cols-2 gap-3 text-left">
             <Zone label="Âm On">
               <span lang="ja" className="font-jp text-[24px] leading-snug">
-                {k.on_readings.length ? k.on_readings.join("、") : "—"}
+                <Readings list={k.on_readings} />
               </span>
             </Zone>
             <Zone label="Âm Kun">
               <span lang="ja" className="font-jp text-[24px] leading-snug">
-                {k.kun_readings.length ? k.kun_readings.join("、") : "—"}
+                <Readings list={k.kun_readings} />
               </span>
             </Zone>
           </div>
@@ -292,5 +293,24 @@ export function CardBack({ card }: { card: SessionCard }) {
         )}
       </Zone>
     </div>
+  );
+}
+
+/** Âm đọc kanji gọn cho người học: bỏ gạch KANJIDIC, okurigana nhạt trong ngoặc, mỗi âm không gãy giữa chừng. */
+function Readings({ list }: { list: string[] }) {
+  const items = formatKanjiReadings(list);
+  if (items.length === 0) return <>—</>;
+  return (
+    <>
+      {items.map((r, i) => (
+        <span key={r.text}>
+          <span className="whitespace-nowrap">
+            {r.stem}
+            {r.okuri ? <span className="text-ink-2">({r.okuri})</span> : null}
+          </span>
+          {i < items.length - 1 ? "、" : null}
+        </span>
+      ))}
+    </>
   );
 }

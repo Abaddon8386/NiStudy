@@ -1,6 +1,7 @@
 import AxeBuilder from "@axe-core/playwright";
 import { expect, test, type Page } from "@playwright/test";
 import { loginAndWaitHome, mockLoggedInBackend } from "./helpers";
+import { expectJapaneseWrapsByPhrase } from "./jp-wrap";
 import { fakeVoices, utterances } from "./voices";
 import { fakeAudio, playedClips, routeManifest } from "./clips";
 
@@ -42,7 +43,7 @@ const script = (id: string, level: string, sort: number, title: string) => ({
 
 const ROWS = [script("kaiwa-n5-b", "N5", 2, "Kịch bản B"), script("kaiwa-n5-a", "N5", 1, "Kịch bản A"), script("kaiwa-n4-a", "N4", 1, "Kịch bản N4")];
 
-async function mockKaiwa(page: Page, opts: { profileLevel?: string } = {}) {
+async function mockKaiwa(page: Page, opts: { profileLevel?: string; rows?: typeof ROWS } = {}) {
   const backend = await mockLoggedInBackend(page);
   if (opts.profileLevel) backend.row.level = opts.profileLevel;
   await page.route("**/rest/v1/kaiwa_scripts**", (r) => {
@@ -50,7 +51,7 @@ async function mockKaiwa(page: Page, opts: { profileLevel?: string } = {}) {
     const select = url.searchParams.get("select") ?? "";
     const id = url.searchParams.get("id");
     const lv = url.searchParams.get("level");
-    let rows = ROWS.slice();
+    let rows = (opts.rows ?? ROWS).slice();
     if (id) rows = rows.filter((x) => `eq.${x.id}` === id);
     if (lv) rows = rows.filter((x) => `eq.${x.level}` === lv);
     rows.sort((a, b) => a.sort - b.sort);
@@ -211,6 +212,24 @@ for (const [w, h] of [
     await expect(page.getByRole("tabpanel").getByRole("listitem").first()).toContainText("Đã hoàn thành 1/2");
   });
 }
+
+test("375px: câu kaiwa dài ngắt theo cụm, dấu 。 không đứng đầu dòng", async ({ page }) => {
+  await page.setViewportSize({ width: 375, height: 812 });
+  const s = script("kaiwa-n5-a", "N5", 1, "Kịch bản A");
+  s.turns[0] = {
+    speaker: "p",
+    ja: "x",
+    ruby: "いらっしゃいませ。 おはしは いりますか。 ぜんぶで 四百五十[よんひゃくごじゅう] 円[えん]です。 ふくろは いりますか。",
+    vi: "Xin mời.",
+  };
+  await mockKaiwa(page, { rows: [s] });
+  await loginAndWaitHome(page);
+  await page.goto("/kaiwa/kaiwa-n5-a");
+  await page.getByRole("button", { name: "Bắt đầu" }).click();
+  await expect(page.getByText("いらっしゃいませ。").first()).toBeVisible();
+  await expectJapaneseWrapsByPhrase(page.locator("main"));
+  expect(await page.evaluate(() => document.documentElement.scrollWidth - document.documentElement.clientWidth)).toBeLessThanOrEqual(0);
+});
 
 test("bàn phím: Tab tới phương án và Enter để chọn", async ({ page }) => {
   await fakeSpeech(page);

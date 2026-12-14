@@ -108,7 +108,7 @@ test.describe("phiên ôn (S-07, S-08)", () => {
     await flip(page);
     await expect(page.getByText("HỌC", { exact: true })).toBeVisible();
     await expect(page.getByText("ガク")).toBeVisible();
-    await expect(page.getByText("まな.ぶ")).toBeVisible();
+    await expect(page.getByText("まな(ぶ)", { exact: true })).toBeVisible(); // KANJIDIC まな.ぶ hiển thị gốc + okurigana
     await expect(page.getByText("がくせい").last()).toBeVisible();
     await page.keyboard.press("4");
 
