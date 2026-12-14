@@ -553,7 +553,7 @@ test("giọng nhân vật: phát chuỗi file đúng thứ tự theo dàn mặc 
   await mockListening(page);
   await loginAndWaitHome(page);
   await page.goto("/nghe/nghe-n5-a");
-  await expect(page.getByTestId("voice-credit")).toHaveText("Giọng: VOICEVOX:春日部つむぎ, VOICEVOX:玄野武宏");
+  await expect(page.getByTestId("voice-credit")).toHaveText("Giọng: VOICEVOX:春日部つむぎ · VOICEVOX:玄野武宏");
   const credit = await page.getByTestId("voice-credit").evaluate((el) => parseFloat(getComputedStyle(el).fontSize));
   expect(credit).toBeGreaterThanOrEqual(14);
 
@@ -588,7 +588,7 @@ test("giọng nhân vật: đổi dàn ở Cài đặt (B) thì phát file của
   await mockListening(page);
   await loginAndWaitHome(page);
   await page.goto("/nghe/nghe-n5-a");
-  await expect(page.getByTestId("voice-credit")).toHaveText("Giọng: VOICEVOX:ずんだもん, VOICEVOX:青山龍星");
+  await expect(page.getByTestId("voice-credit")).toHaveText("Giọng: VOICEVOX:ずんだもん · VOICEVOX:青山龍星");
   await page.getByRole("button", { name: "Chậm" }).click();
   await page.getByRole("button", { name: "Phát hội thoại" }).click();
   await expect(page.getByRole("button", { name: "Phát hội thoại" })).toBeVisible();

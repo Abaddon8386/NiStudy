@@ -25,6 +25,7 @@ import { RecordingSettings } from "@/components/speaking/recording-settings";
 import { FEEDBACK_URL } from "@/components/legal/legal-page";
 import { ChipRow, DateRow, NumberRow } from "./fields";
 import { SaveStatus, type SaveState } from "./save-status";
+import { createSerialSaver } from "./serial-save";
 
 type Field = "level" | "knowsKana" | "newPerDay" | "reviewLimit" | "examDate";
 const DEBOUNCE_MS = 600;
@@ -47,9 +48,21 @@ export function SettingsForm() {
   const [errors, setErrors] = useState<SettingsErrors>({});
   const [status, setStatus] = useState(EMPTY_STATUS);
 
-  const saved = useRef<ProfileSettings | null>(null);
+  const [saved, setSaved] = useState<ProfileSettings | null>(null);
   const timers = useRef<Partial<Record<Field, ReturnType<typeof setTimeout>>>>({});
-  const retries = useRef<Partial<Record<Field, () => void>>>({});
+  // Ghi tuần tự theo từng trường: đổi nhanh thì chỉ gửi giá trị mới nhất sau khi lượt trước xong; "Thử lại" gửi giá trị mới nhất.
+  const [saver] = useState(() =>
+    createSerialSaver<Field, SettingsPatch>(
+      async (_f, patch) => {
+        const r = await updateProfile(patch);
+        return r.ok;
+      },
+      (f, st, patch) => {
+        setStatus((prev) => ({ ...prev, [f]: st }));
+        if (st === "saved") setSaved((prev) => (prev ? { ...prev, ...patch } : prev));
+      },
+    ),
+  );
 
   const load = useCallback(async () => {
     setLoadError(false);
@@ -59,7 +72,7 @@ export function SettingsForm() {
       return;
     }
     const p = r.data.profile;
-    saved.current = p;
+    setSaved(p);
     setLevel(p.level);
     setKnowsKana(p.knowsKana);
     setNewPerDay(String(p.newPerDay));
@@ -77,17 +90,7 @@ export function SettingsForm() {
 
   const setFieldStatus = (f: Field, s: SaveState) => setStatus((prev) => ({ ...prev, [f]: s }));
 
-  async function save(field: Field, patch: SettingsPatch) {
-    setFieldStatus(field, "saving");
-    retries.current[field] = () => void save(field, patch);
-    const r = await updateProfile(patch);
-    if (r.ok) {
-      if (saved.current) saved.current = { ...saved.current, ...patch };
-      setFieldStatus(field, "saved");
-    } else {
-      setFieldStatus(field, "failed");
-    }
-  }
+  const save = (field: Field, patch: SettingsPatch) => void saver.save(field, patch);
 
   /** Kiểm rồi lưu một trường chữ/số; giá trị không hợp lệ chỉ hiện lỗi, không gửi. */
   function commit(field: "newPerDay" | "reviewLimit" | "examDate", text: string) {
@@ -102,8 +105,8 @@ export function SettingsForm() {
       setFieldStatus(field, "idle");
       return;
     }
-    if (saved.current && saved.current[field] === (patch as Record<string, unknown>)[field]) return;
-    void save(field, patch);
+    if (status[field] !== "saving" && saved && saved[field] === (patch as Record<string, unknown>)[field]) return;
+    save(field, patch);
   }
 
   function onTextChange(field: "newPerDay" | "reviewLimit" | "examDate", text: string) {
@@ -112,7 +115,7 @@ export function SettingsForm() {
     timers.current[field] = setTimeout(() => commit(field, text), DEBOUNCE_MS);
   }
 
-  const statusFor = (f: Field) => <SaveStatus state={status[f]} onRetry={() => retries.current[f]?.()} />;
+  const statusFor = (f: Field) => <SaveStatus state={status[f]} onRetry={() => saver.retry(f)} />;
 
   if (loadError) {
     return (
@@ -142,7 +145,7 @@ export function SettingsForm() {
             hint="Đổi cấp chỉ đổi nguồn thẻ mới. Thẻ đã học vẫn đến hạn ôn."
             onChange={(v) => {
               setLevel(v);
-              void save("level", { level: v });
+              save("level", { level: v });
             }}
             status={statusFor("level")}
           />
@@ -153,7 +156,7 @@ export function SettingsForm() {
               checked={knowsKana}
               onChange={(v) => {
                 setKnowsKana(v);
-                void save("knowsKana", { knowsKana: v });
+                save("knowsKana", { knowsKana: v });
               }}
             />
             <div className="mt-1">{statusFor("knowsKana")}</div>

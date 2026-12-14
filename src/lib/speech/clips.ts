@@ -28,8 +28,8 @@ export interface ClipManifest {
 export const CAST_KEYS = Object.keys(cast.casts) as CastKey[];
 
 /** Tên giọng đã sắp theo dàn để hiện ở Cài đặt (theo `show` trong cấu hình). */
-export function castShowcase(key: CastKey): { key: VoiceKey; credit: string }[] {
-  return (cast.casts[key].show as VoiceKey[]).map((k) => ({ key: k, credit: cast.voices[k].credit }));
+export function castShowcase(key: CastKey): { key: VoiceKey; credit: string; romaji: string }[] {
+  return (cast.casts[key].show as VoiceKey[]).map((k) => ({ key: k, credit: cast.voices[k].credit, romaji: cast.voices[k].romaji }));
 }
 export const castInfo = (key: CastKey) => cast.casts[key];
 export const sampleUrl = (voice: VoiceKey) => `${CLIP_BASE}/sample/${voice}.mp3`;

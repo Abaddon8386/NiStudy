@@ -1,6 +1,6 @@
 "use client";
 
-import { useEffect } from "react";
+import { useEffect, useState } from "react";
 import { SectionTitle } from "@/ui/SectionTitle";
 import { Notice } from "@/ui/Notice";
 import { Panel } from "@/ui/Panel";
@@ -11,7 +11,6 @@ import {
   VOICE_SAMPLE_TEXT,
   castInfo,
   castShowcase,
-  creditLabel,
   playClipSequence,
   sampleUrl,
   stopSpeaking,
@@ -39,6 +38,10 @@ export function SoundSettings() {
   const [perSpeaker, setPerSpeaker] = usePerSpeakerVoices();
   const [castChoice, setCast] = useVoiceCast();
   const ready = status === "ready";
+  const [tuneOpen, setTuneOpen] = useState(false);
+  // Thiếu giọng tiếng Nhật thì mở sẵn để hiện thông báo và cách cài.
+  const noVoice = status === "unsupported" || status === "no-voice";
+  const tuneShown = tuneOpen || noVoice;
 
   // Mục này hiện sau khi hồ sơ tải xong nên trình duyệt không tự cuộn tới #am-thanh.
   useEffect(() => {
@@ -86,8 +89,17 @@ export function SoundSettings() {
                       <span className="min-w-0">
                         <span className="block text-base font-bold">{info.label}</span>
                         <span className={`block text-[14px] leading-[1.4] ${selected ? "text-ink" : "text-ink-2"}`}>{info.hint}</span>
-                        <span lang="ja" className={`block text-[14px] leading-[1.4] [overflow-wrap:anywhere] ${selected ? "text-ink" : "text-ink-2"}`}>
-                          {show.map((v) => creditLabel(v.key)).join(", ")}
+                        <span
+                          title={show.map((v) => `VOICEVOX:${v.credit}`).join(" · ")}
+                          className={`block text-[14px] leading-[1.4] ${selected ? "text-ink" : "text-ink-2"}`}
+                        >
+                          Giọng: {show.map((v, i) => (
+                            <span key={v.key}>
+                              {i > 0 ? " · " : null}
+                              <span className="whitespace-nowrap">{v.romaji}</span>
+                            </span>
+                          ))}{" "}
+                          <span className="whitespace-nowrap">(VOICEVOX)</span>
                         </span>
                       </span>
                     </label>
@@ -138,6 +150,34 @@ export function SoundSettings() {
           </fieldset>
         </div>
 
+        <div className="py-2">
+          <Switch
+            label="Tự phát âm khi lật thẻ"
+            description={
+              ready
+                ? "Phát cách đọc ngay khi bạn lật thẻ. Chỉ lưu trên thiết bị này."
+                : "Cần giọng tiếng Nhật trên thiết bị."
+            }
+            checked={ready && autoSpeak}
+            disabled={!ready}
+            onChange={setAutoSpeak}
+          />
+        </div>
+
+        <div className="py-2">
+          <button
+            type="button"
+            aria-expanded={tuneShown}
+            aria-controls="tune-region"
+            onClick={() => setTuneOpen((o) => !o)}
+            className="press flex min-h-11 w-full items-center justify-between gap-3 text-left text-base font-bold"
+          >
+            Tùy chỉnh giọng máy
+            <span aria-hidden="true" className={`text-[20px] leading-none transition-transform duration-[120ms] ${tuneShown ? "rotate-180" : ""}`}>
+              ⌄
+            </span>
+          </button>
+          <div id="tune-region" role="region" aria-label="Tùy chỉnh giọng máy" hidden={!tuneShown} data-testid="tune-region">
         <div className="py-4" data-testid="voice-status">
           {status === "checking" ? (
             <p role="status" className="text-base text-ink-2">
@@ -264,18 +304,7 @@ export function SoundSettings() {
           </>
         ) : null}
 
-        <div className="py-2">
-          <Switch
-            label="Tự phát âm khi lật thẻ"
-            description={
-              ready
-                ? "Phát cách đọc ngay khi bạn lật thẻ. Chỉ lưu trên thiết bị này."
-                : "Cần giọng tiếng Nhật trên thiết bị."
-            }
-            checked={ready && autoSpeak}
-            disabled={!ready}
-            onChange={setAutoSpeak}
-          />
+          </div>
         </div>
       </Panel>
     </section>

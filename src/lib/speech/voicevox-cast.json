@@ -1,12 +1,12 @@
 {
   "_note": "Cấu hình duy nhất cho giọng nhân vật VOICEVOX: script dựng (scripts/audio) và app (Cài đặt, credit) đều đọc file này. Đổi bảng gán thì chạy lại `pnpm audio:build` (chỉ dựng câu có giọng/văn bản thay đổi).",
   "voices": {
-    "tsumugi": { "speaker": 8, "credit": "春日部つむぎ", "gender": "f" },
-    "himari": { "speaker": 14, "credit": "冥鳴ひまり", "gender": "f" },
-    "zundamon": { "speaker": 3, "credit": "ずんだもん", "gender": "f" },
-    "metan": { "speaker": 2, "credit": "四国めたん", "gender": "f" },
-    "takehiro": { "speaker": 11, "credit": "玄野武宏", "gender": "m" },
-    "ryusei": { "speaker": 13, "credit": "青山龍星", "gender": "m" }
+    "tsumugi": { "romaji": "Kasukabe Tsumugi", "speaker": 8, "credit": "春日部つむぎ", "gender": "f" },
+    "himari": { "romaji": "Meimei Himari", "speaker": 14, "credit": "冥鳴ひまり", "gender": "f" },
+    "zundamon": { "romaji": "Zundamon", "speaker": 3, "credit": "ずんだもん", "gender": "f" },
+    "metan": { "romaji": "Shikoku Metan", "speaker": 2, "credit": "四国めたん", "gender": "f" },
+    "takehiro": { "romaji": "Kurono Takehiro", "speaker": 11, "credit": "玄野武宏", "gender": "m" },
+    "ryusei": { "romaji": "Aoyama Ryusei", "speaker": 13, "credit": "青山龍星", "gender": "m" }
   },
   "casts": {
     "a": { "label": "Dàn A", "hint": "Cô gái vui tươi và chàng trai sảng khoái.", "f": ["tsumugi", "himari", "metan"], "m": ["takehiro", "ryusei"], "rotateF": false, "show": ["tsumugi", "takehiro"] },

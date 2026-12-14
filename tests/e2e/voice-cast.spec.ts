@@ -17,6 +17,22 @@ const axe = async (page: Page) => {
   expect(r.violations.map((v) => `${v.id}: ${v.nodes.map((n) => n.target).join(" | ")}`)).toEqual([]);
 };
 
+test("Cài đặt Âm thanh: phần giọng máy gập sẵn, mở bằng nút, mục ngắn gọn", async ({ page }) => {
+  await page.setViewportSize({ width: 375, height: 812 });
+  await fakeVoices(page, [{ name: "Kyoko giả" }]);
+  await openSettings(page);
+  const btn = page.getByRole("button", { name: "Tùy chỉnh giọng máy" });
+  await expect(btn).toHaveAttribute("aria-expanded", "false");
+  await expect(page.getByRole("group", { name: "Giọng đọc" })).toBeHidden();
+  await expect(page.getByRole("switch", { name: "Tự phát âm khi lật thẻ" })).toBeVisible();
+  const h = await page.locator("#am-thanh").evaluate((el) => el.getBoundingClientRect().height);
+  expect(h).toBeLessThan(1250);
+  await btn.click();
+  await expect(btn).toHaveAttribute("aria-expanded", "true");
+  await expect(page.getByRole("group", { name: "Giọng đọc" })).toBeVisible();
+  await expect(page.getByRole("group", { name: "Kiểu giọng" })).toBeVisible();
+});
+
 for (const [w, h] of [
   [375, 812],
   [1440, 900],
@@ -28,9 +44,9 @@ for (const [w, h] of [
     const group = page.getByRole("group", { name: "Giọng nhân vật cho Nghe và Kaiwa" });
     await expect(group.getByRole("radio")).toHaveCount(4);
     await expect(group.getByRole("radio", { name: /Dàn A/ })).toBeChecked();
-    await expect(group).toContainText("VOICEVOX:春日部つむぎ, VOICEVOX:玄野武宏");
-    await expect(group).toContainText("VOICEVOX:ずんだもん, VOICEVOX:青山龍星");
-    await expect(group).toContainText("VOICEVOX:冥鳴ひまり, VOICEVOX:四国めたん, VOICEVOX:玄野武宏");
+    await expect(group).toContainText("Giọng: Kasukabe Tsumugi · Kurono Takehiro (VOICEVOX)");
+    await expect(group).toContainText("Giọng: Zundamon · Aoyama Ryusei (VOICEVOX)");
+    await expect(group).toContainText("Giọng: Meimei Himari · Shikoku Metan · Kurono Takehiro (VOICEVOX)");
     await expect(page.getByTestId("cast-note")).toContainText("không đổi giọng nhân vật");
     for (const b of await group.getByRole("button", { name: /^Nghe thử/ }).all()) {
       expect((await b.boundingBox())!.height).toBeGreaterThanOrEqual(44);

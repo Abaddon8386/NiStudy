@@ -463,7 +463,7 @@ test("nghe mẫu bằng file giọng nhân vật: đúng file của câu, tốc 
   await fakeAudio(page);
   await routeManifest(page, { "nghe-n5-a": { speakers: ["a", "b"], texts: ["いらっしゃいませ。", "パンをください。", "ひゃくえんです。"] } });
   await openLine(page);
-  await expect(page.getByTestId("voice-credit")).toHaveText("Giọng: VOICEVOX:春日部つむぎ, VOICEVOX:玄野武宏");
+  await expect(page.getByTestId("voice-credit")).toHaveText("Giọng: VOICEVOX:春日部つむぎ · VOICEVOX:玄野武宏");
   await page.getByRole("button", { name: "Câu sau" }).click();
   await page.getByRole("button", { name: /Chậm/ }).click();
   await page.getByRole("button", { name: "Nghe mẫu" }).click();

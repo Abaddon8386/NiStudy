@@ -305,7 +305,7 @@ test("kaiwa bằng file giọng nhân vật: lượt đối tác và câu đúng
   await mockKaiwa(page);
   await loginAndWaitHome(page);
   await page.goto("/kaiwa/kaiwa-n5-a");
-  await expect(page.getByTestId("voice-credit")).toHaveText("Giọng: VOICEVOX:春日部つむぎ, VOICEVOX:玄野武宏");
+  await expect(page.getByTestId("voice-credit")).toHaveText("Giọng: VOICEVOX:春日部つむぎ · VOICEVOX:玄野武宏");
   await page.getByRole("button", { name: "Bắt đầu" }).click();
   await expect.poll(async () => (await playedClips(page)).length).toBe(1);
   expect((await playedClips(page))[0].src).toBe("/audio/vv/a/kaiwa-n5-a/0.mp3");

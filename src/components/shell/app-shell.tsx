@@ -176,7 +176,7 @@ export function AppShell({ children }: { children: React.ReactNode }) {
 
   return (
     <>
-      <aside className="fixed inset-y-0 left-0 z-20 hidden w-56 flex-col overflow-y-auto px-4 py-6 lg:flex">
+      <aside data-app-side className="fixed inset-y-0 left-0 z-20 hidden w-56 flex-col overflow-y-auto px-4 py-6 lg:flex">
         <SideBrand stats={stats} />
         <nav aria-label="Điều hướng chính" className="mt-5">
           {SIDE_GROUPS.map((group, g) => (
@@ -208,7 +208,14 @@ export function AppShell({ children }: { children: React.ReactNode }) {
                         }`}
                       >
                         <GlyphTile item={n} onTone={active} className="size-9 rounded-full text-[18px]" />
-                        {n.label}
+                        {showRing ? (
+                          <span className="flex flex-col leading-[1.15]">
+                            {n.label}
+                            <span aria-hidden="true" className="text-[14px] font-medium">thẻ mới</span>
+                          </span>
+                        ) : (
+                          n.label
+                        )}
                         {showBadge ? <DueBadge text={badge} onTone={active} className="ml-auto" /> : null}
                         {showRing ? <NewRing done={stats.newDone} goal={stats.newGoal} fraction={ring} /> : null}
                       </Link>
@@ -231,7 +238,7 @@ export function AppShell({ children }: { children: React.ReactNode }) {
         </nav>
       </aside>
 
-      <div className="lg:pl-56">
+      <div data-app-pad className="lg:pl-56">
         <div data-app-body className={`mx-auto min-h-dvh w-full max-w-[480px] pb-[calc(5.5rem+env(safe-area-inset-bottom))] lg:max-w-none lg:pb-0 ${
             home ? "bg-washi" : "bg-paper lg:bg-ground"
           }`}>

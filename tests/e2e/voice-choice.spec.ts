@@ -24,6 +24,14 @@ async function openSettings(page: Page) {
   await loginAndWaitHome(page);
   await page.goto("/cai-dat");
   await expect(page.locator("#am-thanh")).toBeVisible();
+  await openTune(page);
+}
+
+/** Mở khối "Tùy chỉnh giọng máy" (đóng mặc định; tự mở khi máy thiếu giọng). */
+async function openTune(page: Page) {
+  const t = page.getByRole("button", { name: "Tùy chỉnh giọng máy" });
+  if ((await t.getAttribute("aria-expanded")) === "false") await t.click();
+  await expect(t).toHaveAttribute("aria-expanded", "true");
 }
 
 async function openReview(page: Page) {
@@ -76,6 +84,7 @@ test.describe("chọn giọng đọc (V1)", () => {
     await expect(page.getByTestId("voice-status")).toContainText("Otoya giả");
 
     await page.reload();
+    await openTune(page);
     await expect(page.getByRole("group", { name: "Giọng đọc" }).getByRole("radio", { name: /Otoya giả/ })).toBeChecked();
 
     // Giọng đã chọn được dùng ở nút phát âm của thẻ ôn.
@@ -116,6 +125,7 @@ test.describe("chọn giọng đọc (V1)", () => {
     expect(u.rate).toBeCloseTo(0.945, 5);
 
     await page.reload();
+    await openTune(page);
     await expect(page.getByRole("group", { name: "Kiểu giọng" }).getByRole("radio", { name: "Trẻ con" })).toBeChecked();
   });
 
@@ -136,6 +146,7 @@ test.describe("chọn giọng đọc (V1)", () => {
     await sw.uncheck({ force: true });
     expect(await stored(page, "nihongo:voice-per-speaker")).toBe("0");
     await page.reload();
+    await openTune(page);
     await expect(page.getByRole("switch", { name: "Mỗi nhân vật một giọng" })).not.toBeChecked();
   });
 

@@ -14,7 +14,7 @@ const BOTTOM_NAMES = ["Hôm nay", "Ôn tập", "Học", "Kiểm tra"];
  * Mỗi mục điều hướng có một chữ Nhật (aria-hidden) đứng trước nhãn: so khớp phần đuôi là nhãn,
  * cho phép huy hiệu số thẻ ("Ôn tập5") hoặc vòng thẻ mới ("Hôm nay0/10") theo sau.
  */
-const endsWith = (names: string[]) => names.map((n) => new RegExp(`${n}(\\d+\\+?|\\d+/\\d+)?$`));
+const endsWith = (names: string[]) => names.map((n) => new RegExp(`${n}(thẻ mới)?(\\d+\\+?|\\d+/\\d+)?$`));
 
 async function login(page: Page) {
   await mockLoggedInBackend(page);

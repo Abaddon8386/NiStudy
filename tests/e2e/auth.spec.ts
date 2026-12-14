@@ -306,3 +306,19 @@ test.describe("NFR-14: gửi form trước khi JS chạy không đưa dữ liệ
     });
   }
 });
+
+test("đăng nhập: khoảng nhãn-ô của Email và Mật khẩu bằng nhau (liên kết Quên mật khẩu vẫn 44px)", async ({ page }) => {
+  await page.goto("/dang-nhap");
+  const email = page.getByLabel("Email");
+  const pw = page.getByLabel("Mật khẩu", { exact: true });
+  await expect(pw).toBeVisible();
+  const gap = async (input: ReturnType<Page["locator"]>, name: string) => {
+    const label = page.getByText(name, { exact: true }).first();
+    const l = (await label.boundingBox())!;
+    const i = (await input.boundingBox())!;
+    return Math.round(i.y - (l.y + l.height));
+  };
+  expect(Math.abs((await gap(email, "Email")) - (await gap(pw, "Mật khẩu")))).toBeLessThanOrEqual(2) // trước khi sửa lệch ~13px; 2px là sai số làm tròn/nạp font;
+  const link = (await page.getByRole("link", { name: "Quên mật khẩu?" }).boundingBox())!;
+  expect(link.height).toBeGreaterThanOrEqual(44);
+});

@@ -259,10 +259,14 @@ body {
   }
 }
 
-/* Đang làm bài thi thử: ẩn thanh đáy để vùng làm bài rộng hơn (trang tự có nút thoát). */
-body[data-focus-mode] [data-app-bottom-nav] {
+/* Đang làm bài thi thử: ẩn thanh đáy và thanh bên để vùng làm bài rộng hơn (trang tự có nút thoát). */
+body[data-focus-mode] [data-app-bottom-nav],
+body[data-focus-mode] [data-app-side] {
   display: none;
 }
 body[data-focus-mode] [data-app-body] {
   padding-bottom: 0;
+}
+body[data-focus-mode] [data-app-pad] {
+  padding-left: 0;
 }

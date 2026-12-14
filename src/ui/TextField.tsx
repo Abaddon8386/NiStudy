@@ -34,11 +34,12 @@ export function TextField({ label, value, onChange, hint, error, labelAside, tra
   const describedBy = [error ? errId : "", showHint ? hintId : ""].filter(Boolean).join(" ") || undefined;
   return (
     <div className={className}>
-      <div className={`flex items-center justify-between gap-3 ${labelAside ? "min-h-11" : ""}`}>
+      <div className="flex items-center justify-between gap-3">
         <label htmlFor={inputId} className="block text-[14px] leading-[1.4] font-medium">
           {label}
         </label>
-        {labelAside}
+        {/* Margin âm: vùng bấm 44px của liên kết không làm hàng nhãn cao hơn, nên khoảng nhãn–ô như các ô khác. */}
+        {labelAside ? <div className="-my-3">{labelAside}</div> : null}
       </div>
       <div className="relative mt-1">
         <input
