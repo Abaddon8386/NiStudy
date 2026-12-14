@@ -16,6 +16,14 @@ const nextConfig = {
           { key: "Permissions-Policy", value: "camera=(), geolocation=(), microphone=(self)" },
         ],
       },
+      // Clip VOICEVOX: tên tệp không có băm (`<dàn>/<id>/<n>.mp3`, dựng lại thì ghi đè cùng tên), nên không dùng
+      // `immutable`. Cache 7 ngày + stale-while-revalidate 1 ngày để phát lại không gọi máy chủ.
+      // Manifest (`manifest.json`) và `sample/` không khớp mẫu này nên giữ mặc định: manifest luôn được kiểm lại,
+      // chữ ký văn bản trong đó quyết định app có dùng clip hay rơi về giọng máy.
+      {
+        source: "/audio/vv/:cast(a|b|c)/:path*",
+        headers: [{ key: "Cache-Control", value: "public, max-age=604800, stale-while-revalidate=86400" }],
+      },
     ];
   },
   // Route trang duyệt chỉ chạy khi `next dev` (production trả 404). Turbopack không đoán được đường dẫn
