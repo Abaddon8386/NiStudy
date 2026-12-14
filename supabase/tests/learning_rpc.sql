@@ -455,6 +455,8 @@ end $$;
 
 -- 7. User C: giới hạn review_limit, quá hạn lâu nhất trước ---------------------------------------
 reset role;
+-- get_today_queue chỉ lấy thẻ published: công bố 51 thẻ phụ ở đây (không ảnh hưởng phép đếm 10 thẻ ở trên).
+update public.cards set published = true where sort_order > 2000;
 set local role authenticated;
 select set_config('request.jwt.claims',
   json_build_object('sub', '00000000-0000-0000-0000-0000000000c3', 'role', 'authenticated')::text, true);

@@ -54,11 +54,12 @@ Thứ tự:
 10. `20261201000001_kaiwa.sql`
 11. `20261207000001_review_clock_skew.sql`
 12. `20261207000002_content_published_only.sql`
+13. `20261214000001_unpublished_cards.sql`
 
 Checklist:
 
-- [ ] File 1–12 đều chạy "Success", không lỗi.
-- [ ] Đối chiếu số file: `ls supabase/migrations/*.sql` có đúng 12 file. Nếu sau này có thêm file mới hơn 20261207000002, áp thêm theo thứ tự tên.
+- [ ] File 1–13 đều chạy "Success", không lỗi.
+- [ ] Đối chiếu số file: `ls supabase/migrations/*.sql` có đúng 13 file. Nếu sau này có thêm file mới hơn 20261214000001, áp thêm theo thứ tự tên.
 - [ ] Ghi vào sổ cá nhân: file cuối đã áp trên prod và ngày giờ.
 
 Ghi chú:

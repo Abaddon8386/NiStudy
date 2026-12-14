@@ -15,9 +15,9 @@ values
 insert into public.cards (id, kind, level, sort_order, published) values
   ('vocab:1', 'vocab', 'N5', 1, true);
 
--- 51 thẻ phụ cho phép thử due_count không bị cắt bởi review_limit.
+-- 51 thẻ phụ (published: due_count chỉ đếm thẻ published) cho phép thử due_count không bị cắt bởi review_limit.
 insert into public.cards (id, kind, level, sort_order, published)
-select 'vocab:' || (2000 + i), 'vocab', 'N5', 2000 + i, false from generate_series(1, 51) as i;
+select 'vocab:' || (2000 + i), 'vocab', 'N5', 2000 + i, true from generate_series(1, 51) as i;
 
 -- 1. anon không gọi được hai RPC ------------------------------------------------------------------
 set local role anon;
