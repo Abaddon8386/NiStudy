@@ -392,7 +392,7 @@ Quy tắc chung cho mọi RPC:
 
 - Lô tối đa 200 lượt. `status` là `'accepted'`, `'duplicate'` hoặc `'rejected'`.
 - Với từng lượt:
-  1. Từ chối (`rejected`) nếu thẻ không tồn tại, hoặc `reviewed_at > now() + 5 phút`, hoặc `study_date` lệch quá 2 ngày so với ngày UTC của `reviewed_at` (kiểm tra hợp lý).
+  1. Từ chối (`rejected`) nếu thẻ không tồn tại hoặc không còn xuất bản (migration 20261214000001), hoặc `study_date` lệch quá 2 ngày so với ngày UTC của `reviewed_at` (kiểm tra hợp lý). `reviewed_at` ở tương lai được kẹp về `now()` (migration 20261207000001).
   2. Insert vào `review_logs` với `ON CONFLICT (user_id, review_id) DO NOTHING`. Nếu trùng thì `duplicate` và không làm gì thêm (NFR-19).
   3. Nếu ghi mới: upsert `card_states`, chỉ khi `reviewed_at` mới hơn `last_review` hiện có (FR-27, lượt mới hơn thắng).
   - `is_new` do máy chủ suy ra, bỏ qua giá trị client gửi: lượt là "mới" khi trước nó chưa có dòng `card_states` cho thẻ đó. Trong một lô, xử lý các lượt theo `reviewed_at` tăng dần để suy đúng.
@@ -731,7 +731,7 @@ Thứ tự đề xuất, theo cái dự án thật sự dùng:
 Các điểm gốc:
 
 1. **NFR-12 và bảng chỉ đọc.** NFR-12 viết "mọi bảng dữ liệu người dùng bật RLS với chính sách có cả `USING` và `WITH CHECK`". Ở thiết kế này chỉ `profiles` có cả hai. Bốn bảng còn lại chỉ có policy SELECT (không có WITH CHECK vì không cho ghi trực tiếp). Bảo vệ mạnh hơn, nhưng chữ của NFR-12 nên được chỉnh cho khớp.
-2. **FR-27 và kiểm tra `study_date`.** SRS chỉ yêu cầu từ chối `reviewed_at` muộn quá 5 phút và thẻ không tồn tại. Thiết kế thêm kiểm tra `study_date` lệch quá 2 ngày so với ngày UTC của `reviewed_at`. Đây là bổ sung, không mâu thuẫn. Có thể thêm vào FR-27.
+2. **FR-27 và kiểm tra `study_date`.** Ban đầu SRS yêu cầu từ chối `reviewed_at` muộn quá 5 phút; nay máy chủ kẹp về `now()` (SRS v0.8). Thiết kế thêm kiểm tra `study_date` lệch quá 2 ngày so với ngày UTC của `reviewed_at`. Đây là bổ sung, không mâu thuẫn. Có thể thêm vào FR-27.
 3. **NFR-15 và cột phụ.** Thiết kế có thêm `onboarded_at`, `created_at`, `received_at`, `state_before`/`state_after` và `quiz_attempts.correct`. Chúng thuộc nhóm cài đặt, log ôn và XP đã liệt kê, nhưng NFR-15 nên kể tên rõ hơn (ví dụ "kết quả trắc nghiệm").
 4. **Định nghĩa "đến hạn".** SRS mục 1.3 định nghĩa đến hạn là `due` ≤ hiện tại. Hàng đợi (FR-16) dùng `due < day_end` (cuối ngày học). Hai điều này cùng đúng nhưng nên ghi rõ trong SRS: "đến hạn hôm nay" nghĩa là đến hạn trước cuối ngày học.
 5. **Streak và XP có hai nơi tính.** `streak.ts` và `xp.ts` (client, unit test cho NFR-21, hiển thị tức thì khi offline) và `get_dashboard` (SQL, nguồn chính khi online). Hai nơi phải cho cùng kết quả. Cách chống lệch (ví dụ test chung bộ dữ liệu mẫu) chưa chốt.
