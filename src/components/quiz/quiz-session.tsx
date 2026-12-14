@@ -7,6 +7,8 @@ import { buildQuiz, QUIZ_LENGTH, scoreQuiz, type QuizMode, type QuizQuestion } f
 import { loadQuizData, submitQuiz, type QuizData } from "@/lib/learning/quiz";
 import { speak, useJapaneseVoice } from "@/lib/speech";
 import { BigKanji } from "@/ui/BigKanji";
+import { Button } from "@/ui/Button";
+import { LessonHero } from "@/ui/LessonHero";
 import { buttonClasses } from "@/ui/button-styles";
 import { EmptyState } from "@/ui/EmptyState";
 import { Notice } from "@/ui/Notice";
@@ -37,8 +39,6 @@ function writeMode(m: QuizMode) {
     /* không ghi được thì bỏ qua */
   }
 }
-
-const quizSkill = skillById("trac-nghiem");
 
 const shell =
   "mx-auto flex min-h-dvh w-full max-w-[440px] flex-col px-4 pt-3 pb-6 lg:max-w-[640px] lg:px-0 lg:pt-6";
@@ -253,60 +253,35 @@ export function QuizSession() {
   }
 
   if (phase.kind === "menu") {
-    const modes: { value: QuizMode; title: string; glyph: string; hint: string; locked: boolean }[] = [
-      { value: "read", title: "Đọc", glyph: "読", hint: "Chọn nghĩa, chữ hoặc âm Hán Việt", locked: false },
-      { value: "listen", title: "Nghe", glyph: "聞", hint: "Nghe từ, chọn nghĩa", locked: !listenOk },
+    const modes: { value: QuizMode; title: string; glyph: string; hint: string; locked: boolean; tone: string }[] = [
+      { value: "read", title: "Đọc", glyph: "読", hint: "Chọn nghĩa, chữ hoặc âm Hán Việt", locked: false, tone: toneClass[skillById("doc").tone] },
+      { value: "listen", title: "Nghe", glyph: "聞", hint: "Nghe từ, chọn nghĩa", locked: !listenOk, tone: toneClass[skillById("nghe").tone] },
     ];
     const noVoice = voiceStatus === "unsupported" || voiceStatus === "no-voice";
     return (
-      <main id="noi-dung" tabIndex={-1} className={shell}>
+      <main id="noi-dung" tabIndex={-1} className={`${shell} lg:max-w-[760px]`}>
         <header>
           <Link href="/" className="inline-flex min-h-11 min-w-11 items-center rounded-full px-2 text-base font-medium">
             Thoát
           </Link>
         </header>
-        <div className="my-auto flex flex-col gap-4 py-4">
-          <section className={`relative overflow-hidden rounded-[32px] p-6 lg:p-8 ${toneClass[quizSkill.tone]}`}>
-            <span
-              aria-hidden="true"
-              lang="ja"
-              className="font-jp pointer-events-none absolute -right-3 -bottom-8 text-[190px] leading-none font-extrabold opacity-20 select-none"
-            >
-              {quizSkill.glyph}
-            </span>
-            <h1 className="relative text-[40px] leading-[1.15] font-extrabold">Trắc nghiệm</h1>
-            <p className="relative mt-1 text-[18px] text-balance">10 câu nhanh, mỗi câu đúng +1 XP.</p>
-          </section>
-          <Link
-            href="/thi-thu"
-            data-testid="mock-entry"
-            className="press flex min-h-[88px] items-center gap-4 rounded-[24px] border-2 border-ink bg-marker p-4"
-          >
-            <span aria-hidden="true" lang="ja" className="font-jp text-[44px] leading-none font-bold">
-              試
-            </span>
-            <span className="min-w-0 flex-1">
-              <span className="block text-[20px] leading-tight font-bold">Thi thử N5 / N4</span>
-              <span className="block text-base leading-snug">40 phút, 4 phần, chấm theo từng phần</span>
-            </span>
-            <span aria-hidden="true" className="text-[24px] font-bold">
-              →
-            </span>
-          </Link>
+        <div className="my-auto flex flex-col gap-5 py-4">
+          <LessonHero skill="trac-nghiem" size="list" title="Trắc nghiệm" subtitle="10 câu nhanh, mỗi câu đúng +1 XP." />
           <fieldset className="m-0 border-0 p-0">
             <legend className="text-base font-bold text-ink-2">Chọn chế độ</legend>
-            <div className="mt-3 grid grid-cols-2 gap-3">
+            <div className="mt-3 grid grid-cols-2 gap-4">
               {modes.map((m) => {
                 const checked = m.value === mode;
                 return (
                   <label
                     key={m.value}
-                    className={`press relative flex min-h-[132px] flex-col items-start justify-between gap-2 rounded-[24px] border-2 p-4 has-[:focus-visible]:outline-2 has-[:focus-visible]:outline-offset-2 ${
+                    data-state={m.locked ? "locked" : checked ? "checked" : "idle"}
+                    className={`quiz-mode relative flex min-h-[140px] flex-col items-start justify-between gap-2 rounded-[28px] p-4 has-[:focus-visible]:outline-2 has-[:focus-visible]:outline-offset-4 ${
                       m.locked
-                        ? "cursor-not-allowed border-ring bg-hair text-ink-2"
+                        ? "cursor-not-allowed bg-hair text-ink-2"
                         : checked
-                          ? "cursor-pointer border-ink bg-marker"
-                          : "cursor-pointer border-ink bg-paper hover:bg-sand"
+                          ? `cursor-pointer ${m.tone}`
+                          : "cursor-pointer bg-paper hover:bg-sand"
                     }`}
                   >
                     <input
@@ -328,7 +303,7 @@ export function QuizSession() {
                       <span className="flex items-center gap-2 text-[20px] leading-tight font-bold">
                         {m.title}
                         {checked && !m.locked ? (
-                          <span aria-hidden="true" className="flex size-6 items-center justify-center rounded-full bg-ink text-[14px] text-paper">
+                          <span aria-hidden="true" className="flex size-6 items-center justify-center rounded-full bg-marker text-[14px] text-ink">
                             ✓
                           </span>
                         ) : null}
@@ -348,9 +323,29 @@ export function QuizSession() {
               </p>
             ) : null}
           </fieldset>
-          <button type="button" onClick={() => begin(mode)} className={`${primaryBtn} w-full`}>
+          <Button variant="lift" size="xl" onClick={() => begin(mode)} className="w-full">
             Bắt đầu
-          </button>
+          </Button>
+          <Link
+            href="/thi-thu"
+            data-testid="mock-entry"
+            className="press slab flex min-h-[88px] items-center gap-4 rounded-[24px] bg-paper p-4"
+          >
+            <span
+              aria-hidden="true"
+              lang="ja"
+              className="font-jp flex size-14 shrink-0 items-center justify-center rounded-2xl bg-marker text-[32px] leading-none font-bold text-ink"
+            >
+              試
+            </span>
+            <span className="min-w-0 flex-1">
+              <span className="block text-[20px] leading-tight font-bold">Thi thử N5 / N4</span>
+              <span className="block text-base leading-snug text-ink-2">40 phút, 4 phần, chấm theo từng phần</span>
+            </span>
+            <span aria-hidden="true" className="text-[24px] font-bold">
+              →
+            </span>
+          </Link>
         </div>
       </main>
     );
@@ -359,14 +354,11 @@ export function QuizSession() {
   if (phase.kind === "not-enough") {
     const have = Math.min(phase.available, QUIZ_LENGTH);
     return (
-      <main
-        id="noi-dung"
-        tabIndex={-1}
-        className="mx-auto flex min-h-dvh w-full max-w-[440px] flex-col bg-paper px-4 py-6 lg:max-w-[640px] lg:bg-ground lg:px-0 lg:py-10"
-      >
+      <main id="noi-dung" tabIndex={-1} className={`${shell} lg:max-w-[760px]`}>
         <h1 className="sr-only">Trắc nghiệm</h1>
-        <div className="my-auto [&>div>div:last-child]:self-stretch">
+        <div className="my-auto [&>div]:border-2 [&>div]:border-ink [&>div]:bg-paper [&>div]:shadow-[4px_4px_0_var(--ink)] [&>div>div:last-child]:self-stretch">
           <EmptyState
+            scene="trac-nghiem"
             title="Chưa đủ thẻ để làm trắc nghiệm"
             body={
               <span data-testid="not-enough">
@@ -390,7 +382,7 @@ export function QuizSession() {
                     <div className="progress-fill h-full rounded-full bg-teal" style={{ width: `${(have / QUIZ_LENGTH) * 100}%` }} />
                   </div>
                 </div>
-                <Link href="/on-tap" className={buttonClasses("primary", "lg")}>
+                <Link href="/on-tap" className={buttonClasses("lift", "xl")}>
                   Ôn tập
                 </Link>
               </div>

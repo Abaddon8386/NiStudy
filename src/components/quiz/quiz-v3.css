@@ -67,3 +67,29 @@
 html.low-power .q-opt[data-state="wrong"] {
   animation: none;
 }
+
+/* Màn vào: thẻ chế độ là giấy dày. Chọn = nền màu kỹ năng + dấu ✓ + bóng vàng; khóa = viền đứt, không bóng. */
+.quiz-mode {
+  border: 2px solid var(--ink);
+  box-shadow: 4px 4px 0 var(--ink);
+  transition:
+    transform 80ms var(--ease-out),
+    box-shadow 80ms var(--ease-out);
+}
+.quiz-mode[data-state="checked"] {
+  box-shadow: 4px 4px 0 var(--marker), 6px 6px 0 2px var(--ink);
+}
+.quiz-mode[data-state="locked"] {
+  border-style: dashed;
+  border-color: var(--ring);
+  box-shadow: none;
+}
+.quiz-mode:not([data-state="locked"]):active {
+  transform: translate(3px, 3px);
+  box-shadow: 1px 1px 0 var(--ink);
+}
+@media (prefers-reduced-motion: reduce) {
+  .quiz-mode {
+    transition: none;
+  }
+}
