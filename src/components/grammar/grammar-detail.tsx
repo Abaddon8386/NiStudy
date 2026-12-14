@@ -13,6 +13,7 @@ import { LessonHero, heroButtonVariant } from "@/ui/LessonHero";
 import { ToggleChip } from "@/ui/ToggleChip";
 import { SpeakButton } from "@/ui/SpeakButton";
 import { NoVoiceHint } from "@/ui/NoVoiceHint";
+import "@/ui/q-opt.css";
 import { Cloze } from "./cloze";
 import type { GrammarExercise } from "@/lib/domain/queue";
 import { getGrammar, listGrammar, type GrammarDetails, type GrammarListItem } from "@/lib/learning/grammar";
@@ -37,7 +38,7 @@ function Practice({ pointId, exercises }: { pointId: string; exercises: GrammarE
           const right = sel === ex.answer;
           return (
             <li key={i}>
-              <Card tone="sand" className="flex flex-col gap-3">
+              <Card tone="slab" className="flex flex-col gap-3">
                 <p className="text-[14px] font-bold text-ink-2">Câu {i + 1}</p>
                 <p className="text-[22px] leading-[2] [overflow-wrap:anywhere]">
                   <Cloze prompt={ex.prompt_ja} fill={sel !== null && right ? ex.answer : undefined} />
@@ -47,14 +48,7 @@ function Practice({ pointId, exercises }: { pointId: string; exercises: GrammarE
                   {shuffleChoices(`${pointId}:${i}`, ex.choices).map((c) => {
                     const isSel = sel === c;
                     const isAns = c === ex.answer;
-                    const state =
-                      sel === null
-                        ? "bg-paper hover:bg-hair"
-                        : isAns
-                          ? "bg-paper outline-4 outline-good"
-                          : isSel
-                            ? "bg-paper outline-4 outline-bad"
-                            : "bg-paper opacity-60";
+                    const state = sel === null ? undefined : isAns ? "right" : isSel ? "wrong" : "muted";
                     return (
                       <button
                         key={c}
@@ -63,7 +57,8 @@ function Practice({ pointId, exercises }: { pointId: string; exercises: GrammarE
                         disabled={sel !== null}
                         aria-pressed={isSel}
                         onClick={() => setPicked((p) => p.map((v, k) => (k === i ? c : v)))}
-                        className={`press font-jp min-h-12 rounded-full border-2 border-ink px-3 text-[20px] font-medium ${state}`}
+                        data-state={state}
+                        className="q-opt font-jp min-h-12 rounded-[20px] px-3 py-2 text-[20px] font-medium"
                       >
                         {sel !== null && isAns ? "✓ " : sel !== null && isSel ? "✕ " : ""}
                         {c}
@@ -92,7 +87,7 @@ function Practice({ pointId, exercises }: { pointId: string; exercises: GrammarE
       </ol>
       <div aria-live="polite" className="mt-4">
         {done ? (
-          <Card tone="hero" className="flex flex-wrap items-center justify-between gap-3">
+          <Card tone="hero" className="slab flex flex-wrap items-center justify-between gap-3 [--slab-shadow:var(--seal)]">
             <p className="text-[24px] leading-[1.2] font-extrabold">
               Đúng {correct}/{exercises.length} câu
             </p>

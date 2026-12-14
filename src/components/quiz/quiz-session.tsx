@@ -15,6 +15,7 @@ import { Notice } from "@/ui/Notice";
 import { skillById, toneClass } from "@/ui/skills";
 import { QuizResult, type SaveState } from "./quiz-result";
 import "@/components/review/review-v3.css";
+import "@/ui/q-opt.css";
 import "./quiz-v3.css";
 
 type Phase =
