@@ -157,6 +157,17 @@ export function speak(text: string, voice: SpeechSynthesisVoice | null, options:
     if (p.pitch !== undefined) u.pitch = p.pitch;
     u.onend = () => finish(turn);
     u.onerror = () => finish(turn);
+    // Đồng hồ canh: trình duyệt không bắn onend (Safari) thì quá hạn coi như đã xong, nút loa không kẹt (CODE-09).
+    // Hết hạn mà lượt vẫn là lượt hiện tại: hủy cả câu có thể còn kẹt trong hàng của trình duyệt.
+    turn.timer = setTimeout(() => {
+      if (current?.id !== turn.id) return;
+      finish(turn);
+      try {
+        synth.cancel();
+      } catch {
+        /* bỏ qua */
+      }
+    }, watchdogMs(text, p.rate));
     synth.speak(u);
   } catch {
     finish(turn);

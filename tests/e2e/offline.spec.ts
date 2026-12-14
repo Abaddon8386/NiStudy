@@ -116,6 +116,10 @@ const axe = async (page: Page) => {
   expect(r.violations.map((v) => `${v.id}: ${v.nodes.map((n) => n.target).join(" | ")}`)).toEqual([]);
 };
 
+/** Đọc localStorage, chịu được trang đang điều hướng (thử lại trong expect.poll). */
+const readLocal = (page: Page, key: string) =>
+  page.evaluate((k) => localStorage.getItem(k), key).catch(() => "đang điều hướng");
+
 const OFFLINE_MESSAGE = "Không có mạng. Không tải được thẻ mới; các lượt đã chấm sẽ được gửi khi có mạng.";
 
 async function startReview(page: Page, queue: Queue) {
@@ -178,6 +182,106 @@ test.describe("ôn tập khi mất mạng (FR-27, FR-28)", () => {
     // Phiên vẫn tiếp tục sau khi có mạng.
     await gradeGood(page);
     await progress(page, "4 / 4");
+  });
+
+  test("offline khi access token đã hết hạn (CODE-01): vẫn vào phiên đã lưu, chấm được, có mạng lại thì gửi", async ({
+    page,
+    context,
+  }) => {
+    test.setTimeout(120_000);
+    const { submitted, ctl } = await startReview(page, dueQueue(3));
+    await waitShell(page);
+    await page.getByRole("link", { name: "Bắt đầu ôn" }).click();
+    await expect(page).toHaveURL(/\/on-tap$/);
+    await beginReview(page);
+    await progress(page, "1 / 3");
+    await page.reload(); // để service worker cache chunk của trang; phiên đã lưu được tiếp tục
+    await progress(page, "1 / 3");
+    expect(await page.evaluate((k) => localStorage.getItem(k), `nihongo:onboarded:${USER_A}`)).toBe("1");
+
+    // Token trong cookie đã hết hạn; làm mới cần mạng.
+    const cookie = (await context.cookies()).find((c) => /auth-token$/.test(c.name));
+    expect(cookie).toBeTruthy();
+    const session = JSON.parse(Buffer.from(cookie!.value.replace(/^base64-/, ""), "base64url").toString("utf8"));
+    session.expires_at = Math.floor(Date.now() / 1000) - 3600;
+    await context.addCookies([{ ...cookie!, value: `base64-${Buffer.from(JSON.stringify(session)).toString("base64url")}` }]);
+    let refreshes = 0;
+    await page.route("**/auth/v1/token**", (route) => {
+      refreshes++;
+      return ctl.offline ? route.abort("internetdisconnected") : route.fallback();
+    });
+
+    await goOffline(context, ctl, true);
+    await page.reload();
+    // Không bị đưa về đăng nhập/giới thiệu; phiên đã lưu được tiếp tục.
+    await progress(page, "1 / 3");
+    await expect(page).toHaveURL(/\/on-tap$/);
+    await gradeGood(page);
+    await progress(page, "2 / 3");
+    await expect(page.getByText("Chưa ghi được lượt chấm này")).toHaveCount(0);
+    await expect.poll(async () => (await idbDump(page))?.outbox.length).toBe(1);
+    expect((await idbDump(page))?.outbox.every((r) => r.userId === USER_A)).toBe(true);
+    await expect.poll(async () => (await idbDump(page))?.session[0]?.state.index).toBe(1);
+    expect(submitted).toHaveLength(0);
+
+    // Có mạng lại: làm mới phiên thành công, lượt được gửi, kho rỗng; vẫn ở phiên ôn.
+    await goOffline(context, ctl, false);
+    await expect.poll(() => submitted.length, { timeout: 45_000 }).toBe(1);
+    expect(refreshes).toBeGreaterThan(0);
+    await expect.poll(async () => (await outboxIds(page)).length).toBe(0);
+    await expect(page).toHaveURL(/\/on-tap$/);
+    await gradeGood(page);
+    await progress(page, "3 / 3");
+  });
+
+  test("offline, máy không còn phiên nhưng dấu Khởi đầu còn sót: không vào app, dấu bị xóa", async ({ page, context }) => {
+    test.setTimeout(120_000);
+    const { ctl } = await startReview(page, dueQueue(2));
+    await waitShell(page);
+    await page.getByRole("link", { name: "Bắt đầu ôn" }).click();
+    await beginReview(page);
+    await page.reload(); // service worker cache chunk của /on-tap
+    await progress(page, "1 / 2");
+    const mark = `nihongo:onboarded:${USER_A}`;
+    expect(await page.evaluate((k) => localStorage.getItem(k), mark)).toBe("1");
+
+    // Cookie phiên mất (hết hạn/bị xóa) nhưng dấu còn: getSession trả {session: null, error: null}.
+    await context.clearCookies();
+    await goOffline(context, ctl, true);
+    await page.goto("/on-tap");
+    await expect(page).toHaveURL(/\/(dang-nhap|gioi-thieu)$/, { timeout: 30_000 });
+    await expect(page.locator("header p[aria-live]")).toHaveCount(0);
+    await expect.poll(() => readLocal(page, mark)).toBeNull();
+  });
+
+  test("offline khi token hết hạn: Đăng xuất xóa phiên trên máy, mở lại offline không vào được app", async ({ page, context }) => {
+    test.setTimeout(150_000);
+    const { ctl } = await startReview(page, dueQueue(2));
+    await waitShell(page);
+    await page.goto("/on-tap"); // tải chunk của phiên ôn khi còn mạng
+    await beginReview(page);
+    await page.goto("/cai-dat");
+    const signOut = page.getByRole("button", { name: "Đăng xuất" });
+    await expect(signOut).toBeVisible({ timeout: 15_000 });
+
+    const cookie = (await context.cookies()).find((c) => /auth-token$/.test(c.name));
+    expect(cookie).toBeTruthy();
+    const session = JSON.parse(Buffer.from(cookie!.value.replace(/^base64-/, ""), "base64url").toString("utf8"));
+    session.expires_at = Math.floor(Date.now() / 1000) - 3600;
+    await context.addCookies([{ ...cookie!, value: `base64-${Buffer.from(JSON.stringify(session)).toString("base64url")}` }]);
+    await page.route("**/auth/v1/**", (route) => (ctl.offline ? route.abort("internetdisconnected") : route.fallback()));
+    await goOffline(context, ctl, true);
+
+    await signOut.click();
+    await expect(page).toHaveURL(/\/(dang-nhap|gioi-thieu)$/, { timeout: 60_000 });
+    expect((await context.cookies()).filter((c) => /auth-token(\.\d+)?$/.test(c.name))).toEqual([]);
+    await expect.poll(() => readLocal(page, `nihongo:onboarded:${USER_A}`)).toBeNull();
+
+    // Mở lại app khi vẫn offline: không vào được phiên ôn.
+    await page.goto("/on-tap");
+    await expect(page).toHaveURL(/\/(dang-nhap|gioi-thieu)$/, { timeout: 30_000 });
+    await expect(page.locator("header p[aria-live]")).toHaveCount(0);
+    await expect(page.getByRole("button", { name: /Lật thẻ|Bắt đầu ôn/ })).toHaveCount(0);
   });
 
   test("máy chủ trả duplicate khi gửi lại: kho rỗng", async ({ page }) => {

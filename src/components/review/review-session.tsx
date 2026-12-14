@@ -10,7 +10,7 @@ import { advance, currentCard, isFinished, startSession, summarize, type Session
 import { canResume } from "@/lib/domain/session-resume";
 import { studyDate } from "@/lib/domain/study-day";
 import { deviceTimeZone, loadTodaySession } from "@/lib/learning/api";
-import { createClient } from "@/lib/supabase/client";
+import { useCurrentUserId } from "@/components/auth/current-user";
 import { dismissRejected, getOutbox, settleOutboxBeforeLoad, useOutboxFailing, usePendingCount, useRejectedCount, useUnpersistedCount } from "@/lib/learning/outbox";
 import { deleteSnapshot, loadSnapshot, saveSnapshot } from "@/lib/offline/db";
 import { useOnline } from "@/lib/offline/network-status";
@@ -73,6 +73,9 @@ export function ReviewSession() {
   const [flipped, setFlipped] = useState(false);
   const [previews, setPreviews] = useState<Record<FsrsRating, string> | null>(null);
   const sessionId = useRef<string>("");
+  // Người dùng của phiên này, lấy từ AuthGuard lúc start (có cả khi offline mà token đã hết hạn, CODE-01).
+  const guardUserId = useCurrentUserId();
+  const owner = useRef<string | null>(null);
   const studyDay = useRef<string>("");
   const busy = useRef(false);
   const [gradeError, setGradeError] = useState(false);
@@ -91,12 +94,8 @@ export function ReviewSession() {
     setLoad({ kind: "loading" });
     setFlipped(false);
     const today = studyDate(new Date(), deviceTimeZone());
-    let userId: string | undefined;
-    try {
-      userId = (await createClient().auth.getSession()).data.session?.user.id;
-    } catch {
-      /* không đọc được phiên: coi như phiên mới */
-    }
+    const userId = guardUserId ?? undefined;
+    owner.current = guardUserId;
     // Tiếp tục phiên đã lưu (cùng tài khoản, cùng ngày học, chưa xong), kể cả khi offline (FR-28).
     if (userId) {
       try {
@@ -128,7 +127,7 @@ export function ReviewSession() {
     const session = startSession(r.cards);
     // Hết thẻ thì vào thẳng màn "hết thẻ"; còn thẻ thì cho xem tóm tắt rồi mới bắt đầu.
     setLoad(r.cards.length > 0 ? { kind: "intro", session, userId } : { kind: "ready", session });
-  }, []);
+  }, [guardUserId]);
 
   // Bấm "Bắt đầu ôn": thẻ đầu hiện ngay; snapshot ghi nền sau đó (khôi phục phiên FR-28 không đổi).
   const begin = useCallback(() => {
@@ -203,8 +202,7 @@ export function ReviewSession() {
       busy.current = true;
       setGradeError(false);
       try {
-        const { data: sess } = await createClient().auth.getSession();
-        const userId = sess.session?.user.id;
+        const userId = owner.current;
         if (!userId) {
           setGradeError(true);
           return;
@@ -487,7 +485,15 @@ export function ReviewSession() {
         ) : null}
       </div>
 
-      <div className="mt-5 min-h-[152px] sm:min-h-[74px]">
+      {/* Dưới lg: sau khi lật, hàng nút chấm dính đáy màn hình (nền + viền trên) để luôn thấy; nội dung thẻ cuộn phía trên (UI-02). */}
+      <div
+        data-testid="rating-bar"
+        className={`mt-5 min-h-[152px] sm:min-h-[74px] ${
+          flipped
+            ? "max-lg:sticky max-lg:bottom-0 max-lg:z-30 max-lg:-mx-4 max-lg:border-t max-lg:border-hair max-lg:bg-washi max-lg:px-4 max-lg:pt-3 max-lg:pb-[calc(0.75rem+env(safe-area-inset-bottom))]"
+            : ""
+        }`}
+      >
         {flipped ? (
           <div className="rating-in grid grid-cols-2 gap-x-2 gap-y-3 sm:grid-cols-4">
             {RATING_LABELS.map(({ rating, label }) => (

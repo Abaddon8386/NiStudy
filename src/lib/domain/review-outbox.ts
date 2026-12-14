@@ -185,10 +185,23 @@ export class ReviewOutbox {
     this.onChange();
   }
 
+  /**
+   * Người dùng hiện tại; `currentUser` ném lỗi (ví dụ khóa Auth hết giờ khi hai tab cùng làm mới token) thì coi
+   * như chưa rõ (undefined): vòng gửi gọi fail() và đặt lịch thử lại, lượt không kẹt (CODE-08).
+   */
+  private async userNow(): Promise<string | null | undefined> {
+    try {
+      return await this.currentUser!();
+    } catch (e) {
+      this.warn("outbox: không đọc được người dùng hiện tại", e);
+      return undefined;
+    }
+  }
+
   /** Bỏ khỏi bộ nhớ lượt không thuộc người dùng hiện tại (bản bền của họ giữ nguyên). false: chưa rõ người dùng. */
   private async dropForeign(): Promise<boolean> {
     if (!this.currentUser) return true;
-    const uid = await this.currentUser();
+    const uid = await this.userNow();
     if (uid === undefined) return false;
     const foreign = this.items.filter((i) => i.userId !== uid);
     if (foreign.length > 0) {
@@ -242,7 +255,7 @@ export class ReviewOutbox {
       // Trong lúc chờ ghi bền phiên có thể đổi hoặc hàng chờ bị xóa: kiểm lại ngay trước khi gửi.
       if (this.epoch !== epoch) continue;
       if (this.currentUser) {
-        const uid = await this.currentUser();
+        const uid = await this.userNow();
         if (this.epoch !== epoch) continue;
         if (uid === undefined) return this.fail();
         if (batchItems.some((i) => i.userId !== uid)) continue;

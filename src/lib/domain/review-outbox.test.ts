@@ -295,6 +295,33 @@ describe("ReviewOutbox", () => {
     expect(submit).not.toHaveBeenCalled();
     expect(timers.length).toBeGreaterThan(0);
   });
+
+  it("currentUser ném lỗi (CODE-08): flush không reject, giữ lượt, hẹn thử lại; lần sau gửi được", async () => {
+    const submit = vi.fn(async (b: ReviewPayload[]) => ok(b));
+    const timers: { fn: () => void; ms: number }[] = [];
+    const warn = vi.fn();
+    let calls = 0;
+    const outbox = new ReviewOutbox(submit, {
+      warn,
+      currentUser: async () => {
+        if (calls++ === 0) throw new Error("LockAcquireTimeoutError");
+        return "X";
+      },
+      schedule: (fn, ms) => timers.push({ fn, ms }),
+    });
+    outbox.enqueue(mk(1), "X");
+    await expect(outbox.flush(true)).resolves.toBeUndefined();
+    expect(outbox.size).toBe(1);
+    expect(outbox.failing).toBe(true);
+    expect(submit).not.toHaveBeenCalled();
+    expect(timers).toHaveLength(1);
+    expect(warn).toHaveBeenCalledWith("outbox: không đọc được người dùng hiện tại", expect.any(Error));
+
+    await outbox.flush(true);
+    expect(submit).toHaveBeenCalledTimes(1);
+    expect(outbox.size).toBe(0);
+    expect(outbox.failing).toBe(false);
+  });
 });
 
 /** Kho bền giả trong bộ nhớ: ghi lại thứ tự thao tác để kiểm "ghi trước khi gửi". */

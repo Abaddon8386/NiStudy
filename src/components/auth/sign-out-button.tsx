@@ -6,34 +6,60 @@ import { flushOutbox, hydrateOutbox, pendingNow } from "@/lib/learning/outbox";
 import { clearLocalData } from "@/lib/offline/clear-local-data";
 import { createClient } from "@/lib/supabase/client";
 import { Button } from "@/ui/Button";
+import { useCurrentUserId } from "./current-user";
+import { clearLocalAuthCookies } from "./offline-user";
+
+/** signOut chờ đọc phiên (offline lúc token hết hạn: auth-js thử làm mới tới ~25s); quá hạn thì tự xóa phiên cục bộ. */
+const SIGN_OUT_WAIT_MS = 3000;
 
 export function SignOutButton() {
   const router = useRouter();
   const [pending, setPending] = useState(false);
   const [unsent, setUnsent] = useState<number | null>(null);
+  // Người dùng AuthGuard đã xác nhận (có cả khi offline mà token hết hạn: getSession trả null).
+  const guardUserId = useCurrentUserId();
 
   async function signOut() {
     setPending(true);
     // Lấy id TRƯỚC khi đăng xuất: dọn dữ liệu cục bộ chỉ của tài khoản này.
-    let userId: string | null = null;
-    try {
-      userId = (await createClient().auth.getSession()).data.session?.user.id ?? null;
-    } catch {
-      /* chưa rõ người dùng: clearLocalData chỉ dọn bộ nhớ */
+    let userId: string | null = guardUserId;
+    if (!userId) {
+      try {
+        userId = (await createClient().auth.getSession()).data.session?.user.id ?? null;
+      } catch {
+        /* chưa rõ người dùng: clearLocalData chỉ dọn bộ nhớ */
+      }
     }
+    // scope local: xóa phiên ở thiết bị này. Offline lúc token hết hạn auth-js không xóa được phiên (lỗi mạng khi
+    // đọc phiên) hoặc chờ lâu: khi đó tự xóa cookie phiên để lần mở sau (kể cả offline) không còn vào được app.
+    let removed = false;
+    let timer: ReturnType<typeof setTimeout> | undefined;
     try {
-      // scope local: xóa phiên ở thiết bị này, chạy được cả khi offline.
-      await createClient().auth.signOut({ scope: "local" });
+      const r = await Promise.race([
+        createClient().auth.signOut({ scope: "local" }),
+        new Promise<null>((res) => {
+          timer = setTimeout(() => res(null), SIGN_OUT_WAIT_MS);
+        }),
+      ]);
+      removed = r !== null && !r.error;
     } catch {
-      /* vẫn xóa dữ liệu cục bộ và rời trang */
+      /* xử lý như thất bại */
+    } finally {
+      clearTimeout(timer);
     }
     await clearLocalData(userId);
+    if (!removed) {
+      clearLocalAuthCookies();
+      // Tải lại cứng: bỏ client Auth trong bộ nhớ, kể cả lượt làm mới token đang chờ mạng (thành công sau sẽ ghi lại phiên).
+      window.location.replace("/dang-nhap");
+      return;
+    }
     router.replace("/dang-nhap");
   }
 
   async function onClick() {
     // Đếm cả lượt còn trong IndexedDB của người dùng hiện tại (FR-30), kể cả khi app vừa mở.
-    await hydrateOutbox();
+    await hydrateOutbox(false, guardUserId);
     if (pendingNow() > 0 && navigator.onLine) {
       setPending(true);
       try {

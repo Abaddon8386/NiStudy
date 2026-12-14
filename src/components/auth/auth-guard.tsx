@@ -5,6 +5,20 @@ import { useEffect, useRef, useState } from "react";
 import { clearOutbox, hydrateOutbox } from "@/lib/learning/outbox";
 import { clearOnboardedMark, hasOnboardedMark, setOnboardedMark } from "@/lib/profile/onboarded-mark";
 import { createClient } from "@/lib/supabase/client";
+import { CurrentUserContext } from "./current-user";
+import { isNetworkSessionError, soleOnboardedUser } from "./offline-user";
+
+/** Offline mà getSession chưa trả sau chừng này (auth-js đang thử làm mới token hết hạn, tới ~25s) thì vào chế độ offline. */
+const OFFLINE_WAIT_MS = 1000;
+
+/** Người dùng duy nhất có dấu Khởi đầu trên máy (xem offline-user.ts); null nếu không chắc. */
+function knownOfflineUser(): string | null {
+  try {
+    return soleOnboardedUser(localStorage);
+  } catch {
+    return null;
+  }
+}
 
 /**
  * Chặn trang cần đăng nhập ở phía trình duyệt. Không chuyển hướng ở proxy vì vỏ ứng dụng được
@@ -15,6 +29,7 @@ export function AuthGuard({ children }: { children: React.ReactNode }) {
   const router = useRouter();
   const pathname = usePathname();
   const [ready, setReady] = useState(false);
+  const [userId, setUserId] = useState<string | null>(null);
   // Đường dẫn hiện tại cho các hàm trong effect mà không đăng ký lại listener/getSession mỗi lần đổi trang.
   const pathnameRef = useRef(pathname);
   // Xử lý đổi trang của effect đang chạy (null khi chưa mount hoặc đã dọn).
@@ -32,6 +47,9 @@ export function AuthGuard({ children }: { children: React.ReactNode }) {
     let signedOut = false;
     // Người dùng mà effect này đang theo dõi (gán sau getSession), để xóa dấu của họ khi đăng xuất.
     let uid: string | null = null;
+    // Chế độ offline: không làm mới được phiên vì mất mạng, dùng người dùng đã biết trên máy (CODE-01, FR-27/28).
+    // Không gọi máy chủ; khi có mạng lại recheckSession kiểm phiên thật.
+    let offlineMode = false;
     const supabase = createClient();
 
     // Mỗi người dùng chỉ kiểm hồ sơ một lần thành công; offline/lỗi thì thử lại ở lần điều hướng sau.
@@ -41,7 +59,7 @@ export function AuthGuard({ children }: { children: React.ReactNode }) {
     /** true khi đã chuyển sang /khoi-dau (không hiện nội dung trang hiện tại). */
     async function verifyProfile(): Promise<boolean> {
       const userId = uid;
-      if (!userId || profileChecked || verifying || pathnameRef.current === "/khoi-dau") return false;
+      if (!userId || offlineMode || profileChecked || verifying || pathnameRef.current === "/khoi-dau") return false;
       if (!navigator.onLine) return false;
       verifying = true;
       try {
@@ -77,16 +95,65 @@ export function AuthGuard({ children }: { children: React.ReactNode }) {
       else void verifyProfile();
     };
 
+    function enterOffline(userId: string) {
+      uid = userId;
+      offlineMode = true;
+      setUserId(userId);
+      setReady(true);
+    }
+
+    // Có phiên thật của đúng người: thoát chế độ offline, nạp và gửi lượt chờ, kiểm hồ sơ như bình thường.
+    function leaveOffline() {
+      if (!offlineMode || cancelled || signedOut) return;
+      offlineMode = false;
+      void hydrateOutbox(true);
+      void verifyProfile();
+    }
+
     async function check() {
-      const { data } = await supabase.auth.getSession();
+      const sessionP = supabase.auth.getSession();
+      if (!navigator.onLine) {
+        const offlineUser = knownOfflineUser();
+        if (offlineUser) {
+          let timer: ReturnType<typeof setTimeout> | undefined;
+          const early = await Promise.race([
+            sessionP,
+            new Promise<null>((r) => {
+              timer = setTimeout(() => r(null), OFFLINE_WAIT_MS);
+            }),
+          ]);
+          clearTimeout(timer);
+          if (cancelled) return;
+          if (early === null) {
+            // getSession còn chờ nghĩa là auth-js đang làm mới một phiên CÓ trong kho (token hết hạn): không chờ. Kết quả về muộn thì kiểm lại như khi có mạng.
+            enterOffline(offlineUser);
+            void sessionP.then(() => recheckSession()).catch(() => {});
+            return;
+          }
+        }
+      }
+      const { data, error } = await sessionP;
       if (cancelled) return;
       if (!data.session) {
-        // Khách mới vào trang chính thì xem trang giới thiệu; các trang app khác về đăng nhập.
-        router.replace(pathnameRef.current === "/" ? "/gioi-thieu" : "/dang-nhap");
+        // Có phiên trong kho nhưng không tới được máy chủ Auth (lỗi mạng, không phải bị từ chối) và máy chỉ có
+        // một người dùng: tiếp tục offline. `error === null` là máy không có phiên, kể cả khi offline.
+        const sole = knownOfflineUser();
+        if (sole && isNetworkSessionError(error)) {
+          enterOffline(sole);
+          return;
+        }
+        // Không có phiên: dấu Khởi đầu còn sót (đăng xuất offline, phiên bị thu hồi khi app đóng, cookie hết hạn)
+        // không được mở đường offline cho người sau.
+        if (sole) clearOnboardedMark(sole);
+        // Khách mới vào trang chính thì xem trang giới thiệu; các trang app khác về đăng nhập. Offline thì về
+        // /gioi-thieu (đã precache): /dang-nhap chưa precache nên service worker trả vỏ "/" tại URL đó, guard lại
+        // chuyển sang chính nó và tải lại lặp mãi.
+        router.replace(pathnameRef.current === "/" || !navigator.onLine ? "/gioi-thieu" : "/dang-nhap");
         return;
       }
       const userId = data.session.user.id;
       uid = userId;
+      setUserId(userId);
       // Nạp lại lượt ôn chưa gửi của người dùng này từ IndexedDB và gửi (FR-27).
       void hydrateOutbox();
       // Dấu chỉ là gợi ý hiển thị: có dấu của đúng người này thì hiện nội dung ngay, máy chủ kiểm ở nền.
@@ -122,6 +189,8 @@ export function AuthGuard({ children }: { children: React.ReactNode }) {
     const { data: sub } = supabase.auth.onAuthStateChange((event, session) => {
       if (event === "SIGNED_OUT") handleSignedOut();
       else if (isOtherUser(session?.user.id)) handleAccountChanged();
+      // Ngoài callback (setTimeout): gọi Supabase ngay trong onAuthStateChange có thể chờ khóa Auth của chính nó.
+      else if (offlineMode && session && session.user.id === uid) setTimeout(leaveOffline, 0);
     });
 
     // Dự phòng khi trình duyệt không phát sự kiện giữa các tab: kiểm lại phiên khi tab hiện/lấy focus.
@@ -132,10 +201,13 @@ export function AuthGuard({ children }: { children: React.ReactNode }) {
         if (cancelled || signedOut) return;
         // Không có phiên VÀ không lỗi mới là đã đăng xuất. Mất mạng lúc token hết hạn thì getSession trả lỗi
         // làm mới phiên: giữ nguyên màn (FR-28), không đẩy về đăng nhập mỗi lần quay lại tab.
+        // Chế độ offline: chỉ lỗi mạng mới giữ; lỗi khác (refresh token bị từ chối) là phiên đã chết.
         if (!data.session) {
-          if (!error) handleSignedOut();
+          if (offlineMode ? !isNetworkSessionError(error) : !error) handleSignedOut();
         } else if (isOtherUser(data.session.user.id)) {
           handleAccountChanged();
+        } else {
+          leaveOffline();
         }
       } catch {
         /* lỗi đọc phiên cục bộ: giữ nguyên */
@@ -143,12 +215,14 @@ export function AuthGuard({ children }: { children: React.ReactNode }) {
     }
     document.addEventListener("visibilitychange", recheckSession);
     window.addEventListener("focus", recheckSession);
+    window.addEventListener("online", recheckSession);
     return () => {
       cancelled = true;
       onPathChangeRef.current = null;
       sub.subscription.unsubscribe();
       document.removeEventListener("visibilitychange", recheckSession);
       window.removeEventListener("focus", recheckSession);
+      window.removeEventListener("online", recheckSession);
     };
   }, [router]);
 
@@ -158,5 +232,5 @@ export function AuthGuard({ children }: { children: React.ReactNode }) {
   }, [pathname]);
 
   if (!ready) return <div aria-busy="true" className="min-h-dvh" />;
-  return <>{children}</>;
+  return <CurrentUserContext.Provider value={userId}>{children}</CurrentUserContext.Provider>;
 }

@@ -290,3 +290,35 @@ describe("speakSequence: đồng hồ canh khi onend không bắn", () => {
     expect(onEnd).toHaveBeenCalledTimes(1);
   });
 });
+
+describe("speak: đồng hồ canh khi onend không bắn (CODE-09)", () => {
+  beforeEach(() => vi.useFakeTimers());
+  afterEach(() => vi.useRealTimers());
+
+  it("quá hạn theo độ dài và tốc độ thì onEnd một lần; onend muộn không gọi lại", () => {
+    const onEnd = vi.fn();
+    const text = "あ".repeat(20); // 20 × 400ms / 0.9 ≈ 8889ms
+    speak(text, null, { onEnd });
+    vi.advanceTimersByTime(watchdogMs(text, 0.9) - 1);
+    expect(onEnd).not.toHaveBeenCalled();
+    const before = cancels;
+    vi.advanceTimersByTime(1);
+    expect(onEnd).toHaveBeenCalledTimes(1);
+    expect(cancels).toBe(before + 1); // câu kẹt bị hủy
+    spoken[0].onend?.();
+    expect(onEnd).toHaveBeenCalledTimes(1);
+  });
+
+  it("onend đúng hạn hủy đồng hồ: không gọi onEnd lần hai, không đóng lượt sau", () => {
+    const first = vi.fn();
+    const second = vi.fn();
+    speak("A", null, { onEnd: first });
+    spoken[0].onend?.();
+    speak("B", null, { onEnd: second });
+    vi.advanceTimersByTime(3999);
+    expect(first).toHaveBeenCalledTimes(1);
+    expect(second).not.toHaveBeenCalled();
+    vi.advanceTimersByTime(1);
+    expect(second).toHaveBeenCalledTimes(1);
+  });
+});

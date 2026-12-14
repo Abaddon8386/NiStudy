@@ -41,10 +41,13 @@ function subscribe(fn: () => void) {
   return () => void listeners.delete(fn);
 }
 
-/** Nạp lượt chưa gửi của người dùng hiện tại từ IndexedDB vào hàng chờ và thử gửi (FR-27). */
-export async function hydrateOutbox(force = false): Promise<void> {
+/**
+ * Nạp lượt chưa gửi của người dùng hiện tại từ IndexedDB vào hàng chờ và thử gửi (FR-27).
+ * `userId` đã biết (từ AuthGuard) thì không đọc phiên: offline lúc token hết hạn getSession chờ làm mới tới ~25s.
+ */
+export async function hydrateOutbox(force = false, userId?: string | null): Promise<void> {
   try {
-    const id = await currentUserId();
+    const id = userId ?? (await currentUserId());
     if (id) await getOutbox().hydrate(id, force);
   } catch (e) {
     console.warn("outbox: không nạp lại được", e);
