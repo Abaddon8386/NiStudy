@@ -3,13 +3,19 @@ import { dayEnd, studyDate } from "@/lib/domain/study-day";
 import { buildSession, type SessionCard, type TodayQueue } from "@/lib/domain/queue";
 import { SubmitError, type SubmitResult } from "@/lib/domain/review-outbox";
 import type { ReviewPayload } from "@/lib/domain/review";
-import { fetchProfile } from "@/lib/profile/settings";
+import { fetchProfile, type Level } from "@/lib/profile/settings";
 
 export function deviceTimeZone(): string {
   return Intl.DateTimeFormat().resolvedOptions().timeZone;
 }
 
-export type LoadResult = { ok: true; cards: SessionCard[] } | { ok: false; error: string };
+/**
+ * `level`: cấp hồ sơ. `levelExhausted`: không còn thẻ mới nào của cấp (kana nếu chưa biết kana, kanji, từ, ngữ pháp);
+ * `new_candidates` rỗng nghĩa là hết thẻ chưa học, khác với hết hạn mức hôm nay (FR-06).
+ */
+export type LoadResult =
+  | { ok: true; cards: SessionCard[]; level: Level; levelExhausted: boolean }
+  | { ok: false; error: string };
 
 /** Tải hàng đợi hôm nay (RPC get_today_queue) và dựng danh sách thẻ của phiên (FR-13, FR-16). */
 export async function loadTodaySession(now: Date = new Date()): Promise<LoadResult> {
@@ -39,6 +45,8 @@ export async function loadTodaySession(now: Date = new Date()): Promise<LoadResu
         newPerDay: p.newPerDay,
         knowsKana: p.knowsKana,
       }),
+      level: p.level,
+      levelExhausted: q.new_candidates.length === 0,
     };
   } catch (e) {
     return { ok: false, error: e instanceof Error ? e.message : "network" };

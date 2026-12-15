@@ -1,6 +1,7 @@
 import Link from "next/link";
 import { EmptyState } from "@/ui/EmptyState";
 import { Button } from "@/ui/Button";
+import { LevelUpOffer, type LevelOfferState } from "./level-up-offer";
 import { skillById, toneClass, type SkillId } from "@/ui/skills";
 
 const NEXT: SkillId[] = ["doc", "nghe", "trac-nghiem"];
@@ -9,7 +10,7 @@ const NEXT: SkillId[] = ["doc", "nghe", "trac-nghiem"];
  * Trạng thái "hết thẻ" của phiên ôn: tranh sẵn có + hành động tiếp theo.
  * Hàng chờ chỉ có thẻ đến hạn tính đến hết hôm nay nên không biết giờ có thẻ kế tiếp: không nêu ngày giờ.
  */
-export function ReviewEmpty() {
+export function ReviewEmpty({ levelOffer = null }: { levelOffer?: LevelOfferState | null }) {
   return (
     <main
       id="noi-dung"
@@ -30,6 +31,7 @@ export function ReviewEmpty() {
           </div>
         }
       />
+      <LevelUpOffer offer={levelOffer} />
       <section aria-labelledby="empty-next">
         <h2 id="empty-next" className="text-[14px] font-bold text-ink-2">
           Luyện thêm trong lúc chờ

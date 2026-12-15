@@ -8,6 +8,7 @@ import { NightSky } from "@/components/celebrate/NightSky";
 import { RejectedNotice } from "./rejected-notice";
 import { milestoneLine } from "@/lib/domain/streak-milestones";
 import { Button } from "@/ui/Button";
+import { LevelUpOffer, type LevelOfferState } from "./level-up-offer";
 import "./review-v3.css";
 
 const RATINGS = [
@@ -30,6 +31,7 @@ export function ReviewSummary({
   rejected = 0,
   onDismissRejected,
   milestone = null,
+  levelOffer = null,
   onContinue,
 }: {
   summary: SessionSummary;
@@ -38,6 +40,8 @@ export function ReviewSummary({
   onDismissRejected?: () => void;
   /** Mốc chuỗi ngày vừa chạm lần đầu (3, 7, 14...). */
   milestone?: number | null;
+  /** Cấp hồ sơ + đã hết thẻ mới (FR-06); null thì không đề nghị. */
+  levelOffer?: LevelOfferState | null;
   /** Có thì hiện "Ôn tiếp" (phiên ôn bớt: còn thẻ cũ chưa ôn). */
   onContinue?: () => void;
 }) {
@@ -99,6 +103,8 @@ export function ReviewSummary({
         </div>
 
         <RejectedNotice count={rejected} onDismiss={onDismissRejected} />
+
+        <LevelUpOffer offer={levelOffer} />
 
         <div className="flex flex-col gap-4">
           {onContinue ? (

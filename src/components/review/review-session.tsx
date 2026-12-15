@@ -25,6 +25,7 @@ import { ReviewSummary } from "./review-summary";
 import { Notice } from "@/ui/Notice";
 import { RejectedNotice } from "./rejected-notice";
 import { ReviewEmpty } from "./review-empty";
+import type { LevelOfferState } from "./level-up-offer";
 import { ReviewStart } from "./review-start";
 import { summarizeStart } from "./start-summary";
 import { RatingButton } from "@/ui/RatingButton";
@@ -99,12 +100,15 @@ export function ReviewSession() {
   // Phiên "ôn bớt" (chỉ 30 thẻ cũ): cuối phiên có nút "Ôn tiếp". Không lưu vào snapshot nên phiên khôi phục không có nút này.
   const [limited, setLimited] = useState(false);
   const [milestone, setMilestone] = useState<number | null>(null);
+  // Cấp hồ sơ + đã hết thẻ mới chưa (FR-06). Chỉ có khi hàng chờ vừa tải; phiên khôi phục từ snapshot thì null (không đề nghị).
+  const [levelOffer, setLevelOffer] = useState<LevelOfferState | null>(null);
 
   const start = useCallback(async () => {
     setLoad({ kind: "loading" });
     setFlipped(false);
     setLimited(false);
     setMilestone(null);
+    setLevelOffer(null);
     const today = studyDate(new Date(), deviceTimeZone());
     const userId = guardUserId ?? undefined;
     owner.current = guardUserId;
@@ -137,6 +141,7 @@ export function ReviewSession() {
       return;
     }
     const session = startSession(r.cards);
+    setLevelOffer({ level: r.level, exhausted: r.levelExhausted });
     // Hết thẻ thì vào thẳng màn "hết thẻ"; còn thẻ thì cho xem tóm tắt rồi mới bắt đầu.
     setLoad(r.cards.length > 0 ? { kind: "intro", session, userId } : { kind: "ready", session });
   }, [guardUserId]);
@@ -434,7 +439,7 @@ export function ReviewSession() {
   }
 
   const s = load.session;
-  if (s.cards.length === 0) return <ReviewEmpty />;
+  if (s.cards.length === 0) return <ReviewEmpty levelOffer={levelOffer} />;
 
   if (isFinished(s) || !card || !summary) {
     return (
@@ -444,6 +449,7 @@ export function ReviewSession() {
         rejected={rejected}
         onDismissRejected={dismissRejected}
         milestone={milestone}
+        levelOffer={levelOffer}
         onContinue={limited ? () => void start() : undefined}
       />
     );
