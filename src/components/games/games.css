@@ -1,0 +1,32 @@
+/*
+ * Luyện từ: ô ghép dùng nền .q-opt (src/ui/q-opt.css). Chọn = nền vàng; đã ghép = mờ + dấu ✓ (không chặn đọc);
+ * sai = rung .q-opt 120ms. Chỉ transform/opacity; ≤160ms; reduced-motion/low-power tắt rung (trong q-opt.css).
+ */
+.g-tile[aria-pressed="true"] {
+  --q-shadow: var(--ink);
+  background: var(--marker);
+  transform: translate(2px, 2px);
+  box-shadow: 2px 2px 0 var(--q-shadow);
+}
+.g-tile[data-matched="true"] {
+  --q-shadow: var(--teal);
+  border-color: var(--teal);
+  background: #e4f0ee;
+  opacity: 0.55;
+  transform: translate(3px, 3px);
+  box-shadow: 1px 1px 0 var(--q-shadow);
+  transition: opacity 120ms linear;
+}
+.g-tile[data-matched="true"]:disabled {
+  cursor: default;
+}
+.g-tile:focus-visible,
+.g-opt:focus-visible {
+  outline: 3px solid var(--ink);
+  outline-offset: 3px;
+}
+@media (prefers-reduced-motion: reduce) {
+  .g-tile[data-matched="true"] {
+    transition: none;
+  }
+}

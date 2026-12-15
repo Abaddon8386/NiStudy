@@ -1,14 +1,18 @@
 "use client";
 
 import { useEffect, useMemo, useRef, useState } from "react";
+import { useCurrentUserId } from "@/components/auth/current-user";
+import { useMistakeCount } from "@/components/mistakes/use-mistake-count";
 import { FURIGANA_KEY, readFlag, writeFlag } from "@/components/reading/flags";
 import {
+  practiceLabel,
   scoreMockTest,
   type Answers,
   type MockQuestion,
   type MockSection,
   type MockTest,
   type QuestionOutcome,
+  type SectionId,
 } from "@/lib/mock-test";
 import type { ReadingPassage } from "@/lib/learning/reading";
 import { Button } from "@/ui/Button";
@@ -115,13 +119,20 @@ export function ResultView({
   timedOut,
   onNew,
   onBack,
+  onPractice,
 }: {
   test: MockTest;
   answers: Answers;
   timedOut: boolean;
   onNew: () => void;
   onBack: () => void;
+  /** Dựng bài luyện cho một phần; false nếu không dựng được. */
+  onPractice: (section: SectionId) => Promise<boolean>;
 }) {
+  const userId = useCurrentUserId();
+  const mistakeCount = useMistakeCount(userId);
+  const [practiceFailed, setPracticeFailed] = useState(false);
+  const [practicing, setPracticing] = useState(false);
   const score = useMemo(() => scoreMockTest(test, answers), [test, answers]);
   const [showRuby, setShowRuby] = useState(() => readFlag(FURIGANA_KEY, true));
   const headRef = useRef<HTMLHeadingElement>(null);
@@ -206,10 +217,30 @@ export function ResultView({
             <p className="text-base">
               Phần <strong>{weakest.title}</strong> đang thấp nhất ({weakest.correct}/{weakest.total} câu, {weakest.pct}%).
             </p>
-            <Button href={SECTION_STUDY[weakest.id].href} variant="secondary">
-              {SECTION_STUDY[weakest.id].label}
-              <span aria-hidden="true">→</span>
-            </Button>
+            <div className="flex flex-wrap gap-3">
+              <Button
+                variant="lift"
+                data-testid="mock-practice"
+                loading={practicing}
+                onClick={() => {
+                  setPracticing(true);
+                  setPracticeFailed(false);
+                  void onPractice(weakest.id).then((ok) => {
+                    if (!ok) {
+                      setPracticeFailed(true);
+                      setPracticing(false);
+                    }
+                  });
+                }}
+              >
+                {practiceLabel(weakest.id)}
+              </Button>
+              <Button href={SECTION_STUDY[weakest.id].href} variant="secondary">
+                {SECTION_STUDY[weakest.id].label}
+                <span aria-hidden="true">→</span>
+              </Button>
+            </div>
+            {practiceFailed ? <Notice tone="error">Chưa dựng được bài luyện, cần kết nối mạng. Thử lại sau nhé.</Notice> : null}
           </div>
         ) : (
           <p className="mt-3 text-base" data-testid="mock-advice">
@@ -222,6 +253,11 @@ export function ResultView({
         <Button size="lg" onClick={onNew}>
           Làm đề mới
         </Button>
+        {mistakeCount > 0 ? (
+          <Button href="/on-loi-sai" variant="secondary" data-testid="mistakes-review-link">
+            Ôn lại câu sai
+          </Button>
+        ) : null}
         <Button variant="ghost" onClick={onBack}>
           Về màn bắt đầu
         </Button>

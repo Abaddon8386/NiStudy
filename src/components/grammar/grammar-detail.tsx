@@ -1,6 +1,8 @@
 "use client";
 
 import { useEffect, useState } from "react";
+import { useCurrentUserId } from "@/components/auth/current-user";
+import { mistakeFromGrammar, recordMistakes } from "@/lib/mistakes";
 import { rubyToReading } from "@/ui/ruby-parse";
 import { Button } from "@/ui/Button";
 import { Card } from "@/ui/Card";
@@ -26,6 +28,7 @@ const wrap = "flex flex-col px-4 pt-4 pb-8 lg:px-10 lg:pt-10";
 /** Luyện tập tại chỗ: không vào FSRS, không gọi RPC. */
 function Practice({ pointId, exercises }: { pointId: string; exercises: GrammarExercise[] }) {
   const [picked, setPicked] = useState<(string | null)[]>(() => exercises.map(() => null));
+  const userId = useCurrentUserId();
   const done = picked.every((p) => p !== null);
   const correct = picked.filter((p, i) => p === exercises[i].answer).length;
 
@@ -56,7 +59,10 @@ function Practice({ pointId, exercises }: { pointId: string; exercises: GrammarE
                         lang="ja"
                         disabled={sel !== null}
                         aria-pressed={isSel}
-                        onClick={() => setPicked((p) => p.map((v, k) => (k === i ? c : v)))}
+                        onClick={() => {
+                          if (c !== ex.answer) recordMistakes(userId, [mistakeFromGrammar(pointId, i, ex, shuffleChoices(`${pointId}:${i}`, ex.choices))]);
+                          setPicked((p) => p.map((v, k) => (k === i ? c : v)));
+                        }}
                         data-state={state}
                         className="q-opt font-jp min-h-12 rounded-[20px] px-3 py-2 text-[20px] font-medium"
                       >

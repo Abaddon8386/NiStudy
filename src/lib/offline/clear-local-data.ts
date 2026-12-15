@@ -1,11 +1,14 @@
 import { clearOutbox } from "@/lib/learning/outbox";
 import { KAIWA_DONE_PREFIX } from "@/lib/learning/kaiwa";
+import { gamesStorageKey } from "@/lib/games/records";
+import { MISTAKES_PREFIX } from "@/lib/mistakes/mistakes";
 import { MOCK_STORAGE_PREFIX } from "@/lib/mock-test/storage";
 import { ONBOARDED_MARK_PREFIX } from "@/lib/profile/onboarded-mark";
 import { deleteUserData } from "./db";
 
 const HOME_STAMPED_PREFIX = "nihongo:home-stamped:";
 const NOI_PRACTICED_PREFIX = "nihongo:noi-practiced:";
+export const STREAK_MILESTONES_PREFIX = "nihongo:streak-milestones:";
 
 /**
  * Xóa dữ liệu cục bộ của MỘT tài khoản khi đăng xuất / xóa tài khoản (FR-03, FR-30).
@@ -18,7 +21,7 @@ export async function clearLocalData(userId?: string | null): Promise<void> {
   clearOutbox();
   if (userId) {
     try {
-      // Khóa localStorage gắn userId: dấu "đã luyện" của /noi, tiến độ kaiwa, thi thử (bài đang làm + lịch sử), dấu Khởi đầu, dấu triện trang chính.
+      // Khóa localStorage gắn userId: dấu "đã luyện" của /noi, tiến độ kaiwa, thi thử (bài đang làm + lịch sử), kỷ lục Luyện từ, dấu Khởi đầu, dấu triện trang chính.
       // Tùy chọn thiết bị dùng chung (auto-speak, voice, voice-style, voice-per-speaker, voice-cast, reading-*, listening-*, quiz-mode) được giữ.
       for (let i = localStorage.length - 1; i >= 0; i--) {
         const k = localStorage.key(i);
@@ -28,6 +31,9 @@ export async function clearLocalData(userId?: string | null): Promise<void> {
           k === `${KAIWA_DONE_PREFIX}${userId}` ||
           k === `${ONBOARDED_MARK_PREFIX}${userId}` ||
           k === `${HOME_STAMPED_PREFIX}${userId}` ||
+          k === `${MISTAKES_PREFIX}${userId}` ||
+          k === gamesStorageKey(userId) ||
+          k === `${STREAK_MILESTONES_PREFIX}${userId}` ||
           (k.startsWith(MOCK_STORAGE_PREFIX) && k.endsWith(`:${userId}`))
         )
           localStorage.removeItem(k);

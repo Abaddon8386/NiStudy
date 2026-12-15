@@ -2,9 +2,12 @@
 
 import Link from "next/link";
 import { useCallback, useEffect, useMemo, useRef, useState, useSyncExternalStore } from "react";
+import { useCurrentUserId } from "@/components/auth/current-user";
+import { useMistakeCount } from "@/components/mistakes/use-mistake-count";
 import { newId } from "@/lib/domain/review";
 import { buildQuiz, QUIZ_LENGTH, scoreQuiz, type QuizMode, type QuizQuestion } from "@/lib/domain/quiz";
 import { loadQuizData, submitQuiz, type QuizData } from "@/lib/learning/quiz";
+import { mistakeFromQuiz, recordMistakes } from "@/lib/mistakes";
 import { speak, useJapaneseVoice } from "@/lib/speech";
 import { BigKanji } from "@/ui/BigKanji";
 import { Button } from "@/ui/Button";
@@ -80,6 +83,8 @@ export function QuizSession() {
   const [pickedMode, setPickedMode] = useState<QuizMode>(readMode);
   const mode: QuizMode = pickedMode === "listen" && listenOk ? "listen" : "read";
   const [playing, setPlaying] = useState(false);
+  const userId = useCurrentUserId();
+  const mistakeCount = useMistakeCount(userId);
 
   /** Phát cách đọc của câu nghe; phải gọi ngay trong thao tác bấm/phím (iOS). */
   const play = useCallback(
@@ -145,13 +150,14 @@ export function QuizSession() {
   const choose = useCallback(
     (i: number) => {
       if (!q || answers[index] != null) return;
+      if (i !== q.correctIndex) recordMistakes(userId, [mistakeFromQuiz(q)]);
       setAnswers((a) => {
         const n = a.slice();
         n[index] = i;
         return n;
       });
     },
-    [q, answers, index],
+    [q, answers, index, userId],
   );
 
   const next = useCallback(() => {
@@ -346,6 +352,28 @@ export function QuizSession() {
               →
             </span>
           </Link>
+          {mistakeCount > 0 ? (
+            <Link
+              href="/on-loi-sai"
+              data-testid="mistakes-entry"
+              className="press slab flex min-h-[88px] items-center gap-4 rounded-[24px] bg-paper p-4"
+            >
+              <span
+                aria-hidden="true"
+                lang="ja"
+                className="font-jp flex size-14 shrink-0 items-center justify-center rounded-2xl bg-seal text-[32px] leading-none font-bold text-paper"
+              >
+                復
+              </span>
+              <span className="min-w-0 flex-1">
+                <span className="block text-[20px] leading-tight font-bold">Ôn lại {mistakeCount} câu sai</span>
+                <span className="block text-base leading-snug text-ink-2">Đúng 2 lần liên tiếp thì được gỡ khỏi danh sách</span>
+              </span>
+              <span aria-hidden="true" className="text-[24px] font-bold">
+                →
+              </span>
+            </Link>
+          ) : null}
         </div>
       </main>
     );
@@ -402,7 +430,7 @@ export function QuizSession() {
   }
 
   if (score) {
-    return <QuizResult score={score} save={save} onRetry={() => void send(score.correct)} onAgain={() => begin(mode)} />;
+    return <QuizResult score={score} save={save} mistakeCount={mistakeCount} onRetry={() => void send(score.correct)} onAgain={() => begin(mode)} />;
   }
 
   if (!q || !questions) return null;

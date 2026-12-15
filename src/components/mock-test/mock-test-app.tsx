@@ -7,6 +7,7 @@ import {
   addHistory,
   browserStorage,
   buildMockTest,
+  buildPracticeTest,
   clearProgress,
   isExpired,
   loadHistory,
@@ -22,10 +23,13 @@ import {
   type MockProgress,
   type MockSource,
   type MockTest,
+  type SectionId,
 } from "@/lib/mock-test";
 import { loadMockSource } from "@/lib/mock-test/load";
 import { Button } from "@/ui/Button";
 import { Notice } from "@/ui/Notice";
+import { PracticeView } from "./practice-view";
+import { recordMockMistakes } from "./record-mistakes";
 import { ResultView } from "./result-view";
 import { StartScreen, type PlanState } from "./start-screen";
 import { TestView, type FinishPayload } from "./test-view";
@@ -35,6 +39,7 @@ type Phase =
   | { k: "start" }
   | { k: "taking"; test: MockTest; progress: MockProgress }
   | { k: "result"; test: MockTest; answers: Answers; timedOut: boolean }
+  | { k: "practice"; test: MockTest; section: SectionId }
   | { k: "error"; retry: () => void; discard?: () => void };
 
 const CHANGED_NOTICE = "Đề đã thay đổi do cập nhật nội dung, bài đang làm không mở lại được. Bạn có thể làm đề mới.";
@@ -80,6 +85,8 @@ export function MockTestApp() {
       sig: testSignature(test),
     });
     clearProgress(st, uid.current);
+    // Cùng nguồn userId với lịch sử; "local" (chưa biết người dùng) thì không ghi.
+    recordMockMistakes(uid.current === "local" ? null : uid.current, test, p.answers);
     setHistory(next);
     setPhase({ k: "result", test, answers: p.answers, timedOut: p.timedOut });
   }, []);
@@ -177,6 +184,18 @@ export function MockTestApp() {
     }
   }
 
+  /** Bài luyện phần yếu: seed mới, không ghi lịch sử. Trả false khi không dựng được (mất mạng, phần không có câu). */
+  async function practice(l: MockLevel, section: SectionId): Promise<boolean> {
+    try {
+      const test = buildPracticeTest(l, newSeed(), await source(l), section);
+      if (test.sections[0].questions.length === 0) return false;
+      setPhase({ k: "practice", test, section });
+      return true;
+    } catch {
+      return false;
+    }
+  }
+
   async function review(e: HistoryEntry) {
     try {
       const test = buildMockTest(e.level, e.seed, await source(e.level));
@@ -224,9 +243,25 @@ export function MockTestApp() {
     return <TestView key={test.seed} test={test} initial={progress} userId={userId} onFinish={(p) => finalize(test, progress, p)} />;
   }
 
+  if (phase.k === "practice") {
+    const { test, section } = phase;
+    return (
+      <PracticeView
+        key={test.seed}
+        test={test}
+        onAgain={() => void practice(test.level, section)}
+        onBack={() => {
+          setNotice(null);
+          setPhase({ k: "start" });
+        }}
+      />
+    );
+  }
+
   if (phase.k === "result") {
     return (
       <ResultView
+        onPractice={(s) => practice(phase.test.level, s)}
         test={phase.test}
         answers={phase.answers}
         timedOut={phase.timedOut}

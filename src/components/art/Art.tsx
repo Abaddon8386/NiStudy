@@ -15,6 +15,7 @@ const SCENES: Record<SkillId, () => React.JSX.Element> = {
   kaiwa: TatamiTalk,
   kana: Blackboard,
   "trac-nghiem": ShrineEma,
+  "luyen-tu": ShrineEma,
 };
 
 /**

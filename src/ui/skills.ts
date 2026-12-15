@@ -1,7 +1,7 @@
 // Nhận diện kỹ năng dùng chung: mỗi kỹ năng một chữ Nhật lớn và một màu riêng (v3; kaiwa dùng mực).
 // Màu đi theo kỹ năng xuyên suốt app: thanh điều hướng, trang chính, trang /hoc, danh sách bài, đầu trang chi tiết, thẻ ôn.
 
-export type SkillId = "on-tap" | "kana" | "ngu-phap" | "doc" | "nghe" | "noi" | "kaiwa" | "trac-nghiem";
+export type SkillId = "on-tap" | "kana" | "ngu-phap" | "doc" | "nghe" | "noi" | "kaiwa" | "trac-nghiem" | "luyen-tu";
 
 export type SkillTone = "teal" | "ink" | "seal" | "marker" | "indigo" | "umber" | "sky" | "plum";
 
@@ -23,6 +23,7 @@ export const SKILLS: readonly Skill[] = [
   { id: "kaiwa", href: "/kaiwa", label: "Kaiwa", glyph: "会", tone: "ink", tagline: "Nhập vai trò chuyện" },
   { id: "kana", href: "/kana", label: "Kana", glyph: "あ", tone: "marker", tagline: "Bảng chữ cái" },
   { id: "trac-nghiem", href: "/trac-nghiem", label: "Kiểm tra", glyph: "問", tone: "seal", tagline: "10 câu nhanh" },
+  { id: "luyen-tu", href: "/luyen-tu", label: "Luyện từ", glyph: "遊", tone: "marker", tagline: "Ghép thẻ, phản xạ" },
 ];
 
 export const skillById = (id: SkillId): Skill => SKILLS.find((s) => s.id === id)!;

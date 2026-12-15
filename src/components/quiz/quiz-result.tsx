@@ -22,11 +22,14 @@ export function QuizResult({
   save,
   onRetry,
   onAgain,
+  mistakeCount = 0,
 }: {
   score: QuizScore;
   save: SaveState;
   onRetry: () => void;
   onAgain: () => void;
+  /** Số câu sai đang chờ ôn lại (trắc nghiệm, ngữ pháp, thi thử). */
+  mistakeCount?: number;
 }) {
   const [showAll, setShowAll] = useState(false);
   const hidden = showAll ? 0 : Math.max(0, score.wrong.length - WRONG_SHOWN);
@@ -129,6 +132,11 @@ export function QuizResult({
         <Button variant="secondary" size="lg" onClick={onAgain}>
           Làm bài khác
         </Button>
+        {mistakeCount > 0 ? (
+          <Button href="/on-loi-sai" variant="secondary" size="lg" data-testid="mistakes-review-link">
+            Ôn lại câu sai
+          </Button>
+        ) : null}
       </div>
       </main>
     </div>

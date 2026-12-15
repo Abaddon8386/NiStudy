@@ -163,6 +163,41 @@ test.describe("trắc nghiệm (máy tính 1280px)", () => {
     await expect(page.getByText("1 / 10")).toBeVisible();
   });
 
+  test("sai một câu: lưu để ôn lại, menu có lối vào, đúng 2 lần liên tiếp thì gỡ", async ({ page }) => {
+    await setup(page);
+    await openQuiz(page);
+    for (let i = 0; i < 10; i++) {
+      await answer(page, i === 4);
+      await page.keyboard.press("Enter");
+    }
+    await expect(page.getByTestId("quiz-score")).toContainText("9/10");
+    const KEY = "nihongo:mistakes:00000000-0000-4000-8000-000000000001";
+    const read = () => page.evaluate((k) => JSON.parse(localStorage.getItem(k) ?? "[]") as { options: string[]; correct: number }[], KEY);
+    const saved = await read();
+    expect(saved).toHaveLength(1);
+
+    // Tổng kết có nút ôn lại; menu có thẻ "Ôn lại 1 câu sai".
+    await expect(page.getByTestId("mistakes-review-link")).toHaveAttribute("href", "/on-loi-sai");
+    await page.goto("/trac-nghiem");
+    await expect(page.getByTestId("mistakes-entry")).toContainText("Ôn lại 1 câu sai");
+    await axe(page);
+    await page.getByTestId("mistakes-entry").click();
+
+    // Hai lượt đúng liên tiếp thì danh sách rỗng.
+    for (const expected of ["Đã gỡ 0 câu khỏi danh sách", "Đã gỡ 1 câu khỏi danh sách"]) {
+      const m = (await read())[0];
+      await page.getByTestId("choice-option").filter({ hasText: m.options[m.correct] }).click();
+      await expect(page.getByTestId("choice-feedback")).toContainText("Đúng");
+      await page.getByRole("button", { name: "Xem kết quả" }).click();
+      await expect(page.getByTestId("mistakes-summary")).toHaveText(expected);
+      if (expected.includes("0")) await page.getByRole("button", { name: "Ôn tiếp" }).click();
+    }
+    expect(await read()).toEqual([]);
+    await page.goto("/trac-nghiem");
+    await expect(page.getByRole("button", { name: "Bắt đầu" })).toBeVisible();
+    await expect(page.getByTestId("mistakes-entry")).toHaveCount(0);
+  });
+
   test("chỉ gửi bằng phương thức đọc cho card_states và không ghi bảng nào", async ({ page }) => {
     const writes: string[] = [];
     await setup(page);

@@ -47,7 +47,11 @@ export function makeOptions(correct: string, distractors: readonly string[], rng
   return { options, correct: options.indexOf(right) };
 }
 
-function vocabQuestions(vocab: VocabInput[], rng: Rng): MockQuestion[] {
+export function vocabQuestions(
+  vocab: VocabInput[],
+  rng: Rng,
+  targets: { reading: number; meaning: number } = { reading: MOCK_TARGETS.vocabReading, meaning: MOCK_TARGETS.vocabMeaning },
+): MockQuestion[] {
   const sorted = vocab
     .map((v) => ({ id: v.id, word: nfc(v.word), reading: nfc(v.reading), meaningVi: nfc(v.meaningVi) }))
     .filter((v) => v.id && v.word && v.reading && v.meaningVi)
@@ -65,7 +69,7 @@ function vocabQuestions(vocab: VocabInput[], rng: Rng): MockQuestion[] {
     rng,
   );
   for (const v of withKanji) {
-    if (readingQs.length >= MOCK_TARGETS.vocabReading) break;
+    if (readingQs.length >= targets.reading) break;
     if (usedWords.has(keyOf(v.word))) continue;
     const pool = shuffle(allReadings, rng).filter((r) => keyOf(r) !== keyOf(v.reading));
     const score = (r: string) => (r.length === v.reading.length ? 2 : 0) + (r[0] === v.reading[0] ? 1 : 0);
@@ -92,7 +96,7 @@ function vocabQuestions(vocab: VocabInput[], rng: Rng): MockQuestion[] {
 
   // Nghĩa của từ: hỏi từ kèm cách đọc, chọn nghĩa tiếng Việt.
   for (const v of shuffle(sorted, rng)) {
-    if (meaningQs.length >= MOCK_TARGETS.vocabMeaning) break;
+    if (meaningQs.length >= targets.meaning) break;
     if (used.has(v.id) || usedWords.has(keyOf(v.word))) continue;
     const pool = shuffle(allMeanings, rng).filter((m) => keyOf(m) !== keyOf(v.meaningVi));
     const o = makeOptions(v.meaningVi, pool, rng);
@@ -118,11 +122,11 @@ function vocabQuestions(vocab: VocabInput[], rng: Rng): MockQuestion[] {
   return [...readingQs, ...meaningQs];
 }
 
-function grammarQuestions(points: GrammarInput[], rng: Rng): MockQuestion[] {
+export function grammarQuestions(points: GrammarInput[], rng: Rng, limit: number = MOCK_TARGETS.grammar): MockQuestion[] {
   const sorted = points.slice().sort((a, b) => (a.pointId < b.pointId ? -1 : a.pointId > b.pointId ? 1 : 0));
   const out: MockQuestion[] = [];
   for (const p of shuffle(sorted, rng)) {
-    if (out.length >= MOCK_TARGETS.grammar) break;
+    if (out.length >= limit) break;
     const order = shuffle(
       (p.exercises ?? []).map((e, i) => ({ e, i })),
       rng,
@@ -156,8 +160,13 @@ function grammarQuestions(points: GrammarInput[], rng: Rng): MockQuestion[] {
   return out;
 }
 
-function passageSection(id: "reading" | "listening", title: string, list: ReadingPassage[], rng: Rng): MockSection {
-  const target = id === "reading" ? MOCK_TARGETS.reading : MOCK_TARGETS.listening;
+export function passageSection(
+  id: "reading" | "listening",
+  title: string,
+  list: ReadingPassage[],
+  rng: Rng,
+  target: number = id === "reading" ? MOCK_TARGETS.reading : MOCK_TARGETS.listening,
+): MockSection {
   const sorted = list.slice().sort((a, b) => a.sort - b.sort || (a.id < b.id ? -1 : a.id > b.id ? 1 : 0));
   const passages: ReadingPassage[] = [];
   const questions: MockQuestion[] = [];

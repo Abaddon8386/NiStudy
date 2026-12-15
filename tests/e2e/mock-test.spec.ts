@@ -333,6 +333,91 @@ test.describe("Thi thử", () => {
     await expect(page.getByTestId("mock-clock")).toHaveText(/^(39:5\d|40:00)$/);
   });
 
+  test("luyện phần yếu: bài ngắn có đúng/sai ngay, không đồng hồ, không ghi lịch sử; câu sai vào danh sách ôn lại", async ({ page }) => {
+    await fakeSpeech(page);
+    await mockContent(page);
+    await loginAndWaitHome(page);
+    await startN5(page);
+    expect(await answerSection(page, true)).toBe(12);
+    await page.getByRole("button", { name: "Phần sau" }).click();
+    expect(await answerSection(page, false)).toBe(8);
+    const dialog = await submit(page);
+    await dialog.getByRole("button", { name: "Nộp bài" }).click();
+    await expect(page.getByTestId("mock-total")).toContainText("Đúng 12/32");
+
+    // Câu sai của đề thi đã vào danh sách ôn lại (ngữ pháp 8 câu); nút ôn lại hiện ở phiếu điểm.
+    const MKEY = `nihongo:mistakes:${USER_ID}`;
+    const mistakes = await page.evaluate((k) => JSON.parse(localStorage.getItem(k) ?? "[]") as { id: string; source: string }[], MKEY);
+    expect(mistakes).toHaveLength(8);
+    expect(mistakes.every((m) => m.source === "mock")).toBe(true);
+    await expect(page.getByTestId("mistakes-review-link")).toHaveAttribute("href", "/on-loi-sai");
+
+    // Luyện phần yếu (ngữ pháp, 10 điểm có bài tập => 10 câu).
+    const advice = page.getByTestId("mock-advice");
+    await expect(advice).toContainText("Ngữ pháp");
+    await advice.getByTestId("mock-practice").click();
+    await expect(page.getByText("1 / 10")).toBeVisible();
+    await expect(page.getByTestId("mock-clock")).toHaveCount(0);
+    await axe(page);
+    for (let i = 0; i < 10; i++) {
+      const opts = page.getByTestId("choice-option");
+      if (i === 0) {
+        await opts.filter({ hasText: /^が$/ }).click();
+        await expect(page.getByTestId("choice-feedback")).toContainText("Sai. Đáp án đúng: は");
+        await axe(page);
+      } else {
+        await opts.filter({ hasText: /^は$/ }).click();
+        await expect(page.getByTestId("choice-feedback")).toContainText("Đúng");
+      }
+      await page.getByRole("button", { name: /^(Câu tiếp|Xem kết quả)/ }).click();
+    }
+    await expect(page.getByTestId("practice-total")).toHaveText("Đúng 9/10 câu");
+    await expect(page.getByText("Bài luyện không tính vào lịch sử thi thử.")).toBeVisible();
+    await axe(page);
+
+    // Lịch sử thi thử vẫn đúng 1 lần (bài luyện không ghi); câu sai của bài luyện vào danh sách ôn lại.
+    const hist = await page.evaluate((k) => JSON.parse(localStorage.getItem(k) ?? "[]") as unknown[], `nihongo:mock-test:history:${USER_ID}`);
+    expect(hist).toHaveLength(1);
+    // Câu sai của bài luyện có id theo nội dung: trùng câu đã sai ở đề thì gộp (wrongCount tăng), khác thì thêm mục.
+    const after = await page.evaluate(
+      (k) => JSON.parse(localStorage.getItem(k) ?? "[]") as { id: string; wrongCount: number }[],
+      MKEY,
+    );
+    const merged = after.filter((m) => m.wrongCount === 2).length;
+    expect(merged === 1 ? after.length === 8 : after.length === 9 && merged === 0).toBe(true);
+
+    // Luyện bộ khác: bài mới.
+    await page.getByRole("button", { name: "Luyện bộ khác" }).click();
+    await expect(page.getByText("1 / 10")).toBeVisible();
+  });
+
+  for (const [w, h] of [
+    [375, 812],
+    [1440, 900],
+  ] as const) {
+    test(`luyện phần yếu ${w}px: không tràn ngang, ảnh`, async ({ page }) => {
+      await page.setViewportSize({ width: w, height: h });
+      await fakeSpeech(page);
+      await mockContent(page);
+      await loginAndWaitHome(page);
+      await startN5(page);
+      await answerSection(page, true);
+      await page.getByRole("button", { name: "Phần sau" }).click();
+      await answerSection(page, false);
+      const dialog = await submit(page);
+      await dialog.getByRole("button", { name: "Nộp bài" }).click();
+      await expect(page.getByTestId("mock-practice")).toBeVisible();
+      if (process.env.GROUP_C_SHOTS) await page.screenshot({ path: `${process.env.GROUP_C_SHOTS}/mock-result-practice-${w}.png`, fullPage: true });
+      await page.getByTestId("mock-practice").click();
+      await expect(page.getByText("1 / 10")).toBeVisible();
+      expect(await overflow(page)).toBeLessThanOrEqual(0);
+      await page.getByTestId("choice-option").filter({ hasText: /^が$/ }).click();
+      await expect(page.getByTestId("choice-feedback")).toContainText("Sai");
+      if (process.env.GROUP_C_SHOTS) await page.screenshot({ path: `${process.env.GROUP_C_SHOTS}/mock-practice-${w}.png`, fullPage: true });
+      for (const o of await page.getByTestId("choice-option").all()) expect((await o.boundingBox())?.height).toBeGreaterThanOrEqual(44);
+    });
+  }
+
   test("phiếu điểm ở 375px: tiêu đề tối đa 2 dòng, không chồng lên con dấu", async ({ page }) => {
     await page.setViewportSize({ width: 375, height: 812 });
     await fakeSpeech(page);

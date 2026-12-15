@@ -337,6 +337,8 @@ const SCREENS: Screen[] = [
       await expect(p.getByRole("heading", { level: 1, name: /Phần 1\/4/ })).toBeVisible();
     },
   },
+  { route: "/on-loi-sai", auth: "app" },
+  { route: "/luyen-tu", auth: "app" },
   { route: "/kana", auth: "app" },
   { route: "/ngu-phap", auth: "app" },
   { route: "/ngu-phap/wa-desu", auth: "app" },

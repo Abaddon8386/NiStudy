@@ -6,6 +6,8 @@ import { Seal } from "@/ui/Seal";
 import { CountUp } from "@/ui/motion/CountUp";
 import { NightSky } from "@/components/celebrate/NightSky";
 import { RejectedNotice } from "./rejected-notice";
+import { milestoneLine } from "@/lib/domain/streak-milestones";
+import { Button } from "@/ui/Button";
 import "./review-v3.css";
 
 const RATINGS = [
@@ -27,11 +29,17 @@ export function ReviewSummary({
   pending,
   rejected = 0,
   onDismissRejected,
+  milestone = null,
+  onContinue,
 }: {
   summary: SessionSummary;
   pending: number;
   rejected?: number;
   onDismissRejected?: () => void;
+  /** Mốc chuỗi ngày vừa chạm lần đầu (3, 7, 14...). */
+  milestone?: number | null;
+  /** Có thì hiện "Ôn tiếp" (phiên ôn bớt: còn thẻ cũ chưa ôn). */
+  onContinue?: () => void;
 }) {
   return (
     <div className="rv-stage min-h-dvh w-full">
@@ -71,6 +79,21 @@ export function ReviewSummary({
           </dl>
         </NightSky>
 
+        {milestone ? (
+          <section
+            aria-label="Mốc chuỗi ngày"
+            data-testid="streak-milestone"
+            className="slab flex items-center gap-4 rounded-[28px] bg-paper p-5"
+            style={{ "--slab-shadow": "var(--marker)" } as CSSProperties}
+          >
+            <Seal char="連" size={72} rotate={6} stamp />
+            <div>
+              <h2 className="text-[24px] leading-tight font-extrabold">{`Chuỗi ${milestone} ngày!`}</h2>
+              <p className="mt-1 text-base">{milestoneLine(milestone)}</p>
+            </div>
+          </section>
+        ) : null}
+
         <div data-testid="send-status" role="status">
           {pending > 0 ? <Notice tone="warn">{`Còn ${pending} lượt chưa gửi, sẽ thử lại.`}</Notice> : null}
         </div>
@@ -78,6 +101,11 @@ export function ReviewSummary({
         <RejectedNotice count={rejected} onDismiss={onDismissRejected} />
 
         <div className="flex flex-col gap-4">
+          {onContinue ? (
+            <Button variant="lift" size="xl" onClick={onContinue} data-testid="continue-review">
+              Ôn tiếp
+            </Button>
+          ) : null}
           <Link href="/" className={`${bigBtn} bg-marker text-ink`}>
             Về trang chính
           </Link>

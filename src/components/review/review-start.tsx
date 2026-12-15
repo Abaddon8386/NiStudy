@@ -2,6 +2,7 @@ import type { CSSProperties } from "react";
 import { Button } from "@/ui/Button";
 import { ExitLink } from "@/ui/ExitLink";
 import { toneClass } from "@/ui/skills";
+import { COMEBACK_BATCH } from "@/lib/domain/comeback";
 import { kindInfo } from "./kind-band";
 import type { StartSummary } from "./start-summary";
 
@@ -9,7 +10,17 @@ import type { StartSummary } from "./start-summary";
  * Màn "Hôm nay ôn" trước phiên: cho biết sẽ ôn gì (số thẻ, loại, vài mặt trước, thời gian) từ chính hàng chờ đã tải.
  * Không lộ nghĩa/cách đọc. Nút bắt đầu do phiên điều khiển (Enter/Space), thẻ đầu hiện ngay khi bấm.
  */
-export function ReviewStart({ summary, onStart }: { summary: StartSummary; onStart: () => void }) {
+export function ReviewStart({
+  summary,
+  onStart,
+  comeback = false,
+}: {
+  summary: StartSummary;
+  /** `limited`: chỉ ôn COMEBACK_BATCH thẻ cũ nhất, chưa học thẻ mới. */
+  onStart: (limited: boolean) => void;
+  /** Có nhiều thẻ dồn lại: hiện gợi ý ôn bớt trước. */
+  comeback?: boolean;
+}) {
   const { total, due, fresh, kinds, samples, minutes } = summary;
   return (
     <div data-testid="review-start" className="flex flex-1 flex-col gap-5">
@@ -83,9 +94,31 @@ export function ReviewStart({ summary, onStart }: { summary: StartSummary; onSta
         </div>
       ) : null}
 
-      <Button variant="lift" size="xl" kbd="Enter" onClick={onStart} className="mt-auto w-full lg:mt-2" data-testid="start-review" autoFocus>
-        Bắt đầu ôn
-      </Button>
+      {comeback ? (
+        <section
+          aria-label="Gợi ý quay lại sau khi nghỉ"
+          data-testid="comeback"
+          className="slab mt-auto rounded-[28px] bg-paper p-5 lg:mt-2"
+          style={{ "--slab-shadow": "var(--marker)" } as CSSProperties}
+        >
+          <p className="text-[20px] leading-snug font-extrabold">
+            Bạn có {due} thẻ dồn lại. Ôn {COMEBACK_BATCH} thẻ cũ trước, tạm chưa học thẻ mới?
+          </p>
+          <p className="mt-1 text-[14px] leading-snug text-ink-2">Phần còn lại ôn tiếp sau, không mất thẻ nào.</p>
+          <div className="mt-4 flex flex-col gap-3">
+            <Button variant="lift" size="xl" kbd="Enter" onClick={() => onStart(true)} className="w-full whitespace-nowrap" data-testid="start-limited" autoFocus>
+              Ôn {COMEBACK_BATCH} thẻ trước
+            </Button>
+            <Button variant="secondary" size="lg" onClick={() => onStart(false)} className="w-full" data-testid="start-all">
+              Ôn hết như bình thường
+            </Button>
+          </div>
+        </section>
+      ) : (
+        <Button variant="lift" size="xl" kbd="Enter" onClick={() => onStart(false)} className="mt-auto w-full lg:mt-2" data-testid="start-review" autoFocus>
+          Bắt đầu ôn
+        </Button>
+      )}
     </div>
   );
 }

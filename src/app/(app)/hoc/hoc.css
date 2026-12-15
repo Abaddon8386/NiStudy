@@ -43,7 +43,7 @@
       "a a a a b b"
       "a a a a b b"
       "c c d d e e"
-      "f f f g g g";
+      "f f g g h h";
     gap: 22px;
   }
   .emaki-a { grid-area: a; }
@@ -53,6 +53,7 @@
   .emaki-e { grid-area: e; }
   .emaki-f { grid-area: f; }
   .emaki-g { grid-area: g; }
+  .emaki-h { grid-area: h; }
   .emaki-tile,
   .emaki-tile.emaki-big {
     min-height: 0;

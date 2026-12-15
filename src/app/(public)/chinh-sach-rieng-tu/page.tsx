@@ -64,6 +64,14 @@ export default function PrivacyPage() {
             hoặc xóa tài khoản sẽ xóa.
           </li>
           <li>
+            Các câu bạn trả lời sai (trắc nghiệm, luyện tập ngữ pháp, thi thử) được giữ trong bộ nhớ trình duyệt (localStorage) để ôn
+            lại; đăng xuất hoặc xóa tài khoản sẽ xóa.
+          </li>
+          <li>
+            Kỷ lục trò Luyện từ và các mốc chuỗi ngày đã ăn mừng lưu trong bộ nhớ trình duyệt (localStorage); đăng xuất hoặc xóa
+            tài khoản sẽ xóa.
+          </li>
+          <li>
             Lượt ôn chưa gửi và phiên ôn đang dở cũng lưu cục bộ để ứng dụng dùng được khi mất mạng.
           </li>
           <li>

@@ -17,6 +17,7 @@ const SCROLL: readonly { id: SkillId; area: string; big?: boolean }[] = [
   { id: "noi", area: "emaki-e" },
   { id: "kaiwa", area: "emaki-f" },
   { id: "kana", area: "emaki-g" },
+  { id: "luyen-tu", area: "emaki-h" },
 ];
 
 export default function LearnPage() {

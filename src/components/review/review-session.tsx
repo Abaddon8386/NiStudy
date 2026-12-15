@@ -31,6 +31,9 @@ import { RatingButton } from "@/ui/RatingButton";
 import { Button } from "@/ui/Button";
 import { EmptyState } from "@/ui/EmptyState";
 import { loadDashboard } from "@/lib/learning/dashboard";
+import { pickComebackBatch, shouldOfferComeback } from "@/lib/domain/comeback";
+import { milestoneToCelebrate, parseCelebrated, streakAfterSession } from "@/lib/domain/streak-milestones";
+import { STREAK_MILESTONES_PREFIX } from "@/lib/offline/clear-local-data";
 
 const RATING_LABELS: { rating: FsrsRating; label: string }[] = [
   { rating: 1, label: "Quên" },
@@ -93,10 +96,15 @@ export function ReviewSession() {
   const [fly, setFly] = useState<Fly | null>(null);
   const flyId = useRef(0);
   const [streak, setStreak] = useState<{ id: number; n: number } | null>(null);
+  // Phiên "ôn bớt" (chỉ 30 thẻ cũ): cuối phiên có nút "Ôn tiếp". Không lưu vào snapshot nên phiên khôi phục không có nút này.
+  const [limited, setLimited] = useState(false);
+  const [milestone, setMilestone] = useState<number | null>(null);
 
   const start = useCallback(async () => {
     setLoad({ kind: "loading" });
     setFlipped(false);
+    setLimited(false);
+    setMilestone(null);
     const today = studyDate(new Date(), deviceTimeZone());
     const userId = guardUserId ?? undefined;
     owner.current = guardUserId;
@@ -134,9 +142,12 @@ export function ReviewSession() {
   }, [guardUserId]);
 
   // Bấm "Bắt đầu ôn": thẻ đầu hiện ngay; snapshot ghi nền sau đó (khôi phục phiên FR-28 không đổi).
-  const begin = useCallback(() => {
+  const begin = useCallback((limit = false) => {
     if (load.kind !== "intro") return;
-    const { session: s0, userId } = load;
+    const { userId } = load;
+    // "Ôn bớt": chỉ lọc hàng chờ đã tải; danh sách đã chọn nằm trong snapshot nên khôi phục giữ đúng.
+    const s0 = limit ? startSession(pickComebackBatch(load.session.cards)) : load.session;
+    setLimited(limit);
     setLoad({ kind: "ready", session: s0 });
     if (userId) {
       saveSnapshot({ userId, sessionId: sessionId.current, studyDate: studyDay.current, state: s0 }).catch((e) =>
@@ -281,6 +292,7 @@ export function ReviewSession() {
 
   // Màn bắt đầu: Enter hoặc Space bắt đầu khi focus không ở nút/liên kết (nút đang focus tự xử lý).
   const isIntro = load.kind === "intro";
+  const comebackOffered = load.kind === "intro" && shouldOfferComeback(load.session.cards);
   useEffect(() => {
     if (!isIntro) return;
     const onKey = (e: KeyboardEvent) => {
@@ -288,11 +300,11 @@ export function ReviewSession() {
       if (e.key !== "Enter" && e.key !== " ") return;
       if ((e.target as HTMLElement | null)?.closest("button, a, input, select, textarea")) return;
       e.preventDefault();
-      begin();
+      begin(comebackOffered);
     };
     window.addEventListener("keydown", onKey);
     return () => window.removeEventListener("keydown", onKey);
-  }, [isIntro, begin]);
+  }, [isIntro, begin, comebackOffered]);
 
   // Có mạng lại khi đang ở màn "không có mạng" (chưa có phiên): tự thử tải lại (FR-26).
   const isOffline = load.kind === "offline";
@@ -325,6 +337,32 @@ export function ReviewSession() {
       cancelled = true;
     };
   }, [inIntro]);
+  // Cuối phiên: chuỗi ngày sau phiên này chạm mốc lần đầu thì ăn mừng (không chen vào luồng chấm).
+  // Chỉ khi mọi lượt đã được máy chủ nhận (không còn chờ gửi, không bị từ chối): chuỗi mới chắc đã tăng, và cờ đã ăn mừng mới đáng ghi.
+  const finishedWithResults =
+    session !== null && isFinished(session) && session.results.length > 0 && pending === 0 && rejected === 0;
+  useEffect(() => {
+    const uid = owner.current;
+    if (!finishedWithResults || !uid) return;
+    let cancelled = false;
+    void loadDashboard().then((r) => {
+      if (cancelled || !r.ok) return;
+      try {
+        const key = `${STREAK_MILESTONES_PREFIX}${uid}`;
+        const done = parseCelebrated(localStorage.getItem(key));
+        const m = milestoneToCelebrate(streakAfterSession(r.data.streak, r.data.studiedToday), done);
+        if (m === null) return;
+        localStorage.setItem(key, JSON.stringify([...done, m]));
+        setMilestone(m);
+      } catch {
+        /* localStorage không dùng được: bỏ qua, không ăn mừng */
+      }
+    });
+    return () => {
+      cancelled = true;
+    };
+  }, [finishedWithResults]);
+
   const startSummary = useMemo(
     () => (introCards ? summarizeStart(introCards, medianSeconds) : null),
     [introCards, medianSeconds],
@@ -390,7 +428,7 @@ export function ReviewSession() {
   if (load.kind === "intro" && startSummary) {
     return (
       <Page>
-        <ReviewStart summary={startSummary} onStart={begin} />
+        <ReviewStart summary={startSummary} onStart={begin} comeback={comebackOffered} />
       </Page>
     );
   }
@@ -399,7 +437,16 @@ export function ReviewSession() {
   if (s.cards.length === 0) return <ReviewEmpty />;
 
   if (isFinished(s) || !card || !summary) {
-    return <ReviewSummary summary={summary ?? summarize([])} pending={pending} rejected={rejected} onDismissRejected={dismissRejected} />;
+    return (
+      <ReviewSummary
+        summary={summary ?? summarize([])}
+        pending={pending}
+        rejected={rejected}
+        onDismissRejected={dismissRejected}
+        milestone={milestone}
+        onContinue={limited ? () => void start() : undefined}
+      />
+    );
   }
 
   const total = s.cards.length;
