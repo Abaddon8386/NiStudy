@@ -6,6 +6,8 @@ export interface SessionSnapshot {
   sessionId: string;
   studyDate: string;
   state: SessionState;
+  /** Phiên "ôn bớt" (quay lại sau nghỉ): cuối phiên có nút "Ôn tiếp". Snapshot cũ không có trường này = false. */
+  limited?: boolean;
 }
 
 /**

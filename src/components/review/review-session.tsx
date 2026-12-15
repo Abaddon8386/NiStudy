@@ -97,8 +97,13 @@ export function ReviewSession() {
   const [fly, setFly] = useState<Fly | null>(null);
   const flyId = useRef(0);
   const [streak, setStreak] = useState<{ id: number; n: number } | null>(null);
-  // Phiên "ôn bớt" (chỉ 30 thẻ cũ): cuối phiên có nút "Ôn tiếp". Không lưu vào snapshot nên phiên khôi phục không có nút này.
-  const [limited, setLimited] = useState(false);
+  // Phiên "ôn bớt" (chỉ 30 thẻ cũ): cuối phiên có nút "Ôn tiếp". Lưu trong snapshot; ref để các lượt chấm sau ghi đúng cờ.
+  const [limited, setLimitedState] = useState(false);
+  const limitedRef = useRef(false);
+  const setLimited = useCallback((v: boolean) => {
+    limitedRef.current = v;
+    setLimitedState(v);
+  }, []);
   const [milestone, setMilestone] = useState<number | null>(null);
   // Cấp hồ sơ + đã hết thẻ mới chưa (FR-06). Chỉ có khi hàng chờ vừa tải; phiên khôi phục từ snapshot thì null (không đề nghị).
   const [levelOffer, setLevelOffer] = useState<LevelOfferState | null>(null);
@@ -119,6 +124,7 @@ export function ReviewSession() {
         if (canResume(snap, userId, today)) {
           sessionId.current = snap.sessionId;
           studyDay.current = snap.studyDate;
+          setLimited(snap.limited === true);
           setLoad({ kind: "ready", session: snap.state });
           return;
         }
@@ -144,7 +150,7 @@ export function ReviewSession() {
     setLevelOffer({ level: r.level, exhausted: r.levelExhausted });
     // Hết thẻ thì vào thẳng màn "hết thẻ"; còn thẻ thì cho xem tóm tắt rồi mới bắt đầu.
     setLoad(r.cards.length > 0 ? { kind: "intro", session, userId } : { kind: "ready", session });
-  }, [guardUserId]);
+  }, [guardUserId, setLimited]);
 
   // Bấm "Bắt đầu ôn": thẻ đầu hiện ngay; snapshot ghi nền sau đó (khôi phục phiên FR-28 không đổi).
   const begin = useCallback((limit = false) => {
@@ -155,11 +161,11 @@ export function ReviewSession() {
     setLimited(limit);
     setLoad({ kind: "ready", session: s0 });
     if (userId) {
-      saveSnapshot({ userId, sessionId: sessionId.current, studyDate: studyDay.current, state: s0 }).catch((e) =>
+      saveSnapshot({ userId, sessionId: sessionId.current, studyDate: studyDay.current, state: s0, limited: limit }).catch((e) =>
         console.warn("review: không lưu được phiên", e),
       );
     }
-  }, [load]);
+  }, [load, setLimited]);
 
   useEffect(() => {
     // Tải dữ liệu khi vào trang.
@@ -241,11 +247,12 @@ export function ReviewSession() {
         const next = advance(load.session, rating, payload.state_after);
         const day = studyDay.current;
         const sid = sessionId.current;
+        const lim = limitedRef.current;
         void persisted
           .then(() =>
             isFinished(next)
               ? deleteSnapshot(userId)
-              : saveSnapshot({ userId, sessionId: sid, studyDate: day, state: next }),
+              : saveSnapshot({ userId, sessionId: sid, studyDate: day, state: next, limited: lim }),
           )
           .catch((e) => console.warn("review: không lưu được phiên", e));
         setPreviews(null);
@@ -433,7 +440,7 @@ export function ReviewSession() {
   if (load.kind === "intro" && startSummary) {
     return (
       <Page>
-        <ReviewStart summary={startSummary} onStart={begin} comeback={comebackOffered} />
+        <ReviewStart summary={startSummary} onStart={begin} comeback={comebackOffered} levelOffer={levelOffer} />
       </Page>
     );
   }

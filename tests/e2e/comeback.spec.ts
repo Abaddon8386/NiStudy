@@ -113,6 +113,19 @@ test.describe("quay lại sau khi nghỉ", () => {
     await expect(page.getByTestId("comeback")).toBeVisible();
   });
 
+  test("ôn bớt rồi tải lại giữa phiên: cuối phiên vẫn có Ôn tiếp", async ({ page }) => {
+    await open(page, queueWith(80));
+    await page.getByRole("button", { name: "Ôn 30 thẻ trước" }).click();
+    await gradeAll(page, 1);
+    await expect(progress(page)).toContainText("2 / 30");
+    await page.waitForTimeout(300); // chờ snapshot ghi nền
+    await page.reload();
+    await expect(progress(page)).toContainText("2 / 30");
+    await gradeAll(page, 29);
+    await expect(page.getByRole("heading", { name: "Xong rồi." })).toBeVisible();
+    await expect(page.getByRole("button", { name: "Ôn tiếp" })).toBeVisible();
+  });
+
   for (const [w, h] of [[375, 812], [1440, 900]] as const) {
     test(`axe sạch, không tràn ngang, nút ≥44px ở ${w}px`, async ({ page }) => {
       await page.setViewportSize({ width: w, height: h });

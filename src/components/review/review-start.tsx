@@ -4,6 +4,7 @@ import { ExitLink } from "@/ui/ExitLink";
 import { toneClass } from "@/ui/skills";
 import { COMEBACK_BATCH } from "@/lib/domain/comeback";
 import { kindInfo } from "./kind-band";
+import { LevelUpOffer, type LevelOfferState } from "./level-up-offer";
 import type { StartSummary } from "./start-summary";
 
 /**
@@ -14,12 +15,15 @@ export function ReviewStart({
   summary,
   onStart,
   comeback = false,
+  levelOffer = null,
 }: {
   summary: StartSummary;
   /** `limited`: chỉ ôn COMEBACK_BATCH thẻ cũ nhất, chưa học thẻ mới. */
   onStart: (limited: boolean) => void;
   /** Có nhiều thẻ dồn lại: hiện gợi ý ôn bớt trước. */
   comeback?: boolean;
+  /** Đề nghị chuyển cấp khi hết thẻ mới (FR-06); đặt dưới cùng, không chen vào luồng chính. */
+  levelOffer?: LevelOfferState | null;
 }) {
   const { total, due, fresh, kinds, samples, minutes } = summary;
   return (
@@ -119,6 +123,7 @@ export function ReviewStart({
           Bắt đầu ôn
         </Button>
       )}
+      <LevelUpOffer offer={levelOffer} />
     </div>
   );
 }

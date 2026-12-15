@@ -84,4 +84,32 @@ test.describe("đề nghị chuyển cấp (FR-06)", () => {
     await page.waitForTimeout(1500);
     expect((await axe(page)).violations.map((v) => v.id)).toEqual([]);
   });
+
+  test("màn Hôm nay ôn: hết thẻ mới thì có nút Chuyển sang N4 (nút Bắt đầu vẫn ở trên)", async ({ page }) => {
+    await open(page, ONE_DUE);
+    const offer = page.getByTestId("level-offer");
+    await expect(offer.getByRole("button", { name: "Chuyển sang N4" })).toBeVisible();
+    const start = (await page.getByRole("button", { name: "Bắt đầu ôn" }).boundingBox())!;
+    const o = (await offer.boundingBox())!;
+    expect(start.y).toBeLessThan(o.y);
+    expect((await offer.getByRole("button", { name: "Chuyển sang N4" }).boundingBox())!.height).toBeGreaterThanOrEqual(44);
+    await page.waitForTimeout(500);
+    expect((await axe(page)).violations.map((v) => v.id)).toEqual([]);
+  });
+
+  test("màn Hôm nay ôn: còn thẻ mới thì không có đề nghị", async ({ page }) => {
+    await open(page, { ...ONE_DUE, new_candidates: sample.new_candidates.slice(0, 1) });
+    await expect(page.getByTestId("review-start")).toBeVisible();
+    await expect(page.getByTestId("level-offer")).toHaveCount(0);
+  });
+
+  for (const [w, h] of [[375, 667], [1280, 800]] as const) {
+    test(`ảnh màn Hôm nay ôn có đề nghị ở ${w}px`, async ({ page }) => {
+      await page.setViewportSize({ width: w, height: h });
+      await open(page, ONE_DUE);
+      await expect(page.getByTestId("level-offer")).toBeVisible();
+      await page.waitForTimeout(500);
+      await page.screenshot({ path: `C:/Users/hai/.local/share/nihongo-visual-audit/fr06/start-${w === 375 ? 375 : 1280}.png`, fullPage: true });
+    });
+  }
 });
