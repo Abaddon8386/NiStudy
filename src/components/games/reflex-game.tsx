@@ -40,6 +40,11 @@ export function ReflexGame({
   const [left, setLeft] = useState(REFLEX_SECONDS * 1000);
   const [said, setSaid] = useState("");
   const [result, setResult] = useState<Result | null>(null);
+  const [paused, setPaused] = useState(false);
+  const pausedRef = useRef(false);
+  const remaining = useRef(REFLEX_SECONDS * 1000);
+  const waiting = useRef(false);
+  const focusPause = useRef(false);
   const endAt = useRef(0);
   const timer = useRef<ReturnType<typeof setTimeout> | undefined>(undefined);
   const counts = useRef({ score: 0, wrong: 0 });
@@ -58,6 +63,7 @@ export function ReflexGame({
   useEffect(() => {
     endAt.current = performance.now() + REFLEX_SECONDS * 1000;
     const id = setInterval(() => {
+      if (pausedRef.current) return;
       const l = endAt.current - performance.now();
       setLeft(Math.max(0, l));
       if (l <= 10_000 && l > 0 && !warned.current) {
@@ -72,9 +78,49 @@ export function ReflexGame({
     };
   }, [finish]);
 
+  const pause = useCallback(() => {
+    if (done.current || pausedRef.current) return;
+    pausedRef.current = true;
+    remaining.current = Math.max(0, endAt.current - performance.now());
+    clearTimeout(timer.current);
+    if (waiting.current) {
+      waiting.current = false;
+      setQ(next());
+    }
+    setPicked(null);
+    setLeft(remaining.current);
+    setPaused(true);
+    setSaid("Đã tạm dừng.");
+  }, [next]);
+
+  const resume = useCallback(() => {
+    if (done.current || !pausedRef.current) return;
+    endAt.current = performance.now() + remaining.current;
+    pausedRef.current = false;
+    focusPause.current = true;
+    setPaused(false);
+    setSaid("Chơi tiếp.");
+  }, []);
+
+  useEffect(() => {
+    if (paused) document.getElementById("reflex-resume")?.focus();
+    else if (focusPause.current) {
+      focusPause.current = false;
+      document.getElementById("reflex-pause")?.focus();
+    }
+  }, [paused]);
+
+  useEffect(() => {
+    const onVis = () => {
+      if (document.visibilityState === "hidden") pause();
+    };
+    document.addEventListener("visibilitychange", onVis);
+    return () => document.removeEventListener("visibilitychange", onVis);
+  }, [pause]);
+
   const choose = useCallback(
     (i: number) => {
-      if (done.current || picked !== null || i < 0 || i >= q.options.length) return;
+      if (done.current || pausedRef.current || picked !== null || i < 0 || i >= q.options.length) return;
       const ok = i === q.correctIndex;
       setPicked(i);
       if (ok) {
@@ -86,8 +132,10 @@ export function ReflexGame({
         setSaid(`Sai. Đáp án đúng là: ${q.options[q.correctIndex]}.`);
       }
       clearTimeout(timer.current);
+      waiting.current = true;
       timer.current = setTimeout(() => {
         if (done.current) return;
+        waiting.current = false;
         setPicked(null);
         setQ(next());
       }, ok ? RIGHT_MS : WRONG_MS);
@@ -118,9 +166,16 @@ export function ReflexGame({
         <p className="text-base font-bold tabular-nums" data-testid="reflex-score">
           Điểm: {score}
         </p>
-        <p className="text-base font-bold tabular-nums" aria-hidden="true" data-testid="reflex-time">
-          {secs}s
-        </p>
+        <div className="flex items-center gap-3">
+          <p className="text-base font-bold tabular-nums" aria-hidden="true" data-testid="reflex-time">
+            {secs}s
+          </p>
+          {!result && (
+            <Button id="reflex-pause" variant="secondary" onClick={pause} data-testid="reflex-pause">
+              Tạm dừng
+            </Button>
+          )}
+        </div>
       </div>
       <div className="mt-2 h-2.5 overflow-hidden rounded-full bg-hair" aria-hidden="true">
         <div className="h-full rounded-full bg-sky" style={{ width: `${(left / (REFLEX_SECONDS * 1000)) * 100}%` }} />
@@ -147,6 +202,16 @@ export function ReflexGame({
             </Button>
             <Button variant="secondary" onClick={onExit}>
               Đổi trò
+            </Button>
+          </div>
+        </Card>
+      ) : paused ? (
+        <Card tone="slab" className="mt-5 text-center" data-testid="reflex-paused">
+          <h2 className="text-[24px] leading-[1.2] font-extrabold">Đang tạm dừng</h2>
+          <p className="mt-2 text-base text-ink-2">Thời gian đã dừng. Câu hỏi được ẩn cho đến khi bạn chơi tiếp.</p>
+          <div className="mt-5 flex justify-center">
+            <Button id="reflex-resume" variant="lift" size="lg" onClick={resume}>
+              Chơi tiếp
             </Button>
           </div>
         </Card>

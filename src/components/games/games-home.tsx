@@ -31,7 +31,7 @@ const KINDS = [
 
 const GAMES: { id: Game; title: string; glyph: string; hint: string; need: number }[] = [
   { id: "match", title: "Ghép thẻ", glyph: "合", hint: "Ghép 6 cặp chữ Nhật với nghĩa, càng nhanh càng tốt.", need: MIN_FOR_MATCH },
-  { id: "reflex", title: "Phản xạ", glyph: "速", hint: "60 giây, mỗi lượt chọn đúng nghĩa trong 4 đáp án. Muốn chơi không giới hạn thời gian, hãy chọn Ghép thẻ.", need: MIN_FOR_REFLEX },
+  { id: "reflex", title: "Phản xạ", glyph: "速", hint: "60 giây, mỗi lượt chọn đúng nghĩa trong 4 đáp án. Có thể tạm dừng bất cứ lúc nào.", need: MIN_FOR_REFLEX },
 ];
 
 export function GamesHome() {

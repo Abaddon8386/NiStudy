@@ -188,6 +188,51 @@ test.describe("Luyện từ", () => {
     await expect(page.getByTestId("reflex-score")).toHaveText("Điểm: 0");
   });
 
+  test("phản xạ: tạm dừng ẩn câu hỏi, dừng giờ, phím 1 vô hiệu; chơi tiếp chạy lại", async ({ page }) => {
+    await setup(page, { clock: true });
+    await startReflex(page);
+    await expect(page.getByTestId("reflex-prompt")).toBeVisible();
+    await page.clock.fastForward(3000);
+    await page.getByTestId("reflex-pause").click();
+    await expect(page.getByTestId("reflex-prompt")).toHaveCount(0);
+    await expect(page.getByTestId("reflex-paused")).toBeVisible();
+    await expect(page.getByTestId("game-live")).toHaveText("Đã tạm dừng.");
+    await expect(page.getByRole("button", { name: "Chơi tiếp" })).toBeFocused();
+    const t0 = await page.getByTestId("reflex-time").textContent();
+    await page.clock.fastForward(1500);
+    await page.keyboard.press("1");
+    await expect(page.getByTestId("reflex-time")).toHaveText(t0!);
+    await expect(page.getByTestId("reflex-score")).toHaveText("Điểm: 0");
+    await expect(page.getByTestId("reflex-result")).toHaveCount(0);
+    await axe(page);
+    await page.getByRole("button", { name: "Chơi tiếp" }).click();
+    await expect(page.getByTestId("game-live")).toHaveText("Chơi tiếp.");
+    await expect(page.getByTestId("reflex-prompt")).toBeVisible();
+    await expect(page.getByTestId("reflex-pause")).toBeFocused();
+    await page.clock.fastForward(2000);
+    await expect(page.getByTestId("reflex-time")).not.toHaveText(t0!);
+    // hết giờ vẫn xảy ra sau khi chạy lại
+    await page.clock.fastForward(61_000);
+    await expect(page.getByTestId("reflex-result")).toBeVisible();
+  });
+
+  test("phản xạ: tab ẩn tự tạm dừng, quay lại không tự chạy tiếp", async ({ page }) => {
+    await setup(page, { clock: true });
+    await startReflex(page);
+    await page.evaluate(() => {
+      Object.defineProperty(document, "visibilityState", { configurable: true, get: () => "hidden" });
+      document.dispatchEvent(new Event("visibilitychange"));
+    });
+    await expect(page.getByTestId("reflex-paused")).toBeVisible();
+    await page.evaluate(() => {
+      Object.defineProperty(document, "visibilityState", { configurable: true, get: () => "visible" });
+      document.dispatchEvent(new Event("visibilitychange"));
+    });
+    await page.clock.fastForward(2000);
+    await expect(page.getByTestId("reflex-paused")).toBeVisible();
+    await expect(page.getByTestId("reflex-prompt")).toHaveCount(0);
+  });
+
   test("phản xạ cần ít nhất 4 thẻ", async ({ page }) => {
     await setup(page, { cards: cardRows.filter((c) => c.kind === "kanji" && Number(c.id.split(":")[1]) < 3) });
     await page.getByLabel("Kanji").check({ force: true });
