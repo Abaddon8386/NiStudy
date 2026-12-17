@@ -1,17 +1,59 @@
 import type { ReactNode } from "react";
 import { splitPhrases, type PhraseItem, type Piece } from "./ruby-phrases";
 
-function renderPiece(p: Piece, i: number, hide: boolean, slot: ReactNode) {
+export interface LookupTarget {
+  base: string;
+  rt: string;
+  /** Phần tử đã bấm; trả focus về đây khi đóng bảng tra. */
+  el: HTMLElement;
+}
+
+function renderPiece(p: Piece, i: number, hide: boolean, slot: ReactNode, onLookup?: (t: LookupTarget) => void) {
   if (p.kind === "text") return <span key={i}>{p.text}</span>;
   if (p.kind === "slot") return <span key={i}>{slot}</span>;
-  if (hide) return <span key={i}>{p.base + p.trail}</span>;
-  const ruby = (
+  const open = (el: HTMLElement) => onLookup?.({ base: p.base, rt: p.rt, el });
+  // Có onLookup: cụm là phần tử bấm được (span role="button" để không đổi bố cục dòng chữ và không lồng <button>).
+  const wrap = (inner: ReactNode) =>
+    onLookup ? (
+      <span
+        role="button"
+        tabIndex={0}
+        aria-haspopup="dialog"
+        className="ruby-hit"
+        onClick={(e) => {
+          e.stopPropagation();
+          open(e.currentTarget);
+        }}
+        onKeyDown={(e) => {
+          if (e.key === "Enter" || e.key === " ") {
+            e.preventDefault();
+            e.stopPropagation();
+            open(e.currentTarget);
+          }
+        }}
+      >
+        {inner}
+      </span>
+    ) : (
+      inner
+    );
+  if (hide) {
+    return onLookup ? (
+      <span key={i} className="whitespace-nowrap">
+        {wrap(p.base)}
+        {p.trail}
+      </span>
+    ) : (
+      <span key={i}>{p.base + p.trail}</span>
+    );
+  }
+  const ruby = wrap(
     <ruby>
       {p.base}
       <rp>(</rp>
       <rt>{p.rt}</rt>
       <rp>)</rp>
-    </ruby>
+    </ruby>,
   );
   return p.trail ? (
     <span key={i} className="whitespace-nowrap">
@@ -36,12 +78,15 @@ export function Ruby({
   slot,
   hide = false,
   className,
+  onLookup,
 }: {
   text?: string;
   items?: PhraseItem[];
   slot?: ReactNode;
   hide?: boolean;
   className?: string;
+  /** Có thì mỗi cụm furigana là nút bấm để tra từ (chỉ bài đọc và lời thoại bài nghe). */
+  onLookup?: (t: LookupTarget) => void;
 }) {
   const list = items ?? splitPhrases(text ?? "");
   return (
@@ -51,7 +96,7 @@ export function Ruby({
           <span key={i}>{it.text}</span>
         ) : (
           <span key={i} className="jp-phrase">
-            {it.pieces.map((p, j) => renderPiece(p, j, hide, slot))}
+            {it.pieces.map((p, j) => renderPiece(p, j, hide, slot, onLookup))}
           </span>
         ),
       )}

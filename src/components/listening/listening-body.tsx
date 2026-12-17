@@ -5,6 +5,7 @@ import { rubyToReading } from "@/ui/ruby-parse";
 import { Button } from "@/ui/Button";
 import { Notice } from "@/ui/Notice";
 import { Ruby } from "@/ui/Ruby";
+import { useWordLookup } from "../lookup/lookup-sheet";
 import { Fold } from "@/ui/Fold";
 import { LessonHero, heroButtonVariant } from "@/ui/LessonHero";
 import { SpeedChips } from "@/ui/SpeedChips";
@@ -61,6 +62,7 @@ export function ListeningBody({
   const [speed, setSpeed] = useState<ListeningSpeed>(readSpeed);
   const [playing, setPlaying] = useState(false);
   const [current, setCurrent] = useState(-1);
+  const { onLookup, sheet } = useWordLookup();
   const alive = useRef(true);
   const playingRef = useRef(false);
 
@@ -241,6 +243,7 @@ export function ListeningBody({
         </div>
 
         <section id="ls-transcript" aria-label="Lời thoại" hidden={!transcriptShown} className="mt-6">
+          {transcriptShown && showRuby ? <p className="mb-3 text-[14px] text-ink-2">Chạm vào chữ có furigana để tra nghĩa.</p> : null}
           {transcriptShown
             ? passage.paragraphs.map((para, pi) => {
                 const offset = passage.paragraphs.slice(0, pi).reduce((n, p) => n + p.length, 0);
@@ -271,7 +274,7 @@ export function ListeningBody({
                               {speakers[who] ? ` · ${speakers[who].name_vi}` : ""}
                             </p>
                             <p className="mt-1.5 text-[22px] leading-[2.1] [overflow-wrap:anywhere]">
-                              <Ruby text={s.ruby || s.ja} hide={!showRuby} />
+                              <Ruby text={s.ruby || s.ja} hide={!showRuby} onLookup={onLookup} />
                             </p>
                             {showVi ? <p className={`text-base ${isCur ? "text-ink" : "text-ink-2"}`}>{s.vi}</p> : null}
                           </div>
@@ -348,6 +351,7 @@ export function ListeningBody({
           )}
         </nav>
       </div>
+      {sheet}
     </main>
   );
 }

@@ -100,6 +100,18 @@ body {
   white-space: nowrap;
 }
 
+/* Cụm furigana tra được (bài đọc, lời thoại bài nghe): trông như chữ thường, chỉ có chấm gạch chân nhẹ và nền khi hover/focus.
+   Không padding/border nên không đổi bố cục dòng. */
+.ruby-hit {
+  cursor: pointer;
+  background: linear-gradient(to right, color-mix(in srgb, currentColor 45%, transparent) 50%, transparent 0) left bottom / 4px 1px repeat-x;
+  border-radius: 4px;
+}
+.ruby-hit:hover,
+.ruby-hit:focus-visible {
+  background-color: color-mix(in srgb, var(--marker) 45%, transparent);
+}
+
 :focus-visible {
   outline: 2px solid var(--ink); /* tương phản ≥3:1 với nền sáng; nền teal dùng focus-visible:outline-paper */
   outline-offset: 2px;

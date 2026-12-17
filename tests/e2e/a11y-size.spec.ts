@@ -212,6 +212,8 @@ function measureInPage([minTap, minFont]: [number, number]): Measured {
     if (r.width === 0 || r.height === 0) { ex("kích thước 0"); continue; }
     if (r.right <= 0 || r.bottom <= 0) { ex(target.getAttribute("href")?.startsWith("#") ? "skip link chưa focus (ngoài khung nhìn)" : "ngoài khung nhìn phía âm"); continue; }
     if (r.width <= 1 || r.height <= 1) { ex("sr-only (<=1px)"); continue; }
+    // Cụm furigana tra từ nằm giữa câu chữ (WCAG 2.5.8 ngoại lệ Inline).
+    if (target.classList.contains("ruby-hit")) { ex("cụm furigana tra từ inline trong câu chữ"); continue; }
     // Liên kết inline giữa câu chữ (WCAG 2.5.8 ngoại lệ Inline).
     if (target instanceof HTMLAnchorElement && getComputedStyle(target).display === "inline") {
       let block: Element | null = target.parentElement;

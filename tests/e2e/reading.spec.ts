@@ -236,10 +236,10 @@ test("trình đọc: furigana và bản dịch nhớ sau reload, chạm câu hi�
   await expect(page.getByText("Tôi là sinh viên.")).toHaveCount(0);
 
   // Chạm một câu: hiện dịch riêng câu đó.
-  await page.getByRole("button", { name: /私.*学生/ }).first().click();
+  await page.getByRole("button", { name: /Dịch câu: 私/ }).first().click();
   await expect(page.getByText("Tôi là sinh viên.")).toBeVisible();
   await expect(page.getByText("Tôi đến từ Việt Nam.")).toHaveCount(0);
-  await page.getByRole("button", { name: /私.*学生/ }).first().click();
+  await page.getByRole("button", { name: /Dịch câu: 私/ }).first().click();
   await expect(page.getByText("Tôi là sinh viên.")).toHaveCount(0);
 
   await page.getByRole("button", { name: /Bản dịch/ }).click();

@@ -77,8 +77,29 @@ input:focus-visible + .ui-switch-track {
   }
 }
 
-dialog.ui-dialog::backdrop {
+dialog.ui-dialog::backdrop,
+dialog.ui-sheet::backdrop {
   background: rgb(31 32 29 / 0.6);
+}
+
+/* Bảng tra từ: tấm đáy ở điện thoại, hộp giữa màn hình ở máy tính. Trượt lên 120ms (tắt khi reduced-motion). */
+dialog.ui-sheet[open] {
+  animation: ui-sheet-in 120ms ease-out;
+}
+@keyframes ui-sheet-in {
+  from {
+    opacity: 0;
+    transform: translateY(16px);
+  }
+  to {
+    opacity: 1;
+    transform: none;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  dialog.ui-sheet[open] {
+    animation: none;
+  }
 }
 
 /* Nút phát âm: khi đang phát, hai vạch sóng nhấp nháy nhẹ (tắt khi reduced-motion). */

@@ -7,7 +7,8 @@ import { Button } from "@/ui/Button";
 import { Card } from "@/ui/Card";
 import { EmptyState } from "@/ui/EmptyState";
 import { Notice } from "@/ui/Notice";
-import { Ruby } from "@/ui/Ruby";
+import { Ruby, type LookupTarget } from "@/ui/Ruby";
+import { useWordLookup } from "../lookup/lookup-sheet";
 import { Fold } from "@/ui/Fold";
 import { LessonHero, heroButtonVariant } from "@/ui/LessonHero";
 import { ToggleChip } from "@/ui/ToggleChip";
@@ -76,8 +77,21 @@ function ListenAll({ passage }: { passage: ReadingPassage }) {
   );
 }
 
-/** Một câu: chạm vào chữ để hiện/ẩn bản dịch riêng câu đó (ngược với nút Bản dịch chung). */
-function TappableSentence({ s, showRuby, global }: { s: ReadingSentence; showRuby: boolean; global: boolean }) {
+/**
+ * Một câu: chạm vào khoảng trống của câu (hoặc nút Dịch) để hiện/ẩn bản dịch riêng câu đó (ngược với nút Bản dịch chung);
+ * chạm vào cụm có furigana thì mở bảng tra từ. Nút Dịch tách riêng để không lồng nút trong nút.
+ */
+function TappableSentence({
+  s,
+  showRuby,
+  global,
+  onLookup,
+}: {
+  s: ReadingSentence;
+  showRuby: boolean;
+  global: boolean;
+  onLookup: (t: LookupTarget) => void;
+}) {
   const [flipped, setFlipped] = useState(false);
   // Đổi nút Bản dịch chung thì xóa lựa chọn riêng của câu.
   const [seenGlobal, setSeenGlobal] = useState(global);
@@ -88,18 +102,28 @@ function TappableSentence({ s, showRuby, global }: { s: ReadingSentence; showRub
   const showVi = global !== flipped;
   return (
     <div className="flex items-start justify-between gap-2">
-      <button
-        type="button"
-        aria-expanded={showVi}
+      <div
+        data-testid="sentence"
         onClick={() => setFlipped((v) => !v)}
-        className="press min-h-11 min-w-0 flex-1 rounded-xl px-1 text-left hover:bg-paper/60"
+        className="min-h-11 min-w-0 flex-1 cursor-pointer rounded-xl px-1 text-left hover:bg-paper/60"
       >
         <span className="block text-[22px] leading-[2.1] [overflow-wrap:anywhere]">
-          <Ruby text={s.ruby || s.ja} hide={!showRuby} />
+          <Ruby text={s.ruby || s.ja} hide={!showRuby} onLookup={onLookup} />
         </span>
         {showVi ? <span className="block pb-1 text-base text-ink-2">{s.vi}</span> : null}
-      </button>
-      <SpeakButton text={sentenceText(s)} label={s.ja} className="mt-1.5" />
+      </div>
+      <div className="mt-1.5 flex shrink-0 flex-col items-center gap-1">
+        <button
+          type="button"
+          aria-expanded={showVi}
+          aria-label={`Dịch câu: ${s.ja}`}
+          onClick={() => setFlipped((v) => !v)}
+          className="press inline-flex min-h-11 min-w-11 items-center justify-center rounded-full px-2 text-[14px] font-bold text-ink-2 hover:bg-paper/60"
+        >
+          Dịch
+        </button>
+        <SpeakButton text={sentenceText(s)} label={s.ja} />
+      </div>
     </div>
   );
 }
@@ -107,6 +131,7 @@ function TappableSentence({ s, showRuby, global }: { s: ReadingSentence; showRub
 function Body({ passage, prev, next }: { passage: ReadingPassage; prev: ReadingListItem | null; next: ReadingListItem | null }) {
   const [showRuby, setShowRuby] = useState(() => readFlag(FURIGANA_KEY, true));
   const [showVi, setShowVi] = useState(() => readFlag(TRANSLATION_KEY, false));
+  const { onLookup, sheet } = useWordLookup();
 
   return (
     <main id="noi-dung" tabIndex={-1} className={wrap}>
@@ -145,13 +170,13 @@ function Body({ passage, prev, next }: { passage: ReadingPassage; prev: ReadingL
             }}
           />
         </div>
-        <p className="mt-2 text-[14px] text-ink-2">Chạm vào một câu để xem hoặc ẩn bản dịch của câu đó.</p>
+        <p className="mt-2 text-[14px] text-ink-2">Chạm vào chữ có furigana để tra nghĩa. Nút Dịch hiện bản dịch của từng câu.</p>
 
         <section aria-label="Nội dung bài đọc" className="mt-6 flex flex-col gap-4">
           {passage.paragraphs.map((para, pi) => (
             <Card key={pi} tone="sand" className="flex flex-col gap-1 lg:p-5">
               {para.map((s, si) => (
-                <TappableSentence key={si} s={s} showRuby={showRuby} global={showVi} />
+                <TappableSentence key={si} s={s} showRuby={showRuby} global={showVi} onLookup={onLookup} />
               ))}
             </Card>
           ))}
@@ -205,6 +230,7 @@ function Body({ passage, prev, next }: { passage: ReadingPassage; prev: ReadingL
           )}
         </nav>
       </div>
+      {sheet}
     </main>
   );
 }
