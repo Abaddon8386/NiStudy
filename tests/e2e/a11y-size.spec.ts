@@ -339,6 +339,18 @@ const SCREENS: Screen[] = [
   },
   { route: "/on-loi-sai", auth: "app" },
   { route: "/luyen-tu", auth: "app" },
+  { route: "/da-luu", label: "/da-luu (trống)", auth: "app" },
+  {
+    route: "/da-luu", label: "/da-luu (có mục)", auth: "app",
+    after: async (p) => {
+      await p.evaluate(() => {
+        const mk = (id: string, kind: string, text: string, reading: string, hanViet: string | null, t: number) => ({ id, kind, text, reading, hanViet, meaning: "nghĩa mẫu", level: "N5", savedAt: t });
+        localStorage.setItem("nihongo:saved:00000000-0000-4000-8000-000000000001", JSON.stringify([mk("vocab:1", "vocab", "学生", "がくせい", null, 1), mk("kanji:日", "kanji", "日", "ニチ、ひ", "NHẬT", 2)]));
+      });
+      await p.reload();
+      await expect(p.getByTestId("saved-count")).toHaveText("2 mục");
+    },
+  },
   { route: "/kana", auth: "app" },
   { route: "/ngu-phap", auth: "app" },
   { route: "/ngu-phap/wa-desu", auth: "app" },

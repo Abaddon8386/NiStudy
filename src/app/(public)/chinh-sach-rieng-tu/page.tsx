@@ -72,6 +72,10 @@ export default function PrivacyPage() {
             tài khoản sẽ xóa.
           </li>
           <li>
+            Danh sách từ và kanji bạn đã lưu (bấm ★ khi ôn thẻ) nằm trong bộ nhớ trình duyệt (localStorage) của thiết bị, theo tài
+            khoản; đăng xuất hoặc xóa tài khoản sẽ xóa.
+          </li>
+          <li>
             Lượt ôn chưa gửi và phiên ôn đang dở cũng lưu cục bộ để ứng dụng dùng được khi mất mạng.
           </li>
           <li>

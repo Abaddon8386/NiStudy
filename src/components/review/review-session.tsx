@@ -17,6 +17,7 @@ import { useOnline } from "@/lib/offline/network-status";
 import { ExitLink } from "@/ui/ExitLink";
 import { NoVoiceHint } from "@/ui/NoVoiceHint";
 import { speak, speechTextForCard, useAutoSpeak, useJapaneseVoice } from "@/lib/speech";
+import { SaveCardButton } from "@/components/saved/save-card-button";
 import { CardBack, CardFront, mainText } from "./card-faces";
 import { KindBand, kindShadow } from "./kind-band";
 import { flyDirection, roadStops, streakMilestone, type FlyDirection } from "./review-motion";
@@ -549,6 +550,7 @@ export function ReviewSession() {
             >
               <KindBand card={card} />
               <div className={body}>
+                <SaveCardButton card={card} />
                 <CardBack card={card} />
               </div>
             </div>
