@@ -106,6 +106,8 @@ test.describe("AuthGuard: dấu đã qua Khởi đầu", () => {
   test("(a2) không có dấu: chờ máy chủ, sau đó hiện nội dung và ghi dấu", async ({ page }) => {
     await mockLoggedInBackend(page, true);
     await loginAndWaitHome(page);
+    // Chờ lần kiểm hồ sơ của trang chính ghi dấu xong; xóa sớm hơn thì response đang bay ghi lại dấu.
+    await expect.poll(() => getMark(page, USER_ID), { timeout: 10_000 }).toBe("1");
     await page.evaluate((k) => localStorage.removeItem(k), markKey(USER_ID));
     const hold = await holdProfiles(page);
     await page.goto("/");
