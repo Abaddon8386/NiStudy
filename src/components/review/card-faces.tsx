@@ -247,10 +247,14 @@ function CardBackBody({ card }: { card: SessionCard }) {
         {v.example_ja ? (
           <Zone label="Ví dụ" className="mt-auto">
             <div className="flex items-start justify-between gap-3">
-              <p lang="ja" className="font-jp min-w-0 text-[20px] leading-snug">
-                {v.example_ja}
-              </p>
-              <SpeakButton text={v.example_ja} />
+              {v.example_ja.includes("[") ? (
+                <Ruby text={v.example_ja} className="min-w-0 text-[20px] leading-snug" />
+              ) : (
+                <p lang="ja" className="font-jp min-w-0 text-[20px] leading-snug">
+                  {v.example_ja}
+                </p>
+              )}
+              <SpeakButton text={rubyToReading(v.example_ja)} />
             </div>
             {v.example_vi ? <p className="mt-1 text-base text-ink-2">{v.example_vi}</p> : null}
           </Zone>

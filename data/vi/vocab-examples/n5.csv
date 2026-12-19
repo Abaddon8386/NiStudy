@@ -1,0 +1,669 @@
+card_id,example_ruby,example_vi,ghi_chu,nguoi_bien_soan,trang_thai
+vocab:1198180,今日[きょう]は 学校[がっこう]で 友[とも]だちに 会[あ]います。,Hôm nay tôi gặp bạn ở trường.,,"nháp tự động, chờ tác giả duyệt",nhap
+vocab:1381380,青[あお]は わたしの すきな いろです。,Màu xanh dương là màu tôi thích.,,"nháp tự động, chờ tác giả duyệt",nhap
+vocab:1381390,この うみは とても 青[あお]いです。,Biển này rất xanh.,,"nháp tự động, chờ tác giả duyệt",nhap
+vocab:2013900,わたしの かさは 赤[あか]です。,Cái ô của tôi màu đỏ.,,"nháp tự động, chờ tác giả duyệt",nhap
+vocab:1383240,赤[あか]い りんごを 食[た]べます。,Tôi ăn quả táo đỏ.,,"nháp tự động, chờ tác giả duyệt",nhap
+vocab:1532350,この へやは 明[あか]るいです。,Căn phòng này sáng sủa.,,"nháp tự động, chờ tác giả duyệt",nhap
+vocab:1332650,秋[あき]は 天気[てんき]が いいです。,Mùa thu thời tiết đẹp.,,"nháp tự động, chờ tác giả duyệt",nhap
+vocab:1586270,ドアが ゆっくり 開[あ]きます。,Cửa từ từ mở ra.,,"nháp tự động, chờ tác giả duyệt",nhap
+vocab:1202450,まどを 開[あ]けて ください。,Xin hãy mở cửa sổ.,,"nháp tự động, chờ tác giả duyệt",nhap
+vocab:1352320,てを 上[あ]げて ください。,Xin hãy giơ tay lên.,,"nháp tự động, chờ tác giả duyệt",nhap
+vocab:1428280,毎朝[まいあさ] 六時[ろくじ]に おきます。,Mỗi buổi sáng tôi dậy lúc sáu giờ.,,"nháp tự động, chờ tác giả duyệt",nhap
+vocab:1586330,朝御飯[あさごはん]は パンです。,Bữa sáng là bánh mì.,,"nháp tự động, chờ tác giả duyệt",nhap
+vocab:1584640,あさっては 学校[がっこう]を 休[やす]みます。,Ngày kia tôi nghỉ học.,,"nháp tự động, chờ tác giả duyệt",nhap
+vocab:1404630,今日[きょう]は 足[あし]が いたいです。,Hôm nay chân tôi đau.,,"nháp tự động, chờ tác giả duyệt",nhap
+vocab:1584660,明日[あした]は 雨[あめ]が ふります。,Ngày mai trời sẽ mưa.,,"nháp tự động, chờ tác giả duyệt",nhap
+vocab:1000320,あそこに ポストが あります。,Ở đằng kia có một cái hòm thư.,,"nháp tự động, chờ tác giả duyệt",nhap
+vocab:1542160,子[こ]どもたちは こうえんで 遊[あそ]びます。,Bọn trẻ chơi ở công viên.,,"nháp tự động, chờ tác giả duyệt",nhap
+vocab:1586420,今日[きょう]は 暖[あたた]かいです。,Hôm nay trời ấm.,,"nháp tự động, chờ tác giả duyệt",nhap
+vocab:1582310,頭[あたま]が いたいです。,Tôi bị đau đầu.,,"nháp tự động, chờ tác giả duyệt",nhap
+vocab:1361490,新[あたら]しい かばんを かいました。,Tôi đã mua một cái cặp mới.,,"nháp tự động, chờ tác giả duyệt",nhap
+vocab:1483185,トイレは あちらです。,Nhà vệ sinh ở phía kia.,,"nháp tự động, chờ tác giả duyệt",nhap
+vocab:1343460,今日[きょう]は とても 暑[あつ]いです。,Hôm nay trời rất nóng.,,"nháp tự động, chờ tác giả duyệt",nhap
+vocab:1467720,熱[あつ]い おちゃを のみます。,Tôi uống trà nóng.,,"nháp tự động, chờ tác giả duyệt",nhap
+vocab:1275320,厚[あつ]い 本[ほん]を 読[よ]みます。,Tôi đọc một cuốn sách dày.,,"nháp tự động, chờ tác giả duyệt",nhap
+vocab:1269320,ごはんの 後[あと]で テレビを 見[み]ます。,Sau bữa cơm tôi xem ti vi.,,"nháp tự động, chờ tác giả duyệt",nhap
+vocab:1223615,あなたは 学生[がくせい]ですか？,Bạn là học sinh phải không?,,"nháp tự động, chờ tác giả duyệt",nhap
+vocab:1249900,兄[あに]は かいしゃに 行[い]きます。,Anh trai tôi đi đến công ty.,,"nháp tự động, chờ tác giả duyệt",nhap
+vocab:1307630,姉[あね]は 大学[だいがく]の 学生[がくせい]です。,Chị gái tôi là sinh viên đại học.,,"nháp tự động, chờ tác giả duyệt",nhap
+vocab:1000420,あの 人[ひと]は リンさんです。,Người kia là Linh.,,"nháp tự động, chờ tác giả duyệt",nhap
+vocab:1000430,あの、 トイレは どこですか？,"Xin lỗi, nhà vệ sinh ở đâu ạ?",,"nháp tự động, chờ tác giả duyệt",nhap
+vocab:1017760,わたしは アパートに すんで います。,Tôi sống ở một căn hộ chung cư.,,"nháp tự động, chờ tác giả duyệt",nhap
+vocab:1547450,毎[まい]あさ シャワーを あびます。,Mỗi sáng tôi tắm vòi sen.,,"nháp tự động, chờ tác giả duyệt",nhap
+vocab:1218380,この みちは 危[あぶ]ないです。,Con đường này nguy hiểm.,,"nháp tự động, chờ tác giả duyệt",nhap
+vocab:1213400,この ケーキは 甘[あま]いです。,Chiếc bánh kem này ngọt.,,"nháp tự động, chờ tác giả duyệt",nhap
+vocab:1584930,この 本[ほん]は あまり 高[たか]くないです。,Cuốn sách này không đắt lắm.,,"nháp tự động, chờ tác giả duyệt",nhap
+vocab:1171900,雨[あめ]が ふって います。,Trời đang mưa.,,"nháp tự động, chờ tác giả duyệt",nhap
+vocab:1153520,飴[あめ]を 一[ひと]つ ください。,Cho tôi một viên kẹo.,,"nháp tự động, chờ tác giả duyệt",nhap
+vocab:1390930,毎日[まいにち] てを 洗[あら]います。,Mỗi ngày tôi đều rửa tay.,,"nháp tự động, chờ tác giả duyệt",nhap
+vocab:1296400,つくえの 上[うえ]に 本[ほん]が あります。,Trên bàn có một cuốn sách.,,"nháp tự động, chờ tác giả duyệt",nhap
+vocab:1514320,学校[がっこう]まで 歩[ある]きます。,Tôi đi bộ đến trường.,,"nháp tự động, chờ tác giả duyệt",nhap
+vocab:1000580,あれは 何[なん]ですか？,Cái kia là cái gì vậy?,,"nháp tự động, chờ tác giả duyệt",nhap
+vocab:2820690,この かばんは いいですね。,Cái cặp này tốt nhỉ.,,"nháp tự động, chờ tác giả duyệt",nhap
+vocab:1605820,よい 友[とも]だちが たくさん います。,Tôi có nhiều người bạn tốt.,,"nháp tự động, chờ tác giả duyệt",nhap
+vocab:1583250,いいえ、 わたしは 学生[がくせい]では ありません。,"Không, tôi không phải là học sinh.",,"nháp tự động, chờ tác giả duyệt",nhap
+vocab:1587040,先生[せんせい]は 「おはよう」と 言[い]います。,"Cô giáo nói ""chào buổi sáng"".",,"nháp tự động, chờ tác giả duyệt",nhap
+vocab:1191730,家[いえ]は 学校[がっこう]の ちかくです。,Nhà tôi ở gần trường.,,"nháp tự động, chờ tác giả duyệt",nhap
+vocab:2845606,おちゃは いかがですか？,Bạn dùng trà nhé?,,"nháp tự động, chờ tác giả duyệt",nhap
+vocab:1578850,あした 山[やま]へ 行[い]きます。,Ngày mai tôi đi lên núi.,,"nháp tự động, chờ tác giả duyệt",nhap
+vocab:1219960,りんごは いくつ ありますか？,Có mấy quả táo vậy?,,"nháp tự động, chờ tác giả duyệt",nhap
+vocab:1219980,この 本[ほん]は いくらですか？,Cuốn sách này giá bao nhiêu?,,"nháp tự động, chờ tác giả duyệt",nhap
+vocab:1421700,池[いけ]に さかなが います。,Trong ao có cá.,,"nháp tự động, chờ tác giả duyệt",nhap
+vocab:1159980,父[ちち]は 医者[いしゃ]です。,Bố tôi là bác sĩ.,,"nháp tự động, chờ tác giả duyệt",nhap
+vocab:1157070,いすの 上[うえ]に かばんが あります。,Trên ghế có một cái cặp.,,"nháp tự động, chờ tác giả duyệt",nhap
+vocab:1519290,今日[きょう]は 忙[いそが]しいです。,Hôm nay tôi bận.,,"nháp tự động, chờ tác giả duyệt",nhap
+vocab:1432680,おなかが 痛[いた]いです。,Tôi bị đau bụng.,,"nháp tự động, chờ tác giả duyệt",nhap
+vocab:1160790,一[いち]、 二[に]、 三[さん]と かぞえます。,"Tôi đếm một, hai, ba.",,"nháp tự động, chờ tác giả duyệt",nhap
+vocab:1576260,一日[いちにち] 本[ほん]を 読[よ]みました。,Tôi đã đọc sách suốt một ngày.,,"nháp tự động, chờ tác giả duyệt",nhap
+vocab:1165970,この 中[なか]で これが いちばん 高[たか]いです。,"Trong số này, cái này đắt nhất.",,"nháp tự động, chờ tác giả duyệt",nhap
+vocab:1188760,いつ 学校[がっこう]に 行[い]きますか？,Khi nào bạn đến trường?,,"nháp tự động, chờ tác giả duyệt",nhap
+vocab:1268570,五日[いつか]に 学校[がっこう]を 休[やす]みます。,Ngày mùng 5 tôi nghỉ học.,,"nháp tự động, chờ tác giả duyệt",nhap
+vocab:1163400,一緒[いっしょ]に ごはんを 食[た]べます。,Chúng ta cùng ăn cơm nhé.,,"nháp tự động, chờ tác giả duyệt",nhap
+vocab:1268070,りんごを 五[いつ]つ ください。,Cho tôi năm quả táo.,,"nháp tự động, chờ tác giả duyệt",nhap
+vocab:1188890,いつも 七時[しちじ]に おきます。,Tôi lúc nào cũng dậy lúc bảy giờ.,,"nháp tự động, chờ tác giả duyệt",nhap
+vocab:1258330,わたしの 犬[いぬ]は 大[おお]きいです。,Con chó của tôi to.,,"nháp tự động, chờ tác giả duyệt",nhap
+vocab:1288850,すみません、 今[いま] 何時[なんじ]ですか？,"Xin lỗi, bây giờ là mấy giờ ạ?",,"nháp tự động, chờ tác giả duyệt",nhap
+vocab:1156800,この ことばの 意味[いみ]は 何[なん]ですか？,Từ này có nghĩa là gì?,,"nháp tự động, chờ tác giả duyệt",nhap
+vocab:1524590,妹[いもうと]は 九[きゅう]さいです。,Em gái tôi chín tuổi.,,"nháp tự động, chờ tác giả duyệt",nhap
+vocab:1587610,この 天気[てんき]は 嫌[いや]ですね。,Thời tiết này khó chịu thật nhỉ.,,"nháp tự động, chờ tác giả duyệt",nhap
+vocab:1582820,えいがかんの 入口[いりぐち]は 右[みぎ]です。,Lối vào rạp chiếu phim ở bên phải.,,"nháp tự động, chờ tác giả duyệt",nhap
+vocab:1577980,先生[せんせい]は きょうしつに 居[い]ます。,Cô giáo đang ở trong lớp.,,"nháp tự động, chờ tác giả duyệt",nhap
+vocab:1546640,かさが 要[い]りますか？,Bạn có cần ô không?,,"nháp tự động, chờ tác giả duyệt",nhap
+vocab:1465610,かばんに 本[ほん]を 入[い]れます。,Tôi cho sách vào cặp.,,"nháp tự động, chờ tác giả duyệt",nhap
+vocab:1357600,どんな 色[いろ]が すきですか？,Bạn thích màu nào?,,"nháp tự động, chờ tác giả duyệt",nhap
+vocab:1587850,いろいろな 本[ほん]が あります。,Có đủ loại sách.,,"nháp tự động, chờ tác giả duyệt",nhap
+vocab:1352130,山[やま]の 上[うえ]に 小[ちい]さな いえが あります。,Trên núi có một ngôi nhà nhỏ.,,"nháp tự động, chờ tác giả duyệt",nhap
+vocab:1269410,後[うし]ろに 先生[せんせい]が います。,Phía sau có cô giáo.,,"nháp tự động, chờ tác giả duyệt",nhap
+vocab:1475480,この コーヒーは 薄[うす]いです。,Cà phê này nhạt.,,"nháp tự động, chờ tác giả duyệt",nhap
+vocab:1193180,わたしは この 歌[うた]が すきです。,Tôi thích bài hát này.,,"nháp tự động, chờ tác giả duyệt",nhap
+vocab:1588120,学校[がっこう]で 歌[うた]います。,Tôi hát ở trường.,,"nháp tự động, chờ tác giả duyệt",nhap
+vocab:1378690,わたしは ベトナムで 生[う]まれました。,Tôi sinh ra ở Việt Nam.,,"nháp tự động, chờ tác giả duyệt",nhap
+vocab:1201190,今日[きょう]は うみへ 行[い]きます。,Hôm nay tôi đi biển.,,"nháp tự động, chờ tác giả duyệt",nhap
+vocab:1473950,この みせでは 本[ほん]を 売[う]って います。,Cửa hàng này bán sách.,,"nháp tự động, chờ tác giả duyệt",nhap
+vocab:1481920,この へやは 煩[うるさ]いです。,Căn phòng này ồn ào.,,"nháp tự động, chờ tác giả duyệt",nhap
+vocab:1580340,さむい ので 上着[うわぎ]を きます。,Vì lạnh nên tôi mặc áo khoác.,,"nháp tự động, chờ tác giả duyệt",nhap
+vocab:1202270,絵[え]を かくのが すきです。,Tôi thích vẽ tranh.,,"nháp tự động, chờ tác giả duyệt",nhap
+vocab:1173720,友[とも]だちと えいがを 見[み]ます。,Tôi xem phim cùng bạn.,,"nháp tự động, chờ tác giả duyệt",nhap
+vocab:1173750,映画館[えいがかん]は あそこです。,Rạp chiếu phim ở đằng kia.,,"nháp tự động, chờ tác giả duyệt",nhap
+vocab:1174420,毎日[まいにち] 英語[えいご]を 話[はな]します。,Mỗi ngày tôi nói tiếng Anh.,,"nháp tự động, chờ tác giả duyệt",nhap
+vocab:1001140,ええ、 わたしも 学生[がくせい]です。,"Vâng, tôi cũng là học sinh.",,"nháp tự động, chờ tác giả duyệt",nhap
+vocab:1175140,駅[えき]の 前[まえ]に ポストが あります。,Trước nhà ga có một cái hòm thư.,,"nháp tự động, chờ tác giả duyệt",nhap
+vocab:1030630,エレベーターで 二[に]かいへ 行[い]きます。,Tôi đi lên tầng hai bằng thang máy.,,"nháp tự động, chờ tác giả duyệt",nhap
+vocab:1178590,鉛筆[えんぴつ]で 名前[なまえ]を 書[か]きます。,Tôi viết tên bằng bút chì.,,"nháp tự động, chờ tác giả duyệt",nhap
+vocab:1486650,この ごはんは おいしいです。,Cơm này ngon.,,"nháp tự động, chờ tác giả duyệt",nhap
+vocab:1407460,今日[きょう]は 人[ひと]が 多[おお]いです。,Hôm nay có nhiều người.,,"nháp tự động, chờ tác giả duyệt",nhap
+vocab:1588880,大[おお]きい かばんが ほしいです。,Tôi muốn một cái cặp to.,,"nháp tự động, chờ tác giả duyệt",nhap
+vocab:1412890,大[おお]きな 木[き]が あります。,Có một cái cây lớn.,,"nháp tự động, chờ tác giả duyệt",nhap
+vocab:1414220,大勢[おおぜい]の 人[ひと]が 来[き]ました。,Rất đông người đã đến.,,"nháp tự động, chờ tác giả duyệt",nhap
+vocab:1002650,お母[かあ]さんは 先生[せんせい]です。,Mẹ là giáo viên.,,"nháp tự động, chờ tác giả duyệt",nhap
+vocab:1001710,お菓子[かし]を たくさん 食[た]べました。,Tôi đã ăn nhiều bánh kẹo.,,"nháp tự động, chờ tác giả duyệt",nhap
+vocab:1001820,今日[きょう]は お金[かね]が ありません。,Hôm nay tôi không có tiền.,,"nháp tự động, chờ tác giả duyệt",nhap
+vocab:1223640,毎日[まいにち] 七時[しちじ]に 起[お]きます。,Mỗi ngày tôi thức dậy lúc bảy giờ.,,"nháp tự động, chờ tác giả duyệt",nhap
+vocab:1421850,つくえの 上[うえ]に 本[ほん]を 置[お]きます。,Tôi đặt sách lên bàn.,,"nháp tự động, chờ tác giả duyệt",nhap
+vocab:1179330,ミンさんの 奥[おく]さんは 先生[せんせい]です。,Vợ của anh Minh là giáo viên.,,"nháp tự động, chờ tác giả duyệt",nhap
+vocab:1329015,わたしは お酒[さけ]を のみません。,Tôi không uống rượu.,,"nháp tự động, chờ tác giả duyệt",nhap
+vocab:1299685,ごはんの 後[あと] お皿[さら]を あらいます。,Sau bữa cơm tôi rửa đĩa.,,"nháp tự động, chờ tác giả duyệt",nhap
+vocab:1002320,お祖父[じい]さんは 七十[ななじゅう]さいです。,Ông tôi bảy mươi tuổi.,,"nháp tự động, chờ tác giả duyệt",nhap
+vocab:1236900,先生[せんせい]は 日本語[にほんご]を 教[おし]えます。,Cô giáo dạy tiếng Nhật.,,"nháp tự động, chờ tác giả duyệt",nhap
+vocab:2261490,伯父[おじ]さんは 車[くるま]で 来[き]ました。,Chú tôi đã đến bằng xe hơi.,,"nháp tự động, chờ tác giả duyệt",nhap
+vocab:1180470,ボタンを 押[お]して ください。,Xin hãy ấn nút.,,"nháp tự động, chờ tác giả duyệt",nhap
+vocab:1421970,バスが 遅[おそ]いです。,Xe buýt đến chậm.,,"nháp tự động, chờ tác giả duyệt",nhap
+vocab:1002430,お茶[ちゃ]を のみませんか？,Bạn uống trà không?,,"nháp tự động, chờ tác giả duyệt",nhap
+vocab:1002100,すみません、 お手洗[てあら]いは どこですか？,"Xin lỗi, nhà vệ sinh ở đâu ạ?",,"nháp tự động, chờ tác giả duyệt",nhap
+vocab:1002590,お父[とう]さんは 毎日[まいにち] 本[ほん]を 読[よ]みます。,Bố đọc sách mỗi ngày.,,"nháp tự động, chờ tác giả duyệt",nhap
+vocab:1581930,弟[おとうと]は 小学生[しょうがくせい]です。,Em trai tôi là học sinh tiểu học.,,"nháp tự động, chờ tác giả duyệt",nhap
+vocab:1419990,あの 男[おとこ]の 人[ひと]は 先生[せんせい]です。,Người đàn ông kia là giáo viên.,,"nháp tự động, chờ tác giả duyệt",nhap
+vocab:1420010,男[おとこ]の 子[こ]が 三人[さんにん] います。,Có ba bé trai.,,"nháp tự động, chờ tác giả duyệt",nhap
+vocab:1576050,一昨日[おととい]は 雨[あめ]でした。,Hôm kia trời mưa.,,"nháp tự động, chờ tác giả duyệt",nhap
+vocab:1576060,一昨年[おととし] 日本[にほん]へ 行[い]きました。,Năm kia tôi đã đi Nhật.,,"nháp tự động, chờ tác giả duyệt",nhap
+vocab:1414170,大人[おとな]の きっぷは 千円[せんえん]です。,Vé người lớn giá một nghìn yên.,,"nháp tự động, chờ tác giả duyệt",nhap
+vocab:1002610,おなかが すきました。,Tôi đói bụng rồi.,,"nháp tự động, chờ tác giả duyệt",nhap
+vocab:1451750,同[おな]じ 学校[がっこう]に 行[い]きます。,Chúng tôi đến cùng một trường.,,"nháp tự động, chờ tác giả duyệt",nhap
+vocab:1001830,お兄[にい]さんは せが 高[たか]いです。,Anh trai cao.,,"nháp tự động, chờ tác giả duyệt",nhap
+vocab:1001990,お姉[ねえ]さんは うたが じょうずです。,Chị gái hát hay.,,"nháp tự động, chờ tác giả duyệt",nhap
+vocab:1002330,おばあさんは 八十[はちじゅう]さいです。,Bà tôi tám mươi tuổi.,,"nháp tự động, chờ tác giả duyệt",nhap
+vocab:2261500,伯母[おば]さんは 北[きた]に すんで います。,Cô tôi sống ở phía bắc.,,"nháp tự động, chờ tác giả duyệt",nhap
+vocab:2220600,毎日[まいにち] お風呂[ふろ]に 入[はい]ります。,Mỗi ngày tôi đều tắm bồn.,,"nháp tự động, chờ tác giả duyệt",nhap
+vocab:1513065,毎日[まいにち] お弁当[べんとう]を もって 行[い]きます。,Mỗi ngày tôi mang theo cơm hộp đi.,,"nháp tự động, chờ tác giả duyệt",nhap
+vocab:1206050,毎日[まいにち] ことばを 覚[おぼ]えます。,Mỗi ngày tôi học thuộc từ vựng.,,"nháp tự động, chờ tác giả duyệt",nhap
+vocab:1002120,おまわりさんに みちを 聞[き]きます。,Tôi hỏi đường chú cảnh sát.,,"nháp tự động, chờ tác giả duyệt",nhap
+vocab:1335750,この 本[ほん]は 重[おも]いです。,Cuốn sách này nặng.,,"nháp tự động, chờ tác giả duyệt",nhap
+vocab:1533580,あの えいがは おもしろいです。,Bộ phim kia thú vị.,,"nháp tự động, chờ tác giả duyệt",nhap
+vocab:1174340,うみで 泳[およ]ぎます。,Tôi bơi ở biển.,,"nháp tự động, chờ tác giả duyệt",nhap
+vocab:1589500,バスていで 降[お]ります。,Tôi xuống xe ở trạm xe buýt.,,"nháp tự động, chờ tác giả duyệt",nhap
+vocab:1589600,学校[がっこう]は 三時[さんじ]に 終[お]わります。,Trường tan học lúc ba giờ.,,"nháp tự động, chờ tác giả duyệt",nhap
+vocab:1183720,毎日[まいにち] 音楽[おんがく]を 聞[き]きます。,Mỗi ngày tôi nghe nhạc.,,"nháp tự động, chờ tác giả duyệt",nhap
+vocab:1344930,女[おんな]の 人[ひと]が 二人[ふたり] います。,Có hai người phụ nữ.,,"nháp tự động, chờ tác giả duyệt",nhap
+vocab:1344970,女[おんな]の 子[こ]が 本[ほん]を 読[よ]んで います。,Bé gái đang đọc sách.,,"nháp tự động, chờ tác giả duyệt",nhap
+vocab:1203620,外国[がいこく]へ 行[い]きたいです。,Tôi muốn đi nước ngoài.,,"nháp tự động, chờ tác giả duyệt",nhap
+vocab:1203650,外国人[がいこくじん]の 友[とも]だちが います。,Tôi có một người bạn là người nước ngoài.,,"nháp tự động, chờ tác giả duyệt",nhap
+vocab:1198550,父[ちち]は 会社[かいしゃ]に 行[い]きます。,Bố tôi đi đến công ty.,,"nháp tự động, chờ tác giả duyệt",nhap
+vocab:1203090,階段[かいだん]を ゆっくり のぼります。,Tôi từ từ leo cầu thang.,,"nháp tự động, chờ tác giả duyệt",nhap
+vocab:1589730,今日[きょう]は 買[か]い物[もの]に 行[い]きます。,Hôm nay tôi đi mua sắm.,,"nháp tự động, chờ tác giả duyệt",nhap
+vocab:1473740,今日[きょう]は パンを 買[か]います。,Hôm nay tôi mua bánh mì.,,"nháp tự động, chờ tác giả duyệt",nhap
+vocab:1512130,本[ほん]を 返[かえ]して ください。,Xin hãy trả lại sách cho tôi.,,"nháp tự động, chờ tác giả duyệt",nhap
+vocab:1221270,六時[ろくじ]に うちへ 帰[かえ]ります。,Tôi về nhà lúc sáu giờ.,,"nháp tự động, chờ tác giả duyệt",nhap
+vocab:1207590,学校[がっこう]まで 十[じゅっ]ぷん かかります。,Đến trường mất mười phút.,,"nháp tự động, chờ tác giả duyệt",nhap
+vocab:1260490,かぎを なくしました。,Tôi làm mất chìa khóa rồi.,,"nháp tự động, chờ tác giả duyệt",nhap
+vocab:1343950,名前[なまえ]を 書[か]いて ください。,Xin hãy viết tên.,,"nháp tự động, chờ tác giả duyệt",nhap
+vocab:1206900,わたしは 日本語[にほんご]の 学生[がくせい]です。,Tôi là học sinh học tiếng Nhật.,,"nháp tự động, chờ tác giả duyệt",nhap
+vocab:1207610,友[とも]だちに 電話[でんわ]を かけます。,Tôi gọi điện thoại cho bạn.,,"nháp tự động, chờ tác giả duyệt",nhap
+vocab:1301940,雨[あめ]ですから 傘[かさ]を もって 行[い]きます。,Vì trời mưa nên tôi mang ô đi.,,"nháp tự động, chờ tác giả duyệt",nhap
+vocab:1411160,友[とも]だちに 本[ほん]を 貸[か]します。,Tôi cho bạn mượn sách.,,"nháp tự động, chờ tác giả duyệt",nhap
+vocab:1499720,今日[きょう]は 風[かぜ]が つよいです。,Hôm nay gió mạnh.,,"nháp tự động, chờ tác giả duyệt",nhap
+vocab:1583720,今日[きょう]は 風邪[かぜ]を ひきました。,Hôm nay tôi bị cảm.,,"nháp tự động, chờ tác giả duyệt",nhap
+vocab:1192150,家族[かぞく]は 四人[よにん]です。,Gia đình tôi có bốn người.,,"nháp tự động, chờ tác giả duyệt",nhap
+vocab:1516925,あの 方[かた]は 先生[せんせい]です。,Vị kia là giáo viên.,,"nháp tự động, chờ tác giả duyệt",nhap
+vocab:1206730,学校[がっこう]は 九時[くじ]に はじまります。,Trường bắt đầu lúc chín giờ.,,"nháp tự động, chờ tác giả duyệt",nhap
+vocab:1037670,カップに コーヒーを 入[い]れます。,Tôi rót cà phê vào cốc.,,"nháp tự động, chờ tác giả duyệt",nhap
+vocab:1192280,ここは あたたかい 家庭[かてい]です。,Đây là một gia đình ấm áp.,,"nháp tự động, chờ tác giả duyệt",nhap
+vocab:1206110,その 角[かど]を 右[みぎ]へ まがって ください。,Xin hãy rẽ phải ở góc đó.,,"nháp tự động, chờ tác giả duyệt",nhap
+vocab:1208910,かばんに 本[ほん]が 三[さん]さつ 入[はい]って います。,Trong cặp có ba cuốn sách.,,"nháp tự động, chờ tác giả duyệt",nhap
+vocab:1194870,花瓶[かびん]に 花[はな]を 入[い]れます。,Tôi cắm hoa vào bình.,,"nháp tự động, chờ tác giả duyệt",nhap
+vocab:1311530,紙[かみ]に 名前[なまえ]を 書[か]きます。,Tôi viết tên lên giấy.,,"nháp tự động, chờ tác giả duyệt",nhap
+vocab:1038350,カメラで しゃしんを とります。,Tôi chụp ảnh bằng máy ảnh.,,"nháp tự động, chờ tác giả duyệt",nhap
+vocab:1194290,火曜日[かようび]に 学校[がっこう]へ 行[い]きます。,Thứ ba tôi đến trường.,,"nháp tự động, chờ tác giả duyệt",nhap
+vocab:1365850,この カレーは 辛[から]いです。,Món cà ri này cay.,,"nháp tự động, chờ tác giả duyệt",nhap
+vocab:1409140,きのうから 体[からだ]が いたいです。,Từ hôm qua người tôi đau nhức.,,"nháp tự động, chờ tác giả duyệt",nhap
+vocab:1323560,友[とも]だちに 本[ほん]を 借[か]ります。,Tôi mượn sách của bạn.,,"nháp tự động, chờ tác giả duyệt",nhap
+vocab:1252560,この かばんは 軽[かる]いです。,Cái cặp này nhẹ.,,"nháp tự động, chờ tác giả duyệt",nhap
+vocab:1039140,今日[きょう]の ばんごはんは カレーです。,Bữa tối hôm nay là món cà ri.,,"nháp tự động, chờ tác giả duyệt",nhap
+vocab:1039220,カレンダーに しるしを つけます。,Tôi đánh dấu lên cuốn lịch.,,"nháp tự động, chờ tác giả duyệt",nhap
+vocab:1390020,川[かわ]の 水[みず]は つめたいです。,Nước sông lạnh.,,"nháp tự động, chờ tác giả duyệt",nhap
+vocab:1577200,この ねこは かわいいですね。,Con mèo này dễ thương nhỉ.,,"nháp tự động, chờ tác giả duyệt",nhap
+vocab:1213170,漢字[かんじ]を 毎日[まいにち] 書[か]きます。,Mỗi ngày tôi viết chữ Hán.,,"nháp tự động, chờ tác giả duyệt",nhap
+vocab:1534520,大[おお]きな 木[き]の 下[した]で 休[やす]みます。,Tôi nghỉ ngơi dưới gốc cây lớn.,,"nháp tự động, chờ tác giả duyệt",nhap
+vocab:1576760,黄色[きいろ]の かばんを かいました。,Tôi đã mua một cái cặp màu vàng.,,"nháp tự động, chờ tác giả duyệt",nhap
+vocab:1182030,黄色[きいろ]い はなが さいて います。,Những bông hoa màu vàng đang nở.,,"nháp tự động, chờ tác giả duyệt",nhap
+vocab:1350040,あかりが 消[き]えました。,Đèn đã tắt.,,"nháp tự động, chờ tác giả duyệt",nhap
+vocab:1591110,先生[せんせい]に 聞[き]いて ください。,Xin hãy hỏi cô giáo.,,"nháp tự động, chờ tác giả duyệt",nhap
+vocab:1520670,北[きた]の 山[やま]へ 行[い]きます。,Tôi đi lên ngọn núi phía bắc.,,"nháp tự động, chờ tác giả duyệt",nhap
+vocab:1042820,毎日[まいにち] ギターを ひきます。,Mỗi ngày tôi chơi đàn ghi-ta.,,"nháp tự động, chờ tác giả duyệt",nhap
+vocab:1178940,この へやは 汚[きたな]いです。,Căn phòng này bẩn.,,"nháp tự động, chờ tác giả duyệt",nhap
+vocab:1226440,喫茶店[きっさてん]で コーヒーを のみます。,Tôi uống cà phê ở quán cà phê.,,"nháp tự động, chờ tác giả duyệt",nhap
+vocab:1385070,切手[きって]を 二[ふた]まい ください。,Cho tôi hai con tem.,,"nháp tự động, chờ tác giả duyệt",nhap
+vocab:1385170,えきで 切符[きっぷ]を かいます。,Tôi mua vé ở nhà ga.,,"nháp tự động, chờ tác giả duyệt",nhap
+vocab:1579260,昨日[きのう]は 何[なに]も 食[た]べませんでした。,Hôm qua tôi không ăn gì cả.,,"nháp tự động, chờ tác giả duyệt",nhap
+vocab:1578150,三[さん]たす 六[ろく]は 九[きゅう]です。,Ba cộng sáu bằng chín.,,"nháp tự động, chờ tác giả duyệt",nhap
+vocab:1231580,牛肉[ぎゅうにく]を 食[た]べます。,Tôi ăn thịt bò.,,"nháp tự động, chờ tác giả duyệt",nhap
+vocab:1231590,毎日[まいにち] 牛乳[ぎゅうにゅう]を のみます。,Mỗi ngày tôi uống sữa bò.,,"nháp tự động, chờ tác giả duyệt",nhap
+vocab:1579110,今日[きょう]は 友[とも]だちが 来[き]ます。,Hôm nay bạn tôi sẽ đến.,,"nháp tự động, chờ tác giả duyệt",nhap
+vocab:1237150,教室[きょうしつ]に 学生[がくせい]が 十人[じゅうにん] います。,Trong phòng học có mười học sinh.,,"nháp tự động, chờ tác giả duyệt",nhap
+vocab:1249960,兄弟[きょうだい]は 二人[ふたり]です。,Tôi có hai anh chị em.,,"nháp tự động, chờ tác giả duyệt",nhap
+vocab:1231690,去年[きょねん]の 九月[くがつ]に 日本[にほん]へ 来[き]ました。,Tháng chín năm ngoái tôi đã đến Nhật.,,"nháp tự động, chờ tác giả duyệt",nhap
+vocab:1257240,わたしは にんじんが 嫌[きら]いです。,Tôi ghét cà rốt.,,"nháp tự động, chờ tác giả duyệt",nhap
+vocab:1384830,ナイフで パンを 切[き]ります。,Tôi cắt bánh mì bằng dao.,,"nháp tự động, chờ tác giả duyệt",nhap
+vocab:1423000,毎日[まいにち] 白[しろ]い シャツを 着[き]ます。,Mỗi ngày tôi mặc áo sơ mi trắng.,,"nháp tự động, chờ tác giả duyệt",nhap
+vocab:1591900,この 川[かわ]は きれいです。,Con sông này sạch đẹp.,,"nháp tự động, chờ tác giả duyệt",nhap
+vocab:1042610,この かばんは 三[さん]キロです。,Cái cặp này nặng ba ki-lô.,,"nháp tự động, chờ tác giả duyệt",nhap
+vocab:1042620,りんごを 二[に]キログラム かいました。,Tôi đã mua hai ki-lô-gam táo.,,"nháp tự động, chờ tác giả duyệt",nhap
+vocab:1042650,学校[がっこう]まで 三[さん]キロメートルです。,Đến trường là ba ki-lô-mét.,,"nháp tự động, chờ tác giả duyệt",nhap
+vocab:1243490,銀行[ぎんこう]で お金[かね]を おろします。,Tôi rút tiền ở ngân hàng.,,"nháp tự động, chờ tác giả duyệt",nhap
+vocab:1243320,金曜日[きんようび]は 学校[がっこう]が 休[やす]みです。,Thứ sáu trường nghỉ.,,"nháp tự động, chờ tác giả duyệt",nhap
+vocab:1538160,毎日[まいにち] 薬[くすり]を のみます。,Mỗi ngày tôi uống thuốc.,,"nháp tự động, chờ tác giả duyệt",nhap
+vocab:1184270,すみません、 水[みず]を ください。,"Xin lỗi, cho tôi xin nước.",,"nháp tự động, chờ tác giả duyệt",nhap
+vocab:1193060,わたしは 果物[くだもの]が すきです。,Tôi thích trái cây.,,"nháp tự động, chờ tác giả duyệt",nhap
+vocab:1275640,口[くち]を あけて ください。,Xin hãy mở miệng ra.,,"nháp tự động, chờ tác giả duyệt",nhap
+vocab:1246700,ここで 靴[くつ]を ぬいで ください。,Xin hãy cởi giày ở đây.,,"nháp tự động, chờ tác giả duyệt",nhap
+vocab:1246740,白[しろ]い 靴下[くつした]を はきます。,Tôi mang đôi tất trắng.,,"nháp tự động, chờ tác giả duyệt",nhap
+vocab:1592250,わたしの 国[くに]は ベトナムです。,Đất nước của tôi là Việt Nam.,,"nháp tự động, chờ tác giả duyệt",nhap
+vocab:1592340,今日[きょう]は 曇[くも]りです。,Hôm nay trời nhiều mây.,,"nháp tự động, chờ tác giả duyệt",nhap
+vocab:1457560,午後[ごご]は 曇[くも]ります。,Buổi chiều trời sẽ có mây.,,"nháp tự động, chờ tác giả duyệt",nhap
+vocab:1154330,外[そと]は もう 暗[くら]いです。,Bên ngoài đã tối rồi.,,"nháp tự động, chờ tác giả duyệt",nhap
+vocab:1044070,クラスに 学生[がくせい]が 二十人[にじゅうにん] います。,Trong lớp có hai mươi học sinh.,,"nháp tự động, chờ tác giả duyệt",nhap
+vocab:1046810,これは 百[ひゃく]グラムです。,Cái này nặng một trăm gam.,,"nháp tự động, chờ tác giả duyệt",nhap
+vocab:1547720,あさって 先生[せんせい]が 来[き]ます。,Ngày kia cô giáo sẽ đến.,,"nháp tự động, chờ tác giả duyệt",nhap
+vocab:1323080,父[ちち]の 車[くるま]は 白[しろ]いです。,Xe hơi của bố tôi màu trắng.,,"nháp tự động, chờ tác giả duyệt",nhap
+vocab:1287410,黒[くろ]は わたしの すきな いろです。,Màu đen là màu tôi thích.,,"nháp tự động, chờ tác giả duyệt",nhap
+vocab:1287420,黒[くろ]い かばんは あにのです。,Cái cặp màu đen là của anh trai tôi.,,"nháp tự động, chờ tác giả duyệt",nhap
+vocab:1252330,警官[けいかん]は えきの 前[まえ]に います。,Cảnh sát đang ở trước nhà ga.,,"nháp tự động, chờ tác giả duyệt",nhap
+vocab:1579100,今朝[けさ]は 六時[ろくじ]に おきました。,Sáng nay tôi dậy lúc sáu giờ.,,"nháp tự động, chờ tác giả duyệt",nhap
+vocab:1350110,電気[でんき]を 消[け]して ください。,Xin hãy tắt đèn.,,"nháp tự động, chờ tác giả duyệt",nhap
+vocab:1254760,いいえ、 もう 結構[けっこう]です。,"Không, đủ rồi ạ.",,"nháp tự động, chờ tác giả duyệt",nhap
+vocab:1254790,あねは 来年[らいねん] 結婚[けっこん]します。,Chị gái tôi sẽ kết hôn vào năm sau.,,"nháp tự động, chờ tác giả duyệt",nhap
+vocab:1255890,月曜日[げつようび]に 学校[がっこう]へ 行[い]きます。,Vào thứ hai tôi đi học.,,"nháp tự động, chờ tác giả duyệt",nhap
+vocab:1263400,玄関[げんかん]で くつを ぬぎます。,Tôi cởi giày ở cửa ra vào.,,"nháp tự động, chờ tác giả duyệt",nhap
+vocab:1260720,リンさんは 元気[げんき]ですか。,Bạn Lin có khỏe không?,,"nháp tự động, chờ tác giả duyệt",nhap
+vocab:1268060,五時[ごじ]に うちへ かえります。,Tôi về nhà lúc 5 giờ.,,"nháp tự động, chờ tác giả duyệt",nhap
+vocab:1273270,公園[こうえん]で 子[こ]どもが あそびます。,Trẻ con chơi ở công viên.,,"nháp tự động, chờ tác giả duyệt",nhap
+vocab:1592970,交差点[こうさてん]を 右[みぎ]へ まがります。,Rẽ phải ở ngã tư.,,"nháp tự động, chờ tác giả duyệt",nhap
+vocab:1280770,毎日[まいにち] 紅茶[こうちゃ]を のみます。,Mỗi ngày tôi uống hồng trà.,,"nháp tự động, chờ tác giả duyệt",nhap
+vocab:1272500,交番[こうばん]は えきの 前[まえ]に あります。,Đồn cảnh sát nhỏ ở trước ga.,,"nháp tự động, chờ tác giả duyệt",nhap
+vocab:1380440,大[おお]きい 声[こえ]で 話[はな]しましょう。,Hãy nói bằng giọng to nhé.,,"nháp tự động, chờ tác giả duyệt",nhap
+vocab:1049000,さむいので コートを きます。,Vì lạnh nên tôi mặc áo khoác.,,"nháp tự động, chờ tác giả duyệt",nhap
+vocab:1049180,コーヒーを 一[ひと]つ おねがいします。,Cho tôi một cà phê.,,"nháp tự động, chờ tác giả duyệt",nhap
+vocab:1288810,ここで すこし 休[やす]みましょう。,Chúng ta nghỉ một chút ở đây nhé.,,"nháp tự động, chờ tác giả duyệt",nhap
+vocab:1268990,午後[ごご]は 友[とも]だちと 本[ほん]を 読[よ]みます。,Buổi chiều tôi đọc sách cùng bạn.,,"nháp tự động, chờ tác giả duyệt",nhap
+vocab:1243850,九日[ここのか]に 学校[がっこう]が あります。,Ngày mùng 9 có giờ học ở trường.,,"nháp tự động, chờ tác giả duyệt",nhap
+vocab:1243600,りんごを 九[ここの]つ かいました。,Tôi đã mua chín quả táo.,,"nháp tự động, chờ tác giả duyệt",nhap
+vocab:1269060,午前[ごぜん] 九時[くじ]に 大学[だいがく]へ 行[い]きます。,Tôi đến trường đại học lúc 9 giờ sáng.,,"nháp tự động, chờ tác giả duyệt",nhap
+vocab:1449540,先生[せんせい]の しつもんに 答[こた]えます。,Tôi trả lời câu hỏi của giáo viên.,,"nháp tự động, chờ tác giả duyệt",nhap
+vocab:1004500,こちらは リンさんです。,Đây là bạn Lin.,,"nháp tự động, chờ tác giả duyệt",nhap
+vocab:1050390,コップに 水[みず]を 入[い]れます。,Tôi rót nước vào cốc.,,"nháp tự động, chờ tác giả duyệt",nhap
+vocab:1579130,今年[ことし]は 日本[にほん]へ 行[い]きます。,Năm nay tôi sẽ đi Nhật.,,"nháp tự động, chờ tác giả duyệt",nhap
+vocab:1264540,日本語[にほんご]の 言葉[ことば]を おぼえます。,Tôi học thuộc các từ tiếng Nhật.,,"nháp tự động, chờ tác giả duyệt",nhap
+vocab:1307850,子供[こども]が 三人[さんにん] います。,Tôi có ba đứa con.,,"nháp tự động, chờ tác giả duyệt",nhap
+vocab:1582920,この 本[ほん]は おもしろいです。,Quyển sách này thú vị.,,"nháp tự động, chờ tác giả duyệt",nhap
+vocab:1270590,毎日[まいにち] 御飯[ごはん]を 食[た]べます。,Mỗi ngày tôi ăn cơm.,,"nháp tự động, chờ tác giả duyệt",nhap
+vocab:1050590,コピーを 二[に]まい おねがいします。,Làm ơn photo cho tôi hai tờ.,,"nháp tự động, chờ tác giả duyệt",nhap
+vocab:1289590,日本語[にほんご]が わからなくて 困[こま]ります。,Tôi gặp khó khăn vì không hiểu tiếng Nhật.,,"nháp tự động, chờ tác giả duyệt",nhap
+vocab:1628530,これは 何[なん]ですか。,Đây là cái gì?,,"nháp tự động, chờ tác giả duyệt",nhap
+vocab:1289100,今月[こんげつ]は とても いそがしいです。,Tháng này tôi rất bận.,,"nháp tự động, chờ tác giả duyệt",nhap
+vocab:1289220,今週[こんしゅう]は 学校[がっこう]を 休[やす]みます。,Tuần này tôi nghỉ học.,,"nháp tự động, chờ tác giả duyệt",nhap
+vocab:1004880,こんな 大[おお]きい さかなを 見[み]ました。,Tôi đã thấy con cá to thế này.,,"nháp tự động, chờ tác giả duyệt",nhap
+vocab:1289470,今晩[こんばん]は うちで テレビを 見[み]ます。,Tối nay tôi xem ti vi ở nhà.,,"nháp tự động, chờ tác giả duyệt",nhap
+vocab:1005110,さあ、 いっしょに 行[い]きましょう。,"Nào, cùng đi thôi.",,"nháp tự động, chờ tác giả duyệt",nhap
+vocab:1296970,財布[さいふ]を うちに わすれました。,Tôi để quên ví ở nhà.,,"nháp tự động, chờ tác giả duyệt",nhap
+vocab:1578010,きのうは 魚[さかな]を 食[た]べました。,Hôm qua tôi đã ăn cá.,,"nháp tự động, chờ tác giả duyệt",nhap
+vocab:1387210,先[さき]に 学校[がっこう]へ 行[い]きます。,Tôi đến trường trước.,,"nháp tự động, chờ tác giả duyệt",nhap
+vocab:1297210,山[やま]で はなが 咲[さ]きました。,Hoa đã nở ở trên núi.,,"nháp tự động, chờ tác giả duyệt",nhap
+vocab:1297960,あした 作文[さくぶん]を 書[か]きます。,Ngày mai tôi sẽ viết bài văn.,,"nháp tự động, chờ tác giả duyệt",nhap
+vocab:1291330,雨[あめ]ですから かさを 差[さ]します。,Vì trời mưa nên tôi giương ô.,,"nháp tự động, chờ tác giả duyệt",nhap
+vocab:1299400,うちで 雑誌[ざっし]を 読[よ]みます。,Tôi đọc tạp chí ở nhà.,,"nháp tự động, chờ tác giả duyệt",nhap
+vocab:1291600,コーヒーに 砂糖[さとう]を 入[い]れます。,Tôi cho đường vào cà phê.,,"nháp tự động, chờ tác giả duyệt",nhap
+vocab:1210360,今日[きょう]は 寒[さむ]いです。,Hôm nay trời lạnh.,,"nháp tự động, chờ tác giả duyệt",nhap
+vocab:1293660,さ来年[らいねん]は 日本[にほん]へ 行[い]きたいです。,Năm sau nữa tôi muốn đi Nhật.,,"nháp tự động, chờ tác giả duyệt",nhap
+vocab:1579350,三時[さんじ]に 学校[がっこう]が おわります。,3 giờ thì tan học.,,"nháp tự động, chờ tác giả duyệt",nhap
+vocab:1303620,あさ 川[かわ]の そばを 散歩[さんぽ]します。,Buổi sáng tôi đi dạo bên bờ sông.,,"nháp tự động, chờ tác giả duyệt",nhap
+vocab:1579470,あしたは 四時[よじ]に おきます。,Ngày mai tôi thức dậy lúc 4 giờ.,,"nháp tự động, chờ tác giả duyệt",nhap
+vocab:1576630,スープに 塩[しお]を 入[い]れます。,Tôi cho muối vào súp.,,"nháp tự động, chờ tác giả duyệt",nhap
+vocab:1505990,日本語[にほんご]は むずかしいです。しかし おもしろいです。,Tiếng Nhật khó. Tuy nhiên rất thú vị.,,"nháp tự động, chờ tác giả duyệt",nhap
+vocab:1315920,今日[きょう]は 時間[じかん]が ありません。,Hôm nay tôi không có thời gian.,,"nháp tự động, chờ tác giả duyệt",nhap
+vocab:1304970,父[ちち]は 仕事[しごと]が いそがしいです。,Bố tôi bận công việc.,,"nháp tự động, chờ tác giả duyệt",nhap
+vocab:1318970,辞書[じしょ]を 見[み]ながら 読[よ]みます。,Tôi vừa xem từ điển vừa đọc.,,"nháp tự động, chờ tác giả duyệt",nhap
+vocab:1381820,この 学校[がっこう]は 静[しず]かです。,Ngôi trường này yên tĩnh.,,"nháp tự động, chờ tác giả duyệt",nhap
+vocab:1184140,本[ほん]は つくえの 下[した]に あります。,Quyển sách ở dưới bàn.,,"nháp tự động, chờ tác giả duyệt",nhap
+vocab:1319210,七時[しちじ]に ばんごはんを 食[た]べます。,Tôi ăn tối lúc 7 giờ.,,"nháp tự động, chờ tác giả duyệt",nhap
+vocab:1320760,先生[せんせい]に 質問[しつもん]を しました。,Tôi đã hỏi giáo viên một câu.,,"nháp tự động, chờ tác giả duyệt",nhap
+vocab:1318290,自転車[じてんしゃ]で 学校[がっこう]へ 行[い]きます。,Tôi đi học bằng xe đạp.,,"nháp tự động, chờ tác giả duyệt",nhap
+vocab:1318400,父[ちち]の 自動車[じどうしゃ]は 白[しろ]いです。,Ô tô của bố tôi màu trắng.,,"nháp tự động, chờ tác giả duyệt",nhap
+vocab:1310730,うちの 木[き]が 死[し]にました。,Cái cây ở nhà tôi đã chết.,,"nháp tự động, chờ tác giả duyệt",nhap
+vocab:1315140,毎日[まいにち] 字引[じびき]を 見[み]ます。,Mỗi ngày tôi xem từ điển.,,"nháp tự động, chờ tác giả duyệt",nhap
+vocab:1318610,自分[じぶん]で ごはんを つくります。,Tôi tự nấu cơm.,,"nháp tự động, chờ tác giả duyệt",nhap
+vocab:1436560,九時[くじ]に 学校[がっこう]の ドアが 閉[し]まります。,9 giờ cửa trường đóng lại.,,"nháp tự động, chờ tác giả duyệt",nhap
+vocab:1508590,ドアを 閉[し]めて ください。,Xin hãy đóng cửa lại.,,"nháp tự động, chờ tác giả duyệt",nhap
+vocab:1436570,毎日[まいにち] ネクタイを 締[し]めます。,Mỗi ngày tôi thắt cà vạt.,,"nháp tự động, chờ tác giả duyệt",nhap
+vocab:1005900,じゃ、 あした また あいましょう。,Vậy thì mai gặp lại nhé.,,"nháp tự động, chờ tác giả duyệt",nhap
+vocab:1321900,友[とも]だちの 写真[しゃしん]を 見[み]ます。,Tôi xem ảnh của bạn.,,"nháp tự động, chờ tác giả duyệt",nhap
+vocab:1061520,白[しろ]い シャツを きます。,Tôi mặc áo sơ mi trắng.,,"nháp tự động, chờ tác giả duyệt",nhap
+vocab:1061820,毎日[まいにち] シャワーを あびます。,Mỗi ngày tôi tắm vòi sen.,,"nháp tự động, chờ tác giả duyệt",nhap
+vocab:1579840,十時[じゅうじ]に うちを 出[で]ます。,Tôi ra khỏi nhà lúc 10 giờ.,,"nháp tự động, chờ tác giả duyệt",nhap
+vocab:1330290,授業[じゅぎょう]は 九時[くじ]に はじまります。,Giờ học bắt đầu lúc 9 giờ.,,"nháp tự động, chờ tác giả duyệt",nhap
+vocab:1337270,うちで 宿題[しゅくだい]を します。,Tôi làm bài tập về nhà ở nhà.,,"nháp tự động, chờ tác giả duyệt",nhap
+vocab:1353320,リンさんは 日本語[にほんご]が 上手[じょうず]です。,Bạn Lin giỏi tiếng Nhật.,,"nháp tự động, chờ tác giả duyệt",nhap
+vocab:1580480,この かばんは 丈夫[じょうぶ]です。,Cái cặp này chắc chắn.,,"nháp tự động, chờ tác giả duyệt",nhap
+vocab:1595020,さかなに しょうゆを かけます。,Tôi rưới nước tương lên cá.,,"nháp tự động, chờ tác giả duyệt",nhap
+vocab:1358550,食堂[しょくどう]で ひるごはんを 食[た]べます。,Tôi ăn cơm trưa ở nhà ăn.,,"nháp tự động, chờ tác giả duyệt",nhap
+vocab:1420470,リンさんの 名前[なまえ]を 知[し]っています。,Tôi biết tên bạn Lin.,,"nháp tự động, chờ tác giả duyệt",nhap
+vocab:1474900,わたしは 白[しろ]が すきです。,Tôi thích màu trắng.,,"nháp tự động, chờ tác giả duyệt",nhap
+vocab:1474910,白[しろ]い くもが 見[み]えます。,Tôi thấy đám mây trắng.,,"nháp tự động, chờ tác giả duyệt",nhap
+vocab:1362360,毎日[まいにち] 新聞[しんぶん]を 読[よ]みます。,Mỗi ngày tôi đọc báo.,,"nháp tự động, chờ tác giả duyệt",nhap
+vocab:1372190,水曜日[すいようび]は 学校[がっこう]が 休[やす]みです。,Thứ tư trường nghỉ.,,"nháp tự động, chờ tác giả duyệt",nhap
+vocab:1228260,ここで たばこを 吸[す]わないで ください。,Xin đừng hút thuốc ở đây.,,"nháp tự động, chờ tác giả duyệt",nhap
+vocab:1067470,今日[きょう]は スカートを はきます。,Hôm nay tôi mặc váy.,,"nháp tự động, chờ tác giả duyệt",nhap
+vocab:1277450,リンさんは さかなが 好[す]きです。,Bạn Lin thích cá.,,"nháp tự động, chờ tác giả duyệt",nhap
+vocab:1348910,今月[こんげつ]は 雨[あめ]が 少[すく]ないです。,Tháng này mưa ít.,,"nháp tự động, chờ tác giả duyệt",nhap
+vocab:1430620,すぐに 学校[がっこう]へ 行[い]きます。,Tôi đi đến trường ngay.,,"nháp tự động, chờ tác giả duyệt",nhap
+vocab:1348870,少[すこ]し 休[やす]みましょう。,Nghỉ một chút nhé.,,"nháp tự động, chờ tác giả duyệt",nhap
+vocab:1554370,あさは 涼[すず]しいです。,Buổi sáng trời mát mẻ.,,"nháp tự động, chờ tác giả duyệt",nhap
+vocab:1070790,へやに ストーブが あります。,Trong phòng có lò sưởi.,,"nháp tự động, chờ tác giả duyệt",nhap
+vocab:1072590,スプーンで スープを 食[た]べます。,Tôi ăn súp bằng thìa.,,"nháp tự động, chờ tác giả duyệt",nhap
+vocab:1073210,毎日[まいにち] スポーツを します。,Mỗi ngày tôi chơi thể thao.,,"nháp tự động, chờ tác giả duyệt",nhap
+vocab:1074260,この ズボンは 小[ちい]さいです。,Chiếc quần này nhỏ.,,"nháp tự động, chờ tác giả duyệt",nhap
+vocab:1334040,大学[だいがく]の ちかくに 住[す]んでいます。,Tôi sống gần trường đại học.,,"nháp tự động, chờ tác giả duyệt",nhap
+vocab:1073900,うちでは スリッパを はきます。,Ở nhà tôi đi dép đi trong nhà.,,"nháp tự động, chờ tác giả duyệt",nhap
+vocab:1157170,あした 友[とも]だちと テニスを します。,Ngày mai tôi chơi tennis với bạn.,,"nháp tự động, chờ tác giả duyệt",nhap
+vocab:1291800,いすに 座[すわ]って ください。,Xin hãy ngồi xuống ghế.,,"nháp tự động, chờ tác giả duyệt",nhap
+vocab:2147990,リンさんは 背[せ]が 高[たか]いです。,Bạn Lin cao.,,"nháp tự động, chờ tác giả duyệt",nhap
+vocab:1379380,この 学校[がっこう]の 生徒[せいと]は 百人[ひゃくにん]です。,Học sinh của trường này có 100 người.,,"nháp tự động, chờ tác giả duyệt",nhap
+vocab:1074270,さむい 日[ひ]は セーターを きます。,Ngày lạnh tôi mặc áo len.,,"nháp tự động, chờ tác giả duyệt",nhap
+vocab:1382590,せっけんで てを あらいます。,Tôi rửa tay bằng xà phòng.,,"nháp tự động, chờ tác giả duyệt",nhap
+vocab:1472740,毎日[まいにち] 父[ちち]は 背広[せびろ]を きます。,Mỗi ngày bố tôi mặc com-lê.,,"nháp tự động, chờ tác giả duyệt",nhap
+vocab:1237680,わたしの へやは 狭[せま]いです。,Phòng của tôi chật.,,"nháp tự động, chờ tác giả duyệt",nhap
+vocab:2839962,日本語[にほんご]は ゼロから はじめます。,Tôi bắt đầu tiếng Nhật từ con số không.,,"nháp tự động, chờ tác giả duyệt",nhap
+vocab:1388740,この 本[ほん]は 千円[せんえん]です。,Quyển sách này giá một nghìn yên.,,"nháp tự động, chờ tác giả duyệt",nhap
+vocab:1387500,先月[せんげつ]は 日本[にほん]へ 行[い]きました。,Tháng trước tôi đã đi Nhật.,,"nháp tự động, chờ tác giả duyệt",nhap
+vocab:1387870,先週[せんしゅう]は 雨[あめ]でした。,Tuần trước trời mưa.,,"nháp tự động, chờ tác giả duyệt",nhap
+vocab:1387990,先生[せんせい]は 日本人[にほんじん]です。,Giáo viên của tôi là người Nhật.,,"nháp tự động, chờ tác giả duyệt",nhap
+vocab:1390980,毎日[まいにち] 洗濯[せんたく]を します。,Mỗi ngày tôi giặt quần áo.,,"nháp tự động, chờ tác giả duyệt",nhap
+vocab:1396130,ごはんを 全部[ぜんぶ] 食[た]べました。,Tôi đã ăn hết cơm.,,"nháp tự động, chờ tác giả duyệt",nhap
+vocab:1399790,毎日[まいにち] へやを 掃除[そうじ]します。,Mỗi ngày tôi dọn phòng.,,"nháp tự động, chờ tác giả duyệt",nhap
+vocab:1612860,ごはんを 食[た]べます。そうして 学校[がっこう]へ 行[い]きます。,Tôi ăn cơm. Rồi tôi đi đến trường.,,"nháp tự động, chờ tác giả duyệt",nhap
+vocab:1006730,本[ほん]を 読[よ]みます。そして ねます。,Tôi đọc sách. Và rồi đi ngủ.,,"nháp tự động, chờ tác giả duyệt",nhap
+vocab:1006670,そこに 本[ほん]が あります。,Ở đó có quyển sách.,,"nháp tự động, chờ tác giả duyệt",nhap
+vocab:1006780,そちらは 大学[だいがく]ですか。,Phía đó là trường đại học phải không?,,"nháp tự động, chờ tác giả duyệt",nhap
+vocab:1203250,今[いま] 外[そと]は 雨[あめ]です。,Bây giờ bên ngoài trời đang mưa.,,"nháp tự động, chờ tác giả duyệt",nhap
+vocab:1006830,その 人[ひと]は 先生[せんせい]です。,Người đó là giáo viên.,,"nháp tự động, chờ tác giả duyệt",nhap
+vocab:1403830,学校[がっこう]の そばに 川[かわ]が あります。,Bên cạnh trường có một con sông.,,"nháp tự động, chờ tác giả duyệt",nhap
+vocab:1245290,今日[きょう]は 空[そら]が あおいです。,Hôm nay bầu trời xanh.,,"nháp tự động, chờ tác giả duyệt",nhap
+vocab:1006970,それは 何[なん]ですか。,Đó là cái gì?,,"nháp tự động, chờ tác giả duyệt",nhap
+vocab:1006980,ごはんを 食[た]べます。それから テレビを 見[み]ます。,Tôi ăn cơm. Sau đó tôi xem ti vi.,,"nháp tự động, chờ tác giả duyệt",nhap
+vocab:1406050,それでは、 また あした。,Vậy thì hẹn mai gặp lại.,,"nháp tự động, chờ tác giả duyệt",nhap
+vocab:1413240,大学[だいがく]で 日本語[にほんご]を べんきょうします。,Tôi học tiếng Nhật ở trường đại học.,,"nháp tự động, chờ tác giả duyệt",nhap
+vocab:1413890,大使館[たいしかん]は えきの ちかくです。,Đại sứ quán ở gần ga.,,"nháp tự động, chờ tác giả duyệt",nhap
+vocab:1414150,リンさん、 大丈夫[だいじょうぶ]ですか。,"Bạn Lin, bạn không sao chứ?",,"nháp tự động, chờ tác giả duyệt",nhap
+vocab:1413660,わたしは 日本[にほん]が 大好[だいす]きです。,Tôi rất thích Nhật Bản.,,"nháp tự động, chờ tác giả duyệt",nhap
+vocab:1414340,友[とも]だちは 大切[たいせつ]です。,Bạn bè rất quan trọng.,,"nháp tự động, chờ tác giả duyệt",nhap
+vocab:1412640,母[はは]は 台所[だいどころ]で ごはんを つくります。,Mẹ tôi nấu cơm trong bếp.,,"nháp tự động, chờ tác giả duyệt",nhap
+vocab:1415000,今日[きょう]は たいへん いそがしいです。,Hôm nay tôi rất bận.,,"nháp tự động, chờ tác giả duyệt",nhap
+vocab:1283190,この 車[くるま]は 高[たか]いです。,Chiếc xe này đắt.,,"nháp tự động, chờ tác giả duyệt",nhap
+vocab:1415870,本[ほん]を たくさん 読[よ]みました。,Tôi đã đọc rất nhiều sách.,,"nháp tự động, chờ tác giả duyệt",nhap
+vocab:1076190,雨[あめ]ですから タクシーで 行[い]きます。,Vì trời mưa nên tôi đi bằng taxi.,,"nháp tự động, chờ tác giả duyệt",nhap
+vocab:1338180,あした 先生[せんせい]に しゅくだいを 出[だ]します。,Ngày mai tôi sẽ nộp bài tập cho giáo viên.,,"nháp tự động, chờ tác giả duyệt",nhap
+vocab:1597040,ここに 立[た]って ください。,Xin hãy đứng ở đây.,,"nháp tự động, chờ tác giả duyệt",nhap
+vocab:2081610,これは つくりたての パンです。,Đây là bánh mì mới làm xong.,,"nháp tự động, chờ tác giả duyệt",nhap
+vocab:1257540,あの 建物[たてもの]は 大学[だいがく]です。,Tòa nhà kia là trường đại học.,,"nháp tự động, chờ tác giả duyệt",nhap
+vocab:1207240,日本語[にほんご]の じゅぎょうは 楽[たの]しいです。,Giờ tiếng Nhật rất vui.,,"nháp tự động, chờ tác giả duyệt",nhap
+vocab:1548370,コーヒーを 二[ふた]つ 頼[たの]みました。,Tôi đã gọi hai ly cà phê.,,"nháp tự động, chờ tác giả duyệt",nhap
+vocab:1597150,父[ちち]は たばこが きらいです。,Bố tôi ghét thuốc lá.,,"nháp tự động, chờ tác giả duyệt",nhap
+vocab:1407980,あしたは たぶん 雨[あめ]です。,Ngày mai có lẽ trời mưa.,,"nháp tự động, chờ tác giả duyệt",nhap
+vocab:1358340,日本[にほん]の 食[た]べ物[もの]は おいしいです。,Đồ ăn Nhật rất ngon.,,"nháp tự động, chờ tác giả duyệt",nhap
+vocab:1358280,毎日[まいにち] パンを 食[た]べます。,Mỗi ngày tôi ăn bánh mì.,,"nháp tự động, chờ tác giả duyệt",nhap
+vocab:1549140,あさ 卵[たまご]を 二[ふた]つ 食[た]べます。,Buổi sáng tôi ăn hai quả trứng.,,"nháp tự động, chờ tác giả duyệt",nhap
+vocab:1416830,あの 人[ひと]は 誰[だれ]ですか。,Người kia là ai?,,"nháp tự động, chờ tác giả duyệt",nhap
+vocab:1416840,ドアの 外[そと]に 誰[だれ]か います。,Có ai đó ở ngoài cửa.,,"nháp tự động, chờ tác giả duyệt",nhap
+vocab:1419110,今日[きょう]は 友[とも]だちの 誕生日[たんじょうび]です。,Hôm nay là sinh nhật bạn tôi.,,"nháp tự động, chờ tác giả duyệt",nhap
+vocab:1597350,これから だんだん さむく なります。,Từ giờ trời sẽ ngày càng lạnh.,,"nháp tự động, chờ tác giả duyệt",nhap
+vocab:1347750,リンさんは 小[ちい]さい かばんを もっています。,Bạn Lin đang cầm một cái cặp nhỏ.,,"nháp tự động, chờ tác giả duyệt",nhap
+vocab:2136180,小[ちい]さな 子[こ]どもが ねています。,Một đứa bé nhỏ đang ngủ.,,"nháp tự động, chờ tác giả duyệt",nhap
+vocab:1242130,学校[がっこう]は うちから 近[ちか]いです。,Trường gần nhà tôi.,,"nháp tự động, chờ tác giả duyệt",nhap
+vocab:1158880,いいえ、 それは 違[ちが]います。,"Không, cái đó không đúng.",,"nháp tự động, chờ tác giả duyệt",nhap
+vocab:1242160,うちの 近[ちか]くに 川[かわ]が あります。,Gần nhà tôi có một con sông.,,"nháp tự động, chờ tác giả duyệt",nhap
+vocab:1420900,地下鉄[ちかてつ]は 九時[くじ]まで あります。,Tàu điện ngầm chạy đến 9 giờ.,,"nháp tự động, chờ tác giả duyệt",nhap
+vocab:1421290,地図[ちず]を 見[み]ながら 行[い]きます。,Tôi vừa xem bản đồ vừa đi.,,"nháp tự động, chờ tác giả duyệt",nhap
+vocab:1422720,茶色[ちゃいろ]の かばんを もっています。,Tôi có một chiếc cặp màu nâu.,,"nháp tự động, chờ tác giả duyệt",nhap
+vocab:1597530,ちゃわんに ごはんを 入[い]れます。,Tôi cho cơm vào bát.,,"nháp tự động, chờ tác giả duyệt",nhap
+vocab:1427340,ちょうど 十二時[じゅうにじ]です。,Vừa đúng 12 giờ.,,"nháp tự động, chờ tác giả duyệt",nhap
+vocab:1163940,ちょっと 水[みず]を ください。,Cho tôi xin một chút nước.,,"nháp tự động, chờ tác giả duyệt",nhap
+vocab:2225040,九月[くがつ] 一日[ついたち]に 学校[がっこう]が はじまります。,Ngày mùng 1 tháng 9 trường bắt đầu.,,"nháp tự động, chờ tác giả duyệt",nhap
+vocab:1305990,毎日[まいにち] ペンを 使[つか]います。,Mỗi ngày tôi dùng bút.,,"nháp tự động, chờ tác giả duyệt",nhap
+vocab:1483740,今日[きょう]は 疲[つか]れました。,Hôm nay tôi mệt.,,"nháp tự động, chờ tác giả duyệt",nhap
+vocab:1316380,次[つぎ]の 電車[でんしゃ]は 九時[くじ]です。,Chuyến tàu điện tiếp theo là 9 giờ.,,"nháp tự động, chờ tác giả duyệt",nhap
+vocab:1422970,八時[はちじ]に 学校[がっこう]に 着[つ]きます。,Tôi đến trường lúc 8 giờ.,,"nháp tự động, chờ tác giả duyệt",nhap
+vocab:1220210,机[つくえ]の 上[うえ]に 本[ほん]が あります。,Trên bàn có quyển sách.,,"nháp tự động, chờ tác giả duyệt",nhap
+vocab:1597890,わたしは 友[とも]だちと ケーキを 作[つく]ります。,Tôi làm bánh cùng bạn.,,"nháp tự động, chờ tác giả duyệt",nhap
+vocab:1495770,へやの 電気[でんき]を つけます。,Tôi bật đèn phòng.,,"nháp tự động, chờ tác giả duyệt",nhap
+vocab:1240825,母[はは]は 学校[がっこう]に 勤[つと]めています。,Mẹ tôi làm việc ở trường.,,"nháp tự động, chờ tác giả duyệt",nhap
+vocab:1008190,この 話[はなし]は つまらないです。,Câu chuyện này chán.,,"nháp tự động, chờ tác giả duyệt",nhap
+vocab:1556730,冷[つめ]たい 水[みず]を ください。,Cho tôi nước lạnh.,,"nháp tự động, chờ tác giả duyệt",nhap
+vocab:1236070,リンさんは テニスが 強[つよ]いです。,Bạn Lin chơi tennis giỏi.,,"nháp tự động, chờ tác giả duyệt",nhap
+vocab:1327190,父[ちち]の 手[て]は 大[おお]きいです。,Tay bố tôi to.,,"nháp tự động, chờ tác giả duyệt",nhap
+vocab:1078750,テープで 日本語[にほんご]を 聞[き]きます。,Tôi nghe tiếng Nhật bằng băng.,,"nháp tự động, chờ tác giả duyệt",nhap
+vocab:1078630,テーブルの 上[うえ]に コップが あります。,Trên bàn có một cái cốc.,,"nháp tự động, chờ tác giả duyệt",nhap
+vocab:1078810,学校[がっこう]で テープレコーダーを つかいます。,Ở trường tôi dùng máy ghi âm.,,"nháp tự động, chờ tác giả duyệt",nhap
+vocab:1598550,あした 友[とも]だちと 出[で]かけます。,Ngày mai tôi đi ra ngoài với bạn.,,"nháp tự động, chờ tác giả duyệt",nhap
+vocab:1327720,母[はは]に 手紙[てがみ]を 書[か]きます。,Tôi viết thư cho mẹ.,,"nháp tự động, chờ tác giả duyệt",nhap
+vocab:1340450,わたしは 日本語[にほんご]が できます。,Tôi nói được tiếng Nhật.,,"nháp tự động, chờ tác giả duyệt",nhap
+vocab:1338850,出口[でぐち]は あちらです。,Lối ra ở phía kia.,,"nháp tự động, chờ tác giả duyệt",nhap
+vocab:1079760,あした 日本語[にほんご]の テストが あります。,Ngày mai có bài kiểm tra tiếng Nhật.,,"nháp tự động, chờ tác giả duyệt",nhap
+vocab:1008450,では、 はじめましょう。,Vậy thì chúng ta bắt đầu nhé.,,"nháp tự động, chờ tác giả duyệt",nhap
+vocab:1083590,デパートは えきの 前[まえ]に あります。,Cửa hàng bách hóa ở trước ga.,,"nháp tự động, chờ tác giả duyệt",nhap
+vocab:1008460,でも、 わたしは 行[い]きません。,Nhưng tôi không đi.,,"nháp tự động, chờ tác giả duyệt",nhap
+vocab:1338240,八時[はちじ]に うちを 出[で]ます。,8 giờ tôi ra khỏi nhà.,,"nháp tự động, chờ tác giả duyệt",nhap
+vocab:1080510,うちで 友[とも]だちと テレビを 見[み]ます。,Tôi xem ti vi với bạn ở nhà.,,"nháp tự động, chờ tác giả duyệt",nhap
+vocab:1438690,今日[きょう]は いい 天気[てんき]です。,Hôm nay thời tiết đẹp.,,"nháp tự động, chờ tác giả duyệt",nhap
+vocab:1443000,へやの 電気[でんき]を けします。,Tôi tắt đèn phòng.,,"nháp tự động, chờ tác giả duyệt",nhap
+vocab:1443530,電車[でんしゃ]の 中[なか]で 本[ほん]を 読[よ]みます。,Tôi đọc sách trên tàu điện.,,"nháp tự động, chờ tác giả duyệt",nhap
+vocab:1443840,母[はは]に 電話[でんわ]を します。,Tôi gọi điện cho mẹ.,,"nháp tự động, chờ tác giả duyệt",nhap
+vocab:1266970,戸[と]を あけて ください。,Xin hãy mở cửa ra.,,"nháp tự động, chờ tác giả duyệt",nhap
+vocab:1087820,この ドアは あきません。,Cái cửa này không mở được.,,"nháp tự động, chờ tác giả duyệt",nhap
+vocab:1084810,トイレは どこですか。,Nhà vệ sinh ở đâu ạ?,,"nháp tự động, chờ tác giả duyệt",nhap
+vocab:1008910,日本[にほん]は どうですか。,Nhật Bản thì thế nào?,,"nháp tự động, chờ tác giả duyệt",nhap
+vocab:1466940,どうして 学校[がっこう]を 休[やす]みましたか。,Tại sao bạn nghỉ học?,,"nháp tự động, chờ tác giả duyệt",nhap
+vocab:1189130,どうぞ、 入[はい]って ください。,Xin mời vào.,,"nháp tự động, chờ tác giả duyệt",nhap
+vocab:1451470,わたしは 動物[どうぶつ]が すきです。,Tôi thích động vật.,,"nháp tự động, chờ tác giả duyệt",nhap
+vocab:1009000,どうも ありがとう ございます。,Cảm ơn bạn nhiều.,,"nháp tự động, chờ tác giả duyệt",nhap
+vocab:1177800,学校[がっこう]から うちまで 遠[とお]いです。,Từ trường đến nhà thì xa.,,"nháp tự động, chờ tác giả duyệt",nhap
+vocab:1335000,十日[とおか]に 日本[にほん]へ 行[い]きます。,Ngày mùng 10 tôi đi Nhật.,,"nháp tự động, chờ tác giả duyệt",nhap
+vocab:1598680,時々[ときどき] 山[やま]へ 行[い]きます。,Thỉnh thoảng tôi đi lên núi.,,"nháp tự động, chờ tác giả duyệt",nhap
+vocab:1316140,あの 時計[とけい]は 高[たか]いです。,Cái đồng hồ kia đắt.,,"nháp tự động, chờ tác giả duyệt",nhap
+vocab:1577140,学校[がっこう]は どこですか。,Trường ở đâu?,,"nháp tự động, chờ tác giả duyệt",nhap
+vocab:1343100,ここは いい 所[ところ]ですね。,Chỗ này tốt nhỉ.,,"nháp tự động, chờ tác giả duyệt",nhap
+vocab:1468060,日本語[にほんご]を 一年[いちねん] べんきょうしました。,Tôi đã học tiếng Nhật một năm.,,"nháp tự động, chờ tác giả duyệt",nhap
+vocab:1370420,図書館[としょかん]で 本[ほん]を 読[よ]みます。,Tôi đọc sách ở thư viện.,,"nháp tự động, chờ tác giả duyệt",nhap
+vocab:1189360,どちらが 大[おお]きいですか。,Cái nào to hơn?,,"nháp tự động, chờ tác giả duyệt",nhap
+vocab:1008630,とても 大[おお]きい 山[やま]ですね。,Quả núi rất to nhỉ.,,"nháp tự động, chờ tác giả duyệt",nhap
+vocab:1189370,あの 人[ひと]は どなたですか。,Người kia là ai ạ?,,"nháp tự động, chờ tác giả duyệt",nhap
+vocab:1555830,隣[となり]の 人[ひと]は 日本人[にほんじん]です。,Người hàng xóm là người Nhật.,,"nháp tự động, chờ tác giả duyệt",nhap
+vocab:1920240,どの 本[ほん]が いいですか。,Quyển sách nào thì tốt ạ?,,"nháp tự động, chờ tác giả duyệt",nhap
+vocab:1429700,とりが 山[やま]の 上[うえ]を 飛[と]んでいます。,Chim đang bay trên núi.,,"nháp tự động, chờ tác giả duyệt",nhap
+vocab:1310620,電車[でんしゃ]が 止[と]まりました。,Tàu điện đã dừng lại.,,"nháp tự động, chờ tác giả duyệt",nhap
+vocab:1540170,友達[ともだち]と 電話[でんわ]で 話[はな]します。,Tôi nói chuyện điện thoại với bạn.,,"nháp tự động, chờ tác giả duyệt",nhap
+vocab:1445590,土曜日[どようび]に 友[とも]だちと 山[やま]へ 行[い]きます。,Thứ bảy tôi đi núi cùng bạn.,,"nháp tự động, chờ tác giả duyệt",nhap
+vocab:1430250,鳥[とり]が 木[き]の 上[うえ]に います。,Có con chim ở trên cây.,,"nháp tự động, chờ tác giả duyệt",nhap
+vocab:1253020,今日[きょう]は とり肉[にく]を 食[た]べます。,Hôm nay tôi ăn thịt gà.,,"nháp tự động, chờ tác giả duyệt",nhap
+vocab:1326980,本[ほん]を 取[と]って ください。,Làm ơn lấy giúp tôi quyển sách.,,"nháp tự động, chờ tác giả duyệt",nhap
+vocab:1298790,山[やま]で しゃしんを 撮[と]ります。,Tôi chụp ảnh ở núi.,,"nháp tự động, chờ tác giả duyệt",nhap
+vocab:1009290,どれが あなたの 本[ほん]ですか。,Cái nào là sách của bạn?,,"nháp tự động, chờ tác giả duyệt",nhap
+vocab:1089890,ナイフで パンを きります。,Tôi cắt bánh mì bằng dao.,,"nháp tự động, chờ tác giả duyệt",nhap
+vocab:1423310,かばんの 中[なか]に 本[ほん]が あります。,Trong cặp có sách.,,"nháp tự động, chờ tác giả duyệt",nhap
+vocab:1429750,この 川[かわ]は 長[なが]いです。,Con sông này dài.,,"nháp tự động, chờ tác giả duyệt",nhap
+vocab:1532870,あさ とりが 鳴[な]いています。,Buổi sáng chim đang hót.,,"nháp tự động, chờ tác giả duyệt",nhap
+vocab:1529530,きのう さいふを 無[な]くしました。,Hôm qua tôi đã làm mất ví.,,"nháp tự động, chờ tác giả duyệt",nhap
+vocab:1577120,なぜ あなたは 行[い]きませんか。,Tại sao bạn không đi?,,"nháp tự động, chờ tác giả duyệt",nhap
+vocab:1191320,日本[にほん]の 夏[なつ]は あついです。,Mùa hè ở Nhật nóng.,,"nháp tự động, chờ tác giả duyệt",nhap
+vocab:1191420,夏休[なつやす]みに 山[やま]へ 行[い]きます。,Kỳ nghỉ hè tôi đi núi.,,"nháp tự động, chờ tác giả duyệt",nhap
+vocab:1582300,本[ほん]や ノートなどを かばんに 入[い]れます。,"Tôi cho sách, vở v.v. vào cặp.",,"nháp tự động, chờ tác giả duyệt",nhap
+vocab:1319220,りんごを 七[なな]つ もらいました。,Tôi đã nhận được bảy quả táo.,,"nháp tự động, chờ tác giả duyệt",nhap
+vocab:1579630,七日[なのか]に 山[やま]へ 行[い]きます。,Ngày mùng 7 tôi đi núi.,,"nháp tự động, chờ tác giả duyệt",nhap
+vocab:1531710,ここに 名前[なまえ]を 書[か]いて ください。,Hãy viết tên của bạn vào đây.,,"nháp tự động, chờ tác giả duyệt",nhap
+vocab:1333070,わたしは 毎日[まいにち] 日本語[にほんご]を 習[なら]っています。,Mỗi ngày tôi học tiếng Nhật.,,"nháp tự động, chờ tác giả duyệt",nhap
+vocab:1508380,みんなで バスの 前[まえ]に 並[なら]びます。,Mọi người xếp hàng trước xe buýt.,,"nháp tự động, chờ tác giả duyệt",nhap
+vocab:1508390,つくえの 上[うえ]に ノートを 並[なら]べます。,Tôi xếp các quyển vở lên bàn.,,"nháp tự động, chờ tác giả duyệt",nhap
+vocab:1375610,あしたは 雨[あめ]に なります。,Ngày mai trời sẽ mưa.,,"nháp tự động, chờ tác giả duyệt",nhap
+vocab:2846738,あれは 何[なん]の 本[ほん]ですか。,Kia là sách gì vậy?,,"nháp tự động, chờ tác giả duyệt",nhap
+vocab:1577100,今日[きょう]は 何[なに]を 食[た]べますか。,Hôm nay bạn ăn gì?,,"nháp tự động, chờ tác giả duyệt",nhap
+vocab:1461140,今[いま] ちょうど 二時[にじ]です。,Bây giờ là hai giờ.,,"nháp tự động, chờ tác giả duyệt",nhap
+vocab:1463480,パーティーは とても 賑[にぎ]やかでした。,Bữa tiệc rất náo nhiệt.,,"nháp tự động, chờ tác giả duyệt",nhap
+vocab:1463520,わたしは 肉[にく]を よく 食[た]べます。,Tôi hay ăn thịt.,,"nháp tự động, chờ tác giả duyệt",nhap
+vocab:1380840,学校[がっこう]の 西[にし]に 川[かわ]が あります。,Ở phía tây của trường có một con sông.,,"nháp tự động, chờ tác giả duyệt",nhap
+vocab:1464900,日曜日[にちようび]は 学校[がっこう]が 休[やす]みです。,Chủ nhật trường nghỉ.,,"nháp tự động, chờ tác giả duyệt",nhap
+vocab:1195430,荷物[にもつ]は 車[くるま]の 中[なか]に あります。,Hành lý ở trong xe.,,"nháp tự động, chờ tác giả duyệt",nhap
+vocab:1091500,毎日[まいにち] ニュースを 見[み]ます。,Mỗi ngày tôi xem tin tức.,,"nháp tự động, chờ tác giả duyệt",nhap
+vocab:1436130,庭[にわ]に 小[ちい]さい 木[き]が あります。,Trong vườn có một cái cây nhỏ.,,"nháp tự động, chờ tác giả duyệt",nhap
+vocab:1416400,うちに 入[はい]る 前[まえ]に くつを 脱[ぬ]ぎます。,"Trước khi vào nhà, tôi cởi giày.",,"nháp tự động, chờ tác giả duyệt",nhap
+vocab:1183300,この 水[みず]は 温[ぬる]いです。,Nước này âm ấm.,,"nháp tự động, chờ tác giả duyệt",nhap
+vocab:1092820,父[ちち]は 毎日[まいにち] ネクタイを します。,Bố tôi mỗi ngày đều đeo cà vạt.,,"nháp tự động, chờ tác giả duyệt",nhap
+vocab:1467640,猫[ねこ]が 木[き]の 下[した]に います。,Con mèo ở dưới gốc cây.,,"nháp tự động, chờ tác giả duyệt",nhap
+vocab:1360010,まいばん 十一時[じゅういちじ]に 寝[ね]ます。,Mỗi tối tôi đi ngủ lúc 11 giờ.,,"nháp tự động, chờ tác giả duyệt",nhap
+vocab:1093450,ノートに 名前[なまえ]を 書[か]きます。,Tôi viết tên vào vở.,,"nháp tự động, chờ tác giả duyệt",nhap
+vocab:1352570,今日[きょう]は 山[やま]に 登[のぼ]ります。,Hôm nay tôi leo núi.,,"nháp tự động, chờ tác giả duyệt",nhap
+vocab:1600430,飲[の]み物[もの]は 水[みず]です。,Đồ uống là nước.,,"nháp tự động, chờ tác giả duyệt",nhap
+vocab:1169870,毎日[まいにち] 水[みず]を 飲[の]みます。,Mỗi ngày tôi uống nước.,,"nháp tự động, chờ tác giả duyệt",nhap
+vocab:1355120,毎日[まいにち] バスに 乗[の]ります。,Mỗi ngày tôi đi xe buýt.,,"nháp tự động, chờ tác giả duyệt",nhap
+vocab:1313000,歯[は]が いたいです。 とても いたいです。,Tôi đau răng. Đau lắm.,,"nháp tự động, chờ tác giả duyệt",nhap
+vocab:1100760,今日[きょう]は 友[とも]だちと パーティーを します。,Hôm nay tôi tổ chức tiệc với bạn.,,"nháp tự động, chờ tác giả duyệt",nhap
+vocab:1010080,はい、 わたしは 学生[がくせい]です。,"Vâng, tôi là học sinh.",,"nháp tự động, chờ tác giả duyệt",nhap
+vocab:1201940,灰皿[はいざら]は つくえの 上[うえ]に あります。,Gạt tàn ở trên bàn.,,"nháp tự động, chờ tác giả duyệt",nhap
+vocab:1465590,へやに 入[はい]って ください。,Xin hãy vào phòng.,,"nháp tự động, chờ tác giả duyệt",nhap
+vocab:1546590,友[とも]だちに 葉書[はがき]を 書[か]きます。,Tôi viết bưu thiếp cho bạn.,,"nháp tự động, chờ tác giả duyệt",nhap
+vocab:1607260,今日[きょう]は 白[しろ]い くつを はきます。,Hôm nay tôi mang đôi giày trắng.,,"nháp tự động, chờ tác giả duyệt",nhap
+vocab:1585650,箱[はこ]の 中[なか]に ペンが 三本[さんぼん] あります。,Trong hộp có ba cây bút.,,"nháp tự động, chờ tác giả duyệt",nhap
+vocab:1237410,川[かわ]に 長[なが]い 橋[はし]が あります。,Trên sông có một cây cầu dài.,,"nháp tự động, chờ tác giả duyệt",nhap
+vocab:1476410,箸[はし]で ごはんを 食[た]べます。,Tôi ăn cơm bằng đũa.,,"nháp tự động, chờ tác giả duyệt",nhap
+vocab:1307500,学校[がっこう]は 八時[はちじ]に 始[はじ]まります。,Trường bắt đầu lúc 8 giờ.,,"nháp tự động, chờ tác giả duyệt",nhap
+vocab:1342540,初[はじ]めは ひらがなを 書[か]きました。,Lúc đầu tôi đã viết chữ hiragana.,,"nháp tự động, chờ tác giả duyệt",nhap
+vocab:1342550,初[はじ]めて 日本[にほん]に 来[き]ました。,Lần đầu tiên tôi đến Nhật.,,"nháp tự động, chờ tác giả duyệt",nhap
+vocab:1402540,毎日[まいにち] 学校[がっこう]まで 走[はし]ります。,Mỗi ngày tôi chạy đến trường.,,"nháp tự động, chờ tác giả duyệt",nhap
+vocab:1098390,バスは 九時[くじ]に 来[き]ます。,Xe buýt đến lúc 9 giờ.,,"nháp tự động, chờ tác giả duyệt",nhap
+vocab:1098620,パンに バターを つけます。,Tôi phết bơ lên bánh mì.,,"nháp tự động, chờ tác giả duyệt",nhap
+vocab:1600790,友[とも]だちは 今年[ことし] 二十歳[はたち]に なります。,Năm nay bạn tôi tròn hai mươi tuổi.,,"nháp tự động, chờ tác giả duyệt",nhap
+vocab:1451150,父[ちち]は 毎日[まいにち] 働[はたら]きます。,Bố tôi làm việc mỗi ngày.,,"nháp tự động, chờ tác giả duyệt",nhap
+vocab:1583090,今[いま] ちょうど 八時[はちじ]です。,Bây giờ là 8 giờ.,,"nháp tự động, chờ tác giả duyệt",nhap
+vocab:1600850,二十日[はつか]は 学校[がっこう]が 休[やす]みです。,Ngày mùng 20 trường nghỉ.,,"nháp tự động, chờ tác giả duyệt",nhap
+vocab:1194500,にわに きれいな 花[はな]が あります。,Trong vườn có hoa đẹp.,,"nháp tự động, chờ tác giả duyệt",nhap
+vocab:1486720,父[ちち]は 鼻[はな]が 高[たか]いです。,Bố tôi mũi cao.,,"nháp tự động, chờ tác giả duyệt",nhap
+vocab:1600900,先生[せんせい]の 話[はなし]は おもしろいです。,Câu chuyện của thầy giáo rất thú vị.,,"nháp tự động, chờ tác giả duyệt",nhap
+vocab:1562350,友[とも]だちと 日本語[にほんご]で 話[はな]します。,Tôi nói chuyện với bạn bằng tiếng Nhật.,,"nháp tự động, chờ tác giả duyệt",nhap
+vocab:1404975,あしたは 早[はや]く 学校[がっこう]へ 行[い]きます。,Ngày mai tôi đến trường sớm.,,"nháp tự động, chờ tác giả duyệt",nhap
+vocab:1341000,春[はる]は はなが きれいです。,Mùa xuân hoa rất đẹp.,,"nháp tự động, chờ tác giả duyệt",nhap
+vocab:1427900,はがきに きってを 貼[は]ります。,Tôi dán tem lên bưu thiếp.,,"nháp tự động, chờ tác giả duyệt",nhap
+vocab:1376460,今日[きょう]は いい 天気[てんき]で、 晴[は]れです。,"Hôm nay thời tiết đẹp, trời nắng.",,"nháp tự động, chờ tác giả duyệt",nhap
+vocab:1376470,今日[きょう]の 午後[ごご]は 晴[は]れます。,Chiều nay trời sẽ quang đãng.,,"nháp tự động, chờ tác giả duyệt",nhap
+vocab:1478750,今[いま] ちょうど 九時半[くじはん]です。,Bây giờ là 9 giờ rưỡi.,,"nháp tự động, chờ tác giả duyệt",nhap
+vocab:1482110,今晩[こんばん]は 友[とも]だちの うちへ 行[い]きます。,Tối nay tôi đến nhà bạn.,,"nháp tự động, chờ tác giả duyệt",nhap
+vocab:1103090,毎日[まいにち] パンを 食[た]べます。,Mỗi ngày tôi ăn bánh mì.,,"nháp tự động, chờ tác giả duyệt",nhap
+vocab:1096420,かばんに ハンカチが 入[はい]っています。,Trong cặp có khăn tay.,,"nháp tự động, chờ tác giả duyệt",nhap
+vocab:1482290,電話[でんわ]の 番号[ばんごう]を 書[か]きます。,Tôi viết số điện thoại.,,"nháp tự động, chờ tác giả duyệt",nhap
+vocab:1601340,晩御飯[ばんごはん]は 七時[しちじ]です。,Bữa tối là lúc 7 giờ.,,"nháp tự động, chờ tác giả duyệt",nhap
+vocab:1479890,りんごを 半分[はんぶん] 食[た]べました。,Tôi đã ăn một nửa quả táo.,,"nháp tự động, chờ tác giả duyệt",nhap
+vocab:1447440,東[ひがし]に 山[やま]が 見[み]えます。,Ở phía đông nhìn thấy núi.,,"nháp tự động, chờ tác giả duyệt",nhap
+vocab:1169250,ドアを 引[ひ]いて ください。,Hãy kéo cửa.,,"nháp tự động, chờ tác giả duyệt",nhap
+vocab:1419370,母[はは]は ピアノを 弾[ひ]きます。,Mẹ tôi chơi đàn piano.,,"nháp tự động, chờ tác giả duyệt",nhap
+vocab:1434180,あの 山[やま]は 低[ひく]いです。,Ngọn núi kia thấp.,,"nháp tự động, chờ tác giả duyệt",nhap
+vocab:1485470,あした 飛行機[ひこうき]に のります。,Ngày mai tôi đi máy bay.,,"nháp tự động, chờ tác giả duyệt",nhap
+vocab:1290800,左[ひだり]に 学校[がっこう]が あります。,Bên trái có trường học.,,"nháp tự động, chờ tác giả duyệt",nhap
+vocab:1580640,あの 人[ひと]は 先生[せんせい]です。,Người kia là thầy giáo.,,"nháp tự động, chờ tác giả duyệt",nhap
+vocab:1160820,りんごを 一[ひと]つ ください。,Cho tôi một quả táo.,,"nháp tự động, chờ tác giả duyệt",nhap
+vocab:1162130,日本[にほん]に 一月[ひとつき] います。,Tôi ở Nhật một tháng.,,"nháp tự động, chờ tác giả duyệt",nhap
+vocab:1576150,一人[ひとり]で 学校[がっこう]へ 行[い]きます。,Tôi đi đến trường một mình.,,"nháp tự động, chờ tác giả duyệt",nhap
+vocab:1577280,今日[きょう]は とても 暇[ひま]です。,Hôm nay tôi rất rảnh.,,"nháp tự động, chờ tác giả duyệt",nhap
+vocab:1488000,この ペンは 百円[ひゃくえん]です。,Cây bút này giá một trăm yên.,,"nháp tự động, chờ tác giả duyệt",nhap
+vocab:1490220,病院[びょういん]は 学校[がっこう]の 前[まえ]に あります。,Bệnh viện ở trước trường học.,,"nháp tự động, chờ tác giả duyệt",nhap
+vocab:1490230,先生[せんせい]は 今日[きょう] 病気[びょうき]です。,Hôm nay thầy giáo bị ốm.,,"nháp tự động, chờ tác giả duyệt",nhap
+vocab:1426250,昼[ひる]に ラジオを 聞[き]きます。,Buổi trưa tôi nghe đài.,,"nháp tự động, chờ tác giả duyệt",nhap
+vocab:1602340,昼御飯[ひるごはん]は 十二時[じゅうにじ]です。,Bữa trưa là lúc 12 giờ.,,"nháp tự động, chờ tác giả duyệt",nhap
+vocab:1278410,この 学校[がっこう]は 広[ひろ]いです。,Trường học này rộng.,,"nháp tự động, chờ tác giả duyệt",nhap
+vocab:1109380,フィルムが 一本[いっぽん] あります。,Có một cuộn phim.,,"nháp tự động, chờ tác giả duyệt",nhap
+vocab:1499690,封筒[ふうとう]に 名前[なまえ]を 書[か]きます。,Tôi viết tên lên phong bì.,,"nháp tự động, chờ tác giả duyệt",nhap
+vocab:1115150,今日[きょう]は プールへ 行[い]きます。,Hôm nay tôi đi bể bơi.,,"nháp tự động, chờ tác giả duyệt",nhap
+vocab:1110110,フォークで にくを 食[た]べます。,Tôi ăn thịt bằng nĩa.,,"nháp tự động, chờ tác giả duyệt",nhap
+vocab:1370760,北[きた]から かぜが 吹[ふ]きます。,Gió thổi từ phía bắc.,,"nháp tự động, chờ tác giả duyệt",nhap
+vocab:1500940,母[はは]に 服[ふく]を もらいました。,Tôi đã được mẹ cho quần áo.,,"nháp tự động, chờ tác giả duyệt",nhap
+vocab:1461160,ケーキを 二[ふた]つ ください。,Cho tôi hai cái bánh kem.,,"nháp tự động, chờ tác giả duyệt",nhap
+vocab:1457440,豚肉[ぶたにく]を 百[ひゃく]グラム ください。,Cho tôi một trăm gram thịt lợn.,,"nháp tự động, chờ tác giả duyệt",nhap
+vocab:1582670,友[とも]だちと 二人[ふたり]で 山[やま]へ 行[い]きます。,"Tôi đi núi với bạn, chỉ hai người.",,"nháp tự động, chờ tác giả duyệt",nhap
+vocab:1462900,二日[ふつか]に 友[とも]だちが 来[き]ます。,Ngày mùng 2 bạn tôi đến.,,"nháp tự động, chờ tác giả duyệt",nhap
+vocab:1408180,この 木[き]は 太[ふと]いです。,Cái cây này to.,,"nháp tự động, chờ tác giả duyệt",nhap
+vocab:1446070,冬[ふゆ]は とても さむいです。,Mùa đông rất lạnh.,,"nháp tự động, chờ tác giả duyệt",nhap
+vocab:1282790,今日[きょう]は 雨[あめ]が 降[ふ]ります。,Hôm nay trời mưa.,,"nháp tự động, chờ tác giả duyệt",nhap
+vocab:1265070,この 本[ほん]は 古[ふる]いです。,Quyển sách này cũ.,,"nháp tự động, chờ tác giả duyệt",nhap
+vocab:1500100,まいばん ふろに 入[はい]ります。,Mỗi tối tôi đi tắm.,,"nháp tự động, chờ tác giả duyệt",nhap
+vocab:1505470,毎日[まいにち] 日本語[にほんご]の 文章[ぶんしょう]を 書[か]きます。,Mỗi ngày tôi viết một bài văn tiếng Nhật.,,"nháp tự động, chờ tác giả duyệt",nhap
+vocab:1120410,本[ほん]の 三[さん]ページを 読[よ]みます。,Tôi đọc ba trang sách.,,"nháp tự động, chờ tác giả duyệt",nhap
+vocab:1185200,わたしは りょうりが 下手[へた]です。,Tôi nấu ăn vụng.,,"nháp tự động, chờ tác giả duyệt",nhap
+vocab:1119650,ベッドの 上[うえ]に ねこが います。,Có con mèo ở trên giường.,,"nháp tự động, chờ tác giả duyệt",nhap
+vocab:1120990,わたしは ペットが ほしいです。,Tôi muốn có thú cưng.,,"nháp tự động, chờ tác giả duyệt",nhap
+vocab:1499320,友[とも]だちの 部屋[へや]は ひろいです。,Phòng của bạn tôi rộng.,,"nháp tự động, chờ tác giả duyệt",nhap
+vocab:1512070,この 辺[へん]に ほんやが ありますか。,Quanh khu này có hiệu sách không?,,"nháp tự động, chờ tác giả duyệt",nhap
+vocab:1121380,つくえの 上[うえ]に ペンが 二本[にほん] あります。,Trên bàn có hai cây bút.,,"nháp tự động, chờ tác giả duyệt",nhap
+vocab:1512670,学校[がっこう]で 勉強[べんきょう]します。,Tôi học ở trường.,,"nháp tự động, chờ tác giả duyệt",nhap
+vocab:1512610,この 電話[でんわ]は 便利[べんり]です。,Chiếc điện thoại này tiện lợi.,,"nháp tự động, chờ tác giả duyệt",nhap
+vocab:1519170,白[しろ]い 帽子[ぼうし]が ほしいです。,Tôi muốn có chiếc mũ trắng.,,"nháp tự động, chờ tác giả duyệt",nhap
+vocab:1123590,ボールペンを 二本[にほん] ください。,Cho tôi hai cây bút bi.,,"nháp tự động, chờ tác giả duyệt",nhap
+vocab:1203260,ほかの 人[ひと]に 聞[き]きます。,Tôi hỏi người khác.,,"nháp tự động, chờ tác giả duyệt",nhap
+vocab:1124970,ポケットに 百円[ひゃくえん]が あります。,Trong túi có một trăm yên.,,"nháp tự động, chờ tác giả duyệt",nhap
+vocab:1547330,わたしは 電話[でんわ]が 欲[ほ]しいです。,Tôi muốn có một chiếc điện thoại.,,"nháp tự động, chờ tác giả duyệt",nhap
+vocab:1125150,ポストに はがきを 出[だ]します。,Tôi bỏ bưu thiếp vào hòm thư.,,"nháp tự động, chờ tác giả duyệt",nhap
+vocab:1295510,あの 木[き]は 細[ほそ]いです。,Cái cây kia mảnh.,,"nháp tự động, chờ tác giả duyệt",nhap
+vocab:1123880,この ボタンは 小[ちい]さいです。,Cái nút này nhỏ.,,"nháp tự động, chờ tác giả duyệt",nhap
+vocab:1122650,北[きた]の ホテルは 大[おお]きいです。,Khách sạn ở phía bắc rất lớn.,,"nháp tự động, chờ tác giả duyệt",nhap
+vocab:1522150,毎日[まいにち] 本[ほん]を 読[よ]みます。,Mỗi ngày tôi đọc sách.,,"nháp tự động, chờ tác giả duyệt",nhap
+vocab:1522980,本棚[ほんだな]に 本[ほん]が たくさん あります。,Trên giá sách có rất nhiều sách.,,"nháp tự động, chờ tác giả duyệt",nhap
+vocab:1523060,それは ほんとうですか。,Điều đó có thật không?,,"nháp tự động, chờ tác giả duyệt",nhap
+vocab:1524700,毎朝[まいあさ] 水[みず]を のみます。,Mỗi sáng tôi uống nước.,,"nháp tự động, chờ tác giả duyệt",nhap
+vocab:1584350,毎月[まいげつ] 母[はは]に 電話[でんわ]します。,Mỗi tháng tôi gọi điện cho mẹ.,,"nháp tự động, chờ tác giả duyệt",nhap
+vocab:1524690,毎週[まいしゅう] 友[とも]だちと プールへ 行[い]きます。,Mỗi tuần tôi đi bể bơi với bạn.,,"nháp tự động, chờ tác giả duyệt",nhap
+vocab:1524720,毎日[まいにち] 学校[がっこう]へ 行[い]きます。,Mỗi ngày tôi đến trường.,,"nháp tự động, chờ tác giả duyệt",nhap
+vocab:1584360,毎年[まいねん] 北[きた]の 国[くに]へ 行[い]きます。,Mỗi năm tôi đến đất nước phía bắc.,,"nháp tự động, chờ tác giả duyệt",nhap
+vocab:1524730,毎晩[まいばん] 本[ほん]を 読[よ]みます。,Mỗi tối tôi đọc sách.,,"nháp tự động, chờ tác giả duyệt",nhap
+vocab:1392580,九時[くじ] 前[まえ]に 学校[がっこう]へ 行[い]きます。,Tôi đến trường trước 9 giờ.,,"nháp tự động, chờ tác giả duyệt",nhap
+vocab:1239730,ここを 左[ひだり]に 曲[ま]がります。,Ở đây rẽ trái.,,"nháp tự động, chờ tác giả duyệt",nhap
+vocab:1495000,この にくは まずいです。,Thịt này dở.,,"nháp tự động, chờ tác giả duyệt",nhap
+vocab:1524930,また あした 学校[がっこう]へ 行[い]きます。,Ngày mai tôi lại đến trường.,,"nháp tự động, chờ tác giả duyệt",nhap
+vocab:1527110,まだ 食[た]べて いません。,Tôi vẫn chưa ăn.,,"nháp tự động, chờ tác giả duyệt",nhap
+vocab:1603990,この 町[まち]は 小[ちい]さいです。,Thị trấn này nhỏ.,,"nháp tự động, chờ tác giả duyệt",nhap
+vocab:1410590,ここで 友[とも]だちを 待[ま]ちます。,Tôi đợi bạn ở đây.,,"nháp tự động, chờ tác giả duyệt",nhap
+vocab:1580600,まっすぐ 行[い]って ください。,Xin hãy đi thẳng.,,"nháp tự động, chờ tác giả duyệt",nhap
+vocab:1128430,マッチは つくえの 上[うえ]に あります。,Que diêm ở trên bàn.,,"nháp tự động, chờ tác giả duyệt",nhap
+vocab:1401400,窓[まど]の 外[そと]に 山[やま]が 見[み]えます。,Ngoài cửa sổ nhìn thấy núi.,,"nháp tự động, chờ tác giả duyệt",nhap
+vocab:1604230,月[つき]は とても 丸[まる]いです。,Mặt trăng tròn.,,"nháp tự động, chờ tác giả duyệt",nhap
+vocab:1584460,この 本[ほん]は 一万円[いちまんえん]です。,Quyển sách này giá mười nghìn yên.,,"nháp tự động, chờ tác giả duyệt",nhap
+vocab:1526360,父[ちち]は 万年筆[まんねんひつ]で 書[か]きます。,Bố tôi viết bằng bút máy.,,"nháp tự động, chờ tác giả duyệt",nhap
+vocab:1523940,まいあさ くつを 磨[みが]きます。,Mỗi sáng tôi đánh bóng giày.,,"nháp tự động, chờ tác giả duyệt",nhap
+vocab:1171010,右[みぎ]に ポストが あります。,Bên phải có hòm thư.,,"nháp tự động, chờ tác giả duyệt",nhap
+vocab:1418620,この ペンは 短[みじか]いです。,Cây bút này ngắn.,,"nháp tự động, chờ tác giả duyệt",nhap
+vocab:1371260,つめたい 水[みず]を ください。,Cho tôi nước lạnh.,,"nháp tự động, chờ tác giả duyệt",nhap
+vocab:1582120,あの 店[みせ]は 九時[くじ]に しまります。,Cửa hàng kia đóng cửa lúc 9 giờ.,,"nháp tự động, chờ tác giả duyệt",nhap
+vocab:1259210,先生[せんせい]に ノートを 見[み]せます。,Tôi cho thầy giáo xem vở.,,"nháp tự động, chờ tác giả duyệt",nhap
+vocab:1454080,この 道[みち]は 長[なが]いです。,Con đường này dài.,,"nháp tự động, chờ tác giả duyệt",nhap
+vocab:1301330,今日[きょう]は 九月[くがつ] 三日[みっか]です。,Hôm nay là mùng 3 tháng 9.,,"nháp tự động, chờ tác giả duyệt",nhap
+vocab:1299740,パンを 三[みっ]つ ください。,Cho tôi ba cái bánh mì.,,"nháp tự động, chờ tác giả duyệt",nhap
+vocab:1555300,緑[みどり]の ペンを ください。,Cho tôi cây bút màu xanh lá.,,"nháp tự động, chờ tác giả duyệt",nhap
+vocab:1202170,皆[みな]さん、 こんにちは。,Chào mọi người.,,"nháp tự động, chờ tác giả duyệt",nhap
+vocab:1459870,南[みなみ]の 国[くに]は あついです。,Đất nước phía nam rất nóng.,,"nháp tự động, chờ tác giả duyệt",nhap
+vocab:1317170,耳[みみ]が いたいです。 とても いたいです。,Tôi đau tai. Đau lắm.,,"nháp tự động, chờ tác giả duyệt",nhap
+vocab:1259290,毎日[まいにち] テレビを 見[み]ます。,Mỗi ngày tôi xem ti vi.,,"nháp tự động, chờ tác giả duyệt",nhap
+vocab:1202150,みんなで 学校[がっこう]へ 行[い]きます。,Cả nhóm cùng đi đến trường.,,"nháp tự động, chờ tác giả duyệt",nhap
+vocab:1561470,六日[むいか]は 一日[いちにち] 雨[あめ]です。,Ngày mùng 6 mưa cả ngày.,,"nháp tự động, chờ tác giả duyệt",nhap
+vocab:1277140,川[かわ]の 向[む]こうに 山[やま]が あります。,Bên kia sông có núi.,,"nháp tự động, chờ tác giả duyệt",nhap
+vocab:1460850,この 本[ほん]は 難[むずか]しいです。,Quyển sách này khó.,,"nháp tự động, chờ tác giả duyệt",nhap
+vocab:1585315,りんごを 六[むっ]つ ください。,Cho tôi sáu quả táo.,,"nháp tự động, chờ tác giả duyệt",nhap
+vocab:1406820,山[やま]の 中[なか]に 村[むら]が あります。,Trong núi có một ngôi làng.,,"nháp tự động, chờ tác giả duyệt",nhap
+vocab:1604890,母[はは]は 目[め]が 大[おお]きいです。,Mẹ tôi mắt to.,,"nháp tự động, chờ tác giả duyệt",nhap
+vocab:1132570,学校[がっこう]まで 百[ひゃく]メートルです。,Đến trường là một trăm mét.,,"nháp tự động, chờ tác giả duyệt",nhap
+vocab:1577670,父[ちち]は 眼鏡[めがね]を かけます。,Bố tôi đeo kính.,,"nháp tự động, chờ tác giả duyệt",nhap
+vocab:1012480,もう ごはんを 食[た]べました。,Tôi đã ăn cơm rồi.,,"nháp tự động, chờ tác giả duyệt",nhap
+vocab:2005860,もう 一度[いちど] 書[か]いて ください。,Xin hãy viết lại một lần nữa.,,"nháp tự động, chờ tác giả duyệt",nhap
+vocab:1534890,木曜日[もくようび]に 学校[がっこう]へ 行[い]きます。,Thứ năm tôi đến trường.,,"nháp tự động, chờ tác giả duyệt",nhap
+vocab:1315720,先生[せんせい]は 本[ほん]を 持[も]っています。,Thầy giáo đang cầm quyển sách.,,"nháp tự động, chờ tác giả duyệt",nhap
+vocab:1012620,もっと 水[みず]を ください。,Cho tôi thêm nước.,,"nháp tự động, chờ tác giả duyệt",nhap
+vocab:1502390,日本[にほん]の 食[た]べ物[もの]が すきです。,Tôi thích đồ ăn của Nhật.,,"nháp tự động, chờ tác giả duyệt",nhap
+vocab:1584800,学校[がっこう]の 門[もん]は 大[おお]きいです。,Cổng trường rất lớn.,,"nháp tự động, chờ tác giả duyệt",nhap
+vocab:1536010,この 問題[もんだい]は やさしいです。,Câu hỏi này dễ.,,"nháp tự động, chờ tác giả duyệt",nhap
+vocab:1476960,母[はは]は 八百屋[やおや]へ 行[い]きます。,Mẹ tôi đi đến cửa hàng rau quả.,,"nháp tự động, chờ tác giả duyệt",nhap
+vocab:1537370,野菜[やさい]を 毎日[まいにち] 食[た]べます。,Tôi ăn rau mỗi ngày.,,"nháp tự động, chờ tác giả duyệt",nhap
+vocab:1157000,この 本[ほん]は 易[やさ]しいです。,Quyển sách này dễ.,,"nháp tự động, chờ tác giả duyệt",nhap
+vocab:1153670,この ペンは 安[やす]いです。,Cây bút này rẻ.,,"nháp tự động, chờ tác giả duyệt",nhap
+vocab:1227500,今日[きょう]は 休[やす]みです。,Hôm nay là ngày nghỉ.,,"nháp tự động, chờ tác giả duyệt",nhap
+vocab:1227560,今日[きょう]は 学校[がっこう]を 休[やす]みます。,Hôm nay tôi nghỉ học.,,"nháp tự động, chờ tác giả duyệt",nhap
+vocab:1583095,りんごが 八[やっ]つ あります。,Có tám quả táo.,,"nháp tự động, chờ tác giả duyệt",nhap
+vocab:1302680,あの 山[やま]は 高[たか]いです。,Ngọn núi kia cao.,,"nháp tự động, chờ tác giả duyệt",nhap
+vocab:1012980,今日[きょう]は 何[なに]を やりますか。,Hôm nay bạn làm gì?,,"nháp tự động, chờ tác giả duyệt",nhap
+vocab:1542790,夕方[ゆうがた]は 雨[あめ]でした。,Chiều tối trời mưa.,,"nháp tự động, chờ tác giả duyệt",nhap
+vocab:1584910,夕飯[ゆうはん]は にくの りょうりです。,Bữa tối là món thịt.,,"nháp tự động, chờ tác giả duyệt",nhap
+vocab:1542430,郵便局[ゆうびんきょく]は 学校[がっこう]の 北[きた]に あります。,Bưu điện ở phía bắc của trường.,,"nháp tự động, chờ tác giả duyệt",nhap
+vocab:1542640,昨夜[ゆうべ]は 十時[じゅうじ]に ねました。,Tối qua tôi đi ngủ lúc 10 giờ.,,"nháp tự động, chờ tác giả duyệt",nhap
+vocab:1541620,あの 人[ひと]は 有名[ゆうめい]です。,Người kia nổi tiếng.,,"nháp tự động, chờ tác giả duyệt",nhap
+vocab:1386500,今日[きょう]は さむくて 雪[ゆき]です。,Hôm nay trời lạnh và có tuyết.,,"nháp tự động, chờ tác giả duyệt",nhap
+vocab:1013050,ゆっくり 話[はな]して ください。,Xin hãy nói chậm thôi.,,"nháp tự động, chờ tác giả duyệt",nhap
+vocab:1476920,八日[ようか]に 母[はは]が 来[き]ます。,Ngày mùng 8 mẹ tôi đến.,,"nháp tự động, chờ tác giả duyệt",nhap
+vocab:1546020,母[はは]の 洋服[ようふく]は 白[しろ]いです。,Quần áo kiểu Tây của mẹ màu trắng.,,"nháp tự động, chờ tác giả duyệt",nhap
+vocab:1605870,よく 本[ほん]を 読[よ]みます。,Tôi hay đọc sách.,,"nháp tự động, chờ tác giả duyệt",nhap
+vocab:1180570,学校[がっこう]の 横[よこ]に 川[かわ]が あります。,Bên cạnh trường có một con sông.,,"nháp tự động, chờ tác giả duyệt",nhap
+vocab:1307320,四日[よっか]は 学校[がっこう]が あります。,Ngày mùng 4 có học.,,"nháp tự động, chờ tác giả duyệt",nhap
+vocab:1307040,みかんを 四[よっ]つ ください。,Cho tôi bốn quả quýt.,,"nháp tự động, chờ tác giả duyệt",nhap
+vocab:1266440,パーティーに 友[とも]だちを 呼[よ]びます。,Tôi mời bạn đến bữa tiệc.,,"nháp tự động, chờ tác giả duyệt",nhap
+vocab:1456360,父[ちち]は ニュースを 読[よ]みます。,Bố tôi đọc tin tức.,,"nháp tự động, chờ tác giả duyệt",nhap
+vocab:1536350,夜[よる]は とても しずかです。,Ban đêm rất yên tĩnh.,,"nháp tự động, chờ tác giả duyệt",nhap
+vocab:1324520,わたしは さむさに 弱[よわ]いです。,Tôi chịu lạnh kém.,,"nháp tự động, chờ tác giả duyệt",nhap
+vocab:1547900,来月[らいげつ] 日本[にほん]へ 行[い]きます。,Tháng sau tôi đi Nhật.,,"nháp tự động, chờ tác giả duyệt",nhap
+vocab:1548010,来週[らいしゅう]は 休[やす]みです。,Tuần sau là ngày nghỉ.,,"nháp tự động, chờ tác giả duyệt",nhap
+vocab:1548220,来年[らいねん]の 四月[しがつ]に 学校[がっこう]へ 行[い]きます。,Tháng tư năm sau tôi vào học.,,"nháp tự động, chờ tác giả duyệt",nhap
+vocab:1138860,ラジオで ニュースを 聞[き]きます。,Tôi nghe tin tức bằng radio.,,"nháp tự động, chờ tác giả duyệt",nhap
+vocab:1138960,ラジカセで 日本語[にほんご]を 聞[き]きます。,Tôi nghe tiếng Nhật bằng máy cát-xét radio.,,"nháp tự động, chờ tác giả duyệt",nhap
+vocab:1138900,これは 父[ちち]の ラジオカセットです。,Đây là máy cát-xét radio của bố tôi.,,"nháp tự động, chờ tác giả duyệt",nhap
+vocab:1551790,りっぱな 学校[がっこう]ですね。,Trường học thật tuyệt vời nhỉ.,,"nháp tự động, chờ tác giả duyệt",nhap
+vocab:1552750,リンさんは 留学生[りゅうがくせい]です。,Bạn Lin là du học sinh.,,"nháp tự động, chờ tác giả duyệt",nhap
+vocab:1602710,両親[りょうしん]は 国[くに]に います。,Bố mẹ tôi ở quê nhà.,,"nháp tự động, chờ tác giả duyệt",nhap
+vocab:1554310,母[はは]の 料理[りょうり]は おいしいです。,Món ăn của mẹ rất ngon.,,"nháp tự động, chờ tác giả duyệt",nhap
+vocab:1553170,来月[らいげつ] 友[とも]だちと 旅行[りょこう]します。,Tháng sau tôi đi du lịch với bạn.,,"nháp tự động, chờ tác giả duyệt",nhap
+vocab:1557630,零[れい]から 九[きゅう]まで 書[か]きます。,Tôi viết từ không đến chín.,,"nháp tự động, chờ tác giả duyệt",nhap
+vocab:1557110,冷蔵庫[れいぞうこ]に 水[みず]が あります。,Trong tủ lạnh có nước.,,"nháp tự động, chờ tác giả duyệt",nhap
+vocab:1144940,父[ちち]は レコードを 聞[き]いて います。,Bố tôi đang nghe đĩa nhạc.,,"nháp tự động, chờ tác giả duyệt",nhap
+vocab:1145310,レストランで にくを 食[た]べます。,Tôi ăn thịt ở nhà hàng.,,"nháp tự động, chờ tác giả duyệt",nhap
+vocab:1559160,毎日[まいにち] ピアノを 練習[れんしゅう]します。,Mỗi ngày tôi luyện tập đàn piano.,,"nháp tự động, chờ tác giả duyệt",nhap
+vocab:1560670,廊下[ろうか]に 人[ひと]が います。,Ở hành lang có người.,,"nháp tự động, chờ tác giả duyệt",nhap
+vocab:1585310,今[いま] ちょうど 六時[ろくじ]です。,Bây giờ là 6 giờ.,,"nháp tự động, chờ tác giả duyệt",nhap
+vocab:1148640,父[ちち]の ワイシャツは 白[しろ]いです。,Áo sơ mi của bố tôi màu trắng.,,"nháp tự động, chờ tác giả duyệt",nhap
+vocab:1324300,先生[せんせい]は 若[わか]いです。,Thầy giáo còn trẻ.,,"nháp tự động, chờ tác giả duyệt",nhap
+vocab:1606560,日本語[にほんご]が 分[わ]かります。,Tôi hiểu tiếng Nhật.,,"nháp tự động, chờ tác giả duyệt",nhap
+vocab:1519210,名前[なまえ]を 忘[わす]れました。,Tôi đã quên tên.,,"nháp tự động, chờ tác giả duyệt",nhap
+vocab:2842390,はじめまして。 私[わたくし]は リンです。,Xin chào. Tôi là Lin.,,"nháp tự động, chờ tác giả duyệt",nhap
+vocab:1311110,私[わたし]は 日本語[にほんご]の 学生[がくせい]です。,Tôi là học sinh học tiếng Nhật.,,"nháp tự động, chờ tác giả duyệt",nhap
+vocab:1444610,友[とも]だちに 本[ほん]を 渡[わた]します。,Tôi đưa sách cho bạn.,,"nháp tự động, chờ tác giả duyệt",nhap
+vocab:1444680,毎日[まいにち] 川[かわ]を 渡[わた]ります。,Mỗi ngày tôi băng qua sông.,,"nháp tự động, chờ tác giả duyệt",nhap
+vocab:1151260,今日[きょう]は 天気[てんき]が 悪[わる]いです。,Hôm nay thời tiết xấu.,,"nháp tự động, chờ tác giả duyệt",nhap
+vocab:1013190,あしたは 今日[きょう]より あついです。,Ngày mai nóng hơn hôm nay.,,"nháp tự động, chờ tác giả duyệt",nhap
+vocab:1516930,車[くるま]より バスの 方[ほう]が 大[おお]きいです。,Xe buýt to hơn xe hơi.,,"nháp tự động, chờ tác giả duyệt",nhap

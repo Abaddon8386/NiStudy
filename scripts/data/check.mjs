@@ -6,6 +6,7 @@ import { fileURLToPath } from 'node:url';
 import { readCsvObjects } from './lib/csv.mjs';
 import { buildKaiwa, loadKaiwaFiles, validateKaiwaSet } from './lib/kaiwa.mjs';
 import { buildListening, loadListeningFiles, validateListeningSet } from './lib/listening.mjs';
+import { buildVocabExampleMap, loadVocabExampleFiles, validateVocabExample } from './lib/vocab-examples.mjs';
 import { buildReading, loadKanjiLevels, loadReadingFiles, validateReadingSet } from './lib/reading.mjs';
 import { BLANK, loadGrammarFiles, nfcDeep, rubyMatches, validateGrammarSet } from './lib/grammar.mjs';
 
@@ -112,7 +113,24 @@ check('kanji: han_viet_source hợp lệ', kanji.every((k) => ['kanjidic2', 'man
 check('vocab: id không trùng, card_id = vocab:<seq>', dups(vocab.map((v) => v.card_id)).length === 0 &&
   vocab.every((v) => v.card_id === `vocab:${v.jmdict_seq}`));
 check('vocab: có word và reading', vocab.every((v) => v.word && v.reading));
-check('vocab: example/tatoeba null', vocab.every((v) => v.example_ja === null && v.example_vi === null && v.tatoeba_id === null));
+check('vocab: example_ja/example_vi cùng null hoặc cùng có, tatoeba_id null', vocab.every((v) => (v.example_ja === null) === (v.example_vi === null) && v.tatoeba_id === null));
+{
+  // Câu ví dụ trong build phải qua validator và khớp nguồn data/vi/vocab-examples (theo cờ nháp).
+  const kl = loadKanjiLevels(join(root, 'data', 'vi', 'kanji.csv'));
+  const lvOf = new Map(cards.map((c) => [c.id, c.level]));
+  const exBad = [];
+  for (const v of vocab.filter((x) => x.example_ja !== null)) {
+    const errs = validateVocabExample({ example_ruby: v.example_ja, example_vi: v.example_vi, nguoi_bien_soan: 'x', trang_thai: 'duyet' },
+      { word: v.word, reading: v.reading, level: lvOf.get(v.card_id) }, kl);
+    if (errs.length) exBad.push(`${v.card_id}: ${errs.join('; ')}`);
+  }
+  check('vocab: câu ví dụ qua validator', exBad.length === 0, sample(exBad));
+  const wantMap = buildVocabExampleMap(loadVocabExampleFiles(join(root, 'data', 'vi', 'vocab-examples')), includeDrafts);
+  const gotMap = new Map(vocab.filter((v) => v.example_ja !== null).map((v) => [v.card_id, `${v.example_ja}|${v.example_vi}`]));
+  const mism = [...wantMap].filter(([id, x]) => gotMap.get(id) !== `${x.ja}|${x.vi}`).map(([id]) => id)
+    .concat([...gotMap.keys()].filter((id) => !wantMap.has(id)));
+  check(`vocab: ví dụ trong build khớp nguồn (${includeDrafts ? 'có' : 'không'} nháp)`, mism.length === 0, sample(mism));
+}
 
 // ngữ pháp (build)
 check('grammar: card_id = grammar:<point_id>, không trùng, sắp theo card_id', grammar.every((g) => g.card_id === `grammar:${g.point_id}`) &&

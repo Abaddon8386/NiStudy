@@ -80,6 +80,32 @@ const axe = async (page: Page) => {
 };
 
 test.describe("phiên ôn (S-07, S-08)", () => {
+  for (const [name, ja, hasRuby] of [
+    ["ví dụ có furigana hiện <ruby> và bản dịch", "学校[がっこう]で 先生[せんせい]に 会[あ]いました。", true],
+    ["ví dụ không markup vẫn hiện như cũ", "がくせいです。", false],
+  ] as const) {
+    test(`thẻ từ vựng: ${name}`, async ({ page }) => {
+      const [first, ...rest] = queue3.due as unknown as { details: Record<string, unknown> }[];
+      const q: Queue = {
+        ...queue3,
+        due: [{ ...first, details: { ...first.details, example_ja: ja, example_vi: "Câu ví dụ thử." } }, ...rest] as unknown as Item[],
+      };
+      await openReview(page, q);
+      await flip(page);
+      await expect(page.getByText("Câu ví dụ thử.")).toBeVisible();
+      if (hasRuby) {
+        await expect(page.locator("ruby", { hasText: "先生" }).locator("rt")).toHaveText("せんせい");
+        await expect(page.locator("ruby")).toHaveCount(3);
+        // Phát âm dùng cách đọc (không kèm dấu [ ]) nên nút có sẵn và không có ngoặc trong văn bản hiển thị.
+        await expect(page.getByText("[")).toHaveCount(0);
+      } else {
+        await expect(page.getByText("がくせいです。")).toBeVisible();
+        await expect(page.locator("ruby")).toHaveCount(0);
+      }
+      await axe(page);
+    });
+  }
+
   test("một lần bấm từ trang chính; Space lật; phím 3 chấm Nhớ; Quên đưa thẻ về cuối; tổng kết", async ({ page }) => {
     const { submitted } = await openReview(page, queue3);
 

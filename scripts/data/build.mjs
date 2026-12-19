@@ -1,5 +1,5 @@
 // Pipeline dữ liệu nội dung: raw (ngoài repo) + data/vi -> data/build/*.json
-// Dùng: pnpm data:build -- --raw <thư mục raw> [--include-drafts] [--levels N5,N4 (mặc định)] [--out <dir>] [--report <dir>] [--grammar-dir <dir>] [--reading-dir <dir>] [--listening-dir <dir>] [--kaiwa-dir <dir>] (hoặc đặt NIHONGO_RAW)
+// Dùng: pnpm data:build -- --raw <thư mục raw> [--include-drafts] [--levels N5,N4 (mặc định)] [--out <dir>] [--report <dir>] [--grammar-dir <dir>] [--reading-dir <dir>] [--listening-dir <dir>] [--kaiwa-dir <dir>] [--vocab-examples-dir <dir>] (hoặc đặt NIHONGO_RAW)
 import { readFileSync, writeFileSync, mkdirSync, existsSync } from 'node:fs';
 import { dirname, join, resolve } from 'node:path';
 import { fileURLToPath } from 'node:url';
@@ -8,6 +8,7 @@ import { buildKana } from './lib/kana.mjs';
 import { buildGrammar, loadGrammarFiles, validateGrammarSet } from './lib/grammar.mjs';
 import { buildKaiwa, loadKaiwaFiles, validateKaiwaSet } from './lib/kaiwa.mjs';
 import { buildListening, loadListeningFiles, validateListeningSet } from './lib/listening.mjs';
+import { buildVocabExampleMap, loadVocabExampleFiles, validateVocabExampleSet } from './lib/vocab-examples.mjs';
 import { buildReading, loadKanjiLevels, loadReadingFiles, validateReadingSet } from './lib/reading.mjs';
 import { parseKanjidic, parseJmdict, priScore } from './lib/xml.mjs';
 
@@ -28,6 +29,7 @@ const grammarDir = resolve(opt('--grammar-dir', join(root, 'data', 'vi', 'gramma
 const readingDir = resolve(opt('--reading-dir', join(root, 'data', 'vi', 'reading')));
 const listeningDir = resolve(opt('--listening-dir', join(root, 'data', 'vi', 'listening')));
 const kaiwaDir = resolve(opt('--kaiwa-dir', join(root, 'data', 'vi', 'kaiwa')));
+const vocabExamplesDir = resolve(opt('--vocab-examples-dir', join(root, 'data', 'vi', 'vocab-examples')));
 const outDir =resolve(opt('--out', join(root, 'data', 'build')));
 const reportDir = resolve(opt('--report', join(rawDir, '..', 'out')));
 mkdirSync(outDir, { recursive: true });
@@ -233,6 +235,19 @@ for (const t of tanosRows) {
   }
 }
 
+// Câu ví dụ (data/vi/vocab-examples): kiểm trước, lỗi thì dừng build.
+const exampleFiles = loadVocabExampleFiles(vocabExamplesDir);
+const exampleErrors = validateVocabExampleSet(
+  exampleFiles,
+  [...chosen].map(([seq, c]) => ({ card_id: `vocab:${seq}`, level: c.level, word: c.word, reading: c.reading })),
+  loadKanjiLevels(join(root, 'data', 'vi', 'kanji.csv')),
+);
+if (exampleErrors.length) {
+  console.error(`Câu ví dụ từ vựng không hợp lệ (${exampleErrors.length} lỗi):\n` + exampleErrors.map((x) => '  - ' + x).join('\n'));
+  process.exit(1);
+}
+const exampleMap = buildVocabExampleMap(exampleFiles, includeDrafts);
+
 const vocabDetails = [];
 const glossRows = [];
 let vOrder = 0;
@@ -247,8 +262,8 @@ for (const [seq, c] of chosen) {
     word: c.word,
     reading: c.reading,
     meaning_vi: meaning,
-    example_ja: null,
-    example_vi: null,
+    example_ja: exampleMap.get(id)?.ja ?? null,
+    example_vi: exampleMap.get(id)?.vi ?? null,
     tatoeba_id: null,
   });
   cards.push({ id, kind: 'vocab', level: c.level, sort_order: vOrder, published: isPublishable(vi, meaning !== '') });
