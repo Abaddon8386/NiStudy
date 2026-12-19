@@ -1,7 +1,7 @@
 // Nhận diện kỹ năng dùng chung: mỗi kỹ năng một chữ Nhật lớn và một màu riêng (v3; kaiwa dùng mực).
 // Màu đi theo kỹ năng xuyên suốt app: thanh điều hướng, trang chính, trang /hoc, danh sách bài, đầu trang chi tiết, thẻ ôn.
 
-export type SkillId = "on-tap" | "kana" | "ngu-phap" | "doc" | "nghe" | "noi" | "kaiwa" | "trac-nghiem" | "luyen-tu" | "da-luu" | "thong-ke";
+export type SkillId = "on-tap" | "kana" | "ngu-phap" | "doc" | "nghe" | "noi" | "kaiwa" | "trac-nghiem" | "luyen-tu" | "da-luu" | "thong-ke" | "lo-trinh";
 
 export type SkillTone = "teal" | "ink" | "seal" | "marker" | "indigo" | "umber" | "sky" | "plum";
 
@@ -25,6 +25,7 @@ export const SKILLS: readonly Skill[] = [
   { id: "trac-nghiem", href: "/trac-nghiem", label: "Kiểm tra", glyph: "問", tone: "seal", tagline: "10 câu nhanh" },
   { id: "luyen-tu", href: "/luyen-tu", label: "Luyện từ", glyph: "遊", tone: "marker", tagline: "Ghép thẻ, phản xạ" },
   { id: "da-luu", href: "/da-luu", label: "Đã lưu", glyph: "栞", tone: "teal", tagline: "Từ bạn đã đánh dấu" },
+  { id: "lo-trinh", href: "/lo-trinh", label: "Lộ trình", glyph: "道", tone: "teal", tagline: "Học theo từng bài" },
   { id: "thong-ke", href: "/thong-ke", label: "Thống kê", glyph: "績", tone: "sky", tagline: "Tiến độ và điểm số" },
 ];
 

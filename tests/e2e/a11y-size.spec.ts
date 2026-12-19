@@ -344,6 +344,8 @@ const SCREENS: Screen[] = [
   { route: "/on-loi-sai", auth: "app" },
   { route: "/luyen-tu", auth: "app" },
   { route: "/thong-ke", auth: "app" },
+  { route: "/lo-trinh", auth: "app" },
+  { route: "/lo-trinh/n5/1", auth: "app" },
   { route: "/da-luu", label: "/da-luu (trống)", auth: "app" },
   {
     route: "/da-luu", label: "/da-luu (có mục)", auth: "app",

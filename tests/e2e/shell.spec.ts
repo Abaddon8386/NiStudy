@@ -8,7 +8,7 @@ const kanaRows = [
   { id: "kana:hira:a", sort_order: 1, kana_details: { script: "hira", kana: "あ", romaji: "a", grp: "basic" } },
   { id: "kana:hira:ga", sort_order: 2, kana_details: { script: "hira", kana: "が", romaji: "ga", grp: "dakuten" } },
 ];
-const NAV_NAMES = ["Hôm nay", "Ôn tập", "Kiểm tra", "Ngữ pháp", "Đọc", "Nghe", "Nói", "Kaiwa", "Bảng kana", "Cài đặt"];
+const NAV_NAMES = ["Hôm nay", "Ôn tập", "Kiểm tra", "Lộ trình", "Ngữ pháp", "Đọc", "Nghe", "Nói", "Kaiwa", "Bảng kana", "Tất cả bài học", "Cài đặt"];
 const BOTTOM_NAMES = ["Hôm nay", "Ôn tập", "Học", "Kiểm tra"];
 /**
  * Mỗi mục điều hướng có một chữ Nhật (aria-hidden) đứng trước nhãn: so khớp phần đuôi là nhãn,
@@ -34,7 +34,7 @@ const overflow = (page: Page) =>
 test.describe("khung điều hướng (máy tính 1280px)", () => {
   test.use({ viewport: { width: 1280, height: 800 } });
 
-  test("thanh bên có 10 mục, aria-current theo trang đang mở", async ({ page }) => {
+  test("thanh bên có 12 mục, aria-current theo trang đang mở", async ({ page }) => {
     await login(page);
     const nav = page.getByRole("navigation", { name: "Điều hướng chính" });
     await expect(nav).toHaveCount(1);

@@ -42,18 +42,21 @@ const SIDE_GROUPS: readonly { heading?: string; items: readonly NavItem[] }[] = 
   {
     heading: "Kỹ năng",
     items: [
+      fromSkill("lo-trinh"),
       fromSkill("ngu-phap"),
       fromSkill("doc"),
       fromSkill("nghe"),
       fromSkill("noi"),
       fromSkill("kaiwa"),
       { ...fromSkill("kana"), label: "Bảng kana" },
+      // Máy tính không có mục "Học" ở thanh đáy: lối vào các trang chỉ có ô ở /hoc (luyện từ, đã lưu, ôn lỗi sai).
+      { href: "/hoc", label: "Tất cả bài học", glyph: "学", tone: "teal", also: ["/luyen-tu", "/da-luu", "/on-loi-sai"] },
     ],
   },
   { items: [SETTINGS] },
 ];
 
-const LEARN_PATHS = ["/hoc", "/ngu-phap", "/doc", "/nghe", "/noi", "/kaiwa", "/kana"] as const;
+const LEARN_PATHS = ["/hoc", "/ngu-phap", "/doc", "/nghe", "/noi", "/kaiwa", "/kana", "/lo-trinh"] as const;
 
 /** Thanh đáy điện thoại: 4 mục, glyph nhỏ + nhãn ngắn một dòng. "Cài đặt" nằm ở header. */
 const BOTTOM_NAV: readonly NavItem[] = [

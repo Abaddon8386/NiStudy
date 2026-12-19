@@ -139,3 +139,19 @@ describe("formatTime", () => {
     expect(formatTime(75_000)).toBe("1:15.0");
   });
 });
+
+describe("pickSource với onlyIds (một bài)", () => {
+  const pool = many(20);
+  const ids = new Set(pool.slice(5, 12).map((c) => c.id)); // 7 thẻ
+  it("chỉ chơi thẻ của bài, đáp án nhiễu lấy từ cả cấp", () => {
+    const s = pickSource({ learned: [], pool }, "N5", "vocab", 6, ids)!;
+    expect(s.cards.map((c) => c.id).sort()).toEqual([...ids].sort());
+    expect(s.pool).toHaveLength(20);
+    expect(s.fallback).toBe(false);
+  });
+  it("bài không đủ thẻ cho trò thì null (không rơi về cả cấp)", () => {
+    expect(pickSource({ learned: pool, pool }, "N5", "vocab", 8, ids)).toBeNull();
+    expect(pickSource({ learned: [], pool }, "N5", "kanji", 1, ids)).toBeNull();
+  });
+});
+

@@ -74,14 +74,20 @@ export interface GameSource {
   fallback: boolean;
 }
 
-/** Chọn nguồn từ: thẻ đã học nếu đủ `need`, không thì thẻ published cùng cấp. null nếu cả hai đều thiếu. */
+/** Chọn nguồn từ: thẻ đã học nếu đủ `need`, không thì thẻ published cùng cấp. null nếu cả hai đều thiếu. Có `onlyIds` thì chỉ dùng thẻ của bài đó. */
 export function pickSource(
   data: { learned: readonly QuizCard[]; pool: readonly QuizCard[] },
   level: GameLevel,
   kind: QuizKind,
   need: number,
+  /** Giới hạn thẻ chơi trong các id này (một bài của lộ trình); `pool` vẫn là cả cấp để lấy đáp án nhiễu. */
+  onlyIds?: ReadonlySet<string>,
 ): GameSource | null {
   const pool = filterCards(data.pool, level, kind);
+  if (onlyIds) {
+    const cards = pool.filter((c) => onlyIds.has(c.id));
+    return cards.length >= need ? { cards, pool, fallback: false } : null;
+  }
   const learnedIds = new Set(data.learned.map((c) => c.id));
   const learned = pool.filter((c) => learnedIds.has(c.id));
   if (learned.length >= need) return { cards: learned, pool, fallback: false };

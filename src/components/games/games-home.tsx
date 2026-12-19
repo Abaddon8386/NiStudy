@@ -4,7 +4,9 @@ import Link from "next/link";
 import { useCallback, useEffect, useMemo, useState } from "react";
 import { useCurrentUserId } from "@/components/auth/current-user";
 import type { QuizKind } from "@/lib/domain/quiz";
+import { loadLessonMembers } from "@/lib/learning/lessons";
 import { loadQuizData, type QuizData } from "@/lib/learning/quiz";
+import { parseLessonId } from "@/lib/lessons";
 import { readRecords, recordKey } from "@/lib/games/records";
 import { formatTime, MIN_FOR_MATCH, MIN_FOR_REFLEX, pickSource, type GameLevel } from "@/lib/games/words";
 import { Button } from "@/ui/Button";
@@ -34,21 +36,27 @@ const GAMES: { id: Game; title: string; glyph: string; hint: string; need: numbe
   { id: "reflex", title: "Phản xạ", glyph: "速", hint: "60 giây, mỗi lượt chọn đúng nghĩa trong 4 đáp án. Có thể tạm dừng bất cứ lúc nào.", need: MIN_FOR_REFLEX },
 ];
 
-export function GamesHome() {
+export function GamesHome({ lessonId = null }: { lessonId?: string | null }) {
+  const lesson = useMemo(() => parseLessonId(lessonId), [lessonId]);
   const userId = useCurrentUserId();
   const [phase, setPhase] = useState<Phase>({ kind: "loading" });
-  const [level, setLevel] = useState<GameLevel>("N5");
+  const [level, setLevel] = useState<GameLevel>(lesson?.level ?? "N5");
   const [kind, setKind] = useState<QuizKind>("vocab");
   const [data, setData] = useState<QuizData | null>(null);
+  // Id thẻ của bài đang lọc; null khi không lọc hoặc bài không tồn tại.
+  const [members, setMembers] = useState<Set<string> | null>(null);
+  const [lessonMissing, setLessonMissing] = useState(false);
 
   const load = useCallback(async () => {
     setPhase({ kind: "loading" });
     if (!navigator.onLine) return setPhase({ kind: "offline" });
-    const r = await loadQuizData();
-    if (!r.ok) return setPhase({ kind: "offline" });
+    const [r, m] = await Promise.all([loadQuizData(), lesson ? loadLessonMembers(lesson.level, lesson.number) : null]);
+    if (!r.ok || (m && !m.ok)) return setPhase({ kind: "offline" });
+    setMembers(m?.ok ? m.ids : null);
+    setLessonMissing(Boolean(m?.ok && m.ids === null));
     setData(r.data);
     setPhase({ kind: "menu" });
-  }, []);
+  }, [lesson]);
 
   useEffect(() => {
     // Tải dữ liệu khi vào trang.
@@ -65,10 +73,10 @@ export function GamesHome() {
 
   const sources = useMemo(() => {
     return {
-      match: data ? pickSource(data, level, kind, MIN_FOR_MATCH) : null,
-      reflex: data ? pickSource(data, level, kind, MIN_FOR_REFLEX) : null,
+      match: data ? pickSource(data, level, kind, MIN_FOR_MATCH, members ?? undefined) : null,
+      reflex: data ? pickSource(data, level, kind, MIN_FOR_REFLEX, members ?? undefined) : null,
     };
-  }, [data, level, kind]);
+  }, [data, level, kind, members]);
 
   const recordId = recordKey(level, kind);
   const shell = "mx-auto w-full max-w-[760px] px-4 pt-4 pb-10 lg:px-8 lg:pt-10";
@@ -143,9 +151,20 @@ export function GamesHome() {
       <div className="mt-2 flex flex-col gap-5">
         <LessonHero skill="luyen-tu" size="list" title="Luyện từ" subtitle="Chơi với từ của bạn: ghép thẻ và đua phản xạ." />
         <Card tone="slab" className="flex flex-wrap gap-x-8 gap-y-4">
-          <ChipGroup legend="Cấp độ" name="game-level" value={level} options={[...LEVELS]} onChange={setLevel} />
+          {members ? null : <ChipGroup legend="Cấp độ" name="game-level" value={level} options={[...LEVELS]} onChange={setLevel} />}
           <ChipGroup legend="Loại" name="game-kind" value={kind} options={[...KINDS]} onChange={setKind} />
         </Card>
+        {members && lesson ? (
+          <Notice tone="info" role="status">
+            <span data-testid="lesson-filter">
+              Đang luyện: {lesson.level} · Bài {lesson.number}.{" "}
+              <Link href="/luyen-tu" className="font-bold underline underline-offset-4">
+                Bỏ lọc
+              </Link>
+            </span>
+          </Notice>
+        ) : null}
+        {lessonMissing ? <Notice tone="warn">Không có bài này, đang dùng toàn bộ từ vựng.</Notice> : null}
         {fallback ? <Notice tone="info">Bạn chưa học đủ từ, dùng từ trong giáo trình.</Notice> : null}
         <ul className="grid list-none grid-cols-1 gap-5 p-0 sm:grid-cols-2">
           {GAMES.map((g) => {
@@ -169,7 +188,7 @@ export function GamesHome() {
                       </Button>
                     ) : (
                       <p data-testid="game-locked" className="text-base text-ink-2">
-                        Chưa có đủ {g.need} {kind === "vocab" ? "từ" : "chữ kanji"} cấp {level}.
+                        {members ? `Bài này chưa có đủ ${g.need} ${kind === "vocab" ? "từ" : "chữ kanji"} để chơi.` : `Chưa có đủ ${g.need} ${kind === "vocab" ? "từ" : "chữ kanji"} cấp ${level}.`}
                       </p>
                     )}
                   </div>

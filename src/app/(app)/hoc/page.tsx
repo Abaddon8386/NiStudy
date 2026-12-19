@@ -12,6 +12,7 @@ export const metadata: Metadata = { title: "Học" };
 const SCROLL: readonly { id: SkillId; area: string; big?: boolean }[] = [
   { id: "on-tap", area: "emaki-a", big: true },
   { id: "ngu-phap", area: "emaki-b", big: true },
+  { id: "lo-trinh", area: "emaki-k" },
   { id: "doc", area: "emaki-c" },
   { id: "nghe", area: "emaki-d" },
   { id: "noi", area: "emaki-e" },

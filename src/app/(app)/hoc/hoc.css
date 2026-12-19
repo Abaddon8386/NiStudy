@@ -44,7 +44,7 @@
       "a a a a b b"
       "c c d d e e"
       "f f g g h h"
-      "i i i j j j";
+      "i i j j k k";
     grid-template-rows: repeat(4, 210px) 150px;
     gap: 22px;
   }
@@ -58,6 +58,7 @@
   .emaki-h { grid-area: h; }
   .emaki-i { grid-area: i; }
   .emaki-j { grid-area: j; }
+  .emaki-k { grid-area: k; }
   .emaki-tile,
   .emaki-tile.emaki-big {
     min-height: 0;
@@ -75,7 +76,8 @@
     width: 74%;
   }
   .emaki-i .emaki-art,
-  .emaki-j .emaki-art {
+  .emaki-j .emaki-art,
+  .emaki-k .emaki-art {
     width: 56%;
   }
   .emaki-b .emaki-art {
