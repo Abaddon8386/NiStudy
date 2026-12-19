@@ -55,25 +55,34 @@ const ROWS = [
   },
 ];
 
-const VOCAB = [{ card_id: "vocab:1", word: "学生", reading: "がくせい", meaning_vi: "sinh viên" }];
+const VOCAB = [
+  { card_id: "vocab:1", word: "学生", reading: "がくせい", meaning_vi: "sinh viên" },
+  { card_id: "vocab:2", word: "来る", reading: "くる", meaning_vi: "đến" },
+  { card_id: "vocab:3", word: "来週", reading: "らいしゅう", meaning_vi: "tuần sau" },
+];
 const KANJI = [
-  { card_id: "kanji:学", kanji: "学", han_viet_main: "học", meaning_vi: "học tập" },
-  { card_id: "kanji:生", kanji: "生", han_viet_main: "sinh", meaning_vi: "sống, sinh ra" },
+  { card_id: "kanji:学", kanji: "学", han_viet_main: "học", meaning_vi: "học tập", on_readings: ["ガク"], kun_readings: ["まな.ぶ"] },
+  { card_id: "kanji:生", kanji: "生", han_viet_main: "sinh", meaning_vi: "sống, sinh ra", on_readings: ["セイ"], kun_readings: [] },
+  { card_id: "kanji:来", kanji: "来", han_viet_main: "lai", meaning_vi: "đến", on_readings: ["ライ"], kun_readings: ["く.る"] },
 ];
 const CARDS = [
   { id: "vocab:1", kind: "vocab", level: "N5" },
   { id: "kanji:学", kind: "kanji", level: "N5" },
   { id: "kanji:生", kind: "kanji", level: "N4" },
+  { id: "vocab:2", kind: "vocab", level: "N5" },
+  { id: "vocab:3", kind: "vocab", level: "N5" },
+  { id: "kanji:来", kind: "kanji", level: "N5" },
 ];
 
 interface Ctl {
   vocabCalls: number;
   failVocab: boolean;
+  cardStatesCalls: number;
 }
 
 async function setup(page: Page, vp = { width: 1280, height: 800 }) {
   await page.setViewportSize(vp);
-  const ctl: Ctl = { vocabCalls: 0, failVocab: false };
+  const ctl: Ctl = { vocabCalls: 0, failVocab: false, cardStatesCalls: 0 };
   await mockLoggedInBackend(page);
   await page.route("**/rest/v1/reading_passages**", (r) => {
     const url = new URL(r.request().url());
@@ -90,7 +99,10 @@ async function setup(page: Page, vp = { width: 1280, height: 800 }) {
     return r.fulfill({ json: rows });
   });
   await page.route("**/rest/v1/reading_attempts**", (r) => r.fulfill({ json: [] }));
-  await page.route("**/rest/v1/card_states**", (r) => r.fulfill({ json: [] }));
+  await page.route("**/rest/v1/card_states**", (r) => {
+    ctl.cardStatesCalls++;
+    return r.fulfill({ json: [] });
+  });
   await page.route("**/rest/v1/cards**", (r) => r.fulfill({ json: CARDS }));
   await page.route("**/rest/v1/vocab_details**", (r) => {
     ctl.vocabCalls++;
@@ -123,6 +135,7 @@ test.describe("Chạm từ", () => {
     await page.goto("/doc/doc-a");
     await expect(page.getByText("Chạm vào chữ có furigana để tra nghĩa.")).toBeVisible();
     expect(ctl.vocabCalls).toBe(0);
+    const statesBefore = ctl.cardStatesCalls;
 
     await hit(page, "学生").click();
     await expect(sheet(page)).toBeVisible();
@@ -135,6 +148,9 @@ test.describe("Chạm từ", () => {
     await expect(kanji).toContainText("học tập");
     await expect(kanji).toContainText("SINH");
     await expect(kanji).toContainText("N4");
+    await expect(kanji).toContainText("ガク、まな(ぶ)");
+    // Tra từ không đọc tiến độ người học.
+    expect(ctl.cardStatesCalls).toBe(statesBefore);
     await axe(page);
     await shot(page, "doc-match");
     // Bấm lại cụm khác sau khi đóng: dữ liệu đã cache, không tải lại.
@@ -142,6 +158,31 @@ test.describe("Chạm từ", () => {
     await expect(sheet(page)).toBeHidden();
     await hit(page, "猫").click();
     expect(ctl.vocabCalls).toBe(1);
+  });
+
+  test("okurigana: 来[き]ました hiện 来る trong 'Từ có chữ này', bỏ 来週 (có kanji)", async ({ page }) => {
+    await setup(page);
+    await page.goto("/doc/doc-a");
+    await hit(page, "来").click();
+    const rel = sheet(page).getByRole("region", { name: "Từ có chữ này" });
+    await expect(rel).toBeVisible();
+    await expect(rel.getByTestId("lookup-related")).toHaveCount(1);
+    await expect(rel).toContainText("来る");
+    await expect(rel).toContainText("くる");
+    await expect(rel).toContainText("đến");
+    await expect(rel).not.toContainText("来週");
+    await expect(sheet(page).getByRole("region", { name: "Kanji" })).toContainText("ライ、く(る)");
+    await shot(page, "doc-related");
+    await axe(page);
+  });
+
+  test("375px: mục 'Từ có chữ này' không tràn ngang", async ({ page }) => {
+    await setup(page, { width: 375, height: 812 });
+    await page.goto("/doc/doc-a");
+    await hit(page, "来").click();
+    await expect(sheet(page).getByRole("region", { name: "Từ có chữ này" })).toContainText("来る");
+    expect(await page.evaluate(() => document.documentElement.scrollWidth - document.documentElement.clientWidth)).toBeLessThanOrEqual(0);
+    await shot(page, "doc-related");
   });
 
   test("cụm không có trong dữ liệu: chỉ cách đọc và câu 'Chưa có trong từ điển của NiStudy.'", async ({ page }) => {
@@ -189,12 +230,14 @@ test.describe("Chạm từ", () => {
     await save.click();
     await expect(sheet(page).getByRole("button", { name: "Đã lưu: 学生" })).toHaveAttribute("aria-pressed", "true");
     await sheet(page).getByRole("button", { name: "Lưu từ: 学" }).click();
+    await expect(sheet(page).getByRole("button", { name: "Đã lưu: 学", exact: true })).toBeVisible();
     const ids = await page.evaluate((k) => (JSON.parse(localStorage.getItem(k) ?? "[]") as { id: string }[]).map((i) => i.id).sort(), `nihongo:saved:${USER_ID}`);
     expect(ids).toEqual(["kanji:学", "vocab:1"]);
     await page.getByRole("button", { name: "Đóng" }).click();
     await page.goto("/da-luu");
     await expect(page.locator('[data-saved-id="vocab:1"]')).toContainText("sinh viên");
     await expect(page.locator('[data-saved-id="kanji:学"]')).toContainText("HỌC");
+    await expect(page.locator('[data-saved-id="kanji:学"]')).toContainText("ガク、まな(ぶ)");
   });
 
   test("lỗi mạng khi tải dữ liệu: báo 'Cần mạng để tra từ.' rồi Thử lại thành công", async ({ page }) => {

@@ -1,13 +1,22 @@
+import { formatKanjiReadings } from "@/lib/domain/kanji-reading";
 import type { QuizCard } from "@/lib/domain/quiz";
 import type { SavedInput } from "@/lib/saved";
 
 /** Tra một cụm furigana (`学生[がくせい]`) trong từ vựng và kanji đã published. Hàm thuần, chữ so sánh theo NFC. */
 
+/** Thẻ trong chỉ mục tra từ: QuizCard kèm âm On/Kun (chỉ kanji). */
+export interface LookupCard extends QuizCard {
+  onReadings?: readonly string[];
+  kunReadings?: readonly string[];
+}
+
 export interface LookupIndex {
   /** Từ vựng theo chữ gốc (NFC); nhiều thẻ cùng chữ thì giữ cả danh sách. */
-  vocab: Map<string, QuizCard[]>;
+  vocab: Map<string, LookupCard[]>;
+  /** Mọi vocab, để tìm từ có okurigana. */
+  vocabAll: LookupCard[];
   /** Kanji theo chữ (NFC). */
-  kanji: Map<string, QuizCard>;
+  kanji: Map<string, LookupCard>;
 }
 
 export interface VocabHit {
@@ -23,6 +32,8 @@ export interface KanjiHit {
   id: string;
   char: string;
   hanViet: string | null;
+  /** Âm On/Kun gọn ("、" ngăn cách); rỗng nếu không có. */
+  readings: string;
   meaning: string;
   level: string | null;
   save: SavedInput;
@@ -32,6 +43,8 @@ export interface LookupResult {
   base: string;
   reading: string;
   vocab: VocabHit | null;
+  /** Từ có chữ này kèm okurigana (tối đa 3), không gồm vocab khớp chính xác. */
+  related: VocabHit[];
   kanji: KanjiHit[];
 }
 
@@ -40,13 +53,27 @@ const nfc = (s: string) => s.normalize("NFC");
 const hira = (s: string) => nfc(s).replace(/[ァ-ヶ]/gu, (c) => String.fromCharCode(c.charCodeAt(0) - 0x60));
 const isLevel = (l: string | null): l is "N5" | "N4" => l === "N5" || l === "N4";
 
-export function buildLookupIndex(pool: readonly QuizCard[]): LookupIndex {
-  const vocab = new Map<string, QuizCard[]>();
-  const kanji = new Map<string, QuizCard>();
+export const RELATED_MAX = 3;
+
+/** Âm On/Kun gọn như thẻ ôn: 4 âm đầu, "ひと(つ)", nối "、". */
+export function compactKanjiReadings(on: readonly string[] = [], kun: readonly string[] = []): string {
+  return formatKanjiReadings([...on, ...kun])
+    .slice(0, 4)
+    .map((r) => r.text)
+    .join("、");
+}
+
+const KANA_ONLY = /^[぀-ゟ゠-ヿー]+$/u;
+
+export function buildLookupIndex(pool: readonly LookupCard[]): LookupIndex {
+  const vocab = new Map<string, LookupCard[]>();
+  const vocabAll: LookupCard[] = [];
+  const kanji = new Map<string, LookupCard>();
   for (const c of pool) {
     if (!c.text) continue;
     const key = nfc(c.text);
     if (c.kind === "vocab") {
+      vocabAll.push(c);
       const list = vocab.get(key);
       if (list) list.push(c);
       else vocab.set(key, [c]);
@@ -54,10 +81,51 @@ export function buildLookupIndex(pool: readonly QuizCard[]): LookupIndex {
       kanji.set(key, c);
     }
   }
-  return { vocab, kanji };
+  return { vocab, vocabAll, kanji };
 }
 
-export function lookupRuby(baseRaw: string, rtRaw: string, index: LookupIndex): LookupResult {
+function vocabHit(c: LookupCard, word: string, fallbackReading: string): VocabHit {
+  const level = c.level;
+  const reading = c.reading ? nfc(c.reading) : fallbackReading;
+  return {
+    id: c.id,
+    word,
+    reading,
+    meaning: c.meaningVi ?? "",
+    level,
+    save: { id: c.id, kind: "vocab", text: word, reading, hanViet: null, meaning: c.meaningVi ?? "", level: isLevel(level) ? level : null },
+  };
+}
+
+/** Vocab có chữ gốc bắt đầu bằng `base`, phần còn lại chỉ là kana (okurigana). Xếp hạng theo thứ tự trong mô tả. */
+function findRelated(base: string, reading: string, trail: string, index: LookupIndex, skipId: string | null): VocabHit[] {
+  const t = hira(trail);
+  const rt = hira(reading);
+  const rows: { c: LookupCard; word: string; rest: string }[] = [];
+  const seen = new Set<string>();
+  for (const c of index.vocabAll) {
+    const word = nfc(c.text ?? "");
+    if (!word.startsWith(base) || word.length === base.length || c.id === skipId || seen.has(c.id)) continue;
+    const rest = word.slice(base.length);
+    if (!KANA_ONLY.test(rest)) continue;
+    seen.add(c.id);
+    rows.push({ c, word, rest });
+  }
+  const rank = (r: { c: LookupCard; rest: string }) => [
+    t && hira(r.rest)[0] === t[0] ? 0 : 1,
+    r.c.reading && rt && hira(r.c.reading).startsWith(rt) ? 0 : 1,
+    r.c.level === "N5" ? 0 : r.c.level === "N4" ? 1 : 2,
+  ];
+  rows.sort((a, b) => {
+    const ra = rank(a);
+    const rb = rank(b);
+    for (let i = 0; i < ra.length; i++) if (ra[i] !== rb[i]) return ra[i] - rb[i];
+    return a.word.length - b.word.length || (a.c.id < b.c.id ? -1 : 1);
+  });
+  return rows.slice(0, RELATED_MAX).map((r) => vocabHit(r.c, r.word, ""));
+}
+
+export function lookupRuby(baseRaw: string, rtRaw: string, index: LookupIndex, trailRaw = ""): LookupResult {
   const base = nfc(baseRaw);
   const reading = nfc(rtRaw);
 
@@ -66,24 +134,9 @@ export function lookupRuby(baseRaw: string, rtRaw: string, index: LookupIndex): 
   if (cands && cands.length > 0) {
     // Cùng chữ khác cách đọc: ưu tiên thẻ có cách đọc khớp furigana, không có thì thẻ đầu.
     const c = cands.find((x) => x.reading && hira(x.reading) === hira(reading)) ?? cands[0];
-    const level = c.level;
-    vocab = {
-      id: c.id,
-      word: base,
-      reading: c.reading ? nfc(c.reading) : reading,
-      meaning: c.meaningVi ?? "",
-      level,
-      save: {
-        id: c.id,
-        kind: "vocab",
-        text: base,
-        reading: c.reading ? nfc(c.reading) : reading,
-        hanViet: null,
-        meaning: c.meaningVi ?? "",
-        level: isLevel(level) ? level : null,
-      },
-    };
+    vocab = vocabHit(c, base, reading);
   }
+  const related = findRelated(base, reading, trailRaw, index, vocab?.id ?? null);
 
   const kanji: KanjiHit[] = [];
   const seen = new Set<string>();
@@ -92,23 +145,25 @@ export function lookupRuby(baseRaw: string, rtRaw: string, index: LookupIndex): 
     seen.add(ch);
     const c = index.kanji.get(ch);
     if (!c) continue;
+    const readings = compactKanjiReadings(c.onReadings, c.kunReadings);
     const hanViet = c.hanViet ? nfc(c.hanViet).toLocaleUpperCase("vi") : null;
     kanji.push({
       id: c.id,
       char: ch,
       hanViet,
+      readings,
       meaning: c.meaningVi ?? "",
       level: c.level,
       save: {
         id: c.id,
         kind: "kanji",
         text: ch,
-        reading: "",
+        reading: readings,
         hanViet,
         meaning: c.meaningVi ?? "",
         level: isLevel(c.level) ? c.level : null,
       },
     });
   }
-  return { base, reading, vocab, kanji };
+  return { base, reading, vocab, related, kanji };
 }

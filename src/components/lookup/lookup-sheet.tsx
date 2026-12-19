@@ -74,8 +74,8 @@ export function LookupSheet({ target, onClose }: { target: LookupTarget | null; 
     };
   }, [open, index, attempt]);
 
-  const result = useMemo(() => (target && index ? lookupRuby(target.base, target.rt, index) : null), [target, index]);
-  const found = result !== null && (result.vocab !== null || result.kanji.length > 0);
+  const result = useMemo(() => (target && index ? lookupRuby(target.base, target.rt, index, target.trail) : null), [target, index]);
+  const found = result !== null && (result.vocab !== null || result.related.length > 0 || result.kanji.length > 0);
 
   return (
     <dialog
@@ -155,6 +155,30 @@ export function LookupSheet({ target, onClose }: { target: LookupTarget | null; 
                   <SaveEntry input={result.vocab.save} />
                 </section>
               ) : null}
+              {result.related.length > 0 ? (
+                <section aria-label="Từ có chữ này">
+                  <h3 className="m-0 mb-2 text-[14px] leading-[1.3] font-bold text-ink-2">Từ có chữ này</h3>
+                  <ul className="m-0 flex list-none flex-col gap-2 p-0">
+                    {result.related.map((v) => (
+                      <li key={v.id} data-testid="lookup-related" className="flex items-start gap-3 rounded-[16px] bg-sand px-4 py-3">
+                        <div className="min-w-0 flex-1">
+                          <p className="m-0 flex flex-wrap items-center gap-2">
+                            <span lang="ja" className="font-jp text-[22px] leading-[1.4] font-bold">
+                              {v.word}
+                            </span>
+                            <span lang="ja" className="font-jp text-base text-ink-2">
+                              {v.reading}
+                            </span>
+                            <Level level={v.level} />
+                          </p>
+                          <p className="m-0 text-base">{v.meaning}</p>
+                        </div>
+                        <SaveEntry input={v.save} />
+                      </li>
+                    ))}
+                  </ul>
+                </section>
+              ) : null}
               {result.kanji.length > 0 ? (
                 <section aria-label="Kanji">
                   <ul className="m-0 flex list-none flex-col gap-2 p-0">
@@ -169,6 +193,11 @@ export function LookupSheet({ target, onClose }: { target: LookupTarget | null; 
                             <Level level={k.level} />
                           </p>
                           <p className="m-0 text-base">{k.meaning}</p>
+                          {k.readings ? (
+                            <p lang="ja" className="font-jp m-0 text-[14px] leading-[1.5] text-ink-2">
+                              {k.readings}
+                            </p>
+                          ) : null}
                         </div>
                         <SaveEntry input={k.save} />
                       </li>

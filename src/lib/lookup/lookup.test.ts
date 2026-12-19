@@ -1,6 +1,6 @@
 import { describe, expect, it } from "vitest";
 import type { QuizCard } from "@/lib/domain/quiz";
-import { buildLookupIndex, lookupRuby } from "./lookup";
+import { buildLookupIndex, compactKanjiReadings, lookupRuby, type LookupCard } from "./lookup";
 
 const v = (id: string, text: string, reading: string, meaningVi: string, level = "N5"): QuizCard => ({
   id, kind: "vocab", level, text, reading, meaningVi, hanViet: null,
@@ -50,5 +50,68 @@ describe("lookupRuby", () => {
   });
   it("thẻ thiếu chữ bị bỏ qua", () => {
     expect(index.vocab.size).toBe(2);
+  });
+});
+
+describe("từ có okurigana (related)", () => {
+  const idx = buildLookupIndex([
+    v("vocab:r1", "来る", "くる", "đến"),
+    v("vocab:r2", "来週", "らいしゅう", "tuần sau"),
+    v("vocab:r3", "来月", "らいげつ", "tháng sau"),
+    v("vocab:t1", "食べる", "たべる", "ăn"),
+    v("vocab:t2", "食べ物", "たべもの", "đồ ăn"),
+    v("vocab:t3", "食べすぎる", "たべすぎる", "ăn quá nhiều", "N4"),
+    v("vocab:t4", "食べ放題", "たべほうだい", "buffet"),
+    v("vocab:s1", "新しい", "あたらしい", "mới"),
+    v("vocab:s2", "新た", "あらた", "mới mẻ", "N4"),
+    v("vocab:k1", "コーヒー", "こーひー", "cà phê"),
+    k("kanji:来", "来", "lai", "đến"),
+  ]);
+  const ids = (r: ReturnType<typeof lookupRuby>) => r.related.map((x) => x.id);
+
+  it("来[き]ます -> 来る; bỏ 来週/来月 vì phần còn lại có kanji", () => {
+    const r = lookupRuby("来", "き", idx, "ます");
+    expect(ids(r)).toEqual(["vocab:r1"]);
+    expect(r.related[0]).toMatchObject({ word: "来る", reading: "くる", meaning: "đến", level: "N5" });
+    expect(r.related[0].save).toMatchObject({ kind: "vocab", text: "来る" });
+  });
+  it("食[た]べます: 食べる, 食べすぎる (N5 trước N4); bỏ 食べ物, 食べ放題 vì còn kanji", () => {
+    expect(ids(lookupRuby("食", "た", idx, "べます"))).toEqual(["vocab:t1", "vocab:t3"]);
+  });
+  it("trail khớp (cả katakana) xếp trước từ khác", () => {
+    // 新[あたら]しい: trail しい khớp 'し'; 新た (rest た) không khớp nhưng vẫn là từ liên quan.
+    expect(ids(lookupRuby("新", "あたら", idx, "しい"))).toEqual(["vocab:s1", "vocab:s2"]);
+    expect(ids(lookupRuby("新", "あら", idx, "た"))).toEqual(["vocab:s2", "vocab:s1"]);
+    expect(ids(lookupRuby("新", "あたら", idx, "シイ"))[0]).toBe("vocab:s1");
+  });
+  it("không lặp vocab khớp chính xác; không trail thì xếp theo cấp rồi độ dài", () => {
+    const withExact = buildLookupIndex([v("vocab:a", "来", "く", "x"), v("vocab:r1", "来る", "くる", "đến")]);
+    const r = lookupRuby("来", "く", withExact);
+    expect(r.vocab?.id).toBe("vocab:a");
+    expect(ids(r)).toEqual(["vocab:r1"]);
+    expect(ids(lookupRuby("食", "た", idx))).toEqual(["vocab:t1", "vocab:t3"]);
+  });
+  it("giới hạn 3 và chuẩn hóa NFC", () => {
+    const many = buildLookupIndex(["る", "ろ", "れ", "り", "ら"].map((x, i) => v(`vocab:m${i}`, `食べ${x}`, "たべ", "m")));
+    expect(lookupRuby("食", "た", many, "べ").related).toHaveLength(3);
+    const g = buildLookupIndex([v("vocab:d", "飲む", "のむ", "uống")]);
+    expect(lookupRuby("飲".normalize("NFD"), "の", g, "みます").related.map((x) => x.word)).toEqual(["飲む"]);
+  });
+});
+
+describe("âm On/Kun của kanji", () => {
+  it("compactKanjiReadings: 4 âm đầu, gộp okurigana, nối '、'", () => {
+    expect(compactKanjiReadings(["ガク"], ["まな.ぶ"])).toBe("ガク、まな(ぶ)");
+    expect(compactKanjiReadings(["イチ", "イツ"], ["ひと-", "ひと.つ", "はじ.め"])).toBe("イチ、イツ、ひと(つ)、はじ(め)");
+    expect(compactKanjiReadings()).toBe("");
+  });
+  it("hit và save của kanji mang readings", () => {
+    const card: LookupCard = { ...k("kanji:学", "学", "học", "học tập"), onReadings: ["ガク"], kunReadings: ["まな.ぶ"] };
+    const r = lookupRuby("学", "がく", buildLookupIndex([card]));
+    expect(r.kanji[0].readings).toBe("ガク、まな(ぶ)");
+    expect(r.kanji[0].save.reading).toBe("ガク、まな(ぶ)");
+  });
+  it("thiếu on/kun thì rỗng", () => {
+    expect(lookupRuby("学", "がく", buildLookupIndex([k("kanji:学", "学", "học", "x")])).kanji[0].save.reading).toBe("");
   });
 });
