@@ -18,6 +18,7 @@ import { ExitLink } from "@/ui/ExitLink";
 import { NoVoiceHint } from "@/ui/NoVoiceHint";
 import { speak, speechTextForCard, useAutoSpeak, useJapaneseVoice } from "@/lib/speech";
 import { SaveCardButton } from "@/components/saved/save-card-button";
+import { hintsFor } from "@/lib/domain/hints";
 import { CardBack, CardFront, mainText } from "./card-faces";
 import { KindBand, kindShadow } from "./kind-band";
 import { flyDirection, roadStops, streakMilestone, type FlyDirection } from "./review-motion";
@@ -80,6 +81,7 @@ const primaryBtn =
 export function ReviewSession() {
   const [load, setLoad] = useState<Load>({ kind: "loading" });
   const [flipped, setFlipped] = useState(false);
+  const [hintsShown, setHintsShown] = useState(0);
   const [previews, setPreviews] = useState<Record<FsrsRating, string> | null>(null);
   const sessionId = useRef<string>("");
   // Người dùng của phiên này, lấy từ AuthGuard lúc start (có cả khi offline mà token đã hết hạn, CODE-01).
@@ -221,6 +223,9 @@ export function ReviewSession() {
     }
   }, [autoSpeak, voiceStatus, voice, card]);
 
+  const hintTotal = card ? hintsFor(card).length : 0;
+  const revealHint = useCallback(() => setHintsShown((n) => Math.min(n + 1, hintTotal)), [hintTotal]);
+
   const onGrade = useCallback(
     async (rating: FsrsRating) => {
       if (busy.current || load.kind !== "ready") return;
@@ -258,6 +263,7 @@ export function ReviewSession() {
           .catch((e) => console.warn("review: không lưu được phiên", e));
         setPreviews(null);
         setFlipped(false);
+        setHintsShown(0);
         setFly({ id: ++flyId.current, dir: flyDirection(rating), text: mainText(c), shadow: kindShadow(c) });
         const m = isFinished(next) ? null : streakMilestone(next.results);
         if (m) setStreak({ id: flyId.current, n: m });
@@ -283,6 +289,10 @@ export function ReviewSession() {
         if (t?.closest("button, a, input, select, textarea")) return;
         e.preventDefault();
         if (!flipped) flip();
+      } else if ((e.key === "h" || e.key === "H") && !flipped && !e.repeat) {
+        if (t?.closest("input, select, textarea, [contenteditable]")) return;
+        e.preventDefault();
+        revealHint();
       } else if (flipped && ["1", "2", "3", "4"].includes(e.key)) {
         e.preventDefault();
         void onGrade(Number(e.key) as FsrsRating);
@@ -290,7 +300,7 @@ export function ReviewSession() {
     };
     window.addEventListener("keydown", onKey);
     return () => window.removeEventListener("keydown", onKey);
-  }, [card, flipped, flip, onGrade]);
+  }, [card, flipped, flip, onGrade, revealHint]);
 
   // Chỉ cảnh báo khi đóng/tải lại tab nếu còn lượt chưa gửi VÀ chưa có bản bền (IndexedDB lỗi/không dùng được).
   useEffect(() => {
@@ -535,7 +545,7 @@ export function ReviewSession() {
             <div className={face} data-active={!flipped} inert={flipped} aria-hidden={flipped}>
               <KindBand card={card} />
               <div className={body}>
-                <CardFront card={card} flipRef={flipBtn} onFlip={flip} />
+                <CardFront card={card} flipRef={flipBtn} onFlip={flip} hintsShown={hintsShown} onHint={revealHint} />
               </div>
             </div>
             <div
@@ -551,7 +561,7 @@ export function ReviewSession() {
               <KindBand card={card} />
               <div className={body}>
                 <SaveCardButton card={card} />
-                <CardBack card={card} />
+                <CardBack card={card} hintsUsed={hintsShown} />
               </div>
             </div>
           </div>
@@ -593,7 +603,8 @@ export function ReviewSession() {
         ) : null}
       </div>
       <p className="mt-3 hidden text-center text-[14px] text-ink-2 [@media(min-width:768px)_and_(hover:hover)_and_(pointer:fine)]:block" data-testid="shortcut-hint">
-        Phím tắt: <kbd className="font-sans font-bold">Space</kbd> lật thẻ · <kbd className="font-sans font-bold">1</kbd>{" "}
+        Phím tắt: <kbd className="font-sans font-bold">Space</kbd> lật thẻ · <kbd className="font-sans font-bold">H</kbd> gợi ý ·{" "}
+        <kbd className="font-sans font-bold">1</kbd>{" "}
         Quên · <kbd className="font-sans font-bold">2</kbd> Khó nhớ · <kbd className="font-sans font-bold">3</kbd> Nhớ ·{" "}
         <kbd className="font-sans font-bold">4</kbd> Dễ
       </p>

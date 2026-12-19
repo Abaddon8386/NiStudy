@@ -6,12 +6,14 @@ import { displayPattern } from "@/components/grammar/pattern-display";
 import { formatKanjiReadings } from "@/lib/domain/kanji-reading";
 import type { GrammarCardDetails as GrammarPoint, GrammarExercise } from "@/lib/domain/queue";
 import type { KanaDetails, KanjiDetails, SessionCard, VocabDetails } from "@/lib/domain/queue";
+import { hintsFor } from "@/lib/domain/hints";
 import { buttonClasses } from "@/ui/button-styles";
 import { BigKanji } from "@/ui/BigKanji";
 import { Mark } from "@/ui/Mark";
 import { rubyToReading } from "@/ui/ruby-parse";
 import { Ruby } from "@/ui/Ruby";
 import { SpeakButton } from "@/ui/SpeakButton";
+import { CardHints } from "./card-hints";
 import { Zone } from "./zone";
 
 // Thẻ ngữ pháp (ADR-0009).
@@ -61,10 +63,14 @@ export function CardFront({
   card,
   flipRef,
   onFlip,
+  hintsShown = 0,
+  onHint = () => {},
 }: {
   card: SessionCard;
   flipRef: Ref<HTMLButtonElement>;
   onFlip: () => void;
+  hintsShown?: number;
+  onHint?: () => void;
 }) {
   const g = grammarOf(card);
   return (
@@ -72,6 +78,7 @@ export function CardFront({
       <div className="flex w-full flex-1 items-center justify-center py-8">
         {g ? <GrammarPrompt card={card} g={g} /> : <Big card={card} variant="front" />}
       </div>
+      <CardHints hints={hintsFor(card)} shown={hintsShown} onReveal={onHint} />
       <button ref={flipRef} type="button" onClick={onFlip} className={buttonClasses("primary", "lg", "w-full")}>
         Lật thẻ
         <kbd
@@ -186,9 +193,25 @@ function GrammarBack({ card, g }: { card: SessionCard; g: GrammarPoint }) {
   );
 }
 
-export function CardBack({ card }: { card: SessionCard }) {
+export function CardBack({ card, hintsUsed = 0 }: { card: SessionCard; hintsUsed?: number }) {
   const d = card.details;
   if (!d) return <div className="m-auto text-center">Không có dữ liệu cho thẻ này.</div>;
+  if (hintsUsed > 0 && (card.card.kind === "vocab" || card.card.kind === "kanji")) {
+    return (
+      <>
+        <p className="text-center text-[14px] text-ink-2" data-testid="hints-used">
+          Đã xem {hintsUsed} gợi ý — cân nhắc chọn Khó nhớ.
+        </p>
+        <CardBackBody card={card} />
+      </>
+    );
+  }
+  return <CardBackBody card={card} />;
+}
+
+function CardBackBody({ card }: { card: SessionCard }) {
+  const d = card.details;
+  if (!d) return null;
 
   const g = grammarOf(card);
   if (g) return <GrammarBack card={card} g={g} />;
