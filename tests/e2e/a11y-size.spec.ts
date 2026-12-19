@@ -157,6 +157,8 @@ async function mockData(page: Page, opts: { learned?: boolean } = {}) {
   await page.route("**/rest/v1/grammar_details**", table(GRAMMAR as never, "point_id", ["explanation", "examples", "notes"]));
   await page.route("**/rest/v1/reading_passages**", table(PASSAGES, "id", ["paragraphs", "questions", "glossary", "scene_vi"]));
   await page.route("**/rest/v1/kaiwa_scripts**", table(KAIWA, "id", ["turns", "speakers"]));
+  await page.route("**/rest/v1/review_logs**", (r) => r.fulfill({ json: [{ study_date: "2026-11-25", review_id: "r1" }] }));
+  await page.route("**/rest/v1/quiz_attempts**", (r) => r.fulfill({ json: [{ study_date: "2026-11-25", correct: 7, finished_at: "2026-11-25T09:00:00Z" }] }));
   await page.route("**/rest/v1/reading_attempts**", (r) =>
     r.fulfill({ json: [{ passage_id: "doc-a", study_date: "2026-11-20", correct: 2, total: 3 }, { passage_id: "nghe-a", study_date: "2026-11-25", correct: 1, total: 3 }] }),
   );
@@ -341,6 +343,7 @@ const SCREENS: Screen[] = [
   },
   { route: "/on-loi-sai", auth: "app" },
   { route: "/luyen-tu", auth: "app" },
+  { route: "/thong-ke", auth: "app" },
   { route: "/da-luu", label: "/da-luu (trống)", auth: "app" },
   {
     route: "/da-luu", label: "/da-luu (có mục)", auth: "app",

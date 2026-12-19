@@ -24,8 +24,8 @@ const fromSkill = (id: SkillId, also?: readonly string[]): NavItem => {
   return { href: s.href, label: s.label, glyph: s.glyph, tone: s.tone, also };
 };
 
-/** Thi thử là một phần của tab Kiểm tra. */
-const QUIZ_ALSO = ["/thi-thu"] as const;
+/** Thi thử và Thống kê là một phần của tab Kiểm tra. */
+const QUIZ_ALSO = ["/thi-thu", "/thong-ke"] as const;
 
 const HOME: NavItem = { href: "/", label: "Hôm nay", glyph: "日", tone: "marker" };
 const SETTINGS: NavItem = { href: "/cai-dat", label: "Cài đặt", glyph: "設", tone: "ink" };

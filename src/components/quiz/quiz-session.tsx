@@ -352,6 +352,26 @@ export function QuizSession() {
               →
             </span>
           </Link>
+          <Link
+            href="/thong-ke"
+            data-testid="stats-entry"
+            className="press slab flex min-h-[88px] items-center gap-4 rounded-[24px] bg-paper p-4"
+          >
+            <span
+              aria-hidden="true"
+              lang="ja"
+              className="font-jp flex size-14 shrink-0 items-center justify-center rounded-2xl bg-sky text-[32px] leading-none font-bold text-paper"
+            >
+              績
+            </span>
+            <span className="min-w-0 flex-1">
+              <span className="block text-[20px] leading-tight font-bold">Thống kê</span>
+              <span className="block text-base leading-snug text-ink-2">Sẵn sàng N5 / N4, lịch ôn, thẻ hay quên, điểm</span>
+            </span>
+            <span aria-hidden="true" className="text-[24px] font-bold">
+              →
+            </span>
+          </Link>
           {mistakeCount > 0 ? (
             <Link
               href="/on-loi-sai"
