@@ -60,6 +60,7 @@ export function containsTarget(plain, word, reading) {
   return false;
 }
 
+const HONORIFIC = new Set(["いらっしゃる", "くださる", "なさる", "おっしゃる", "ござる"]);
 const U_TO_I = { う: "い", く: "き", ぐ: "ぎ", す: "し", つ: "ち", ぬ: "に", ぶ: "び", む: "み", る: "り" };
 /** Dạng chia (thân ます, て/た) của động từ kana; chỉ trả dạng dài >= 2 để tránh khớp lỏng. */
 function kanaVerbForms(w) {
@@ -69,6 +70,8 @@ function kanaVerbForms(w) {
   if (!(last in U_TO_I) || w.length < 2) return [];
   const stem = w.slice(0, -1);
   const forms = [`${stem}${U_TO_I[last]}ま`];
+  // Động từ kính ngữ: いらっしゃる → いらっしゃいます, くださる → くださいました.
+  if (HONORIFIC.has(w)) forms.push(`${stem}いま`);
   if (last === "る") forms.push(`${stem}ま`, `${stem}て`, `${stem}た`, `${stem}な`);
   return forms.filter((f) => f.length >= 2);
 }

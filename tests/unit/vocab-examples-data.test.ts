@@ -60,6 +60,8 @@ describe("containsTarget", () => {
     expect(containsTarget("でんわを かけます。", "かける", "かける")).toBe(true);
     expect(containsTarget("本が あります。", "ある", "ある")).toBe(true);
     expect(containsTarget("テニスを します。", "する", "する")).toBe(true);
+    expect(containsTarget("先生[せんせい]が 本[ほん]を くださいました。", "くださる", "くださる")).toBe(true);
+    expect(containsTarget("先生[せんせい]は 学校[がっこう]に いらっしゃいます。", "いらっしゃる", "いらっしゃる")).toBe(true);
     expect(containsTarget("くつを はきました。", "はく", "はく")).toBe(true);
     expect(containsTarget("あめに なりました。", "なる", "なる")).toBe(true);
     expect(containsTarget("しずかです。", "する", "する")).toBe(false);
