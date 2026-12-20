@@ -45,8 +45,8 @@
     "word": "あんな",
     "reading": "あんな",
     "meaning_vi": "như thế kia; như vậy (chỉ vật xa)",
-    "example_ja": null,
-    "example_vi": null,
+    "example_ja": "あんな 大[おお]きい 犬[いぬ]は はじめて 見[み]ました。",
+    "example_vi": "Tôi lần đầu thấy con chó to như thế kia.",
     "tatoeba_id": null
   },
   {
@@ -55,8 +55,8 @@
     "word": "いらっしゃる",
     "reading": "いらっしゃる",
     "meaning_vi": "đi; đến; ở (kính ngữ)",
-    "example_ja": null,
-    "example_vi": null,
+    "example_ja": "先生[せんせい]は 今[いま] 学校[がっこう]に いらっしゃいます。",
+    "example_vi": "Thầy giáo hiện đang ở trường.",
     "tatoeba_id": null
   },
   {
@@ -65,8 +65,8 @@
     "word": "うん",
     "reading": "うん",
     "meaning_vi": "ừ; ừm",
-    "example_ja": null,
-    "example_vi": null,
+    "example_ja": "うん、 私[わたし]も 行[い]くよ。",
+    "example_vi": "Ừ, tớ cũng đi.",
     "tatoeba_id": null
   },
   {
@@ -85,8 +85,8 @@
     "word": "おいでになる",
     "reading": "おいでになる",
     "meaning_vi": "đi; đến; ở (kính ngữ)",
-    "example_ja": null,
-    "example_vi": null,
+    "example_ja": "先生[せんせい]は 明日[あした] ここに おいでになります。",
+    "example_vi": "Ngày mai thầy sẽ đến đây.",
     "tatoeba_id": null
   },
   {
@@ -95,8 +95,8 @@
     "word": "おかげ",
     "reading": "おかげ",
     "meaning_vi": "nhờ có; nhờ sự giúp đỡ",
-    "example_ja": null,
-    "example_vi": null,
+    "example_ja": "先生[せんせい]の おかげで 日本語[にほんご]が 上手[じょうず]に なりました。",
+    "example_vi": "Nhờ có thầy mà tiếng Nhật của tôi giỏi lên.",
     "tatoeba_id": null
   },
   {
@@ -135,8 +135,8 @@
     "word": "お見舞い",
     "reading": "おみまい",
     "meaning_vi": "thăm người ốm; lời hỏi thăm",
-    "example_ja": null,
-    "example_vi": null,
+    "example_ja": "友[とも]だちの お見舞[みま]いに 行[い]きます。",
+    "example_vi": "Tôi đi thăm người bạn bị ốm.",
     "tatoeba_id": null
   },
   {
@@ -175,8 +175,8 @@
     "word": "お嬢さん",
     "reading": "おじょうさん",
     "meaning_vi": "con gái (của người khác); cô gái trẻ",
-    "example_ja": null,
-    "example_vi": null,
+    "example_ja": "先生[せんせい]の お嬢[じょう]さんは 大学[だいがく]で 勉強[べんきょう]して います。",
+    "example_vi": "Con gái thầy đang học ở đại học.",
     "tatoeba_id": null
   },
   {
@@ -205,8 +205,8 @@
     "word": "お宅",
     "reading": "おたく",
     "meaning_vi": "nhà (của quý vị); quý gia đình",
-    "example_ja": null,
-    "example_vi": null,
+    "example_ja": "先生[せんせい]の お宅[たく]は 駅[えき]から 近[ちか]いです。",
+    "example_vi": "Nhà thầy gần ga.",
     "tatoeba_id": null
   },
   {
@@ -225,8 +225,8 @@
     "word": "お土産",
     "reading": "おみやげ",
     "meaning_vi": "quà lưu niệm; quà mang về",
-    "example_ja": null,
-    "example_vi": null,
+    "example_ja": "友[とも]だちに お土産[みやげ]を 買[か]いました。",
+    "example_vi": "Tôi đã mua quà lưu niệm cho bạn.",
     "tatoeba_id": null
   },
   {
@@ -265,8 +265,8 @@
     "word": "きっと",
     "reading": "きっと",
     "meaning_vi": "chắc chắn; nhất định",
-    "example_ja": null,
-    "example_vi": null,
+    "example_ja": "明日[あした]は きっと 雨[あめ]が ふります。",
+    "example_vi": "Ngày mai chắc chắn trời sẽ mưa.",
     "tatoeba_id": null
   },
   {
@@ -275,8 +275,8 @@
     "word": "こう",
     "reading": "こう",
     "meaning_vi": "như thế này; thế này",
-    "example_ja": null,
-    "example_vi": null,
+    "example_ja": "こう 書[か]くと きれいです。",
+    "example_vi": "Viết thế này thì đẹp.",
     "tatoeba_id": null
   },
   {
@@ -295,8 +295,8 @@
     "word": "このあいだ",
     "reading": "このあいだ",
     "meaning_vi": "hôm nọ; gần đây",
-    "example_ja": null,
-    "example_vi": null,
+    "example_ja": "このあいだ 友[とも]だちと 映画[えいが]を 見[み]ました。",
+    "example_vi": "Hôm nọ tôi đã xem phim với bạn.",
     "tatoeba_id": null
   },
   {
@@ -305,8 +305,8 @@
     "word": "このごろ",
     "reading": "このごろ",
     "meaning_vi": "dạo này; gần đây",
-    "example_ja": null,
-    "example_vi": null,
+    "example_ja": "このごろ 朝[あさ] 早[はや]く 起[お]きます。",
+    "example_vi": "Dạo này tôi dậy sớm vào buổi sáng.",
     "tatoeba_id": null
   },
   {
@@ -315,8 +315,8 @@
     "word": "これから",
     "reading": "これから",
     "meaning_vi": "từ nay về sau; từ giờ",
-    "example_ja": null,
-    "example_vi": null,
+    "example_ja": "これから 友[とも]だちと 昼[ひる]ごはんを 食[た]べます。",
+    "example_vi": "Từ giờ tôi sẽ ăn trưa với bạn.",
     "tatoeba_id": null
   },
   {
@@ -345,8 +345,8 @@
     "word": "さっき",
     "reading": "さっき",
     "meaning_vi": "lúc nãy; vừa nãy",
-    "example_ja": null,
-    "example_vi": null,
+    "example_ja": "さっき 駅[えき]で 先生[せんせい]に 会[あ]いました。",
+    "example_vi": "Lúc nãy tôi đã gặp thầy ở ga.",
     "tatoeba_id": null
   },
   {
@@ -365,8 +365,8 @@
     "word": "すっかり",
     "reading": "すっかり",
     "meaning_vi": "hoàn toàn; hết cả",
-    "example_ja": null,
-    "example_vi": null,
+    "example_ja": "すっかり 夜[よる]に なりました。",
+    "example_vi": "Trời đã hoàn toàn tối rồi.",
     "tatoeba_id": null
   },
   {
@@ -375,8 +375,8 @@
     "word": "すっと",
     "reading": "すっと",
     "meaning_vi": "nhanh gọn; thẳng; nhẹ nhõm",
-    "example_ja": null,
-    "example_vi": null,
+    "example_ja": "すっと 立[た]って ドアを 開[あ]けました。",
+    "example_vi": "Tôi nhẹ nhàng đứng dậy rồi mở cửa.",
     "tatoeba_id": null
   },
   {
@@ -385,8 +385,8 @@
     "word": "すると",
     "reading": "すると",
     "meaning_vi": "thế thì; vậy thì; rồi thì",
-    "example_ja": null,
-    "example_vi": null,
+    "example_ja": "すると 電話[でんわ]が かかって きました。",
+    "example_vi": "Thế rồi điện thoại gọi đến.",
     "tatoeba_id": null
   },
   {
@@ -395,8 +395,8 @@
     "word": "そう",
     "reading": "そう",
     "meaning_vi": "có vẻ; trông như (hậu tố 〜そう)",
-    "example_ja": null,
-    "example_vi": null,
+    "example_ja": "この ケーキは おいしそうです。",
+    "example_vi": "Cái bánh này trông có vẻ ngon.",
     "tatoeba_id": null
   },
   {
@@ -465,8 +465,8 @@
     "word": "それで",
     "reading": "それで",
     "meaning_vi": "vì thế; do đó; thế rồi",
-    "example_ja": null,
-    "example_vi": null,
+    "example_ja": "それで 学校[がっこう]を 休[やす]みました。",
+    "example_vi": "Vì thế tôi đã nghỉ học.",
     "tatoeba_id": null
   },
   {
@@ -475,8 +475,8 @@
     "word": "それに",
     "reading": "それに",
     "meaning_vi": "hơn nữa; thêm vào đó",
-    "example_ja": null,
-    "example_vi": null,
+    "example_ja": "この 店[みせ]は 安[やす]くて、 それに おいしいです。",
+    "example_vi": "Quán này rẻ mà hơn nữa lại ngon.",
     "tatoeba_id": null
   },
   {
@@ -485,8 +485,8 @@
     "word": "それほど",
     "reading": "それほど",
     "meaning_vi": "đến mức đó; đến thế",
-    "example_ja": null,
-    "example_vi": null,
+    "example_ja": "今日[きょう]は それほど さむく ありません。",
+    "example_vi": "Hôm nay không lạnh đến thế.",
     "tatoeba_id": null
   },
   {
@@ -495,8 +495,8 @@
     "word": "そんな",
     "reading": "そんな",
     "meaning_vi": "như thế; loại như thế",
-    "example_ja": null,
-    "example_vi": null,
+    "example_ja": "そんな こと 言[い]わないで ください。",
+    "example_vi": "Xin đừng nói những điều như thế.",
     "tatoeba_id": null
   },
   {
@@ -505,8 +505,8 @@
     "word": "だから",
     "reading": "だから",
     "meaning_vi": "vì vậy; cho nên",
-    "example_ja": null,
-    "example_vi": null,
+    "example_ja": "雨[あめ]だから、 今日[きょう]は 家[いえ]に います。",
+    "example_vi": "Vì trời mưa nên hôm nay tôi ở nhà.",
     "tatoeba_id": null
   },
   {
@@ -515,8 +515,8 @@
     "word": "ちっとも",
     "reading": "ちっとも",
     "meaning_vi": "(không) chút nào",
-    "example_ja": null,
-    "example_vi": null,
+    "example_ja": "この 本[ほん]は ちっとも おもしろく ありません。",
+    "example_vi": "Cuốn sách này chẳng thú vị chút nào.",
     "tatoeba_id": null
   },
   {
@@ -525,8 +525,8 @@
     "word": "ちゃん",
     "reading": "ちゃん",
     "meaning_vi": "hậu tố gọi thân mật (cho trẻ em, người quen)",
-    "example_ja": null,
-    "example_vi": null,
+    "example_ja": "妹[いもうと]は 友[とも]だちを 「ゆみちゃん」と 言[い]います。",
+    "example_vi": "Em gái tôi gọi bạn là Yumi-chan.",
     "tatoeba_id": null
   },
   {
@@ -605,8 +605,8 @@
     "word": "どんどん",
     "reading": "どんどん",
     "meaning_vi": "liên tục; nhanh chóng; ngày càng",
-    "example_ja": null,
-    "example_vi": null,
+    "example_ja": "子[こ]どもは どんどん 大[おお]きく なります。",
+    "example_vi": "Trẻ con lớn lên rất nhanh.",
     "tatoeba_id": null
   },
   {
@@ -625,8 +625,8 @@
     "word": "はっきり",
     "reading": "はっきり",
     "meaning_vi": "rõ ràng; dứt khoát",
-    "example_ja": null,
-    "example_vi": null,
+    "example_ja": "はっきり 言[い]って ください。",
+    "example_vi": "Xin hãy nói cho rõ ràng.",
     "tatoeba_id": null
   },
   {
@@ -645,8 +645,8 @@
     "word": "もし",
     "reading": "もし",
     "meaning_vi": "nếu; giả sử",
-    "example_ja": null,
-    "example_vi": null,
+    "example_ja": "もし 時間[じかん]が あれば、 私[わたし]の 家[いえ]に 来[き]て ください。",
+    "example_vi": "Nếu có thời gian thì hãy đến nhà tôi.",
     "tatoeba_id": null
   },
   {
@@ -665,8 +665,8 @@
     "word": "やっと",
     "reading": "やっと",
     "meaning_vi": "cuối cùng thì; mãi mới; vừa đủ",
-    "example_ja": null,
-    "example_vi": null,
+    "example_ja": "やっと 駅[えき]に 着[つ]きました。",
+    "example_vi": "Cuối cùng tôi cũng đến ga.",
     "tatoeba_id": null
   },
   {
@@ -675,8 +675,8 @@
     "word": "やっぱり",
     "reading": "やっぱり",
     "meaning_vi": "quả nhiên; rốt cuộc; cũng vậy",
-    "example_ja": null,
-    "example_vi": null,
+    "example_ja": "やっぱり 私[わたし]は この 本[ほん]を 買[か]います。",
+    "example_vi": "Quả nhiên tôi vẫn mua cuốn sách này.",
     "tatoeba_id": null
   },
   {
@@ -715,8 +715,8 @@
     "word": "アクセサリー",
     "reading": "アクセサリー",
     "meaning_vi": "phụ kiện; đồ trang sức",
-    "example_ja": null,
-    "example_vi": null,
+    "example_ja": "姉[あね]の アクセサリーは とても きれいです。",
+    "example_vi": "Đồ trang sức của chị gái rất đẹp.",
     "tatoeba_id": null
   },
   {
@@ -725,8 +725,8 @@
     "word": "アジア",
     "reading": "アジア",
     "meaning_vi": "châu Á",
-    "example_ja": null,
-    "example_vi": null,
+    "example_ja": "アジアの 国[くに]に 行[い]きたいです。",
+    "example_vi": "Tôi muốn đi đến các nước châu Á.",
     "tatoeba_id": null
   },
   {
@@ -735,8 +735,8 @@
     "word": "アナウンサー",
     "reading": "アナウンサー",
     "meaning_vi": "phát thanh viên; người dẫn chương trình",
-    "example_ja": null,
-    "example_vi": null,
+    "example_ja": "兄[あに]は テレビの アナウンサーです。",
+    "example_vi": "Anh trai tôi là phát thanh viên truyền hình.",
     "tatoeba_id": null
   },
   {
@@ -755,8 +755,8 @@
     "word": "アルコール",
     "reading": "アルコール",
     "meaning_vi": "cồn; đồ uống có cồn",
-    "example_ja": null,
-    "example_vi": null,
+    "example_ja": "私[わたし]は アルコールを 飲[の]みません。",
+    "example_vi": "Tôi không uống đồ có cồn.",
     "tatoeba_id": null
   },
   {
@@ -765,8 +765,8 @@
     "word": "アルバイト",
     "reading": "アルバイト",
     "meaning_vi": "việc làm thêm; người làm thêm",
-    "example_ja": null,
-    "example_vi": null,
+    "example_ja": "夏休[なつやす]みに アルバイトを します。",
+    "example_vi": "Kỳ nghỉ hè tôi đi làm thêm.",
     "tatoeba_id": null
   },
   {
@@ -775,8 +775,8 @@
     "word": "エスカレーター",
     "reading": "エスカレーター",
     "meaning_vi": "thang cuốn",
-    "example_ja": null,
-    "example_vi": null,
+    "example_ja": "エスカレーターで 二[に]かいへ 行[い]きます。",
+    "example_vi": "Tôi đi lên tầng hai bằng thang cuốn.",
     "tatoeba_id": null
   },
   {
@@ -795,8 +795,8 @@
     "word": "オートバイ",
     "reading": "オートバイ",
     "meaning_vi": "xe máy; xe mô tô",
-    "example_ja": null,
-    "example_vi": null,
+    "example_ja": "父[ちち]は オートバイで 会社[かいしゃ]へ 行[い]きます。",
+    "example_vi": "Bố tôi đi làm bằng xe máy.",
     "tatoeba_id": null
   },
   {
@@ -805,8 +805,8 @@
     "word": "カーテン",
     "reading": "カーテン",
     "meaning_vi": "rèm cửa",
-    "example_ja": null,
-    "example_vi": null,
+    "example_ja": "朝[あさ] カーテンを 開[あ]けます。",
+    "example_vi": "Buổi sáng tôi kéo rèm ra.",
     "tatoeba_id": null
   },
   {
@@ -855,8 +855,8 @@
     "word": "ガス",
     "reading": "ガス",
     "meaning_vi": "ga; khí đốt; khí",
-    "example_ja": null,
-    "example_vi": null,
+    "example_ja": "ガスを 止[と]めて ください。",
+    "example_vi": "Xin hãy tắt ga.",
     "tatoeba_id": null
   },
   {
@@ -865,8 +865,8 @@
     "word": "ガソリン",
     "reading": "ガソリン",
     "meaning_vi": "xăng",
-    "example_ja": null,
-    "example_vi": null,
+    "example_ja": "車[くるま]に ガソリンを 入[い]れます。",
+    "example_vi": "Tôi đổ xăng vào xe.",
     "tatoeba_id": null
   },
   {
@@ -875,8 +875,8 @@
     "word": "ガソリンスタンド",
     "reading": "ガソリンスタンド",
     "meaning_vi": "trạm xăng",
-    "example_ja": null,
-    "example_vi": null,
+    "example_ja": "ガソリンスタンドは 駅[えき]の 近[ちか]くに あります。",
+    "example_vi": "Trạm xăng ở gần ga.",
     "tatoeba_id": null
   },
   {
@@ -885,8 +885,8 @@
     "word": "ガラス",
     "reading": "ガラス",
     "meaning_vi": "kính; thủy tinh",
-    "example_ja": null,
-    "example_vi": null,
+    "example_ja": "この ガラスは とても きれいです。",
+    "example_vi": "Tấm kính này rất đẹp.",
     "tatoeba_id": null
   },
   {
@@ -955,8 +955,8 @@
     "word": "ケーキ",
     "reading": "ケーキ",
     "meaning_vi": "bánh ngọt; bánh kem",
-    "example_ja": null,
-    "example_vi": null,
+    "example_ja": "母[はは]は ケーキを 作[つく]りました。",
+    "example_vi": "Mẹ đã làm bánh kem.",
     "tatoeba_id": null
   },
   {
@@ -1005,8 +1005,8 @@
     "word": "コンサート",
     "reading": "コンサート",
     "meaning_vi": "buổi hòa nhạc",
-    "example_ja": null,
-    "example_vi": null,
+    "example_ja": "友[とも]だちと コンサートに 行[い]きます。",
+    "example_vi": "Tôi đi nghe hòa nhạc với bạn.",
     "tatoeba_id": null
   },
   {
@@ -1015,8 +1015,8 @@
     "word": "コンピュータ",
     "reading": "コンピュータ",
     "meaning_vi": "máy tính",
-    "example_ja": null,
-    "example_vi": null,
+    "example_ja": "会社[かいしゃ]で コンピュータを 使[つか]います。",
+    "example_vi": "Tôi dùng máy tính ở công ty.",
     "tatoeba_id": null
   },
   {
@@ -1025,8 +1025,8 @@
     "word": "サラダ",
     "reading": "サラダ",
     "meaning_vi": "salad",
-    "example_ja": null,
-    "example_vi": null,
+    "example_ja": "昼[ひる]ごはんに サラダを 食[た]べます。",
+    "example_vi": "Tôi ăn salad vào bữa trưa.",
     "tatoeba_id": null
   },
   {
@@ -1035,8 +1035,8 @@
     "word": "サンダル",
     "reading": "サンダル",
     "meaning_vi": "dép xăng đan",
-    "example_ja": null,
-    "example_vi": null,
+    "example_ja": "夏[なつ]は サンダルを はきます。",
+    "example_vi": "Mùa hè tôi đi dép xăng đan.",
     "tatoeba_id": null
   },
   {
@@ -1045,8 +1045,8 @@
     "word": "サンドイッチ",
     "reading": "サンドイッチ",
     "meaning_vi": "bánh sandwich",
-    "example_ja": null,
-    "example_vi": null,
+    "example_ja": "朝[あさ]ごはんに サンドイッチを 食[た]べました。",
+    "example_vi": "Tôi đã ăn bánh sandwich vào bữa sáng.",
     "tatoeba_id": null
   },
   {
@@ -1075,8 +1075,8 @@
     "word": "ジャム",
     "reading": "ジャム",
     "meaning_vi": "mứt",
-    "example_ja": null,
-    "example_vi": null,
+    "example_ja": "パンに ジャムを つけます。",
+    "example_vi": "Tôi phết mứt lên bánh mì.",
     "tatoeba_id": null
   },
   {
@@ -1085,8 +1085,8 @@
     "word": "スーツ",
     "reading": "スーツ",
     "meaning_vi": "bộ com-lê; bộ vest",
-    "example_ja": null,
-    "example_vi": null,
+    "example_ja": "父[ちち]は 毎日[まいにち] スーツを 着[き]ます。",
+    "example_vi": "Bố tôi ngày nào cũng mặc com-lê.",
     "tatoeba_id": null
   },
   {
@@ -1095,8 +1095,8 @@
     "word": "スーツケース",
     "reading": "スーツケース",
     "meaning_vi": "va li",
-    "example_ja": null,
-    "example_vi": null,
+    "example_ja": "スーツケースに 服[ふく]を 入[い]れます。",
+    "example_vi": "Tôi cho quần áo vào va li.",
     "tatoeba_id": null
   },
   {
@@ -1115,8 +1115,8 @@
     "word": "スクリーン",
     "reading": "スクリーン",
     "meaning_vi": "màn hình chiếu; màn ảnh",
-    "example_ja": null,
-    "example_vi": null,
+    "example_ja": "大[おお]きい スクリーンで 映画[えいが]を 見[み]ます。",
+    "example_vi": "Tôi xem phim trên màn ảnh lớn.",
     "tatoeba_id": null
   },
   {
@@ -1125,8 +1125,8 @@
     "word": "ステーキ",
     "reading": "ステーキ",
     "meaning_vi": "bít tết",
-    "example_ja": null,
-    "example_vi": null,
+    "example_ja": "今日[きょう]は ステーキを 食[た]べます。",
+    "example_vi": "Hôm nay tôi ăn bít tết.",
     "tatoeba_id": null
   },
   {
@@ -1135,8 +1135,8 @@
     "word": "ステレオ",
     "reading": "ステレオ",
     "meaning_vi": "dàn âm thanh stereo; âm thanh nổi",
-    "example_ja": null,
-    "example_vi": null,
+    "example_ja": "ステレオで 音楽[おんがく]を 聞[き]きます。",
+    "example_vi": "Tôi nghe nhạc bằng dàn âm thanh stereo.",
     "tatoeba_id": null
   },
   {
@@ -1205,8 +1205,8 @@
     "word": "ソフト",
     "reading": "ソフト",
     "meaning_vi": "phần mềm; mềm",
-    "example_ja": null,
-    "example_vi": null,
+    "example_ja": "この ソフトは 使[つか]いやすいです。",
+    "example_vi": "Phần mềm này dễ dùng.",
     "tatoeba_id": null
   },
   {
@@ -1215,8 +1215,8 @@
     "word": "タイプ",
     "reading": "タイプ",
     "meaning_vi": "kiểu; loại; típ người",
-    "example_ja": null,
-    "example_vi": null,
+    "example_ja": "あの タイプの 人[ひと]が すきです。",
+    "example_vi": "Tôi thích kiểu người đó.",
     "tatoeba_id": null
   },
   {
@@ -1235,8 +1235,8 @@
     "word": "チェック",
     "reading": "チェック",
     "meaning_vi": "kiểm tra; họa tiết caro; đánh dấu kiểm",
-    "example_ja": null,
-    "example_vi": null,
+    "example_ja": "名前[なまえ]を チェックして ください。",
+    "example_vi": "Xin hãy kiểm tra tên.",
     "tatoeba_id": null
   },
   {
@@ -1275,8 +1275,8 @@
     "word": "テキスト",
     "reading": "テキスト",
     "meaning_vi": "sách giáo khoa; văn bản",
-    "example_ja": null,
-    "example_vi": null,
+    "example_ja": "テキストを 読[よ]んで ください。",
+    "example_vi": "Xin hãy đọc sách giáo khoa.",
     "tatoeba_id": null
   },
   {
@@ -1295,8 +1295,8 @@
     "word": "テニス",
     "reading": "テニス",
     "meaning_vi": "quần vợt; tennis",
-    "example_ja": null,
-    "example_vi": null,
+    "example_ja": "毎週[まいしゅう] 友[とも]だちと テニスを します。",
+    "example_vi": "Tuần nào tôi cũng chơi tennis với bạn.",
     "tatoeba_id": null
   },
   {
@@ -1395,8 +1395,8 @@
     "word": "ハンドバッグ",
     "reading": "ハンドバッグ",
     "meaning_vi": "túi xách tay",
-    "example_ja": null,
-    "example_vi": null,
+    "example_ja": "母[はは]は 新[あたら]しい ハンドバッグを 買[か]いました。",
+    "example_vi": "Mẹ đã mua một chiếc túi xách tay mới.",
     "tatoeba_id": null
   },
   {
@@ -1435,8 +1435,8 @@
     "word": "パート",
     "reading": "パート",
     "meaning_vi": "việc làm bán thời gian; người làm bán thời gian",
-    "example_ja": null,
-    "example_vi": null,
+    "example_ja": "母[はは]は スーパーで パートを して います。",
+    "example_vi": "Mẹ tôi đang làm bán thời gian ở siêu thị.",
     "tatoeba_id": null
   },
   {
@@ -1445,8 +1445,8 @@
     "word": "パソコン",
     "reading": "パソコン",
     "meaning_vi": "máy tính cá nhân; máy vi tính",
-    "example_ja": null,
-    "example_vi": null,
+    "example_ja": "毎日[まいにち] パソコンを 使[つか]います。",
+    "example_vi": "Ngày nào tôi cũng dùng máy tính.",
     "tatoeba_id": null
   },
   {
@@ -1465,8 +1465,8 @@
     "word": "ビル",
     "reading": "ビル",
     "meaning_vi": "tòa nhà cao tầng",
-    "example_ja": null,
-    "example_vi": null,
+    "example_ja": "あの 高[たか]い ビルは 会社[かいしゃ]です。",
+    "example_vi": "Tòa nhà cao kia là công ty.",
     "tatoeba_id": null
   },
   {
@@ -1475,8 +1475,8 @@
     "word": "ピアノ",
     "reading": "ピアノ",
     "meaning_vi": "đàn piano",
-    "example_ja": null,
-    "example_vi": null,
+    "example_ja": "姉[あね]は ピアノが 上手[じょうず]です。",
+    "example_vi": "Chị gái tôi chơi piano giỏi.",
     "tatoeba_id": null
   },
   {
@@ -1485,8 +1485,8 @@
     "word": "ファックス",
     "reading": "ファックス",
     "meaning_vi": "fax",
-    "example_ja": null,
-    "example_vi": null,
+    "example_ja": "会社[かいしゃ]に ファックスを 送[おく]ります。",
+    "example_vi": "Tôi gửi fax đến công ty.",
     "tatoeba_id": null
   },
   {
@@ -1525,8 +1525,8 @@
     "word": "プレゼント",
     "reading": "プレゼント",
     "meaning_vi": "quà; tặng quà",
-    "example_ja": null,
-    "example_vi": null,
+    "example_ja": "友[とも]だちに プレゼントを 買[か]いました。",
+    "example_vi": "Tôi đã mua quà cho bạn.",
     "tatoeba_id": null
   },
   {
@@ -1545,8 +1545,8 @@
     "word": "ベル",
     "reading": "ベル",
     "meaning_vi": "chuông",
-    "example_ja": null,
-    "example_vi": null,
+    "example_ja": "電話[でんわ]の ベルが 聞[き]こえます。",
+    "example_vi": "Nghe thấy tiếng chuông điện thoại.",
     "tatoeba_id": null
   },
   {
@@ -1695,8 +1695,8 @@
     "word": "レジ",
     "reading": "レジ",
     "meaning_vi": "quầy thu ngân; máy tính tiền",
-    "example_ja": null,
-    "example_vi": null,
+    "example_ja": "レジで お金[かね]を はらいます。",
+    "example_vi": "Tôi trả tiền ở quầy thu ngân.",
     "tatoeba_id": null
   },
   {
@@ -1715,8 +1715,8 @@
     "word": "レポート",
     "reading": "レポート",
     "meaning_vi": "báo cáo; bài báo cáo",
-    "example_ja": null,
-    "example_vi": null,
+    "example_ja": "明日[あした]までに レポートを 書[か]きます。",
+    "example_vi": "Tôi sẽ viết bài báo cáo trước ngày mai.",
     "tatoeba_id": null
   },
   {
@@ -1725,8 +1725,8 @@
     "word": "ワープロ",
     "reading": "ワープロ",
     "meaning_vi": "máy xử lý văn bản",
-    "example_ja": null,
-    "example_vi": null,
+    "example_ja": "父[ちち]は ワープロで 手紙[てがみ]を 書[か]きます。",
+    "example_vi": "Bố tôi viết thư bằng máy xử lý văn bản.",
     "tatoeba_id": null
   },
   {
@@ -1745,8 +1745,8 @@
     "word": "アメリカ",
     "reading": "アメリカ",
     "meaning_vi": "Mỹ; nước Mỹ",
-    "example_ja": null,
-    "example_vi": null,
+    "example_ja": "友[とも]だちは アメリカから 来[き]ました。",
+    "example_vi": "Bạn tôi đã đến từ nước Mỹ.",
     "tatoeba_id": null
   },
   {
@@ -1755,8 +1755,8 @@
     "word": "あいさつ",
     "reading": "あいさつ",
     "meaning_vi": "chào hỏi; lời chào; bài phát biểu ngắn",
-    "example_ja": null,
-    "example_vi": null,
+    "example_ja": "朝[あさ]は 先生[せんせい]に あいさつを します。",
+    "example_vi": "Buổi sáng tôi chào thầy giáo.",
     "tatoeba_id": null
   },
   {
@@ -1795,8 +1795,8 @@
     "word": "安心",
     "reading": "あんしん",
     "meaning_vi": "yên tâm; an tâm",
-    "example_ja": null,
-    "example_vi": null,
+    "example_ja": "母[はは]の 話[はなし]を 聞[き]いて 安心[あんしん]しました。",
+    "example_vi": "Nghe mẹ nói xong tôi đã yên tâm.",
     "tatoeba_id": null
   },
   {
@@ -1805,8 +1805,8 @@
     "word": "安全",
     "reading": "あんぜん",
     "meaning_vi": "an toàn",
-    "example_ja": null,
-    "example_vi": null,
+    "example_ja": "この 道[みち]は 安全[あんぜん]です。",
+    "example_vi": "Con đường này an toàn.",
     "tatoeba_id": null
   },
   {
@@ -1825,8 +1825,8 @@
     "word": "案内",
     "reading": "あんない",
     "meaning_vi": "hướng dẫn; dẫn đường; thông báo",
-    "example_ja": null,
-    "example_vi": null,
+    "example_ja": "友[とも]だちを 学校[がっこう]に 案内[あんない]します。",
+    "example_vi": "Tôi dẫn bạn đi tham quan trường.",
     "tatoeba_id": null
   },
   {
@@ -1835,8 +1835,8 @@
     "word": "以下",
     "reading": "いか",
     "meaning_vi": "từ … trở xuống; không quá; sau đây",
-    "example_ja": null,
-    "example_vi": null,
+    "example_ja": "子[こ]どもは 十[じゅっ]さい 以下[いか]です。",
+    "example_vi": "Trẻ em là từ 10 tuổi trở xuống.",
     "tatoeba_id": null
   },
   {
@@ -1845,8 +1845,8 @@
     "word": "以外",
     "reading": "いがい",
     "meaning_vi": "ngoài ra; ngoại trừ",
-    "example_ja": null,
-    "example_vi": null,
+    "example_ja": "日曜日[にちようび]以外[いがい]は 学校[がっこう]に 行[い]きます。",
+    "example_vi": "Ngoài chủ nhật ra tôi đều đi học.",
     "tatoeba_id": null
   },
   {
@@ -1855,8 +1855,8 @@
     "word": "以上",
     "reading": "いじょう",
     "meaning_vi": "từ … trở lên; hơn; những điều nêu trên",
-    "example_ja": null,
-    "example_vi": null,
+    "example_ja": "百円[ひゃくえん] 以上[いじょう]の 本[ほん]を 買[か]います。",
+    "example_vi": "Tôi mua sách từ 100 yên trở lên.",
     "tatoeba_id": null
   },
   {
@@ -1865,8 +1865,8 @@
     "word": "以内",
     "reading": "いない",
     "meaning_vi": "trong vòng; trong phạm vi",
-    "example_ja": null,
-    "example_vi": null,
+    "example_ja": "駅[えき]から 学校[がっこう]まで 一[いち]キロ 以内[いない]です。",
+    "example_vi": "Từ ga đến trường trong vòng 1 km.",
     "tatoeba_id": null
   },
   {
@@ -1875,8 +1875,8 @@
     "word": "意見",
     "reading": "いけん",
     "meaning_vi": "ý kiến; lời khuyên răn",
-    "example_ja": null,
-    "example_vi": null,
+    "example_ja": "先生[せんせい]に 私[わたし]の 意見[いけん]を 話[はな]します。",
+    "example_vi": "Tôi nói ý kiến của mình với thầy giáo.",
     "tatoeba_id": null
   },
   {
@@ -1915,8 +1915,8 @@
     "word": "為",
     "reading": "ため",
     "meaning_vi": "để; vì (mục đích); do (lý do); lợi ích",
-    "example_ja": null,
-    "example_vi": null,
+    "example_ja": "家族[かぞく]の 為[ため]に はたらきます。",
+    "example_vi": "Tôi làm việc vì gia đình.",
     "tatoeba_id": null
   },
   {
@@ -1925,8 +1925,8 @@
     "word": "なさる",
     "reading": "なさる",
     "meaning_vi": "làm (kính ngữ)",
-    "example_ja": null,
-    "example_vi": null,
+    "example_ja": "先生[せんせい]は 毎日[まいにち] 何[なに]を なさいますか？",
+    "example_vi": "Hằng ngày thầy làm gì ạ?",
     "tatoeba_id": null
   },
   {
@@ -1945,8 +1945,8 @@
     "word": "移る",
     "reading": "うつる",
     "meaning_vi": "chuyển (đến nơi khác); dọn đi; lây",
-    "example_ja": null,
-    "example_vi": null,
+    "example_ja": "来月[らいげつ] 新[あたら]しい 家[いえ]に 移[うつ]ります。",
+    "example_vi": "Tháng sau tôi chuyển sang nhà mới.",
     "tatoeba_id": null
   },
   {
@@ -1965,8 +1965,8 @@
     "word": "医学",
     "reading": "いがく",
     "meaning_vi": "y học",
-    "example_ja": null,
-    "example_vi": null,
+    "example_ja": "兄[あに]は 大学[だいがく]で 医学[いがく]を 勉強[べんきょう]して います。",
+    "example_vi": "Anh trai tôi đang học y ở đại học.",
     "tatoeba_id": null
   },
   {
@@ -1985,8 +1985,8 @@
     "word": "育てる",
     "reading": "そだてる",
     "meaning_vi": "nuôi; nuôi dạy; đào tạo",
-    "example_ja": null,
-    "example_vi": null,
+    "example_ja": "父[ちち]と 母[はは]は 私[わたし]を 育[そだ]てました。",
+    "example_vi": "Bố mẹ đã nuôi dạy tôi.",
     "tatoeba_id": null
   },
   {
@@ -2045,8 +2045,8 @@
     "word": "一生懸命",
     "reading": "いっしょうけんめい",
     "meaning_vi": "hết sức; chăm chỉ; hết mình",
-    "example_ja": null,
-    "example_vi": null,
+    "example_ja": "一生懸命[いっしょうけんめい] 勉強[べんきょう]します。",
+    "example_vi": "Tôi học hết sức chăm chỉ.",
     "tatoeba_id": null
   },
   {
@@ -2055,8 +2055,8 @@
     "word": "いっぱい",
     "reading": "いっぱい",
     "meaning_vi": "đầy; nhiều; một cốc (chén)",
-    "example_ja": null,
-    "example_vi": null,
+    "example_ja": "水[みず]が コップに いっぱい 入[はい]って います。",
+    "example_vi": "Trong cốc đầy nước.",
     "tatoeba_id": null
   },
   {
@@ -2085,8 +2085,8 @@
     "word": "引っ越す",
     "reading": "ひっこす",
     "meaning_vi": "chuyển nhà",
-    "example_ja": null,
-    "example_vi": null,
+    "example_ja": "来月[らいげつ] 東京[とうきょう]に 引[ひ]っ越[こ]します。",
+    "example_vi": "Tháng sau tôi chuyển nhà đến Tokyo.",
     "tatoeba_id": null
   },
   {
@@ -2125,8 +2125,8 @@
     "word": "嘘",
     "reading": "うそ",
     "meaning_vi": "lời nói dối; điều sai sự thật",
-    "example_ja": null,
-    "example_vi": null,
+    "example_ja": "嘘[うそ]を 言[い]っては いけません。",
+    "example_vi": "Không được nói dối.",
     "tatoeba_id": null
   },
   {
@@ -2135,8 +2135,8 @@
     "word": "運ぶ",
     "reading": "はこぶ",
     "meaning_vi": "mang; vận chuyển; (công việc) tiến triển",
-    "example_ja": null,
-    "example_vi": null,
+    "example_ja": "重[おも]い 本[ほん]を 運[はこ]びます。",
+    "example_vi": "Tôi mang những cuốn sách nặng.",
     "tatoeba_id": null
   },
   {
@@ -2145,8 +2145,8 @@
     "word": "運転",
     "reading": "うんてん",
     "meaning_vi": "lái (xe); vận hành",
-    "example_ja": null,
-    "example_vi": null,
+    "example_ja": "父[ちち]は 車[くるま]を 運転[うんてん]します。",
+    "example_vi": "Bố tôi lái xe.",
     "tatoeba_id": null
   },
   {
@@ -2155,8 +2155,8 @@
     "word": "運転手",
     "reading": "うんてんしゅ",
     "meaning_vi": "tài xế",
-    "example_ja": null,
-    "example_vi": null,
+    "example_ja": "タクシーの 運転手[うんてんしゅ]に 道[みち]を 聞[き]きました。",
+    "example_vi": "Tôi đã hỏi đường tài xế taxi.",
     "tatoeba_id": null
   },
   {
@@ -2165,8 +2165,8 @@
     "word": "運動",
     "reading": "うんどう",
     "meaning_vi": "vận động; tập thể dục; phong trào",
-    "example_ja": null,
-    "example_vi": null,
+    "example_ja": "毎朝[まいあさ] 運動[うんどう]を します。",
+    "example_vi": "Mỗi sáng tôi tập thể dục.",
     "tatoeba_id": null
   },
   {
@@ -2175,8 +2175,8 @@
     "word": "雲",
     "reading": "くも",
     "meaning_vi": "mây",
-    "example_ja": null,
-    "example_vi": null,
+    "example_ja": "空[そら]に 白[しろ]い 雲[くも]が あります。",
+    "example_vi": "Trên trời có đám mây trắng.",
     "tatoeba_id": null
   },
   {
@@ -2245,8 +2245,8 @@
     "word": "遠く",
     "reading": "とおく",
     "meaning_vi": "nơi xa; xa xôi; từ xa",
-    "example_ja": null,
-    "example_vi": null,
+    "example_ja": "遠[とお]くに 山[やま]が 見[み]えます。",
+    "example_vi": "Từ xa có thể thấy núi.",
     "tatoeba_id": null
   },
   {
@@ -2255,8 +2255,8 @@
     "word": "遠慮",
     "reading": "えんりょ",
     "meaning_vi": "giữ ý; khách sáo; kiềm chế (không làm)",
-    "example_ja": null,
-    "example_vi": null,
+    "example_ja": "ここでは 遠慮[えんりょ]しないで ください。",
+    "example_vi": "Ở đây xin đừng khách sáo.",
     "tatoeba_id": null
   },
   {
@@ -2285,8 +2285,8 @@
     "word": "汚れる",
     "reading": "よごれる",
     "meaning_vi": "bị bẩn; dơ",
-    "example_ja": null,
-    "example_vi": null,
+    "example_ja": "白[しろ]い シャツが 汚[よご]れました。",
+    "example_vi": "Chiếc áo sơ mi trắng đã bị bẩn.",
     "tatoeba_id": null
   },
   {
@@ -2335,8 +2335,8 @@
     "word": "億",
     "reading": "おく",
     "meaning_vi": "trăm triệu",
-    "example_ja": null,
-    "example_vi": null,
+    "example_ja": "一億円[いちおくえん]は 大[おお]きい お金[かね]です。",
+    "example_vi": "Một trăm triệu yên là số tiền lớn.",
     "tatoeba_id": null
   },
   {
@@ -2345,8 +2345,8 @@
     "word": "屋上",
     "reading": "おくじょう",
     "meaning_vi": "sân thượng; mái nhà",
-    "example_ja": null,
-    "example_vi": null,
+    "example_ja": "ビルの 屋上[おくじょう]に 行[い]きます。",
+    "example_vi": "Tôi lên sân thượng của tòa nhà.",
     "tatoeba_id": null
   },
   {
@@ -2385,8 +2385,8 @@
     "word": "下がる",
     "reading": "さがる",
     "meaning_vi": "đi xuống; (giá) giảm; lùi lại",
-    "example_ja": null,
-    "example_vi": null,
+    "example_ja": "ねだんが 下[さ]がりました。",
+    "example_vi": "Giá đã giảm xuống.",
     "tatoeba_id": null
   },
   {
@@ -2395,8 +2395,8 @@
     "word": "下げる",
     "reading": "さげる",
     "meaning_vi": "hạ xuống; giảm; treo (tha động từ)",
-    "example_ja": null,
-    "example_vi": null,
+    "example_ja": "先生[せんせい]に あたまを 下[さ]げました。",
+    "example_vi": "Tôi cúi đầu chào thầy giáo.",
     "tatoeba_id": null
   },
   {
@@ -2415,8 +2415,8 @@
     "word": "くださる",
     "reading": "くださる",
     "meaning_vi": "cho (kính ngữ); (ai đó) làm giúp",
-    "example_ja": null,
-    "example_vi": null,
+    "example_ja": "先生[せんせい]が 本[ほん]を くださいました。",
+    "example_vi": "Thầy giáo đã cho tôi cuốn sách.",
     "tatoeba_id": null
   },
   {
@@ -2435,8 +2435,8 @@
     "word": "下宿",
     "reading": "げしゅく",
     "meaning_vi": "nhà trọ; ở trọ",
-    "example_ja": null,
-    "example_vi": null,
+    "example_ja": "学生[がくせい]は 下宿[げしゅく]に 住[す]んで います。",
+    "example_vi": "Sinh viên đang ở trọ.",
     "tatoeba_id": null
   },
   {
@@ -2445,8 +2445,8 @@
     "word": "下着",
     "reading": "したぎ",
     "meaning_vi": "đồ lót",
-    "example_ja": null,
-    "example_vi": null,
+    "example_ja": "新[あたら]しい 下着[したぎ]を 買[か]いました。",
+    "example_vi": "Tôi đã mua đồ lót mới.",
     "tatoeba_id": null
   },
   {
@@ -2505,8 +2505,8 @@
     "word": "おかしい",
     "reading": "おかしい",
     "meaning_vi": "buồn cười; lạ; kỳ quặc",
-    "example_ja": null,
-    "example_vi": null,
+    "example_ja": "この 話[はなし]は とても おかしいです。",
+    "example_vi": "Câu chuyện này rất buồn cười.",
     "tatoeba_id": null
   },
   {
@@ -2565,8 +2565,8 @@
     "word": "家内",
     "reading": "かない",
     "meaning_vi": "vợ (của tôi); trong nhà",
-    "example_ja": null,
-    "example_vi": null,
+    "example_ja": "家内[かない]は 今[いま] 買[か]い物[もの]に 行[い]って います。",
+    "example_vi": "Vợ tôi bây giờ đang đi mua sắm.",
     "tatoeba_id": null
   },
   {
@@ -2575,8 +2575,8 @@
     "word": "科学",
     "reading": "かがく",
     "meaning_vi": "khoa học",
-    "example_ja": null,
-    "example_vi": null,
+    "example_ja": "科学[かがく]の 本[ほん]を 読[よ]みます。",
+    "example_vi": "Tôi đọc sách khoa học.",
     "tatoeba_id": null
   },
   {
@@ -2605,8 +2605,8 @@
     "word": "火",
     "reading": "ひ",
     "meaning_vi": "lửa",
-    "example_ja": null,
-    "example_vi": null,
+    "example_ja": "火[ひ]に 気[き]を つけて ください。",
+    "example_vi": "Xin hãy cẩn thận với lửa.",
     "tatoeba_id": null
   },
   {
@@ -2615,8 +2615,8 @@
     "word": "火事",
     "reading": "かじ",
     "meaning_vi": "hỏa hoạn; đám cháy",
-    "example_ja": null,
-    "example_vi": null,
+    "example_ja": "駅[えき]の 近[ちか]くで 火事[かじ]が ありました。",
+    "example_vi": "Đã có hỏa hoạn ở gần ga.",
     "tatoeba_id": null
   },
   {
@@ -2645,8 +2645,8 @@
     "word": "花見",
     "reading": "はなみ",
     "meaning_vi": "ngắm hoa (anh đào)",
-    "example_ja": null,
-    "example_vi": null,
+    "example_ja": "春[はる]に 友[とも]だちと 花見[はなみ]を します。",
+    "example_vi": "Mùa xuân tôi đi ngắm hoa với bạn.",
     "tatoeba_id": null
   },
   {
@@ -2665,8 +2665,8 @@
     "word": "いじめる",
     "reading": "いじめる",
     "meaning_vi": "bắt nạt; trêu chọc; hành hạ",
-    "example_ja": null,
-    "example_vi": null,
+    "example_ja": "犬[いぬ]を いじめては いけません。",
+    "example_vi": "Không được bắt nạt con chó.",
     "tatoeba_id": null
   },
   {
@@ -2685,8 +2685,8 @@
     "word": "課長",
     "reading": "かちょう",
     "meaning_vi": "trưởng phòng",
-    "example_ja": null,
-    "example_vi": null,
+    "example_ja": "父[ちち]は 会社[かいしゃ]の 課長[かちょう]です。",
+    "example_vi": "Bố tôi là trưởng phòng của công ty.",
     "tatoeba_id": null
   },
   {
@@ -2695,8 +2695,8 @@
     "word": "過ぎる",
     "reading": "すぎる",
     "meaning_vi": "đi qua; trôi qua (thời gian); quá (mức)",
-    "example_ja": null,
-    "example_vi": null,
+    "example_ja": "十時[じゅうじ]を 過[す]ぎました。",
+    "example_vi": "Đã quá 10 giờ rồi.",
     "tatoeba_id": null
   },
   {
@@ -2715,8 +2715,8 @@
     "word": "会議",
     "reading": "かいぎ",
     "meaning_vi": "cuộc họp; hội nghị",
-    "example_ja": null,
-    "example_vi": null,
+    "example_ja": "午後[ごご]三時[さんじ]に 会議[かいぎ]が あります。",
+    "example_vi": "Ba giờ chiều có cuộc họp.",
     "tatoeba_id": null
   },
   {
@@ -2725,8 +2725,8 @@
     "word": "会議室",
     "reading": "かいぎしつ",
     "meaning_vi": "phòng họp",
-    "example_ja": null,
-    "example_vi": null,
+    "example_ja": "会議室[かいぎしつ]は 三[さん]かいです。",
+    "example_vi": "Phòng họp ở tầng ba.",
     "tatoeba_id": null
   },
   {
@@ -2745,8 +2745,8 @@
     "word": "会場",
     "reading": "かいじょう",
     "meaning_vi": "hội trường; địa điểm tổ chức",
-    "example_ja": null,
-    "example_vi": null,
+    "example_ja": "会場[かいじょう]は 駅[えき]の 近[ちか]くです。",
+    "example_vi": "Hội trường ở gần ga.",
     "tatoeba_id": null
   },
   {
@@ -2755,8 +2755,8 @@
     "word": "会話",
     "reading": "かいわ",
     "meaning_vi": "hội thoại; trò chuyện",
-    "example_ja": null,
-    "example_vi": null,
+    "example_ja": "日本語[にほんご]の 会話[かいわ]は おもしろいです。",
+    "example_vi": "Hội thoại tiếng Nhật rất thú vị.",
     "tatoeba_id": null
   },
   {
@@ -2765,8 +2765,8 @@
     "word": "壊す",
     "reading": "こわす",
     "meaning_vi": "làm hỏng; đập vỡ; phá (tha động từ)",
-    "example_ja": null,
-    "example_vi": null,
+    "example_ja": "おもちゃを 壊[こわ]して しまいました。",
+    "example_vi": "Tôi đã làm hỏng đồ chơi mất rồi.",
     "tatoeba_id": null
   },
   {
@@ -2775,8 +2775,8 @@
     "word": "壊れる",
     "reading": "こわれる",
     "meaning_vi": "(bị) hỏng; (bị) vỡ (tự động từ)",
-    "example_ja": null,
-    "example_vi": null,
+    "example_ja": "電話[でんわ]が 壊[こわ]れました。",
+    "example_vi": "Điện thoại bị hỏng rồi.",
     "tatoeba_id": null
   },
   {
@@ -2785,8 +2785,8 @@
     "word": "けが",
     "reading": "けが",
     "meaning_vi": "vết thương; bị thương",
-    "example_ja": null,
-    "example_vi": null,
+    "example_ja": "足[あし]に けがを しました。",
+    "example_vi": "Tôi bị thương ở chân.",
     "tatoeba_id": null
   },
   {
@@ -2805,8 +2805,8 @@
     "word": "海岸",
     "reading": "かいがん",
     "meaning_vi": "bờ biển",
-    "example_ja": null,
-    "example_vi": null,
+    "example_ja": "夏[なつ]に 海岸[かいがん]を 歩[ある]きます。",
+    "example_vi": "Mùa hè tôi đi dạo bờ biển.",
     "tatoeba_id": null
   },
   {
@@ -2855,8 +2855,8 @@
     "word": "開く",
     "reading": "ひらく",
     "meaning_vi": "mở; nở (hoa); khai mạc",
-    "example_ja": null,
-    "example_vi": null,
+    "example_ja": "店[みせ]は 九時[くじ]に 開[ひら]きます。",
+    "example_vi": "Cửa hàng mở lúc 9 giờ.",
     "tatoeba_id": null
   },
   {
@@ -2975,8 +2975,8 @@
     "word": "楽しみ",
     "reading": "たのしみ",
     "meaning_vi": "niềm vui; sự mong chờ; thú vui",
-    "example_ja": null,
-    "example_vi": null,
+    "example_ja": "日曜日[にちようび]が 楽[たの]しみです。",
+    "example_vi": "Tôi mong chờ đến chủ nhật.",
     "tatoeba_id": null
   },
   {
@@ -2985,8 +2985,8 @@
     "word": "楽しむ",
     "reading": "たのしむ",
     "meaning_vi": "thưởng thức; vui thích; mong đợi",
-    "example_ja": null,
-    "example_vi": null,
+    "example_ja": "友[とも]だちと 旅行[りょこう]を 楽[たの]しみました。",
+    "example_vi": "Tôi đã vui chơi chuyến du lịch cùng bạn.",
     "tatoeba_id": null
   },
   {
@@ -3015,8 +3015,8 @@
     "word": "割れる",
     "reading": "われる",
     "meaning_vi": "vỡ; nứt; (ý kiến) chia rẽ",
-    "example_ja": null,
-    "example_vi": null,
+    "example_ja": "コップが 割[わ]れました。",
+    "example_vi": "Cái cốc đã vỡ.",
     "tatoeba_id": null
   },
   {
@@ -3025,8 +3025,8 @@
     "word": "滑る",
     "reading": "すべる",
     "meaning_vi": "trượt; lướt; trơn",
-    "example_ja": null,
-    "example_vi": null,
+    "example_ja": "雨[あめ]で 道[みち]が 滑[すべ]ります。",
+    "example_vi": "Vì mưa nên đường trơn.",
     "tatoeba_id": null
   },
   {
@@ -3045,8 +3045,8 @@
     "word": "噛む",
     "reading": "かむ",
     "meaning_vi": "cắn; nhai",
-    "example_ja": null,
-    "example_vi": null,
+    "example_ja": "犬[いぬ]が 手[て]を 噛[か]みました。",
+    "example_vi": "Con chó đã cắn vào tay tôi.",
     "tatoeba_id": null
   },
   {
@@ -3055,8 +3055,8 @@
     "word": "乾く",
     "reading": "かわく",
     "meaning_vi": "khô; khô ráo",
-    "example_ja": null,
-    "example_vi": null,
+    "example_ja": "服[ふく]が もう 乾[かわ]きました。",
+    "example_vi": "Quần áo đã khô rồi.",
     "tatoeba_id": null
   },
   {
@@ -3075,8 +3075,8 @@
     "word": "慣れる",
     "reading": "なれる",
     "meaning_vi": "quen; quen với",
-    "example_ja": null,
-    "example_vi": null,
+    "example_ja": "新[あたら]しい 学校[がっこう]に 慣[な]れました。",
+    "example_vi": "Tôi đã quen với trường mới.",
     "tatoeba_id": null
   },
   {
@@ -3105,8 +3105,8 @@
     "word": "看護婦",
     "reading": "かんごふ",
     "meaning_vi": "nữ y tá",
-    "example_ja": null,
-    "example_vi": null,
+    "example_ja": "姉[あね]は 病院[びょういん]の 看護婦[かんごふ]です。",
+    "example_vi": "Chị gái tôi là y tá của bệnh viện.",
     "tatoeba_id": null
   },
   {
@@ -3115,8 +3115,8 @@
     "word": "簡単",
     "reading": "かんたん",
     "meaning_vi": "đơn giản; dễ; ngắn gọn",
-    "example_ja": null,
-    "example_vi": null,
+    "example_ja": "この 問題[もんだい]は 簡単[かんたん]です。",
+    "example_vi": "Bài toán này đơn giản.",
     "tatoeba_id": null
   },
   {
@@ -3125,8 +3125,8 @@
     "word": "間",
     "reading": "あいだ",
     "meaning_vi": "khoảng giữa; trong lúc; khoảng cách",
-    "example_ja": null,
-    "example_vi": null,
+    "example_ja": "私[わたし]が 勉強[べんきょう]して いる 間[あいだ]、 母[はは]は 料理[りょうり]を 作[つく]りました。",
+    "example_vi": "Trong lúc tôi học, mẹ đã nấu ăn.",
     "tatoeba_id": null
   },
   {
@@ -3135,8 +3135,8 @@
     "word": "間に合う",
     "reading": "まにあう",
     "meaning_vi": "kịp; đủ dùng",
-    "example_ja": null,
-    "example_vi": null,
+    "example_ja": "走[はし]って、 電車[でんしゃ]に 間[ま]に合[あ]いました。",
+    "example_vi": "Tôi chạy nên đã kịp chuyến tàu.",
     "tatoeba_id": null
   },
   {
@@ -3145,8 +3145,8 @@
     "word": "間違える",
     "reading": "まちがえる",
     "meaning_vi": "nhầm; làm sai; nhầm lẫn",
-    "example_ja": null,
-    "example_vi": null,
+    "example_ja": "名前[なまえ]を 間違[まちが]えました。",
+    "example_vi": "Tôi đã nhầm tên.",
     "tatoeba_id": null
   },
   {
@@ -3155,8 +3155,8 @@
     "word": "関係",
     "reading": "かんけい",
     "meaning_vi": "quan hệ; liên quan; mối liên hệ",
-    "example_ja": null,
-    "example_vi": null,
+    "example_ja": "私[わたし]は その 事[こと]に 関係[かんけい]が ありません。",
+    "example_vi": "Tôi không liên quan đến chuyện đó.",
     "tatoeba_id": null
   },
   {
@@ -3165,8 +3165,8 @@
     "word": "おもちゃ",
     "reading": "おもちゃ",
     "meaning_vi": "đồ chơi",
-    "example_ja": null,
-    "example_vi": null,
+    "example_ja": "弟[おとうと]は おもちゃを 持[も]って います。",
+    "example_vi": "Em trai tôi đang cầm đồ chơi.",
     "tatoeba_id": null
   },
   {
@@ -3185,8 +3185,8 @@
     "word": "危険",
     "reading": "きけん",
     "meaning_vi": "nguy hiểm",
-    "example_ja": null,
-    "example_vi": null,
+    "example_ja": "ここは 危険[きけん]です。",
+    "example_vi": "Ở đây nguy hiểm.",
     "tatoeba_id": null
   },
   {
@@ -3195,8 +3195,8 @@
     "word": "喜ぶ",
     "reading": "よろこぶ",
     "meaning_vi": "vui mừng; mừng",
-    "example_ja": null,
-    "example_vi": null,
+    "example_ja": "母[はは]は プレゼントを 喜[よろこ]びました。",
+    "example_vi": "Mẹ đã vui mừng với món quà.",
     "tatoeba_id": null
   },
   {
@@ -3205,8 +3205,8 @@
     "word": "うれしい",
     "reading": "うれしい",
     "meaning_vi": "vui; vui mừng",
-    "example_ja": null,
-    "example_vi": null,
+    "example_ja": "友[とも]だちに 会[あ]えて うれしいです。",
+    "example_vi": "Gặp được bạn tôi rất vui.",
     "tatoeba_id": null
   },
   {
@@ -3215,8 +3215,8 @@
     "word": "寄る",
     "reading": "よる",
     "meaning_vi": "ghé qua; lại gần; tụ tập",
-    "example_ja": null,
-    "example_vi": null,
+    "example_ja": "帰[かえ]りに 店[みせ]に 寄[よ]ります。",
+    "example_vi": "Trên đường về tôi ghé qua cửa hàng.",
     "tatoeba_id": null
   },
   {
@@ -3255,8 +3255,8 @@
     "word": "機会",
     "reading": "きかい",
     "meaning_vi": "cơ hội; dịp",
-    "example_ja": null,
-    "example_vi": null,
+    "example_ja": "日本[にほん]に 行[い]く 機会[きかい]が ありました。",
+    "example_vi": "Tôi đã có cơ hội đi Nhật Bản.",
     "tatoeba_id": null
   },
   {
@@ -3265,8 +3265,8 @@
     "word": "帰り",
     "reading": "かえり",
     "meaning_vi": "sự trở về; lúc về",
-    "example_ja": null,
-    "example_vi": null,
+    "example_ja": "学校[がっこう]の 帰[かえ]りに 本[ほん]を 買[か]いました。",
+    "example_vi": "Trên đường từ trường về tôi đã mua sách.",
     "tatoeba_id": null
   },
   {
@@ -3285,8 +3285,8 @@
     "word": "気",
     "reading": "き",
     "meaning_vi": "tâm trí; tinh thần; ý định",
-    "example_ja": null,
-    "example_vi": null,
+    "example_ja": "気[き]を つけて ください。",
+    "example_vi": "Xin hãy cẩn thận.",
     "tatoeba_id": null
   },
   {
@@ -3295,8 +3295,8 @@
     "word": "気分",
     "reading": "きぶん",
     "meaning_vi": "tâm trạng; cảm giác",
-    "example_ja": null,
-    "example_vi": null,
+    "example_ja": "今日[きょう]は 気分[きぶん]が いいです。",
+    "example_vi": "Hôm nay tâm trạng tôi tốt.",
     "tatoeba_id": null
   },
   {
@@ -3305,8 +3305,8 @@
     "word": "汽車",
     "reading": "きしゃ",
     "meaning_vi": "tàu hỏa; tàu hơi nước",
-    "example_ja": null,
-    "example_vi": null,
+    "example_ja": "汽車[きしゃ]で 北[きた]の 町[まち]へ 行[い]きました。",
+    "example_vi": "Tôi đã đi đến thị trấn phía bắc bằng tàu hỏa.",
     "tatoeba_id": null
   },
   {
@@ -3315,8 +3315,8 @@
     "word": "祈る",
     "reading": "いのる",
     "meaning_vi": "cầu nguyện; mong ước",
-    "example_ja": null,
-    "example_vi": null,
+    "example_ja": "毎朝[まいあさ] 家族[かぞく]の 元気[げんき]を 祈[いの]ります。",
+    "example_vi": "Mỗi sáng tôi cầu mong gia đình khỏe mạnh.",
     "tatoeba_id": null
   },
   {
@@ -3325,8 +3325,8 @@
     "word": "季節",
     "reading": "きせつ",
     "meaning_vi": "mùa; mùa trong năm",
-    "example_ja": null,
-    "example_vi": null,
+    "example_ja": "日本[にほん]には 四[よっ]つの 季節[きせつ]が あります。",
+    "example_vi": "Nhật Bản có bốn mùa.",
     "tatoeba_id": null
   },
   {
@@ -3335,8 +3335,8 @@
     "word": "規則",
     "reading": "きそく",
     "meaning_vi": "quy tắc; quy định",
-    "example_ja": null,
-    "example_vi": null,
+    "example_ja": "学校[がっこう]の 規則[きそく]を 読[よ]みました。",
+    "example_vi": "Tôi đã đọc quy tắc của trường.",
     "tatoeba_id": null
   },
   {
@@ -3365,8 +3365,8 @@
     "word": "起こす",
     "reading": "おこす",
     "meaning_vi": "đánh thức; dựng dậy; gây ra",
-    "example_ja": null,
-    "example_vi": null,
+    "example_ja": "毎朝[まいあさ] 母[はは]が 私[わたし]を 起[お]こします。",
+    "example_vi": "Mỗi sáng mẹ đánh thức tôi dậy.",
     "tatoeba_id": null
   },
   {
@@ -3375,8 +3375,8 @@
     "word": "よろしい",
     "reading": "よろしい",
     "meaning_vi": "được; tốt; được thôi (lịch sự)",
-    "example_ja": null,
-    "example_vi": null,
+    "example_ja": "もう 帰[かえ]っても よろしいですか？",
+    "example_vi": "Tôi về được chưa ạ?",
     "tatoeba_id": null
   },
   {
@@ -3385,8 +3385,8 @@
     "word": "技術",
     "reading": "ぎじゅつ",
     "meaning_vi": "kỹ thuật; công nghệ",
-    "example_ja": null,
-    "example_vi": null,
+    "example_ja": "日本[にほん]の 技術[ぎじゅつ]は すごいです。",
+    "example_vi": "Kỹ thuật của Nhật Bản thật tuyệt vời.",
     "tatoeba_id": null
   },
   {
@@ -3395,8 +3395,8 @@
     "word": "びっくり",
     "reading": "びっくり",
     "meaning_vi": "ngạc nhiên; giật mình; hết hồn",
-    "example_ja": null,
-    "example_vi": null,
+    "example_ja": "大[おお]きい 音[おと]に びっくりしました。",
+    "example_vi": "Tôi giật mình vì tiếng động lớn.",
     "tatoeba_id": null
   },
   {
@@ -3415,8 +3415,8 @@
     "word": "客",
     "reading": "きゃく",
     "meaning_vi": "khách; khách hàng",
-    "example_ja": null,
-    "example_vi": null,
+    "example_ja": "店[みせ]に 客[きゃく]が 来[き]ました。",
+    "example_vi": "Khách đã đến cửa hàng.",
     "tatoeba_id": null
   },
   {
@@ -3425,8 +3425,8 @@
     "word": "久しぶり",
     "reading": "ひさしぶり",
     "meaning_vi": "lâu rồi mới; lâu ngày không gặp",
-    "example_ja": null,
-    "example_vi": null,
+    "example_ja": "友[とも]だちに 久[ひさ]しぶりに 会[あ]いました。",
+    "example_vi": "Lâu rồi tôi mới gặp lại bạn.",
     "tatoeba_id": null
   },
   {
@@ -3465,8 +3465,8 @@
     "word": "急",
     "reading": "きゅう",
     "meaning_vi": "đột ngột; gấp; dốc",
-    "example_ja": null,
-    "example_vi": null,
+    "example_ja": "電車[でんしゃ]が 急[きゅう]に 止[と]まりました。",
+    "example_vi": "Tàu điện đột ngột dừng lại.",
     "tatoeba_id": null
   },
   {
@@ -3475,8 +3475,8 @@
     "word": "急ぐ",
     "reading": "いそぐ",
     "meaning_vi": "vội; khẩn trương",
-    "example_ja": null,
-    "example_vi": null,
+    "example_ja": "時間[じかん]が ないので 急[いそ]ぎます。",
+    "example_vi": "Vì không còn thời gian nên tôi phải vội.",
     "tatoeba_id": null
   },
   {
@@ -3485,8 +3485,8 @@
     "word": "急行",
     "reading": "きゅうこう",
     "meaning_vi": "tàu nhanh; đi gấp",
-    "example_ja": null,
-    "example_vi": null,
+    "example_ja": "急行[きゅうこう]は この 駅[えき]に 止[と]まりません。",
+    "example_vi": "Tàu nhanh không dừng ở ga này.",
     "tatoeba_id": null
   },
   {
@@ -3495,8 +3495,8 @@
     "word": "泣く",
     "reading": "なく",
     "meaning_vi": "khóc",
-    "example_ja": null,
-    "example_vi": null,
+    "example_ja": "子[こ]どもが 泣[な]いて います。",
+    "example_vi": "Đứa trẻ đang khóc.",
     "tatoeba_id": null
   },
   {
@@ -3535,8 +3535,8 @@
     "word": "競争",
     "reading": "きょうそう",
     "meaning_vi": "cạnh tranh; thi đua",
-    "example_ja": null,
-    "example_vi": null,
+    "example_ja": "友[とも]だちと 競争[きょうそう]します。",
+    "example_vi": "Tôi thi đua với bạn.",
     "tatoeba_id": null
   },
   {
@@ -3565,8 +3565,8 @@
     "word": "教育",
     "reading": "きょういく",
     "meaning_vi": "giáo dục; đào tạo",
-    "example_ja": null,
-    "example_vi": null,
+    "example_ja": "日本[にほん]の 教育[きょういく]に ついて 勉強[べんきょう]します。",
+    "example_vi": "Tôi học về giáo dục của Nhật Bản.",
     "tatoeba_id": null
   },
   {
@@ -3575,8 +3575,8 @@
     "word": "教会",
     "reading": "きょうかい",
     "meaning_vi": "nhà thờ",
-    "example_ja": null,
-    "example_vi": null,
+    "example_ja": "日曜日[にちようび]に 教会[きょうかい]へ 行[い]きます。",
+    "example_vi": "Chủ nhật tôi đến nhà thờ.",
     "tatoeba_id": null
   },
   {
@@ -3615,8 +3615,8 @@
     "word": "興味",
     "reading": "きょうみ",
     "meaning_vi": "hứng thú; sự quan tâm",
-    "example_ja": null,
-    "example_vi": null,
+    "example_ja": "私[わたし]は 日本[にほん]の 歌[うた]に 興味[きょうみ]が あります。",
+    "example_vi": "Tôi có hứng thú với các bài hát của Nhật Bản.",
     "tatoeba_id": null
   },
   {
@@ -3625,8 +3625,8 @@
     "word": "鏡",
     "reading": "かがみ",
     "meaning_vi": "gương",
-    "example_ja": null,
-    "example_vi": null,
+    "example_ja": "鏡[かがみ]の 前[まえ]に 立[た]ちます。",
+    "example_vi": "Tôi đứng trước gương.",
     "tatoeba_id": null
   },
   {
@@ -3635,8 +3635,8 @@
     "word": "驚く",
     "reading": "おどろく",
     "meaning_vi": "ngạc nhiên; giật mình",
-    "example_ja": null,
-    "example_vi": null,
+    "example_ja": "大[おお]きい 犬[いぬ]を 見[み]て 驚[おどろ]きました。",
+    "example_vi": "Thấy con chó lớn tôi đã giật mình.",
     "tatoeba_id": null
   },
   {
@@ -3645,8 +3645,8 @@
     "word": "おっしゃる",
     "reading": "おっしゃる",
     "meaning_vi": "nói (kính ngữ)",
-    "example_ja": null,
-    "example_vi": null,
+    "example_ja": "先生[せんせい]は 何[なん]と おっしゃいましたか？",
+    "example_vi": "Thầy đã nói gì ạ?",
     "tatoeba_id": null
   },
   {
@@ -3695,8 +3695,8 @@
     "word": "近所",
     "reading": "きんじょ",
     "meaning_vi": "khu vực lân cận; hàng xóm",
-    "example_ja": null,
-    "example_vi": null,
+    "example_ja": "近所[きんじょ]の 人[ひと]に 会[あ]いました。",
+    "example_vi": "Tôi đã gặp người hàng xóm.",
     "tatoeba_id": null
   },
   {
@@ -3745,8 +3745,8 @@
     "word": "苦い",
     "reading": "にがい",
     "meaning_vi": "đắng; cay đắng",
-    "example_ja": null,
-    "example_vi": null,
+    "example_ja": "この お茶[ちゃ]は 苦[にが]いです。",
+    "example_vi": "Trà này đắng.",
     "tatoeba_id": null
   },
   {
@@ -3765,8 +3765,8 @@
     "word": "空気",
     "reading": "くうき",
     "meaning_vi": "không khí; bầu không khí",
-    "example_ja": null,
-    "example_vi": null,
+    "example_ja": "山[やま]の 空気[くうき]は きれいです。",
+    "example_vi": "Không khí trên núi trong lành.",
     "tatoeba_id": null
   },
   {
@@ -3775,8 +3775,8 @@
     "word": "空港",
     "reading": "くうこう",
     "meaning_vi": "sân bay",
-    "example_ja": null,
-    "example_vi": null,
+    "example_ja": "空港[くうこう]まで 電車[でんしゃ]で 行[い]きます。",
+    "example_vi": "Tôi đi đến sân bay bằng tàu điện.",
     "tatoeba_id": null
   },
   {
@@ -3785,8 +3785,8 @@
     "word": "隅",
     "reading": "すみ",
     "meaning_vi": "góc; xó",
-    "example_ja": null,
-    "example_vi": null,
+    "example_ja": "家[いえ]の 隅[すみ]に 犬[いぬ]が います。",
+    "example_vi": "Có con chó ở góc nhà.",
     "tatoeba_id": null
   },
   {
@@ -3815,8 +3815,8 @@
     "word": "君",
     "reading": "きみ",
     "meaning_vi": "cậu; bạn (cách gọi thân mật)",
-    "example_ja": null,
-    "example_vi": null,
+    "example_ja": "君[きみ]は 何[なに]が すきですか？",
+    "example_vi": "Cậu thích gì?",
     "tatoeba_id": null
   },
   {
@@ -3825,8 +3825,8 @@
     "word": "君",
     "reading": "くん",
     "meaning_vi": "-kun (hậu tố gọi nam giới hoặc người ít tuổi hơn)",
-    "example_ja": null,
-    "example_vi": null,
+    "example_ja": "山[やま]君[くん]は 私[わたし]の 友[とも]だちです。",
+    "example_vi": "Bạn Yama là bạn của tôi.",
     "tatoeba_id": null
   },
   {
@@ -3855,8 +3855,8 @@
     "word": "形",
     "reading": "かたち",
     "meaning_vi": "hình dạng; hình thức; dáng vẻ",
-    "example_ja": null,
-    "example_vi": null,
+    "example_ja": "この 花[はな]は 形[かたち]が おもしろいです。",
+    "example_vi": "Bông hoa này có hình dạng thú vị.",
     "tatoeba_id": null
   },
   {
@@ -3865,8 +3865,8 @@
     "word": "景色",
     "reading": "けしき",
     "meaning_vi": "phong cảnh; cảnh quan",
-    "example_ja": null,
-    "example_vi": null,
+    "example_ja": "山[やま]の 景色[けしき]は きれいです。",
+    "example_vi": "Phong cảnh núi rất đẹp.",
     "tatoeba_id": null
   },
   {
@@ -3875,8 +3875,8 @@
     "word": "経験",
     "reading": "けいけん",
     "meaning_vi": "kinh nghiệm; trải nghiệm",
-    "example_ja": null,
-    "example_vi": null,
+    "example_ja": "日本[にほん]で いい 経験[けいけん]を しました。",
+    "example_vi": "Tôi đã có một trải nghiệm tốt ở Nhật Bản.",
     "tatoeba_id": null
   },
   {
@@ -3885,8 +3885,8 @@
     "word": "経済",
     "reading": "けいざい",
     "meaning_vi": "kinh tế; tài chính",
-    "example_ja": null,
-    "example_vi": null,
+    "example_ja": "経済[けいざい]の 本[ほん]を 読[よ]みます。",
+    "example_vi": "Tôi đọc sách về kinh tế.",
     "tatoeba_id": null
   },
   {
@@ -3895,8 +3895,8 @@
     "word": "計画",
     "reading": "けいかく",
     "meaning_vi": "kế hoạch; dự án",
-    "example_ja": null,
-    "example_vi": null,
+    "example_ja": "旅行[りょこう]の 計画[けいかく]を 作[つく]ります。",
+    "example_vi": "Tôi lập kế hoạch cho chuyến du lịch.",
     "tatoeba_id": null
   },
   {
@@ -3915,8 +3915,8 @@
     "word": "警察",
     "reading": "けいさつ",
     "meaning_vi": "cảnh sát; đồn cảnh sát",
-    "example_ja": null,
-    "example_vi": null,
+    "example_ja": "警察[けいさつ]に 道[みち]を 聞[き]きました。",
+    "example_vi": "Tôi đã hỏi đường cảnh sát.",
     "tatoeba_id": null
   },
   {
@@ -3945,8 +3945,8 @@
     "word": "迎える",
     "reading": "むかえる",
     "meaning_vi": "đón; chào đón; đón nhận",
-    "example_ja": null,
-    "example_vi": null,
+    "example_ja": "駅[えき]で 友[とも]だちを 迎[むか]えます。",
+    "example_vi": "Tôi đón bạn ở ga.",
     "tatoeba_id": null
   },
   {
@@ -3955,8 +3955,8 @@
     "word": "決して",
     "reading": "けっして",
     "meaning_vi": "tuyệt đối (không); không bao giờ",
-    "example_ja": null,
-    "example_vi": null,
+    "example_ja": "決[けっ]して うそは 言[い]いません。",
+    "example_vi": "Tôi tuyệt đối không nói dối.",
     "tatoeba_id": null
   },
   {
@@ -3965,8 +3965,8 @@
     "word": "決める",
     "reading": "きめる",
     "meaning_vi": "quyết định; chọn; định",
-    "example_ja": null,
-    "example_vi": null,
+    "example_ja": "旅行[りょこう]の 日[ひ]を 決[き]めました。",
+    "example_vi": "Tôi đã quyết định ngày đi du lịch.",
     "tatoeba_id": null
   },
   {
@@ -3995,8 +3995,8 @@
     "word": "血",
     "reading": "ち",
     "meaning_vi": "máu; huyết thống",
-    "example_ja": null,
-    "example_vi": null,
+    "example_ja": "手[て]から 血[ち]が 出[で]ました。",
+    "example_vi": "Tay tôi chảy máu.",
     "tatoeba_id": null
   },
   {
@@ -4015,8 +4015,8 @@
     "word": "けんか",
     "reading": "けんか",
     "meaning_vi": "cãi nhau; đánh nhau; cuộc ẩu đả",
-    "example_ja": null,
-    "example_vi": null,
+    "example_ja": "弟[おとうと]と けんかを しました。",
+    "example_vi": "Tôi đã cãi nhau với em trai.",
     "tatoeba_id": null
   },
   {
@@ -4025,8 +4025,8 @@
     "word": "固い",
     "reading": "かたい",
     "meaning_vi": "cứng; rắn; chắc",
-    "example_ja": null,
-    "example_vi": null,
+    "example_ja": "この パンは 固[かた]いです。",
+    "example_vi": "Chiếc bánh mì này cứng.",
     "tatoeba_id": null
   },
   {
@@ -4045,8 +4045,8 @@
     "word": "建てる",
     "reading": "たてる",
     "meaning_vi": "xây; xây dựng",
-    "example_ja": null,
-    "example_vi": null,
+    "example_ja": "父[ちち]は 新[あたら]しい 家[いえ]を 建[た]てました。",
+    "example_vi": "Bố tôi đã xây một ngôi nhà mới.",
     "tatoeba_id": null
   },
   {
@@ -4075,8 +4075,8 @@
     "word": "研究",
     "reading": "けんきゅう",
     "meaning_vi": "nghiên cứu",
-    "example_ja": null,
-    "example_vi": null,
+    "example_ja": "兄[あに]は 大学[だいがく]で 研究[けんきゅう]を して います。",
+    "example_vi": "Anh trai tôi đang nghiên cứu ở đại học.",
     "tatoeba_id": null
   },
   {
@@ -4085,8 +4085,8 @@
     "word": "研究室",
     "reading": "けんきゅうしつ",
     "meaning_vi": "phòng nghiên cứu; phòng thí nghiệm",
-    "example_ja": null,
-    "example_vi": null,
+    "example_ja": "先生[せんせい]は 研究室[けんきゅうしつ]に います。",
+    "example_vi": "Thầy giáo đang ở phòng nghiên cứu.",
     "tatoeba_id": null
   },
   {
@@ -4095,8 +4095,8 @@
     "word": "絹",
     "reading": "きぬ",
     "meaning_vi": "lụa; tơ",
-    "example_ja": null,
-    "example_vi": null,
+    "example_ja": "この シャツは 絹[きぬ]です。",
+    "example_vi": "Chiếc áo sơ mi này bằng lụa.",
     "tatoeba_id": null
   },
   {
@@ -4105,8 +4105,8 @@
     "word": "見える",
     "reading": "みえる",
     "meaning_vi": "thấy được; có thể nhìn thấy; trông có vẻ",
-    "example_ja": null,
-    "example_vi": null,
+    "example_ja": "ここから 山[やま]が 見[み]えます。",
+    "example_vi": "Từ đây có thể thấy núi.",
     "tatoeba_id": null
   },
   {
@@ -4135,8 +4135,8 @@
     "word": "見物",
     "reading": "けんぶつ",
     "meaning_vi": "tham quan; xem; ngắm",
-    "example_ja": null,
-    "example_vi": null,
+    "example_ja": "東京[とうきょう]を 見物[けんぶつ]します。",
+    "example_vi": "Tôi đi tham quan Tokyo.",
     "tatoeba_id": null
   },
   {
@@ -4165,8 +4165,8 @@
     "word": "原因",
     "reading": "げんいん",
     "meaning_vi": "nguyên nhân",
-    "example_ja": null,
-    "example_vi": null,
+    "example_ja": "火事[かじ]の 原因[げんいん]は 何[なん]ですか？",
+    "example_vi": "Nguyên nhân của vụ hỏa hoạn là gì?",
     "tatoeba_id": null
   },
   {
@@ -4175,8 +4175,8 @@
     "word": "厳しい",
     "reading": "きびしい",
     "meaning_vi": "nghiêm khắc; khắc nghiệt; gay gắt",
-    "example_ja": null,
-    "example_vi": null,
+    "example_ja": "先生[せんせい]は とても 厳[きび]しいです。",
+    "example_vi": "Thầy giáo rất nghiêm khắc.",
     "tatoeba_id": null
   },
   {
@@ -4235,8 +4235,8 @@
     "word": "故障",
     "reading": "こしょう",
     "meaning_vi": "hỏng; sự cố; trục trặc",
-    "example_ja": null,
-    "example_vi": null,
+    "example_ja": "車[くるま]が 故障[こしょう]しました。",
+    "example_vi": "Xe bị hỏng rồi.",
     "tatoeba_id": null
   },
   {
@@ -4245,8 +4245,8 @@
     "word": "湖",
     "reading": "みずうみ",
     "meaning_vi": "hồ",
-    "example_ja": null,
-    "example_vi": null,
+    "example_ja": "山[やま]の 近[ちか]くに 湖[みずうみ]が あります。",
+    "example_vi": "Gần núi có một cái hồ.",
     "tatoeba_id": null
   },
   {
@@ -4305,8 +4305,8 @@
     "word": "くれる",
     "reading": "くれる",
     "meaning_vi": "cho (tôi); làm giúp (tôi)",
-    "example_ja": null,
-    "example_vi": null,
+    "example_ja": "友[とも]だちが 私[わたし]に 本[ほん]を くれました。",
+    "example_vi": "Bạn đã cho tôi một cuốn sách.",
     "tatoeba_id": null
   },
   {
@@ -4335,8 +4335,8 @@
     "word": "御主人",
     "reading": "ごしゅじん",
     "meaning_vi": "chồng (của người khác)",
-    "example_ja": null,
-    "example_vi": null,
+    "example_ja": "先生[せんせい]の 御主人[ごしゅじん]は 医者[いしゃ]です。",
+    "example_vi": "Chồng của cô giáo là bác sĩ.",
     "tatoeba_id": null
   },
   {
@@ -4345,8 +4345,8 @@
     "word": "おつり",
     "reading": "おつり",
     "meaning_vi": "tiền thối; tiền thừa",
-    "example_ja": null,
-    "example_vi": null,
+    "example_ja": "店[みせ]で おつりを もらいました。",
+    "example_vi": "Tôi đã nhận tiền thối ở cửa hàng.",
     "tatoeba_id": null
   },
   {
@@ -4365,8 +4365,8 @@
     "word": "お礼",
     "reading": "おれい",
     "meaning_vi": "lời cảm ơn; sự cảm tạ",
-    "example_ja": null,
-    "example_vi": null,
+    "example_ja": "友[とも]だちに お礼[れい]を 言[い]いました。",
+    "example_vi": "Tôi đã nói lời cảm ơn với bạn.",
     "tatoeba_id": null
   },
   {
@@ -4375,8 +4375,8 @@
     "word": "交通",
     "reading": "こうつう",
     "meaning_vi": "giao thông",
-    "example_ja": null,
-    "example_vi": null,
+    "example_ja": "駅[えき]の 近[ちか]くは 交通[こうつう]が べんりです。",
+    "example_vi": "Gần ga giao thông thuận tiện.",
     "tatoeba_id": null
   },
   {
@@ -4395,8 +4395,8 @@
     "word": "光",
     "reading": "ひかり",
     "meaning_vi": "ánh sáng; tia sáng; hy vọng",
-    "example_ja": null,
-    "example_vi": null,
+    "example_ja": "月[つき]の 光[ひかり]が きれいです。",
+    "example_vi": "Ánh trăng thật đẹp.",
     "tatoeba_id": null
   },
   {
@@ -4405,8 +4405,8 @@
     "word": "光る",
     "reading": "ひかる",
     "meaning_vi": "sáng; tỏa sáng; lấp lánh",
-    "example_ja": null,
-    "example_vi": null,
+    "example_ja": "夜[よる]の 空[そら]に ほしが 光[ひか]ります。",
+    "example_vi": "Trên bầu trời đêm những vì sao tỏa sáng.",
     "tatoeba_id": null
   },
   {
@@ -4425,8 +4425,8 @@
     "word": "公務員",
     "reading": "こうむいん",
     "meaning_vi": "công chức; viên chức nhà nước",
-    "example_ja": null,
-    "example_vi": null,
+    "example_ja": "父[ちち]は 公務員[こうむいん]です。",
+    "example_vi": "Bố tôi là công chức.",
     "tatoeba_id": null
   },
   {
@@ -4475,8 +4475,8 @@
     "word": "工業",
     "reading": "こうぎょう",
     "meaning_vi": "công nghiệp",
-    "example_ja": null,
-    "example_vi": null,
+    "example_ja": "この 町[まち]は 工業[こうぎょう]で 有名[ゆうめい]です。",
+    "example_vi": "Thị trấn này nổi tiếng về công nghiệp.",
     "tatoeba_id": null
   },
   {
@@ -4495,8 +4495,8 @@
     "word": "校長",
     "reading": "こうちょう",
     "meaning_vi": "hiệu trưởng",
-    "example_ja": null,
-    "example_vi": null,
+    "example_ja": "校長[こうちょう]先生[せんせい]は やさしいです。",
+    "example_vi": "Thầy hiệu trưởng rất hiền.",
     "tatoeba_id": null
   },
   {
@@ -4505,8 +4505,8 @@
     "word": "かまう",
     "reading": "かまう",
     "meaning_vi": "bận tâm; để ý; chăm sóc",
-    "example_ja": null,
-    "example_vi": null,
+    "example_ja": "食[た]べ物[もの]は どれでも かまいません。",
+    "example_vi": "Món ăn nào tôi cũng không bận tâm.",
     "tatoeba_id": null
   },
   {
@@ -4515,8 +4515,8 @@
     "word": "港",
     "reading": "みなと",
     "meaning_vi": "cảng",
-    "example_ja": null,
-    "example_vi": null,
+    "example_ja": "港[みなと]に 大[おお]きい ふねが 来[き]ました。",
+    "example_vi": "Một con tàu lớn đã đến cảng.",
     "tatoeba_id": null
   },
   {
@@ -4535,8 +4535,8 @@
     "word": "考える",
     "reading": "かんがえる",
     "meaning_vi": "nghĩ; suy nghĩ; xem xét",
-    "example_ja": null,
-    "example_vi": null,
+    "example_ja": "明日[あした]の 事[こと]を 考[かんが]えます。",
+    "example_vi": "Tôi nghĩ về chuyện ngày mai.",
     "tatoeba_id": null
   },
   {
@@ -4545,8 +4545,8 @@
     "word": "講義",
     "reading": "こうぎ",
     "meaning_vi": "bài giảng",
-    "example_ja": null,
-    "example_vi": null,
+    "example_ja": "先生[せんせい]の 講義[こうぎ]は おもしろいです。",
+    "example_vi": "Bài giảng của thầy rất thú vị.",
     "tatoeba_id": null
   },
   {
@@ -4555,8 +4555,8 @@
     "word": "講堂",
     "reading": "こうどう",
     "meaning_vi": "giảng đường; hội trường",
-    "example_ja": null,
-    "example_vi": null,
+    "example_ja": "講堂[こうどう]で 先生[せんせい]の 話[はなし]を 聞[き]きます。",
+    "example_vi": "Tôi nghe thầy giáo nói ở giảng đường.",
     "tatoeba_id": null
   },
   {
@@ -4565,8 +4565,8 @@
     "word": "郊外",
     "reading": "こうがい",
     "meaning_vi": "ngoại ô",
-    "example_ja": null,
-    "example_vi": null,
+    "example_ja": "郊外[こうがい]に 住[す]んで います。",
+    "example_vi": "Tôi sống ở ngoại ô.",
     "tatoeba_id": null
   },
   {
@@ -4575,8 +4575,8 @@
     "word": "降り出す",
     "reading": "ふりだす",
     "meaning_vi": "bắt đầu rơi (mưa/tuyết)",
-    "example_ja": null,
-    "example_vi": null,
+    "example_ja": "雨[あめ]が 降[ふ]り出[だ]しました。",
+    "example_vi": "Trời bắt đầu mưa.",
     "tatoeba_id": null
   },
   {
@@ -4605,8 +4605,8 @@
     "word": "高校",
     "reading": "こうこう",
     "meaning_vi": "trường cấp ba; trung học phổ thông",
-    "example_ja": null,
-    "example_vi": null,
+    "example_ja": "高校[こうこう]の 先生[せんせい]に なりたいです。",
+    "example_vi": "Tôi muốn trở thành giáo viên trường cấp ba.",
     "tatoeba_id": null
   },
   {
@@ -4615,8 +4615,8 @@
     "word": "高校生",
     "reading": "こうこうせい",
     "meaning_vi": "học sinh cấp ba",
-    "example_ja": null,
-    "example_vi": null,
+    "example_ja": "兄[あに]は 高校生[こうこうせい]です。",
+    "example_vi": "Anh trai tôi là học sinh cấp ba.",
     "tatoeba_id": null
   },
   {
@@ -4625,8 +4625,8 @@
     "word": "高等学校",
     "reading": "こうとうがっこう",
     "meaning_vi": "trường cấp ba; trung học phổ thông",
-    "example_ja": null,
-    "example_vi": null,
+    "example_ja": "高等学校[こうとうがっこう]は 三年[さんねん]です。",
+    "example_vi": "Trường cấp ba học ba năm.",
     "tatoeba_id": null
   },
   {
@@ -4635,8 +4635,8 @@
     "word": "合う",
     "reading": "あう",
     "meaning_vi": "khớp; hợp; đúng",
-    "example_ja": null,
-    "example_vi": null,
+    "example_ja": "この くつは 足[あし]に 合[あ]います。",
+    "example_vi": "Đôi giày này vừa chân.",
     "tatoeba_id": null
   },
   {
@@ -4645,8 +4645,8 @@
     "word": "国際",
     "reading": "こくさい",
     "meaning_vi": "quốc tế",
-    "example_ja": null,
-    "example_vi": null,
+    "example_ja": "国際[こくさい]電話[でんわ]を かけます。",
+    "example_vi": "Tôi gọi điện thoại quốc tế.",
     "tatoeba_id": null
   },
   {
@@ -4715,8 +4715,8 @@
     "word": "今度",
     "reading": "こんど",
     "meaning_vi": "lần này; lần sau; dạo gần đây",
-    "example_ja": null,
-    "example_vi": null,
+    "example_ja": "今度[こんど]の 日曜日[にちようび]に 会[あ]いましょう。",
+    "example_vi": "Lần tới, chúng ta gặp nhau vào Chủ nhật nhé.",
     "tatoeba_id": null
   },
   {
@@ -4735,8 +4735,8 @@
     "word": "今夜",
     "reading": "こんや",
     "meaning_vi": "tối nay",
-    "example_ja": null,
-    "example_vi": null,
+    "example_ja": "今夜[こんや]は 早[はや]く 休[やす]みます。",
+    "example_vi": "Tối nay tôi sẽ nghỉ sớm.",
     "tatoeba_id": null
   },
   {
@@ -4765,8 +4765,8 @@
     "word": "差し上げる",
     "reading": "さしあげる",
     "meaning_vi": "biếu; tặng (khiêm nhường); nâng lên",
-    "example_ja": null,
-    "example_vi": null,
+    "example_ja": "先生[せんせい]に 花[はな]を 差[さ]し上[あ]げました。",
+    "example_vi": "Tôi đã tặng hoa cho thầy giáo.",
     "tatoeba_id": null
   },
   {
@@ -4785,8 +4785,8 @@
     "word": "砂",
     "reading": "すな",
     "meaning_vi": "cát",
-    "example_ja": null,
-    "example_vi": null,
+    "example_ja": "砂[すな]の 上[うえ]を 歩[ある]きます。",
+    "example_vi": "Tôi đi bộ trên cát.",
     "tatoeba_id": null
   },
   {
@@ -4815,8 +4815,8 @@
     "word": "さ来月",
     "reading": "さらいげつ",
     "meaning_vi": "tháng sau nữa",
-    "example_ja": null,
-    "example_vi": null,
+    "example_ja": "さ来月[らいげつ]に 国[くに]へ 帰[かえ]ります。",
+    "example_vi": "Tháng sau nữa tôi sẽ về nước.",
     "tatoeba_id": null
   },
   {
@@ -4825,8 +4825,8 @@
     "word": "さ来週",
     "reading": "さらいしゅう",
     "meaning_vi": "tuần sau nữa",
-    "example_ja": null,
-    "example_vi": null,
+    "example_ja": "さ来週[らいしゅう]は 試験[しけん]が あります。",
+    "example_vi": "Tuần sau nữa có kỳ thi.",
     "tatoeba_id": null
   },
   {
@@ -4845,8 +4845,8 @@
     "word": "最も",
     "reading": "もっとも",
     "meaning_vi": "nhất; hơn cả",
-    "example_ja": null,
-    "example_vi": null,
+    "example_ja": "これは 最[もっと]も 大[おお]きい 山[やま]です。",
+    "example_vi": "Đây là ngọn núi lớn nhất.",
     "tatoeba_id": null
   },
   {
@@ -4855,8 +4855,8 @@
     "word": "最近",
     "reading": "さいきん",
     "meaning_vi": "gần đây; dạo này",
-    "example_ja": null,
-    "example_vi": null,
+    "example_ja": "最近[さいきん]は よく 本[ほん]を 読[よ]みます。",
+    "example_vi": "Dạo này tôi hay đọc sách.",
     "tatoeba_id": null
   },
   {
@@ -4865,8 +4865,8 @@
     "word": "最後",
     "reading": "さいご",
     "meaning_vi": "cuối cùng; sau cùng",
-    "example_ja": null,
-    "example_vi": null,
+    "example_ja": "最後[さいご]まで 読[よ]んで ください。",
+    "example_vi": "Hãy đọc đến cuối cùng.",
     "tatoeba_id": null
   },
   {
@@ -4875,8 +4875,8 @@
     "word": "最初",
     "reading": "さいしょ",
     "meaning_vi": "đầu tiên; ban đầu",
-    "example_ja": null,
-    "example_vi": null,
+    "example_ja": "最初[さいしょ]に 名前[なまえ]を 書[か]きます。",
+    "example_vi": "Đầu tiên tôi viết tên.",
     "tatoeba_id": null
   },
   {
@@ -4885,8 +4885,8 @@
     "word": "妻",
     "reading": "つま",
     "meaning_vi": "vợ",
-    "example_ja": null,
-    "example_vi": null,
+    "example_ja": "妻[つま]は 毎朝[まいあさ] 六時[ろくじ]に 起[お]きます。",
+    "example_vi": "Vợ tôi dậy lúc sáu giờ mỗi sáng.",
     "tatoeba_id": null
   },
   {
@@ -4895,8 +4895,8 @@
     "word": "済む",
     "reading": "すむ",
     "meaning_vi": "xong; kết thúc; giải quyết xong",
-    "example_ja": null,
-    "example_vi": null,
+    "example_ja": "仕事[しごと]が 済[す]んだら 帰[かえ]ります。",
+    "example_vi": "Khi xong việc tôi sẽ về.",
     "tatoeba_id": null
   },
   {
@@ -4915,8 +4915,8 @@
     "word": "細かい",
     "reading": "こまかい",
     "meaning_vi": "nhỏ mịn; chi tiết; tỉ mỉ",
-    "example_ja": null,
-    "example_vi": null,
+    "example_ja": "細[こま]かい 字[じ]は 読[よ]めません。",
+    "example_vi": "Tôi không đọc được chữ nhỏ li ti.",
     "tatoeba_id": null
   },
   {
@@ -4945,8 +4945,8 @@
     "word": "坂",
     "reading": "さか",
     "meaning_vi": "dốc; con dốc",
-    "example_ja": null,
-    "example_vi": null,
+    "example_ja": "この 坂[さか]は とても 長[なが]いです。",
+    "example_vi": "Con dốc này rất dài.",
     "tatoeba_id": null
   },
   {
@@ -5035,8 +5035,8 @@
     "word": "参る",
     "reading": "まいる",
     "meaning_vi": "đi; đến (khiêm nhường); chịu thua; bó tay",
-    "example_ja": null,
-    "example_vi": null,
+    "example_ja": "明日[あした]の 午後[ごご]に 参[まい]ります。",
+    "example_vi": "Chiều mai tôi sẽ đến ạ.",
     "tatoeba_id": null
   },
   {
@@ -5065,8 +5065,8 @@
     "word": "産業",
     "reading": "さんぎょう",
     "meaning_vi": "công nghiệp; ngành nghề",
-    "example_ja": null,
-    "example_vi": null,
+    "example_ja": "日本[にほん]の 産業[さんぎょう]は 大[おお]きいです。",
+    "example_vi": "Ngành công nghiệp của Nhật Bản rất lớn.",
     "tatoeba_id": null
   },
   {
@@ -5075,8 +5075,8 @@
     "word": "しばらく",
     "reading": "しばらく",
     "meaning_vi": "một lúc; một thời gian; tạm thời",
-    "example_ja": null,
-    "example_vi": null,
+    "example_ja": "しばらく ここで 待[ま]って ください。",
+    "example_vi": "Xin hãy đợi ở đây một lúc.",
     "tatoeba_id": null
   },
   {
@@ -5085,8 +5085,8 @@
     "word": "残る",
     "reading": "のこる",
     "meaning_vi": "còn lại; ở lại",
-    "example_ja": null,
-    "example_vi": null,
+    "example_ja": "教室[きょうしつ]に 一人[ひとり]だけ 残[のこ]って います。",
+    "example_vi": "Chỉ có một người còn ở lại trong lớp học.",
     "tatoeba_id": null
   },
   {
@@ -5095,8 +5095,8 @@
     "word": "残念",
     "reading": "ざんねん",
     "meaning_vi": "đáng tiếc; tiếc nuối",
-    "example_ja": null,
-    "example_vi": null,
+    "example_ja": "残念[ざんねん]ですが 行[い]けません。",
+    "example_vi": "Tiếc quá, nhưng tôi không đi được.",
     "tatoeba_id": null
   },
   {
@@ -5115,8 +5115,8 @@
     "word": "伺う",
     "reading": "うかがう",
     "meaning_vi": "hỏi; đến thăm; nghe (khiêm nhường ngữ)",
-    "example_ja": null,
-    "example_vi": null,
+    "example_ja": "明日[あした] 先生[せんせい]の 家[いえ]に 伺[うかが]います。",
+    "example_vi": "Ngày mai tôi sẽ đến thăm nhà thầy.",
     "tatoeba_id": null
   },
   {
@@ -5165,8 +5165,8 @@
     "word": "始める",
     "reading": "はじめる",
     "meaning_vi": "bắt đầu; mở (cửa hàng/kinh doanh)",
-    "example_ja": null,
-    "example_vi": null,
+    "example_ja": "九時[くじ]に 仕事[しごと]を 始[はじ]めます。",
+    "example_vi": "Tôi bắt đầu làm việc lúc chín giờ.",
     "tatoeba_id": null
   },
   {
@@ -5185,8 +5185,8 @@
     "word": "子",
     "reading": "こ",
     "meaning_vi": "đứa trẻ; con",
-    "example_ja": null,
-    "example_vi": null,
+    "example_ja": "あの 子[こ]は 私[わたし]の 妹[いもうと]です。",
+    "example_vi": "Cô bé kia là em gái tôi.",
     "tatoeba_id": null
   },
   {
@@ -5205,8 +5205,8 @@
     "word": "市",
     "reading": "し",
     "meaning_vi": "thành phố",
-    "example_ja": null,
-    "example_vi": null,
+    "example_ja": "この 市[し]は 海[うみ]に 近[ちか]いです。",
+    "example_vi": "Thành phố này gần biển.",
     "tatoeba_id": null
   },
   {
@@ -5215,8 +5215,8 @@
     "word": "市民",
     "reading": "しみん",
     "meaning_vi": "công dân; người dân thành phố",
-    "example_ja": null,
-    "example_vi": null,
+    "example_ja": "市民[しみん]は この 店[みせ]を よく 使[つか]います。",
+    "example_vi": "Người dân thành phố hay dùng cửa hàng này.",
     "tatoeba_id": null
   },
   {
@@ -5225,8 +5225,8 @@
     "word": "思い出す",
     "reading": "おもいだす",
     "meaning_vi": "nhớ ra; nhớ lại",
-    "example_ja": null,
-    "example_vi": null,
+    "example_ja": "友[とも]だちの 名前[なまえ]を 思[おも]い出[だ]しました。",
+    "example_vi": "Tôi đã nhớ ra tên người bạn.",
     "tatoeba_id": null
   },
   {
@@ -5235,8 +5235,8 @@
     "word": "指",
     "reading": "ゆび",
     "meaning_vi": "ngón tay; ngón chân",
-    "example_ja": null,
-    "example_vi": null,
+    "example_ja": "指[ゆび]を けがして しまいました。",
+    "example_vi": "Tôi bị thương ở ngón tay mất rồi.",
     "tatoeba_id": null
   },
   {
@@ -5245,8 +5245,8 @@
     "word": "指輪",
     "reading": "ゆびわ",
     "meaning_vi": "nhẫn",
-    "example_ja": null,
-    "example_vi": null,
+    "example_ja": "母[はは]は 新[あたら]しい 指輪[ゆびわ]を 買[か]いました。",
+    "example_vi": "Mẹ tôi đã mua một chiếc nhẫn mới.",
     "tatoeba_id": null
   },
   {
@@ -5255,8 +5255,8 @@
     "word": "支度",
     "reading": "したく",
     "meaning_vi": "chuẩn bị; sửa soạn",
-    "example_ja": null,
-    "example_vi": null,
+    "example_ja": "出[で]かける 支度[したく]を します。",
+    "example_vi": "Tôi chuẩn bị để ra ngoài.",
     "tatoeba_id": null
   },
   {
@@ -5265,8 +5265,8 @@
     "word": "うまい",
     "reading": "うまい",
     "meaning_vi": "giỏi; ngon; khéo",
-    "example_ja": null,
-    "example_vi": null,
+    "example_ja": "あの 店[みせ]の ラーメンは うまいです。",
+    "example_vi": "Mì ramen của quán đó ngon.",
     "tatoeba_id": null
   },
   {
@@ -5275,8 +5275,8 @@
     "word": "枝",
     "reading": "えだ",
     "meaning_vi": "cành; nhánh",
-    "example_ja": null,
-    "example_vi": null,
+    "example_ja": "木[き]の 枝[えだ]に 鳥[とり]が います。",
+    "example_vi": "Có con chim đậu trên cành cây.",
     "tatoeba_id": null
   },
   {
@@ -5295,8 +5295,8 @@
     "word": "止む",
     "reading": "やむ",
     "meaning_vi": "tạnh; ngừng; dứt",
-    "example_ja": null,
-    "example_vi": null,
+    "example_ja": "雨[あめ]が やっと 止[や]みました。",
+    "example_vi": "Cuối cùng mưa cũng tạnh.",
     "tatoeba_id": null
   },
   {
@@ -5305,8 +5305,8 @@
     "word": "止める",
     "reading": "とめる",
     "meaning_vi": "dừng; tắt (máy); đỗ (xe)",
-    "example_ja": null,
-    "example_vi": null,
+    "example_ja": "駅[えき]の 前[まえ]に 車[くるま]を 止[と]めます。",
+    "example_vi": "Tôi đỗ xe trước ga.",
     "tatoeba_id": null
   },
   {
@@ -5315,8 +5315,8 @@
     "word": "止める",
     "reading": "やめる",
     "meaning_vi": "bỏ; thôi; hủy; từ bỏ",
-    "example_ja": null,
-    "example_vi": null,
+    "example_ja": "夜[よる]の アルバイトを 止[や]めました。",
+    "example_vi": "Tôi đã bỏ việc làm thêm buổi tối.",
     "tatoeba_id": null
   },
   {
@@ -5345,8 +5345,8 @@
     "word": "糸",
     "reading": "いと",
     "meaning_vi": "sợi chỉ; sợi dây",
-    "example_ja": null,
-    "example_vi": null,
+    "example_ja": "赤[あか]い 糸[いと]を 買[か]いました。",
+    "example_vi": "Tôi đã mua sợi chỉ đỏ.",
     "tatoeba_id": null
   },
   {
@@ -5365,8 +5365,8 @@
     "word": "試験",
     "reading": "しけん",
     "meaning_vi": "kỳ thi; cuộc kiểm tra; thí nghiệm",
-    "example_ja": null,
-    "example_vi": null,
+    "example_ja": "来週[らいしゅう] 試験[しけん]が あります。",
+    "example_vi": "Tuần sau có kỳ thi.",
     "tatoeba_id": null
   },
   {
@@ -5375,8 +5375,8 @@
     "word": "試合",
     "reading": "しあい",
     "meaning_vi": "trận đấu; cuộc thi đấu",
-    "example_ja": null,
-    "example_vi": null,
+    "example_ja": "今日[きょう]の 試合[しあい]は 三時[さんじ]からです。",
+    "example_vi": "Trận đấu hôm nay bắt đầu từ ba giờ.",
     "tatoeba_id": null
   },
   {
@@ -5395,8 +5395,8 @@
     "word": "歯医者",
     "reading": "はいしゃ",
     "meaning_vi": "nha sĩ",
-    "example_ja": null,
-    "example_vi": null,
+    "example_ja": "明日[あした] 歯医者[はいしゃ]に 行[い]きます。",
+    "example_vi": "Ngày mai tôi đi khám nha sĩ.",
     "tatoeba_id": null
   },
   {
@@ -5405,8 +5405,8 @@
     "word": "こと",
     "reading": "こと",
     "meaning_vi": "việc; điều; chuyện",
-    "example_ja": null,
-    "example_vi": null,
+    "example_ja": "日本語[にほんご]を 話[はな]す ことが できます。",
+    "example_vi": "Tôi có thể nói tiếng Nhật.",
     "tatoeba_id": null
   },
   {
@@ -5415,8 +5415,8 @@
     "word": "事故",
     "reading": "じこ",
     "meaning_vi": "tai nạn; sự cố",
-    "example_ja": null,
-    "example_vi": null,
+    "example_ja": "駅[えき]の 近[ちか]くで 事故[じこ]が ありました。",
+    "example_vi": "Đã có tai nạn gần ga.",
     "tatoeba_id": null
   },
   {
@@ -5425,8 +5425,8 @@
     "word": "事務所",
     "reading": "じむしょ",
     "meaning_vi": "văn phòng",
-    "example_ja": null,
-    "example_vi": null,
+    "example_ja": "事務所[じむしょ]は 駅[えき]の 近[ちか]くです。",
+    "example_vi": "Văn phòng ở gần ga.",
     "tatoeba_id": null
   },
   {
@@ -5435,8 +5435,8 @@
     "word": "似る",
     "reading": "にる",
     "meaning_vi": "giống; giống như",
-    "example_ja": null,
-    "example_vi": null,
+    "example_ja": "私[わたし]は 母[はは]に よく 似[に]て います。",
+    "example_vi": "Tôi rất giống mẹ.",
     "tatoeba_id": null
   },
   {
@@ -5445,8 +5445,8 @@
     "word": "字",
     "reading": "じ",
     "meaning_vi": "chữ; chữ viết; nét chữ",
-    "example_ja": null,
-    "example_vi": null,
+    "example_ja": "先生[せんせい]の 字[じ]は きれいです。",
+    "example_vi": "Chữ của thầy giáo rất đẹp.",
     "tatoeba_id": null
   },
   {
@@ -5465,8 +5465,8 @@
     "word": "寺",
     "reading": "てら",
     "meaning_vi": "chùa",
-    "example_ja": null,
-    "example_vi": null,
+    "example_ja": "古[ふる]い お寺[てら]に 行[い]きました。",
+    "example_vi": "Tôi đã đến một ngôi chùa cổ.",
     "tatoeba_id": null
   },
   {
@@ -5505,8 +5505,8 @@
     "word": "時代",
     "reading": "じだい",
     "meaning_vi": "thời đại; thời kỳ",
-    "example_ja": null,
-    "example_vi": null,
+    "example_ja": "古[ふる]い 時代[じだい]の 話[はなし]です。",
+    "example_vi": "Đó là chuyện của thời đại xưa.",
     "tatoeba_id": null
   },
   {
@@ -5565,8 +5565,8 @@
     "word": "自由",
     "reading": "じゆう",
     "meaning_vi": "tự do",
-    "example_ja": null,
-    "example_vi": null,
+    "example_ja": "ここでは 自由[じゆう]に 話[はな]せます。",
+    "example_vi": "Ở đây có thể nói chuyện tự do.",
     "tatoeba_id": null
   },
   {
@@ -5605,8 +5605,8 @@
     "word": "しかる",
     "reading": "しかる",
     "meaning_vi": "mắng; quở trách",
-    "example_ja": null,
-    "example_vi": null,
+    "example_ja": "先生[せんせい]は 子[こ]どもを しかりました。",
+    "example_vi": "Thầy giáo đã mắng đứa trẻ.",
     "tatoeba_id": null
   },
   {
@@ -5615,8 +5615,8 @@
     "word": "失敗",
     "reading": "しっぱい",
     "meaning_vi": "thất bại; sai sót",
-    "example_ja": null,
-    "example_vi": null,
+    "example_ja": "だれでも 失敗[しっぱい]する ことが あります。",
+    "example_vi": "Ai cũng có lúc thất bại.",
     "tatoeba_id": null
   },
   {
@@ -5645,8 +5645,8 @@
     "word": "捨てる",
     "reading": "すてる",
     "meaning_vi": "vứt đi; bỏ đi; từ bỏ",
-    "example_ja": null,
-    "example_vi": null,
+    "example_ja": "ごみを 捨[す]てて ください。",
+    "example_vi": "Hãy vứt rác đi.",
     "tatoeba_id": null
   },
   {
@@ -5655,8 +5655,8 @@
     "word": "社会",
     "reading": "しゃかい",
     "meaning_vi": "xã hội",
-    "example_ja": null,
-    "example_vi": null,
+    "example_ja": "社会[しゃかい]の 勉強[べんきょう]が すきです。",
+    "example_vi": "Tôi thích học môn xã hội.",
     "tatoeba_id": null
   },
   {
@@ -5665,8 +5665,8 @@
     "word": "社長",
     "reading": "しゃちょう",
     "meaning_vi": "giám đốc; chủ tịch công ty",
-    "example_ja": null,
-    "example_vi": null,
+    "example_ja": "社長[しゃちょう]は 今[いま] 出[で]かけて います。",
+    "example_vi": "Giám đốc hiện đang ra ngoài.",
     "tatoeba_id": null
   },
   {
@@ -5675,8 +5675,8 @@
     "word": "謝る",
     "reading": "あやまる",
     "meaning_vi": "xin lỗi",
-    "example_ja": null,
-    "example_vi": null,
+    "example_ja": "友[とも]だちに 謝[あやま]りました。",
+    "example_vi": "Tôi đã xin lỗi bạn.",
     "tatoeba_id": null
   },
   {
@@ -5695,8 +5695,8 @@
     "word": "じゃま",
     "reading": "じゃま",
     "meaning_vi": "phiền hà; cản trở; quấy rầy",
-    "example_ja": null,
-    "example_vi": null,
+    "example_ja": "ここに 立[た]つと じゃまです。",
+    "example_vi": "Đứng ở đây thì cản trở lắm.",
     "tatoeba_id": null
   },
   {
@@ -5735,8 +5735,8 @@
     "word": "取り替える",
     "reading": "とりかえる",
     "meaning_vi": "đổi; thay",
-    "example_ja": null,
-    "example_vi": null,
+    "example_ja": "この 本[ほん]を 新[あたら]しい のと 取[と]り替[か]えて ください。",
+    "example_vi": "Hãy đổi cuốn sách này sang cuốn mới.",
     "tatoeba_id": null
   },
   {
@@ -5775,8 +5775,8 @@
     "word": "手袋",
     "reading": "てぶくろ",
     "meaning_vi": "găng tay",
-    "example_ja": null,
-    "example_vi": null,
+    "example_ja": "手袋[てぶくろ]を して 出[で]かけます。",
+    "example_vi": "Tôi đeo găng tay rồi đi ra ngoài.",
     "tatoeba_id": null
   },
   {
@@ -5785,8 +5785,8 @@
     "word": "手伝う",
     "reading": "てつだう",
     "meaning_vi": "giúp; giúp đỡ",
-    "example_ja": null,
-    "example_vi": null,
+    "example_ja": "母[はは]の 仕事[しごと]を 手伝[てつだ]います。",
+    "example_vi": "Tôi giúp mẹ làm việc.",
     "tatoeba_id": null
   },
   {
@@ -5795,8 +5795,8 @@
     "word": "趣味",
     "reading": "しゅみ",
     "meaning_vi": "sở thích; thú vui",
-    "example_ja": null,
-    "example_vi": null,
+    "example_ja": "私[わたし]の 趣味[しゅみ]は 音楽[おんがく]です。",
+    "example_vi": "Sở thích của tôi là âm nhạc.",
     "tatoeba_id": null
   },
   {
@@ -5815,8 +5815,8 @@
     "word": "受ける",
     "reading": "うける",
     "meaning_vi": "nhận; dự (thi); chịu",
-    "example_ja": null,
-    "example_vi": null,
+    "example_ja": "来月[らいげつ] 日本語[にほんご]の 試験[しけん]を 受[う]けます。",
+    "example_vi": "Tháng sau tôi sẽ dự thi tiếng Nhật.",
     "tatoeba_id": null
   },
   {
@@ -5835,8 +5835,8 @@
     "word": "拾う",
     "reading": "ひろう",
     "meaning_vi": "nhặt; nhặt lên; chọn",
-    "example_ja": null,
-    "example_vi": null,
+    "example_ja": "道[みち]で 百円[ひゃくえん]を 拾[ひろ]いました。",
+    "example_vi": "Tôi nhặt được 100 yên trên đường.",
     "tatoeba_id": null
   },
   {
@@ -5865,8 +5865,8 @@
     "word": "習慣",
     "reading": "しゅうかん",
     "meaning_vi": "thói quen; phong tục; tập quán",
-    "example_ja": null,
-    "example_vi": null,
+    "example_ja": "毎朝[まいあさ] 歩[ある]く 習慣[しゅうかん]が あります。",
+    "example_vi": "Tôi có thói quen đi bộ mỗi sáng.",
     "tatoeba_id": null
   },
   {
@@ -5875,8 +5875,8 @@
     "word": "集まる",
     "reading": "あつまる",
     "meaning_vi": "tụ họp; tập trung (tự động)",
-    "example_ja": null,
-    "example_vi": null,
+    "example_ja": "駅[えき]の 前[まえ]に 友[とも]だちが 集[あつ]まります。",
+    "example_vi": "Bạn bè tụ tập trước ga.",
     "tatoeba_id": null
   },
   {
@@ -5885,8 +5885,8 @@
     "word": "集める",
     "reading": "あつめる",
     "meaning_vi": "thu thập; tập hợp (tha động); quyên góp",
-    "example_ja": null,
-    "example_vi": null,
+    "example_ja": "私[わたし]は 古[ふる]い 切手[きって]を 集[あつ]めます。",
+    "example_vi": "Tôi sưu tầm tem cũ.",
     "tatoeba_id": null
   },
   {
@@ -5905,8 +5905,8 @@
     "word": "住所",
     "reading": "じゅうしょ",
     "meaning_vi": "địa chỉ",
-    "example_ja": null,
-    "example_vi": null,
+    "example_ja": "ここに 住所[じゅうしょ]を 書[か]いて ください。",
+    "example_vi": "Hãy viết địa chỉ vào đây.",
     "tatoeba_id": null
   },
   {
@@ -5925,8 +5925,8 @@
     "word": "十分",
     "reading": "じゅうぶん",
     "meaning_vi": "đủ; đầy đủ; kỹ lưỡng",
-    "example_ja": null,
-    "example_vi": null,
+    "example_ja": "時間[じかん]は 十分[じゅうぶん]あります。",
+    "example_vi": "Thời gian thì đủ rồi.",
     "tatoeba_id": null
   },
   {
@@ -5935,8 +5935,8 @@
     "word": "柔道",
     "reading": "じゅうどう",
     "meaning_vi": "judo; nhu đạo",
-    "example_ja": null,
-    "example_vi": null,
+    "example_ja": "兄[あに]は 柔道[じゅうどう]を して います。",
+    "example_vi": "Anh trai tôi đang tập judo.",
     "tatoeba_id": null
   },
   {
@@ -5995,8 +5995,8 @@
     "word": "出席",
     "reading": "しゅっせき",
     "meaning_vi": "có mặt; tham dự",
-    "example_ja": null,
-    "example_vi": null,
+    "example_ja": "明日[あした]の 会[かい]ぎに 出席[しゅっせき]します。",
+    "example_vi": "Ngày mai tôi sẽ tham dự cuộc họp.",
     "tatoeba_id": null
   },
   {
@@ -6005,8 +6005,8 @@
     "word": "出発",
     "reading": "しゅっぱつ",
     "meaning_vi": "khởi hành; xuất phát",
-    "example_ja": null,
-    "example_vi": null,
+    "example_ja": "朝[あさ] 六時[ろくじ]に 出発[しゅっぱつ]します。",
+    "example_vi": "Tôi xuất phát lúc sáu giờ sáng.",
     "tatoeba_id": null
   },
   {
@@ -6025,8 +6025,8 @@
     "word": "できるだけ",
     "reading": "できるだけ",
     "meaning_vi": "cố hết sức có thể; càng… càng tốt",
-    "example_ja": null,
-    "example_vi": null,
+    "example_ja": "できるだけ 早[はや]く 来[き]て ください。",
+    "example_vi": "Hãy đến sớm hết mức có thể.",
     "tatoeba_id": null
   },
   {
@@ -6045,8 +6045,8 @@
     "word": "準備",
     "reading": "じゅんび",
     "meaning_vi": "chuẩn bị",
-    "example_ja": null,
-    "example_vi": null,
+    "example_ja": "旅行[りょこう]の 準備[じゅんび]を します。",
+    "example_vi": "Tôi chuẩn bị cho chuyến du lịch.",
     "tatoeba_id": null
   },
   {
@@ -6125,8 +6125,8 @@
     "word": "女性",
     "reading": "じょせい",
     "meaning_vi": "phụ nữ; nữ giới",
-    "example_ja": null,
-    "example_vi": null,
+    "example_ja": "あの 女性[じょせい]は 先生[せんせい]です。",
+    "example_vi": "Người phụ nữ kia là giáo viên.",
     "tatoeba_id": null
   },
   {
@@ -6135,8 +6135,8 @@
     "word": "そろそろ",
     "reading": "そろそろ",
     "meaning_vi": "sắp sửa; đã đến lúc; từ từ",
-    "example_ja": null,
-    "example_vi": null,
+    "example_ja": "そろそろ 帰[かえ]りましょう。",
+    "example_vi": "Sắp đến lúc về rồi.",
     "tatoeba_id": null
   },
   {
@@ -6145,8 +6145,8 @@
     "word": "勝つ",
     "reading": "かつ",
     "meaning_vi": "thắng; chiến thắng",
-    "example_ja": null,
-    "example_vi": null,
+    "example_ja": "今日[きょう]の しあいに 勝[か]ちたいです。",
+    "example_vi": "Tôi muốn thắng trận đấu hôm nay.",
     "tatoeba_id": null
   },
   {
@@ -6155,8 +6155,8 @@
     "word": "召し上がる",
     "reading": "めしあがる",
     "meaning_vi": "ăn; uống (kính ngữ)",
-    "example_ja": null,
-    "example_vi": null,
+    "example_ja": "どうぞ たくさん 召[め]し上[あ]がって ください。",
+    "example_vi": "Xin mời ăn thật nhiều.",
     "tatoeba_id": null
   },
   {
@@ -6165,8 +6165,8 @@
     "word": "将来",
     "reading": "しょうらい",
     "meaning_vi": "tương lai",
-    "example_ja": null,
-    "example_vi": null,
+    "example_ja": "将来[しょうらい]は 医者[いしゃ]に なりたいです。",
+    "example_vi": "Trong tương lai tôi muốn trở thành bác sĩ.",
     "tatoeba_id": null
   },
   {
@@ -6185,8 +6185,8 @@
     "word": "小学校",
     "reading": "しょうがっこう",
     "meaning_vi": "trường tiểu học",
-    "example_ja": null,
-    "example_vi": null,
+    "example_ja": "小学校[しょうがっこう]まで 歩[ある]いて 行[い]きます。",
+    "example_vi": "Tôi đi bộ đến trường tiểu học.",
     "tatoeba_id": null
   },
   {
@@ -6195,8 +6195,8 @@
     "word": "小説",
     "reading": "しょうせつ",
     "meaning_vi": "tiểu thuyết",
-    "example_ja": null,
-    "example_vi": null,
+    "example_ja": "この 小説[しょうせつ]は おもしろいです。",
+    "example_vi": "Cuốn tiểu thuyết này hay.",
     "tatoeba_id": null
   },
   {
@@ -6205,8 +6205,8 @@
     "word": "小鳥",
     "reading": "ことり",
     "meaning_vi": "chim nhỏ",
-    "example_ja": null,
-    "example_vi": null,
+    "example_ja": "小鳥[ことり]が 木[き]の 上[うえ]で ないて います。",
+    "example_vi": "Chim nhỏ đang hót trên cây.",
     "tatoeba_id": null
   },
   {
@@ -6235,8 +6235,8 @@
     "word": "とこや",
     "reading": "とこや",
     "meaning_vi": "tiệm cắt tóc; thợ cắt tóc",
-    "example_ja": null,
-    "example_vi": null,
+    "example_ja": "とこやで かみを 切[き]って もらいます。",
+    "example_vi": "Tôi cắt tóc ở tiệm cắt tóc.",
     "tatoeba_id": null
   },
   {
@@ -6245,8 +6245,8 @@
     "word": "承知",
     "reading": "しょうち",
     "meaning_vi": "biết; đồng ý; chấp thuận",
-    "example_ja": null,
-    "example_vi": null,
+    "example_ja": "はい 承知[しょうち]しました。",
+    "example_vi": "Vâng, tôi đã hiểu rồi ạ.",
     "tatoeba_id": null
   },
   {
@@ -6255,8 +6255,8 @@
     "word": "招待",
     "reading": "しょうたい",
     "meaning_vi": "mời; lời mời",
-    "example_ja": null,
-    "example_vi": null,
+    "example_ja": "友[とも]だちを うちに 招待[しょうたい]します。",
+    "example_vi": "Tôi mời bạn đến nhà.",
     "tatoeba_id": null
   },
   {
@@ -6275,8 +6275,8 @@
     "word": "消しゴム",
     "reading": "けしゴム",
     "meaning_vi": "cục tẩy; gôm",
-    "example_ja": null,
-    "example_vi": null,
+    "example_ja": "消[け]しゴムを 貸[か]して ください。",
+    "example_vi": "Hãy cho tôi mượn cục tẩy.",
     "tatoeba_id": null
   },
   {
@@ -6295,8 +6295,8 @@
     "word": "焼く",
     "reading": "やく",
     "meaning_vi": "nướng; đốt; nung",
-    "example_ja": null,
-    "example_vi": null,
+    "example_ja": "魚[さかな]を 焼[や]きます。",
+    "example_vi": "Tôi nướng cá.",
     "tatoeba_id": null
   },
   {
@@ -6305,8 +6305,8 @@
     "word": "焼ける",
     "reading": "やける",
     "meaning_vi": "cháy; được nướng; cháy nắng",
-    "example_ja": null,
-    "example_vi": null,
+    "example_ja": "肉[にく]が よく 焼[や]けました。",
+    "example_vi": "Thịt đã được nướng chín kỹ.",
     "tatoeba_id": null
   },
   {
@@ -6315,8 +6315,8 @@
     "word": "笑う",
     "reading": "わらう",
     "meaning_vi": "cười; mỉm cười; chê cười",
-    "example_ja": null,
-    "example_vi": null,
+    "example_ja": "友[とも]だちの 話[はなし]を 聞[き]いて 笑[わら]いました。",
+    "example_vi": "Nghe chuyện của bạn, tôi bật cười.",
     "tatoeba_id": null
   },
   {
@@ -6325,8 +6325,8 @@
     "word": "紹介",
     "reading": "しょうかい",
     "meaning_vi": "giới thiệu",
-    "example_ja": null,
-    "example_vi": null,
+    "example_ja": "友[とも]だちを 紹介[しょうかい]します。",
+    "example_vi": "Tôi xin giới thiệu bạn của tôi.",
     "tatoeba_id": null
   },
   {
@@ -6345,8 +6345,8 @@
     "word": "上がる",
     "reading": "あがる",
     "meaning_vi": "lên; đi lên; tăng lên; vào (nhà)",
-    "example_ja": null,
-    "example_vi": null,
+    "example_ja": "どうぞ 上[あ]がって ください。",
+    "example_vi": "Xin mời vào nhà.",
     "tatoeba_id": null
   },
   {
@@ -6395,8 +6395,8 @@
     "word": "場合",
     "reading": "ばあい",
     "meaning_vi": "trường hợp; tình huống",
-    "example_ja": null,
-    "example_vi": null,
+    "example_ja": "雨[あめ]の 場合[ばあい]は 行[い]きません。",
+    "example_vi": "Nếu trời mưa thì tôi không đi.",
     "tatoeba_id": null
   },
   {
@@ -6405,8 +6405,8 @@
     "word": "場所",
     "reading": "ばしょ",
     "meaning_vi": "nơi; chỗ; địa điểm",
-    "example_ja": null,
-    "example_vi": null,
+    "example_ja": "会[あ]う 場所[ばしょ]を 教[おし]えて ください。",
+    "example_vi": "Hãy cho tôi biết nơi gặp nhau.",
     "tatoeba_id": null
   },
   {
@@ -6415,8 +6415,8 @@
     "word": "畳",
     "reading": "たたみ",
     "meaning_vi": "chiếu tatami",
-    "example_ja": null,
-    "example_vi": null,
+    "example_ja": "畳[たたみ]の 上[うえ]で ねます。",
+    "example_vi": "Tôi ngủ trên chiếu tatami.",
     "tatoeba_id": null
   },
   {
@@ -6425,8 +6425,8 @@
     "word": "飾る",
     "reading": "かざる",
     "meaning_vi": "trang trí; trưng bày",
-    "example_ja": null,
-    "example_vi": null,
+    "example_ja": "家[いえ]に 花[はな]を 飾[かざ]ります。",
+    "example_vi": "Tôi trang trí hoa trong nhà.",
     "tatoeba_id": null
   },
   {
@@ -6435,8 +6435,8 @@
     "word": "植える",
     "reading": "うえる",
     "meaning_vi": "trồng; cấy",
-    "example_ja": null,
-    "example_vi": null,
+    "example_ja": "山[やま]に 木[き]を 植[う]えました。",
+    "example_vi": "Tôi đã trồng cây trên núi.",
     "tatoeba_id": null
   },
   {
@@ -6455,8 +6455,8 @@
     "word": "触る",
     "reading": "さわる",
     "meaning_vi": "chạm; sờ",
-    "example_ja": null,
-    "example_vi": null,
+    "example_ja": "この 花[はな]に 触[さわ]らないで ください。",
+    "example_vi": "Xin đừng chạm vào bông hoa này.",
     "tatoeba_id": null
   },
   {
@@ -6485,8 +6485,8 @@
     "word": "食事",
     "reading": "しょくじ",
     "meaning_vi": "bữa ăn; dùng bữa",
-    "example_ja": null,
-    "example_vi": null,
+    "example_ja": "毎日[まいにち] 家族[かぞく]と 食事[しょくじ]を します。",
+    "example_vi": "Mỗi ngày tôi ăn cơm cùng gia đình.",
     "tatoeba_id": null
   },
   {
@@ -6505,8 +6505,8 @@
     "word": "食料品",
     "reading": "しょくりょうひん",
     "meaning_vi": "thực phẩm; hàng tạp hóa",
-    "example_ja": null,
-    "example_vi": null,
+    "example_ja": "食料品[しょくりょうひん]を 買[か]いに 行[い]きます。",
+    "example_vi": "Tôi đi mua thực phẩm.",
     "tatoeba_id": null
   },
   {
@@ -6525,8 +6525,8 @@
     "word": "寝坊",
     "reading": "ねぼう",
     "meaning_vi": "ngủ dậy muộn; ngủ nướng",
-    "example_ja": null,
-    "example_vi": null,
+    "example_ja": "今朝[けさ] 寝坊[ねぼう]して しまいました。",
+    "example_vi": "Sáng nay tôi ngủ dậy muộn mất rồi.",
     "tatoeba_id": null
   },
   {
@@ -6535,8 +6535,8 @@
     "word": "心",
     "reading": "こころ",
     "meaning_vi": "tâm; lòng; tâm hồn",
-    "example_ja": null,
-    "example_vi": null,
+    "example_ja": "あの 人[ひと]は 心[こころ]が きれいです。",
+    "example_vi": "Người đó có tấm lòng đẹp.",
     "tatoeba_id": null
   },
   {
@@ -6545,8 +6545,8 @@
     "word": "心配",
     "reading": "しんぱい",
     "meaning_vi": "lo lắng; lo ngại",
-    "example_ja": null,
-    "example_vi": null,
+    "example_ja": "母[はは]が 心配[しんぱい]して います。",
+    "example_vi": "Mẹ tôi đang lo lắng.",
     "tatoeba_id": null
   },
   {
@@ -6575,8 +6575,8 @@
     "word": "新聞社",
     "reading": "しんぶんしゃ",
     "meaning_vi": "tòa soạn báo; công ty báo chí",
-    "example_ja": null,
-    "example_vi": null,
+    "example_ja": "新聞社[しんぶんしゃ]は 駅[えき]の 近[ちか]くに あります。",
+    "example_vi": "Tòa soạn báo ở gần ga.",
     "tatoeba_id": null
   },
   {
@@ -6585,8 +6585,8 @@
     "word": "森",
     "reading": "もり",
     "meaning_vi": "rừng",
-    "example_ja": null,
-    "example_vi": null,
+    "example_ja": "森[もり]の 中[なか]を 歩[ある]きます。",
+    "example_vi": "Tôi đi bộ trong rừng.",
     "tatoeba_id": null
   },
   {
@@ -6595,8 +6595,8 @@
     "word": "深い",
     "reading": "ふかい",
     "meaning_vi": "sâu; dày đặc; thân thiết",
-    "example_ja": null,
-    "example_vi": null,
+    "example_ja": "この 海[うみ]は 深[ふか]いです。",
+    "example_vi": "Biển này sâu.",
     "tatoeba_id": null
   },
   {
@@ -6605,8 +6605,8 @@
     "word": "申し上げる",
     "reading": "もうしあげる",
     "meaning_vi": "nói; thưa (khiêm nhường)",
-    "example_ja": null,
-    "example_vi": null,
+    "example_ja": "先生[せんせい]に 一言[ひとこと] 申[もう]し上[あ]げます。",
+    "example_vi": "Tôi xin thưa với thầy một lời.",
     "tatoeba_id": null
   },
   {
@@ -6615,8 +6615,8 @@
     "word": "申す",
     "reading": "もうす",
     "meaning_vi": "nói; tên là (khiêm nhường)",
-    "example_ja": null,
-    "example_vi": null,
+    "example_ja": "私[わたし]は 山田[やまだ]と 申[もう]します。",
+    "example_vi": "Tôi tên là Yamada.",
     "tatoeba_id": null
   },
   {
@@ -6625,8 +6625,8 @@
     "word": "まじめ",
     "reading": "まじめ",
     "meaning_vi": "nghiêm túc; chăm chỉ; thật thà",
-    "example_ja": null,
-    "example_vi": null,
+    "example_ja": "兄[あに]は まじめな 人[ひと]です。",
+    "example_vi": "Anh trai tôi là người nghiêm túc.",
     "tatoeba_id": null
   },
   {
@@ -6635,8 +6635,8 @@
     "word": "神社",
     "reading": "じんじゃ",
     "meaning_vi": "đền thờ Thần đạo",
-    "example_ja": null,
-    "example_vi": null,
+    "example_ja": "日曜日[にちようび]に 神社[じんじゃ]へ 行[い]きました。",
+    "example_vi": "Chủ nhật tôi đã đến đền thờ.",
     "tatoeba_id": null
   },
   {
@@ -6645,8 +6645,8 @@
     "word": "親",
     "reading": "おや",
     "meaning_vi": "bố mẹ; cha mẹ",
-    "example_ja": null,
-    "example_vi": null,
+    "example_ja": "親[おや]に 電話[でんわ]を かけます。",
+    "example_vi": "Tôi gọi điện cho bố mẹ.",
     "tatoeba_id": null
   },
   {
@@ -6655,8 +6655,8 @@
     "word": "親切",
     "reading": "しんせつ",
     "meaning_vi": "tốt bụng; tử tế; thân thiện",
-    "example_ja": null,
-    "example_vi": null,
+    "example_ja": "あの 人[ひと]は とても 親切[しんせつ]です。",
+    "example_vi": "Người đó rất tử tế.",
     "tatoeba_id": null
   },
   {
@@ -6675,8 +6675,8 @@
     "word": "進む",
     "reading": "すすむ",
     "meaning_vi": "tiến lên; tiến triển; học lên (cấp)",
-    "example_ja": null,
-    "example_vi": null,
+    "example_ja": "仕事[しごと]が 少[すこ]しずつ 進[すす]んで います。",
+    "example_vi": "Công việc đang tiến triển từng chút một.",
     "tatoeba_id": null
   },
   {
@@ -6685,8 +6685,8 @@
     "word": "人形",
     "reading": "にんぎょう",
     "meaning_vi": "búp bê; con rối",
-    "example_ja": null,
-    "example_vi": null,
+    "example_ja": "妹[いもうと]は 人形[にんぎょう]が すきです。",
+    "example_vi": "Em gái tôi thích búp bê.",
     "tatoeba_id": null
   },
   {
@@ -6695,8 +6695,8 @@
     "word": "人口",
     "reading": "じんこう",
     "meaning_vi": "dân số",
-    "example_ja": null,
-    "example_vi": null,
+    "example_ja": "この 町[まち]は 人口[じんこう]が 多[おお]いです。",
+    "example_vi": "Thị trấn này đông dân.",
     "tatoeba_id": null
   },
   {
@@ -6705,8 +6705,8 @@
     "word": "ごみ",
     "reading": "ごみ",
     "meaning_vi": "rác",
-    "example_ja": null,
-    "example_vi": null,
+    "example_ja": "ごみは ここに 出[だ]して ください。",
+    "example_vi": "Hãy bỏ rác ra chỗ này.",
     "tatoeba_id": null
   },
   {
@@ -6715,8 +6715,8 @@
     "word": "尋ねる",
     "reading": "たずねる",
     "meaning_vi": "hỏi; tìm hiểu",
-    "example_ja": null,
-    "example_vi": null,
+    "example_ja": "道[みち]を 尋[たず]ねました。",
+    "example_vi": "Tôi đã hỏi đường.",
     "tatoeba_id": null
   },
   {
@@ -6755,8 +6755,8 @@
     "word": "水泳",
     "reading": "すいえい",
     "meaning_vi": "bơi lội",
-    "example_ja": null,
-    "example_vi": null,
+    "example_ja": "夏[なつ]は 水泳[すいえい]を します。",
+    "example_vi": "Mùa hè tôi đi bơi.",
     "tatoeba_id": null
   },
   {
@@ -6765,8 +6765,8 @@
     "word": "水道",
     "reading": "すいどう",
     "meaning_vi": "hệ thống nước; nước máy",
-    "example_ja": null,
-    "example_vi": null,
+    "example_ja": "水道[すいどう]の 水[みず]を 飲[の]みます。",
+    "example_vi": "Tôi uống nước máy.",
     "tatoeba_id": null
   },
   {
@@ -6785,8 +6785,8 @@
     "word": "ずいぶん",
     "reading": "ずいぶん",
     "meaning_vi": "khá; rất; vô cùng",
-    "example_ja": null,
-    "example_vi": null,
+    "example_ja": "ずいぶん 大[おお]きく なりましたね。",
+    "example_vi": "Em lớn lên nhiều quá nhỉ.",
     "tatoeba_id": null
   },
   {
@@ -6795,8 +6795,8 @@
     "word": "数学",
     "reading": "すうがく",
     "meaning_vi": "toán học",
-    "example_ja": null,
-    "example_vi": null,
+    "example_ja": "数学[すうがく]の 先生[せんせい]は 男[おとこ]の 人[ひと]です。",
+    "example_vi": "Giáo viên môn toán là nam.",
     "tatoeba_id": null
   },
   {
@@ -6805,8 +6805,8 @@
     "word": "世界",
     "reading": "せかい",
     "meaning_vi": "thế giới",
-    "example_ja": null,
-    "example_vi": null,
+    "example_ja": "世界[せかい]を 旅[たび]したいです。",
+    "example_vi": "Tôi muốn đi du lịch khắp thế giới.",
     "tatoeba_id": null
   },
   {
@@ -6815,8 +6815,8 @@
     "word": "世話",
     "reading": "せわ",
     "meaning_vi": "chăm sóc; giúp đỡ; phiền toái",
-    "example_ja": null,
-    "example_vi": null,
+    "example_ja": "母[はは]は 犬[いぬ]の 世話[せわ]を します。",
+    "example_vi": "Mẹ tôi chăm sóc con chó.",
     "tatoeba_id": null
   },
   {
@@ -6825,8 +6825,8 @@
     "word": "ぜひ",
     "reading": "ぜひ",
     "meaning_vi": "nhất định; chắc chắn (xin hãy…)",
-    "example_ja": null,
-    "example_vi": null,
+    "example_ja": "ぜひ また 来[き]て ください。",
+    "example_vi": "Xin nhất định hãy đến lần nữa.",
     "tatoeba_id": null
   },
   {
@@ -6835,8 +6835,8 @@
     "word": "凄い",
     "reading": "すごい",
     "meaning_vi": "tuyệt vời; ghê gớm; kinh khủng",
-    "example_ja": null,
-    "example_vi": null,
+    "example_ja": "凄[すご]い 雨[あめ]ですね。",
+    "example_vi": "Mưa khủng khiếp nhỉ.",
     "tatoeba_id": null
   },
   {
@@ -6855,8 +6855,8 @@
     "word": "なるべく",
     "reading": "なるべく",
     "meaning_vi": "càng... càng tốt; cố hết mức; nếu có thể",
-    "example_ja": null,
-    "example_vi": null,
+    "example_ja": "なるべく 早[はや]く ねます。",
+    "example_vi": "Tôi cố gắng đi ngủ sớm.",
     "tatoeba_id": null
   },
   {
@@ -6865,8 +6865,8 @@
     "word": "なるほど",
     "reading": "なるほど",
     "meaning_vi": "ra vậy; quả thật; đúng là",
-    "example_ja": null,
-    "example_vi": null,
+    "example_ja": "なるほど そうですね。",
+    "example_vi": "Ra vậy, đúng thế nhỉ.",
     "tatoeba_id": null
   },
   {
@@ -6875,8 +6875,8 @@
     "word": "政治",
     "reading": "せいじ",
     "meaning_vi": "chính trị",
-    "example_ja": null,
-    "example_vi": null,
+    "example_ja": "政治[せいじ]の 話[はなし]は むずかしいです。",
+    "example_vi": "Chuyện chính trị thì khó.",
     "tatoeba_id": null
   },
   {
@@ -6885,8 +6885,8 @@
     "word": "星",
     "reading": "ほし",
     "meaning_vi": "ngôi sao; sao",
-    "example_ja": null,
-    "example_vi": null,
+    "example_ja": "夜[よる]の 空[そら]に 星[ほし]が 見[み]えます。",
+    "example_vi": "Trên bầu trời đêm có thể thấy sao.",
     "tatoeba_id": null
   },
   {
@@ -6915,8 +6915,8 @@
     "word": "正しい",
     "reading": "ただしい",
     "meaning_vi": "đúng; chính xác; chính trực",
-    "example_ja": null,
-    "example_vi": null,
+    "example_ja": "答[こた]えは 正[ただ]しいです。",
+    "example_vi": "Đáp án này đúng.",
     "tatoeba_id": null
   },
   {
@@ -6925,8 +6925,8 @@
     "word": "生きる",
     "reading": "いきる",
     "meaning_vi": "sống; sinh sống; kiếm sống",
-    "example_ja": null,
-    "example_vi": null,
+    "example_ja": "人[ひと]は 水[みず]が なければ 生[い]きられません。",
+    "example_vi": "Con người không có nước thì không sống được.",
     "tatoeba_id": null
   },
   {
@@ -6945,8 +6945,8 @@
     "word": "生活",
     "reading": "せいかつ",
     "meaning_vi": "cuộc sống; sinh hoạt",
-    "example_ja": null,
-    "example_vi": null,
+    "example_ja": "日本[にほん]の 生活[せいかつ]に なれました。",
+    "example_vi": "Tôi đã quen với cuộc sống ở Nhật.",
     "tatoeba_id": null
   },
   {
@@ -6955,8 +6955,8 @@
     "word": "生産",
     "reading": "せいさん",
     "meaning_vi": "sản xuất",
-    "example_ja": null,
-    "example_vi": null,
+    "example_ja": "この 工場[こうじょう]で 車[くるま]を 生産[せいさん]して います。",
+    "example_vi": "Nhà máy này sản xuất ô tô.",
     "tatoeba_id": null
   },
   {
@@ -6975,8 +6975,8 @@
     "word": "盛ん",
     "reading": "さかん",
     "meaning_vi": "thịnh vượng; phát triển; sôi nổi",
-    "example_ja": null,
-    "example_vi": null,
+    "example_ja": "サッカーが 盛[さか]んな 国[くに]です。",
+    "example_vi": "Đây là đất nước có bóng đá rất thịnh hành.",
     "tatoeba_id": null
   },
   {
@@ -7005,8 +7005,8 @@
     "word": "西洋",
     "reading": "せいよう",
     "meaning_vi": "phương Tây; Tây phương",
-    "example_ja": null,
-    "example_vi": null,
+    "example_ja": "西洋[せいよう]の 音楽[おんがく]を 聞[き]きます。",
+    "example_vi": "Tôi nghe nhạc phương Tây.",
     "tatoeba_id": null
   },
   {
@@ -7045,8 +7045,8 @@
     "word": "席",
     "reading": "せき",
     "meaning_vi": "chỗ ngồi; ghế",
-    "example_ja": null,
-    "example_vi": null,
+    "example_ja": "ここの 席[せき]は あいて いますか？",
+    "example_vi": "Chỗ ngồi này còn trống không?",
     "tatoeba_id": null
   },
   {
@@ -7055,8 +7055,8 @@
     "word": "昔",
     "reading": "むかし",
     "meaning_vi": "ngày xưa; thời xưa",
-    "example_ja": null,
-    "example_vi": null,
+    "example_ja": "昔[むかし] この 町[まち]に 住[す]んで いました。",
+    "example_vi": "Ngày xưa tôi từng sống ở thị trấn này.",
     "tatoeba_id": null
   },
   {
@@ -7065,8 +7065,8 @@
     "word": "石",
     "reading": "いし",
     "meaning_vi": "đá; hòn đá",
-    "example_ja": null,
-    "example_vi": null,
+    "example_ja": "川[かわ]の 中[なか]に 大[おお]きな 石[いし]が あります。",
+    "example_vi": "Có một hòn đá lớn ở giữa sông.",
     "tatoeba_id": null
   },
   {
@@ -7085,8 +7085,8 @@
     "word": "つもり",
     "reading": "つもり",
     "meaning_vi": "định; ý định; tưởng là",
-    "example_ja": null,
-    "example_vi": null,
+    "example_ja": "来年[らいねん] 日本[にほん]へ 行[い]く つもりです。",
+    "example_vi": "Năm sau tôi định đi Nhật.",
     "tatoeba_id": null
   },
   {
@@ -7105,8 +7105,8 @@
     "word": "あかちゃん",
     "reading": "あかちゃん",
     "meaning_vi": "em bé",
-    "example_ja": null,
-    "example_vi": null,
+    "example_ja": "あかちゃんが わらいました。",
+    "example_vi": "Em bé đã cười.",
     "tatoeba_id": null
   },
   {
@@ -7115,8 +7115,8 @@
     "word": "赤ん坊",
     "reading": "あかんぼう",
     "meaning_vi": "em bé; trẻ sơ sinh",
-    "example_ja": null,
-    "example_vi": null,
+    "example_ja": "赤[あか]ん坊[ぼう]が ねて います。",
+    "example_vi": "Em bé đang ngủ.",
     "tatoeba_id": null
   },
   {
@@ -7155,8 +7155,8 @@
     "word": "折る",
     "reading": "おる",
     "meaning_vi": "bẻ gãy; gập; gấp",
-    "example_ja": null,
-    "example_vi": null,
+    "example_ja": "紙[かみ]を 二[ふた]つに 折[お]ります。",
+    "example_vi": "Tôi gập tờ giấy làm đôi.",
     "tatoeba_id": null
   },
   {
@@ -7165,8 +7165,8 @@
     "word": "折れる",
     "reading": "おれる",
     "meaning_vi": "gãy; bị gập; nhượng bộ",
-    "example_ja": null,
-    "example_vi": null,
+    "example_ja": "木[き]の えだが 折[お]れました。",
+    "example_vi": "Cành cây đã gãy.",
     "tatoeba_id": null
   },
   {
@@ -7175,8 +7175,8 @@
     "word": "説明",
     "reading": "せつめい",
     "meaning_vi": "giải thích; trình bày",
-    "example_ja": null,
-    "example_vi": null,
+    "example_ja": "先生[せんせい]が 日本語[にほんご]で 説明[せつめい]します。",
+    "example_vi": "Thầy giáo giải thích bằng tiếng Nhật.",
     "tatoeba_id": null
   },
   {
@@ -7205,8 +7205,8 @@
     "word": "まず",
     "reading": "まず",
     "meaning_vi": "trước hết; trước tiên; có lẽ",
-    "example_ja": null,
-    "example_vi": null,
+    "example_ja": "まず 名前[なまえ]を 書[か]いて ください。",
+    "example_vi": "Trước hết hãy viết tên.",
     "tatoeba_id": null
   },
   {
@@ -7245,8 +7245,8 @@
     "word": "先輩",
     "reading": "せんぱい",
     "meaning_vi": "đàn anh; tiền bối",
-    "example_ja": null,
-    "example_vi": null,
+    "example_ja": "会社[かいしゃ]の 先輩[せんぱい]に 聞[き]きます。",
+    "example_vi": "Tôi hỏi tiền bối ở công ty.",
     "tatoeba_id": null
   },
   {
@@ -7275,8 +7275,8 @@
     "word": "戦争",
     "reading": "せんそう",
     "meaning_vi": "chiến tranh",
-    "example_ja": null,
-    "example_vi": null,
+    "example_ja": "戦争[せんそう]は もう 見[み]たく ありません。",
+    "example_vi": "Tôi không muốn thấy chiến tranh nữa.",
     "tatoeba_id": null
   },
   {
@@ -7285,8 +7285,8 @@
     "word": "浅い",
     "reading": "あさい",
     "meaning_vi": "nông; cạn; sơ sài",
-    "example_ja": null,
-    "example_vi": null,
+    "example_ja": "この 川[かわ]は 浅[あさ]いです。",
+    "example_vi": "Con sông này nông.",
     "tatoeba_id": null
   },
   {
@@ -7315,8 +7315,8 @@
     "word": "線",
     "reading": "せん",
     "meaning_vi": "đường; tuyến; dây",
-    "example_ja": null,
-    "example_vi": null,
+    "example_ja": "白[しろ]い 線[せん]の 後[うし]ろに 立[た]ちます。",
+    "example_vi": "Tôi đứng sau vạch trắng.",
     "tatoeba_id": null
   },
   {
@@ -7335,8 +7335,8 @@
     "word": "ぜんぜん",
     "reading": "ぜんぜん",
     "meaning_vi": "hoàn toàn (không); hoàn toàn",
-    "example_ja": null,
-    "example_vi": null,
+    "example_ja": "肉[にく]は ぜんぜん 食[た]べません。",
+    "example_vi": "Tôi hoàn toàn không ăn thịt.",
     "tatoeba_id": null
   },
   {
@@ -7355,8 +7355,8 @@
     "word": "祖父",
     "reading": "そふ",
     "meaning_vi": "ông (nội/ngoại) của mình",
-    "example_ja": null,
-    "example_vi": null,
+    "example_ja": "祖父[そふ]は 毎朝[まいあさ] 新聞[しんぶん]を 読[よ]みます。",
+    "example_vi": "Ông tôi đọc báo mỗi sáng.",
     "tatoeba_id": null
   },
   {
@@ -7365,8 +7365,8 @@
     "word": "祖母",
     "reading": "そぼ",
     "meaning_vi": "bà (nội/ngoại) của mình",
-    "example_ja": null,
-    "example_vi": null,
+    "example_ja": "祖母[そぼ]は 山[やま]に 住[す]んで います。",
+    "example_vi": "Bà tôi sống trên núi.",
     "tatoeba_id": null
   },
   {
@@ -7375,8 +7375,8 @@
     "word": "すばらしい",
     "reading": "すばらしい",
     "meaning_vi": "tuyệt vời; tuyệt diệu",
-    "example_ja": null,
-    "example_vi": null,
+    "example_ja": "すばらしい 天気[てんき]ですね。",
+    "example_vi": "Thời tiết tuyệt vời nhỉ.",
     "tatoeba_id": null
   },
   {
@@ -7395,8 +7395,8 @@
     "word": "相談",
     "reading": "そうだん",
     "meaning_vi": "bàn bạc; xin ý kiến",
-    "example_ja": null,
-    "example_vi": null,
+    "example_ja": "先生[せんせい]に 相談[そうだん]します。",
+    "example_vi": "Tôi bàn bạc với thầy giáo.",
     "tatoeba_id": null
   },
   {
@@ -7415,8 +7415,8 @@
     "word": "草",
     "reading": "くさ",
     "meaning_vi": "cỏ; cây cỏ",
-    "example_ja": null,
-    "example_vi": null,
+    "example_ja": "草[くさ]の 上[うえ]で 休[やす]みます。",
+    "example_vi": "Tôi nghỉ ngơi trên bãi cỏ.",
     "tatoeba_id": null
   },
   {
@@ -7435,8 +7435,8 @@
     "word": "送る",
     "reading": "おくる",
     "meaning_vi": "gửi; tiễn; đưa",
-    "example_ja": null,
-    "example_vi": null,
+    "example_ja": "母[はは]に 手紙[てがみ]を 送[おく]ります。",
+    "example_vi": "Tôi gửi thư cho mẹ.",
     "tatoeba_id": null
   },
   {
@@ -7445,8 +7445,8 @@
     "word": "騒ぐ",
     "reading": "さわぐ",
     "meaning_vi": "làm ồn; náo động; ồn ào",
-    "example_ja": null,
-    "example_vi": null,
+    "example_ja": "夜[よる]は 騒[さわ]がないで ください。",
+    "example_vi": "Ban đêm xin đừng làm ồn.",
     "tatoeba_id": null
   },
   {
@@ -7465,8 +7465,8 @@
     "word": "息子",
     "reading": "むすこ",
     "meaning_vi": "con trai",
-    "example_ja": null,
-    "example_vi": null,
+    "example_ja": "息子[むすこ]は 小学校[しょうがっこう]に 行[い]って います。",
+    "example_vi": "Con trai tôi đang đi học ở trường tiểu học.",
     "tatoeba_id": null
   },
   {
@@ -7485,8 +7485,8 @@
     "word": "足す",
     "reading": "たす",
     "meaning_vi": "cộng; thêm vào",
-    "example_ja": null,
-    "example_vi": null,
+    "example_ja": "二[に]に 三[さん]を 足[た]します。",
+    "example_vi": "Cộng 3 vào 2.",
     "tatoeba_id": null
   },
   {
@@ -7495,8 +7495,8 @@
     "word": "足りる",
     "reading": "たりる",
     "meaning_vi": "đủ; xứng đáng",
-    "example_ja": null,
-    "example_vi": null,
+    "example_ja": "お金[かね]が 足[た]りません。",
+    "example_vi": "Tiền không đủ.",
     "tatoeba_id": null
   },
   {
@@ -7515,8 +7515,8 @@
     "word": "続く",
     "reading": "つづく",
     "meaning_vi": "tiếp tục; kéo dài",
-    "example_ja": null,
-    "example_vi": null,
+    "example_ja": "雨[あめ]が 三日[みっか] 続[つづ]いて います。",
+    "example_vi": "Mưa kéo dài đã ba ngày.",
     "tatoeba_id": null
   },
   {
@@ -7525,8 +7525,8 @@
     "word": "続ける",
     "reading": "つづける",
     "meaning_vi": "tiếp tục (làm); duy trì",
-    "example_ja": null,
-    "example_vi": null,
+    "example_ja": "毎日[まいにち] 日本語[にほんご]の 勉強[べんきょう]を 続[つづ]けます。",
+    "example_vi": "Mỗi ngày tôi tiếp tục học tiếng Nhật.",
     "tatoeba_id": null
   },
   {
@@ -7535,8 +7535,8 @@
     "word": "卒業",
     "reading": "そつぎょう",
     "meaning_vi": "tốt nghiệp",
-    "example_ja": null,
-    "example_vi": null,
+    "example_ja": "来年[らいねん] 大学[だいがく]を 卒業[そつぎょう]します。",
+    "example_vi": "Năm sau tôi sẽ tốt nghiệp đại học.",
     "tatoeba_id": null
   },
   {
@@ -7595,8 +7595,8 @@
     "word": "太る",
     "reading": "ふとる",
     "meaning_vi": "béo lên; tăng cân",
-    "example_ja": null,
-    "example_vi": null,
+    "example_ja": "食[た]べすぎると 太[ふと]ります。",
+    "example_vi": "Ăn quá nhiều sẽ béo lên.",
     "tatoeba_id": null
   },
   {
@@ -7605,8 +7605,8 @@
     "word": "打つ",
     "reading": "うつ",
     "meaning_vi": "đánh; đập; gõ",
-    "example_ja": null,
-    "example_vi": null,
+    "example_ja": "手[て]で ボールを 打[う]ちます。",
+    "example_vi": "Tôi đánh bóng bằng tay.",
     "tatoeba_id": null
   },
   {
@@ -7615,8 +7615,8 @@
     "word": "だめ",
     "reading": "だめ",
     "meaning_vi": "không được; vô ích; hỏng; cấm",
-    "example_ja": null,
-    "example_vi": null,
+    "example_ja": "ここで 写真[しゃしん]を とっては だめです。",
+    "example_vi": "Không được chụp ảnh ở đây.",
     "tatoeba_id": null
   },
   {
@@ -7655,8 +7655,8 @@
     "word": "退院",
     "reading": "たいいん",
     "meaning_vi": "xuất viện",
-    "example_ja": null,
-    "example_vi": null,
+    "example_ja": "父[ちち]は 来週[らいしゅう] 退院[たいいん]します。",
+    "example_vi": "Tuần sau bố tôi sẽ xuất viện.",
     "tatoeba_id": null
   },
   {
@@ -7695,8 +7695,8 @@
     "word": "大学生",
     "reading": "だいがくせい",
     "meaning_vi": "sinh viên đại học",
-    "example_ja": null,
-    "example_vi": null,
+    "example_ja": "姉[あね]は 大学生[だいがくせい]です。",
+    "example_vi": "Chị gái tôi là sinh viên đại học.",
     "tatoeba_id": null
   },
   {
@@ -7725,8 +7725,8 @@
     "word": "大事",
     "reading": "だいじ",
     "meaning_vi": "quan trọng; quý giá; hệ trọng",
-    "example_ja": null,
-    "example_vi": null,
+    "example_ja": "これは 大事[だいじ]な 本[ほん]です。",
+    "example_vi": "Đây là cuốn sách quan trọng.",
     "tatoeba_id": null
   },
   {
@@ -7775,8 +7775,8 @@
     "word": "大体",
     "reading": "だいたい",
     "meaning_vi": "đại khái; nói chung; hầu hết",
-    "example_ja": null,
-    "example_vi": null,
+    "example_ja": "仕事[しごと]は 大体[だいたい] 終[お]わりました。",
+    "example_vi": "Công việc đại khái đã xong.",
     "tatoeba_id": null
   },
   {
@@ -7785,8 +7785,8 @@
     "word": "たいてい",
     "reading": "たいてい",
     "meaning_vi": "thường; hầu hết; chắc là",
-    "example_ja": null,
-    "example_vi": null,
+    "example_ja": "日曜日[にちようび]は たいてい 家[いえ]に います。",
+    "example_vi": "Chủ nhật tôi thường ở nhà.",
     "tatoeba_id": null
   },
   {
@@ -7795,8 +7795,8 @@
     "word": "大分",
     "reading": "だいぶ",
     "meaning_vi": "khá nhiều; đáng kể",
-    "example_ja": null,
-    "example_vi": null,
+    "example_ja": "大分[だいぶ] 上手[じょうず]に なりましたね。",
+    "example_vi": "Bạn đã giỏi lên khá nhiều rồi nhỉ.",
     "tatoeba_id": null
   },
   {
@@ -7835,8 +7835,8 @@
     "word": "棚",
     "reading": "たな",
     "meaning_vi": "cái kệ; giá",
-    "example_ja": null,
-    "example_vi": null,
+    "example_ja": "本[ほん]を 棚[たな]に おきます。",
+    "example_vi": "Tôi đặt sách lên kệ.",
     "tatoeba_id": null
   },
   {
@@ -7895,8 +7895,8 @@
     "word": "暖房",
     "reading": "だんぼう",
     "meaning_vi": "máy sưởi; sưởi ấm",
-    "example_ja": null,
-    "example_vi": null,
+    "example_ja": "暖房[だんぼう]を つけて ください。",
+    "example_vi": "Hãy bật máy sưởi lên.",
     "tatoeba_id": null
   },
   {
@@ -7925,8 +7925,8 @@
     "word": "男性",
     "reading": "だんせい",
     "meaning_vi": "nam giới; đàn ông",
-    "example_ja": null,
-    "example_vi": null,
+    "example_ja": "あの 男性[だんせい]は 先生[せんせい]です。",
+    "example_vi": "Người đàn ông kia là thầy giáo.",
     "tatoeba_id": null
   },
   {
@@ -7935,8 +7935,8 @@
     "word": "知らせる",
     "reading": "しらせる",
     "meaning_vi": "báo; thông báo",
-    "example_ja": null,
-    "example_vi": null,
+    "example_ja": "友[とも]だちに 時間[じかん]を 知[し]らせます。",
+    "example_vi": "Tôi báo thời gian cho bạn.",
     "tatoeba_id": null
   },
   {
@@ -7965,8 +7965,8 @@
     "word": "地震",
     "reading": "じしん",
     "meaning_vi": "động đất",
-    "example_ja": null,
-    "example_vi": null,
+    "example_ja": "夜[よる] 大[おお]きい 地震[じしん]が ありました。",
+    "example_vi": "Buổi tối đã có một trận động đất lớn.",
     "tatoeba_id": null
   },
   {
@@ -7985,8 +7985,8 @@
     "word": "地理",
     "reading": "ちり",
     "meaning_vi": "địa lý",
-    "example_ja": null,
-    "example_vi": null,
+    "example_ja": "地理[ちり]の 勉強[べんきょう]は 楽[たの]しいです。",
+    "example_vi": "Học địa lý rất vui.",
     "tatoeba_id": null
   },
   {
@@ -7995,8 +7995,8 @@
     "word": "恥ずかしい",
     "reading": "はずかしい",
     "meaning_vi": "xấu hổ; ngại; ngượng",
-    "example_ja": null,
-    "example_vi": null,
+    "example_ja": "人[ひと]の 前[まえ]で 話[はな]すのは 恥[は]ずかしいです。",
+    "example_vi": "Nói trước mặt mọi người thì xấu hổ.",
     "tatoeba_id": null
   },
   {
@@ -8025,8 +8025,8 @@
     "word": "致す",
     "reading": "いたす",
     "meaning_vi": "làm (khiêm nhường ngữ)",
-    "example_ja": null,
-    "example_vi": null,
+    "example_ja": "私[わたし]が 電話[でんわ]を 致[いた]します。",
+    "example_vi": "Tôi sẽ gọi điện thoại ạ.",
     "tatoeba_id": null
   },
   {
@@ -8075,8 +8075,8 @@
     "word": "着物",
     "reading": "きもの",
     "meaning_vi": "kimono; quần áo",
-    "example_ja": null,
-    "example_vi": null,
+    "example_ja": "お正月[しょうがつ]に 着物[きもの]を 着[き]ます。",
+    "example_vi": "Dịp Tết tôi mặc kimono.",
     "tatoeba_id": null
   },
   {
@@ -8095,8 +8095,8 @@
     "word": "中学校",
     "reading": "ちゅうがっこう",
     "meaning_vi": "trường cấp hai; trung học cơ sở",
-    "example_ja": null,
-    "example_vi": null,
+    "example_ja": "中学校[ちゅうがっこう]で 英語[えいご]を 習[なら]いました。",
+    "example_vi": "Tôi đã học tiếng Anh ở trường cấp hai.",
     "tatoeba_id": null
   },
   {
@@ -8115,8 +8115,8 @@
     "word": "昼休み",
     "reading": "ひるやすみ",
     "meaning_vi": "nghỉ trưa; giờ nghỉ trưa",
-    "example_ja": null,
-    "example_vi": null,
+    "example_ja": "昼休[ひるやす]みに 友[とも]だちと 話[はな]します。",
+    "example_vi": "Giờ nghỉ trưa tôi nói chuyện với bạn.",
     "tatoeba_id": null
   },
   {
@@ -8125,8 +8125,8 @@
     "word": "注意",
     "reading": "ちゅうい",
     "meaning_vi": "chú ý; cẩn thận; nhắc nhở",
-    "example_ja": null,
-    "example_vi": null,
+    "example_ja": "車[くるま]に 注意[ちゅうい]して ください。",
+    "example_vi": "Hãy chú ý xe cộ.",
     "tatoeba_id": null
   },
   {
@@ -8135,8 +8135,8 @@
     "word": "注射",
     "reading": "ちゅうしゃ",
     "meaning_vi": "tiêm; mũi tiêm",
-    "example_ja": null,
-    "example_vi": null,
+    "example_ja": "病院[びょういん]で 注射[ちゅうしゃ]を して もらいました。",
+    "example_vi": "Tôi đã được tiêm ở bệnh viện.",
     "tatoeba_id": null
   },
   {
@@ -8145,8 +8145,8 @@
     "word": "虫",
     "reading": "むし",
     "meaning_vi": "côn trùng; sâu bọ",
-    "example_ja": null,
-    "example_vi": null,
+    "example_ja": "夏[なつ]は 虫[むし]が 多[おお]いです。",
+    "example_vi": "Mùa hè có nhiều côn trùng.",
     "tatoeba_id": null
   },
   {
@@ -8155,8 +8155,8 @@
     "word": "駐車場",
     "reading": "ちゅうしゃじょう",
     "meaning_vi": "bãi đỗ xe",
-    "example_ja": null,
-    "example_vi": null,
+    "example_ja": "駐車場[ちゅうしゃじょう]は あちらです。",
+    "example_vi": "Bãi đỗ xe ở phía kia.",
     "tatoeba_id": null
   },
   {
@@ -8175,8 +8175,8 @@
     "word": "丁寧",
     "reading": "ていねい",
     "meaning_vi": "lịch sự; cẩn thận; chu đáo",
-    "example_ja": null,
-    "example_vi": null,
+    "example_ja": "丁寧[ていねい]に 字[じ]を 書[か]きます。",
+    "example_vi": "Tôi viết chữ cẩn thận.",
     "tatoeba_id": null
   },
   {
@@ -8205,8 +8205,8 @@
     "word": "調べる",
     "reading": "しらべる",
     "meaning_vi": "tìm hiểu; kiểm tra; tra cứu",
-    "example_ja": null,
-    "example_vi": null,
+    "example_ja": "わからない ことばを 調[しら]べます。",
+    "example_vi": "Tôi tra những từ chưa biết.",
     "tatoeba_id": null
   },
   {
@@ -8255,8 +8255,8 @@
     "word": "珍しい",
     "reading": "めずらしい",
     "meaning_vi": "hiếm; lạ; hiếm thấy",
-    "example_ja": null,
-    "example_vi": null,
+    "example_ja": "珍[めずら]しい 花[はな]ですね。",
+    "example_vi": "Bông hoa hiếm thấy nhỉ.",
     "tatoeba_id": null
   },
   {
@@ -8275,8 +8275,8 @@
     "word": "通う",
     "reading": "かよう",
     "meaning_vi": "đi lại; đi học/đi làm (đều đặn)",
-    "example_ja": null,
-    "example_vi": null,
+    "example_ja": "毎日[まいにち] 学校[がっこう]に 通[かよ]います。",
+    "example_vi": "Mỗi ngày tôi đi học.",
     "tatoeba_id": null
   },
   {
@@ -8285,8 +8285,8 @@
     "word": "通る",
     "reading": "とおる",
     "meaning_vi": "đi qua; đi ngang qua; (tuyến xe/tàu) chạy qua",
-    "example_ja": null,
-    "example_vi": null,
+    "example_ja": "この 道[みち]は バスが 通[とお]ります。",
+    "example_vi": "Xe buýt chạy qua con đường này.",
     "tatoeba_id": null
   },
   {
@@ -8295,8 +8295,8 @@
     "word": "漬ける",
     "reading": "つける",
     "meaning_vi": "ngâm; muối (dưa)",
-    "example_ja": null,
-    "example_vi": null,
+    "example_ja": "魚[さかな]を 水[みず]に 漬[つ]けます。",
+    "example_vi": "Tôi ngâm cá vào nước.",
     "tatoeba_id": null
   },
   {
@@ -8305,8 +8305,8 @@
     "word": "釣る",
     "reading": "つる",
     "meaning_vi": "câu cá; dụ dỗ",
-    "example_ja": null,
-    "example_vi": null,
+    "example_ja": "川[かわ]で 魚[さかな]を 釣[つ]ります。",
+    "example_vi": "Tôi câu cá ở sông.",
     "tatoeba_id": null
   },
   {
@@ -8335,8 +8335,8 @@
     "word": "ほど",
     "reading": "ほど",
     "meaning_vi": "khoảng; mức độ; đến mức",
-    "example_ja": null,
-    "example_vi": null,
+    "example_ja": "百人[ひゃくにん]ほど 来[き]ました。",
+    "example_vi": "Khoảng 100 người đã đến.",
     "tatoeba_id": null
   },
   {
@@ -8365,8 +8365,8 @@
     "word": "適当",
     "reading": "てきとう",
     "meaning_vi": "thích hợp; qua loa; tùy tiện",
-    "example_ja": null,
-    "example_vi": null,
+    "example_ja": "適当[てきとう]な 大[おお]きさの 紙[かみ]を 使[つか]います。",
+    "example_vi": "Tôi dùng tờ giấy có cỡ thích hợp.",
     "tatoeba_id": null
   },
   {
@@ -8385,8 +8385,8 @@
     "word": "天気予報",
     "reading": "てんきよほう",
     "meaning_vi": "dự báo thời tiết",
-    "example_ja": null,
-    "example_vi": null,
+    "example_ja": "天気予報[てんきよほう]では 明日[あした]は 雨[あめ]です。",
+    "example_vi": "Theo dự báo thời tiết, ngày mai trời mưa.",
     "tatoeba_id": null
   },
   {
@@ -8395,8 +8395,8 @@
     "word": "展覧会",
     "reading": "てんらんかい",
     "meaning_vi": "triển lãm",
-    "example_ja": null,
-    "example_vi": null,
+    "example_ja": "友[とも]だちと 展覧会[てんらんかい]に 行[い]きます。",
+    "example_vi": "Tôi đi xem triển lãm cùng bạn.",
     "tatoeba_id": null
   },
   {
@@ -8405,8 +8405,8 @@
     "word": "店員",
     "reading": "てんいん",
     "meaning_vi": "nhân viên cửa hàng",
-    "example_ja": null,
-    "example_vi": null,
+    "example_ja": "店員[てんいん]に 聞[き]きました。",
+    "example_vi": "Tôi đã hỏi nhân viên cửa hàng.",
     "tatoeba_id": null
   },
   {
@@ -8415,8 +8415,8 @@
     "word": "点",
     "reading": "てん",
     "meaning_vi": "điểm; chấm; điểm số",
-    "example_ja": null,
-    "example_vi": null,
+    "example_ja": "試験[しけん]で 百点[ひゃくてん]を とりました。",
+    "example_vi": "Tôi được 100 điểm trong kỳ thi.",
     "tatoeba_id": null
   },
   {
@@ -8425,8 +8425,8 @@
     "word": "伝える",
     "reading": "つたえる",
     "meaning_vi": "truyền đạt; nhắn lại; truyền lại",
-    "example_ja": null,
-    "example_vi": null,
+    "example_ja": "先生[せんせい]に 伝[つた]えて ください。",
+    "example_vi": "Hãy nhắn lại với thầy giáo.",
     "tatoeba_id": null
   },
   {
@@ -8435,8 +8435,8 @@
     "word": "田舎",
     "reading": "いなか",
     "meaning_vi": "quê; nông thôn; quê hương",
-    "example_ja": null,
-    "example_vi": null,
+    "example_ja": "夏[なつ]は 田舎[いなか]へ 帰[かえ]ります。",
+    "example_vi": "Mùa hè tôi về quê.",
     "tatoeba_id": null
   },
   {
@@ -8465,8 +8465,8 @@
     "word": "電灯",
     "reading": "でんとう",
     "meaning_vi": "đèn điện",
-    "example_ja": null,
-    "example_vi": null,
+    "example_ja": "電灯[でんとう]を けして ください。",
+    "example_vi": "Hãy tắt đèn điện đi.",
     "tatoeba_id": null
   },
   {
@@ -8475,8 +8475,8 @@
     "word": "電報",
     "reading": "でんぽう",
     "meaning_vi": "bức điện báo",
-    "example_ja": null,
-    "example_vi": null,
+    "example_ja": "電報[でんぽう]を 送[おく]りました。",
+    "example_vi": "Tôi đã gửi điện báo.",
     "tatoeba_id": null
   },
   {
@@ -8495,8 +8495,8 @@
     "word": "塗る",
     "reading": "ぬる",
     "meaning_vi": "sơn; bôi; quét",
-    "example_ja": null,
-    "example_vi": null,
+    "example_ja": "パンに バターを 塗[ぬ]ります。",
+    "example_vi": "Tôi phết bơ lên bánh mì.",
     "tatoeba_id": null
   },
   {
@@ -8525,8 +8525,8 @@
     "word": "都合",
     "reading": "つごう",
     "meaning_vi": "hoàn cảnh; sự thuận tiện; lý do",
-    "example_ja": null,
-    "example_vi": null,
+    "example_ja": "明日[あした]は 都合[つごう]が 悪[わる]いです。",
+    "example_vi": "Ngày mai tôi không tiện.",
     "tatoeba_id": null
   },
   {
@@ -8545,8 +8545,8 @@
     "word": "怒る",
     "reading": "おこる",
     "meaning_vi": "giận; nổi giận; mắng",
-    "example_ja": null,
-    "example_vi": null,
+    "example_ja": "先生[せんせい]は とても 怒[おこ]って いました。",
+    "example_vi": "Thầy giáo đã rất giận.",
     "tatoeba_id": null
   },
   {
@@ -8555,8 +8555,8 @@
     "word": "倒れる",
     "reading": "たおれる",
     "meaning_vi": "ngã; đổ; sụp; ngã bệnh",
-    "example_ja": null,
-    "example_vi": null,
+    "example_ja": "強[つよ]い 風[かぜ]で 木[き]が 倒[たお]れました。",
+    "example_vi": "Cây đã đổ vì gió mạnh.",
     "tatoeba_id": null
   },
   {
@@ -8575,8 +8575,8 @@
     "word": "島",
     "reading": "しま",
     "meaning_vi": "đảo; hòn đảo",
-    "example_ja": null,
-    "example_vi": null,
+    "example_ja": "小[ちい]さな 島[しま]に 行[い]きました。",
+    "example_vi": "Tôi đã đến một hòn đảo nhỏ.",
     "tatoeba_id": null
   },
   {
@@ -8585,8 +8585,8 @@
     "word": "投げる",
     "reading": "なげる",
     "meaning_vi": "ném; quăng; bỏ cuộc",
-    "example_ja": null,
-    "example_vi": null,
+    "example_ja": "ボールを 高[たか]く 投[な]げます。",
+    "example_vi": "Tôi ném bóng lên cao.",
     "tatoeba_id": null
   },
   {
@@ -8605,8 +8605,8 @@
     "word": "盗む",
     "reading": "ぬすむ",
     "meaning_vi": "ăn trộm; lấy cắp",
-    "example_ja": null,
-    "example_vi": null,
+    "example_ja": "人[ひと]の 物[もの]を 盗[ぬす]んでは いけません。",
+    "example_vi": "Không được ăn trộm đồ của người khác.",
     "tatoeba_id": null
   },
   {
@@ -8615,8 +8615,8 @@
     "word": "湯",
     "reading": "ゆ",
     "meaning_vi": "nước nóng; nước sôi; bồn tắm nước nóng",
-    "example_ja": null,
-    "example_vi": null,
+    "example_ja": "お 湯[ゆ]で 手[て]を あらいます。",
+    "example_vi": "Tôi rửa tay bằng nước nóng.",
     "tatoeba_id": null
   },
   {
@@ -8625,8 +8625,8 @@
     "word": "答え",
     "reading": "こたえ",
     "meaning_vi": "câu trả lời; đáp án",
-    "example_ja": null,
-    "example_vi": null,
+    "example_ja": "テストの 答[こた]えを 書[か]きます。",
+    "example_vi": "Tôi viết đáp án của bài kiểm tra.",
     "tatoeba_id": null
   },
   {
@@ -8645,8 +8645,8 @@
     "word": "とうとう",
     "reading": "とうとう",
     "meaning_vi": "cuối cùng; rốt cuộc",
-    "example_ja": null,
-    "example_vi": null,
+    "example_ja": "とうとう 雨[あめ]が ふりました。",
+    "example_vi": "Cuối cùng trời đã mưa.",
     "tatoeba_id": null
   },
   {
@@ -8655,8 +8655,8 @@
     "word": "踏む",
     "reading": "ふむ",
     "meaning_vi": "giẫm; đạp; đặt chân đến; trải qua",
-    "example_ja": null,
-    "example_vi": null,
+    "example_ja": "電車[でんしゃ]で 足[あし]を 踏[ふ]まれました。",
+    "example_vi": "Trên tàu tôi bị giẫm vào chân.",
     "tatoeba_id": null
   },
   {
@@ -8665,8 +8665,8 @@
     "word": "逃げる",
     "reading": "にげる",
     "meaning_vi": "chạy trốn; trốn thoát; né tránh",
-    "example_ja": null,
-    "example_vi": null,
+    "example_ja": "犬[いぬ]が 家[いえ]から 逃[に]げました。",
+    "example_vi": "Chú chó đã chạy trốn khỏi nhà.",
     "tatoeba_id": null
   },
   {
@@ -8685,8 +8685,8 @@
     "word": "動く",
     "reading": "うごく",
     "meaning_vi": "chuyển động; hoạt động; di chuyển",
-    "example_ja": null,
-    "example_vi": null,
+    "example_ja": "時計[とけい]が 動[うご]きません。",
+    "example_vi": "Đồng hồ không chạy.",
     "tatoeba_id": null
   },
   {
@@ -8705,8 +8705,8 @@
     "word": "動物園",
     "reading": "どうぶつえん",
     "meaning_vi": "sở thú; vườn thú",
-    "example_ja": null,
-    "example_vi": null,
+    "example_ja": "日曜日[にちようび]に 動物園[どうぶつえん]へ 行[い]きます。",
+    "example_vi": "Chủ nhật tôi đi sở thú.",
     "tatoeba_id": null
   },
   {
@@ -8735,8 +8735,8 @@
     "word": "道具",
     "reading": "どうぐ",
     "meaning_vi": "dụng cụ; công cụ; đồ dùng",
-    "example_ja": null,
-    "example_vi": null,
+    "example_ja": "料理[りょうり]の 道具[どうぐ]を 買[か]いました。",
+    "example_vi": "Tôi đã mua dụng cụ nấu ăn.",
     "tatoeba_id": null
   },
   {
@@ -8745,8 +8745,8 @@
     "word": "特に",
     "reading": "とくに",
     "meaning_vi": "đặc biệt; nhất là",
-    "example_ja": null,
-    "example_vi": null,
+    "example_ja": "特[とく]に 今日[きょう]は とても さむいです。",
+    "example_vi": "Hôm nay trời đặc biệt lạnh.",
     "tatoeba_id": null
   },
   {
@@ -8755,8 +8755,8 @@
     "word": "特急",
     "reading": "とっきゅう",
     "meaning_vi": "tàu tốc hành đặc biệt; tàu nhanh ít dừng",
-    "example_ja": null,
-    "example_vi": null,
+    "example_ja": "特急[とっきゅう]で 東京[とうきょう]へ 行[い]きます。",
+    "example_vi": "Tôi đi Tokyo bằng tàu tốc hành.",
     "tatoeba_id": null
   },
   {
@@ -8765,8 +8765,8 @@
     "word": "特別",
     "reading": "とくべつ",
     "meaning_vi": "đặc biệt; riêng biệt",
-    "example_ja": null,
-    "example_vi": null,
+    "example_ja": "今日[きょう]は 特別[とくべつ]な 日[ひ]です。",
+    "example_vi": "Hôm nay là một ngày đặc biệt.",
     "tatoeba_id": null
   },
   {
@@ -8785,8 +8785,8 @@
     "word": "届ける",
     "reading": "とどける",
     "meaning_vi": "chuyển đến; giao tới; báo (cho cơ quan)",
-    "example_ja": null,
-    "example_vi": null,
+    "example_ja": "友[とも]だちに 本[ほん]を 届[とど]けます。",
+    "example_vi": "Tôi mang sách đến cho bạn.",
     "tatoeba_id": null
   },
   {
@@ -8815,8 +8815,8 @@
     "word": "うち",
     "reading": "うち",
     "meaning_vi": "trong; trong lúc; trong số; nhà (của mình)",
-    "example_ja": null,
-    "example_vi": null,
+    "example_ja": "今[いま]の うちに しゅくだいを します。",
+    "example_vi": "Nhân lúc này tôi làm bài tập.",
     "tatoeba_id": null
   },
   {
@@ -8895,8 +8895,8 @@
     "word": "日",
     "reading": "ひ",
     "meaning_vi": "ngày; mặt trời; ánh nắng",
-    "example_ja": null,
-    "example_vi": null,
+    "example_ja": "雨[あめ]の 日[ひ]は 家[いえ]に います。",
+    "example_vi": "Ngày mưa tôi ở nhà.",
     "tatoeba_id": null
   },
   {
@@ -8905,8 +8905,8 @@
     "word": "日記",
     "reading": "にっき",
     "meaning_vi": "nhật ký",
-    "example_ja": null,
-    "example_vi": null,
+    "example_ja": "毎日[まいにち] 日記[にっき]を 書[か]きます。",
+    "example_vi": "Tôi viết nhật ký mỗi ngày.",
     "tatoeba_id": null
   },
   {
@@ -8945,8 +8945,8 @@
     "word": "入院",
     "reading": "にゅういん",
     "meaning_vi": "nhập viện",
-    "example_ja": null,
-    "example_vi": null,
+    "example_ja": "父[ちち]は 先月[せんげつ] 入院[にゅういん]しました。",
+    "example_vi": "Tháng trước bố tôi đã nhập viện.",
     "tatoeba_id": null
   },
   {
@@ -8955,8 +8955,8 @@
     "word": "入学",
     "reading": "にゅうがく",
     "meaning_vi": "nhập học; vào trường",
-    "example_ja": null,
-    "example_vi": null,
+    "example_ja": "四月[しがつ]に 大学[だいがく]に 入学[にゅうがく]します。",
+    "example_vi": "Tháng Tư tôi nhập học đại học.",
     "tatoeba_id": null
   },
   {
@@ -8975,8 +8975,8 @@
     "word": "ぬれる",
     "reading": "ぬれる",
     "meaning_vi": "bị ướt",
-    "example_ja": null,
-    "example_vi": null,
+    "example_ja": "雨[あめ]で くつが ぬれました。",
+    "example_vi": "Giày tôi bị ướt vì mưa.",
     "tatoeba_id": null
   },
   {
@@ -8995,8 +8995,8 @@
     "word": "熱",
     "reading": "ねつ",
     "meaning_vi": "sốt; nhiệt; nhiệt huyết",
-    "example_ja": null,
-    "example_vi": null,
+    "example_ja": "今日[きょう]は 熱[ねつ]が あります。",
+    "example_vi": "Hôm nay tôi bị sốt.",
     "tatoeba_id": null
   },
   {
@@ -9015,8 +9015,8 @@
     "word": "ねっしん",
     "reading": "ねっしん",
     "meaning_vi": "nhiệt tình; hăng hái; chăm chú",
-    "example_ja": null,
-    "example_vi": null,
+    "example_ja": "先生[せんせい]は ねっしんに 教[おし]えます。",
+    "example_vi": "Cô giáo dạy rất nhiệt tình.",
     "tatoeba_id": null
   },
   {
@@ -9035,8 +9035,8 @@
     "word": "拝見",
     "reading": "はいけん",
     "meaning_vi": "xem (khiêm nhường)",
-    "example_ja": null,
-    "example_vi": null,
+    "example_ja": "その 写真[しゃしん]を 拝見[はいけん]します。",
+    "example_vi": "Tôi xin phép xem bức ảnh đó.",
     "tatoeba_id": null
   },
   {
@@ -9055,8 +9055,8 @@
     "word": "背中",
     "reading": "せなか",
     "meaning_vi": "lưng",
-    "example_ja": null,
-    "example_vi": null,
+    "example_ja": "背中[せなか]が いたいです。",
+    "example_vi": "Tôi bị đau lưng.",
     "tatoeba_id": null
   },
   {
@@ -9065,8 +9065,8 @@
     "word": "倍",
     "reading": "ばい",
     "meaning_vi": "gấp đôi; gấp (số lần)",
-    "example_ja": null,
-    "example_vi": null,
+    "example_ja": "去年[きょねん]の 二倍[にばい]に なりました。",
+    "example_vi": "Đã tăng gấp đôi so với năm ngoái.",
     "tatoeba_id": null
   },
   {
@@ -9095,8 +9095,8 @@
     "word": "泊まる",
     "reading": "とまる",
     "meaning_vi": "trọ; ở lại qua đêm (khách sạn)",
-    "example_ja": null,
-    "example_vi": null,
+    "example_ja": "ホテルに 二日[ふつか] 泊[と]まります。",
+    "example_vi": "Tôi ở khách sạn hai đêm.",
     "tatoeba_id": null
   },
   {
@@ -9145,8 +9145,8 @@
     "word": "はず",
     "reading": "はず",
     "meaning_vi": "chắc chắn là; hẳn là; theo dự kiến",
-    "example_ja": null,
-    "example_vi": null,
+    "example_ja": "友[とも]だちは もう 家[いえ]に いる はずです。",
+    "example_vi": "Bạn tôi chắc đã ở nhà rồi.",
     "tatoeba_id": null
   },
   {
@@ -9175,8 +9175,8 @@
     "word": "発音",
     "reading": "はつおん",
     "meaning_vi": "phát âm",
-    "example_ja": null,
-    "example_vi": null,
+    "example_ja": "日本語[にほんご]の 発音[はつおん]は むずかしいです。",
+    "example_vi": "Phát âm tiếng Nhật khó.",
     "tatoeba_id": null
   },
   {
@@ -9185,8 +9185,8 @@
     "word": "髪",
     "reading": "かみ",
     "meaning_vi": "tóc",
-    "example_ja": null,
-    "example_vi": null,
+    "example_ja": "妹[いもうと]は 髪[かみ]が 長[なが]いです。",
+    "example_vi": "Em gái tôi có tóc dài.",
     "tatoeba_id": null
   },
   {
@@ -9215,8 +9215,8 @@
     "word": "反対",
     "reading": "はんたい",
     "meaning_vi": "phản đối; ngược lại; đối diện",
-    "example_ja": null,
-    "example_vi": null,
+    "example_ja": "父[ちち]は その 話[はなし]に 反対[はんたい]しました。",
+    "example_vi": "Bố tôi đã phản đối chuyện đó.",
     "tatoeba_id": null
   },
   {
@@ -9255,8 +9255,8 @@
     "word": "番組",
     "reading": "ばんぐみ",
     "meaning_vi": "chương trình (TV/radio)",
-    "example_ja": null,
-    "example_vi": null,
+    "example_ja": "この 番組[ばんぐみ]は おもしろいです。",
+    "example_vi": "Chương trình này thú vị.",
     "tatoeba_id": null
   },
   {
@@ -9265,8 +9265,8 @@
     "word": "彼",
     "reading": "かれ",
     "meaning_vi": "anh ấy; bạn trai",
-    "example_ja": null,
-    "example_vi": null,
+    "example_ja": "彼[かれ]は 毎日[まいにち] 走[はし]ります。",
+    "example_vi": "Anh ấy chạy mỗi ngày.",
     "tatoeba_id": null
   },
   {
@@ -9275,8 +9275,8 @@
     "word": "彼ら",
     "reading": "かれら",
     "meaning_vi": "họ; bọn họ",
-    "example_ja": null,
-    "example_vi": null,
+    "example_ja": "彼[かれ]らは 学校[がっこう]で 勉強[べんきょう]します。",
+    "example_vi": "Họ học ở trường.",
     "tatoeba_id": null
   },
   {
@@ -9285,8 +9285,8 @@
     "word": "彼女",
     "reading": "かのじょ",
     "meaning_vi": "cô ấy; bạn gái",
-    "example_ja": null,
-    "example_vi": null,
+    "example_ja": "彼女[かのじょ]は 歌[うた]が 上手[じょうず]です。",
+    "example_vi": "Cô ấy hát giỏi.",
     "tatoeba_id": null
   },
   {
@@ -9305,8 +9305,8 @@
     "word": "悲しい",
     "reading": "かなしい",
     "meaning_vi": "buồn; đau buồn",
-    "example_ja": null,
-    "example_vi": null,
+    "example_ja": "その 話[はなし]を 聞[き]いて 悲[かな]しく なりました。",
+    "example_vi": "Nghe chuyện đó tôi thấy buồn.",
     "tatoeba_id": null
   },
   {
@@ -9315,8 +9315,8 @@
     "word": "比べる",
     "reading": "くらべる",
     "meaning_vi": "so sánh",
-    "example_ja": null,
-    "example_vi": null,
+    "example_ja": "二[ふた]つの 本[ほん]を 比[くら]べます。",
+    "example_vi": "Tôi so sánh hai quyển sách.",
     "tatoeba_id": null
   },
   {
@@ -9335,8 +9335,8 @@
     "word": "非常に",
     "reading": "ひじょうに",
     "meaning_vi": "rất; vô cùng",
-    "example_ja": null,
-    "example_vi": null,
+    "example_ja": "非常[ひじょう]に 大[おお]きい 山[やま]です。",
+    "example_vi": "Đó là ngọn núi rất lớn.",
     "tatoeba_id": null
   },
   {
@@ -9355,8 +9355,8 @@
     "word": "飛行場",
     "reading": "ひこうじょう",
     "meaning_vi": "sân bay",
-    "example_ja": null,
-    "example_vi": null,
+    "example_ja": "飛行場[ひこうじょう]は 町[まち]の 外[そと]に あります。",
+    "example_vi": "Sân bay nằm ngoài thị trấn.",
     "tatoeba_id": null
   },
   {
@@ -9365,8 +9365,8 @@
     "word": "美しい",
     "reading": "うつくしい",
     "meaning_vi": "đẹp; xinh đẹp",
-    "example_ja": null,
-    "example_vi": null,
+    "example_ja": "美[うつく]しい 花[はな]ですね。",
+    "example_vi": "Bông hoa đẹp quá nhỉ.",
     "tatoeba_id": null
   },
   {
@@ -9375,8 +9375,8 @@
     "word": "美術館",
     "reading": "びじゅつかん",
     "meaning_vi": "bảo tàng mỹ thuật",
-    "example_ja": null,
-    "example_vi": null,
+    "example_ja": "美術館[びじゅつかん]へ 友[とも]だちと 行[い]きます。",
+    "example_vi": "Tôi đi bảo tàng mỹ thuật cùng bạn.",
     "tatoeba_id": null
   },
   {
@@ -9405,8 +9405,8 @@
     "word": "必ず",
     "reading": "かならず",
     "meaning_vi": "nhất định; chắc chắn; luôn luôn",
-    "example_ja": null,
-    "example_vi": null,
+    "example_ja": "明日[あした]は 必[かなら]ず 来[き]ます。",
+    "example_vi": "Ngày mai tôi nhất định sẽ đến.",
     "tatoeba_id": null
   },
   {
@@ -9415,8 +9415,8 @@
     "word": "必要",
     "reading": "ひつよう",
     "meaning_vi": "cần thiết; cần",
-    "example_ja": null,
-    "example_vi": null,
+    "example_ja": "この 紙[かみ]は 必要[ひつよう]では ありません。",
+    "example_vi": "Tờ giấy này không cần thiết.",
     "tatoeba_id": null
   },
   {
@@ -9435,8 +9435,8 @@
     "word": "表",
     "reading": "おもて",
     "meaning_vi": "mặt trước; bề mặt; bên ngoài",
-    "example_ja": null,
-    "example_vi": null,
+    "example_ja": "紙[かみ]の 表[おもて]に 名前[なまえ]を 書[か]きます。",
+    "example_vi": "Tôi viết tên lên mặt trước tờ giấy.",
     "tatoeba_id": null
   },
   {
@@ -9465,8 +9465,8 @@
     "word": "品物",
     "reading": "しなもの",
     "meaning_vi": "hàng hóa; đồ vật",
-    "example_ja": null,
-    "example_vi": null,
+    "example_ja": "店[みせ]で 品物[しなもの]を 見[み]ます。",
+    "example_vi": "Tôi xem hàng hóa ở cửa hàng.",
     "tatoeba_id": null
   },
   {
@@ -9475,8 +9475,8 @@
     "word": "不便",
     "reading": "ふべん",
     "meaning_vi": "bất tiện",
-    "example_ja": null,
-    "example_vi": null,
+    "example_ja": "この 町[まち]は 不便[ふべん]です。",
+    "example_vi": "Thị trấn này bất tiện.",
     "tatoeba_id": null
   },
   {
@@ -9495,8 +9495,8 @@
     "word": "付く",
     "reading": "つく",
     "meaning_vi": "dính; gắn; được kèm theo",
-    "example_ja": null,
-    "example_vi": null,
+    "example_ja": "服[ふく]に 色[いろ]が 付[つ]きました。",
+    "example_vi": "Màu đã dính vào áo.",
     "tatoeba_id": null
   },
   {
@@ -9515,8 +9515,8 @@
     "word": "夫",
     "reading": "おっと",
     "meaning_vi": "chồng",
-    "example_ja": null,
-    "example_vi": null,
+    "example_ja": "夫[おっと]は 銀行[ぎんこう]で 仕事[しごと]を して います。",
+    "example_vi": "Chồng tôi làm việc ở ngân hàng.",
     "tatoeba_id": null
   },
   {
@@ -9525,8 +9525,8 @@
     "word": "布団",
     "reading": "ふとん",
     "meaning_vi": "chăn đệm; nệm futon",
-    "example_ja": null,
-    "example_vi": null,
+    "example_ja": "夜[よる]は 布団[ふとん]で ねます。",
+    "example_vi": "Ban đêm tôi ngủ trên nệm futon.",
     "tatoeba_id": null
   },
   {
@@ -9535,8 +9535,8 @@
     "word": "普通",
     "reading": "ふつう",
     "meaning_vi": "bình thường; thông thường; tàu thường (dừng mọi ga)",
-    "example_ja": null,
-    "example_vi": null,
+    "example_ja": "普通[ふつう]の 電車[でんしゃ]に のります。",
+    "example_vi": "Tôi đi tàu thường.",
     "tatoeba_id": null
   },
   {
@@ -9545,8 +9545,8 @@
     "word": "負ける",
     "reading": "まける",
     "meaning_vi": "thua; chịu thua; kém hơn",
-    "example_ja": null,
-    "example_vi": null,
+    "example_ja": "きのうの しあいで 負[ま]けました。",
+    "example_vi": "Hôm qua tôi đã thua trận.",
     "tatoeba_id": null
   },
   {
@@ -9555,8 +9555,8 @@
     "word": "ぶどう",
     "reading": "ぶどう",
     "meaning_vi": "nho",
-    "example_ja": null,
-    "example_vi": null,
+    "example_ja": "夏[なつ]は ぶどうを 食[た]べます。",
+    "example_vi": "Mùa hè tôi ăn nho.",
     "tatoeba_id": null
   },
   {
@@ -9575,8 +9575,8 @@
     "word": "部長",
     "reading": "ぶちょう",
     "meaning_vi": "trưởng phòng; trưởng ban",
-    "example_ja": null,
-    "example_vi": null,
+    "example_ja": "部長[ぶちょう]は 今[いま] 外[そと]に います。",
+    "example_vi": "Trưởng phòng hiện đang ở ngoài.",
     "tatoeba_id": null
   },
   {
@@ -9615,8 +9615,8 @@
     "word": "復習",
     "reading": "ふくしゅう",
     "meaning_vi": "ôn tập",
-    "example_ja": null,
-    "example_vi": null,
+    "example_ja": "毎日[まいにち] 復習[ふくしゅう]を します。",
+    "example_vi": "Tôi ôn bài mỗi ngày.",
     "tatoeba_id": null
   },
   {
@@ -9635,8 +9635,8 @@
     "word": "複雑",
     "reading": "ふくざつ",
     "meaning_vi": "phức tạp",
-    "example_ja": null,
-    "example_vi": null,
+    "example_ja": "複雑[ふくざつ]な 問題[もんだい]です。",
+    "example_vi": "Đây là một vấn đề phức tạp.",
     "tatoeba_id": null
   },
   {
@@ -9645,8 +9645,8 @@
     "word": "払う",
     "reading": "はらう",
     "meaning_vi": "trả (tiền); phủi; xua đi",
-    "example_ja": null,
-    "example_vi": null,
+    "example_ja": "店[みせ]で お金[かね]を 払[はら]います。",
+    "example_vi": "Tôi trả tiền ở cửa hàng.",
     "tatoeba_id": null
   },
   {
@@ -9655,8 +9655,8 @@
     "word": "沸かす",
     "reading": "わかす",
     "meaning_vi": "đun sôi; đun (nước tắm)",
-    "example_ja": null,
-    "example_vi": null,
+    "example_ja": "おゆを 沸[わ]かします。",
+    "example_vi": "Tôi đun nước nóng.",
     "tatoeba_id": null
   },
   {
@@ -9675,8 +9675,8 @@
     "word": "文化",
     "reading": "ぶんか",
     "meaning_vi": "văn hóa",
-    "example_ja": null,
-    "example_vi": null,
+    "example_ja": "日本[にほん]の 文化[ぶんか]を 勉強[べんきょう]します。",
+    "example_vi": "Tôi học về văn hóa Nhật Bản.",
     "tatoeba_id": null
   },
   {
@@ -9685,8 +9685,8 @@
     "word": "文学",
     "reading": "ぶんがく",
     "meaning_vi": "văn học",
-    "example_ja": null,
-    "example_vi": null,
+    "example_ja": "大学[だいがく]で 文学[ぶんがく]を 勉強[べんきょう]します。",
+    "example_vi": "Tôi học văn học ở đại học.",
     "tatoeba_id": null
   },
   {
@@ -9705,8 +9705,8 @@
     "word": "文法",
     "reading": "ぶんぽう",
     "meaning_vi": "ngữ pháp",
-    "example_ja": null,
-    "example_vi": null,
+    "example_ja": "文法[ぶんぽう]の 本[ほん]を 買[か]いました。",
+    "example_vi": "Tôi đã mua một quyển sách ngữ pháp.",
     "tatoeba_id": null
   },
   {
@@ -9755,8 +9755,8 @@
     "word": "米",
     "reading": "こめ",
     "meaning_vi": "gạo",
-    "example_ja": null,
-    "example_vi": null,
+    "example_ja": "店[みせ]で 米[こめ]を 買[か]いました。",
+    "example_vi": "Tôi đã mua gạo ở cửa hàng.",
     "tatoeba_id": null
   },
   {
@@ -9765,8 +9765,8 @@
     "word": "壁",
     "reading": "かべ",
     "meaning_vi": "tường; vách; rào cản",
-    "example_ja": null,
-    "example_vi": null,
+    "example_ja": "壁[かべ]に 時計[とけい]が あります。",
+    "example_vi": "Trên tường có một chiếc đồng hồ.",
     "tatoeba_id": null
   },
   {
@@ -9775,8 +9775,8 @@
     "word": "別",
     "reading": "べつ",
     "meaning_vi": "khác; riêng; sự phân biệt",
-    "example_ja": null,
-    "example_vi": null,
+    "example_ja": "別[べつ]の 店[みせ]に 行[い]きましょう。",
+    "example_vi": "Chúng ta đi cửa hàng khác nhé.",
     "tatoeba_id": null
   },
   {
@@ -9785,8 +9785,8 @@
     "word": "変",
     "reading": "へん",
     "meaning_vi": "lạ; kỳ lạ; kỳ quặc",
-    "example_ja": null,
-    "example_vi": null,
+    "example_ja": "この 話[はなし]は 少[すこ]し 変[へん]です。",
+    "example_vi": "Câu chuyện này hơi lạ.",
     "tatoeba_id": null
   },
   {
@@ -9795,8 +9795,8 @@
     "word": "変える",
     "reading": "かえる",
     "meaning_vi": "thay đổi; đổi (tha động)",
-    "example_ja": null,
-    "example_vi": null,
+    "example_ja": "会[あ]う 時間[じかん]を 変[か]えます。",
+    "example_vi": "Tôi đổi giờ gặp.",
     "tatoeba_id": null
   },
   {
@@ -9805,8 +9805,8 @@
     "word": "変わる",
     "reading": "かわる",
     "meaning_vi": "thay đổi; khác lạ (tự động)",
-    "example_ja": null,
-    "example_vi": null,
+    "example_ja": "町[まち]が 変[か]わりました。",
+    "example_vi": "Thị trấn đã thay đổi.",
     "tatoeba_id": null
   },
   {
@@ -9815,8 +9815,8 @@
     "word": "片付ける",
     "reading": "かたづける",
     "meaning_vi": "dọn dẹp; sắp xếp; giải quyết",
-    "example_ja": null,
-    "example_vi": null,
+    "example_ja": "毎日[まいにち] へやを 片付[かたづ]けます。",
+    "example_vi": "Tôi dọn phòng mỗi ngày.",
     "tatoeba_id": null
   },
   {
@@ -9845,8 +9845,8 @@
     "word": "返事",
     "reading": "へんじ",
     "meaning_vi": "trả lời; hồi âm",
-    "example_ja": null,
-    "example_vi": null,
+    "example_ja": "友[とも]だちに 返事[へんじ]を 書[か]きます。",
+    "example_vi": "Tôi viết thư trả lời bạn.",
     "tatoeba_id": null
   },
   {
@@ -9895,8 +9895,8 @@
     "word": "暮れる",
     "reading": "くれる",
     "meaning_vi": "trời tối; hết (ngày, năm)",
-    "example_ja": null,
-    "example_vi": null,
+    "example_ja": "秋[あき]は 日[ひ]が 早[はや]く 暮[く]れます。",
+    "example_vi": "Mùa thu trời tối sớm.",
     "tatoeba_id": null
   },
   {
@@ -9905,8 +9905,8 @@
     "word": "放送",
     "reading": "ほうそう",
     "meaning_vi": "phát sóng; chương trình phát thanh",
-    "example_ja": null,
-    "example_vi": null,
+    "example_ja": "ラジオで ニュースを 放送[ほうそう]して います。",
+    "example_vi": "Đài đang phát tin tức.",
     "tatoeba_id": null
   },
   {
@@ -9935,8 +9935,8 @@
     "word": "法律",
     "reading": "ほうりつ",
     "meaning_vi": "pháp luật; luật",
-    "example_ja": null,
-    "example_vi": null,
+    "example_ja": "大学[だいがく]で 法律[ほうりつ]を 勉強[べんきょう]して います。",
+    "example_vi": "Tôi đang học luật ở đại học.",
     "tatoeba_id": null
   },
   {
@@ -9945,8 +9945,8 @@
     "word": "訪ねる",
     "reading": "たずねる",
     "meaning_vi": "thăm; đến thăm",
-    "example_ja": null,
-    "example_vi": null,
+    "example_ja": "先生[せんせい]の 家[いえ]を 訪[たず]ねます。",
+    "example_vi": "Tôi đến thăm nhà thầy giáo.",
     "tatoeba_id": null
   },
   {
@@ -9955,8 +9955,8 @@
     "word": "亡くなる",
     "reading": "なくなる",
     "meaning_vi": "mất; qua đời",
-    "example_ja": null,
-    "example_vi": null,
+    "example_ja": "去年[きょねん] おじいさんが 亡[な]くなりました。",
+    "example_vi": "Năm ngoái ông tôi đã qua đời.",
     "tatoeba_id": null
   },
   {
@@ -9985,8 +9985,8 @@
     "word": "忘れ物",
     "reading": "わすれもの",
     "meaning_vi": "đồ bỏ quên; đồ để quên",
-    "example_ja": null,
-    "example_vi": null,
+    "example_ja": "電車[でんしゃ]に 忘[わす]れ物[もの]を しました。",
+    "example_vi": "Tôi để quên đồ trên tàu.",
     "tatoeba_id": null
   },
   {
@@ -10005,8 +10005,8 @@
     "word": "貿易",
     "reading": "ぼうえき",
     "meaning_vi": "mậu dịch; thương mại quốc tế",
-    "example_ja": null,
-    "example_vi": null,
+    "example_ja": "貿易[ぼうえき]の 会社[かいしゃ]に 入[はい]ります。",
+    "example_vi": "Tôi vào làm ở công ty mậu dịch.",
     "tatoeba_id": null
   },
   {
@@ -10025,8 +10025,8 @@
     "word": "僕",
     "reading": "ぼく",
     "meaning_vi": "tôi; tớ (nam giới dùng)",
-    "example_ja": null,
-    "example_vi": null,
+    "example_ja": "僕[ぼく]は 毎朝[まいあさ] 走[はし]ります。",
+    "example_vi": "Tớ chạy mỗi sáng.",
     "tatoeba_id": null
   },
   {
@@ -10035,8 +10035,8 @@
     "word": "ほとんど",
     "reading": "ほとんど",
     "meaning_vi": "hầu hết; gần như; hầu như không (đi với phủ định)",
-    "example_ja": null,
-    "example_vi": null,
+    "example_ja": "ほとんど 毎日[まいにち] 学校[がっこう]に 行[い]きます。",
+    "example_vi": "Tôi đi học hầu như mỗi ngày.",
     "tatoeba_id": null
   },
   {
@@ -10075,8 +10075,8 @@
     "word": "翻訳",
     "reading": "ほんやく",
     "meaning_vi": "dịch (văn bản); bản dịch",
-    "example_ja": null,
-    "example_vi": null,
+    "example_ja": "この 本[ほん]は 日本語[にほんご]に 翻訳[ほんやく]されました。",
+    "example_vi": "Quyển sách này đã được dịch sang tiếng Nhật.",
     "tatoeba_id": null
   },
   {
@@ -10155,8 +10155,8 @@
     "word": "または",
     "reading": "または",
     "meaning_vi": "hoặc; hay là",
-    "example_ja": null,
-    "example_vi": null,
+    "example_ja": "電話[でんわ]または メールで 知[し]らせて ください。",
+    "example_vi": "Hãy báo cho tôi qua điện thoại hoặc thư điện tử.",
     "tatoeba_id": null
   },
   {
@@ -10175,8 +10175,8 @@
     "word": "漫画",
     "reading": "まんが",
     "meaning_vi": "truyện tranh; manga",
-    "example_ja": null,
-    "example_vi": null,
+    "example_ja": "休[やす]みの 日[ひ]に 漫画[まんが]を 読[よ]みます。",
+    "example_vi": "Ngày nghỉ tôi đọc truyện tranh.",
     "tatoeba_id": null
   },
   {
@@ -10185,8 +10185,8 @@
     "word": "味",
     "reading": "あじ",
     "meaning_vi": "vị; mùi vị; sức hấp dẫn",
-    "example_ja": null,
-    "example_vi": null,
+    "example_ja": "この スープは 味[あじ]が いいです。",
+    "example_vi": "Món súp này vị rất ngon.",
     "tatoeba_id": null
   },
   {
@@ -10195,8 +10195,8 @@
     "word": "味噌",
     "reading": "みそ",
     "meaning_vi": "miso; tương miso",
-    "example_ja": null,
-    "example_vi": null,
+    "example_ja": "朝[あさ]は 味噌[みそ]しるを 飲[の]みます。",
+    "example_vi": "Buổi sáng tôi uống súp miso.",
     "tatoeba_id": null
   },
   {
@@ -10215,8 +10215,8 @@
     "word": "眠い",
     "reading": "ねむい",
     "meaning_vi": "buồn ngủ",
-    "example_ja": null,
-    "example_vi": null,
+    "example_ja": "今[いま] とても 眠[ねむ]いです。",
+    "example_vi": "Bây giờ tôi rất buồn ngủ.",
     "tatoeba_id": null
   },
   {
@@ -10225,8 +10225,8 @@
     "word": "眠る",
     "reading": "ねむる",
     "meaning_vi": "ngủ; ngủ say",
-    "example_ja": null,
-    "example_vi": null,
+    "example_ja": "赤[あか]ちゃんが 眠[ねむ]って います。",
+    "example_vi": "Em bé đang ngủ.",
     "tatoeba_id": null
   },
   {
@@ -10235,8 +10235,8 @@
     "word": "夢",
     "reading": "ゆめ",
     "meaning_vi": "giấc mơ; ước mơ",
-    "example_ja": null,
-    "example_vi": null,
+    "example_ja": "きのう 夢[ゆめ]を 見[み]ました。",
+    "example_vi": "Hôm qua tôi đã mơ một giấc mơ.",
     "tatoeba_id": null
   },
   {
@@ -10255,8 +10255,8 @@
     "word": "無くなる",
     "reading": "なくなる",
     "meaning_vi": "mất; hết; biến mất",
-    "example_ja": null,
-    "example_vi": null,
+    "example_ja": "お金[かね]が 無[な]くなりました。",
+    "example_vi": "Tiền đã hết rồi.",
     "tatoeba_id": null
   },
   {
@@ -10265,8 +10265,8 @@
     "word": "無理",
     "reading": "むり",
     "meaning_vi": "vô lý; không thể; quá sức",
-    "example_ja": null,
-    "example_vi": null,
+    "example_ja": "今日[きょう]は 無理[むり]です。",
+    "example_vi": "Hôm nay thì không thể được.",
     "tatoeba_id": null
   },
   {
@@ -10275,8 +10275,8 @@
     "word": "娘",
     "reading": "むすめ",
     "meaning_vi": "con gái; cô gái",
-    "example_ja": null,
-    "example_vi": null,
+    "example_ja": "娘[むすめ]は 小学校[しょうがっこう]に 行[い]って います。",
+    "example_vi": "Con gái tôi đang đi học tiểu học.",
     "tatoeba_id": null
   },
   {
@@ -10315,8 +10315,8 @@
     "word": "鳴る",
     "reading": "なる",
     "meaning_vi": "kêu; reo; vang lên",
-    "example_ja": null,
-    "example_vi": null,
+    "example_ja": "電話[でんわ]が 鳴[な]りました。",
+    "example_vi": "Điện thoại đã reo.",
     "tatoeba_id": null
   },
   {
@@ -10335,8 +10335,8 @@
     "word": "毛",
     "reading": "け",
     "meaning_vi": "lông; tóc; len",
-    "example_ja": null,
-    "example_vi": null,
+    "example_ja": "犬[いぬ]の 毛[け]は 白[しろ]いです。",
+    "example_vi": "Lông con chó màu trắng.",
     "tatoeba_id": null
   },
   {
@@ -10355,8 +10355,8 @@
     "word": "木綿",
     "reading": "もめん",
     "meaning_vi": "vải bông; cotton",
-    "example_ja": null,
-    "example_vi": null,
+    "example_ja": "この シャツは 木綿[もめん]です。",
+    "example_vi": "Chiếc áo sơ mi này bằng vải bông.",
     "tatoeba_id": null
   },
   {
@@ -10375,8 +10375,8 @@
     "word": "もちろん",
     "reading": "もちろん",
     "meaning_vi": "tất nhiên; dĩ nhiên",
-    "example_ja": null,
-    "example_vi": null,
+    "example_ja": "もちろん 行[い]きます。",
+    "example_vi": "Tất nhiên là tôi đi.",
     "tatoeba_id": null
   },
   {
@@ -10385,8 +10385,8 @@
     "word": "戻る",
     "reading": "もどる",
     "meaning_vi": "quay lại; trở về; lấy lại",
-    "example_ja": null,
-    "example_vi": null,
+    "example_ja": "六時[ろくじ]に 家[いえ]に 戻[もど]ります。",
+    "example_vi": "Tôi sẽ về nhà lúc sáu giờ.",
     "tatoeba_id": null
   },
   {
@@ -10395,8 +10395,8 @@
     "word": "もらう",
     "reading": "もらう",
     "meaning_vi": "nhận; được (ai đó làm cho)",
-    "example_ja": null,
-    "example_vi": null,
+    "example_ja": "友[とも]だちに 本[ほん]を もらいました。",
+    "example_vi": "Tôi đã nhận được một quyển sách từ bạn.",
     "tatoeba_id": null
   },
   {
@@ -10435,8 +10435,8 @@
     "word": "役に立つ",
     "reading": "やくにたつ",
     "meaning_vi": "có ích; hữu dụng",
-    "example_ja": null,
-    "example_vi": null,
+    "example_ja": "役[やく]に 立[た]つ 本[ほん]です。",
+    "example_vi": "Đây là một quyển sách hữu ích.",
     "tatoeba_id": null
   },
   {
@@ -10445,8 +10445,8 @@
     "word": "約束",
     "reading": "やくそく",
     "meaning_vi": "hứa; lời hứa; cuộc hẹn",
-    "example_ja": null,
-    "example_vi": null,
+    "example_ja": "友[とも]だちと 約束[やくそく]が あります。",
+    "example_vi": "Tôi có hẹn với bạn.",
     "tatoeba_id": null
   },
   {
@@ -10465,8 +10465,8 @@
     "word": "訳",
     "reading": "わけ",
     "meaning_vi": "lý do; nghĩa; ý nghĩa",
-    "example_ja": null,
-    "example_vi": null,
+    "example_ja": "その 訳[わけ]を 話[はな]して ください。",
+    "example_vi": "Hãy nói cho tôi lý do đó.",
     "tatoeba_id": null
   },
   {
@@ -10475,8 +10475,8 @@
     "word": "踊る",
     "reading": "おどる",
     "meaning_vi": "nhảy; múa",
-    "example_ja": null,
-    "example_vi": null,
+    "example_ja": "夜[よる]は 友[とも]だちと 踊[おど]ります。",
+    "example_vi": "Buổi tối tôi nhảy cùng bạn.",
     "tatoeba_id": null
   },
   {
@@ -10485,8 +10485,8 @@
     "word": "輸出",
     "reading": "ゆしゅつ",
     "meaning_vi": "xuất khẩu",
-    "example_ja": null,
-    "example_vi": null,
+    "example_ja": "日本[にほん]は 車[くるま]を 輸出[ゆしゅつ]して います。",
+    "example_vi": "Nhật Bản xuất khẩu xe hơi.",
     "tatoeba_id": null
   },
   {
@@ -10495,8 +10495,8 @@
     "word": "輸入",
     "reading": "ゆにゅう",
     "meaning_vi": "nhập khẩu",
-    "example_ja": null,
-    "example_vi": null,
+    "example_ja": "外国[がいこく]から 肉[にく]を 輸入[ゆにゅう]します。",
+    "example_vi": "Tôi nhập khẩu thịt từ nước ngoài.",
     "tatoeba_id": null
   },
   {
@@ -10505,8 +10505,8 @@
     "word": "優しい",
     "reading": "やさしい",
     "meaning_vi": "hiền; tốt bụng; dịu dàng",
-    "example_ja": null,
-    "example_vi": null,
+    "example_ja": "先生[せんせい]は 優[やさ]しいです。",
+    "example_vi": "Cô giáo rất hiền.",
     "tatoeba_id": null
   },
   {
@@ -10535,8 +10535,8 @@
     "word": "遊び",
     "reading": "あそび",
     "meaning_vi": "trò chơi; sự vui chơi",
-    "example_ja": null,
-    "example_vi": null,
+    "example_ja": "友[とも]だちの 家[いえ]へ 遊[あそ]びに 行[い]きます。",
+    "example_vi": "Tôi đến nhà bạn chơi.",
     "tatoeba_id": null
   },
   {
@@ -10585,8 +10585,8 @@
     "word": "予習",
     "reading": "よしゅう",
     "meaning_vi": "chuẩn bị bài",
-    "example_ja": null,
-    "example_vi": null,
+    "example_ja": "明日[あした]の 勉強[べんきょう]の 予習[よしゅう]を します。",
+    "example_vi": "Tôi chuẩn bị bài cho buổi học ngày mai.",
     "tatoeba_id": null
   },
   {
@@ -10595,8 +10595,8 @@
     "word": "予定",
     "reading": "よてい",
     "meaning_vi": "dự định; kế hoạch; lịch trình",
-    "example_ja": null,
-    "example_vi": null,
+    "example_ja": "来週[らいしゅう]の 予定[よてい]は ありません。",
+    "example_vi": "Tuần sau tôi không có kế hoạch gì.",
     "tatoeba_id": null
   },
   {
@@ -10605,8 +10605,8 @@
     "word": "予約",
     "reading": "よやく",
     "meaning_vi": "đặt trước; hẹn trước",
-    "example_ja": null,
-    "example_vi": null,
+    "example_ja": "レストランを 予約[よやく]しました。",
+    "example_vi": "Tôi đã đặt trước nhà hàng.",
     "tatoeba_id": null
   },
   {
@@ -10615,8 +10615,8 @@
     "word": "揺れる",
     "reading": "ゆれる",
     "meaning_vi": "rung; lắc; đung đưa",
-    "example_ja": null,
-    "example_vi": null,
+    "example_ja": "家[いえ]が 揺[ゆ]れました。",
+    "example_vi": "Ngôi nhà đã rung lắc.",
     "tatoeba_id": null
   },
   {
@@ -10635,8 +10635,8 @@
     "word": "用",
     "reading": "よう",
     "meaning_vi": "việc; việc cần làm; dùng cho",
-    "example_ja": null,
-    "example_vi": null,
+    "example_ja": "今日[きょう]は 用[よう]が あります。",
+    "example_vi": "Hôm nay tôi có việc.",
     "tatoeba_id": null
   },
   {
@@ -10645,8 +10645,8 @@
     "word": "用意",
     "reading": "ようい",
     "meaning_vi": "chuẩn bị",
-    "example_ja": null,
-    "example_vi": null,
+    "example_ja": "夕[ゆう]ご飯[はん]の 用意[ようい]を します。",
+    "example_vi": "Tôi chuẩn bị bữa tối.",
     "tatoeba_id": null
   },
   {
@@ -10655,8 +10655,8 @@
     "word": "用事",
     "reading": "ようじ",
     "meaning_vi": "việc cần làm; việc bận",
-    "example_ja": null,
-    "example_vi": null,
+    "example_ja": "午後[ごご]は 用事[ようじ]が あります。",
+    "example_vi": "Buổi chiều tôi có việc bận.",
     "tatoeba_id": null
   },
   {
@@ -10665,8 +10665,8 @@
     "word": "葉",
     "reading": "は",
     "meaning_vi": "lá",
-    "example_ja": null,
-    "example_vi": null,
+    "example_ja": "秋[あき]に なると 葉[は]が 赤[あか]く なります。",
+    "example_vi": "Đến mùa thu lá chuyển sang màu đỏ.",
     "tatoeba_id": null
   },
   {
@@ -10695,8 +10695,8 @@
     "word": "踊り",
     "reading": "おどり",
     "meaning_vi": "điệu nhảy; múa",
-    "example_ja": null,
-    "example_vi": null,
+    "example_ja": "日本[にほん]の 踊[おど]りを 見[み]ました。",
+    "example_vi": "Tôi đã xem điệu múa của Nhật Bản.",
     "tatoeba_id": null
   },
   {
@@ -10775,8 +10775,8 @@
     "word": "落ちる",
     "reading": "おちる",
     "meaning_vi": "rơi; rớt; giảm sút",
-    "example_ja": null,
-    "example_vi": null,
+    "example_ja": "りんごが 木[き]から 落[お]ちました。",
+    "example_vi": "Quả táo rơi khỏi cây.",
     "tatoeba_id": null
   },
   {
@@ -10795,8 +10795,8 @@
     "word": "利用",
     "reading": "りよう",
     "meaning_vi": "sử dụng; tận dụng",
-    "example_ja": null,
-    "example_vi": null,
+    "example_ja": "図書館[としょかん]を 利用[りよう]します。",
+    "example_vi": "Tôi sử dụng thư viện.",
     "tatoeba_id": null
   },
   {
@@ -10805,8 +10805,8 @@
     "word": "理由",
     "reading": "りゆう",
     "meaning_vi": "lý do",
-    "example_ja": null,
-    "example_vi": null,
+    "example_ja": "理由[りゆう]を 教[おし]えて ください。",
+    "example_vi": "Hãy cho tôi biết lý do.",
     "tatoeba_id": null
   },
   {
@@ -10815,8 +10815,8 @@
     "word": "裏",
     "reading": "うら",
     "meaning_vi": "mặt sau; phía sau; mặt trái",
-    "example_ja": null,
-    "example_vi": null,
+    "example_ja": "紙[かみ]の 裏[うら]にも 名前[なまえ]を 書[か]いて ください。",
+    "example_vi": "Hãy viết tên cả ở mặt sau tờ giấy.",
     "tatoeba_id": null
   },
   {
@@ -10825,8 +10825,8 @@
     "word": "立てる",
     "reading": "たてる",
     "meaning_vi": "dựng lên; dựng đứng; tạo ra (tiếng động)",
-    "example_ja": null,
-    "example_vi": null,
+    "example_ja": "大[おお]きい 音[おと]を 立[た]てないで ください。",
+    "example_vi": "Xin đừng gây tiếng động lớn.",
     "tatoeba_id": null
   },
   {
@@ -10855,8 +10855,8 @@
     "word": "留守",
     "reading": "るす",
     "meaning_vi": "vắng nhà; đi vắng; trông nhà",
-    "example_ja": null,
-    "example_vi": null,
+    "example_ja": "今日[きょう]は 兄[あに]が 留守[るす]です。",
+    "example_vi": "Hôm nay anh trai tôi vắng nhà.",
     "tatoeba_id": null
   },
   {
@@ -10865,8 +10865,8 @@
     "word": "旅館",
     "reading": "りょかん",
     "meaning_vi": "lữ quán; nhà trọ kiểu Nhật",
-    "example_ja": null,
-    "example_vi": null,
+    "example_ja": "旅館[りょかん]に とまりました。",
+    "example_vi": "Tôi đã trọ ở nhà trọ kiểu Nhật.",
     "tatoeba_id": null
   },
   {
@@ -10885,8 +10885,8 @@
     "word": "両方",
     "reading": "りょうほう",
     "meaning_vi": "cả hai; cả hai bên",
-    "example_ja": null,
-    "example_vi": null,
+    "example_ja": "両方[りょうほう]とも 買[か]いました。",
+    "example_vi": "Tôi đã mua cả hai.",
     "tatoeba_id": null
   },
   {
@@ -10915,8 +10915,8 @@
     "word": "力",
     "reading": "ちから",
     "meaning_vi": "sức lực; sức mạnh; năng lực",
-    "example_ja": null,
-    "example_vi": null,
+    "example_ja": "力[ちから]が 強[つよ]い 人[ひと]です。",
+    "example_vi": "Anh ấy là người có sức mạnh.",
     "tatoeba_id": null
   },
   {
@@ -10935,8 +10935,8 @@
     "word": "林",
     "reading": "はやし",
     "meaning_vi": "rừng thưa; khu rừng nhỏ",
-    "example_ja": null,
-    "example_vi": null,
+    "example_ja": "家[いえ]の 近[ちか]くに 林[はやし]が あります。",
+    "example_vi": "Gần nhà tôi có một khu rừng nhỏ.",
     "tatoeba_id": null
   },
   {
@@ -10955,8 +10955,8 @@
     "word": "例えば",
     "reading": "たとえば",
     "meaning_vi": "ví dụ; chẳng hạn",
-    "example_ja": null,
-    "example_vi": null,
+    "example_ja": "例[たと]えば 肉[にく]や 魚[さかな]です。",
+    "example_vi": "Ví dụ như thịt hoặc cá.",
     "tatoeba_id": null
   },
   {
@@ -10965,8 +10965,8 @@
     "word": "冷える",
     "reading": "ひえる",
     "meaning_vi": "lạnh đi; nguội đi; se lạnh",
-    "example_ja": null,
-    "example_vi": null,
+    "example_ja": "夜[よる]は 体[からだ]が 冷[ひ]えます。",
+    "example_vi": "Ban đêm cơ thể bị lạnh đi.",
     "tatoeba_id": null
   },
   {
@@ -10995,8 +10995,8 @@
     "word": "冷房",
     "reading": "れいぼう",
     "meaning_vi": "máy lạnh; điều hòa làm mát",
-    "example_ja": null,
-    "example_vi": null,
+    "example_ja": "へやの 冷房[れいぼう]を つけます。",
+    "example_vi": "Tôi bật máy lạnh trong phòng.",
     "tatoeba_id": null
   },
   {
@@ -11015,8 +11015,8 @@
     "word": "歴史",
     "reading": "れきし",
     "meaning_vi": "lịch sử",
-    "example_ja": null,
-    "example_vi": null,
+    "example_ja": "歴史[れきし]の 本[ほん]を 読[よ]みます。",
+    "example_vi": "Tôi đọc sách lịch sử.",
     "tatoeba_id": null
   },
   {
@@ -11035,8 +11035,8 @@
     "word": "連れる",
     "reading": "つれる",
     "meaning_vi": "dẫn theo; đưa đi cùng",
-    "example_ja": null,
-    "example_vi": null,
+    "example_ja": "子[こ]どもを 連[つ]れて 出[で]かけます。",
+    "example_vi": "Tôi dẫn con đi ra ngoài.",
     "tatoeba_id": null
   },
   {
@@ -11045,8 +11045,8 @@
     "word": "連絡",
     "reading": "れんらく",
     "meaning_vi": "liên lạc",
-    "example_ja": null,
-    "example_vi": null,
+    "example_ja": "父[ちち]に 連絡[れんらく]します。",
+    "example_vi": "Tôi liên lạc với bố.",
     "tatoeba_id": null
   },
   {
@@ -11085,8 +11085,8 @@
     "word": "腕",
     "reading": "うで",
     "meaning_vi": "cánh tay; tài năng; kỹ năng",
-    "example_ja": null,
-    "example_vi": null,
+    "example_ja": "腕[うで]が いたいです。",
+    "example_vi": "Cánh tay tôi đau.",
     "tatoeba_id": null
   },
   {
@@ -11095,8 +11095,8 @@
     "word": "すり",
     "reading": "すり",
     "meaning_vi": "kẻ móc túi",
-    "example_ja": null,
-    "example_vi": null,
+    "example_ja": "電車[でんしゃ]で すりに 会[あ]いました。",
+    "example_vi": "Tôi đã gặp kẻ móc túi trên tàu.",
     "tatoeba_id": null
   },
   {
@@ -11135,8 +11135,8 @@
     "word": "一度",
     "reading": "いちど",
     "meaning_vi": "một lần; một lúc",
-    "example_ja": null,
-    "example_vi": null,
+    "example_ja": "一度[いちど] 会[あ]った ことが あります。",
+    "example_vi": "Tôi đã gặp một lần rồi.",
     "tatoeba_id": null
   },
   {
@@ -11175,8 +11175,8 @@
     "word": "音",
     "reading": "おと",
     "meaning_vi": "âm thanh; tiếng động",
-    "example_ja": null,
-    "example_vi": null,
+    "example_ja": "外[そと]で 大[おお]きい 音[おと]が しました。",
+    "example_vi": "Có tiếng động lớn ở bên ngoài.",
     "tatoeba_id": null
   },
   {
@@ -11275,8 +11275,8 @@
     "word": "工場",
     "reading": "こうじょう",
     "meaning_vi": "nhà máy; xưởng",
-    "example_ja": null,
-    "example_vi": null,
+    "example_ja": "兄[あに]は 工場[こうじょう]で 仕事[しごと]を して います。",
+    "example_vi": "Anh trai tôi làm việc ở nhà máy.",
     "tatoeba_id": null
   },
   {
@@ -11365,8 +11365,8 @@
     "word": "寂しい",
     "reading": "さびしい",
     "meaning_vi": "buồn; cô đơn; hiu quạnh",
-    "example_ja": null,
-    "example_vi": null,
+    "example_ja": "一人[ひとり]で 寂[さび]しいです。",
+    "example_vi": "Ở một mình tôi thấy cô đơn.",
     "tatoeba_id": null
   },
   {
@@ -11425,8 +11425,8 @@
     "word": "昼間",
     "reading": "ひるま",
     "meaning_vi": "ban ngày",
-    "example_ja": null,
-    "example_vi": null,
+    "example_ja": "昼間[ひるま]は 家[いえ]に いません。",
+    "example_vi": "Ban ngày tôi không ở nhà.",
     "tatoeba_id": null
   },
   {
@@ -11455,8 +11455,8 @@
     "word": "途中",
     "reading": "とちゅう",
     "meaning_vi": "giữa đường; dọc đường; giữa chừng",
-    "example_ja": null,
-    "example_vi": null,
+    "example_ja": "学校[がっこう]へ 行[い]く 途中[とちゅう]で 友[とも]だちに 会[あ]いました。",
+    "example_vi": "Trên đường đến trường tôi đã gặp bạn.",
     "tatoeba_id": null
   },
   {
@@ -11545,8 +11545,8 @@
     "word": "つき",
     "reading": "つき",
     "meaning_vi": "kèm theo; có gắn (〜付き)",
-    "example_ja": null,
-    "example_vi": null,
+    "example_ja": "食事[しょくじ]つきの 旅館[りょかん]です。",
+    "example_vi": "Đó là nhà trọ có kèm bữa ăn.",
     "tatoeba_id": null
   },
   {
@@ -11565,8 +11565,8 @@
     "word": "包む",
     "reading": "つつむ",
     "meaning_vi": "gói; bọc; bao phủ",
-    "example_ja": null,
-    "example_vi": null,
+    "example_ja": "本[ほん]を 紙[かみ]で 包[つつ]みます。",
+    "example_vi": "Tôi gói quyển sách bằng giấy.",
     "tatoeba_id": null
   },
   {
@@ -11685,8 +11685,8 @@
     "word": "すく",
     "reading": "すく",
     "meaning_vi": "vắng đi; bớt đông; đói bụng",
-    "example_ja": null,
-    "example_vi": null,
+    "example_ja": "おなかが すきました。",
+    "example_vi": "Tôi đói bụng rồi.",
     "tatoeba_id": null
   },
   {
@@ -11735,8 +11735,8 @@
     "word": "いただく",
     "reading": "いただく",
     "meaning_vi": "nhận (khiêm nhường ngữ); ăn; uống",
-    "example_ja": null,
-    "example_vi": null,
+    "example_ja": "コーヒーを いただきます。",
+    "example_vi": "Tôi xin phép dùng cà phê.",
     "tatoeba_id": null
   },
   {
@@ -11765,8 +11765,8 @@
     "word": "受付",
     "reading": "うけつけ",
     "meaning_vi": "quầy lễ tân; sự tiếp nhận",
-    "example_ja": null,
-    "example_vi": null,
+    "example_ja": "受付[うけつけ]は あちらです。",
+    "example_vi": "Quầy lễ tân ở bên kia.",
     "tatoeba_id": null
   },
   {
@@ -11785,8 +11785,8 @@
     "word": "写す",
     "reading": "うつす",
     "meaning_vi": "chép; sao chép; chụp (ảnh)",
-    "example_ja": null,
-    "example_vi": null,
+    "example_ja": "ノートに 文[ぶん]を 写[うつ]します。",
+    "example_vi": "Tôi chép câu vào vở.",
     "tatoeba_id": null
   },
   {
@@ -11795,8 +11795,8 @@
     "word": "売り場",
     "reading": "うりば",
     "meaning_vi": "quầy bán; nơi bán hàng",
-    "example_ja": null,
-    "example_vi": null,
+    "example_ja": "本[ほん]の 売[う]り場[ば]は どこですか？",
+    "example_vi": "Quầy bán sách ở đâu vậy?",
     "tatoeba_id": null
   },
   {
@@ -11805,8 +11805,8 @@
     "word": "選ぶ",
     "reading": "えらぶ",
     "meaning_vi": "chọn; lựa chọn",
-    "example_ja": null,
-    "example_vi": null,
+    "example_ja": "すきな 本[ほん]を 選[えら]びます。",
+    "example_vi": "Tôi chọn quyển sách mình thích.",
     "tatoeba_id": null
   },
   {
@@ -11825,8 +11825,8 @@
     "word": "贈り物",
     "reading": "おくりもの",
     "meaning_vi": "quà tặng; món quà",
-    "example_ja": null,
-    "example_vi": null,
+    "example_ja": "母[はは]に 贈[おく]り物[もの]を 買[か]いました。",
+    "example_vi": "Tôi đã mua quà tặng mẹ.",
     "tatoeba_id": null
   },
   {
@@ -11835,8 +11835,8 @@
     "word": "遅れる",
     "reading": "おくれる",
     "meaning_vi": "trễ; chậm; tụt lại",
-    "example_ja": null,
-    "example_vi": null,
+    "example_ja": "電車[でんしゃ]が 遅[おく]れました。",
+    "example_vi": "Tàu điện đã bị trễ.",
     "tatoeba_id": null
   },
   {
@@ -11845,8 +11845,8 @@
     "word": "行う",
     "reading": "おこなう",
     "meaning_vi": "tiến hành; thực hiện; tổ chức",
-    "example_ja": null,
-    "example_vi": null,
+    "example_ja": "学校[がっこう]で 試験[しけん]を 行[おこな]います。",
+    "example_vi": "Trường tổ chức kỳ thi.",
     "tatoeba_id": null
   },
   {
@@ -11855,8 +11855,8 @@
     "word": "押し入れ",
     "reading": "おしいれ",
     "meaning_vi": "tủ âm tường (để chăn đệm)",
-    "example_ja": null,
-    "example_vi": null,
+    "example_ja": "押[お]し入[い]れに ふとんを しまいます。",
+    "example_vi": "Tôi cất chăn đệm vào tủ âm tường.",
     "tatoeba_id": null
   },
   {
@@ -11865,8 +11865,8 @@
     "word": "落とす",
     "reading": "おとす",
     "meaning_vi": "làm rơi; đánh rơi; đánh mất",
-    "example_ja": null,
-    "example_vi": null,
+    "example_ja": "かぎを 落[お]としました。",
+    "example_vi": "Tôi đã làm rơi chìa khóa.",
     "tatoeba_id": null
   },
   {
@@ -11875,8 +11875,8 @@
     "word": "思う",
     "reading": "おもう",
     "meaning_vi": "nghĩ; cho rằng; định",
-    "example_ja": null,
-    "example_vi": null,
+    "example_ja": "明日[あした]は 雨[あめ]だと 思[おも]います。",
+    "example_vi": "Tôi nghĩ ngày mai trời sẽ mưa.",
     "tatoeba_id": null
   },
   {
@@ -11895,8 +11895,8 @@
     "word": "終わり",
     "reading": "おわり",
     "meaning_vi": "kết thúc; hồi kết",
-    "example_ja": null,
-    "example_vi": null,
+    "example_ja": "話[はなし]の 終[お]わりを 読[よ]みました。",
+    "example_vi": "Tôi đã đọc phần kết của câu chuyện.",
     "tatoeba_id": null
   },
   {
@@ -11925,8 +11925,8 @@
     "word": "格好",
     "reading": "かっこう",
     "meaning_vi": "dáng vẻ; hình dạng; cách ăn mặc",
-    "example_ja": null,
-    "example_vi": null,
+    "example_ja": "へんな 格好[かっこう]を して います。",
+    "example_vi": "Anh ấy ăn mặc rất kỳ lạ.",
     "tatoeba_id": null
   },
   {
@@ -11935,8 +11935,8 @@
     "word": "代わり",
     "reading": "かわり",
     "meaning_vi": "sự thay thế; người thay thế; bù lại",
-    "example_ja": null,
-    "example_vi": null,
+    "example_ja": "父[ちち]の 代[か]わりに 行[い]きます。",
+    "example_vi": "Tôi đi thay bố.",
     "tatoeba_id": null
   },
   {
@@ -11955,8 +11955,8 @@
     "word": "聞こえる",
     "reading": "きこえる",
     "meaning_vi": "nghe thấy; nghe có vẻ",
-    "example_ja": null,
-    "example_vi": null,
+    "example_ja": "外[そと]から 歌[うた]が 聞[き]こえます。",
+    "example_vi": "Từ bên ngoài nghe thấy tiếng hát.",
     "tatoeba_id": null
   },
   {
@@ -11965,8 +11965,8 @@
     "word": "決まる",
     "reading": "きまる",
     "meaning_vi": "được quyết định; được định ra",
-    "example_ja": null,
-    "example_vi": null,
+    "example_ja": "会[あ]う 日[ひ]が 決[き]まりました。",
+    "example_vi": "Ngày gặp đã được quyết định.",
     "tatoeba_id": null
   },
   {
@@ -11975,8 +11975,8 @@
     "word": "気持ち",
     "reading": "きもち",
     "meaning_vi": "cảm giác; tâm trạng; cảm xúc",
-    "example_ja": null,
-    "example_vi": null,
+    "example_ja": "気持[きも]ちが いい 朝[あさ]です。",
+    "example_vi": "Một buổi sáng thật dễ chịu.",
     "tatoeba_id": null
   },
   {
@@ -12005,8 +12005,8 @@
     "word": "首",
     "reading": "くび",
     "meaning_vi": "cổ; cái đầu; bị sa thải",
-    "example_ja": null,
-    "example_vi": null,
+    "example_ja": "首[くび]が いたいです。",
+    "example_vi": "Tôi bị đau cổ.",
     "tatoeba_id": null
   },
   {
@@ -12025,8 +12025,8 @@
     "word": "具合",
     "reading": "ぐあい",
     "meaning_vi": "tình trạng; sức khỏe; cách thức",
-    "example_ja": null,
-    "example_vi": null,
+    "example_ja": "体[からだ]の 具合[ぐあい]が わるいです。",
+    "example_vi": "Sức khỏe của tôi không tốt.",
     "tatoeba_id": null
   },
   {
@@ -12045,8 +12045,8 @@
     "word": "込む",
     "reading": "こむ",
     "meaning_vi": "đông đúc; chật ních; (sau động từ) vào trong",
-    "example_ja": null,
-    "example_vi": null,
+    "example_ja": "電車[でんしゃ]が 込[こ]んで います。",
+    "example_vi": "Tàu điện đang đông đúc.",
     "tatoeba_id": null
   },
   {
@@ -12055,8 +12055,8 @@
     "word": "怖い",
     "reading": "こわい",
     "meaning_vi": "đáng sợ; sợ",
-    "example_ja": null,
-    "example_vi": null,
+    "example_ja": "夜[よる]の 道[みち]は 怖[こわ]いです。",
+    "example_vi": "Con đường ban đêm đáng sợ.",
     "tatoeba_id": null
   },
   {
@@ -12065,8 +12065,8 @@
     "word": "ご存じ",
     "reading": "ごぞんじ",
     "meaning_vi": "biết (kính ngữ); người quen",
-    "example_ja": null,
-    "example_vi": null,
+    "example_ja": "あの 人[ひと]を ご存[ぞん]じですか？",
+    "example_vi": "Ông có biết người đó không?",
     "tatoeba_id": null
   },
   {
@@ -12075,8 +12075,8 @@
     "word": "ごちそう",
     "reading": "ごちそう",
     "meaning_vi": "bữa ăn ngon; bữa tiệc; khao (ăn uống)",
-    "example_ja": null,
-    "example_vi": null,
+    "example_ja": "母[はは]は ごちそうを 作[つく]りました。",
+    "example_vi": "Mẹ tôi đã nấu một bữa ăn ngon.",
     "tatoeba_id": null
   },
   {
@@ -12085,8 +12085,8 @@
     "word": "探す",
     "reading": "さがす",
     "meaning_vi": "tìm; tìm kiếm",
-    "example_ja": null,
-    "example_vi": null,
+    "example_ja": "かぎを 探[さが]して います。",
+    "example_vi": "Tôi đang tìm chìa khóa.",
     "tatoeba_id": null
   },
   {
@@ -12095,8 +12095,8 @@
     "word": "仕方",
     "reading": "しかた",
     "meaning_vi": "cách làm; phương pháp",
-    "example_ja": null,
-    "example_vi": null,
+    "example_ja": "勉強[べんきょう]の 仕方[しかた]を 教[おし]えて ください。",
+    "example_vi": "Hãy chỉ cho tôi cách học.",
     "tatoeba_id": null
   },
   {
@@ -12105,8 +12105,8 @@
     "word": "しっかり",
     "reading": "しっかり",
     "meaning_vi": "chắc chắn; vững vàng; đàng hoàng",
-    "example_ja": null,
-    "example_vi": null,
+    "example_ja": "しっかり 勉強[べんきょう]して ください。",
+    "example_vi": "Hãy học cho đàng hoàng.",
     "tatoeba_id": null
   },
   {
@@ -12125,8 +12125,8 @@
     "word": "辞典",
     "reading": "じてん",
     "meaning_vi": "từ điển",
-    "example_ja": null,
-    "example_vi": null,
+    "example_ja": "新[あたら]しい 辞典[じてん]を 買[か]いました。",
+    "example_vi": "Tôi đã mua một cuốn từ điển mới.",
     "tatoeba_id": null
   },
   {
@@ -12135,8 +12135,8 @@
     "word": "台風",
     "reading": "たいふう",
     "meaning_vi": "bão; bão nhiệt đới",
-    "example_ja": null,
-    "example_vi": null,
+    "example_ja": "台風[たいふう]が 来[き]ます。",
+    "example_vi": "Bão sắp đến.",
     "tatoeba_id": null
   },
   {
@@ -12145,8 +12145,8 @@
     "word": "確か",
     "reading": "たしか",
     "meaning_vi": "chắc chắn; xác thực; nếu tôi nhớ không nhầm",
-    "example_ja": null,
-    "example_vi": null,
+    "example_ja": "確[たし]か 去年[きょねん]も 来[き]ました。",
+    "example_vi": "Nếu tôi nhớ không nhầm thì năm ngoái cũng đã đến.",
     "tatoeba_id": null
   },
   {
@@ -12195,8 +12195,8 @@
     "word": "捕まえる",
     "reading": "つかまえる",
     "meaning_vi": "bắt; tóm; nắm lấy",
-    "example_ja": null,
-    "example_vi": null,
+    "example_ja": "犬[いぬ]を 捕[つか]まえました。",
+    "example_vi": "Tôi đã bắt được con chó.",
     "tatoeba_id": null
   },
   {
@@ -12235,8 +12235,8 @@
     "word": "泥棒",
     "reading": "どろぼう",
     "meaning_vi": "kẻ trộm; trộm cắp",
-    "example_ja": null,
-    "example_vi": null,
+    "example_ja": "家[いえ]に 泥棒[どろぼう]が 入[はい]りました。",
+    "example_vi": "Có kẻ trộm đột nhập vào nhà.",
     "tatoeba_id": null
   },
   {
@@ -12245,8 +12245,8 @@
     "word": "直す",
     "reading": "なおす",
     "meaning_vi": "sửa; sửa chữa; sửa lại (lỗi)",
-    "example_ja": null,
-    "example_vi": null,
+    "example_ja": "先生[せんせい]が 文[ぶん]を 直[なお]します。",
+    "example_vi": "Cô giáo sửa câu văn.",
     "tatoeba_id": null
   },
   {
@@ -12255,8 +12255,8 @@
     "word": "治る",
     "reading": "なおる",
     "meaning_vi": "khỏi (bệnh); lành",
-    "example_ja": null,
-    "example_vi": null,
+    "example_ja": "病気[びょうき]が 治[なお]りました。",
+    "example_vi": "Bệnh đã khỏi rồi.",
     "tatoeba_id": null
   },
   {
@@ -12265,8 +12265,8 @@
     "word": "中々",
     "reading": "なかなか",
     "meaning_vi": "khá; rất; (mãi mà) không... (đi với phủ định)",
-    "example_ja": null,
-    "example_vi": null,
+    "example_ja": "この 店[みせ]は 中々[なかなか] おいしいです。",
+    "example_vi": "Quán này khá là ngon.",
     "tatoeba_id": null
   },
   {
@@ -12275,8 +12275,8 @@
     "word": "におい",
     "reading": "におい",
     "meaning_vi": "mùi; hương",
-    "example_ja": null,
-    "example_vi": null,
+    "example_ja": "いい においが します。",
+    "example_vi": "Có mùi thơm dễ chịu.",
     "tatoeba_id": null
   },
   {
@@ -12285,8 +12285,8 @@
     "word": "二階建て",
     "reading": "にかいだて",
     "meaning_vi": "nhà hai tầng",
-    "example_ja": null,
-    "example_vi": null,
+    "example_ja": "二階建[にかいだ]ての 家[いえ]です。",
+    "example_vi": "Đó là ngôi nhà hai tầng.",
     "tatoeba_id": null
   },
   {
@@ -12295,8 +12295,8 @@
     "word": "ねだん",
     "reading": "ねだん",
     "meaning_vi": "giá; giá cả",
-    "example_ja": null,
-    "example_vi": null,
+    "example_ja": "この 本[ほん]の ねだんは 高[たか]いです。",
+    "example_vi": "Giá quyển sách này đắt.",
     "tatoeba_id": null
   },
   {
@@ -12305,8 +12305,8 @@
     "word": "のど",
     "reading": "のど",
     "meaning_vi": "cổ họng; giọng hát",
-    "example_ja": null,
-    "example_vi": null,
+    "example_ja": "のどが いたいです。",
+    "example_vi": "Tôi bị đau họng.",
     "tatoeba_id": null
   },
   {
@@ -12325,8 +12325,8 @@
     "word": "乗り換える",
     "reading": "のりかえる",
     "meaning_vi": "đổi (tàu/xe); chuyển sang (cái khác)",
-    "example_ja": null,
-    "example_vi": null,
+    "example_ja": "駅[えき]で 電車[でんしゃ]を 乗[の]り換[か]えます。",
+    "example_vi": "Tôi đổi tàu ở ga.",
     "tatoeba_id": null
   },
   {
@@ -12335,8 +12335,8 @@
     "word": "乗り物",
     "reading": "のりもの",
     "meaning_vi": "phương tiện giao thông; xe cộ",
-    "example_ja": null,
-    "example_vi": null,
+    "example_ja": "電車[でんしゃ]や バスは 乗[の]り物[もの]です。",
+    "example_vi": "Tàu điện và xe buýt là phương tiện giao thông.",
     "tatoeba_id": null
   },
   {
@@ -12385,8 +12385,8 @@
     "word": "引き出し",
     "reading": "ひきだし",
     "meaning_vi": "ngăn kéo; việc rút (tiền)",
-    "example_ja": null,
-    "example_vi": null,
+    "example_ja": "引[ひ]き出[だ]しに ペンが あります。",
+    "example_vi": "Có cây bút trong ngăn kéo.",
     "tatoeba_id": null
   },
   {
@@ -12395,8 +12395,8 @@
     "word": "引き出す",
     "reading": "ひきだす",
     "meaning_vi": "rút ra; kéo ra; rút (tiền)",
-    "example_ja": null,
-    "example_vi": null,
+    "example_ja": "銀行[ぎんこう]で お金[かね]を 引[ひ]き出[だ]します。",
+    "example_vi": "Tôi rút tiền ở ngân hàng.",
     "tatoeba_id": null
   },
   {
@@ -12405,8 +12405,8 @@
     "word": "ひげ",
     "reading": "ひげ",
     "meaning_vi": "râu; ria",
-    "example_ja": null,
-    "example_vi": null,
+    "example_ja": "父[ちち]は ひげが あります。",
+    "example_vi": "Bố tôi có râu.",
     "tatoeba_id": null
   },
   {
@@ -12415,8 +12415,8 @@
     "word": "ひどい",
     "reading": "ひどい",
     "meaning_vi": "tồi tệ; tàn nhẫn; dữ dội",
-    "example_ja": null,
-    "example_vi": null,
+    "example_ja": "ひどい 雨[あめ]です。",
+    "example_vi": "Trời mưa rất dữ dội.",
     "tatoeba_id": null
   },
   {
@@ -12435,8 +12435,8 @@
     "word": "増える",
     "reading": "ふえる",
     "meaning_vi": "tăng; tăng lên",
-    "example_ja": null,
-    "example_vi": null,
+    "example_ja": "学生[がくせい]が 増[ふ]えました。",
+    "example_vi": "Số học sinh đã tăng lên.",
     "tatoeba_id": null
   },
   {
@@ -12455,8 +12455,8 @@
     "word": "舟",
     "reading": "ふね",
     "meaning_vi": "thuyền; con thuyền",
-    "example_ja": null,
-    "example_vi": null,
+    "example_ja": "小[ちい]さい 舟[ふね]に のりました。",
+    "example_vi": "Tôi đã đi một chiếc thuyền nhỏ.",
     "tatoeba_id": null
   },
   {
@@ -12465,8 +12465,8 @@
     "word": "ほめる",
     "reading": "ほめる",
     "meaning_vi": "khen; khen ngợi",
-    "example_ja": null,
-    "example_vi": null,
+    "example_ja": "先生[せんせい]が わたしを ほめました。",
+    "example_vi": "Thầy giáo đã khen tôi.",
     "tatoeba_id": null
   },
   {
@@ -12485,8 +12485,8 @@
     "word": "お祭り",
     "reading": "おまつり",
     "meaning_vi": "lễ hội",
-    "example_ja": null,
-    "example_vi": null,
+    "example_ja": "夏[なつ]に お祭[まつ]りが あります。",
+    "example_vi": "Mùa hè có lễ hội.",
     "tatoeba_id": null
   },
   {
@@ -12505,8 +12505,8 @@
     "word": "周り",
     "reading": "まわり",
     "meaning_vi": "xung quanh; vòng quanh; người xung quanh",
-    "example_ja": null,
-    "example_vi": null,
+    "example_ja": "周[まわ]りに 人[ひと]が 多[おお]いです。",
+    "example_vi": "Xung quanh có nhiều người.",
     "tatoeba_id": null
   },
   {
@@ -12515,8 +12515,8 @@
     "word": "回る",
     "reading": "まわる",
     "meaning_vi": "quay; xoay; đi vòng; đi một vòng (nhiều nơi)",
-    "example_ja": null,
-    "example_vi": null,
+    "example_ja": "友[とも]だちと 町[まち]を 回[まわ]りました。",
+    "example_vi": "Tôi đã đi dạo một vòng thị trấn cùng bạn.",
     "tatoeba_id": null
   },
   {
@@ -12525,8 +12525,8 @@
     "word": "真ん中",
     "reading": "まんなか",
     "meaning_vi": "chính giữa; ở giữa",
-    "example_ja": null,
-    "example_vi": null,
+    "example_ja": "道[みち]の 真[ま]ん中[なか]に 犬[いぬ]が います。",
+    "example_vi": "Có một con chó ở giữa đường.",
     "tatoeba_id": null
   },
   {
@@ -12535,8 +12535,8 @@
     "word": "見つかる",
     "reading": "みつかる",
     "meaning_vi": "được tìm thấy; tìm ra",
-    "example_ja": null,
-    "example_vi": null,
+    "example_ja": "かぎが 見[み]つかりました。",
+    "example_vi": "Đã tìm thấy chìa khóa.",
     "tatoeba_id": null
   },
   {
@@ -12545,8 +12545,8 @@
     "word": "見つける",
     "reading": "みつける",
     "meaning_vi": "tìm thấy; phát hiện",
-    "example_ja": null,
-    "example_vi": null,
+    "example_ja": "友[とも]だちを 見[み]つけました。",
+    "example_vi": "Tôi đã tìm thấy bạn.",
     "tatoeba_id": null
   },
   {
@@ -12555,8 +12555,8 @@
     "word": "向かう",
     "reading": "むかう",
     "meaning_vi": "hướng về; đi về phía; đối mặt",
-    "example_ja": null,
-    "example_vi": null,
+    "example_ja": "駅[えき]へ 向[む]かいます。",
+    "example_vi": "Tôi đi về phía nhà ga.",
     "tatoeba_id": null
   },
   {
@@ -12575,8 +12575,8 @@
     "word": "痩せる",
     "reading": "やせる",
     "meaning_vi": "gầy đi; giảm cân",
-    "example_ja": null,
-    "example_vi": null,
+    "example_ja": "少[すこ]し 痩[や]せました。",
+    "example_vi": "Tôi đã gầy đi một chút.",
     "tatoeba_id": null
   },
   {
@@ -12585,8 +12585,8 @@
     "word": "柔らかい",
     "reading": "やわらかい",
     "meaning_vi": "mềm; dẻo; nhẹ nhàng",
-    "example_ja": null,
-    "example_vi": null,
+    "example_ja": "この パンは 柔[やわ]らかいです。",
+    "example_vi": "Chiếc bánh mì này mềm.",
     "tatoeba_id": null
   },
   {
@@ -12625,8 +12625,8 @@
     "word": "別れる",
     "reading": "わかれる",
     "meaning_vi": "chia tay; chia xa; ly hôn",
-    "example_ja": null,
-    "example_vi": null,
+    "example_ja": "友[とも]だちと 駅[えき]で 別[わか]れました。",
+    "example_vi": "Tôi đã chia tay bạn ở ga.",
     "tatoeba_id": null
   },
   {
@@ -12635,8 +12635,8 @@
     "word": "沸く",
     "reading": "わく",
     "meaning_vi": "sôi; (nước) sôi lên; náo nhiệt",
-    "example_ja": null,
-    "example_vi": null,
+    "example_ja": "おゆが 沸[わ]きました。",
+    "example_vi": "Nước đã sôi.",
     "tatoeba_id": null
   },
   {
@@ -12645,8 +12645,8 @@
     "word": "割合",
     "reading": "わりあい",
     "meaning_vi": "tỉ lệ; tương đối",
-    "example_ja": null,
-    "example_vi": null,
+    "example_ja": "男[おとこ]の 人[ひと]と 女[おんな]の 人[ひと]の 割合[わりあい]を 見[み]ます。",
+    "example_vi": "Tôi xem tỉ lệ nam và nữ.",
     "tatoeba_id": null
   },
   {
@@ -12665,8 +12665,8 @@
     "word": "お祝い",
     "reading": "おいわい",
     "meaning_vi": "chúc mừng; lễ mừng; quà mừng",
-    "example_ja": null,
-    "example_vi": null,
+    "example_ja": "友[とも]だちに お祝[いわ]いを 送[おく]りました。",
+    "example_vi": "Tôi đã gửi quà mừng cho bạn.",
     "tatoeba_id": null
   },
   {
@@ -12685,8 +12685,8 @@
     "word": "都",
     "reading": "と",
     "meaning_vi": "đô (cấp hành chính, như Tokyo-to)",
-    "example_ja": null,
-    "example_vi": null,
+    "example_ja": "東京[とうきょう]都[と]に 住[す]んで います。",
+    "example_vi": "Tôi sống ở thủ đô Tokyo.",
     "tatoeba_id": null
   },
   {
@@ -12705,8 +12705,8 @@
     "word": "たまに",
     "reading": "たまに",
     "meaning_vi": "thỉnh thoảng; đôi khi",
-    "example_ja": null,
-    "example_vi": null,
+    "example_ja": "たまに 友[とも]だちと 会[あ]います。",
+    "example_vi": "Thỉnh thoảng tôi gặp bạn.",
     "tatoeba_id": null
   },
   {
@@ -12725,8 +12725,8 @@
     "word": "アフリカ",
     "reading": "アフリカ",
     "meaning_vi": "châu Phi",
-    "example_ja": null,
-    "example_vi": null,
+    "example_ja": "アフリカに 行[い]きたいです。",
+    "example_vi": "Tôi muốn đến châu Phi.",
     "tatoeba_id": null
   },
   {
@@ -12745,8 +12745,8 @@
     "word": "泳ぎ方",
     "reading": "およぎかた",
     "meaning_vi": "cách bơi",
-    "example_ja": null,
-    "example_vi": null,
+    "example_ja": "泳[およ]ぎ方[かた]を 習[なら]いました。",
+    "example_vi": "Tôi đã học cách bơi.",
     "tatoeba_id": null
   },
   {
@@ -12755,8 +12755,8 @@
     "word": "そんなに",
     "reading": "そんなに",
     "meaning_vi": "đến mức đó; như thế",
-    "example_ja": null,
-    "example_vi": null,
+    "example_ja": "そんなに 食[た]べないで ください。",
+    "example_vi": "Xin đừng ăn nhiều đến thế.",
     "tatoeba_id": null
   },
   {
@@ -12775,8 +12775,8 @@
     "word": "もうすぐ",
     "reading": "もうすぐ",
     "meaning_vi": "sắp; chẳng bao lâu nữa",
-    "example_ja": null,
-    "example_vi": null,
+    "example_ja": "もうすぐ 夏[なつ]です。",
+    "example_vi": "Sắp đến mùa hè rồi.",
     "tatoeba_id": null
   },
   {
@@ -12795,8 +12795,8 @@
     "word": "ああ",
     "reading": "ああ",
     "meaning_vi": "như thế; như vậy",
-    "example_ja": null,
-    "example_vi": null,
+    "example_ja": "ああ いう 人[ひと]に なりたいです。",
+    "example_vi": "Tôi muốn trở thành người như thế.",
     "tatoeba_id": null
   },
   {
@@ -12825,8 +12825,8 @@
     "word": "ごらんになる",
     "reading": "ごらんになる",
     "meaning_vi": "xem; nhìn (kính ngữ)",
-    "example_ja": null,
-    "example_vi": null,
+    "example_ja": "先生[せんせい]は この 本[ほん]を ごらんになりました。",
+    "example_vi": "Thầy giáo đã xem quyển sách này.",
     "tatoeba_id": null
   },
   {
@@ -12875,8 +12875,8 @@
     "word": "あ",
     "reading": "あ",
     "meaning_vi": "à; ồ (thán từ); này!",
-    "example_ja": null,
-    "example_vi": null,
+    "example_ja": "あ！ 雨[あめ]が ふって います。",
+    "example_vi": "Ồ! Trời đang mưa.",
     "tatoeba_id": null
   },
   {
@@ -12885,8 +12885,8 @@
     "word": "お金持ち",
     "reading": "おかねもち",
     "meaning_vi": "người giàu; người có tiền",
-    "example_ja": null,
-    "example_vi": null,
+    "example_ja": "あの 人[ひと]は お金持[かねも]ちです。",
+    "example_vi": "Người đó là người giàu.",
     "tatoeba_id": null
   },
   {
@@ -12895,8 +12895,8 @@
     "word": "やはり",
     "reading": "やはり",
     "meaning_vi": "quả nhiên; rốt cuộc; cũng vậy",
-    "example_ja": null,
-    "example_vi": null,
+    "example_ja": "やはり 家[いえ]が いいです。",
+    "example_vi": "Quả nhiên ở nhà vẫn là tốt nhất.",
     "tatoeba_id": null
   },
   {
@@ -12945,8 +12945,8 @@
     "word": "直る",
     "reading": "なおる",
     "meaning_vi": "(được) sửa xong; (lỗi) được sửa; trở lại bình thường",
-    "example_ja": null,
-    "example_vi": null,
+    "example_ja": "時計[とけい]が 直[なお]りました。",
+    "example_vi": "Chiếc đồng hồ đã được sửa xong.",
     "tatoeba_id": null
   },
   {
@@ -12965,8 +12965,8 @@
     "word": "けれど",
     "reading": "けれど",
     "meaning_vi": "nhưng; tuy nhiên; dù",
-    "example_ja": null,
-    "example_vi": null,
+    "example_ja": "雨[あめ]ですけれど 行[い]きます。",
+    "example_vi": "Trời mưa nhưng tôi vẫn đi.",
     "tatoeba_id": null
   }
 ]
