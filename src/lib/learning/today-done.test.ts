@@ -25,10 +25,12 @@ describe("computeTodayDone", () => {
     expect(computeTodayDone(T, "doc", [], [{ passage_id: "l1", study_date: T }], passages).skillDone).toBe(false);
   });
 
-  it("ngữ pháp, nói, kaiwa: không có tín hiệu nên luôn chưa xong", () => {
+  it("ngữ pháp, nói, kaiwa: chỉ xong khi có dấu cục bộ hôm nay", () => {
     for (const s of ["ngu-phap", "noi", "kaiwa"] as const) {
       expect(kindForSkill(s)).toBeNull();
       expect(computeTodayDone(T, s, [T], [{ passage_id: "r1", study_date: T }], passages).skillDone).toBe(false);
+      expect(computeTodayDone(T, s, [], [], passages, new Set([s])).skillDone).toBe(true);
     }
+    expect(computeTodayDone(T, "noi", [], [], passages, new Set(["kaiwa"])).skillDone).toBe(false);
   });
 });

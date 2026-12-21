@@ -1,5 +1,6 @@
 "use client";
 
+import { markSkillDoneNow } from "@/lib/learning/skill-day-now";
 import { useEffect, useRef, useState, type ReactNode } from "react";
 import { rubyToReading } from "@/ui/ruby-parse";
 import { Button } from "@/ui/Button";
@@ -87,7 +88,10 @@ export function KaiwaPlayer({ script, renderRecord }: { script: KaiwaScript; ren
     savedRef.current = true;
     const result = { score: firstTry, total };
     void currentKaiwaUser().then((uid) => {
-      if (uid) saveKaiwaDone(uid, script.id, result);
+      if (uid) {
+        saveKaiwaDone(uid, script.id, result);
+        markSkillDoneNow(uid, "kaiwa");
+      }
     });
   }, [finished, firstTry, total, script.id]);
 

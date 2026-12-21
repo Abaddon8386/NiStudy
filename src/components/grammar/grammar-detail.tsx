@@ -18,6 +18,7 @@ import { NoVoiceHint } from "@/ui/NoVoiceHint";
 import "@/ui/q-opt.css";
 import { Cloze } from "./cloze";
 import type { GrammarExercise } from "@/lib/domain/queue";
+import { markSkillDoneNow } from "@/lib/learning/skill-day-now";
 import { getGrammar, listGrammar, type GrammarDetails, type GrammarListItem } from "@/lib/learning/grammar";
 import { fillCloze, shuffleChoices } from "./pick-exercise";
 import { displayPattern } from "./pattern-display";
@@ -31,6 +32,9 @@ function Practice({ pointId, exercises }: { pointId: string; exercises: GrammarE
   const userId = useCurrentUserId();
   const done = picked.every((p) => p !== null);
   const correct = picked.filter((p, i) => p === exercises[i].answer).length;
+  useEffect(() => {
+    if (done && exercises.length > 0) markSkillDoneNow(userId, "ngu-phap");
+  }, [done, exercises.length, userId]);
 
   return (
     <section aria-labelledby="g-practice" className="mt-10">

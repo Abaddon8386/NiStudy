@@ -19,6 +19,7 @@ import { recordingKey } from "@/lib/recording/key";
 import { useRecordingUserId } from "@/lib/recording/hooks";
 import { FURIGANA_KEY, TRANSLATION_KEY, readFlag, writeFlag } from "../reading/flags";
 import { RecordControls } from "./record-controls";
+import { markSkillDoneNow } from "@/lib/learning/skill-day-now";
 import { readPracticed, setPracticed } from "./practiced";
 
 const wrap = "flex flex-col px-4 pt-4 pb-8 lg:px-10 lg:pt-10";
@@ -107,6 +108,7 @@ function Body({ passage, prev, next }: { passage: ReadingPassage; prev: ReadingL
   function mark(on: boolean) {
     if (!userId) return;
     setDone(setPracticed(userId, passage.id, idx, on));
+    if (on) markSkillDoneNow(userId, "noi");
   }
   const isDone = done.includes(idx);
   const go = (n: number) => {

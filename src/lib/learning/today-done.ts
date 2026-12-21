@@ -1,5 +1,6 @@
 import { createClient } from "@/lib/supabase/client";
 import type { SkillId } from "@/ui/skills";
+import { readSkillDoneToday, type LocalSkill } from "./skill-day";
 
 export interface TodayDone {
   skillDone: boolean;
@@ -17,7 +18,7 @@ export function kindForSkill(skill: SkillId): "reading" | "listening" | null {
  * Hàm thuần: từ dữ liệu thô tính "hôm nay đã làm".
  * - quiz: có lượt trắc nghiệm với study_date = hôm nay.
  * - kỹ năng đọc/nghe: có lượt làm hôm nay của bài đúng loại.
- * Ngữ pháp, nói, kaiwa chưa có dấu theo ngày nên luôn false.
+ * - ngữ pháp/nói/kaiwa: có dấu cục bộ hôm nay (`localSkills`, xem `skill-day.ts`).
  */
 export function computeTodayDone(
   today: string,
@@ -25,12 +26,16 @@ export function computeTodayDone(
   quizDates: readonly string[],
   attempts: readonly { passage_id: string; study_date: string }[],
   passages: readonly { id: string; kind: string }[],
+  localSkills: ReadonlySet<LocalSkill> = new Set(),
 ): TodayDone {
   const kind = kindForSkill(skill);
   const ids = new Set(passages.filter((p) => p.kind === kind).map((p) => p.id));
   return {
     quizDone: quizDates.includes(today),
-    skillDone: kind !== null && attempts.some((a) => a.study_date === today && ids.has(a.passage_id)),
+    skillDone:
+      kind !== null
+        ? attempts.some((a) => a.study_date === today && ids.has(a.passage_id))
+        : localSkills.has(skill as LocalSkill),
   };
 }
 
@@ -55,5 +60,12 @@ export async function loadTodayDone(userId: string, today: string, skill: SkillI
     if (p.error) throw new Error(p.error.message);
     passages = (p.data ?? []) as { id: string; kind: string }[];
   }
-  return computeTodayDone(today, skill, ((quiz.data ?? []) as { study_date: string }[]).map((r) => r.study_date), attempts, passages);
+  return computeTodayDone(
+    today,
+    skill,
+    ((quiz.data ?? []) as { study_date: string }[]).map((r) => r.study_date),
+    attempts,
+    passages,
+    readSkillDoneToday(userId, today),
+  );
 }

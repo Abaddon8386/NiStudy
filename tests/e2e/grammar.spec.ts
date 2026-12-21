@@ -208,6 +208,8 @@ for (const [w, h] of [
     await g2.getByRole("button", { name: "は" }).click();
     await expect(page.getByText("✓ Đúng", { exact: true })).toBeVisible();
     await expect(page.getByText("Đúng 1/2 câu")).toBeVisible();
+    const mark = await page.evaluate(() => localStorage.getItem("nihongo:skill-day:00000000-0000-4000-8000-000000000001"));
+    expect(JSON.parse(mark ?? "null")).toMatchObject({ date: expect.stringMatching(/^\d{4}-\d\d-\d\d$/), skills: ["ngu-phap"] });
     await axe(page);
 
     await page.getByRole("button", { name: "Làm lại" }).click();

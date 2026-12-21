@@ -6,7 +6,7 @@
  * (4) Kiểm tra nhanh (trắc nghiệm 10 câu).
  * Tên liên kết = chữ hiển thị (nhãn + dòng phụ) + trạng thái sr-only, để tên bắt đầu bằng chữ nhìn thấy (WCAG 2.5.3).
  * Trạm (3), (4) không có trong get_dashboard: mặc định "chưa làm", xong khi `extra` (tải sau, xem
- * `lib/learning/today-done.ts`) báo đã làm hôm nay; ngữ pháp/nói/kaiwa chưa có tín hiệu theo ngày nên chưa bao giờ xong.
+ * `lib/learning/today-done.ts`) báo đã làm hôm nay; ngữ pháp/nói/kaiwa xong khi có dấu cục bộ hôm nay (`skill-day.ts`).
  */
 import type { DashboardData, DashboardView } from "@/lib/domain/dashboard-view";
 import { skillById, type SkillId, type SkillTone } from "@/ui/skills";

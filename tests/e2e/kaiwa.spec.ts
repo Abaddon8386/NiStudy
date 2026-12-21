@@ -197,6 +197,9 @@ for (const [w, h] of [
     // Lượt cuối: đúng ngay lần đầu.
     await choose(page, "はい、どうぞ").click();
     await expect(page.getByRole("heading", { name: "Hoàn thành!" })).toBeVisible();
+    await expect
+      .poll(() => page.evaluate(() => localStorage.getItem("nihongo:skill-day:00000000-0000-4000-8000-000000000001")))
+      .toContain('"skills":["kaiwa"]');
     await expect(page.getByText("Đúng ngay lần đầu: 1/2 lượt")).toBeVisible();
     await axe(page);
     expect(await overflow(page)).toBeLessThanOrEqual(0);

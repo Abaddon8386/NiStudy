@@ -3,6 +3,7 @@ import { KAIWA_DONE_PREFIX } from "@/lib/learning/kaiwa";
 import { ONBOARDED_MARK_PREFIX } from "@/lib/profile/onboarded-mark";
 import { gamesStorageKey } from "@/lib/games/records";
 import { MISTAKES_PREFIX } from "@/lib/mistakes/mistakes";
+import { skillDayKey } from "@/lib/learning/skill-day";
 import { savedKey } from "@/lib/saved/saved";
 import { MOCK_STORAGE_PREFIX } from "@/lib/mock-test/storage";
 import { clearLocalData } from "./clear-local-data";
@@ -54,6 +55,8 @@ describe("clearLocalData: localStorage", () => {
     s.setItem(`${MISTAKES_PREFIX}b`, "[]");
     s.setItem(savedKey("a"), "[]");
     s.setItem(savedKey("b"), "[]");
+    s.setItem(skillDayKey("a"), "{}");
+    s.setItem(skillDayKey("b"), "{}");
     s.setItem("khac:giu-lai", "y");
     await clearLocalData("a");
     expect([...s.m.keys()].sort()).toEqual(
@@ -65,6 +68,7 @@ describe("clearLocalData: localStorage", () => {
         gamesStorageKey("b"),
         `${MISTAKES_PREFIX}b`,
         savedKey("b"),
+        skillDayKey("b"),
         "khac:giu-lai",
       ].sort(),
     );

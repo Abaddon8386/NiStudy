@@ -58,7 +58,7 @@ export default function PrivacyPage() {
             Bản ghi âm ở phần Nói chỉ lưu trong trình duyệt của bạn (IndexedDB), không gửi lên máy chủ. Micro chỉ được xin
             khi bạn bấm ghi.
           </li>
-          <li>Tiến độ các bài kaiwa và dấu đã luyện nói lưu trong bộ nhớ trình duyệt (localStorage).</li>
+          <li>Tiến độ các bài kaiwa, dấu đã luyện nói và dấu kỹ năng đã luyện trong ngày lưu trong bộ nhớ trình duyệt (localStorage).</li>
           <li>
             Bài thi thử đang làm, lịch sử thi thử và dấu đã qua Khởi đầu lưu trong bộ nhớ trình duyệt (localStorage); đăng xuất
             hoặc xóa tài khoản sẽ xóa.

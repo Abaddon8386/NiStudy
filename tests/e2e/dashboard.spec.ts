@@ -286,6 +286,12 @@ test.describe("trang chính: tiếp tục lộ trình", () => {
   });
 });
 
+function dayOffsetFrom(day: string, delta: number): string {
+  const d = new Date(`${day}T12:00:00Z`);
+  d.setUTCDate(d.getUTCDate() + delta);
+  return d.toISOString().slice(0, 10);
+}
+
 test.describe("trang chính: đường đi hôm nay đánh dấu trạm đã làm", () => {
   test.use({ viewport: { width: 375, height: 812 } });
   const todayStr = dayOffset(0);
@@ -336,6 +342,31 @@ test.describe("trang chính: đường đi hôm nay đánh dấu trạm đã là
       await expect(link(page, new RegExp(`^${label}`))).not.toHaveAccessibleName(/Đã xong/);
       await page.unroute("**/rest/v1/reading_attempts**");
       await page.route("**/rest/v1/reading_attempts**", (r) => r.fulfill({ json: [{ passage_id: right, study_date: day }] }));
+      await page.reload();
+      await expect(link(page, new RegExp(`^${label}`))).toHaveAccessibleName(`${label} Đã xong`);
+    });
+  }
+
+  // Ngữ pháp / nói / kaiwa: dấu cục bộ theo ngày. 2026-12-21 Thứ Hai, 24 Thứ Năm, 25 Thứ Sáu.
+  const UID = "00000000-0000-4000-8000-000000000001";
+  for (const [day, label, skill] of [
+    ["2026-12-21", "Luyện ngữ pháp", "ngu-phap"],
+    ["2026-12-24", "Luyện nói", "noi"],
+    ["2026-12-25", "Luyện kaiwa", "kaiwa"],
+  ] as const) {
+    test(`${label} (${day}): xong khi có dấu hôm nay, chưa làm khi dấu của hôm qua`, async ({ page }) => {
+      await page.clock.setFixedTime(new Date(`${day}T10:00:00`));
+      const prev = dayOffsetFrom(day, -1);
+      await page.addInitScript(
+        ([k, v]) => {
+          if (!localStorage.getItem(k)) localStorage.setItem(k, v);
+        },
+        [`nihongo:skill-day:${UID}`, JSON.stringify({ date: prev, skills: [skill] })],
+      );
+      await setup(page, {});
+      await page.waitForTimeout(1500);
+      await expect(link(page, new RegExp(`^${label}`))).not.toHaveAccessibleName(/Đã xong/);
+      await page.evaluate(([k, v]) => localStorage.setItem(k, v), [`nihongo:skill-day:${UID}`, JSON.stringify({ date: day, skills: [skill] })]);
       await page.reload();
       await expect(link(page, new RegExp(`^${label}`))).toHaveAccessibleName(`${label} Đã xong`);
     });
