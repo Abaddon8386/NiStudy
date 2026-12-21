@@ -3,11 +3,13 @@
  * Hàm thuần: dữ liệu và bộ sinh số ngẫu nhiên là tham số, không gọi mạng.
  */
 
+import { parseRuby, rubyToBase } from "@/ui/ruby-parse";
+
 export const QUIZ_LENGTH = 10;
 const OPTION_COUNT = 4;
 
 export type QuizKind = "vocab" | "kanji";
-export type QuestionType = "vocab-meaning" | "vocab-word" | "kanji-hanviet" | "listen-meaning";
+export type QuestionType = "vocab-meaning" | "vocab-word" | "vocab-cloze" | "kanji-hanviet" | "listen-meaning";
 /** "read": trắc nghiệm đọc (mặc định); "listen": nghe cách đọc rồi chọn nghĩa (FR-C3), chỉ từ vựng. */
 export type QuizMode = "read" | "listen";
 
@@ -24,6 +26,8 @@ export interface QuizCard {
   meaningVi: string | null;
   /** kanji: `han_viet_main`. */
   hanViet: string | null;
+  /** vocab: câu ví dụ (`ja` dạng `漢字[かな]`) và bản dịch; dùng cho dạng điền từ. */
+  example?: { ja: string; vi: string } | null;
 }
 
 export interface QuizQuestion {
@@ -37,6 +41,8 @@ export interface QuizQuestion {
   optionsAreJapanese: boolean;
   options: string[];
   correctIndex: number;
+  /** Chỉ dạng điền từ: câu đầy đủ (có furigana), đáp án và bản dịch. `prompt` là câu có chỗ trống `＿＿`. */
+  cloze?: { full: string; word: string; vi: string };
 }
 
 export type BuildQuizResult =
@@ -70,13 +76,121 @@ function promptValue(card: QuizCard, type: QuestionType): string | null {
   return c === "" ? null : c;
 }
 
+const CLOZE_BLANK = "＿＿";
+
+/**
+ * Tìm `word` trong câu ví dụ để thay bằng chỗ trống. Chỉ khớp khi chữ xuất hiện đúng một lần
+ * (bỏ khoảng trắng, bỏ phần `[...]`) và đầu/cuối khớp trọn ranh giới cụm furigana.
+ * Trả `before`/`after` là phần markup trước/sau; null nếu không dùng được.
+ */
+export function findClozeSlot(exampleJa: string, word: string): { before: string; after: string } | null {
+  const w = clean(word).replace(/\s+/gu, "");
+  if (w === "") return null;
+  const segs = parseRuby(clean(exampleJa));
+  // Mỗi ký tự không phải khoảng trắng: thuộc đoạn nào, vị trí trong đoạn, có phải chữ gốc của ruby không.
+  const chars: { ch: string; seg: number; pos: number }[] = [];
+  segs.forEach((seg, si) => {
+    if ("base" in seg) [...seg.base].forEach((ch, pos) => chars.push({ ch, seg: si, pos }));
+    else [...seg.text].forEach((ch, pos) => (/\s/u.test(ch) ? null : chars.push({ ch, seg: si, pos })));
+  });
+  const plain = chars.map((c) => c.ch).join("");
+  const at = plain.indexOf(w);
+  if (at < 0 || plain.indexOf(w, at + 1) >= 0) return null;
+  const wLen = [...w].length;
+  const head = chars[[...plain.slice(0, at)].length];
+  const tail = chars[[...plain.slice(0, at)].length + wLen - 1];
+  if (!head || !tail) return null;
+  const hs = segs[head.seg];
+  const ts = segs[tail.seg];
+  if ("base" in hs && head.pos !== 0) return null;
+  if ("base" in ts && tail.pos !== [...ts.base].length - 1) return null;
+  const render = (seg: (typeof segs)[number]) => ("base" in seg ? `${seg.base}[${seg.rt}]` : seg.text);
+  let before = segs.slice(0, head.seg).map(render).join("");
+  let after = segs.slice(tail.seg + 1).map(render).join("");
+  if ("text" in hs) before += [...hs.text].slice(0, head.pos).join("");
+  if ("text" in ts) after = [...ts.text].slice(tail.pos + 1).join("") + after;
+  // Từ toàn kana có thể nằm giữa từ khác (いる trong はいる): phải đứng đầu cụm và cuối cụm.
+  if (!/[㐀-䶿一-鿿豈-﫿々〆ヶ]/u.test(w)) {
+    if (before !== "" && !/[\s、「（(]$/u.test(before)) return null;
+    const rest = /^\S*/u.exec(after)?.[0] ?? "";
+    if (rest !== "" && !/^[。？！、」）)]/u.test(rest) && !CLOZE_PARTICLES.some((p) => rest.startsWith(p))) return null;
+  }
+  return { before, after };
+}
+
+/** Trợ từ/đuôi thường đứng sát sau từ kana (kiểm ranh giới cụm). */
+const CLOZE_PARTICLES = ["から", "まで", "でした", "です", "ました", "ます", "じゃ", "は", "が", "を", "に", "で", "と", "も", "の", "へ", "や", "か", "よ", "ね", "だ"];
+
+/** Dạng đuôi của từ để chọn đáp án nhiễu cùng dạng ngữ pháp: い / đuôi hàng u / khác. */
+export function endingClass(word: string): "i" | "u" | "other" {
+  const last = [...clean(word)].pop() ?? "";
+  if (last === "い") return "i";
+  return "うくぐすつぬぶむる".includes(last) ? "u" : "other";
+}
+
+function clozeSlot(card: QuizCard) {
+  const ex = card.example;
+  if (card.kind !== "vocab" || !ex || clean(card.text) === "" || clean(ex.vi) === "") return null;
+  return findClozeSlot(ex.ja, card.text ?? "");
+}
+
 function typesFor(card: QuizCard, mode: QuizMode): QuestionType[] {
   if (mode === "listen") return card.kind === "vocab" && clean(card.reading) !== "" ? ["listen-meaning"] : [];
-  return card.kind === "vocab" ? ["vocab-meaning", "vocab-word"] : ["kanji-hanviet"];
+  if (card.kind !== "vocab") return ["kanji-hanviet"];
+  return clozeSlot(card) ? ["vocab-meaning", "vocab-word", "vocab-cloze"] : ["vocab-meaning", "vocab-word"];
+}
+
+function buildCloze(card: QuizCard, pool: readonly QuizCard[], rng: Rng): QuizQuestion | null {
+  const slot = clozeSlot(card);
+  const word = clean(card.text);
+  if (!slot || !card.example) return null;
+  const sentence = `${slot.before}${CLOZE_BLANK}${slot.after}`;
+  const sentencePlain = rubyToBase(sentence);
+  const cls = endingClass(word);
+  const seen = new Set([key(word)]);
+  const candidates = shuffle(
+    pool.filter(
+      (p) =>
+        p.id !== card.id &&
+        p.kind === "vocab" &&
+        p.level === card.level &&
+        // Đồng âm với từ đích thì loại; từ đã nằm trong câu thì không làm nhiễu được.
+        !(clean(p.reading) !== "" && clean(p.reading) === clean(card.reading)),
+    ),
+    rng,
+  );
+  const same = candidates.filter((p) => endingClass(clean(p.text)) === cls);
+  const rest = candidates.filter((p) => endingClass(clean(p.text)) !== cls);
+  const distractors: string[] = [];
+  for (const c of [...same, ...rest]) {
+    const v = clean(c.text);
+    if (v === "" || seen.has(key(v)) || sentencePlain.includes(v)) continue;
+    seen.add(key(v));
+    distractors.push(v);
+    if (distractors.length === OPTION_COUNT - 1) break;
+  }
+  if (distractors.length < OPTION_COUNT - 1) return null;
+  const options = shuffle([word, ...distractors], rng);
+  return {
+    cardId: card.id,
+    type: "vocab-cloze",
+    prompt: sentence,
+    promptReading: null,
+    promptIsJapanese: true,
+    optionsAreJapanese: true,
+    options,
+    correctIndex: options.indexOf(word),
+    cloze: { full: clean(card.example.ja), word, vi: clean(card.example.vi) },
+  };
 }
 
 function buildQuestion(card: QuizCard, pool: readonly QuizCard[], rng: Rng, mode: QuizMode): QuizQuestion | null {
   for (const type of shuffle(typesFor(card, mode), rng)) {
+    if (type === "vocab-cloze") {
+      const q = buildCloze(card, pool, rng);
+      if (q) return q;
+      continue;
+    }
     const correct = optionValue(card, type);
     const prompt = promptValue(card, type);
     if (correct === null || prompt === null) continue;

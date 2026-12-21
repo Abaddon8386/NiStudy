@@ -40,9 +40,12 @@ function Stem({ m }: { m: Mistake }) {
       return <p className="text-[28px] leading-[1.25] font-extrabold [overflow-wrap:anywhere]">{m.stem}</p>;
     case "cloze":
       return (
-        <p className="text-[24px] leading-[2.1] [overflow-wrap:anywhere]">
-          <Cloze prompt={m.stem} />
-        </p>
+        <>
+          <p className="text-[24px] leading-[2.1] [overflow-wrap:anywhere]">
+            <Cloze prompt={m.stem} />
+          </p>
+          {m.stemNote ? <p className="text-base leading-normal text-ink-2">{m.stemNote}</p> : null}
+        </>
       );
     default:
       return (

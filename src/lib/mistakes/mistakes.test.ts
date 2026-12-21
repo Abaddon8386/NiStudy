@@ -1,6 +1,7 @@
 import { describe, expect, it } from "vitest";
 import type { StorageLike } from "@/lib/mock-test/storage";
 import {
+  parseMistake,
   MISTAKES_MAX,
   addMistakes,
   loadMistakes,
@@ -162,6 +163,21 @@ describe("adapters", () => {
       correctIndex: 1,
     });
     expect(m).toMatchObject({ id: "quiz:vocab:1:vocab-meaning", stemKind: "ja", optionsLang: "vi", correct: 1, stemNote: "にほん" });
+  });
+  it("quiz điền từ: stem là câu có chỗ trống, kiểu cloze, bản dịch làm gợi ý", () => {
+    const m = mistakeFromQuiz({
+      cardId: "vocab:2",
+      type: "vocab-cloze",
+      prompt: "私[わたし]は ＿＿です。",
+      promptReading: null,
+      promptIsJapanese: true,
+      optionsAreJapanese: true,
+      options: ["学生", "先生"],
+      correctIndex: 0,
+      cloze: { full: "私[わたし]は 学生[がくせい]です。", word: "学生", vi: "Tôi là sinh viên." },
+    });
+    expect(m).toMatchObject({ id: "quiz:vocab:2:vocab-cloze", stemKind: "cloze", stemNote: "Tôi là sinh viên.", optionsLang: "ja" });
+    expect(parseMistake(JSON.parse(JSON.stringify({ ...m, wrongAt: 1, reviewedAt: null, wrongCount: 1, streak: 0 })))).not.toBeNull();
   });
   it("grammar: đáp án đúng theo thứ tự đang hiện; thiếu đáp án thì null", () => {
     const ex = { type: "cloze" as const, prompt_ja: "わたし＿＿", answer: "は", choices: ["が", "は"], vi: "Tôi" };

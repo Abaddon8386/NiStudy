@@ -9,7 +9,10 @@ import { buildQuiz, QUIZ_LENGTH, scoreQuiz, type QuizMode, type QuizQuestion } f
 import { loadQuizData, submitQuiz, type QuizData } from "@/lib/learning/quiz";
 import { mistakeFromQuiz, recordMistakes } from "@/lib/mistakes";
 import { speak, useJapaneseVoice } from "@/lib/speech";
+import { Cloze } from "@/components/grammar/cloze";
 import { BigKanji } from "@/ui/BigKanji";
+import { SpeakButton } from "@/ui/SpeakButton";
+import { rubyToReading } from "@/ui/ruby-parse";
 import { Button } from "@/ui/Button";
 import { LessonHero } from "@/ui/LessonHero";
 import { buttonClasses } from "@/ui/button-styles";
@@ -262,7 +265,7 @@ export function QuizSession() {
 
   if (phase.kind === "menu") {
     const modes: { value: QuizMode; title: string; glyph: string; hint: string; locked: boolean; tone: string }[] = [
-      { value: "read", title: "Đọc", glyph: "読", hint: "Chọn nghĩa, chữ hoặc âm Hán Việt", locked: false, tone: toneClass[skillById("doc").tone] },
+      { value: "read", title: "Đọc", glyph: "読", hint: "Chọn nghĩa, chữ, âm Hán Việt hoặc điền từ vào câu", locked: false, tone: toneClass[skillById("doc").tone] },
       { value: "listen", title: "Nghe", glyph: "聞", hint: "Nghe từ, chọn nghĩa", locked: !listenOk, tone: toneClass[skillById("nghe").tone] },
     ];
     const noVoice = voiceStatus === "unsupported" || voiceStatus === "no-voice";
@@ -458,6 +461,7 @@ export function QuizSession() {
   const correct = answered && chosen === q.correctIndex;
   const hanViet = q.type === "kanji-hanviet";
   const listen = q.type === "listen-meaning";
+  const cloze = q.cloze;
   const optText = hanViet
     ? "text-[22px] leading-[1.25] font-extrabold lg:text-[24px]"
     : q.optionsAreJapanese
@@ -510,7 +514,9 @@ export function QuizSession() {
                 ? "Từ này nghĩa là gì?"
                 : q.type === "vocab-word"
                   ? "Nghĩa này là từ nào?"
-                  : "Âm Hán Việt của chữ này?"}
+                  : cloze
+                    ? "Chọn từ điền vào chỗ trống"
+                    : "Âm Hán Việt của chữ này?"}
           </p>
           {listen ? (
             <button
@@ -531,7 +537,19 @@ export function QuizSession() {
               </svg>
             </button>
           ) : null}
-          {listen && !answered ? null : q.promptIsJapanese ? (
+          {cloze ? (
+            <div className="mt-4 w-full">
+              <div className="flex items-start justify-center gap-1">
+                <p data-testid="quiz-prompt" className="min-w-0 text-[24px] leading-[2.1] [overflow-wrap:anywhere]">
+                  {answered ? <Cloze prompt={q.prompt} fill={cloze.word} /> : <Cloze prompt={q.prompt} />}
+                </p>
+                {answered ? <SpeakButton text={rubyToReading(cloze.full)} label="câu ví dụ" /> : null}
+              </div>
+              <p data-testid="quiz-cloze-vi" className="mt-2 text-base leading-normal text-ink-2">
+                {cloze.vi}
+              </p>
+            </div>
+          ) : listen && !answered ? null : q.promptIsJapanese ? (
             <BigKanji text={q.prompt} variant="quiz" kanji={hanViet} testId="quiz-prompt" className="mt-4" />
           ) : (
             <p data-testid="quiz-prompt" className="mt-4 text-[32px] leading-[1.25] font-extrabold">

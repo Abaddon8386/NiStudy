@@ -186,7 +186,7 @@ test.describe("trắc nghiệm (máy tính 1280px)", () => {
     // Hai lượt đúng liên tiếp thì danh sách rỗng.
     for (const expected of ["Đã gỡ 0 câu khỏi danh sách", "Đã gỡ 1 câu khỏi danh sách"]) {
       const m = (await read())[0];
-      await page.getByTestId("choice-option").filter({ hasText: m.options[m.correct] }).click();
+      await page.getByTestId("choice-option").filter({ hasText: new RegExp(`^${m.options[m.correct].replace(/[.*+?^${}()|[\]\\]/g, "\\$&")}$`) }).click();
       await expect(page.getByTestId("choice-feedback")).toContainText("Đúng");
       await page.getByRole("button", { name: "Xem kết quả" }).click();
       await expect(page.getByTestId("mistakes-summary")).toHaveText(expected);
@@ -483,12 +483,125 @@ test.describe("trắc nghiệm nghe (FR-C3)", () => {
     await openQuiz(page, false);
     await expect(page.getByRole("radio", { name: /Nghe/ })).toBeDisabled();
     await expect(page.getByRole("radio", { name: /Đọc/ })).toBeChecked();
-    await expect(page.getByText("Chọn nghĩa, chữ hoặc âm Hán Việt")).toBeVisible();
+    await expect(page.getByText("Chọn nghĩa, chữ, âm Hán Việt hoặc điền từ vào câu")).toBeVisible();
     await expect(page.getByTestId("listen-locked")).toContainText("Thiết bị chưa có giọng tiếng Nhật");
     await expect(page.getByRole("link", { name: /Cài đặt/ })).toHaveAttribute("href", "/cai-dat");
     await axe(page);
     await page.getByRole("button", { name: "Bắt đầu" }).click();
     await expect(page.getByTestId("quiz-prompt")).toBeVisible();
     expect(await spoken(page)).toEqual([]);
+  });
+});
+
+test.describe("trắc nghiệm: dạng điền từ vào câu (vocab-cloze)", () => {
+  const WORDS: [string, string][] = [
+    ["学生", "がくせい"],
+    ["先生", "せんせい"],
+    ["会社", "かいしゃ"],
+    ["電話", "でんわ"],
+    ["映画", "えいが"],
+    ["友達", "ともだち"],
+    ["天気", "てんき"],
+    ["時間", "じかん"],
+    ["仕事", "しごと"],
+    ["言葉", "ことば"],
+    ["新聞", "しんぶん"],
+    ["料理", "りょうり"],
+  ];
+  const ids = WORDS.map((_, i) => `vocab:${i}`);
+  const rows = WORDS.map(([word, reading], i) => ({
+    card_id: ids[i],
+    word,
+    reading,
+    meaning_vi: `nghĩa ${i}`,
+    example_ja: `私[わたし]の ${word}[${reading}]です。`,
+    example_vi: `Đây là điều số ${i}.`,
+  }));
+
+  async function setupCloze(page: Page) {
+    // Math.random cố định (mulberry32) để dạng câu lặp lại giữa các lần chạy.
+    await page.addInitScript(() => {
+      let a = 20261221;
+      Math.random = () => {
+        a = (a + 0x6d2b79f5) | 0;
+        let t = Math.imul(a ^ (a >>> 15), 1 | a);
+        t = (t + Math.imul(t ^ (t >>> 7), 61 | t)) ^ t;
+        return ((t ^ (t >>> 14)) >>> 0) / 4294967296;
+      };
+    });
+    await mockLoggedInBackend(page);
+    await page.route("**/rest/v1/card_states**", (r) => r.fulfill({ json: ids.map((card_id) => ({ card_id })) }));
+    await page.route("**/rest/v1/cards**", (r) => r.fulfill({ json: ids.map((id) => ({ id, kind: "vocab", level: "N5" })) }));
+    await page.route("**/rest/v1/vocab_details**", (r) => r.fulfill({ json: rows }));
+    await page.route("**/rest/v1/kanji_details**", (r) => r.fulfill({ json: [] }));
+    await page.route("**/rest/v1/rpc/submit_quiz", (r) => r.fulfill({ contentType: "application/json", body: JSON.stringify("accepted") }));
+    await openQuiz(page);
+  }
+
+  /** Trả lời đúng các câu thường cho đến khi gặp câu điền từ; dừng tại câu đó (chưa trả lời). */
+  async function goToCloze(page: Page) {
+    for (let i = 0; i < 10; i++) {
+      await expect(page.getByText(`${i + 1} / 10`)).toBeVisible();
+      if (await page.getByTestId("quiz-cloze-vi").count()) return;
+      const prompt = (await page.getByTestId("quiz-prompt").innerText()).trim();
+      const row = rows.find((r) => r.word === prompt) ?? rows.find((r) => r.meaning_vi === prompt);
+      const right = row?.word === prompt ? row.meaning_vi : row?.word;
+      const texts = (await page.getByTestId("opt-text").allInnerTexts()).map((t) => t.trim());
+      await page.keyboard.press(String(texts.indexOf(right ?? "") + 1));
+      await page.keyboard.press("Enter");
+    }
+    throw new Error("không gặp câu điền từ trong 10 câu");
+  }
+
+  test("câu điền từ: ô trống có nhãn, bản dịch làm gợi ý; chọn đúng hiện câu đầy đủ", async ({ page }) => {
+    await setupCloze(page);
+    await goToCloze(page);
+    const prompt = page.getByTestId("quiz-prompt");
+    await expect(prompt.getByText("chỗ trống")).toHaveCount(1);
+    await expect(prompt).not.toContainText("学生");
+    await expect(page.getByTestId("quiz-cloze-vi")).toContainText("Đây là điều số");
+    const cardEl = page.getByRole("group", { name: /^Câu \d+ trên 10$/ });
+    expect(await cardEl.locator("[lang=ja] ruby rt").count()).toBeGreaterThan(0);
+    const texts = (await page.getByTestId("opt-text").allInnerTexts()).map((t) => t.trim());
+    expect(new Set(texts).size).toBe(4);
+    expect(texts.every((t) => WORDS.some(([w]) => w === t))).toBe(true);
+    for (const b of await page.locator("button[aria-keyshortcuts]").all()) expect((await b.boundingBox())?.height).toBeGreaterThanOrEqual(44);
+    await axe(page);
+
+    // Đáp án đúng là từ có ví dụ ghép với bản dịch đang hiện.
+    const n = Number((await page.getByTestId("quiz-cloze-vi").innerText()).replace(/\D/g, ""));
+    const right = WORDS[n][0];
+    await page.keyboard.press(String(texts.indexOf(right) + 1));
+    await expect(page.getByTestId("answer-feedback")).toContainText("Đúng");
+    await expect(prompt).toContainText(right);
+    await expect(prompt.getByText("chỗ trống")).toHaveCount(0);
+    await axe(page);
+  });
+
+  test("câu điền từ sai: lưu vào ôn lỗi sai và hiện lại ở /on-loi-sai", async ({ page }) => {
+    await setupCloze(page);
+    await goToCloze(page);
+    const texts = (await page.getByTestId("opt-text").allInnerTexts()).map((t) => t.trim());
+    const n = Number((await page.getByTestId("quiz-cloze-vi").innerText()).replace(/\D/g, ""));
+    const right = WORDS[n][0];
+    const wrongIdx = (texts.indexOf(right) + 1) % 4;
+    await page.keyboard.press(String(wrongIdx + 1));
+    await expect(page.getByTestId("answer-feedback")).toContainText("Sai");
+    await expect(page.getByTestId("answer-feedback")).toContainText(right);
+
+    const saved = await page.evaluate(() => {
+      const k = Object.keys(localStorage).find((x) => x.startsWith("nihongo:mistakes:"));
+      return k ? (JSON.parse(localStorage.getItem(k) ?? "[]") as { id: string; stemKind: string; stem: string; stemNote: string }[]) : [];
+    });
+    expect(saved).toHaveLength(1);
+    expect(saved[0]).toMatchObject({ id: `quiz:vocab:${n}:vocab-cloze`, stemKind: "cloze" });
+    expect(saved[0].stem).toContain("＿＿");
+
+    await page.goto("/on-loi-sai");
+    await expect(page.getByText("Chọn từ điền vào chỗ trống.")).toBeVisible();
+    await expect(page.getByText(`Đây là điều số ${n}.`)).toBeVisible();
+    await expect(page.getByText("chỗ trống", { exact: true })).toHaveCount(1);
+    await page.getByTestId("choice-option").filter({ hasText: new RegExp(`^${right}$`) }).click();
+    await expect(page.getByTestId("choice-feedback")).toContainText("Đúng");
   });
 });

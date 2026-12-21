@@ -8,6 +8,7 @@ const QUIZ_INSTRUCTION: Record<QuizQuestion["type"], string> = {
   "vocab-meaning": "Từ này nghĩa là gì?",
   "listen-meaning": "Từ này nghĩa là gì?",
   "vocab-word": "Nghĩa này là từ nào?",
+  "vocab-cloze": "Chọn từ điền vào chỗ trống.",
   "kanji-hanviet": "Âm Hán Việt của chữ này?",
 };
 
@@ -17,8 +18,9 @@ export function mistakeFromQuiz(q: QuizQuestion): MistakeInput {
     source: "quiz",
     instruction: QUIZ_INSTRUCTION[q.type],
     stem: q.prompt,
-    stemKind: q.promptIsJapanese ? "ja" : "vi",
-    stemNote: q.promptReading,
+    stemKind: q.cloze ? "cloze" : q.promptIsJapanese ? "ja" : "vi",
+    // Dạng điền từ: bản dịch câu làm gợi ý nghĩa dưới câu hỏi.
+    stemNote: q.cloze ? q.cloze.vi : q.promptReading,
     context: null,
     options: q.options,
     optionsLang: q.optionsAreJapanese ? "ja" : "vi",

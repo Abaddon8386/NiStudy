@@ -20,6 +20,8 @@ interface VocabRow {
   word: string | null;
   reading: string | null;
   meaning_vi: string | null;
+  example_ja: string | null;
+  example_vi: string | null;
 }
 interface KanjiRow {
   card_id: string;
@@ -48,7 +50,7 @@ async function loadAll(): Promise<QuizData> {
       db.from("cards").select("id,kind,level").eq("published", true).in("kind", ["vocab", "kanji"]).order("id").range(a, b),
     ),
     fetchAll<VocabRow>((a, b) =>
-      db.from("vocab_details").select("card_id,word,reading,meaning_vi").order("card_id").range(a, b),
+      db.from("vocab_details").select("card_id,word,reading,meaning_vi,example_ja,example_vi").order("card_id").range(a, b),
     ),
     fetchAll<KanjiRow>((a, b) =>
       db.from("kanji_details").select("card_id,kanji,han_viet_main,meaning_vi").order("card_id").range(a, b),
@@ -68,6 +70,7 @@ async function loadAll(): Promise<QuizData> {
         reading: d?.reading ?? null,
         meaningVi: d?.meaning_vi ?? null,
         hanViet: null,
+        example: d?.example_ja && d.example_vi ? { ja: d.example_ja, vi: d.example_vi } : null,
       });
     } else if (c.kind === "kanji") {
       const d = kById.get(c.id);
