@@ -285,3 +285,59 @@ test.describe("trang chính: tiếp tục lộ trình", () => {
     await expect(link).toHaveAttribute("href", "/lo-trinh");
   });
 });
+
+test.describe("trang chính: đường đi hôm nay đánh dấu trạm đã làm", () => {
+  test.use({ viewport: { width: 375, height: 812 } });
+  const todayStr = dayOffset(0);
+  const dash = { ...base, due_count: 0, new_done_today: 10, studied_today: true };
+  const link = (page: Page, name: string | RegExp) => page.getByRole("region", { name: "Đường đi hôm nay" }).or(page.locator("main")).getByRole("link", { name }).first();
+
+  async function setup(page: Page, o: { quiz?: unknown; quizFail?: boolean; attempts?: unknown[] }) {
+    await mockLoggedInBackend(page);
+    await page.route("**/rest/v1/rpc/get_dashboard", (r) => r.fulfill({ json: dash }));
+    await page.route("**/rest/v1/quiz_attempts**", (r) => (o.quizFail ? r.abort("failed") : r.fulfill({ json: o.quiz ?? [] })));
+    await page.route("**/rest/v1/reading_attempts**", (r) => r.fulfill({ json: o.attempts ?? [] }));
+    await page.route("**/rest/v1/reading_passages**", (r) => r.fulfill({ json: [{ id: "r1", kind: "reading" }, { id: "l1", kind: "listening" }] }));
+    await loginAndWaitHome(page);
+    await expect(page.getByRole("heading", { name: "Đường đi hôm nay" })).toBeVisible();
+  }
+
+  test("có lượt trắc nghiệm hôm nay: Kiểm tra nhanh đã xong", async ({ page }) => {
+    await setup(page, { quiz: [{ study_date: todayStr }] });
+    await expect(link(page, /^Kiểm tra nhanh/)).toHaveAccessibleName("Kiểm tra nhanh Đã xong");
+    expect(await overflow(page)).toBeLessThanOrEqual(0);
+    if (process.env.PATH_DONE_SHOTS) {
+      await page.waitForTimeout(1400);
+      await page.screenshot({ path: `${process.env.PATH_DONE_SHOTS}/path-done-375.png`, fullPage: true });
+    }
+  });
+
+  test("không có lượt hôm nay: Kiểm tra nhanh chưa làm", async ({ page }) => {
+    await setup(page, { quiz: [] });
+    await expect(link(page, /^Kiểm tra nhanh/)).toHaveAccessibleName(/chưa làm|nên làm tiếp/);
+  });
+
+  test("lỗi tải tín hiệu: trang vẫn bình thường, trạm giữ chưa làm", async ({ page }) => {
+    await setup(page, { quizFail: true });
+    await page.waitForTimeout(1500);
+    await expect(link(page, /^Kiểm tra nhanh/)).toHaveAccessibleName(/chưa làm|nên làm tiếp/);
+    await expect(page.getByRole("heading", { level: 1 })).toHaveAccessibleName(/Hôm nay/);
+  });
+
+  // Cố định giờ (10:00 giờ máy, trước/sau ranh giới 04:00 đều là cùng ngày) để biết kỹ năng gợi ý.
+  for (const [day, label, right, wrong] of [
+    ["2026-12-22", "Luyện đọc", "r1", "l1"],
+    ["2026-12-23", "Luyện nghe", "l1", "r1"],
+  ] as const) {
+    test(`${label} (${day}): xong khi có lượt đúng loại hôm nay, không xong với loại khác`, async ({ page }) => {
+      await page.clock.setFixedTime(new Date(`${day}T10:00:00`));
+      await setup(page, { attempts: [{ passage_id: wrong, study_date: day }] });
+      await page.waitForTimeout(1500);
+      await expect(link(page, new RegExp(`^${label}`))).not.toHaveAccessibleName(/Đã xong/);
+      await page.unroute("**/rest/v1/reading_attempts**");
+      await page.route("**/rest/v1/reading_attempts**", (r) => r.fulfill({ json: [{ passage_id: right, study_date: day }] }));
+      await page.reload();
+      await expect(link(page, new RegExp(`^${label}`))).toHaveAccessibleName(`${label} Đã xong`);
+    });
+  }
+});

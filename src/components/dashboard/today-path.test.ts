@@ -76,4 +76,28 @@ describe("buildTodayPath", () => {
       expect(path(d).filter((x) => x.status === "next")).toHaveLength(1);
     }
   });
+
+  it("extra: kiểm tra nhanh xong thì trạm done, dòng phụ Đã xong, không đọc lặp", () => {
+    const data = { ...base };
+    const s = buildTodayPath(data, buildDashboardView(data, TODAY), TODAY, { quizDone: true });
+    expect(s[3]).toMatchObject({ status: "done", sub: "Đã xong", srState: "" });
+    expect(stationName(s[3])).toBe("Kiểm tra nhanh Đã xong");
+    expect(s[0].status).toBe("next");
+  });
+
+  it("extra: kỹ năng gợi ý xong; trạm kế chuyển sang trạm chưa xong đầu tiên", () => {
+    const data = { ...base, dueCount: 0, studiedToday: true, newDoneToday: 10 };
+    const view = buildDashboardView(data, TODAY);
+    const s = buildTodayPath(data, view, TODAY, { skillDone: true });
+    expect(s.map((x) => x.status)).toEqual(["done", "done", "done", "next"]);
+    expect(stationName(s[2])).toBe("Luyện nghe Đã xong");
+    const both = buildTodayPath(data, view, TODAY, { skillDone: true, quizDone: true });
+    expect(both.every((x) => x.status === "done")).toBe(true);
+  });
+
+  it("extra: xong trạm sau không đổi trạm kế khi trạm đầu chưa xong", () => {
+    const data = { ...base };
+    const s = buildTodayPath(data, buildDashboardView(data, TODAY), TODAY, { skillDone: true, quizDone: true });
+    expect(s.map((x) => x.status)).toEqual(["next", "todo", "done", "done"]);
+  });
 });

@@ -19,7 +19,8 @@ import {
 } from "@/lib/domain/dashboard-view";
 import { BetaNote } from "./beta-note";
 import { LessonContinue } from "./lesson-continue";
-import { buildTodayPath } from "./today-path";
+import { loadTodayDone } from "@/lib/learning/today-done";
+import { buildTodayPath, suggestedSkill, type PathExtra } from "./today-path";
 import { TodayPath } from "./today-path-view";
 import { Button } from "@/ui/Button";
 import { Card } from "@/ui/Card";
@@ -379,6 +380,21 @@ function QuizEntry() {
 }
 
 function PathBlock({ d, view, today }: { d: DashboardData; view: DashboardView; today: string }) {
+  const userId = useCurrentUserId();
+  const [extra, setExtra] = useState<PathExtra>({});
+  // Tải sau khi số liệu chính đã hiện; lỗi/offline thì giữ "chưa làm", không báo lỗi.
+  useEffect(() => {
+    if (!userId) return;
+    let cancelled = false;
+    void loadTodayDone(userId, today, suggestedSkill(today))
+      .then((r) => {
+        if (!cancelled) setExtra(r);
+      })
+      .catch(() => {});
+    return () => {
+      cancelled = true;
+    };
+  }, [userId, today, d]);
   return (
     <Reveal as="section" index={0} aria-labelledby="blk-path">
       <div className="flex flex-wrap items-baseline justify-between gap-x-4 gap-y-1">
@@ -388,7 +404,7 @@ function PathBlock({ d, view, today }: { d: DashboardData; view: DashboardView; 
         <p className="text-[14px] text-ink-2">Gợi ý, đi trạm nào trước cũng được</p>
       </div>
       <div className="mt-3 rounded-[28px] border-2 border-ink bg-paper px-4 py-6 lg:mt-4 lg:px-6 lg:py-7">
-        <TodayPath stations={buildTodayPath(d, view, today)} />
+        <TodayPath stations={buildTodayPath(d, view, today, extra)} />
       </div>
     </Reveal>
   );

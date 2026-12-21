@@ -5,7 +5,8 @@
  * (3) Một kỹ năng gợi ý xoay vòng theo thứ: Thứ Hai ngữ pháp → đọc → nghe → nói → kaiwa (Thứ Bảy lại ngữ pháp…).
  * (4) Kiểm tra nhanh (trắc nghiệm 10 câu).
  * Tên liên kết = chữ hiển thị (nhãn + dòng phụ) + trạng thái sr-only, để tên bắt đầu bằng chữ nhìn thấy (WCAG 2.5.3).
- * Trạm (3), (4) chưa có số liệu hoàn thành trong get_dashboard nên luôn "chưa làm".
+ * Trạm (3), (4) không có trong get_dashboard: mặc định "chưa làm", xong khi `extra` (tải sau, xem
+ * `lib/learning/today-done.ts`) báo đã làm hôm nay; ngữ pháp/nói/kaiwa chưa có tín hiệu theo ngày nên chưa bao giờ xong.
  */
 import type { DashboardData, DashboardView } from "@/lib/domain/dashboard-view";
 import { skillById, type SkillId, type SkillTone } from "@/ui/skills";
@@ -47,7 +48,12 @@ export function stationName(s: Station): string {
   return [s.label, s.sub].join(" ") + s.srState;
 }
 
-export function buildTodayPath(d: DashboardData, view: DashboardView, today: string): Station[] {
+export interface PathExtra {
+  skillDone?: boolean;
+  quizDone?: boolean;
+}
+
+export function buildTodayPath(d: DashboardData, view: DashboardView, today: string, extra: PathExtra = {}): Station[] {
   const reviewDone = view.dueToday === 0 && d.studiedToday;
   const p = view.newProgress;
   const newDone = p.goal === 0 || p.done >= p.goal;
@@ -75,19 +81,19 @@ export function buildTodayPath(d: DashboardData, view: DashboardView, today: str
       key: "skill",
       href: skill.href,
       label: `Luyện ${skill.label.toLowerCase()}`,
-      sub: "Gợi ý hôm nay",
+      sub: extra.skillDone ? "Đã xong" : "Gợi ý hôm nay",
       glyph: skill.glyph,
       tone: skill.tone,
     },
-    { key: "quiz", href: "/trac-nghiem", label: "Kiểm tra nhanh", sub: "10 câu", glyph: "問", tone: "seal" },
+    { key: "quiz", href: "/trac-nghiem", label: "Kiểm tra nhanh", sub: extra.quizDone ? "Đã xong" : "10 câu", glyph: "問", tone: "seal" },
   ];
-  const done = [reviewDone, newDone, false, false];
+  const done = [reviewDone, newDone, !!extra.skillDone, !!extra.quizDone];
   const nextIdx = done.indexOf(false);
 
   return raw.map((s, i) => {
     const status: StationStatus = done[i] ? "done" : i === nextIdx ? "next" : "todo";
-    // Trạm ôn đã xong: dòng phụ đã là "Đã xong", không đọc lặp.
-    const srState = status === "done" && s.key === "review" ? "" : `, ${STATE_TEXT[status]}`;
+    // Dòng phụ đã là "Đã xong": không đọc lặp.
+    const srState = status === "done" && s.sub === "Đã xong" ? "" : `, ${STATE_TEXT[status]}`;
     return { ...s, status, srState };
   });
 }
