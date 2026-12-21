@@ -228,3 +228,60 @@ test.describe("trang chính (điện thoại 375px)", () => {
     });
   }
 });
+
+test.describe("trang chính: tiếp tục lộ trình", () => {
+  test.use({ viewport: { width: 375, height: 812 } });
+  const range = (n: number) => Array.from({ length: n }, (_, i) => i + 1);
+  // N5: 65 từ → 3 bài (22/22/21 từ, kanji 3 mỗi bài, ngữ pháp 2 mỗi bài).
+  const cards = [
+    ...range(65).map((i) => ({ id: `vocab:${i}`, kind: "vocab", level: "N5", sort_order: i })),
+    ...range(9).map((i) => ({ id: `kanji:${i}`, kind: "kanji", level: "N5", sort_order: i })),
+    ...range(6).map((i) => ({ id: `grammar:${i}`, kind: "grammar", level: "N5", sort_order: i })),
+  ];
+  const learnedFirst = [...range(22).map((i) => `vocab:${i}`), ...[1, 2, 3].map((i) => `kanji:${i}`), ...[1, 2].map((i) => `grammar:${i}`), "vocab:23", "vocab:24"];
+
+  async function setup(page: Page, opts: { states?: string[]; cardsFail?: boolean; level?: string | null }) {
+    await mockLoggedInBackend(page);
+    await page.route("**/rest/v1/rpc/get_dashboard", (r) => r.fulfill({ json: { ...base, level: opts.level === undefined ? "N5" : opts.level } }));
+    await page.route("**/rest/v1/cards**", (r) => (opts.cardsFail ? r.abort("failed") : r.fulfill({ json: cards })));
+    await page.route("**/rest/v1/card_states**", (r) => r.fulfill({ json: (opts.states ?? []).map((card_id) => ({ card_id })) }));
+    await loginAndWaitHome(page);
+  }
+
+  test("hiện bài kế tiếp với % và link đúng; không tràn ngang", async ({ page }) => {
+    await setup(page, { states: learnedFirst });
+    const link = page.getByTestId("home-lesson-continue");
+    await expect(link).toContainText("Lộ trình N5 · Bài 2");
+    await expect(link).toContainText("2/27 mục đã học");
+    await expect(link).toHaveAttribute("href", "/lo-trinh/n5/2");
+    expect((await link.boundingBox())?.height).toBeGreaterThanOrEqual(44);
+    expect(await overflow(page)).toBeLessThanOrEqual(0);
+    if (process.env.HOME_LESSON_SHOTS) {
+      await page.waitForTimeout(1400);
+      await page.screenshot({ path: `${process.env.HOME_LESSON_SHOTS}/home-375.png`, fullPage: true });
+      await page.setViewportSize({ width: 1280, height: 900 });
+      await page.waitForTimeout(600);
+      await page.screenshot({ path: `${process.env.HOME_LESSON_SHOTS}/home-1280.png`, fullPage: true });
+    }
+  });
+
+  test("cấp hồ sơ null dùng N5", async ({ page }) => {
+    await setup(page, { level: null });
+    await expect(page.getByTestId("home-lesson-continue")).toContainText("Lộ trình N5 · Bài 1");
+  });
+
+  test("lỗi tải cards: không hiện thẻ, trang chính vẫn bình thường", async ({ page }) => {
+    await setup(page, { cardsFail: true });
+    await expect(page.getByRole("link", { name: "Bắt đầu ôn" })).toBeVisible();
+    await page.waitForTimeout(2500);
+    await expect(page.getByTestId("home-lesson-continue")).toHaveCount(0);
+    await expect(page.getByRole("heading", { name: "Đường đi hôm nay" })).toBeVisible();
+  });
+
+  test("đã học hết: Đã đi hết lộ trình", async ({ page }) => {
+    await setup(page, { states: cards.map((c) => c.id) });
+    const link = page.getByTestId("home-lesson-continue");
+    await expect(link).toContainText("Đã đi hết lộ trình N5");
+    await expect(link).toHaveAttribute("href", "/lo-trinh");
+  });
+});

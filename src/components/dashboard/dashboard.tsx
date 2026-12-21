@@ -18,6 +18,7 @@ import {
   type DashboardView,
 } from "@/lib/domain/dashboard-view";
 import { BetaNote } from "./beta-note";
+import { LessonContinue } from "./lesson-continue";
 import { buildTodayPath } from "./today-path";
 import { TodayPath } from "./today-path-view";
 import { Button } from "@/ui/Button";
@@ -482,6 +483,8 @@ export function Dashboard() {
       )}
 
       {view && d && loaded && <PathBlock d={d} view={view} today={loaded.today} />}
+
+      {view && d && loaded && <LessonContinue level={d.level} />}
 
       <BetaNote />
 

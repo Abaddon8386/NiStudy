@@ -85,3 +85,17 @@ export function lessonProgress(lesson: Lesson, learned: ReadonlySet<string>): Le
 export function nextLesson(lessons: readonly Lesson[], learned: ReadonlySet<string>): Lesson | null {
   return lessons.find((l) => !lessonProgress(l, learned).complete) ?? null;
 }
+
+export type ContinueTarget =
+  | { kind: "next"; level: LessonLevel; number: number; done: number; total: number; pct: number }
+  | { kind: "finished"; level: LessonLevel };
+
+/** Lối "Tiếp tục lộ trình" của trang chính: bài kế tiếp của cấp, hoặc "đã đi hết"; null khi cấp chưa có bài. */
+export function continueTarget(cards: readonly LessonCardRef[], learned: ReadonlySet<string>, level: LessonLevel): ContinueTarget | null {
+  const lessons = buildLessons(cards, level);
+  if (lessons.length === 0) return null;
+  const next = nextLesson(lessons, learned);
+  if (!next) return { kind: "finished", level };
+  const p = lessonProgress(next, learned);
+  return { kind: "next", level, number: next.number, done: p.done, total: p.total, pct: p.pct };
+}

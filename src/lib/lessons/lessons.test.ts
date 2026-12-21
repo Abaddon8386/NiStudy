@@ -1,5 +1,5 @@
 import { describe, expect, it } from "vitest";
-import { buildLessons, lessonCardIds, lessonId, lessonProgress, nextLesson, parseLessonId, type LessonCardRef } from "./index";
+import { buildLessons, continueTarget, lessonCardIds, lessonId, lessonProgress, nextLesson, parseLessonId, type LessonCardRef } from "./index";
 
 const mk = (kind: string, n: number, level = "N5", offset = 0): LessonCardRef[] =>
   Array.from({ length: n }, (_, i) => ({ id: `${kind}:${i + 1}`, kind, level, sort_order: i + offset }));
@@ -79,5 +79,25 @@ describe("parseLessonId", () => {
     expect(parseLessonId("n4-12")).toEqual({ level: "N4", number: 12 });
     for (const bad of ["n3-1", "n5-0", "n5-", "n5-01", "N5-3", "n5-3x", "", null, undefined]) expect(parseLessonId(bad)).toBeNull();
     expect(lessonId("N4", 7)).toBe("n4-7");
+  });
+});
+
+describe("continueTarget", () => {
+  const cards = [...mk("vocab", 65), ...mk("kanji", 9), ...mk("grammar", 6)];
+  const all = new Set(cards.map((c) => c.id));
+
+  it("trỏ bài đầu tiên chưa xong kèm số mục đã học", () => {
+    const first = buildLessons(cards, "N5")[0];
+    const learned = new Set(lessonCardIds(first));
+    const t = continueTarget(cards, learned, "N5");
+    expect(t).toMatchObject({ kind: "next", level: "N5", number: 2, done: 0 });
+  });
+
+  it("đã học hết thì báo finished", () => {
+    expect(continueTarget(cards, all, "N5")).toEqual({ kind: "finished", level: "N5" });
+  });
+
+  it("cấp chưa có bài thì null", () => {
+    expect(continueTarget(cards, new Set(), "N4")).toBeNull();
   });
 });
