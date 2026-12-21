@@ -8,8 +8,8 @@ import { lookupRuby, type LookupIndex } from "@/lib/lookup/lookup";
 import type { SavedInput } from "@/lib/saved";
 import { Button } from "@/ui/Button";
 import { isOutsideRect } from "@/ui/Dialog";
-import { Ruby, type LookupTarget } from "@/ui/Ruby";
-import { rubyToReading } from "@/ui/ruby-parse";
+import { ExampleSentence } from "@/ui/ExampleSentence";
+import { type LookupTarget } from "@/ui/Ruby";
 import { SpeakButton } from "@/ui/SpeakButton";
 
 function SaveEntry({ input }: { input: SavedInput }) {
@@ -153,15 +153,7 @@ export function LookupSheet({ target, onClose }: { target: LookupTarget | null; 
                     </p>
                     <p className="m-0 text-base">{result.vocab.meaning}</p>
                     {result.vocab.example ? (
-                      <div data-testid="lookup-example" className="mt-3 border-t-2 border-ink/15 pt-3">
-                        <div className="flex items-start gap-2">
-                          <span lang="ja" className="font-jp min-w-0 flex-1 text-[18px] leading-[1.9] [overflow-wrap:anywhere]">
-                            <Ruby text={result.vocab.example.ja} />
-                          </span>
-                          <SpeakButton text={rubyToReading(result.vocab.example.ja)} label="câu ví dụ" />
-                        </div>
-                        {result.vocab.example.vi ? <p className="m-0 mt-1 text-[14px] leading-[1.5] text-ink-2">{result.vocab.example.vi}</p> : null}
-                      </div>
+                      <ExampleSentence testId="lookup-example" ja={result.vocab.example.ja} vi={result.vocab.example.vi} className="mt-3 border-t-2 border-ink/15 pt-3" />
                     ) : null}
                   </div>
                   <SaveEntry input={result.vocab.save} />

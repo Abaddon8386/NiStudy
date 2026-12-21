@@ -1,12 +1,14 @@
 "use client";
 
-import { useState } from "react";
+import { useEffect, useState } from "react";
 import { useCurrentUserId } from "@/components/auth/current-user";
 import type { SavedKind } from "@/lib/saved";
+import { loadSavedExamples, type SavedExample } from "@/lib/saved/examples";
 import { Button } from "@/ui/Button";
 import { Card } from "@/ui/Card";
 import { ChipGroup } from "@/ui/ChipGroup";
 import { EmptyState } from "@/ui/EmptyState";
+import { ExampleSentence } from "@/ui/ExampleSentence";
 import { ExitLink } from "@/ui/ExitLink";
 import { LessonHero } from "@/ui/LessonHero";
 import { SpeakButton } from "@/ui/SpeakButton";
@@ -26,6 +28,25 @@ export function SavedList() {
   const userId = useCurrentUserId();
   const { items, remove } = useSaved(userId);
   const [filter, setFilter] = useState<Filter>("all");
+  const [examples, setExamples] = useState<Map<string, SavedExample>>(new Map());
+  const [tried, setTried] = useState<Set<string>>(new Set());
+  const vocabIds = items
+    .filter((i) => i.kind === "vocab" && !tried.has(i.id))
+    .map((i) => i.id)
+    .join("\n");
+  useEffect(() => {
+    if (!vocabIds) return;
+    const ids = vocabIds.split("\n");
+    let live = true;
+    loadSavedExamples(ids).then((m) => {
+      if (!live) return;
+      setTried((t) => new Set([...t, ...ids]));
+      if (m.size > 0) setExamples((prev) => new Map([...prev, ...m]));
+    });
+    return () => {
+      live = false;
+    };
+  }, [vocabIds]);
   const shown = filter === "all" ? items : items.filter((i) => i.kind === filter);
 
   return (
@@ -76,6 +97,14 @@ export function SavedList() {
                     </div>
                     {s.hanViet ? <p className="text-base font-extrabold">{s.hanViet.toLocaleUpperCase("vi")}</p> : null}
                     <p className="text-[18px] leading-snug">{s.meaning || "Đang bổ sung"}</p>
+                    {s.kind === "vocab" && examples.get(s.id) ? (
+                      <ExampleSentence
+                        testId="saved-example"
+                        ja={examples.get(s.id)!.ja}
+                        vi={examples.get(s.id)!.vi}
+                        className="border-t-2 border-ink/15 pt-3"
+                      />
+                    ) : null}
                     <div className="flex items-center justify-between gap-3">
                       <p className="text-base text-ink-2">
                         {s.kind === "vocab" ? "Từ vựng" : "Kanji"}

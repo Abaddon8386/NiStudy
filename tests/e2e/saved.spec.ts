@@ -197,6 +197,44 @@ test.describe("Lưu từ", () => {
     await expect(page.getByText(/Danh sách từ và kanji bạn đã lưu/)).toBeVisible();
   });
 
+  test.describe("câu ví dụ từ vựng", () => {
+    const items = () => [entry("vocab:1", "vocab", "学生", 1), entry("kanji:日", "kanji", "日", 2)];
+    const ROW = { card_id: "vocab:1", example_ja: "私[わたし]は 学生[がくせい]です。", example_vi: "Tôi là sinh viên." };
+
+    test("mục vocab hiện câu ví dụ (ruby, dịch, phát âm); kanji không có", async ({ page }) => {
+      let ids = "";
+      await page.route("**/rest/v1/vocab_details**", (r) => {
+        ids = new URL(r.request().url()).searchParams.get("card_id") ?? "";
+        return r.fulfill({ json: [ROW] });
+      });
+      await seed(page, items());
+      await page.goto("/da-luu");
+      const ex = page.locator('[data-saved-id="vocab:1"]').getByTestId("saved-example");
+      await expect(ex).toBeVisible();
+      await expect(ex.locator("ruby")).toHaveCount(2);
+      await expect(ex).toContainText("Tôi là sinh viên.");
+      await expect(ex.locator("button")).toHaveCount(1);
+      await expect(page.locator('[data-saved-id="kanji:日"]').getByTestId("saved-example")).toHaveCount(0);
+      expect(ids).toContain("vocab:1");
+      expect(ids).not.toContain("kanji");
+      await page.setViewportSize({ width: 1280, height: 900 });
+      await shot(page, "da-luu-example");
+      await page.setViewportSize({ width: 375, height: 812 });
+      expect(await overflow(page)).toBeLessThanOrEqual(0);
+      await shot(page, "da-luu-example");
+    });
+
+    test("lỗi tải vocab_details: danh sách vẫn hiện, không có câu", async ({ page }) => {
+      await page.route("**/rest/v1/vocab_details**", (r) => r.abort("failed"));
+      await seed(page, items());
+      await page.goto("/da-luu");
+      await expect(page.getByTestId("saved-count")).toHaveText("2 mục");
+      await page.waitForTimeout(800);
+      await expect(page.getByTestId("saved-example")).toHaveCount(0);
+      await expect(page.locator("main [role=alert]")).toHaveCount(0);
+    });
+  });
+
   for (const [w, h] of [
     [375, 812],
     [1280, 900],
