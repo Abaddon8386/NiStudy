@@ -202,6 +202,27 @@ test.describe("Lưu từ", () => {
     const ROW = { card_id: "vocab:1", example_ja: "私[わたし]は 学生[がくせい]です。", example_vi: "Tôi là sinh viên." };
 
     test("mục vocab hiện câu ví dụ (ruby, dịch, phát âm); kanji không có", async ({ page }) => {
+      // Máy CI không có giọng tiếng Nhật: nút phát âm chỉ hiện khi có giọng ja.
+      await page.addInitScript(() => {
+        class FakeUtterance {
+          lang = "";
+          rate = 1;
+          voice: unknown = null;
+          onend?: () => void;
+          constructor(public text: string) {}
+        }
+        Object.defineProperty(window, "SpeechSynthesisUtterance", { configurable: true, value: FakeUtterance });
+        Object.defineProperty(window, "speechSynthesis", {
+          configurable: true,
+          value: {
+            getVoices: () => [{ name: "Fake", lang: "ja-JP", localService: true, default: false, voiceURI: "Fake" }],
+            speak: (u: { onend?: () => void }) => setTimeout(() => u.onend?.(), 50),
+            cancel: () => {},
+            addEventListener: () => {},
+            removeEventListener: () => {},
+          },
+        });
+      });
       let ids = "";
       await page.route("**/rest/v1/vocab_details**", (r) => {
         ids = new URL(r.request().url()).searchParams.get("card_id") ?? "";
