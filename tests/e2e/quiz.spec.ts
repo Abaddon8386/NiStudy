@@ -574,6 +574,10 @@ test.describe("trắc nghiệm: dạng điền từ vào câu (vocab-cloze)", ()
     await page.keyboard.press(String(texts.indexOf(right) + 1));
     await expect(page.getByTestId("answer-feedback")).toContainText("Đúng");
     await expect(prompt).toContainText(right);
+    // Từ đích (phần tô vàng) giữ furigana như trong câu gốc.
+    const filled = prompt.locator("ruby", { hasText: right });
+    await expect(filled).toHaveCount(1);
+    await expect(filled.locator("rt")).toHaveText(WORDS[n][1]);
     await expect(prompt.getByText("chỗ trống")).toHaveCount(0);
     await axe(page);
   });

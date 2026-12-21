@@ -13,14 +13,17 @@ function mulberry32(seed: number) {
 }
 
 describe("findClozeSlot", () => {
+  it("slot giữ markup furigana gốc của từ đích, kể cả okurigana", () => {
+    expect(findClozeSlot("大[おお]きい いぬです。", "大きい")?.slot).toBe("大[おお]きい");
+  });
   it("khớp trọn cụm furigana", () => {
-    expect(findClozeSlot("私[わたし]は 学生[がくせい]です。", "学生")).toEqual({ before: "私[わたし]は ", after: "です。" });
+    expect(findClozeSlot("私[わたし]は 学生[がくせい]です。", "学生")).toEqual({ before: "私[わたし]は ", after: "です。", slot: "学生[がくせい]" });
   });
   it("từ kana", () => {
-    expect(findClozeSlot("これは ほんです。", "ほん")).toEqual({ before: "これは ", after: "です。" });
+    expect(findClozeSlot("これは ほんです。", "ほん")).toEqual({ before: "これは ", after: "です。", slot: "ほん" });
   });
   it("từ có okurigana trải qua nhiều mảnh", () => {
-    expect(findClozeSlot("お 酒[さけ]を 飲[の]みます。", "飲み")).toEqual({ before: "お 酒[さけ]を ", after: "ます。" });
+    expect(findClozeSlot("お 酒[さけ]を 飲[の]みます。", "飲み")).toEqual({ before: "お 酒[さけ]を ", after: "ます。", slot: "飲[の]み" });
   });
   it("không khớp khi từ chỉ là một phần cụm (毎朝 với 朝)", () => {
     expect(findClozeSlot("毎朝[まいあさ]走[はし]ります。", "朝")).toBeNull();
@@ -32,7 +35,7 @@ describe("findClozeSlot", () => {
     expect(findClozeSlot("へやに はいる。", "いる")).toBeNull();
     expect(findClozeSlot("そうじを します。", "そう")).toBeNull();
     expect(findClozeSlot("あるいて いきます。", "ある")).toBeNull();
-    expect(findClozeSlot("ちょっと まって ください。", "ちょっと")).toEqual({ before: "", after: " まって ください。" });
+    expect(findClozeSlot("ちょっと まって ください。", "ちょっと")).toEqual({ before: "", after: " まって ください。", slot: "ちょっと" });
   });
   it("động từ đã chia không khớp dạng từ điển", () => {
     expect(findClozeSlot("毎日[まいにち] 食[た]べます。", "食べる")).toBeNull();
@@ -96,7 +99,7 @@ describe("dạng vocab-cloze", () => {
     expect(cloze.length).toBeGreaterThan(0);
     for (const q of cloze) {
       expect(q.prompt).toBe("この 本[ほん]は ＿＿です。");
-      expect(q.cloze).toEqual({ full: "この 本[ほん]は 高[たか]いです。", word: "高い", vi: "Quyển sách này đắt." });
+      expect(q.cloze).toEqual({ full: "この 本[ほん]は 高[たか]いです。", word: "高い", vi: "Quyển sách này đắt.", slotMarkup: "高[たか]い" });
       expect(q.optionsAreJapanese).toBe(true);
       expect(q.options[q.correctIndex]).toBe("高い");
       expect(new Set(q.options).size).toBe(4);

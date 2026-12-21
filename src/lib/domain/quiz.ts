@@ -42,7 +42,7 @@ export interface QuizQuestion {
   options: string[];
   correctIndex: number;
   /** Chỉ dạng điền từ: câu đầy đủ (có furigana), đáp án và bản dịch. `prompt` là câu có chỗ trống `＿＿`. */
-  cloze?: { full: string; word: string; vi: string };
+  cloze?: { full: string; word: string; vi: string; slotMarkup?: string };
 }
 
 export type BuildQuizResult =
@@ -81,9 +81,9 @@ const CLOZE_BLANK = "＿＿";
 /**
  * Tìm `word` trong câu ví dụ để thay bằng chỗ trống. Chỉ khớp khi chữ xuất hiện đúng một lần
  * (bỏ khoảng trắng, bỏ phần `[...]`) và đầu/cuối khớp trọn ranh giới cụm furigana.
- * Trả `before`/`after` là phần markup trước/sau; null nếu không dùng được.
+ * Trả `before`/`after` là phần markup trước/sau, `slot` là markup gốc của chính từ đích (giữ furigana); null nếu không dùng được.
  */
-export function findClozeSlot(exampleJa: string, word: string): { before: string; after: string } | null {
+export function findClozeSlot(exampleJa: string, word: string): { before: string; after: string; slot: string } | null {
   const w = clean(word).replace(/\s+/gu, "");
   if (w === "") return null;
   const segs = parseRuby(clean(exampleJa));
@@ -115,7 +115,15 @@ export function findClozeSlot(exampleJa: string, word: string): { before: string
     const rest = /^\S*/u.exec(after)?.[0] ?? "";
     if (rest !== "" && !/^[。？！、」）)]/u.test(rest) && !CLOZE_PARTICLES.some((p) => rest.startsWith(p))) return null;
   }
-  return { before, after };
+  let slot: string;
+  if (head.seg === tail.seg) {
+    slot = "text" in hs ? [...hs.text].slice(head.pos, tail.pos + 1).join("") : render(hs);
+  } else {
+    const first = "text" in hs ? [...hs.text].slice(head.pos).join("") : render(hs);
+    const last = "text" in ts ? [...ts.text].slice(0, tail.pos + 1).join("") : render(ts);
+    slot = first + segs.slice(head.seg + 1, tail.seg).map(render).join("") + last;
+  }
+  return { before, after, slot };
 }
 
 /** Trợ từ/đuôi thường đứng sát sau từ kana (kiểm ranh giới cụm). */
@@ -180,7 +188,7 @@ function buildCloze(card: QuizCard, pool: readonly QuizCard[], rng: Rng): QuizQu
     optionsAreJapanese: true,
     options,
     correctIndex: options.indexOf(word),
-    cloze: { full: clean(card.example.ja), word, vi: clean(card.example.vi) },
+    cloze: { full: clean(card.example.ja), word, vi: clean(card.example.vi), slotMarkup: slot.slot },
   };
 }
 

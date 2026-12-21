@@ -541,7 +541,7 @@ export function QuizSession() {
             <div className="mt-4 w-full">
               <div className="flex items-start justify-center gap-1">
                 <p data-testid="quiz-prompt" className="min-w-0 text-[24px] leading-[2.1] [overflow-wrap:anywhere]">
-                  {answered ? <Cloze prompt={q.prompt} fill={cloze.word} /> : <Cloze prompt={q.prompt} />}
+                  {answered ? <Cloze prompt={q.prompt} fill={cloze.word} fillMarkup={cloze.slotMarkup} /> : <Cloze prompt={q.prompt} />}
                 </p>
                 {answered ? <SpeakButton text={rubyToReading(cloze.full)} label="câu ví dụ" /> : null}
               </div>

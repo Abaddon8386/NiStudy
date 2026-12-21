@@ -10,11 +10,14 @@ import { splitCloze } from "./pick-exercise";
 export function Cloze({
   prompt,
   fill,
+  fillMarkup,
   hideRuby = false,
   className,
 }: {
   prompt: string;
   fill?: string;
+  /** Markup furigana của chữ điền (`学生[がくせい]`); thiếu thì hiện `fill` trơn. */
+  fillMarkup?: string;
   hideRuby?: boolean;
   className?: string;
 }) {
@@ -24,7 +27,13 @@ export function Cloze({
   }
   const blank =
     fill !== undefined ? (
-      <span className="mx-2 inline-block"><Mark solid>{fill}</Mark></span>
+      <span className="mx-2 inline-block">{fillMarkup ? (
+          <span className="ui-mark" data-solid="">
+            <Ruby text={fillMarkup} hide={hideRuby} />
+          </span>
+        ) : (
+          <Mark solid>{fill}</Mark>
+        )}</span>
     ) : (
       <span className="mx-1 inline-block h-[1.1em] min-w-[3.2em] translate-y-[0.2em] rounded-md border-b-4 border-ink bg-marker/50 align-baseline">
         <span lang="vi" className="sr-only">
