@@ -14,6 +14,6 @@ export async function loadMockSource(level: MockLevel): Promise<MockSource> {
   if (!quiz.ok) throw new Error("offline");
   const vocab = quiz.data.pool
     .filter((c) => c.kind === "vocab" && c.level === level)
-    .map((c) => ({ id: c.id, word: c.text ?? "", reading: c.reading ?? "", meaningVi: c.meaningVi ?? "" }));
+    .map((c) => ({ id: c.id, word: c.text ?? "", reading: c.reading ?? "", meaningVi: c.meaningVi ?? "", example: c.example?.ja ?? null }));
   return { vocab, grammar, readings, listenings };
 }

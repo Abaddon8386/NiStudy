@@ -5,7 +5,7 @@ import type { MockQuestion } from "@/lib/mock-test";
 import { Ruby } from "@/ui/Ruby";
 
 /** Phần đề của một câu (dùng cả lúc làm bài và lúc xem lại). */
-export function Stem({ q, showRuby }: { q: MockQuestion; showRuby: boolean }) {
+export function Stem({ q, showRuby, reveal = false }: { q: MockQuestion; showRuby: boolean; reveal?: boolean }) {
   switch (q.kind) {
     case "vocab-reading":
       return (
@@ -25,6 +25,16 @@ export function Stem({ q, showRuby }: { q: MockQuestion; showRuby: boolean }) {
             </span>
           ) : null}
         </>
+      );
+    case "vocab-context":
+      return (
+        <span lang="ja" className="block font-jp mt-1 text-[24px] leading-[2.1] [overflow-wrap:anywhere]">
+          {reveal && q.fill ? (
+            <Cloze prompt={q.stem} fill={q.fill.word} fillMarkup={q.fill.markup} hideRuby={!showRuby} />
+          ) : (
+            <Cloze prompt={q.stem} hideRuby={!showRuby} />
+          )}
+        </span>
       );
     case "grammar-cloze":
       return (

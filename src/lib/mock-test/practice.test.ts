@@ -8,6 +8,7 @@ const vocab = Array.from({ length: 40 }, (_, i) => ({
   word: i < KANJI.length ? KANJI[i] : `かな${i}`,
   reading: `よみ${i}あ`,
   meaningVi: `nghĩa số ${i}`,
+  example: i >= KANJI.length ? `これは かな${i} です。` : null,
 }));
 const grammar = Array.from({ length: 14 }, (_, i) => ({
   pointId: `n5-${String(i).padStart(2, "0")}`,
@@ -45,13 +46,14 @@ const source: MockSource = {
 };
 
 describe("buildPracticeTest", () => {
-  it("từ vựng: đúng 10 câu (5 đọc + 5 nghĩa), một phần duy nhất", () => {
+  it("từ vựng: đúng 10 câu (4 đọc + 3 nghĩa + 3 ngữ cảnh), một phần duy nhất", () => {
     const t = buildPracticeTest("N5", "luyen-1", source, "vocab");
     expect(t.sections).toHaveLength(1);
     const qs = t.sections[0].questions;
     expect(qs).toHaveLength(PRACTICE_QUESTIONS);
-    expect(qs.filter((q) => q.kind === "vocab-reading")).toHaveLength(5);
-    expect(qs.filter((q) => q.kind === "vocab-meaning")).toHaveLength(5);
+    expect(qs.filter((q) => q.kind === "vocab-reading")).toHaveLength(4);
+    expect(qs.filter((q) => q.kind === "vocab-meaning")).toHaveLength(3);
+    expect(qs.filter((q) => q.kind === "vocab-context")).toHaveLength(3);
     expect(new Set(qs.map((q) => q.id)).size).toBe(qs.length);
   });
   it("ngữ pháp: 10 câu, mỗi điểm một câu", () => {

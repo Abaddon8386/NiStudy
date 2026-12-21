@@ -5,13 +5,16 @@ import { fakeVoices, utterances } from "./voices";
 import { fakeAudio, playedClips, routeManifest } from "./clips";
 
 const USER_ID = "00000000-0000-4000-8000-000000000001";
+const SHOTS = "C:/Users/hai/.local/share/nihongo-visual-audit/mock-context";
 
 // ---- Dữ liệu mẫu ----
 const KANJI_WORDS = ["日本", "学生", "先生", "友達", "電話", "会社", "図書館", "天気", "毎日", "今日", "来年", "病院", "駅前", "食堂", "新聞", "果物"];
 const VOCAB = Array.from({ length: 30 }, (_, i) => {
   const kanji = i < KANJI_WORDS.length;
   const word = kanji ? KANJI_WORDS[i] : `ことば${String.fromCharCode(65 + (i - KANJI_WORDS.length))}`;
-  return { id: `vocab:${i}`, word, reading: kanji ? `よみ${i}` : word, meaning: `nghĩa ${i}` };
+  // Từ kana có câu ví dụ cho câu ngữ cảnh; số thứ tự trong câu để test suy ra đáp án.
+  const example = kanji ? null : `${i}ばんめの ${word} です。`;
+  return { id: `vocab:${i}`, word, reading: kanji ? `よみ${i}` : word, meaning: `nghĩa ${i}`, example };
 });
 const CHOICES = ["いち", "に", "さん", "よん"];
 
@@ -76,7 +79,7 @@ async function mockContent(page: Page, opts: { profileLevel?: string } = {}) {
   await page.route("**/rest/v1/card_states**", (r) => r.fulfill({ json: [] }));
   await page.route("**/rest/v1/cards**", (r) => r.fulfill({ json: VOCAB.map((v) => ({ id: v.id, kind: "vocab", level: "N5" })) }));
   await page.route("**/rest/v1/vocab_details**", (r) =>
-    r.fulfill({ json: VOCAB.map((v) => ({ card_id: v.id, word: v.word, reading: v.reading, meaning_vi: v.meaning })) }),
+    r.fulfill({ json: VOCAB.map((v) => ({ card_id: v.id, word: v.word, reading: v.reading, meaning_vi: v.meaning, example_ja: v.example, example_vi: v.example ? `Ví dụ ${v.word}` : null })) }),
   );
   await page.route("**/rest/v1/kanji_details**", (r) => r.fulfill({ json: [] }));
   await page.route("**/rest/v1/grammar_details**", (r) => {
@@ -144,6 +147,8 @@ const overflow = (page: Page) => page.evaluate(() => document.documentElement.sc
 /** Đáp án đúng của một câu, suy ra từ nhãn câu hỏi. */
 function correctOf(legend: string): string {
   if (legend.includes("Chọn từ điền")) return "は";
+  const ctx = /(\d+)ばんめの/.exec(legend);
+  if (ctx && legend.includes("Chọn từ hợp")) return VOCAB[Number(ctx[1])].word;
   const m = /しつもん(\d)/.exec(legend);
   if (m) return CHOICES[Number(m[1]) % 4];
   const v = VOCAB.find((x) => legend.includes(x.word));
@@ -331,6 +336,60 @@ test.describe("Thi thử", () => {
     await page.getByRole("button", { name: "Làm đề mới" }).click();
     await expect(page.getByRole("heading", { level: 1, name: /Phần 1\/4/ })).toBeVisible();
     await expect(page.getByTestId("mock-clock")).toHaveText(/^(39:5\d|40:00)$/);
+  });
+
+  for (const [w, h] of [[375, 812], [1280, 800]]) {
+    test(`câu ngữ cảnh ở ${w}px: có chỗ trống, không có bản dịch; xem lại hiện câu đầy đủ với từ đích tô vàng`, async ({ page }) => {
+    await page.setViewportSize({ width: w, height: h });
+    await mockContent(page);
+    await loginAndWaitHome(page);
+    await startN5(page);
+    const ctx = page.getByTestId("mock-question").filter({ hasText: "Chọn từ hợp với chỗ trống" });
+    await expect(ctx).toHaveCount(4);
+    await expect(ctx.first().locator("legend")).toContainText("chỗ trống");
+    await expect(ctx.first().locator("legend [lang='ja']").first()).toBeVisible();
+    await expect(page.getByText("Ví dụ ことば")).toHaveCount(0);
+    expect(await overflow(page)).toBeLessThanOrEqual(0);
+    await ctx.first().scrollIntoViewIfNeeded();
+    await page.screenshot({ path: `${SHOTS}/${page.viewportSize()!.width}-lam-bai.png` });
+    await answerSection(page, true);
+    const dialog = await submit(page);
+    await dialog.getByRole("button", { name: "Nộp bài" }).click();
+    await expect(page.getByTestId("mock-total")).toBeVisible();
+    const rv = page.getByTestId("review-question").filter({ hasText: "Từ cần điền" });
+    await expect(rv).toHaveCount(4);
+    await expect(rv.first().locator(".ui-mark")).toHaveText(/ことば[A-Z]/);
+    await expect(rv.first()).not.toContainText("＿＿");
+    await rv.first().scrollIntoViewIfNeeded();
+    await page.screenshot({ path: `${SHOTS}/${page.viewportSize()!.width}-xem-lai.png` });
+    await axe(page);
+  });
+  }
+
+  test("bài làm dở và lịch sử dạng cũ (đề 6/6, chữ ký cũ) không làm vỡ trang", async ({ page }) => {
+    await mockContent(page);
+    await loginAndWaitHome(page);
+    await page.evaluate(
+      ([uid]) => {
+        localStorage.setItem(
+          `nihongo:mock-test:progress:${uid}`,
+          JSON.stringify({ v: 1, level: "N5", seed: "cu6", startedAt: Date.now(), answers: { "v-r:vocab:1": 0, "v-m:vocab:20": 1 }, plays: {}, section: 0, sig: "1a2b3c4d" }),
+        );
+        localStorage.setItem(
+          `nihongo:mock-test:history:${uid}`,
+          JSON.stringify([
+            { level: "N5", seed: "cu7", startedAt: 1, finishedAt: 2, answers: { "v-m:vocab:20": 1 }, plays: {}, correct: 20, total: 32, timedOut: false, sig: "1a2b3c4d", sections: [{ id: "vocab", correct: 8, total: 12 }] },
+          ]),
+        );
+      },
+      [USER_ID],
+    );
+    await page.goto("/thi-thu");
+    await expect(page.getByTestId("mock-notice")).toContainText("Đề đã thay đổi");
+    await expect(page.getByRole("button", { name: "Bắt đầu" })).toBeEnabled();
+    await page.getByTestId("mock-history").getByRole("button", { name: "Xem lại" }).click();
+    await expect(page.getByTestId("mock-notice")).toContainText("20/32");
+    await expect(page.getByTestId("review-question")).toHaveCount(0);
   });
 
   test("luyện phần yếu: bài ngắn có đúng/sai ngay, không đồng hồ, không ghi lịch sử; câu sai vào danh sách ôn lại", async ({ page }) => {

@@ -136,9 +136,9 @@ export function endingClass(word: string): "i" | "u" | "other" {
   return "うくぐすつぬぶむる".includes(last) ? "u" : "other";
 }
 
-function clozeSlot(card: QuizCard) {
+function clozeSlot(card: QuizCard, requireVi = true) {
   const ex = card.example;
-  if (card.kind !== "vocab" || !ex || clean(card.text) === "" || clean(ex.vi) === "") return null;
+  if (card.kind !== "vocab" || !ex || clean(card.text) === "" || (requireVi && clean(ex.vi) === "")) return null;
   return findClozeSlot(ex.ja, card.text ?? "");
 }
 
@@ -148,8 +148,9 @@ function typesFor(card: QuizCard, mode: QuizMode): QuestionType[] {
   return clozeSlot(card) ? ["vocab-meaning", "vocab-word", "vocab-cloze"] : ["vocab-meaning", "vocab-word"];
 }
 
-function buildCloze(card: QuizCard, pool: readonly QuizCard[], rng: Rng): QuizQuestion | null {
-  const slot = clozeSlot(card);
+/** `requireVi = false`: thi thử không hiện bản dịch nên không cần `example.vi`. */
+export function buildCloze(card: QuizCard, pool: readonly QuizCard[], rng: Rng, requireVi = true): QuizQuestion | null {
+  const slot = clozeSlot(card, requireVi);
   const word = clean(card.text);
   if (!slot || !card.example) return null;
   const sentence = `${slot.before}${CLOZE_BLANK}${slot.after}`;

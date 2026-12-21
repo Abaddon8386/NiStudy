@@ -1,3 +1,4 @@
+import { buildCloze, type QuizCard } from "@/lib/domain/quiz";
 import { splitCloze } from "@/components/grammar/pick-exercise";
 import type { ReadingPassage } from "@/lib/learning/reading";
 import { rngFromSeed, shuffle, type Rng } from "./rng";
@@ -50,10 +51,14 @@ export function makeOptions(correct: string, distractors: readonly string[], rng
 export function vocabQuestions(
   vocab: VocabInput[],
   rng: Rng,
-  targets: { reading: number; meaning: number } = { reading: MOCK_TARGETS.vocabReading, meaning: MOCK_TARGETS.vocabMeaning },
+  targets: { reading: number; meaning: number; context?: number } = {
+    reading: MOCK_TARGETS.vocabReading,
+    meaning: MOCK_TARGETS.vocabMeaning,
+    context: MOCK_TARGETS.vocabContext,
+  },
 ): MockQuestion[] {
   const sorted = vocab
-    .map((v) => ({ id: v.id, word: nfc(v.word), reading: nfc(v.reading), meaningVi: nfc(v.meaningVi) }))
+    .map((v) => ({ id: v.id, word: nfc(v.word), reading: nfc(v.reading), meaningVi: nfc(v.meaningVi), example: nfc(v.example) }))
     .filter((v) => v.id && v.word && v.reading && v.meaningVi)
     .sort(byId);
   const allReadings = uniqueNfc(sorted.map((v) => v.reading));
@@ -62,6 +67,46 @@ export function vocabQuestions(
   const used = new Set<string>();
   const readingQs: MockQuestion[] = [];
   const meaningQs: MockQuestion[] = [];
+  const contextQs: MockQuestion[] = [];
+
+  // Từ hợp ngữ cảnh (文脈規定): làm trước vì cần câu ví dụ dùng được; dùng chung logic với trắc nghiệm.
+  // Không hiện bản dịch (đây là đề thi). Thiếu câu thì phần nghĩa bù để phần vẫn đủ số câu.
+  const contextTarget = targets.context ?? 0;
+  if (contextTarget > 0) {
+    const pool: QuizCard[] = sorted.map((v) => ({
+      id: v.id,
+      kind: "vocab",
+      level: "mock",
+      text: v.word,
+      reading: v.reading,
+      meaningVi: v.meaningVi,
+      hanViet: null,
+      example: v.example ? { ja: v.example, vi: "" } : null,
+    }));
+    for (const card of shuffle(pool, rng)) {
+      if (contextQs.length >= contextTarget) break;
+      if (!card.example || usedWords.has(keyOf(card.text ?? ""))) continue;
+      const q = buildCloze(card, pool, rng, false);
+      if (!q?.cloze) continue;
+      usedWords.add(keyOf(card.text ?? ""));
+      used.add(card.id);
+      contextQs.push({
+        id: `v-c:${card.id}`,
+        section: "vocab",
+        groupId: null,
+        kind: "vocab-context",
+        instruction: "Chọn từ hợp với chỗ trống.",
+        stem: q.prompt,
+        stemNote: null,
+        options: q.options,
+        optionsLang: "ja",
+        correct: q.correctIndex,
+        explain: `Từ cần điền: ${card.text} (${card.reading}) nghĩa là ${card.meaningVi}.`,
+        translation: null,
+        fill: { word: q.cloze.word, markup: q.cloze.slotMarkup ?? q.cloze.word },
+      });
+    }
+  }
 
   // Cách đọc của từ có kanji: nhiễu là cách đọc của từ khác, ưu tiên cùng độ dài và cùng ký tự đầu.
   const withKanji = shuffle(
@@ -95,8 +140,9 @@ export function vocabQuestions(
   }
 
   // Nghĩa của từ: hỏi từ kèm cách đọc, chọn nghĩa tiếng Việt.
+  const meaningTarget = targets.meaning + Math.max(0, contextTarget - contextQs.length) + Math.max(0, targets.reading - readingQs.length);
   for (const v of shuffle(sorted, rng)) {
-    if (meaningQs.length >= targets.meaning) break;
+    if (meaningQs.length >= meaningTarget) break;
     if (used.has(v.id) || usedWords.has(keyOf(v.word))) continue;
     const pool = shuffle(allMeanings, rng).filter((m) => keyOf(m) !== keyOf(v.meaningVi));
     const o = makeOptions(v.meaningVi, pool, rng);
@@ -118,8 +164,8 @@ export function vocabQuestions(
       translation: null,
     });
   }
-  // Câu cách đọc trước, câu nghĩa sau.
-  return [...readingQs, ...meaningQs];
+  // Thứ tự như đề thật: cách đọc, nghĩa, rồi ngữ cảnh.
+  return [...readingQs, ...meaningQs, ...contextQs];
 }
 
 export function grammarQuestions(points: GrammarInput[], rng: Rng, limit: number = MOCK_TARGETS.grammar): MockQuestion[] {
@@ -210,7 +256,7 @@ export function buildMockTest(level: MockLevel, seed: string, source: MockSource
       title: "Chữ và từ vựng",
       questions: vocab,
       passages: [],
-      target: MOCK_TARGETS.vocabReading + MOCK_TARGETS.vocabMeaning,
+      target: MOCK_TARGETS.vocabReading + MOCK_TARGETS.vocabMeaning + MOCK_TARGETS.vocabContext,
       actual: vocab.length,
       unit: "câu",
     },

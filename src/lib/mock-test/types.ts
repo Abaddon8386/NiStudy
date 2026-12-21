@@ -8,7 +8,7 @@ export const SECTION_ORDER: readonly SectionId[] = ["vocab", "grammar", "reading
 /** Thời gian làm bài: 40 phút. */
 export const MOCK_DURATION_MS = 40 * 60 * 1000;
 /** Số câu/bài mỗi phần (cùng cho N5 và N4). */
-export const MOCK_TARGETS = { vocabReading: 6, vocabMeaning: 6, grammar: 8, reading: 2, listening: 2 } as const;
+export const MOCK_TARGETS = { vocabReading: 4, vocabMeaning: 4, vocabContext: 4, grammar: 8, reading: 2, listening: 2 } as const;
 export const LISTEN_MAX_PLAYS = 2;
 
 export interface VocabInput {
@@ -16,6 +16,8 @@ export interface VocabInput {
   word: string;
   reading: string;
   meaningVi: string;
+  /** Câu ví dụ dạng ruby `漢字[かな]`; thiếu thì không ra câu ngữ cảnh. */
+  example?: string | null;
 }
 export interface GrammarInput {
   pointId: string;
@@ -30,7 +32,7 @@ export interface MockSource {
   listenings: ReadingPassage[];
 }
 
-export type MockQuestionKind = "vocab-reading" | "vocab-meaning" | "grammar-cloze" | "passage";
+export type MockQuestionKind = "vocab-reading" | "vocab-meaning" | "vocab-context" | "grammar-cloze" | "passage";
 
 export interface MockQuestion {
   /** Ổn định theo nội dung (không theo thứ tự trộn): khóa của đáp án đã chọn. */
@@ -53,6 +55,8 @@ export interface MockQuestion {
   explain: string | null;
   /** Bản dịch tiếng Việt, chỉ hiện khi xem lại. */
   translation: string | null;
+  /** Chỉ câu ngữ cảnh: chữ điền vào chỗ trống (kèm furigana) để tô vàng khi xem lại. */
+  fill?: { word: string; markup: string };
 }
 
 export interface MockSection {

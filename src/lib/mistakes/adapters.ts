@@ -81,7 +81,7 @@ export function mistakeFromMock(q: MockQuestion, passage?: ReadingPassage): Mist
     source: "mock",
     instruction: q.instruction,
     stem: q.stem,
-    stemKind: q.kind === "grammar-cloze" ? "cloze" : q.kind === "passage" ? "ruby" : "ja",
+    stemKind: q.kind === "grammar-cloze" || q.kind === "vocab-context" ? "cloze" : q.kind === "passage" ? "ruby" : "ja",
     stemNote: q.stemNote,
     context: q.section === "reading" && passage ? passageContext(passage) : null,
     options: q.options,

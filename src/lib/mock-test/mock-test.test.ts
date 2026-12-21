@@ -32,7 +32,9 @@ const KANJI_WORDS = ["日本", "学生", "先生", "友達", "電話", "会社",
 function vocab(n: number) {
   return Array.from({ length: n }, (_, i) => {
     const word = i < KANJI_WORDS.length ? KANJI_WORDS[i] : `かな${i}`;
-    return { id: `vocab:${i}`, word, reading: `よみ${i}`.padEnd(3 + (i % 4), "あ"), meaningVi: `nghĩa số ${i}` };
+    // Từ kana (i >= 14) có câu ví dụ dùng được cho câu ngữ cảnh.
+    const example = i >= KANJI_WORDS.length ? `これは ${word} です。` : null;
+    return { id: `vocab:${i}`, word, reading: `よみ${i}`.padEnd(3 + (i % 4), "あ"), meaningVi: `nghĩa số ${i}`, example };
   });
 }
 const exercise = (i: number, extra: Partial<{ choices: string[]; answer: string; prompt_ja: string }> = {}) => ({
@@ -86,8 +88,9 @@ describe("buildMockTest", () => {
     const t = buildMockTest("N5", "seed-1", source());
     const [vocabS, gram, read, listen] = t.sections;
     expect(vocabS.questions).toHaveLength(12);
-    expect(vocabS.questions.filter((q) => q.kind === "vocab-reading")).toHaveLength(6);
-    expect(vocabS.questions.filter((q) => q.kind === "vocab-meaning")).toHaveLength(6);
+    expect(vocabS.questions.filter((q) => q.kind === "vocab-reading")).toHaveLength(4);
+    expect(vocabS.questions.filter((q) => q.kind === "vocab-meaning")).toHaveLength(4);
+    expect(vocabS.questions.filter((q) => q.kind === "vocab-context")).toHaveLength(4);
     expect(gram.questions).toHaveLength(8);
     expect(read.passages).toHaveLength(2);
     expect(listen.passages).toHaveLength(2);
@@ -101,7 +104,8 @@ describe("buildMockTest", () => {
       const t = buildMockTest("N5", seed, source());
       const qs = allQuestions(t);
       expect(new Set(qs.map((q) => q.id)).size).toBe(qs.length);
-      const words = t.sections[0].questions.map((q) => q.stem);
+      const vq = t.sections[0].questions;
+      const words = vq.map((q) => (q.kind === "vocab-context" ? q.fill!.word : q.stem));
       expect(new Set(words).size).toBe(words.length);
       const points = t.sections[1].questions.map((q) => q.id.split(":")[1]);
       expect(new Set(points).size).toBe(points.length);
@@ -125,6 +129,7 @@ describe("buildMockTest", () => {
     const src = source();
     const t = buildMockTest("N5", "x", src);
     for (const q of t.sections[0].questions) {
+      if (q.kind === "vocab-context") continue;
       const v = src.vocab.find((x) => x.word === q.stem)!;
       if (q.kind === "vocab-reading") {
         expect(q.options[q.correct]).toBe(v.reading.normalize("NFC"));
@@ -136,6 +141,47 @@ describe("buildMockTest", () => {
         expect(q.stemNote).toBe(v.reading);
       }
     }
+  });
+
+  it("câu ngữ cảnh: có chỗ trống, đáp án là từ đích, nhiễu là chữ từ khác, không có bản dịch, không lộ từ trong câu", () => {
+    const src = source();
+    for (const seed of ["c1", "c2", "c3", "c4"]) {
+      const t = buildMockTest("N5", seed, src);
+      const cq = t.sections[0].questions.filter((q) => q.kind === "vocab-context");
+      expect(cq).toHaveLength(4);
+      for (const q of cq) {
+        expect(q.stem).toContain("＿＿");
+        expect(q.translation).toBeNull();
+        expect(q.optionsLang).toBe("ja");
+        expect(q.options).toHaveLength(4);
+        expect(q.options[q.correct]).toBe(q.fill!.word);
+        expect(src.vocab.some((v) => v.word === q.fill!.word)).toBe(true);
+        for (const o of q.options) {
+          expect(src.vocab.some((v) => v.word === o)).toBe(true);
+          if (o !== q.fill!.word) expect(q.stem.replace(/\[.*?\]/g, "")).not.toContain(o);
+        }
+      }
+    }
+  });
+
+  it("thiếu câu ngữ cảnh: bù bằng câu nghĩa/cách đọc, vẫn đủ 12 câu", () => {
+    const src = source({ vocab: vocab(60).map((v, i) => ({ ...v, example: i === 20 ? v.example : null })) });
+    const t = buildMockTest("N5", "bu", src);
+    const vq = t.sections[0].questions;
+    expect(vq).toHaveLength(12);
+    expect(vq.filter((q) => q.kind === "vocab-context").length).toBeLessThanOrEqual(1);
+    expect(vq.filter((q) => q.kind === "vocab-reading")).toHaveLength(4);
+    expect(shortfalls(t).some((x) => x.id === "vocab")).toBe(false);
+    const none = buildMockTest("N5", "bu", source({ vocab: vocab(60).map((v) => ({ ...v, example: null })) }));
+    expect(none.sections[0].questions).toHaveLength(12);
+    expect(none.sections[0].questions.some((q) => q.kind === "vocab-context")).toBe(false);
+  });
+
+  it("đề cũ (chữ ký thiếu hoặc lệch) không khớp và không gây lỗi", () => {
+    const t = buildMockTest("N5", "old", source());
+    expect(signatureMatches(undefined, t)).toBe(false);
+    expect(signatureMatches("deadbeef", t)).toBe(false);
+    expect(signatureMatches(testSignature(t), t)).toBe(true);
   });
 
   it("cùng seed cho cùng đề, khác seed thường khác đề", () => {

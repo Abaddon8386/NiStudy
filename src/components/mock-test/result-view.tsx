@@ -79,7 +79,7 @@ function ReviewQuestion({
           </span>
         </p>
         <div>
-          <Stem q={q} showRuby={showRuby} />
+          <Stem q={q} showRuby={showRuby} reveal />
         </div>
         <ul className="m-0 mt-1 grid list-none grid-cols-1 gap-2 p-0 sm:grid-cols-2">
           {q.options.map((o, i) => {
