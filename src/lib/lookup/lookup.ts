@@ -8,6 +8,8 @@ import type { SavedInput } from "@/lib/saved";
 export interface LookupCard extends QuizCard {
   onReadings?: readonly string[];
   kunReadings?: readonly string[];
+  /** Câu ví dụ (chỉ vocab): `ja` là markup furigana `漢字[かな]`. */
+  example?: { ja: string; vi: string } | null;
 }
 
 export interface LookupIndex {
@@ -25,6 +27,7 @@ export interface VocabHit {
   reading: string;
   meaning: string;
   level: string | null;
+  example: { ja: string; vi: string } | null;
   save: SavedInput;
 }
 
@@ -93,11 +96,12 @@ function vocabHit(c: LookupCard, word: string, fallbackReading: string): VocabHi
     reading,
     meaning: c.meaningVi ?? "",
     level,
+    example: c.example?.ja ? { ja: c.example.ja, vi: c.example.vi } : null,
     save: { id: c.id, kind: "vocab", text: word, reading, hanViet: null, meaning: c.meaningVi ?? "", level: isLevel(level) ? level : null },
   };
 }
 
-/** Vocab có chữ gốc bắt đầu bằng `base`, phần còn lại chỉ là kana (okurigana). Xếp hạng theo thứ tự trong mô tả. */
+/** Vocab có chữ gốc bắt đầu bằng `base` và ký tự ngay sau đó là kana (okurigana; phần sau có thể có kanji, như 食べ物). */
 function findRelated(base: string, reading: string, trail: string, index: LookupIndex, skipId: string | null): VocabHit[] {
   const t = hira(trail);
   const rt = hira(reading);
@@ -107,7 +111,7 @@ function findRelated(base: string, reading: string, trail: string, index: Lookup
     const word = nfc(c.text ?? "");
     if (!word.startsWith(base) || word.length === base.length || c.id === skipId || seen.has(c.id)) continue;
     const rest = word.slice(base.length);
-    if (!KANA_ONLY.test(rest)) continue;
+    if (!KANA_ONLY.test(rest[0])) continue;
     seen.add(c.id);
     rows.push({ c, word, rest });
   }

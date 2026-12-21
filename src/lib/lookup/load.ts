@@ -13,6 +13,8 @@ interface VocabRow {
   word: string | null;
   reading: string | null;
   meaning_vi: string | null;
+  example_ja: string | null;
+  example_vi: string | null;
 }
 interface KanjiRow {
   card_id: string;
@@ -30,7 +32,7 @@ async function loadIndex(): Promise<LookupIndex> {
     fetchAllPages<CardRow>((a, b) =>
       db.from("cards").select("id,kind,level").eq("published", true).in("kind", ["vocab", "kanji"]).order("id").range(a, b),
     ),
-    fetchAllPages<VocabRow>((a, b) => db.from("vocab_details").select("card_id,word,reading,meaning_vi").order("card_id").range(a, b)),
+    fetchAllPages<VocabRow>((a, b) => db.from("vocab_details").select("card_id,word,reading,meaning_vi,example_ja,example_vi").order("card_id").range(a, b)),
     fetchAllPages<KanjiRow>((a, b) =>
       db.from("kanji_details").select("card_id,kanji,han_viet_main,meaning_vi,on_readings,kun_readings").order("card_id").range(a, b),
     ),
@@ -41,7 +43,7 @@ async function loadIndex(): Promise<LookupIndex> {
   for (const c of cards) {
     if (c.kind === "vocab") {
       const d = vById.get(c.id);
-      pool.push({ id: c.id, kind: "vocab", level: c.level, text: d?.word ?? null, reading: d?.reading ?? null, meaningVi: d?.meaning_vi ?? null, hanViet: null });
+      pool.push({ id: c.id, kind: "vocab", level: c.level, text: d?.word ?? null, reading: d?.reading ?? null, meaningVi: d?.meaning_vi ?? null, hanViet: null, example: d?.example_ja ? { ja: d.example_ja, vi: d.example_vi ?? "" } : null });
     } else if (c.kind === "kanji") {
       const d = kById.get(c.id);
       pool.push({

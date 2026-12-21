@@ -38,6 +38,7 @@ const ROWS = [
       [
         { speaker: "", ja: "私は学生です。", ruby: "私[わたし]は学生[がくせい]です。", vi: "Tôi là sinh viên." },
         { speaker: "", ja: "猫が来ました。", ruby: "猫[ねこ]が来[き]ました。", vi: "Con mèo đến." },
+        { speaker: "", ja: "食べ物です。", ruby: "食[た]べ物[もの]です。", vi: "Là đồ ăn." },
       ],
     ],
   },
@@ -56,9 +57,18 @@ const ROWS = [
 ];
 
 const VOCAB = [
-  { card_id: "vocab:1", word: "学生", reading: "がくせい", meaning_vi: "sinh viên" },
+  {
+    card_id: "vocab:1",
+    word: "学生",
+    reading: "がくせい",
+    meaning_vi: "sinh viên",
+    example_ja: "私[わたし]は 学生[がくせい]です。",
+    example_vi: "Tôi đang học đại học.",
+  },
   { card_id: "vocab:2", word: "来る", reading: "くる", meaning_vi: "đến" },
   { card_id: "vocab:3", word: "来週", reading: "らいしゅう", meaning_vi: "tuần sau" },
+  { card_id: "vocab:4", word: "食べる", reading: "たべる", meaning_vi: "ăn" },
+  { card_id: "vocab:5", word: "食べ物", reading: "たべもの", meaning_vi: "đồ ăn" },
 ];
 const KANJI = [
   { card_id: "kanji:学", kanji: "学", han_viet_main: "học", meaning_vi: "học tập", on_readings: ["ガク"], kun_readings: ["まな.ぶ"] },
@@ -71,6 +81,8 @@ const CARDS = [
   { id: "kanji:生", kind: "kanji", level: "N4" },
   { id: "vocab:2", kind: "vocab", level: "N5" },
   { id: "vocab:3", kind: "vocab", level: "N5" },
+  { id: "vocab:4", kind: "vocab", level: "N5" },
+  { id: "vocab:5", kind: "vocab", level: "N5" },
   { id: "kanji:来", kind: "kanji", level: "N5" },
 ];
 
@@ -174,6 +186,63 @@ test.describe("Chạm từ", () => {
     await expect(sheet(page).getByRole("region", { name: "Kanji" })).toContainText("ライ、く(る)");
     await shot(page, "doc-related");
     await axe(page);
+  });
+
+  test("okurigana giữa kanji: 食[た]べ物[もの] hiện 食べ物 trong 'Từ có chữ này', xếp trước 食べる không khớp trail", async ({ page }) => {
+    await setup(page);
+    await page.goto("/doc/doc-a");
+    await hit(page, "食").click();
+    const rel = sheet(page).getByRole("region", { name: "Từ có chữ này" });
+    const items = rel.getByTestId("lookup-related");
+    await expect(items).toHaveCount(2);
+    await expect(items.first()).toContainText("食べる");
+    await expect(rel).toContainText("食べ物");
+    await expect(rel).toContainText("đồ ăn");
+    // Từ liên quan không kèm câu ví dụ.
+    await expect(sheet(page).getByTestId("lookup-example")).toHaveCount(0);
+  });
+
+  test("từ khớp chính xác có ví dụ: furigana + bản dịch + nút phát âm; từ không có ví dụ thì không hiện", async ({ page }) => {
+    await page.addInitScript(() => {
+      const w = window as unknown as { __spoken: string[] };
+      w.__spoken = [];
+      class FakeUtterance {
+        lang = "";
+        rate = 1;
+        voice: unknown = null;
+        onend?: () => void;
+        constructor(public text: string) {}
+      }
+      Object.defineProperty(window, "SpeechSynthesisUtterance", { configurable: true, value: FakeUtterance });
+      Object.defineProperty(window, "speechSynthesis", {
+        configurable: true,
+        value: {
+          getVoices: () => [{ name: "Fake", lang: "ja-JP", localService: true, default: false, voiceURI: "Fake" }],
+          speak: (u: { text: string; lang: string; onend?: () => void }) => {
+            w.__spoken.push(`${u.lang}|${u.text}`);
+            setTimeout(() => u.onend?.(), 50);
+          },
+          cancel: () => {},
+          addEventListener: () => {},
+          removeEventListener: () => {},
+        },
+      });
+    });
+    await setup(page);
+    await page.goto("/doc/doc-a");
+    await hit(page, "学生").click();
+    const ex = sheet(page).getByTestId("lookup-example");
+    await expect(ex).toBeVisible();
+    await expect(ex.locator("ruby")).toHaveCount(2);
+    await expect(ex).toContainText("Tôi đang học đại học.");
+    await expect(ex.locator("[role=button]")).toHaveCount(0);
+    await ex.getByRole("button").click();
+    await expect.poll(() => page.evaluate(() => (window as unknown as { __spoken: string[] }).__spoken)).toContain("ja-JP|わたしは がくせいです。");
+    await shot(page, "doc-example");
+    await axe(page);
+    await page.getByRole("button", { name: "Đóng" }).click();
+    await hit(page, "来").click();
+    await expect(sheet(page).getByTestId("lookup-example")).toHaveCount(0);
   });
 
   test("375px: mục 'Từ có chữ này' không tràn ngang", async ({ page }) => {

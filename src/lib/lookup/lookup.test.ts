@@ -58,6 +58,7 @@ describe("từ có okurigana (related)", () => {
     v("vocab:r1", "来る", "くる", "đến"),
     v("vocab:r2", "来週", "らいしゅう", "tuần sau"),
     v("vocab:r3", "来月", "らいげつ", "tháng sau"),
+    v("vocab:t0", "食らう", "たらう", "ăn ngấu nghiến"),
     v("vocab:t1", "食べる", "たべる", "ăn"),
     v("vocab:t2", "食べ物", "たべもの", "đồ ăn"),
     v("vocab:t3", "食べすぎる", "たべすぎる", "ăn quá nhiều", "N4"),
@@ -75,8 +76,20 @@ describe("từ có okurigana (related)", () => {
     expect(r.related[0]).toMatchObject({ word: "来る", reading: "くる", meaning: "đến", level: "N5" });
     expect(r.related[0].save).toMatchObject({ kind: "vocab", text: "来る" });
   });
-  it("食[た]べます: 食べる, 食べすぎる (N5 trước N4); bỏ 食べ物, 食べ放題 vì còn kanji", () => {
-    expect(ids(lookupRuby("食", "た", idx, "べます"))).toEqual(["vocab:t1", "vocab:t3"]);
+  it("食[た]べ物[もの]: 食べ物 (okurigana giữa kanji) có mặt, từ khớp trail 'べ' xếp trước 食らう", () => {
+    const r = lookupRuby("食", "た", idx, "べ");
+    expect(ids(r)).toEqual(["vocab:t1", "vocab:t2", "vocab:t4"]);
+    expect(r.related.map((x) => x.word)).toContain("食べ物");
+    // Không có trail: 食らう (id nhỏ nhất, cùng cấp, cùng độ dài) xếp trước.
+    expect(ids(lookupRuby("食", "た", idx))[0]).toBe("vocab:t0");
+  });
+  it("vocab có example được trả kèm, không có thì null", () => {
+    const withEx: LookupCard = { ...v("vocab:e", "学生", "がくせい", "sinh viên"), example: { ja: "学生[がくせい]です。", vi: "Là sinh viên." } };
+    const r = lookupRuby("学生", "がくせい", buildLookupIndex([withEx, v("vocab:n", "先生", "せんせい", "thầy")]));
+    expect(r.vocab?.example).toEqual({ ja: "学生[がくせい]です。", vi: "Là sinh viên." });
+    expect(lookupRuby("先生", "せんせい", buildLookupIndex([v("vocab:n", "先生", "せんせい", "thầy")])).vocab?.example).toBeNull();
+    const rel = lookupRuby("学", "がく", buildLookupIndex([{ ...withEx, text: "学ぶ" }]));
+    expect(rel.related[0].example).toEqual({ ja: "学生[がくせい]です。", vi: "Là sinh viên." });
   });
   it("trail khớp (cả katakana) xếp trước từ khác", () => {
     // 新[あたら]しい: trail しい khớp 'し'; 新た (rest た) không khớp nhưng vẫn là từ liên quan.
@@ -89,7 +102,7 @@ describe("từ có okurigana (related)", () => {
     const r = lookupRuby("来", "く", withExact);
     expect(r.vocab?.id).toBe("vocab:a");
     expect(ids(r)).toEqual(["vocab:r1"]);
-    expect(ids(lookupRuby("食", "た", idx))).toEqual(["vocab:t1", "vocab:t3"]);
+    expect(ids(lookupRuby("食", "た", idx))).toEqual(["vocab:t0", "vocab:t1", "vocab:t2"]);
   });
   it("giới hạn 3 và chuẩn hóa NFC", () => {
     const many = buildLookupIndex(["る", "ろ", "れ", "り", "ら"].map((x, i) => v(`vocab:m${i}`, `食べ${x}`, "たべ", "m")));
