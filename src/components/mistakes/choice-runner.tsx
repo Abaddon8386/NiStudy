@@ -33,7 +33,7 @@ export function ChoiceRunner<T>({
   label,
 }: {
   items: readonly T[];
-  view: (item: T) => ChoiceView;
+  view: (item: T, answered: boolean) => ChoiceView;
   onAnswer?: (item: T, correct: boolean) => void;
   /** `results[i]` là true nếu câu i trả lời đúng. */
   onDone: (results: boolean[]) => void;
@@ -46,9 +46,9 @@ export function ChoiceRunner<T>({
   const nextBtn = useRef<HTMLButtonElement>(null);
   const promptRef = useRef<HTMLDivElement>(null);
   const item = items[index];
-  const v = item !== undefined ? view(item) : null;
-  const total = items.length;
   const answered = chosen !== null;
+  const v = item !== undefined ? view(item, answered) : null;
+  const total = items.length;
 
   const choose = useCallback(
     (i: number) => {

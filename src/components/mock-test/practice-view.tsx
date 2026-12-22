@@ -28,14 +28,14 @@ export function PracticeView({ test, onAgain, onBack }: { test: MockTest; onAgai
   const [plays, setPlays] = useState<Record<string, number>>({});
   const [result, setResult] = useState<{ correct: number; total: number } | null>(null);
 
-  const view = (q: MockQuestion): ChoiceView => {
+  const view = (q: MockQuestion, answered: boolean): ChoiceView => {
     const passage = q.groupId ? section.passages.find((p) => p.id === q.groupId) : undefined;
     const pIndex = passage ? section.passages.indexOf(passage) + 1 : 0;
     return {
       instruction: q.instruction,
       stem: (
         <div className="text-left">
-          <Stem q={q} showRuby={showRuby} />
+          <Stem q={q} showRuby={showRuby} reveal={answered} />
         </div>
       ),
       options: q.options,

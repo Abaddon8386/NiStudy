@@ -366,6 +366,34 @@ test.describe("Thi thử", () => {
   });
   }
 
+  test("luyện phần yếu từ vựng: câu ngữ cảnh hiện chỗ trống, trả lời xong hiện từ đúng đã điền", async ({ page }) => {
+    await fakeSpeech(page);
+    await mockContent(page);
+    await loginAndWaitHome(page);
+    await startN5(page);
+    await answerSection(page, false);
+    const dialog = await submit(page);
+    await dialog.getByRole("button", { name: "Nộp bài" }).click();
+    await expect(page.getByTestId("mock-total")).toBeVisible();
+    await page.getByTestId("mock-advice").getByTestId("mock-practice").first().click();
+    await expect(page.getByText("1 / 10")).toBeVisible();
+    for (let i = 0; i < 10; i++) {
+      const stem = page.getByRole("group", { name: /^Câu \d+ trên/ });
+      if ((await stem.innerText()).includes("chỗ trống")) {
+        await expect(stem.locator(".ui-mark")).toHaveCount(0);
+        const opts = page.getByTestId("choice-option");
+        await opts.first().click();
+        await expect(page.getByTestId("choice-feedback")).not.toBeEmpty();
+        await expect(stem.locator(".ui-mark")).toHaveText(/ことば[A-Z]/);
+        await expect(stem.locator(".ui-mark")).toHaveCount(1);
+        return;
+      }
+      await page.getByTestId("choice-option").first().click();
+      await page.getByRole("button", { name: /^(Câu tiếp|Xem kết quả)/ }).click();
+    }
+    throw new Error("không gặp câu ngữ cảnh trong bài luyện");
+  });
+
   test("bài làm dở và lịch sử dạng cũ (đề 6/6, chữ ký cũ) không làm vỡ trang", async ({ page }) => {
     await mockContent(page);
     await loginAndWaitHome(page);
