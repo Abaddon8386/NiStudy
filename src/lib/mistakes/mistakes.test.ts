@@ -179,6 +179,26 @@ describe("adapters", () => {
     expect(m).toMatchObject({ id: "quiz:vocab:2:vocab-cloze", stemKind: "cloze", stemNote: "Tôi là sinh viên.", optionsLang: "ja" });
     expect(parseMistake(JSON.parse(JSON.stringify({ ...m, wrongAt: 1, reviewedAt: null, wrongCount: 1, streak: 0 })))).not.toBeNull();
   });
+  it("quiz cloze và mock vocab-context điền fill; grammar fill là đáp án", () => {
+    const q = mistakeFromQuiz({
+      cardId: "vocab:2", type: "vocab-cloze", prompt: "＿＿です", promptReading: null, promptIsJapanese: true, optionsAreJapanese: true,
+      options: ["学生", "先生"], correctIndex: 0, cloze: { full: "x", word: "学生", vi: "v", slotMarkup: "学生[がくせい]" },
+    });
+    expect(q.fill).toBe("学生[がくせい]");
+    const mq = { id: "v-m:1", section: "vocab", groupId: null, kind: "vocab-context", instruction: "i", stem: "s", stemNote: null, options: ["a", "b"], optionsLang: "ja", correct: 0, explain: null, translation: null, fill: { word: "学生", markup: "学生[がくせい]" } } as MockQuestion;
+    expect(mistakeFromMock(mq)!.fill).toBe("学生[がくせい]");
+    const ex = { type: "cloze" as const, prompt_ja: "わたし＿＿", answer: "は", choices: ["が", "は"], vi: "Tôi" };
+    expect(mistakeFromGrammar("p1", 0, ex, ["が", "は"])!.fill).toBe("は");
+  });
+  it("parseMistake: bản cũ không fill vẫn đọc được; fill sai kiểu bị bỏ", () => {
+    const base = { ...addMistakes([], [input("a")], 1)[0] };
+    expect(parseMistake(base)).not.toBeNull();
+    expect(parseMistake(base)).not.toHaveProperty("fill");
+    expect(parseMistake({ ...base, fill: 5 })).not.toHaveProperty("fill");
+    expect(parseMistake({ ...base, fill: "は" })?.fill).toBe("は");
+    const l = addMistakes([{ ...base }], [{ ...input("a"), fill: "は" }], 9);
+    expect(l[0].fill).toBe("は");
+  });
   it("grammar: đáp án đúng theo thứ tự đang hiện; thiếu đáp án thì null", () => {
     const ex = { type: "cloze" as const, prompt_ja: "わたし＿＿", answer: "は", choices: ["が", "は"], vi: "Tôi" };
     expect(mistakeFromGrammar("p1", 2, ex, ["が", "は"])).toMatchObject({ id: "grammar:p1:2", correct: 1, href: "/ngu-phap/p1" });

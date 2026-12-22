@@ -27,6 +27,7 @@ export function mistakeFromQuiz(q: QuizQuestion): MistakeInput {
     correct: q.correctIndex,
     explain: null,
     translation: null,
+    ...(q.cloze ? { fill: q.cloze.slotMarkup ?? q.cloze.word } : {}),
     href: "/trac-nghiem",
     hrefLabel: "Làm trắc nghiệm",
   };
@@ -49,6 +50,7 @@ export function mistakeFromGrammar(pointId: string, index: number, ex: GrammarEx
     correct,
     explain: null,
     translation: ex.vi || null,
+    fill: ex.answer,
     href: `/ngu-phap/${pointId}`,
     hrefLabel: "Xem lại bài ngữ pháp",
   };
@@ -89,6 +91,7 @@ export function mistakeFromMock(q: MockQuestion, passage?: ReadingPassage): Mist
     correct: q.correct,
     explain: q.explain,
     translation: q.translation,
+    ...(q.fill ? { fill: q.fill.markup } : {}),
     href: study.href,
     hrefLabel: study.label,
   };

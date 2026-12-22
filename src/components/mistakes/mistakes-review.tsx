@@ -21,7 +21,7 @@ type Phase =
 
 const shell = "mx-auto flex min-h-dvh w-full max-w-[640px] flex-col px-4 pt-3 pb-8 lg:pt-6";
 
-function Stem({ m }: { m: Mistake }) {
+function Stem({ m, answered }: { m: Mistake; answered: boolean }) {
   switch (m.stemKind) {
     case "ja":
       return (
@@ -42,7 +42,11 @@ function Stem({ m }: { m: Mistake }) {
       return (
         <>
           <p className="text-[24px] leading-[2.1] [overflow-wrap:anywhere]">
-            <Cloze prompt={m.stem} />
+            {answered && m.fill ? (
+              <Cloze prompt={m.stem} fill={m.fill.replace(/\[[^\]]*\]/g, "")} fillMarkup={m.fill.includes("[") ? m.fill : undefined} />
+            ) : (
+              <Cloze prompt={m.stem} />
+            )}
           </p>
           {m.stemNote ? <p className="text-base leading-normal text-ink-2">{m.stemNote}</p> : null}
         </>
@@ -56,10 +60,10 @@ function Stem({ m }: { m: Mistake }) {
   }
 }
 
-function view(m: Mistake): ChoiceView {
+function view(m: Mistake, answered: boolean): ChoiceView {
   return {
     instruction: m.instruction,
-    stem: <Stem m={m} />,
+    stem: <Stem m={m} answered={answered} />,
     options: m.options,
     optionsLang: m.optionsLang,
     correct: m.correct,

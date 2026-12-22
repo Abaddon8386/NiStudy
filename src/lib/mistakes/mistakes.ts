@@ -26,6 +26,8 @@ export interface Mistake {
   correct: number;
   explain: string | null;
   translation: string | null;
+  /** Từ đúng để điền vào chỗ trống (markup ruby `漢字[かな]`), chỉ có ở câu điền chỗ trống. */
+  fill?: string;
   href: string;
   hrefLabel: string;
   /** Lần sai gần nhất (ms). */
@@ -68,6 +70,7 @@ export function parseMistake(v: unknown): Mistake | null {
     correct: o.correct as number,
     explain: strOrNull(o.explain),
     translation: strOrNull(o.translation),
+    ...(isStr(o.fill) && o.fill ? { fill: o.fill } : {}),
     href: o.href,
     hrefLabel: isStr(o.hrefLabel) ? o.hrefLabel : "Xem bài học",
     wrongAt: o.wrongAt,

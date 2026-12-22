@@ -11,6 +11,7 @@ interface Seed {
   stemKind?: "ja" | "vi" | "ruby" | "cloze";
   wrongCount?: number;
   context?: string | null;
+  fill?: string;
 }
 const item = (s: Seed, i: number) => ({
   id: s.id,
@@ -25,6 +26,7 @@ const item = (s: Seed, i: number) => ({
   correct: 1,
   explain: "Giải thích mẫu.",
   translation: null,
+  ...(s.fill !== undefined ? { fill: s.fill } : {}),
   href: "/trac-nghiem",
   hrefLabel: "Làm trắc nghiệm",
   wrongAt: 1_000 + i,
@@ -115,6 +117,22 @@ test.describe("Ôn lại câu sai", () => {
     expect(seen.join("|")).toContain("日本");
     expect(seen.join("|")).toContain("học sinh");
     expect(seen.join("|")).toContain("わたし");
+  });
+
+  test("câu điền chỗ trống: có fill thì sau khi trả lời hiện từ đã điền (furigana); bản ghi cũ không fill vẫn chạy", async ({ page }) => {
+    await open(page, [
+      { id: "c1", stemKind: "cloze", fill: "学生[がくせい]", wrongCount: 2 },
+      { id: "c2", stemKind: "cloze" },
+    ]);
+    const mark = page.locator(".ui-mark");
+    await expect(mark).toHaveCount(0);
+    await right(page);
+    await expect(mark).toContainText("学生");
+    await expect(mark.locator("rt")).toContainText("がくせい");
+    await nextBtn(page).click();
+    await right(page);
+    await expect(page.getByTestId("choice-feedback")).toContainText("Đúng");
+    await expect(mark).toHaveCount(0);
   });
 
   test("danh sách rỗng: EmptyState có lối về Kiểm tra", async ({ page }) => {
