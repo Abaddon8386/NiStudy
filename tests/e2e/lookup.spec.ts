@@ -202,6 +202,15 @@ test.describe("Chạm từ", () => {
     await expect(sheet(page).getByTestId("lookup-example")).toHaveCount(0);
   });
 
+  test("chạm 物 trong 食[た]べ物[もの] hiện 食べ物 trong 'Từ có chữ này'", async ({ page }) => {
+    await setup(page);
+    await page.goto("/doc/doc-a");
+    await hit(page, "物").click();
+    const rel = sheet(page).getByRole("region", { name: "Từ có chữ này" });
+    await expect(rel).toContainText("食べ物");
+    await expect(rel).toContainText("đồ ăn");
+  });
+
   test("từ khớp chính xác có ví dụ: furigana + bản dịch + nút phát âm; từ không có ví dụ thì không hiện", async ({ page }) => {
     await page.addInitScript(() => {
       const w = window as unknown as { __spoken: string[] };

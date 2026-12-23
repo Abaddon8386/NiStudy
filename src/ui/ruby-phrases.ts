@@ -72,3 +72,15 @@ export function joinWithSlot(before: PhraseItem[], after: PhraseItem[]): PhraseI
   }
   return [...b, { kind: "phrase", pieces }, ...a];
 }
+
+/** Chữ thuần đứng trước piece `j` trong cụm (base của ruby + trail + text, không lấy cách đọc), tối đa 8 ký tự cuối. */
+export function leadBefore(pieces: readonly Piece[], j: number): string {
+  let s = "";
+  for (let i = 0; i < j; i++) {
+    const p = pieces[i];
+    if (p.kind === "text") s += p.text;
+    else if (p.kind === "ruby") s += p.base + p.trail;
+    else s = "";
+  }
+  return [...s].slice(-8).join("");
+}

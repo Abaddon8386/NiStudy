@@ -83,6 +83,17 @@ describe("từ có okurigana (related)", () => {
     // Không có trail: 食らう (id nhỏ nhất, cùng cấp, cùng độ dài) xếp trước.
     expect(ids(lookupRuby("食", "た", idx))[0]).toBe("vocab:t0");
   });
+  it("chạm 物 với lead '食べ' ra 食べ物 đầu tiên; lead không khớp thì không ra; hành vi chạm 食 không đổi", () => {
+    expect(ids(lookupRuby("物", "もの", idx, "です", "食べ"))[0]).toBe("vocab:t2");
+    expect(lookupRuby("物", "もの", idx, "です", "飲み").related).toEqual([]);
+    expect(lookupRuby("物", "もの", idx, "です").related).toEqual([]);
+    expect(ids(lookupRuby("食", "た", idx, "べ", ""))).toEqual(["vocab:t1", "vocab:t2", "vocab:t4"]);
+  });
+  it("từ ghép khớp ngữ cảnh đứng trước từ khác, không trùng, kiểm phần sau base", () => {
+    const x = buildLookupIndex([v("vocab:a", "買い物", "かいもの", "mua sắm"), v("vocab:b", "物", "もの", "vật"), v("vocab:c", "物語", "ものがたり", "truyện"), v("vocab:d", "物の", "ものの", "x")]);
+    // 物[もの]語: rest "語" ngoài trail "です" -> không nhận; 買い物 nhận vì rest rỗng.
+    expect(lookupRuby("物", "もの", x, "です", "買い").related.map((r) => r.word)).toEqual(["買い物", "物の"]); // 物の: luật cũ (base đầu từ + kana)
+  });
   it("vocab có example được trả kèm, không có thì null", () => {
     const withEx: LookupCard = { ...v("vocab:e", "学生", "がくせい", "sinh viên"), example: { ja: "学生[がくせい]です。", vi: "Là sinh viên." } };
     const r = lookupRuby("学生", "がくせい", buildLookupIndex([withEx, v("vocab:n", "先生", "せんせい", "thầy")]));

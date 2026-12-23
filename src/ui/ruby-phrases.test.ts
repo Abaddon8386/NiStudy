@@ -1,5 +1,5 @@
 import { describe, expect, it } from "vitest";
-import { joinWithSlot, splitPhrases } from "./ruby-phrases";
+import { joinWithSlot, leadBefore, splitPhrases } from "./ruby-phrases";
 
 const phrases = (s: string) =>
   splitPhrases(s).map((i) =>
@@ -34,5 +34,23 @@ describe("joinWithSlot", () => {
   it("cách trắng sát ô trống thì không nối", () => {
     const out = joinWithSlot(splitPhrases("A "), splitPhrases(" B"));
     expect(out.map((i) => (i.kind === "space" ? " " : i.pieces.length))).toEqual([1, " ", 1, " ", 1]);
+  });
+});
+
+describe("leadBefore", () => {
+  const pieces = (s: string) => {
+    const it = splitPhrases(s)[0];
+    return it.kind === "phrase" ? it.pieces : [];
+  };
+  it("ghép base và chữ thuần, bỏ cách đọc", () => {
+    const p = pieces("食[た]べ物[もの]です");
+    expect(leadBefore(p, 0)).toBe("");
+    expect(leadBefore(p, 1)).toBe("食");
+    expect(leadBefore(p, 2)).toBe("食べ");
+  });
+  it("tối đa 8 ký tự cuối; ô trống đặt lại", () => {
+    const p = pieces("あいうえおかきくけ十[じゅう]X");
+    expect(leadBefore(p, 2)).toBe("うえおかきくけ十");
+    expect(leadBefore([{ kind: "text", text: "あ" }, { kind: "slot" }, { kind: "text", text: "い" }], 3)).toBe("い");
   });
 });

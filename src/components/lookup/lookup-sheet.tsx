@@ -75,7 +75,7 @@ export function LookupSheet({ target, onClose }: { target: LookupTarget | null; 
     };
   }, [open, index, attempt]);
 
-  const result = useMemo(() => (target && index ? lookupRuby(target.base, target.rt, index, target.trail) : null), [target, index]);
+  const result = useMemo(() => (target && index ? lookupRuby(target.base, target.rt, index, target.trail, target.lead) : null), [target, index]);
   const found = result !== null && (result.vocab !== null || result.related.length > 0 || result.kanji.length > 0);
 
   return (

@@ -102,11 +102,37 @@ function vocabHit(c: LookupCard, word: string, fallbackReading: string): VocabHi
 }
 
 /** Vocab có chữ gốc bắt đầu bằng `base` và ký tự ngay sau đó là kana (okurigana; phần sau có thể có kanji, như 食べ物). */
-function findRelated(base: string, reading: string, trail: string, index: LookupIndex, skipId: string | null): VocabHit[] {
+function findRelated(base: string, reading: string, trail: string, lead: string, index: LookupIndex, skipId: string | null): VocabHit[] {
   const t = hira(trail);
   const rt = hira(reading);
   const rows: { c: LookupCard; word: string; rest: string }[] = [];
   const seen = new Set<string>();
+  // Từ ghép khớp ngữ cảnh: base nằm ở vị trí p >= 1 và `lead` (chữ ngay trước cụm trong câu) kết thúc bằng word.slice(0, p).
+  // Phần sau base (rest) nếu không rỗng thì trail phải bắt đầu bằng rest, hoặc rest bắt đầu bằng trail không rỗng (đơn giản, không kiểm sâu hơn).
+  const ctx: { c: LookupCard; word: string; p: number }[] = [];
+  const L = nfc(lead);
+  if (L) {
+    for (const c of index.vocabAll) {
+      const word = nfc(c.text ?? "");
+      if (c.id === skipId || word.length <= base.length) continue;
+      let best = -1;
+      for (let p = word.indexOf(base, 1); p > 0; p = word.indexOf(base, p + 1)) {
+        if (!L.endsWith(word.slice(0, p))) continue;
+        const rest = hira(word.slice(p + base.length));
+        if (rest && !(t.startsWith(rest) || (t && rest.startsWith(t)))) continue;
+        best = Math.max(best, p);
+      }
+      if (best > 0) ctx.push({ c, word, p: best });
+    }
+    ctx.sort(
+      (a, b) =>
+        b.p - a.p ||
+        (a.c.level === "N5" ? 0 : a.c.level === "N4" ? 1 : 2) - (b.c.level === "N5" ? 0 : b.c.level === "N4" ? 1 : 2) ||
+        a.word.length - b.word.length ||
+        (a.c.id < b.c.id ? -1 : 1),
+    );
+    for (const x of ctx) seen.add(x.c.id);
+  }
   for (const c of index.vocabAll) {
     const word = nfc(c.text ?? "");
     if (!word.startsWith(base) || word.length === base.length || c.id === skipId || seen.has(c.id)) continue;
@@ -126,10 +152,12 @@ function findRelated(base: string, reading: string, trail: string, index: Lookup
     for (let i = 0; i < ra.length; i++) if (ra[i] !== rb[i]) return ra[i] - rb[i];
     return a.word.length - b.word.length || (a.c.id < b.c.id ? -1 : 1);
   });
-  return rows.slice(0, RELATED_MAX).map((r) => vocabHit(r.c, r.word, ""));
+  const out = ctx.map((x) => vocabHit(x.c, x.word, ""));
+  for (const r of rows) out.push(vocabHit(r.c, r.word, ""));
+  return out.slice(0, RELATED_MAX);
 }
 
-export function lookupRuby(baseRaw: string, rtRaw: string, index: LookupIndex, trailRaw = ""): LookupResult {
+export function lookupRuby(baseRaw: string, rtRaw: string, index: LookupIndex, trailRaw = "", leadRaw = ""): LookupResult {
   const base = nfc(baseRaw);
   const reading = nfc(rtRaw);
 
@@ -140,7 +168,7 @@ export function lookupRuby(baseRaw: string, rtRaw: string, index: LookupIndex, t
     const c = cands.find((x) => x.reading && hira(x.reading) === hira(reading)) ?? cands[0];
     vocab = vocabHit(c, base, reading);
   }
-  const related = findRelated(base, reading, trailRaw, index, vocab?.id ?? null);
+  const related = findRelated(base, reading, trailRaw, leadRaw, index, vocab?.id ?? null);
 
   const kanji: KanjiHit[] = [];
   const seen = new Set<string>();

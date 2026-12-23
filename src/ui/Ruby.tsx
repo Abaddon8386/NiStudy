@@ -1,19 +1,21 @@
 import type { ReactNode } from "react";
-import { splitPhrases, type PhraseItem, type Piece } from "./ruby-phrases";
+import { leadBefore, splitPhrases, type PhraseItem, type Piece } from "./ruby-phrases";
 
 export interface LookupTarget {
   base: string;
   rt: string;
   /** Chữ kana đứng ngay sau cụm trong câu (okurigana, ví dụ "ます"); rỗng nếu không có. */
   trail: string;
+  /** Chữ thuần đứng trước cụm trong cùng câu (tối đa 8 ký tự cuối), để nhận từ ghép như 食べ物 khi chạm 物. */
+  lead: string;
   /** Phần tử đã bấm; trả focus về đây khi đóng bảng tra. */
   el: HTMLElement;
 }
 
-function renderPiece(p: Piece, i: number, hide: boolean, slot: ReactNode, onLookup?: (t: LookupTarget) => void, next?: Piece) {
+function renderPiece(p: Piece, i: number, hide: boolean, slot: ReactNode, onLookup?: (t: LookupTarget) => void, next?: Piece, lead = "") {
   if (p.kind === "text") return <span key={i}>{p.text}</span>;
   if (p.kind === "slot") return <span key={i}>{slot}</span>;
-  const open = (el: HTMLElement) => onLookup?.({ base: p.base, rt: p.rt, trail: next?.kind === "text" ? next.text : "", el });
+  const open = (el: HTMLElement) => onLookup?.({ base: p.base, rt: p.rt, trail: next?.kind === "text" ? next.text : "", lead, el });
   // Có onLookup: cụm là phần tử bấm được (span role="button" để không đổi bố cục dòng chữ và không lồng <button>).
   const wrap = (inner: ReactNode) =>
     onLookup ? (
@@ -98,7 +100,7 @@ export function Ruby({
           <span key={i}>{it.text}</span>
         ) : (
           <span key={i} className="jp-phrase">
-            {it.pieces.map((p, j) => renderPiece(p, j, hide, slot, onLookup, it.pieces[j + 1]))}
+            {it.pieces.map((p, j) => renderPiece(p, j, hide, slot, onLookup, it.pieces[j + 1], onLookup ? leadBefore(it.pieces, j) : ""))}
           </span>
         ),
       )}
