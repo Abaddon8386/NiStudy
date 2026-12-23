@@ -9,12 +9,12 @@ import { Ruby } from "@/ui/Ruby";
 import { skillById, toneClass } from "@/ui/skills";
 import { listReading, type ReadingListItem } from "@/lib/learning/reading";
 import { fetchProfile } from "@/lib/profile/settings";
-import { useRecordingUserId } from "@/lib/recording/hooks";
+import { useCurrentUserId } from "@/components/auth/current-user";
 import { readPracticed } from "./practiced";
 
 /** Trang chung `/noi`: bài "Nói theo" (shadowing trên bài nghe) và lối vào Kaiwa. */
 export function SpeakingHome() {
-  const userId = useRecordingUserId();
+  const userId = useCurrentUserId();
   const [items, setItems] = useState<ReadingListItem[] | null>(null);
   const [profileLevel, setProfileLevel] = useState<LessonLevel | null>(null);
   const [failed, setFailed] = useState(false);

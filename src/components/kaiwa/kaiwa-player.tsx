@@ -1,5 +1,6 @@
 "use client";
 
+import { useCurrentUserId } from "@/components/auth/current-user";
 import { markSkillDoneNow } from "@/lib/learning/skill-day-now";
 import { useEffect, useRef, useState, type ReactNode } from "react";
 import { rubyToReading } from "@/ui/ruby-parse";
@@ -16,7 +17,6 @@ import { kaiwaClipTexts, playClip, speak, stopSpeaking, useClipSet, useJapaneseV
 import { SPEED_RATE, type ListeningSpeed } from "@/lib/learning/listening";
 import {
   choiceTurnCount,
-  currentKaiwaUser,
   optionOrder,
   saveKaiwaDone,
   type KaiwaScript,
@@ -40,6 +40,7 @@ export type RenderRecord = (ctx: { itemId: string; lineIndex: number; text: stri
 
 export function KaiwaPlayer({ script, renderRecord }: { script: KaiwaScript; renderRecord?: RenderRecord }) {
   const { status } = useJapaneseVoice();
+  const userId = useCurrentUserId();
   const [showRuby, setShowRuby] = useState(() => readFlag(FURIGANA_KEY, true));
   const [showVi, setShowVi] = useState(() => readFlag(TRANSLATION_KEY, false));
   const [speed, setSpeed] = useState<ListeningSpeed>(readSpeed);
@@ -84,16 +85,11 @@ export function KaiwaPlayer({ script, renderRecord }: { script: KaiwaScript; ren
 
   // Lưu hoàn thành đúng một lần cho mỗi lượt chơi.
   useEffect(() => {
-    if (!finished || savedRef.current) return;
+    if (!finished || savedRef.current || !userId) return;
     savedRef.current = true;
-    const result = { score: firstTry, total };
-    void currentKaiwaUser().then((uid) => {
-      if (uid) {
-        saveKaiwaDone(uid, script.id, result);
-        markSkillDoneNow(uid, "kaiwa");
-      }
-    });
-  }, [finished, firstTry, total, script.id]);
+    saveKaiwaDone(userId, script.id, { score: firstTry, total });
+    markSkillDoneNow(userId, "kaiwa");
+  }, [finished, firstTry, total, script.id, userId]);
 
   useEffect(() => {
     if (focusReq === 0) return;

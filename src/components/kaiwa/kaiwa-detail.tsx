@@ -5,14 +5,15 @@ import { Button } from "@/ui/Button";
 import { EmptyState } from "@/ui/EmptyState";
 import { Notice } from "@/ui/Notice";
 import { getKaiwa, type KaiwaScript } from "@/lib/learning/kaiwa";
-import { RecordControls, recordingKey, useRecordingUserId } from "@/lib/recording";
+import { RecordControls, recordingKey } from "@/lib/recording";
+import { useCurrentUserId } from "@/components/auth/current-user";
 import { KaiwaPlayer, type RenderRecord } from "./kaiwa-player";
 
 /** "Ghi lại câu này": ghi âm cục bộ qua module dùng chung (source = 'kaiwa'). */
 const recordSlot: RenderRecord = (ctx) => <KaiwaRecord {...ctx} />;
 
 function KaiwaRecord({ itemId, lineIndex, text, rate, clipUrl }: { itemId: string; lineIndex: number; text: string; rate: number; clipUrl?: string | null }) {
-  const userId = useRecordingUserId();
+  const userId = useCurrentUserId();
   const recordKey = userId ? recordingKey(userId, "kaiwa", itemId, lineIndex) : null;
   return (
     <div>

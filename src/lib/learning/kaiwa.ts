@@ -163,12 +163,3 @@ export function saveKaiwaDone(userId: string, scriptId: string, entry: KaiwaDone
     return false;
   }
 }
-
-/** Id người dùng hiện tại, hoặc null khi chưa đăng nhập hoặc lỗi. */
-export async function currentKaiwaUser(): Promise<string | null> {
-  try {
-    return (await createClient().auth.getSession()).data.session?.user.id ?? null;
-  } catch {
-    return null;
-  }
-}

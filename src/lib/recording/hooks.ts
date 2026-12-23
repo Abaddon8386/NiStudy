@@ -1,7 +1,6 @@
 "use client";
 
 import { useCallback, useEffect, useRef, useState, useSyncExternalStore } from "react";
-import { createClient } from "@/lib/supabase/client";
 import { MAX_RECORD_MS, RecordError, canRecord, recordErrorMessage, startRecording, type ActiveRecording, type Clip } from "./recorder";
 
 export type RecorderState = "idle" | "requesting" | "recording" | "unsupported" | "denied" | "error";
@@ -108,22 +107,4 @@ export function useRecorder({ maxMs = MAX_RECORD_MS, onComplete }: UseRecorderOp
     start,
     stop,
   };
-}
-
-/** userId đang đăng nhập (đọc phiên cục bộ, không gọi mạng); null khi chưa biết. */
-export function useRecordingUserId(): string | null {
-  const [id, setId] = useState<string | null>(null);
-  useEffect(() => {
-    let alive = true;
-    createClient()
-      .auth.getSession()
-      .then((r) => {
-        if (alive) setId(r.data.session?.user.id ?? null);
-      })
-      .catch(() => {});
-    return () => {
-      alive = false;
-    };
-  }, []);
-  return id;
 }

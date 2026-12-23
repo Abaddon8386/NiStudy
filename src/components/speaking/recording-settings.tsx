@@ -6,11 +6,11 @@ import { Notice } from "@/ui/Notice";
 import { Panel } from "@/ui/Panel";
 import { Button } from "@/ui/Button";
 import { clearRecordingsForUser, countRecordings } from "@/lib/recording/store";
-import { useRecordingUserId } from "@/lib/recording/hooks";
+import { useCurrentUserId } from "@/components/auth/current-user";
 
 /** Mục "Ghi âm luyện nói" của Cài đặt: số bản đang lưu trên máy và nút xóa hết. */
 export function RecordingSettings() {
-  const userId = useRecordingUserId();
+  const userId = useCurrentUserId();
   const [count, setCount] = useState<number | null>(null);
   const [confirming, setConfirming] = useState(false);
   const [error, setError] = useState(false);

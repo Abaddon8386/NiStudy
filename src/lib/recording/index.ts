@@ -4,7 +4,7 @@
  */
 export { MAX_RECORD_MS, RecordError, canRecord, pickMimeType, recordErrorMessage, startRecording } from "./recorder";
 export type { ActiveRecording, Clip, RecordErrorKind } from "./recorder";
-export { useRecorder, useRecordingUserId } from "./hooks";
+export { useRecorder } from "./hooks";
 export type { RecorderState, UseRecorder, UseRecorderOptions } from "./hooks";
 export { recordingKey, userIdOfKey } from "./key";
 export type { RecordingSource } from "./key";

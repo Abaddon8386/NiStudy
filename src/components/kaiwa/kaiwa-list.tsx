@@ -1,11 +1,12 @@
 "use client";
 
 import { useEffect, useState } from "react";
+import { useCurrentUserId } from "@/components/auth/current-user";
 import { EmptyState } from "@/ui/EmptyState";
 import { LessonCard } from "@/ui/LessonCard";
 import { LessonList, type LessonLevel } from "@/ui/LessonList";
 import { Ruby } from "@/ui/Ruby";
-import { currentKaiwaUser, listKaiwa, readKaiwaDone, type KaiwaDone, type KaiwaListItem } from "@/lib/learning/kaiwa";
+import { listKaiwa, readKaiwaDone, type KaiwaDone, type KaiwaListItem } from "@/lib/learning/kaiwa";
 import { fetchProfile } from "@/lib/profile/settings";
 
 interface ListData {
@@ -16,6 +17,7 @@ interface ListData {
 
 /** Danh sách kịch bản kaiwa theo tab cấp độ (mặc định theo hồ sơ). */
 export function KaiwaList() {
+  const userId = useCurrentUserId();
   const [data, setData] = useState<ListData | null>(null);
   const [failed, setFailed] = useState(false);
   // null: người dùng chưa chọn tab, dùng cấp độ hồ sơ (mặc định N5).
@@ -31,7 +33,7 @@ export function KaiwaList() {
         .then((r) => (r.ok && (r.data.profile.level === "N5" || r.data.profile.level === "N4") ? r.data.profile.level : null))
         .catch(() => null),
       // Tiến độ nằm ở máy; không đọc được thì chỉ mất nhãn "Đã hoàn thành".
-      currentKaiwaUser().then((uid) => (uid ? readKaiwaDone(uid) : ({} as KaiwaDone))),
+      Promise.resolve(userId ? readKaiwaDone(userId) : ({} as KaiwaDone)),
     ])
       .then(([items, profileLevel, done]) => setData({ items, done, profileLevel }))
       .catch(() => setFailed(true));
@@ -40,7 +42,8 @@ export function KaiwaList() {
     // Tải nội dung khi vào trang.
     // eslint-disable-next-line react-hooks/set-state-in-effect
     load();
-  }, []);
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [userId]);
 
   const level: LessonLevel = picked ?? data?.profileLevel ?? "N5";
   const all = data?.items ?? [];

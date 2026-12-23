@@ -322,6 +322,7 @@ test.describe("Thi thử", () => {
     // Bài làm dở đã xóa, lịch sử đã ghi, khóa gắn userId.
     const keys = await page.evaluate(() => Object.keys(localStorage).filter((k) => k.startsWith("nihongo:mock-test:")));
     expect(keys).toEqual([`nihongo:mock-test:history:${USER_ID}`]);
+    expect(keys.some((k) => k.endsWith(":local"))).toBe(false);
 
     // Quay về màn bắt đầu: lịch sử có lần vừa thi; Xem lại mở đúng kết quả.
     await page.getByRole("button", { name: "Về màn bắt đầu" }).click();

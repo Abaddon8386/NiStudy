@@ -1,7 +1,7 @@
 "use client";
 
 import { useCallback, useEffect, useRef, useState } from "react";
-import { createClient } from "@/lib/supabase/client";
+import { useCurrentUserId } from "@/components/auth/current-user";
 import { fetchProfile } from "@/lib/profile/settings";
 import {
   addHistory,
@@ -49,7 +49,7 @@ const shell = "mx-auto flex min-h-dvh w-full max-w-[640px] flex-col justify-cent
 
 export function MockTestApp() {
   const [phase, setPhase] = useState<Phase>({ k: "boot" });
-  const [userId, setUserId] = useState("local");
+  const userId = useCurrentUserId();
   const [level, setLevel] = useState<MockLevel>("N5");
   const [plan, setPlan] = useState<PlanState>({ status: "loading" });
   const [history, setHistory] = useState<HistoryEntry[]>([]);
@@ -57,7 +57,7 @@ export function MockTestApp() {
   /** Thông báo trên màn bắt đầu (đề đổi do cập nhật nội dung, không xem lại chi tiết được). */
   const [notice, setNotice] = useState<string | null>(null);
   const sources = useRef(new Map<MockLevel, MockSource>());
-  const uid = useRef("local");
+  const uid = useRef("");
 
   const source = useCallback(async (l: MockLevel): Promise<MockSource> => {
     const cached = sources.current.get(l);
@@ -85,25 +85,19 @@ export function MockTestApp() {
       sig: testSignature(test),
     });
     clearProgress(st, uid.current);
-    // Cùng nguồn userId với lịch sử; "local" (chưa biết người dùng) thì không ghi.
-    recordMockMistakes(uid.current === "local" ? null : uid.current, test, p.answers);
+    recordMockMistakes(uid.current, test, p.answers);
     setHistory(next);
     setPhase({ k: "result", test, answers: p.answers, timedOut: p.timedOut });
   }, []);
 
   // Khởi động: biết người dùng, mở lại bài đang làm dở nếu có.
   useEffect(() => {
+    // Chưa có người dùng từ AuthGuard thì chưa tải gì (không có khóa chung).
+    if (!userId) return;
+    const id = userId;
     let alive = true;
     async function boot() {
-      let id = "local";
-      try {
-        id = (await createClient().auth.getSession()).data.session?.user.id ?? "local";
-      } catch {
-        /* dùng khóa tạm */
-      }
-      if (!alive) return;
       uid.current = id;
-      setUserId(id);
       const st = browserStorage();
       setHistory(loadHistory(st, id));
       const saved = loadProgress(st, id);
@@ -143,7 +137,7 @@ export function MockTestApp() {
     return () => {
       alive = false;
     };
-  }, [source, finalize]);
+  }, [source, finalize, userId]);
 
   // Màn bắt đầu: tải nội dung của cấp đang chọn để báo cấu trúc thật và cảnh báo thiếu.
   const [planTick, setPlanTick] = useState(0);
@@ -240,7 +234,7 @@ export function MockTestApp() {
 
   if (phase.k === "taking") {
     const { test, progress } = phase;
-    return <TestView key={test.seed} test={test} initial={progress} userId={userId} onFinish={(p) => finalize(test, progress, p)} />;
+    return <TestView key={test.seed} test={test} initial={progress} userId={userId ?? ""} onFinish={(p) => finalize(test, progress, p)} />;
   }
 
   if (phase.k === "practice") {

@@ -16,7 +16,7 @@ import { clipText, playClip, speak, stopSpeaking, useClipSet, useJapaneseVoice, 
 import { SPEED_RATE, flattenSentences, pitchFor, speakerIndex, type ListeningSpeed } from "@/lib/learning/listening";
 import { getReading, listReading, type ReadingListItem, type ReadingPassage } from "@/lib/learning/reading";
 import { recordingKey } from "@/lib/recording/key";
-import { useRecordingUserId } from "@/lib/recording/hooks";
+import { useCurrentUserId } from "@/components/auth/current-user";
 import { FURIGANA_KEY, TRANSLATION_KEY, readFlag, writeFlag } from "../reading/flags";
 import { RecordControls } from "./record-controls";
 import { markSkillDoneNow } from "@/lib/learning/skill-day-now";
@@ -41,7 +41,7 @@ function writeSpeed(v: ListeningSpeed) {
   }
 }
 function Body({ passage, prev, next }: { passage: ReadingPassage; prev: ReadingListItem | null; next: ReadingListItem | null }) {
-  const userId = useRecordingUserId();
+  const userId = useCurrentUserId();
   const { status } = useJapaneseVoice();
   const [showRuby, setShowRuby] = useState(() => readFlag(FURIGANA_KEY, true));
   const [showVi, setShowVi] = useState(() => readFlag(TRANSLATION_KEY, false));
