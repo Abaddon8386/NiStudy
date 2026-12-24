@@ -1,6 +1,6 @@
 import AxeBuilder from "@axe-core/playwright";
 import { expect, test, type Locator, type Page } from "@playwright/test";
-import { loginAndWaitHome, mockLoggedInBackend } from "./helpers";
+import { expireSessionKeepingShell, loginAndWaitHome, mockLoggedInBackend } from "./helpers";
 import { fakeVoices, utterances } from "./voices";
 import { fakeAudio, playedClips, routeManifest } from "./clips";
 
@@ -810,4 +810,35 @@ test("thi thử, phần Nghe dùng file giọng nhân vật: giữ giới hạn 
   expect(clips).toHaveLength(4);
   expect(clips.every((c) => c.rate === 0.95 && c.preservesPitch && /^\/audio\/vv\/a\/l-[abc]\/[01]\.mp3$/.test(c.src))).toBe(true);
   expect(await spokenCount(page)).toBe(0);
+});
+
+test.describe("Thi thử khi token hết hạn và không làm mới được (userId từ AuthGuard)", () => {
+  test("tải lại /thi-thu: không về đăng nhập, bài làm dở được mở lại, không có khóa :local", async ({ page }) => {
+    test.setTimeout(120_000);
+    await mockContent(page);
+    await loginAndWaitHome(page);
+    await startN5(page);
+    const first = page.getByTestId("mock-question").first();
+    const correct = correctOf(await first.locator("legend").innerText());
+    await first.getByText(correct, { exact: true }).click();
+    await expect(first.getByRole("radio", { name: correct })).toBeChecked();
+    const progressKey = `nihongo:mock-test:progress:${USER_ID}`;
+    await expect.poll(() => page.evaluate(() => Object.keys(localStorage).filter((k) => k.startsWith("nihongo:mock-test:")))).toEqual([progressKey]);
+
+    await expireSessionKeepingShell(page, ["/thi-thu"]);
+    page.on("dialog", (d) => void d.accept());
+    await page.goto("/thi-thu");
+
+    // Vẫn ở /thi-thu và mở lại đúng bài đang làm (khóa tiến độ gắn userId của guard).
+    await expect(page.getByRole("heading", { level: 1, name: /Phần 1\/4/ })).toBeVisible({ timeout: 30_000 });
+    await expect(page).toHaveURL(/\/thi-thu$/);
+    await expect(page.getByRole("radio", { name: correct }).first()).toBeChecked();
+    // Chọn thêm một câu: tiến độ ghi vào khóa của userId, không có khóa nào kết thúc bằng :local.
+    const second = page.getByTestId("mock-question").nth(1);
+    await second.getByText(correctOf(await second.locator("legend").innerText()), { exact: true }).click();
+    await expect.poll(() => page.evaluate((k) => Object.keys(JSON.parse(localStorage.getItem(k) ?? "{}").answers ?? {}).length, progressKey)).toBeGreaterThanOrEqual(2);
+    const keys = await page.evaluate(() => Object.keys(localStorage).filter((k) => k.startsWith("nihongo:mock-test:")));
+    expect(keys).toEqual([progressKey]);
+    expect(keys.some((k) => k.endsWith(":local"))).toBe(false);
+  });
 });

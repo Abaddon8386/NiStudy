@@ -1,6 +1,6 @@
 import AxeBuilder from "@axe-core/playwright";
 import { expect, test, type Page } from "@playwright/test";
-import { loginAndWaitHome, mockLoggedInBackend } from "./helpers";
+import { expireSessionKeepingShell, loginAndWaitHome, mockLoggedInBackend } from "./helpers";
 import { expectJapaneseWrapsByPhrase } from "./jp-wrap";
 import { fakeVoices, utterances } from "./voices";
 import { fakeAudio, playedClips, routeManifest } from "./clips";
@@ -323,4 +323,31 @@ test("kaiwa bằng file giọng nhân vật: lượt đối tác và câu đúng
   await expect.poll(async () => (await playedClips(page)).length).toBe(3);
   expect((await playedClips(page))[2].src).toBe("/audio/vv/a/kaiwa-n5-a/2.mp3");
   expect(await (page.evaluate(() => (window as unknown as { __spoken: unknown[] }).__spoken))).toEqual([]);
+});
+
+test("token hết hạn và không làm mới được: hoàn thành kaiwa lưu vào khóa của userId từ AuthGuard", async ({ page }) => {
+  test.setTimeout(120_000);
+  const doneKey = "nihongo:kaiwa-done:00000000-0000-4000-8000-000000000001";
+  await fakeSpeech(page);
+  await mockKaiwa(page);
+  await loginAndWaitHome(page);
+  await expireSessionKeepingShell(page, ["/kaiwa", "/kaiwa/kaiwa-n5-a"]);
+
+  await page.goto("/kaiwa/kaiwa-n5-a");
+  await expect(page.getByText("Vai của bạn:")).toBeVisible({ timeout: 30_000 });
+  await expect(page).toHaveURL(/\/kaiwa\/kaiwa-n5-a$/);
+  await page.getByRole("button", { name: "Bắt đầu" }).click();
+  await choose(page, "ちゃ を ください").first().click();
+  await page.getByRole("button", { name: /^Tiếp/ }).click();
+  await choose(page, "はい、どうぞ").click();
+  await expect(page.getByRole("heading", { name: "Hoàn thành!" })).toBeVisible();
+
+  // Tiến độ ghi vào khóa gắn userId (trước đây getSession trả null nên không ghi gì).
+  await expect.poll(() => page.evaluate((k) => localStorage.getItem(k), doneKey)).toContain('"kaiwa-n5-a"');
+  const keys = await page.evaluate(() => Object.keys(localStorage).filter((k) => k.startsWith("nihongo:kaiwa-done:")));
+  expect(keys).toEqual([doneKey]);
+
+  // Danh sách (cùng điều kiện phiên) hiện nhãn đã hoàn thành.
+  await page.goto("/kaiwa");
+  await expect(page.getByRole("tabpanel").getByRole("listitem").first()).toContainText("Đã hoàn thành 2/2", { timeout: 30_000 });
 });

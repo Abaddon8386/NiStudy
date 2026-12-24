@@ -165,3 +165,38 @@ export async function beginReview(page: Page) {
   if (await start.isVisible()) await start.click();
   await expect(flip).toBeVisible();
 }
+
+/**
+ * Ca "token hết hạn + không làm mới được" (kiểu offline): lưu HTML của các trang đang đăng nhập (như vỏ
+ * service worker đã cache), rồi làm cookie phiên hết hạn và cho `/auth/v1/token` lỗi mạng. Sau đó
+ * `page.goto(path)` được phục vụ từ HTML đã lưu (không qua proxy máy chủ), AuthGuard thấy phiên đang
+ * làm mới thất bại + đúng một dấu Khởi đầu nên vào chế độ offline và cấp userId. Gọi khi đã đăng nhập
+ * và đã có dấu `nihongo:onboarded:<uid>`. RSC/prefetch bị chặn để cookie không bị máy chủ dọn.
+ */
+export async function expireSessionKeepingShell(page: Page, paths: string[]) {
+  const docs = new Map<string, { body: string; contentType: string }>();
+  for (const p of paths) {
+    const res = await page.request.get(p);
+    docs.set(p, { body: await res.text(), contentType: res.headers()["content-type"] ?? "text/html; charset=utf-8" });
+  }
+  const ctx = page.context();
+  const cookie = (await ctx.cookies()).find((c) => /auth-token$/.test(c.name));
+  if (!cookie) throw new Error("không có cookie phiên");
+  const session = JSON.parse(Buffer.from(cookie.value.replace(/^base64-/, ""), "base64url").toString("utf8"));
+  session.expires_at = Math.floor(Date.now() / 1000) - 3600;
+  await ctx.addCookies([{ ...cookie, value: `base64-${Buffer.from(JSON.stringify(session)).toString("base64url")}` }]);
+  await page.route("**/auth/v1/token**", (route) => route.abort("internetdisconnected"));
+  await page.route(
+    (u) => u.searchParams.has("_rsc"),
+    (route) => route.abort("internetdisconnected"),
+  );
+  await page.route(
+    (u) => docs.has(u.pathname),
+    (route) => {
+      const req = route.request();
+      const doc = docs.get(new URL(req.url()).pathname);
+      if (req.resourceType() === "document" && doc) return route.fulfill({ status: 200, ...doc });
+      return route.fallback();
+    },
+  );
+}
