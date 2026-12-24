@@ -3,6 +3,7 @@
 -- Toàn bộ nằm trong một transaction và ROLLBACK ở cuối: không để lại dữ liệu.
 -- Kết quả: xem thông báo NOTICE "OK ..."; bất kỳ lỗi nào là EXCEPTION "FAIL ...".
 -- Các ca streak/XP chép từ tests/fixtures/streak-xp.json (today = 2026-11-19); sửa một nơi thì sửa cả hai.
+-- Mọi lượt ôn dùng cùng thẻ vocab:1 nên từ 25/12/2026 XP ôn = số ngày khác nhau (xem xp_per_card_day.sql).
 
 begin;
 
@@ -85,14 +86,14 @@ declare
      "streak": 5, "total_days": 5, "xp_total": 5, "xp_today": 1},
     {"name": "nhiều lượt cùng ngày",
      "review": ["2026-11-19", "2026-11-19", "2026-11-19", "2026-11-18", "2026-11-18"], "quiz": [], "bonus": [],
-     "streak": 2, "total_days": 2, "xp_total": 5, "xp_today": 3},
+     "streak": 2, "total_days": 2, "xp_total": 2, "xp_today": 1},
     {"name": "có trắc nghiệm (không tính vào chuỗi)",
      "review": ["2026-11-19"],
      "quiz": [{"d": "2026-11-19", "c": 7}, {"d": "2026-11-18", "c": 3}], "bonus": [],
      "streak": 1, "total_days": 1, "xp_total": 11, "xp_today": 8},
     {"name": "có mốc thưởng",
      "review": ["2026-11-19", "2026-11-19", "2026-11-18"], "quiz": [], "bonus": ["2026-11-19", "2026-11-18"],
-     "streak": 2, "total_days": 2, "xp_total": 13, "xp_today": 7},
+     "streak": 2, "total_days": 2, "xp_total": 12, "xp_today": 6},
     {"name": "hôm qua vắng thì chuỗi về 0",
      "review": ["2026-11-17", "2026-11-15", "2026-11-14"], "quiz": [], "bonus": [],
      "streak": 0, "total_days": 3, "xp_total": 3, "xp_today": 0},

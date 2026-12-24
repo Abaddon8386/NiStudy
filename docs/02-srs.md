@@ -1,8 +1,8 @@
 # Đặc tả yêu cầu phần mềm (SRS) — Nihongo MVP
 
-Trạng thái: Đã review, chốt quyết định — 17/11/2026; sửa FR-13 và thêm mục 10 (yêu cầu dự kiến) — 19/11/2026; thêm ngữ pháp (FR-31..FR-35, US-17, sửa FR-13) theo ADR-0009 — 28/11/2026; thêm đọc hiểu (FR-36..FR-40, US-18, quyết định 26, sửa NFR-15) theo ADR-0010 — 29/11/2026; thêm nghe hội thoại (FR-41..FR-44, US-19, quyết định 27) theo ADR-0011 — 30/11/2026; thêm nói/kaiwa (FR-45..FR-49, US-20, US-21, quyết định 28, sửa NFR-15) theo ADR-0012 — 30/11/2026; v0.8 (15/12/2026): khớp code: đăng nhập Google (FR-01), máy chủ kẹp `reviewed_at` và từ chối thẻ không xuất bản không hỏng lô, tách lô lỗi, ôn tiếp khi token hết hạn offline (FR-27, FR-28, UC-05), service worker không cache dữ liệu cá nhân (FR-30)
+Trạng thái: Đã review, chốt quyết định — 17/11/2026; sửa FR-13 và thêm mục 10 (yêu cầu dự kiến) — 19/11/2026; thêm ngữ pháp (FR-31..FR-35, US-17, sửa FR-13) theo ADR-0009 — 28/11/2026; thêm đọc hiểu (FR-36..FR-40, US-18, quyết định 26, sửa NFR-15) theo ADR-0010 — 29/11/2026; thêm nghe hội thoại (FR-41..FR-44, US-19, quyết định 27) theo ADR-0011 — 30/11/2026; thêm nói/kaiwa (FR-45..FR-49, US-20, US-21, quyết định 28, sửa NFR-15) theo ADR-0012 — 30/11/2026; v0.8 (15/12/2026): khớp code: đăng nhập Google (FR-01), máy chủ kẹp `reviewed_at` và từ chối thẻ không xuất bản không hỏng lô, tách lô lỗi, ôn tiếp khi token hết hạn offline (FR-27, FR-28, UC-05), service worker không cache dữ liệu cá nhân (FR-30); v0.9 (25/12/2026): FR-23 XP ôn tính theo thẻ khác nhau mỗi ngày học, không theo lượt
 
-Phiên bản: 0.8
+Phiên bản: 0.9
 
 Tài liệu này thuộc giai đoạn 1 (Yêu cầu và SRS) của `docs/00-plan.md`.
 
@@ -171,7 +171,7 @@ Cột "Nguồn" chỉ persona (Minh, Lan, Hùng) hoặc mục trong `docs/01-vis
 |---|---|---|---|---|
 | FR-21 | Dashboard | Hệ thống phải hiển thị trên trang chính: số thẻ đến hạn hôm nay, thời gian ôn ước tính (số thẻ trong hàng đợi × trung vị giây mỗi lượt ôn của người học trong 7 ngày, mặc định 20 giây khi chưa đủ dữ liệu, làm tròn lên theo phút), tiến độ thẻ mới so với mục tiêu, chuỗi ngày, tổng số ngày đã học, tổng XP và XP hôm nay, và đếm ngược ngày thi nếu có. Từ trang này người dùng phải vào được phiên ôn trong một thao tác bấm. | Phải có | Lan, V7 |
 | FR-22 | Chuỗi ngày | Hệ thống phải tính một ngày học (theo `study_date`) là "có học" khi có ít nhất một lượt ôn; học thẻ mới cũng là một lượt ôn (xem FR-13). Hôm nay chưa học nhưng hôm qua có học thì chuỗi vẫn giữ nguyên. Chuỗi về 0 chỉ khi đã qua trọn một ngày học không có lượt ôn nào. Hệ thống phải hiển thị "tổng số ngày đã học" là con số chính, nổi bật hơn chuỗi, và không được trừ tổng này khi mất chuỗi. Hệ thống không gửi thông báo đẩy. | Phải có | Minh, V6d |
-| FR-23 | Tính XP | Hệ thống phải cộng XP: +1 cho mỗi lượt ôn thẻ (gồm lượt đầu khi học thẻ mới), +1 cho mỗi câu trắc nghiệm đúng, +5 khi số thẻ mới đã học trong ngày học (theo `study_date`) đạt hoặc vượt mục tiêu hiện tại. Mốc +5 chỉ cộng tối đa một lần mỗi ngày học; hệ thống phải lưu mốc đã nhận. Hệ thống không có bảng xếp hạng. | Phải có | V6d, V7 |
+| FR-23 | Tính XP | Hệ thống phải cộng XP: +1 cho mỗi thẻ đã ôn trong một ngày học (nhiều lượt cùng thẻ cùng ngày chỉ tính một lần; gồm lượt đầu khi học thẻ mới), +1 cho mỗi câu trắc nghiệm đúng, +5 khi số thẻ mới đã học trong ngày học (theo `study_date`) đạt hoặc vượt mục tiêu hiện tại. Mốc +5 chỉ cộng tối đa một lần mỗi ngày học; hệ thống phải lưu mốc đã nhận. Hệ thống không có bảng xếp hạng. | Phải có | V6d, V7 |
 | FR-24 | Đếm ngược ngày thi | Hệ thống phải hiển thị số ngày còn lại đến ngày thi nếu người dùng đã đặt. Ngày thi là hôm nay thì hệ thống phải hiển thị "Hôm nay thi". Chưa đặt thì hệ thống phải không hiển thị mục này. Quá ngày thi thì hệ thống phải mời đặt ngày mới hoặc xóa. | Nên có | Lan, V7 |
 
 ### 3.9 PWA và mất mạng

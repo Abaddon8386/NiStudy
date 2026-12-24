@@ -366,7 +366,7 @@ Index (`user_id`, `study_date`).
 
 Các bảng ở mục 5.3 là toàn bộ dữ liệu người dùng (cộng email trong `auth.users`). XP, chuỗi ngày và tổng ngày học được TÍNH khi đọc, không lưu cột riêng, để tránh số lệch nhau:
 
-- XP = số dòng `review_logs` + tổng `correct` của `quiz_attempts` + tổng `correct` của `reading_attempts` (thêm 29/11/2026, ADR-0010) + 5 × số dòng `daily_bonus`. `get_dashboard` tính cả `xp_total` và `xp_today` theo công thức này (`xp_today` lọc theo `study_date`).
+- XP = số cặp (`card_id`, `study_date`) khác nhau trong `review_logs` (từ 25/12/2026, migration `20261225000001_xp_per_card_day.sql`; trước đó là số dòng; `xp_today` đếm `card_id` khác nhau của ngày) + tổng `correct` của `quiz_attempts` + tổng `correct` của `reading_attempts` (thêm 29/11/2026, ADR-0010) + 5 × số dòng `daily_bonus`. `get_dashboard` tính cả `xp_total` và `xp_today` theo công thức này (`xp_today` lọc theo `study_date`).
 - Bài đọc không tính vào tổng ngày học và chuỗi: hai số này chỉ lấy từ `review_logs` (giống trắc nghiệm).
 - Tổng ngày học = số `study_date` khác nhau trong `review_logs`.
 - Chuỗi tính theo FR-22 từ các `study_date` khác nhau.

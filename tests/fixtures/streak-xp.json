@@ -1,6 +1,6 @@
 {
   "today": "2026-11-19",
-  "note": "Dùng chung cho unit test TS (streak.ts, xp.ts) và test SQL supabase/tests/dashboard_quiz.sql (chép tay số liệu). Trắc nghiệm không tính vào chuỗi; XP = số lượt ôn + số câu đúng + 5 x số mốc thưởng.",
+  "note": "Dùng chung cho unit test TS (streak.ts, xp.ts) và test SQL supabase/tests/dashboard_quiz.sql (chép tay số liệu). Trắc nghiệm không tính vào chuỗi; XP = số thẻ khác nhau mỗi ngày học (các ca dùng cùng một thẻ nên bằng số ngày) + số câu đúng + 5 x số mốc thưởng.",
   "cases": [
     {
       "name": "trống",
@@ -30,7 +30,7 @@
     {
       "name": "nhiều lượt cùng ngày",
       "reviewDates": ["2026-11-19", "2026-11-19", "2026-11-19", "2026-11-18", "2026-11-18"], "quizzes": [], "bonusDates": [],
-      "expected": { "streak": 2, "total_days": 2, "xp_total": 5, "xp_today": 3 }
+      "expected": { "streak": 2, "total_days": 2, "xp_total": 2, "xp_today": 1 }
     },
     {
       "name": "có trắc nghiệm (không tính vào chuỗi)",
@@ -42,7 +42,7 @@
     {
       "name": "có mốc thưởng",
       "reviewDates": ["2026-11-19", "2026-11-19", "2026-11-18"], "quizzes": [], "bonusDates": ["2026-11-19", "2026-11-18"],
-      "expected": { "streak": 2, "total_days": 2, "xp_total": 13, "xp_today": 7 }
+      "expected": { "streak": 2, "total_days": 2, "xp_total": 12, "xp_today": 6 }
     },
     {
       "name": "hôm qua vắng thì chuỗi về 0",

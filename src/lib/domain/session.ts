@@ -51,6 +51,8 @@ export function advance(s: SessionState, rating: FsrsRating, nextState: CardStat
 
 export interface SessionSummary {
   total: number;
+  /** XP ôn của phiên: số thẻ khác nhau đã chấm (khớp máy chủ, FR-23); thẻ "Quên" gặp lại không cộng thêm. */
+  xp: number;
   newCards: number;
   byRating: Record<FsrsRating, number>;
 }
@@ -58,9 +60,11 @@ export interface SessionSummary {
 export function summarize(results: readonly SessionResult[]): SessionSummary {
   const byRating: Record<FsrsRating, number> = { 1: 0, 2: 0, 3: 0, 4: 0 };
   let newCards = 0;
+  const seen = new Set<string>();
   for (const r of results) {
+    seen.add(r.cardId);
     byRating[r.rating]++;
     if (r.isNew) newCards++;
   }
-  return { total: results.length, newCards, byRating };
+  return { total: results.length, xp: seen.size, newCards, byRating };
 }

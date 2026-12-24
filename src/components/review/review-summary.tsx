@@ -23,7 +23,7 @@ const bigBtn =
 
 /**
  * Tổng kết phiên ôn (S-08) v3: khối trời đêm có pháo hoa hanabi + anh đào (chạy một lần sau khi xong phiên,
- * có nút bỏ qua), dấu triện 学 đóng xuống, XP phiên (= số lượt) đếm lên, phân bố Quên/Khó nhớ/Nhớ/Dễ.
+ * có nút bỏ qua), dấu triện 学 đóng xuống, XP phiên (= số thẻ khác nhau) đếm lên, phân bố Quên/Khó nhớ/Nhớ/Dễ.
  */
 export function ReviewSummary({
   summary,
@@ -63,7 +63,7 @@ export function ReviewSummary({
           <div className="mt-6 flex items-baseline gap-3">
             <p className="text-[96px] leading-[0.95] font-extrabold tracking-[-2px] text-marker tabular-nums lg:text-[120px]">
               <span className="mr-1 inline-block align-[0.1em] text-[0.7em]">+</span>
-              <CountUp value={summary.total} />
+              <CountUp value={summary.xp} />
             </p>
             <p className="text-[24px] leading-[1.25] font-bold">XP</p>
           </div>

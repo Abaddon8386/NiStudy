@@ -48,6 +48,6 @@ describe("phiên ôn", () => {
       { cardId: "a", rating: 3, isNew: false },
       { cardId: "b", rating: 4, isNew: true },
     ]);
-    expect(r).toEqual({ total: 3, newCards: 2, byRating: { 1: 1, 2: 0, 3: 1, 4: 1 } });
+    expect(r).toEqual({ total: 3, xp: 2, newCards: 2, byRating: { 1: 1, 2: 0, 3: 1, 4: 1 } });
   });
 });
