@@ -109,3 +109,61 @@ test("375×812: sau khi lật thẻ kanji và ngữ pháp, 4 nút chấm nằm t
   await page.getByRole("button", { name: /^Dễ/ }).click();
   await expect(page.getByRole("heading", { name: "Xong rồi." })).toBeVisible();
 });
+
+async function openReview(page: Page) {
+  await page.setViewportSize({ width: 375, height: 812 });
+  await mockLoggedInBackend(page);
+  await page.route("**/rest/v1/rpc/get_today_queue", (r) => r.fulfill({ json: queue }));
+  await page.route("**/rest/v1/rpc/submit_reviews", (r) => {
+    const body = JSON.parse(r.request().postData() ?? "{}") as { p_reviews: { review_id: string }[] };
+    return r.fulfill({ json: body.p_reviews.map((x) => ({ review_id: x.review_id, status: "accepted" })) });
+  });
+  await loginAndWaitHome(page);
+  await page.goto("/on-tap");
+}
+
+test("UI-11: ở 375px mỗi ô loại thẻ ở màn Hôm nay ôn gọn một dòng", async ({ page }) => {
+  await openReview(page);
+  const items = page.locator('[data-testid^="start-kind-"]');
+  await expect(items.first()).toBeVisible();
+  if (process.env.SHOT_DIR) await page.screenshot({ path: `${process.env.SHOT_DIR}/start-chips-375.png` });
+  for (const li of await items.all()) {
+    const label = li.locator("span").nth(1);
+    const h = (await label.boundingBox())!.height;
+    expect(h, "nhãn loại thẻ một dòng").toBeLessThan(24);
+    expect((await li.boundingBox())!.height).toBeLessThan(64);
+  }
+});
+
+test("UI-11: bấm Quên (mẫu số tăng) báo thẻ quay lại; bấm Nhớ thì không", async ({ page }) => {
+  await openReview(page);
+  await beginReview(page);
+  const note = page.getByTestId("requeue-note");
+  const live = page.getByTestId("requeue-live");
+  const flipBtn = page.getByRole("button", { name: /Lật thẻ/ });
+  await expect(flipBtn).toBeVisible();
+  const header = page.locator("header").first();
+  const before = (await header.boundingBox())!;
+
+  await page.keyboard.press("Space");
+  await page.keyboard.press("3"); // Nhớ: mẫu số giữ nguyên
+  await expect(page.locator("header p[aria-live]")).toContainText("2 / 3");
+  await expect(note).toHaveCount(0);
+  await expect(live).toHaveText("");
+
+  await page.keyboard.press("Space");
+  await page.keyboard.press("1"); // Quên: 3 → 4
+  await expect(page.locator("header p[aria-live]")).toContainText("3 / 4");
+  await expect(note).toBeVisible();
+  await expect(note).toContainText("quay lại cuối phiên");
+  if (process.env.SHOT_DIR) await page.screenshot({ path: `${process.env.SHOT_DIR}/requeue-note-375.png` });
+  await expect(live).toContainText("quay lại cuối phiên");
+  // Badge nằm ngoài luồng: header không đổi kích thước, nên thẻ và nút bên dưới không nhích.
+  expect(await note.evaluate((e) => getComputedStyle(e).position)).toBe("absolute");
+  const after = (await header.boundingBox())!;
+  expect(Math.abs(after.y - before.y)).toBeLessThanOrEqual(1);
+  expect(Math.abs(after.height - before.height)).toBeLessThanOrEqual(1);
+  // Tự ẩn sau ≤2s.
+  await expect(note).toHaveCount(0, { timeout: 3500 });
+  await expect(live).toHaveText("");
+});

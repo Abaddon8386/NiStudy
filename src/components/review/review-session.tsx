@@ -387,6 +387,19 @@ export function ReviewSession() {
     };
   }, [finishedWithResults]);
 
+  // Mẫu số tăng (Quên xếp thẻ lại cuối phiên): báo nhẹ ≤2s, kèm vùng đọc cho trình đọc màn hình. Không đổi bố cục (badge absolute).
+  const liveTotal = load.kind === "ready" ? load.session.cards.length : 0;
+  const prevTotal = useRef(0);
+  const [requeueNote, setRequeueNote] = useState(false);
+  useEffect(() => {
+    const prev = prevTotal.current;
+    prevTotal.current = liveTotal;
+    if (prev === 0 || liveTotal <= prev) return;
+    setRequeueNote(true);
+    const t = window.setTimeout(() => setRequeueNote(false), 2000);
+    return () => window.clearTimeout(t);
+  }, [liveTotal]);
+
   const startSummary = useMemo(
     () => (introCards ? summarizeStart(introCards, medianSeconds) : null),
     [introCards, medianSeconds],
@@ -494,7 +507,7 @@ export function ReviewSession() {
         </Notice>
       ) : null}
       <RejectedNotice count={rejected} onDismiss={dismissRejected} className="mb-2" />
-      <header className="flex items-center gap-3">
+      <header className="relative flex items-center gap-3">
         <ExitLink compact />
         <div
           role="progressbar"
@@ -517,7 +530,19 @@ export function ReviewSession() {
           <span className="sr-only">Thẻ </span>
           {s.index + 1} / {total}
         </p>
+        {requeueNote ? (
+          <p
+            aria-hidden="true"
+            data-testid="requeue-note"
+            className="pointer-events-none absolute top-full right-0 z-40 mt-1 rounded-lg border-2 border-ink bg-marker px-2.5 py-0.5 text-[14px] leading-snug font-bold text-ink"
+          >
+            +1 · Thẻ này sẽ quay lại cuối phiên
+          </p>
+        ) : null}
       </header>
+      <p role="status" data-testid="requeue-live" className="sr-only">
+        {requeueNote ? "Thẻ này sẽ quay lại cuối phiên, thêm 1 thẻ." : ""}
+      </p>
 
       <div
         className="relative mt-5 flex min-h-[420px] flex-1 flex-col lg:min-h-[480px] lg:flex-none"
