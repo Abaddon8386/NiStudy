@@ -8,6 +8,7 @@ import { PageHeader } from "@/ui/PageHeader";
 import { SpeakButton } from "@/ui/SpeakButton";
 import { NoVoiceHint } from "@/ui/NoVoiceHint";
 import { SectionTitle } from "@/ui/SectionTitle";
+import { Loader } from "@/ui/Loader";
 
 type Script = "hira" | "kata";
 type Group = "basic" | "dakuten" | "yoon";
@@ -252,9 +253,7 @@ export function KanaBoard() {
               </Button>
             </div>
           ) : items === null ? (
-            <p role="status" className="mt-6 text-center text-base text-ink-2">
-              Đang tải…
-            </p>
+            <Loader />
           ) : (
             <div className="lg:grid lg:grid-cols-[minmax(0,5fr)_minmax(0,6fr)] lg:gap-x-2">
               {GROUPS.map((g) => {

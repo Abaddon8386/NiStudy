@@ -23,6 +23,7 @@ import { getGrammar, listGrammar, type GrammarDetails, type GrammarListItem } fr
 import { fillCloze, shuffleChoices } from "./pick-exercise";
 import { displayPattern } from "./pattern-display";
 import { PatternDiagram } from "./pattern-diagram";
+import { Loader } from "@/ui/Loader";
 
 const wrap = "flex flex-col px-4 pt-4 pb-8 lg:px-10 lg:pt-10";
 
@@ -261,9 +262,7 @@ export function GrammarDetail({ pointId }: { pointId: string }) {
     return (
       <main id="noi-dung" tabIndex={-1} className={wrap} aria-busy="true">
         <h1 className="sr-only">Bài ngữ pháp</h1>
-        <p role="status" className="text-center text-base text-ink-2">
-          Đang tải…
-        </p>
+        <Loader />
       </main>
     );
   }

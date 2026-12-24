@@ -14,6 +14,7 @@ import { LEVEL_PANEL_ID, LevelTabs, levelTabId } from "@/ui/LevelTabs";
 import { Notice } from "@/ui/Notice";
 import { Reveal } from "@/ui/motion/Reveal";
 import { ProgressRing } from "./progress-ring";
+import { Loader } from "@/ui/Loader";
 
 type Phase = { kind: "loading" } | { kind: "error" } | { kind: "ready"; data: LessonsOverview };
 
@@ -78,9 +79,7 @@ export function LessonsHome() {
             </Button>
           </div>
         ) : phase.kind === "loading" ? (
-          <p role="status" className="text-center text-base text-ink-2">
-            Đang tải…
-          </p>
+          <Loader />
         ) : !hasItems ? (
           <EmptyState
             scene="lo-trinh"

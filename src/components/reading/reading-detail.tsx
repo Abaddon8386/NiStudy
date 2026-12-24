@@ -26,6 +26,7 @@ import {
   type ReadingPassage,
   type ReadingSentence,
 } from "@/lib/learning/reading";
+import { Loader } from "@/ui/Loader";
 
 const wrap = "flex flex-col px-4 pt-4 pb-8 lg:px-10 lg:pt-10";
 const sentenceText = (s: ReadingSentence) => rubyToReading(s.ruby || s.ja);
@@ -300,9 +301,7 @@ export function ReadingDetail({ id, kind = "reading" }: { id: string; kind?: Rea
     return (
       <main id="noi-dung" tabIndex={-1} className={wrap} aria-busy="true">
         <h1 className="sr-only">{kind === "reading" ? "Bài đọc" : "Bài nghe"}</h1>
-        <p role="status" className="text-center text-base text-ink-2">
-          Đang tải…
-        </p>
+        <Loader />
       </main>
     );
   }

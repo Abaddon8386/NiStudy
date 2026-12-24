@@ -10,6 +10,7 @@ import { ExitLink } from "@/ui/ExitLink";
 import { LessonHero, heroButtonVariant } from "@/ui/LessonHero";
 import { Notice } from "@/ui/Notice";
 import Link from "next/link";
+import { Loader } from "@/ui/Loader";
 
 type Phase =
   | { kind: "loading" }
@@ -110,9 +111,7 @@ export function LessonDetailView({ level, number }: { level: LessonLevel; number
         <h1 className="sr-only">
           {level} · Bài {number}
         </h1>
-        <p role="status" className="py-24 text-center text-base text-ink-2">
-          Đang tải bài…
-        </p>
+        <Loader />
       </main>
     );
   }

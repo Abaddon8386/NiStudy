@@ -37,6 +37,7 @@ import { loadDashboard } from "@/lib/learning/dashboard";
 import { pickComebackBatch, shouldOfferComeback } from "@/lib/domain/comeback";
 import { milestoneToCelebrate, parseCelebrated, streakAfterSession } from "@/lib/domain/streak-milestones";
 import { STREAK_MILESTONES_PREFIX } from "@/lib/offline/clear-local-data";
+import { Loader } from "@/ui/Loader";
 
 const RATING_LABELS: { rating: FsrsRating; label: string }[] = [
   { rating: 1, label: "Quên" },
@@ -395,9 +396,7 @@ export function ReviewSession() {
     return (
       <Page busy>
         <h1 className="sr-only">Phiên ôn</h1>
-        <p role="status" className="my-auto text-center text-base text-ink-2">
-          Đang tải thẻ…
-        </p>
+        <Loader className="my-auto" />
       </Page>
     );
   }

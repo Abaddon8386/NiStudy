@@ -8,6 +8,7 @@ import { getKaiwa, type KaiwaScript } from "@/lib/learning/kaiwa";
 import { RecordControls, recordingKey } from "@/lib/recording";
 import { useCurrentUserId } from "@/components/auth/current-user";
 import { KaiwaPlayer, type RenderRecord } from "./kaiwa-player";
+import { Loader } from "@/ui/Loader";
 
 /** "Ghi lại câu này": ghi âm cục bộ qua module dùng chung (source = 'kaiwa'). */
 const recordSlot: RenderRecord = (ctx) => <KaiwaRecord {...ctx} />;
@@ -62,9 +63,7 @@ export function KaiwaDetail({ id, renderRecord }: { id: string; renderRecord?: R
     return (
       <main id="noi-dung" tabIndex={-1} className={wrap} aria-busy="true">
         <h1 className="sr-only">Kaiwa</h1>
-        <p role="status" className="text-center text-base text-ink-2">
-          Đang tải…
-        </p>
+        <Loader />
       </main>
     );
   }

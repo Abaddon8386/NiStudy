@@ -152,3 +152,114 @@ dialog.ui-sheet[open] {
     transition: none;
   }
 }
+
+/* ---- Loader (màn chờ): ba khối nảy lần lượt, vệt mực chạy trong khung, mẹo Hán Việt. Chỉ transform/opacity. ----
+ * Hiện sau 300ms bằng animation-delay (không chờ thật): tải nhanh thì chưa kịp thấy.
+ * Reduced-motion và html.low-power: khối/thanh đứng yên, mẹo không xoay (JS không đặt interval). */
+.ld-root {
+  animation: ld-show 200ms var(--ease-out) 300ms both;
+}
+.ld-cube {
+  --ld-size: 56px;
+  position: relative;
+  display: block;
+  width: var(--ld-size);
+  height: var(--ld-size);
+  margin-bottom: 5px;
+}
+.ld-cube-lg {
+  --ld-size: 72px;
+}
+/* Bóng đáy đặc là lớp riêng đứng yên; khối trượt xuống che nó khi "lún". */
+.ld-cube::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  border-radius: 16px;
+  border: 2px solid var(--ink);
+  background: var(--press-edge, var(--ink));
+  transform: translateY(5px);
+}
+.ld-face {
+  position: relative;
+  display: flex;
+  width: 100%;
+  height: 100%;
+  align-items: center;
+  justify-content: center;
+  border: 2px solid var(--ink);
+  border-radius: 16px;
+  font-size: calc(var(--ld-size) * 0.55);
+  line-height: 1;
+  animation: ld-hop 1.2s var(--ease-out) infinite;
+  animation-delay: calc(var(--ld-i) * 0.2s);
+}
+.ld-bar {
+  width: min(280px, 100%);
+  height: 14px;
+  overflow: hidden;
+  border: 2px solid var(--ink);
+  border-radius: 999px;
+  background: var(--paper);
+}
+.ld-brush {
+  display: block;
+  width: 36%;
+  height: 100%;
+  border-radius: 999px;
+  background: var(--ink);
+  animation: ld-sweep 1.4s var(--ease-in-out) infinite alternate;
+}
+.ld-tip {
+  animation: ld-show 200ms var(--ease-out) both;
+}
+@keyframes ld-show {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+@keyframes ld-hop {
+  0%,
+  55%,
+  100% {
+    transform: translateY(0);
+  }
+  14% {
+    transform: translateY(5px);
+  }
+  34% {
+    transform: translateY(-8px);
+  }
+}
+@keyframes ld-sweep {
+  from {
+    transform: translateX(-4%);
+  }
+  to {
+    transform: translateX(178%);
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .ld-root {
+    animation: ld-show 0.001ms 300ms both !important;
+  }
+  .ld-face,
+  .ld-brush,
+  .ld-tip {
+    animation: none !important;
+  }
+  .ld-brush {
+    transform: translateX(80%);
+  }
+}
+html.low-power .ld-face,
+html.low-power .ld-brush,
+html.low-power .ld-tip {
+  animation: none;
+}
+html.low-power .ld-brush {
+  transform: translateX(80%);
+}

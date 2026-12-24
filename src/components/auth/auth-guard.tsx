@@ -7,6 +7,7 @@ import { clearOnboardedMark, hasOnboardedMark, setOnboardedMark } from "@/lib/pr
 import { createClient } from "@/lib/supabase/client";
 import { CurrentUserContext } from "./current-user";
 import { isNetworkSessionError, soleOnboardedUser } from "./offline-user";
+import { Loader } from "@/ui/Loader";
 
 /** Offline mà getSession chưa trả sau chừng này (auth-js đang thử làm mới token hết hạn, tới ~25s) thì vào chế độ offline. */
 const OFFLINE_WAIT_MS = 1000;
@@ -231,6 +232,8 @@ export function AuthGuard({ children }: { children: React.ReactNode }) {
     onPathChangeRef.current?.();
   }, [pathname]);
 
-  if (!ready) return <div aria-busy="true" className="min-h-dvh" />;
+  if (!ready) return <div aria-busy="true">
+        <Loader variant="page" />
+      </div>;
   return <CurrentUserContext.Provider value={userId}>{children}</CurrentUserContext.Provider>;
 }

@@ -26,6 +26,7 @@ import { FEEDBACK_URL } from "@/components/legal/legal-page";
 import { ChipRow, DateRow, NumberRow } from "./fields";
 import { SaveStatus, type SaveState } from "./save-status";
 import { createSerialSaver } from "./serial-save";
+import { Loader } from "@/ui/Loader";
 
 type Field = "level" | "knowsKana" | "newPerDay" | "reviewLimit" | "examDate";
 const DEBOUNCE_MS = 600;
@@ -127,7 +128,7 @@ export function SettingsForm() {
       </div>
     );
   }
-  if (!loaded) return <p className="mt-6 text-base text-ink-2">Đang tải…</p>;
+  if (!loaded) return <Loader />;
 
   return (
     <div className="mt-6 grid gap-8 lg:grid-cols-2 lg:items-start lg:gap-x-10">

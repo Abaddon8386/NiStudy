@@ -7,6 +7,7 @@ import { LEVEL_PANEL_ID, LevelTabs, levelTabId } from "./LevelTabs";
 import { Notice } from "./Notice";
 import type { LessonLevel } from "./level-tabs-model";
 import type { SkillId } from "./skills";
+import { Loader } from "./Loader";
 
 export type { LessonLevel } from "./level-tabs-model";
 
@@ -65,9 +66,7 @@ export function LessonList({
             </Button>
           </div>
         ) : status === "loading" ? (
-          <p role="status" className="text-center text-base text-ink-2">
-            Đang tải…
-          </p>
+          <Loader />
         ) : !hasItems ? (
           empty
         ) : (

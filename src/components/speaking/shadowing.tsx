@@ -21,6 +21,7 @@ import { FURIGANA_KEY, TRANSLATION_KEY, readFlag, writeFlag } from "../reading/f
 import { RecordControls } from "./record-controls";
 import { markSkillDoneNow } from "@/lib/learning/skill-day-now";
 import { readPracticed, setPracticed } from "./practiced";
+import { Loader } from "@/ui/Loader";
 
 const wrap = "flex flex-col px-4 pt-4 pb-8 lg:px-10 lg:pt-10";
 // Dùng chung khóa với /nghe.
@@ -340,9 +341,7 @@ export function Shadowing({ id }: { id: string }) {
     return (
       <main id="noi-dung" tabIndex={-1} className={wrap} aria-busy="true">
         <h1 className="sr-only">Nói theo</h1>
-        <p role="status" className="text-center text-base text-ink-2">
-          Đang tải…
-        </p>
+        <Loader />
       </main>
     );
   }
