@@ -19,12 +19,45 @@ Mã trong ngoặc là mã commit ngắn. Nguồn: lịch sử commit và nhật 
   - Ghi nguồn "VOICEVOX:<tên>" dưới trình phát và trên `/nguon-du-lieu`.
   - File lỗi hoặc mất mạng thì đọc bằng giọng máy; service worker không lưu sẵn các file này.
   - Lệnh `audio:build` dựng lại câu đã đổi (cần VOICEVOX engine chạy trên máy).
+- Production chạy trên project Supabase riêng (`nihongo-prod`), tách khỏi dev: đủ migration, nội dung N5–N4, SMTP riêng qua Gmail, mẫu email tiếng Việt. Đăng nhập Google bật trên production.
+- Luyện từ `/luyen-tu`: Ghép thẻ (6 cặp) và Phản xạ (60 giây, có Tạm dừng/Chơi tiếp, tự dừng khi tab ẩn); kỷ lục lưu trên thiết bị (cdcd173, f066152).
+- Ôn lỗi sai `/on-loi-sai`: gom câu sai từ trắc nghiệm, ngữ pháp, thi thử; gỡ khi đúng 2 lần; trả lời xong hiện câu đã điền từ đúng (cdcd173, 0f8c4eb).
+- Lưu từ: nút ★ ở mặt sau thẻ, trang `/da-luu` có lọc, phát âm, câu ví dụ (cfae53e, bc8ad00).
+- Chạm từ tra nghĩa: chạm cụm furigana ở bài đọc và bài nghe để xem cách đọc, nghĩa, Hán Việt, âm On/Kun, câu ví dụ, "Từ có chữ này" (kể cả từ có kanji sau okurigana); lưu từ ngay trong bảng tra (3419511, 67feecd, 07aa4c7, ca9267f).
+- Thống kê `/thong-ke`: mức sẵn sàng N5/N4 theo kanji, từ vựng, ngữ pháp; lịch ôn 12 tuần; thẻ hay quên; lịch sử trắc nghiệm và thi thử.
+- Lộ trình theo bài `/lo-trinh`: mỗi cấp chia thành các bài, có "Luyện bài này"; thẻ "Tiếp tục lộ trình" ở trang chính (8eaf88f, 018c2ef). Thanh bên máy tính thêm "Lộ trình" và "Tất cả bài học".
+- Gợi ý theo tầng khi ôn (nút "Gợi ý" hoặc phím H), không đổi điểm chấm (8d21f26).
+- Câu ví dụ có furigana cho cả 1297 từ vựng N5–N4, hiện ở mặt sau thẻ, bảng tra và trang Đã lưu; đã duyệt theo ủy quyền tác giả 20/12/2026, chưa người bản ngữ soát (96528ec, f5c1d0b). Trắc nghiệm chế độ Đọc có thêm dạng điền từ vào câu (74c2acf); thi thử phần từ vựng có thêm câu ngữ cảnh (868b276).
+- Đề nghị chuyển cấp N5 → N4 khi đã học hết thẻ mới, ở màn "Hôm nay ôn", màn hết thẻ và tổng kết (108336a, 8d9f6a7).
+- Màn "Quay lại sau khi nghỉ" và gợi ý "Ôn 30 thẻ trước" khi có từ 60 thẻ đến hạn; mốc chuỗi 3/7/14/30/50/100/200/365 ngày (cdcd173).
+- "Luyện 10 câu phần yếu" trên phiếu điểm thi thử (cdcd173).
+- Đường đi hôm nay đánh dấu xong các trạm Kiểm tra nhanh, Luyện đọc, Luyện nghe, Ngữ pháp, Nói, Kaiwa theo ngày (3950a7c, 226eded).
+- Nhãn thiếu giọng tiếng Nhật ở các màn có phát âm, dẫn tới Cài đặt (676530a, e48ec08).
+- Trang chính sách riêng tư nêu thêm các dữ liệu lưu trên thiết bị: lỗi sai, từ đã lưu, kỷ lục luyện từ, mốc chuỗi, dấu kỹ năng trong ngày.
 
 ### Thay đổi
 - Giao diện trong app v3 (383fcd0): bầu trời đổi theo giờ (đêm thay cho chế độ tối), "đường đi hôm nay" trên trang chính, nút lún, màn ăn mừng (pháo hoa, trời sao, dấu triện) sau phiên ôn và trắc nghiệm, màu riêng cho từng kỹ năng, sơ đồ mẫu câu ngữ pháp, dấu 合格 ở kết quả thi thử.
 - Thanh bên (a4ba4f1):
   - Khối logo có chuỗi ngày học và XP hôm nay; số thẻ đến hạn ở mục Ôn tập (cả thanh đáy điện thoại); vòng tiến độ thẻ mới ở Hôm nay; nhóm "Hằng ngày" và "Kỹ năng".
   - Tab cấp N5/N4 dạng con dấu dùng chung cho Ngữ pháp, Đọc, Nghe, Nói, Kaiwa; đầu trang ghi "N5 · x/y bài".
+- Màn vào trắc nghiệm, màn "chưa đủ thẻ" và Luyện tập ngữ pháp làm lại theo v3; vệt mờ chuyển màu trên tranh thu gọn (b2933a7, 0104cd6, 6a268b7).
+- Phiếu điểm thi thử gọn hơn ở điện thoại (026b44e). Gợi ý chế độ Đọc của trắc nghiệm ghi đúng 3 dạng câu (83e82a4).
+- Cài đặt lưu tuần tự từng ô; tab cấp có ARIA và phím mũi tên; đếm ngược ngày thi theo ngày lịch; chế độ tập trung ẩn thanh bên; tổng kết trắc nghiệm hiện đủ câu sai.
+- Trang đăng nhập được lưu sẵn để mở khi mất mạng; đăng nhập báo lỗi mạng rõ ràng (2d6d7ba).
+- Thi thử, kaiwa, ghi âm/shadowing lấy người dùng từ phiên đang giữ trong app, nên vẫn lưu đúng khi mất mạng và token hết hạn (6d08063, d0d0b76).
+
+### Sửa
+- Mất mạng khi token hết hạn: chỉ vào chế độ offline khi còn phiên đang làm mới; đăng xuất offline xóa dữ liệu và cookie phiên (d0d0b76).
+- Thẻ đã gỡ khỏi nội dung không còn vào hàng ôn và không tính vào số thẻ đến hạn (de2991f, migration `20261214000001`; đã áp dev và prod).
+- Furigana tách đúng cụm, không xuống dòng giữa cụm; âm kanji ひと(つ); thẻ ngữ pháp trong phiên ôn không còn hiện "N1 là N2" mà hiện "A là B" (4a329c4, ac28f48).
+- Đường `/audio` không qua proxy, clip có Cache-Control 7 ngày (c82eebc).
+- Hộp thoại chỉ đóng khi bấm ra ngoài hộp; ước tính thời gian ôn kẹp 10–60 giây mỗi thẻ (4a329c4).
+- Hàng nút chấm điểm dính ở đáy trên điện thoại (d0d0b76).
+- Các e2e chập chờn: chờ dấu đăng nhập, chờ font trước khi đo khoảng cách nhãn (1492167, 5479427).
+
+### Bảo mật
+- Thẻ chưa published bị từ chối ở máy chủ khi gửi lượt ôn (de2991f).
+- Đăng ký trên production dùng project Supabase riêng với service role riêng; service role chưa kiểm bằng thao tác xóa tài khoản thật.
 
 ---
 

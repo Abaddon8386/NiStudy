@@ -1,8 +1,8 @@
 # Kế hoạch kiểm thử và chất lượng — Nihongo
 
-Trạng thái: Bản nháp — 08/12/2026
+Trạng thái: Bản nháp — 24/12/2026
 
-Phiên bản: 0.8
+Phiên bản: 0.9
 
 Tài liệu này là sản phẩm của giai đoạn 6 (Kiểm thử và chất lượng) của `docs/00-plan.md`.
 
@@ -415,6 +415,45 @@ CI #91 (chạy do push tag v0.10 trên commit đã xanh ở #89) đỏ ở `auth
 
 Thử không giữ: cho `a11y-size.spec.ts` chạy song song trong file. File chạy riêng 176 s → 83 s nhưng cả bộ không nhanh hơn (9,3 phút so với 8,7) vì máy đã bão hòa. Đã hoàn tác, không đáng thêm độ phức tạp. Con số 8,6 phút của file khi chạy cả bộ là do tranh tài nguyên; chạy riêng chỉ 2,9 phút.
 
+### 5.10 Spec e2e thêm sau 08/12/2026 và ca offline (24/12/2026)
+
+Spec thêm mới từ v0.10 tới 24/12/2026 (đối chiếu bằng `git diff --stat --diff-filter=A v0.10..HEAD -- tests/e2e`), mỗi spec một dòng về việc nó kiểm. Helper mới: `clips.ts`, `voices.ts`, `jp-wrap.ts`.
+
+| Spec | Kiểm gì |
+|---|---|
+| `review-start.spec.ts` | Màn "Hôm nay ôn" trước phiên: số thẻ, chia theo loại, thẻ mẫu không lộ đáp án; phiên khôi phục bỏ qua màn này; gợi ý "Ôn 30 thẻ trước" khi có từ 60 thẻ đến hạn |
+| `review-rating-mobile.spec.ts` | Hàng nút chấm điểm dính ở điện thoại |
+| `review-hints.spec.ts` | Gợi ý theo tầng khi ôn (nút, phím H, báo "Đã xem N gợi ý") |
+| `voice-choice.spec.ts`, `voice-cast.spec.ts` | Chọn giọng máy, kiểu giọng, giọng từng nhân vật; dàn giọng nhân vật dựng sẵn và dự phòng giọng máy |
+| `audio-cache.spec.ts` | Đường `/audio` không qua proxy, có Cache-Control cho clip |
+| `games.spec.ts` | Luyện từ: Ghép thẻ, Phản xạ (kỷ lục, Tạm dừng/Chơi tiếp, tự dừng khi tab ẩn) |
+| `mistakes.spec.ts` | Ôn lỗi sai: ghi câu sai, gỡ khi đúng 2 lần, hiện câu đã điền |
+| `saved.spec.ts` | Lưu từ: nút ★, trang `/da-luu`, câu ví dụ, bỏ lưu |
+| `lookup.spec.ts` | Bảng tra từ khi chạm furigana ở bài đọc và bài nghe: cách đọc, nghĩa, Hán Việt, "Từ có chữ này", câu ví dụ |
+| `stats.spec.ts` | Trang Thống kê: sẵn sàng theo cấp, lịch ôn, thẻ hay quên, lịch sử trắc nghiệm và thi thử |
+| `lessons.spec.ts` | Lộ trình theo bài: danh sách, chi tiết bài, "Luyện bài này" |
+| `level-up.spec.ts` | Đề nghị chuyển cấp khi hết thẻ mới |
+| `comeback.spec.ts` | Quay lại sau khi nghỉ |
+| `shell-nav-stats.spec.ts` | Thanh bên và thanh đáy hiện chuỗi ngày, XP, số thẻ đến hạn |
+
+Ca offline và token hết hạn:
+- Helper `expireSessionKeepingShell` (`tests/e2e/helpers.ts`): lưu HTML trang khi còn phiên, đặt cookie `expires_at` về quá khứ, cho `auth/v1/token` và `_rsc` lỗi mạng. Không dùng service worker thật.
+- `mock-test.spec.ts`: bài thi thử dở mở lại khi token hết hạn không làm mới được; không ghi khóa `:local` (0c507b0).
+- `kaiwa.spec.ts`: tiến độ kaiwa lưu theo USER_ID trong cùng điều kiện (0c507b0).
+- `speaking.spec.ts`: ghi âm/shadowing với token hết hạn không làm mới được (1380e86).
+- Các ca trên đỏ với code trước 6d08063 và xanh với code mới.
+- `offline.spec.ts`: trang `/dang-nhap` được precache, và đăng nhập báo lỗi mạng khi offline (2d6d7ba).
+
+Số liệu kiểm gần nhất:
+
+| Hạng mục | Kết quả |
+|---|---|
+| Unit | 782 |
+| E2E offline, speaking, auth-guard, auth (24/12/2026) | 81 đạt + 1 skip |
+| `auth.spec.ts` lặp 4 lần sau sửa chờ font (5479427) | 164 đạt + 4 skip |
+
+Chưa có ca e2e riêng cho ghi âm với service worker thật.
+
 ### 5.3 Đánh giá theo NFR
 
 | NFR | Ngưỡng | Kết quả | Kết luận |
@@ -536,3 +575,4 @@ Ghi kết quả bằng ngày, thiết bị, phiên bản hệ điều hành và 
 | 0.6 | 04/12/2026 | Thêm 5.6 độ phủ mã unit (`test:coverage`); 7.2 việc 9 xong |
 | 0.7 | 04/12/2026 | Thêm 5.7 sửa lỗi đổi tài khoản ở tab khác (AuthGuard, ReviewOutbox) |
 | 0.8 | 08/12/2026 | Thêm 5.8 (kiểm furigana `data:ruby-audit`, sửa cảnh báo CodeQL c22272b), 5.9 (hồi quy 08/12: unit 474, e2e 422 + 2 skip; sửa test chập chờn `auth-guard` (j) cb4ebf6; thử song song `a11y-size` đã hoàn tác); thêm lệnh vào 3.1 |
+| 0.9 | 24/12/2026 | Thêm 5.10: spec e2e thêm sau 08/12, ca offline và token hết hạn (`expireSessionKeepingShell`: thi thử, kaiwa, shadowing; precache `/dang-nhap`), số liệu 24/12 (782 unit; e2e liên quan 81 + 1 skip; `auth.spec` lặp 4 lần 164 + 4 skip) |
