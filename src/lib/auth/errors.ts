@@ -18,6 +18,7 @@ export const AUTH_MESSAGES = {
   passwordMismatch: "Hai mật khẩu chưa khớp.",
   rateLimit: "Bạn thao tác quá nhanh. Hãy thử lại sau ít phút.",
   generic: "Có lỗi xảy ra. Hãy thử lại.",
+  network: "Không kết nối được mạng. Hãy kiểm tra kết nối rồi thử lại.",
   invalidLogin: "Email hoặc mật khẩu không đúng.",
   resent: "Nếu email này đăng ký được, bạn sẽ nhận được email trong ít phút.",
   resetSent: "Nếu email này có tài khoản, bạn sẽ nhận được liên kết đặt lại mật khẩu trong ít phút.",

@@ -97,7 +97,7 @@ async function waitShell(page: Page) {
     const name = (await caches.keys()).find((k) => k.startsWith("serwist-precache"));
     if (!name) return false;
     const urls = (await (await caches.open(name)).keys()).map((r) => new URL(r.url).pathname);
-    return ["/", "/on-tap"].every((u) => urls.includes(u));
+    return ["/", "/on-tap", "/dang-nhap", "/gioi-thieu"].every((u) => urls.includes(u));
   });
   await page.reload();
   await page.waitForFunction(() => !!navigator.serviceWorker.controller);
@@ -249,9 +249,54 @@ test.describe("ôn tập khi mất mạng (FR-27, FR-28)", () => {
     await context.clearCookies();
     await goOffline(context, ctl, true);
     await page.goto("/on-tap");
-    await expect(page).toHaveURL(/\/(dang-nhap|gioi-thieu)$/, { timeout: 30_000 });
+    await expect(page).toHaveURL(/\/dang-nhap$/, { timeout: 30_000 });
     await expect(page.locator("header p[aria-live]")).toHaveCount(0);
     await expect.poll(() => readLocal(page, mark)).toBeNull();
+  });
+
+  test("offline, không phiên: trang app về /dang-nhap có form, không tải lại lặp; mở / thì tới /gioi-thieu", async ({
+    page,
+    context,
+  }) => {
+    test.setTimeout(120_000);
+    const { ctl } = await startReview(page, dueQueue(2));
+    await waitShell(page);
+    await context.clearCookies();
+    await page.route("**/auth/v1/**", (route) => (ctl.offline ? route.abort("internetdisconnected") : route.fallback()));
+    await goOffline(context, ctl, true);
+
+    let navs = 0;
+    page.on("framenavigated", (f) => {
+      if (f === page.mainFrame()) navs++;
+    });
+    await page.goto("/cai-dat");
+    await expect(page).toHaveURL(/\/dang-nhap$/, { timeout: 30_000 });
+    await expect(page.getByRole("button", { name: "Đăng nhập" })).toBeVisible();
+    await expect(page.getByLabel("Email")).toBeVisible();
+    // Ổn định: URL không đổi và không có thêm điều hướng nào (không vòng lặp tải lại).
+    const settled = navs;
+    await page.waitForTimeout(2000);
+    await expect(page).toHaveURL(/\/dang-nhap$/);
+    expect(navs).toBe(settled);
+
+    // Khách mở "/" khi offline vẫn tới trang giới thiệu.
+    await page.goto("/");
+    await expect(page).toHaveURL(/\/gioi-thieu$/, { timeout: 30_000 });
+  });
+
+  test("offline, bấm Đăng nhập: báo lỗi mạng, không báo sai mật khẩu", async ({ page, context }) => {
+    test.setTimeout(120_000);
+    const { ctl } = await startReview(page, dueQueue(2));
+    await waitShell(page);
+    await context.clearCookies();
+    await page.route("**/auth/v1/**", (route) => (ctl.offline ? route.abort("internetdisconnected") : route.fallback()));
+    await goOffline(context, ctl, true);
+    await page.goto("/dang-nhap");
+    await page.getByLabel("Email").fill("hoc@example.test");
+    await page.getByLabel("Mật khẩu", { exact: true }).fill("matkhau-hop-le");
+    await page.getByRole("button", { name: "Đăng nhập" }).click();
+    await expect(page.getByText("Không kết nối được mạng. Hãy kiểm tra kết nối rồi thử lại.")).toBeVisible({ timeout: 15_000 });
+    await expect(page.getByText("Email hoặc mật khẩu không đúng.")).toHaveCount(0);
   });
 
   test("offline khi token hết hạn: Đăng xuất xóa phiên trên máy, mở lại offline không vào được app", async ({ page, context }) => {
@@ -273,13 +318,13 @@ test.describe("ôn tập khi mất mạng (FR-27, FR-28)", () => {
     await goOffline(context, ctl, true);
 
     await signOut.click();
-    await expect(page).toHaveURL(/\/(dang-nhap|gioi-thieu)$/, { timeout: 60_000 });
+    await expect(page).toHaveURL(/\/dang-nhap$/, { timeout: 60_000 });
     expect((await context.cookies()).filter((c) => /auth-token(\.\d+)?$/.test(c.name))).toEqual([]);
     await expect.poll(() => readLocal(page, `nihongo:onboarded:${USER_A}`)).toBeNull();
 
     // Mở lại app khi vẫn offline: không vào được phiên ôn.
     await page.goto("/on-tap");
-    await expect(page).toHaveURL(/\/(dang-nhap|gioi-thieu)$/, { timeout: 30_000 });
+    await expect(page).toHaveURL(/\/dang-nhap$/, { timeout: 30_000 });
     await expect(page.locator("header p[aria-live]")).toHaveCount(0);
     await expect(page.getByRole("button", { name: /Lật thẻ|Bắt đầu ôn/ })).toHaveCount(0);
   });

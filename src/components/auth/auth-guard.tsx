@@ -145,10 +145,10 @@ export function AuthGuard({ children }: { children: React.ReactNode }) {
         // Không có phiên: dấu Khởi đầu còn sót (đăng xuất offline, phiên bị thu hồi khi app đóng, cookie hết hạn)
         // không được mở đường offline cho người sau.
         if (sole) clearOnboardedMark(sole);
-        // Khách mới vào trang chính thì xem trang giới thiệu; các trang app khác về đăng nhập. Offline thì về
-        // /gioi-thieu (đã precache): /dang-nhap chưa precache nên service worker trả vỏ "/" tại URL đó, guard lại
-        // chuyển sang chính nó và tải lại lặp mãi.
-        router.replace(pathnameRef.current === "/" || !navigator.onLine ? "/gioi-thieu" : "/dang-nhap");
+        // Khách mới vào trang chính thì xem trang giới thiệu; các trang app khác về đăng nhập, online hay offline.
+        // Cả /gioi-thieu và /dang-nhap đều được precache: nếu không, offline service worker trả vỏ "/" tại URL đó,
+        // guard lại chuyển sang chính nó và tải lại lặp mãi.
+        router.replace(pathnameRef.current === "/" ? "/gioi-thieu" : "/dang-nhap");
         return;
       }
       const userId = data.session.user.id;

@@ -16,6 +16,8 @@ export const { dynamic, dynamicParams, revalidate, generateStaticParams, GET } =
     // Chỉ HTML trang giới thiệu (khách chưa đăng nhập mở "/" khi offline được đưa tới đây);
     // ảnh/clip trong /media không precache (ADR-0004).
     { url: "/gioi-thieu", revision },
+    // HTML tĩnh của form đăng nhập (không dữ liệu người dùng): offline mà không có phiên thì guard đưa về đây.
+    { url: "/dang-nhap", revision },
     { url: "/khoi-dau", revision },
     { url: "/cai-dat", revision },
     { url: "/on-tap", revision }, // vỏ tĩnh của phiên ôn: mở lại offline để tiếp tục phiên đã lưu (FR-28)

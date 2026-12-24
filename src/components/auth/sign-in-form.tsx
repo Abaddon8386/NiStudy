@@ -12,6 +12,7 @@ import { Notice } from "@/ui/Notice";
 import { PasswordField } from "@/ui/PasswordField";
 import { TextField } from "@/ui/TextField";
 import { googleErrorMessage } from "@/lib/auth/google";
+import { isNetworkSessionError } from "./offline-user";
 import { DevLoginButton } from "./dev-login-button";
 import { GoogleSignIn } from "./google-button";
 import { AuthLink, SourceLink } from "./ui";
@@ -44,6 +45,12 @@ export function SignInForm() {
       const { error: err } = await (await loadClient()).auth.signInWithPassword({ email, password });
       if (!err) {
         router.replace("/");
+        return;
+      }
+      // Không tới được máy chủ (mất mạng): nói rõ, không báo sai mật khẩu.
+      if (isNetworkSessionError(err) || !navigator.onLine) {
+        setError(AUTH_MESSAGES.network);
+        setPending(false);
         return;
       }
       // Mọi lỗi xác thực (gồm email chưa xác nhận) dùng cùng một câu (FR-02).
