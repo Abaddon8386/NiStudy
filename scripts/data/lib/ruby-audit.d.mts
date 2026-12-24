@@ -6,3 +6,4 @@ export function variants(r: string): Set<string>;
 export function addPair(dict: Map<string, Set<string>>, keb: string, reb: string): void;
 export function buildTable(): RubyCtx["table"];
 export function checkRuby(str: string, ctx: RubyCtx): RubyFinding[];
+export function collectVocabExampleRuby(dir: string): Array<{ file: string; line: number; path: string; text: string }>;

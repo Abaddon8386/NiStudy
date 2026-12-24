@@ -1,6 +1,9 @@
 // Dò cách đọc furigana có thể sai (cú pháp `漢字[かな]`). Hàm thuần; chỉ buildDictionary/buildKanjiMap đọc dữ liệu đã parse.
 // Kết quả: ok | A (gần chắc sai) | B (số đếm / mơ hồ, cần người xem) | C (không tra được).
 import { decode } from './xml.mjs';
+import { existsSync, readdirSync } from 'node:fs';
+import { join } from 'node:path';
+import { readCsvObjects } from './csv.mjs';
 
 const KANJI_RUN = /[\p{Script=Han}々〆ヶ]+$/u;
 const KANJI = /[\p{Script=Han}々〆ヶ]/u;
@@ -252,5 +255,18 @@ export function collectRubyStrings(value, path = '', out = []) {
     if (/[\p{Script=Han}々]\[[^\]]+\]/u.test(value)) out.push({ path, text: value });
   } else if (Array.isArray(value)) value.forEach((v, i) => collectRubyStrings(v, `${path}[${i}]`, out));
   else if (value && typeof value === 'object') for (const [k, v] of Object.entries(value)) collectRubyStrings(v, path ? `${path}.${k}` : k, out);
+  return out;
+}
+
+/** Chuỗi ruby trong data/vi/vocab-examples/<level>.csv (cột example_ruby). Dùng lại readCsvObjects. Trả [{ file, line, path, text }]; path = card_id. */
+export function collectVocabExampleRuby(dir) {
+  const out = [];
+  if (!dir || !existsSync(dir)) return out;
+  for (const f of readdirSync(dir).filter((x) => x.endsWith('.csv')).sort()) {
+    readCsvObjects(join(dir, f)).forEach((r, i) => {
+      const text = r.example_ruby ?? '';
+      if (/[\p{Script=Han}々]\[[^\]]+\]/u.test(text)) out.push({ file: `vocab-examples/${f}`, line: i + 2, path: r.card_id, text });
+    });
+  }
   return out;
 }

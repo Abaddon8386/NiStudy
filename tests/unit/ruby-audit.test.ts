@@ -1,8 +1,12 @@
+import { mkdtempSync, rmSync, writeFileSync } from "node:fs";
+import { tmpdir } from "node:os";
+import { join } from "node:path";
 import { describe, expect, it } from "vitest";
 import {
   addPair,
   buildTable,
   checkRuby,
+  collectVocabExampleRuby,
   tokenizeRuby,
   variants,
 } from "../../scripts/data/lib/ruby-audit.mjs";
@@ -40,5 +44,24 @@ describe("ruby-audit", () => {
   it("số đếm chữ kanji theo bảng", () => {
     expect(status("何[なん]階[かい]")).toContain("A");
     expect(status("三階[さんがい]")).toEqual(["ok"]);
+  });
+});
+
+describe("collectVocabExampleRuby", () => {
+  it("đọc cột example_ruby của CSV, bỏ dòng không có ruby, ghi dòng và card_id", () => {
+    const dir = mkdtempSync(join(tmpdir(), "vex-"));
+    writeFileSync(
+      join(dir, "n5.csv"),
+      'card_id,example_ruby,example_vi,ghi_chu,nguoi_bien_soan,trang_thai\nvocab:1,"今日[きょう]は 雨[あめ]です。, ok",Hôm nay mưa.,,,duyet\nvocab:2,ありがとう。,Cảm ơn.,,,duyet\n',
+    );
+    writeFileSync(join(dir, "ghi-chu.txt"), "bỏ qua");
+    const got = collectVocabExampleRuby(dir);
+    expect(got).toEqual([
+      { file: "vocab-examples/n5.csv", line: 2, path: "vocab:1", text: "今日[きょう]は 雨[あめ]です。, ok" },
+    ]);
+    rmSync(dir, { recursive: true });
+  });
+  it("thư mục không tồn tại thì trả rỗng", () => {
+    expect(collectVocabExampleRuby("/khong/co/thu/muc")).toEqual([]);
   });
 });

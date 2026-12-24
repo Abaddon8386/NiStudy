@@ -6,7 +6,7 @@ import { fileURLToPath } from 'node:url';
 import { homedir } from 'node:os';
 import { parseKanjidic } from './lib/xml.mjs';
 import { readCsvObjects } from './lib/csv.mjs';
-import { addPair, buildDictionary, buildKanjiMap, buildTable, checkRuby, collectRubyStrings, parseJmdictLean } from './lib/ruby-audit.mjs';
+import { addPair, buildDictionary, buildKanjiMap, buildTable, checkRuby, collectRubyStrings, collectVocabExampleRuby, parseJmdictLean } from './lib/ruby-audit.mjs';
 
 const root = resolve(dirname(fileURLToPath(import.meta.url)), '..', '..');
 const args = process.argv.slice(2);
@@ -31,25 +31,29 @@ for (const area of ['reading', 'listening', 'kaiwa', 'grammar']) {
   }
 }
 
+const csvItems = collectVocabExampleRuby(join(root, 'data', 'vi', 'vocab-examples'));
+const csvFiles = new Set(csvItems.map((x) => x.file)).size;
 const groups = new Map(); // key -> { status, base, rt, valid, reason, count, locs[] }
 let strings = 0, total = 0;
 const occ = { ok: 0, A: 0, B: 0, C: 0 };
+const scan = (rel, path, text) => {
+  strings++;
+  for (const r of checkRuby(text.normalize('NFC'), ctx)) {
+    total += r.segs;
+    occ[r.status] += r.segs;
+    if (r.status === 'ok') continue;
+    const key = `${r.status}|${r.base}|${r.rt}|${r.after.slice(0, 2)}`;
+    if (!groups.has(key)) groups.set(key, { ...r, count: 0, locs: [] });
+    const g = groups.get(key);
+    g.count++;
+    g.locs.push({ file: rel, path, text });
+  }
+};
 for (const f of files) {
   const data = JSON.parse(readFileSync(f.full, 'utf8').replace(/^﻿/, ''));
-  for (const { path, text } of collectRubyStrings(data)) {
-    strings++;
-    for (const r of checkRuby(text.normalize('NFC'), ctx)) {
-      total += r.segs;
-      occ[r.status] += r.segs;
-      if (r.status === 'ok') continue;
-      const key = `${r.status}|${r.base}|${r.rt}|${r.after.slice(0, 2)}`;
-      if (!groups.has(key)) groups.set(key, { ...r, count: 0, locs: [] });
-      const g = groups.get(key);
-      g.count++;
-      g.locs.push({ file: f.rel, path, text });
-    }
-  }
+  for (const { path, text } of collectRubyStrings(data)) scan(f.rel, path, text);
 }
+for (const c of csvItems) scan(`${c.file}:${c.line}`, c.path, c.text);
 
 const by = (s) => [...groups.values()].filter((g) => g.status === s).sort((a, b) => b.count - a.count || a.base.localeCompare(b.base));
 const L = [];
@@ -62,7 +66,7 @@ const section = (title, list, limit) => {
   }
   L.push('');
 };
-L.push('# Dò furigana (ruby-audit)', '', `File JSON: ${files.length}; chuỗi ruby: ${strings}; cụm kiểm: ${total}; ok ${occ.ok}; A ${occ.A}; B ${occ.B}; C ${occ.C} (số lần xuất hiện).`, '');
+L.push('# Dò furigana (ruby-audit)', '', `File JSON: ${files.length}; file CSV ví dụ: ${csvFiles}; chuỗi ruby: ${strings}; cụm kiểm: ${total}; ok ${occ.ok}; A ${occ.A}; B ${occ.B}; C ${occ.C} (số lần xuất hiện).`, '');
 section('A: gần chắc sai', by('A'), 99);
 section('B: số đếm / cần người xem', by('B'), 3);
 section('C: không tra được', by('C'), 2);
