@@ -607,7 +607,7 @@ export function QuizSession() {
           })}
         </div>
 
-        <p aria-live="assertive" data-testid="answer-feedback" className="min-h-7 text-[20px] font-bold">
+        <p aria-live="polite" data-testid="answer-feedback" className="min-h-7 text-[20px] font-bold">
           {answered ? (
             correct ? (
               <span className="text-good">

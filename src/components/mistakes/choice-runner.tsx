@@ -170,7 +170,7 @@ export function ChoiceRunner<T>({
         })}
       </div>
 
-      <div aria-live="assertive" data-testid="choice-feedback" className="min-h-7 text-[20px] font-bold">
+      <div aria-live="polite" data-testid="choice-feedback" className="min-h-7 text-[20px] font-bold">
         {answered ? (
           right ? (
             <p className="text-good">

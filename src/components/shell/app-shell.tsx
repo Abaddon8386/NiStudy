@@ -109,7 +109,7 @@ function NewRing({ done, goal, fraction }: { done: number; goal: number; fractio
   const r = 8;
   const c = 2 * Math.PI * r;
   return (
-    <span aria-hidden="true" data-testid="new-ring" className="ml-auto inline-flex items-center gap-1 text-[14px] leading-none font-bold tabular-nums">
+    <span aria-hidden="true" title={`Thẻ mới hôm nay: ${done}/${goal}`} data-testid="new-ring" className="ml-auto inline-flex items-center gap-1 text-[14px] leading-none font-bold tabular-nums">
       <svg viewBox="0 0 22 22" width="20" height="20" focusable="false" className="-rotate-90">
         <circle cx="11" cy="11" r={r} fill="none" stroke="currentColor" strokeOpacity="0.28" strokeWidth="3.5" />
         <circle

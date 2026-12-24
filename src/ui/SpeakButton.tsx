@@ -1,7 +1,7 @@
 "use client";
 
 import { useEffect, useRef, useState } from "react";
-import { playClip, speak, useJapaneseVoice } from "@/lib/speech";
+import { playClip, speak, stopSpeaking, useJapaneseVoice } from "@/lib/speech";
 
 /**
  * Nút tròn biểu tượng loa phát `text` bằng giọng tiếng Nhật của thiết bị (FR-C1).
@@ -45,8 +45,15 @@ export function SpeakButton({
     <button
       type="button"
       aria-label={`Phát âm: ${label ?? text}`}
+      aria-pressed={playing}
       data-playing={playing ? "true" : "false"}
       onClick={() => {
+        // Bấm lại khi đang phát: dừng (stopSpeaking kết thúc cả lượt giọng máy lẫn file), không phát lại.
+        if (playing) {
+          stopSpeaking();
+          if (alive.current) setPlaying(false);
+          return;
+        }
         // speak() báo kết thúc lượt trước (có thể là chính nút này) ngay trong lời gọi, nên bật sau cùng,
         // và chỉ khi lượt mới chưa kết thúc đồng bộ (không có giọng/lỗi).
         let ended = false;

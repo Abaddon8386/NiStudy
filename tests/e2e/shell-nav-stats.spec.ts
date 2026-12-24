@@ -40,6 +40,7 @@ test.describe("thanh bên: số liệu từ get_dashboard (1280px)", () => {
     const review = nav.getByRole("link", { name: "Ôn tập" });
     await expect(review).toHaveAccessibleDescription("12 thẻ đến hạn hôm nay");
     await expect(nav.getByTestId("new-ring")).toHaveText("3/10");
+    await expect(nav.getByTestId("new-ring")).toHaveAttribute("title", "Thẻ mới hôm nay: 3/10");
     await expect(nav.getByRole("link", { name: "Hôm nay" })).toContainText("thẻ mới");
     await expect(nav.getByRole("link", { name: "Hôm nay" })).toHaveAccessibleDescription("Đã học 3 trên 10 thẻ mới hôm nay");
     // Tên truy cập của liên kết không bị số làm đổi.

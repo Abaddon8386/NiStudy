@@ -89,7 +89,7 @@ async function answer(page: Page, wrong: boolean) {
   if (wrong) {
     await expect(fb).toContainText("Sai");
     await expect(fb).toContainText(right);
-    await expect(fb).toHaveAttribute("aria-live", "assertive");
+    await expect(fb).toHaveAttribute("aria-live", "polite");
   } else {
     await expect(fb).toContainText("Đúng");
   }

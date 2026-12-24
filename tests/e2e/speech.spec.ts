@@ -106,7 +106,7 @@ test.describe("phát âm tiếng Nhật (FR-C1, FR-C2)", () => {
     await btn.click();
     expect(await spoken(page)).toEqual(["ja-JP|がくせい"]);
     await expect(btn).toHaveAttribute("data-playing", "false"); // onend đã báo
-    await expect(btn).not.toHaveAttribute("aria-pressed", /.*/); // không phải nút bật tắt
+    await expect(btn).toHaveAttribute("aria-pressed", "false");
     await axe(page);
   });
 
@@ -178,10 +178,16 @@ test.describe("phát âm tiếng Nhật (FR-C1, FR-C2)", () => {
     await expect(reading).toHaveAttribute("data-playing", "false");
     expect(await cancels()).toBe(before + 2);
 
-    // Bấm lại cùng nút khi đang phát: phát lại, nút vẫn ở trạng thái đang phát.
+    await expect(other).toHaveAttribute("aria-pressed", "true");
+    await expect(reading).toHaveAttribute("aria-pressed", "false");
+
+    // Bấm lại cùng nút khi đang phát: dừng (hủy giọng), không phát lại.
+    const beforeStop = await cancels();
     await other.click();
-    await expect(other).toHaveAttribute("data-playing", "true");
-    expect(await spoken(page)).toHaveLength(3);
+    await expect(other).toHaveAttribute("data-playing", "false");
+    await expect(other).toHaveAttribute("aria-pressed", "false");
+    expect(await cancels()).toBeGreaterThan(beforeStop);
+    expect(await spoken(page)).toHaveLength(2);
   });
 
   test("giọng xuất hiện muộn (voiceschanged sau khi render): nút hiện ra", async ({ page }) => {
