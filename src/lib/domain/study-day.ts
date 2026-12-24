@@ -74,3 +74,12 @@ export function dayEnd(now: Date, timeZone: string): Date {
   utc = wall - offsetMs(new Date(utc), timeZone);
   return new Date(utc);
 }
+
+const MIN_WAIT_MS = 1000;
+const MAX_WAIT_MS = 24 * 60 * 60 * 1000;
+
+/** Số ms chờ tới khi ngày học đổi (dayEnd) cộng `bufferMs`, kẹp trong [1 giây, 24 giờ]. */
+export function msUntilDayEnd(now: Date, timeZone: string, bufferMs = 5000): number {
+  const wait = dayEnd(now, timeZone).getTime() - now.getTime() + bufferMs;
+  return Math.min(MAX_WAIT_MS, Math.max(MIN_WAIT_MS, wait));
+}

@@ -8,6 +8,8 @@ import { SkyScene, skyBase } from "@/components/sky/SkyScene";
 import { phaseIsDark } from "@/components/sky/day-phase";
 import { useDayPhase } from "@/components/sky/use-day-phase";
 import { useLive } from "@/components/sky/use-live";
+import { msUntilDayEnd } from "@/lib/domain/study-day";
+import { deviceTimeZone } from "@/lib/learning/api";
 import { loadDashboard } from "@/lib/learning/dashboard";
 import { usePendingCount } from "@/lib/learning/outbox";
 import {
@@ -431,6 +433,12 @@ export function Dashboard() {
     document.addEventListener("visibilitychange", onVisible);
     return () => document.removeEventListener("visibilitychange", onVisible);
   }, [retry]);
+
+  // Tab mở xuyên qua ranh giới ngày học (04:00): hẹn giờ tải lại; hẹn lại mỗi khi reloadKey đổi.
+  useEffect(() => {
+    const t = setTimeout(retry, msUntilDayEnd(new Date(), deviceTimeZone()));
+    return () => clearTimeout(t);
+  }, [retry, reloadKey]);
 
   // Chỉ tải khi hàng chờ rỗng; hàng chờ về rỗng cũng kích hoạt tải lại.
   useEffect(() => {

@@ -183,6 +183,25 @@ test.describe("trang chính", () => {
     await expect(page.getByRole("heading", { level: 1 })).toHaveAccessibleName("Hôm nay: 20 thẻ, khoảng 7 phút");
   });
 
+  test.describe("qua ranh giới ngày học", () => {
+    test.use({ timezoneId: "Asia/Ho_Chi_Minh" });
+
+    test("tab mở xuyên 04:00 tự gọi lại get_dashboard", async ({ page }) => {
+      await page.clock.install({ time: new Date("2026-12-20T03:59:50+07:00") });
+      let calls = 0;
+      await mockLoggedInBackend(page);
+      await page.route("**/rest/v1/rpc/get_dashboard", (route) => {
+        calls++;
+        return route.fulfill({ json: base });
+      });
+      await loginAndWaitHome(page);
+      await expect(page.getByRole("heading", { level: 1 })).toHaveAccessibleName(/Hôm nay/);
+      const before = calls;
+      await page.clock.fastForward(20_000); // qua 04:00 + đệm 5 giây
+      await expect.poll(() => calls).toBeGreaterThan(before);
+    });
+  });
+
   const states = [
     ["thường", { ...base, exam_date: calendarOffset(30) }],
     ["đã xong", { ...base, due_count: 0, new_done_today: 10 }],

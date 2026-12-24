@@ -1,5 +1,5 @@
 import { describe, expect, it } from "vitest";
-import { dayEnd, studyDate } from "./study-day";
+import { dayEnd, msUntilDayEnd, studyDate } from "./study-day";
 
 const HCM = "Asia/Ho_Chi_Minh"; // UTC+7, không đổi giờ
 const NY = "America/New_York";
@@ -80,5 +80,25 @@ describe("dayEnd", () => {
     const end = dayEnd(now, NY);
     expect(studyDate(new Date(end.getTime() - 1), NY)).toBe(studyDate(now, NY));
     expect(studyDate(end, NY)).not.toBe(studyDate(now, NY));
+  });
+});
+
+describe("msUntilDayEnd", () => {
+  it("tính tới 04:00 kế tiếp cộng đệm 5 giây", () => {
+    expect(msUntilDayEnd(hcm("2026-11-19T03:59:50"), HCM)).toBe(10_000 + 5000);
+    expect(msUntilDayEnd(hcm("2026-11-19T10:00:00"), HCM)).toBe(18 * 3_600_000 + 5000);
+  });
+
+  it("múi giờ lệch nửa giờ (Asia/Kolkata, UTC+5:30)", () => {
+    // 03:30 IST = 22:00Z ngày trước; 04:00 IST sau 30 phút.
+    expect(msUntilDayEnd(new Date("2026-11-18T22:00:00Z"), "Asia/Kolkata")).toBe(30 * 60_000 + 5000);
+  });
+
+  it("qua đổi giờ mùa thu New York: ngày 25 giờ vẫn ≤ 24 giờ nhờ kẹp", () => {
+    expect(msUntilDayEnd(new Date("2026-10-31T08:00:00Z"), NY)).toBe(24 * 3_600_000);
+  });
+
+  it("kẹp tối thiểu 1 giây", () => {
+    expect(msUntilDayEnd(hcm("2026-11-19T03:59:59.999"), HCM, -10_000)).toBe(1000);
   });
 });
