@@ -299,6 +299,31 @@ test.describe("ôn tập khi mất mạng (FR-27, FR-28)", () => {
     await expect(page.getByText("Email hoặc mật khẩu không đúng.")).toHaveCount(0);
   });
 
+  test("online, máy chủ Auth trả 503: báo máy chủ bận, không báo mạng hay sai mật khẩu", async ({ page }) => {
+    await page.route("**/auth/v1/token**", (route) =>
+      route.fulfill({ status: 503, contentType: "application/json", body: JSON.stringify({ message: "upstream" }) }),
+    );
+    await page.goto("/dang-nhap");
+    await page.getByLabel("Email").fill("hoc@example.test");
+    await page.getByLabel("Mật khẩu", { exact: true }).fill("matkhau-hop-le");
+    await page.getByRole("button", { name: "Đăng nhập" }).click();
+    await expect(page.getByText("Máy chủ đang bận. Hãy thử lại sau ít phút.")).toBeVisible({ timeout: 15_000 });
+    await expect(page.getByText("Không kết nối được mạng.")).toHaveCount(0);
+    await expect(page.getByText("Email hoặc mật khẩu không đúng.")).toHaveCount(0);
+  });
+
+  test("chunk Supabase không tải được khi bấm Đăng nhập: báo lỗi mạng, không báo 'Có lỗi xảy ra'", async ({ page }) => {
+    await page.goto("/dang-nhap");
+    await expect(page.getByRole("button", { name: "Đăng nhập" })).toBeVisible();
+    // Từ đây mọi chunk JS chưa nạp đều thất bại (như offline mà cache thiếu chunk).
+    await page.route("**/_next/static/chunks/**", (route) => route.abort("failed"));
+    await page.getByLabel("Email").fill("hoc@example.test");
+    await page.getByLabel("Mật khẩu", { exact: true }).fill("matkhau-hop-le");
+    await page.getByRole("button", { name: "Đăng nhập" }).click();
+    await expect(page.getByText("Không kết nối được mạng. Hãy kiểm tra kết nối rồi thử lại.")).toBeVisible({ timeout: 15_000 });
+    await expect(page.getByText("Có lỗi xảy ra. Hãy thử lại.")).toHaveCount(0);
+  });
+
   test("offline khi token hết hạn: Đăng xuất xóa phiên trên máy, mở lại offline không vào được app", async ({ page, context }) => {
     test.setTimeout(150_000);
     const { ctl } = await startReview(page, dueQueue(2));

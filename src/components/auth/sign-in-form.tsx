@@ -3,7 +3,7 @@
 import Link from "next/link";
 import { useRouter, useSearchParams } from "next/navigation";
 import { useState } from "react";
-import { AUTH_MESSAGES, classifyAuthError } from "@/lib/auth/errors";
+import { AUTH_MESSAGES, classifySignInFailure, isChunkLoadFailure } from "@/lib/auth/errors";
 import { setPendingEmail } from "@/lib/auth/pending-email";
 import { loadClient, warmClient } from "@/lib/supabase/lazy";
 import { emailProblem, PASSWORD_REQUIRED_MESSAGE } from "@/lib/auth/validate";
@@ -12,7 +12,6 @@ import { Notice } from "@/ui/Notice";
 import { PasswordField } from "@/ui/PasswordField";
 import { TextField } from "@/ui/TextField";
 import { googleErrorMessage } from "@/lib/auth/google";
-import { isNetworkSessionError } from "./offline-user";
 import { DevLoginButton } from "./dev-login-button";
 import { GoogleSignIn } from "./google-button";
 import { AuthLink, SourceLink } from "./ui";
@@ -47,17 +46,19 @@ export function SignInForm() {
         router.replace("/");
         return;
       }
-      // Không tới được máy chủ (mất mạng): nói rõ, không báo sai mật khẩu.
-      if (isNetworkSessionError(err) || !navigator.onLine) {
-        setError(AUTH_MESSAGES.network);
+      // Mất mạng, máy chủ Auth lỗi, hay sai thông tin: mỗi trường hợp một câu đúng nguyên nhân.
+      const kind = classifySignInFailure(err, navigator.onLine);
+      if (kind === "network" || kind === "server") {
+        setError(kind === "network" ? AUTH_MESSAGES.network : AUTH_MESSAGES.server);
         setPending(false);
         return;
       }
       // Mọi lỗi xác thực (gồm email chưa xác nhận) dùng cùng một câu (FR-02).
       setPendingEmail(email);
-      setError(classifyAuthError(err) === "rate_limit" ? AUTH_MESSAGES.rateLimit : AUTH_MESSAGES.invalidLogin);
-    } catch {
-      setError(AUTH_MESSAGES.generic);
+      setError(kind === "rate_limit" ? AUTH_MESSAGES.rateLimit : AUTH_MESSAGES.invalidLogin);
+    } catch (e) {
+      // Offline mà chunk Supabase chưa có trong cache: `loadClient()` ném lỗi tải, đây là lỗi mạng.
+      setError(!navigator.onLine || isChunkLoadFailure(e) ? AUTH_MESSAGES.network : AUTH_MESSAGES.generic);
     }
     setPending(false);
   }
