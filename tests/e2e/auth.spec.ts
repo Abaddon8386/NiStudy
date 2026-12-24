@@ -312,6 +312,12 @@ test("đăng nhập: khoảng nhãn-ô của Email và Mật khẩu bằng nhau 
   const email = page.getByLabel("Email");
   const pw = page.getByLabel("Mật khẩu", { exact: true });
   await expect(pw).toBeVisible();
+  // Đo khi font đã nạp và hiệu ứng trồi đã xong: nếu không, hai ô đo ở hai thời điểm khác nhau có thể lệch vài px.
+  await page.evaluate(async () => {
+    await document.fonts.ready;
+    const finite = document.getAnimations().filter((a) => a.effect?.getComputedTiming().endTime !== Infinity);
+    await Promise.all(finite.map((a) => a.finished.catch(() => undefined)));
+  });
   const gap = async (input: ReturnType<Page["locator"]>, name: string) => {
     const label = page.getByText(name, { exact: true }).first();
     const l = (await label.boundingBox())!;
