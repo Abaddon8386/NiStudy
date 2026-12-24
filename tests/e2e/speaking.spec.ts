@@ -1,6 +1,6 @@
 import AxeBuilder from "@axe-core/playwright";
 import { expect, test, type Page } from "@playwright/test";
-import { loginAndWaitHome, mockLoggedInBackend } from "./helpers";
+import { expireSessionKeepingShell, loginAndWaitHome, mockLoggedInBackend } from "./helpers";
 import { fakeAudio, playedClips, routeManifest } from "./clips";
 
 const USER_ID = "00000000-0000-4000-8000-000000000001";
@@ -336,6 +336,33 @@ test("ghi, dừng, nghe lại, so sánh; còn sau khi tải lại; xóa bản gh
   await page.getByRole("button", { name: "Xóa bản ghi" }).click();
   await expect(page.getByRole("button", { name: "Nghe lại" })).toHaveCount(0);
   expect(await recCount(page)).toBe(0);
+});
+
+test("token hết hạn và không làm mới được: bản ghi và dấu đã luyện gắn userId từ AuthGuard, còn sau khi tải lại", async ({ page }) => {
+  test.setTimeout(120_000);
+  await fakeSpeech(page);
+  await fakeMedia(page);
+  await mockSpeaking(page);
+  await loginAndWaitHome(page);
+  await expireSessionKeepingShell(page, ["/noi", "/noi/nghe-n5-a"]);
+
+  await page.goto("/noi/nghe-n5-a");
+  await expect(page.getByTestId("line-meta")).toContainText("Câu 1/3", { timeout: 30_000 });
+  await expect(page).toHaveURL(/\/noi\/nghe-n5-a$/);
+  await record(page);
+
+  // Bản ghi nằm dưới đúng USER_ID (trước đây getSession trả null nên không lưu được).
+  await expect.poll(() => recCount(page)).toBe(1);
+  await expect(page.getByRole("button", { name: "Đã luyện câu này" })).toBeVisible();
+  const practiced = await page.evaluate(() => Object.keys(localStorage).filter((k) => k.startsWith("nihongo:noi-practiced:")));
+  expect(practiced).toEqual([`nihongo:noi-practiced:${USER_ID}:nghe-n5-a`]);
+
+  // Tải lại (vẫn hết hạn): bản ghi và dấu đã luyện hiện lại.
+  await page.reload();
+  await expect(page.getByTestId("line-meta")).toContainText("Câu 1/3", { timeout: 30_000 });
+  await expect(page.getByRole("button", { name: "Nghe lại" })).toBeVisible();
+  await expect(page.getByRole("button", { name: "Câu 1, đã luyện" })).toBeVisible();
+  expect(await recCount(page)).toBe(1);
 });
 
 test("tự dừng ở 20 giây và lưu bản ghi", async ({ page }) => {
