@@ -101,12 +101,17 @@ function TappableSentence({
     setFlipped(false);
   }
   const showVi = global !== flipped;
+  // Đang kéo chọn chữ (để chép) thì không đổi trạng thái.
+  const toggle = () => {
+    if (window.getSelection()?.toString()) return;
+    setFlipped((v) => !v);
+  };
   return (
     <div>
       <div className="flex flex-wrap items-center gap-x-1">
         <div
           data-testid="sentence"
-          onClick={() => setFlipped((v) => !v)}
+          onClick={toggle}
           className="min-h-11 min-w-0 max-w-full cursor-pointer rounded-xl px-1 text-left hover:bg-paper/60"
         >
           <span className="block text-[22px] leading-[2.1] [overflow-wrap:anywhere]">
@@ -127,7 +132,7 @@ function TappableSentence({
         </div>
       </div>
       {showVi ? (
-        <p onClick={() => setFlipped((v) => !v)} className="cursor-pointer px-1 pb-1 text-base text-ink-2">
+        <p data-testid="sentence-vi" onClick={toggle} className="cursor-pointer px-1 pb-1 text-base text-ink-2">
           {s.vi}
         </p>
       ) : null}

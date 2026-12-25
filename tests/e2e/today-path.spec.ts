@@ -162,6 +162,8 @@ async function doSkill(page: Page, skill: (typeof CASES)[number]["skill"]) {
 }
 
 const station = (page: Page, label: string) => page.getByRole("main").getByRole("link", { name: new RegExp(`^${label}`) }).first();
+// Trạm chưa xong: tên kết thúc bằng trạng thái sr-only (today-path.ts STATE_TEXT).
+const NOT_DONE = /, (chưa làm|nên làm tiếp)$/;
 const path = (page: Page) => page.getByRole("heading", { name: "Đường đi hôm nay" });
 
 test.use({ viewport: { width: 375, height: 812 } });
@@ -192,8 +194,8 @@ for (const c of CASES) {
     await setup(page, c.day);
     await loginAndWaitHome(page);
     await expect(path(page)).toBeVisible();
-    await page.waitForTimeout(1500);
-    await expect(station(page, c.label)).not.toHaveAccessibleName(/Đã xong/);
+    await expect(station(page, c.label)).toBeVisible();
+    await expect(station(page, c.label)).toHaveAccessibleName(NOT_DONE);
   });
 
   test(`${c.label}: dấu của userId khác không làm trạm xong`, async ({ page }) => {
@@ -206,8 +208,8 @@ for (const c of CASES) {
     await setup(page, c.day);
     await loginAndWaitHome(page);
     await expect(path(page)).toBeVisible();
-    await page.waitForTimeout(1500);
-    await expect(station(page, c.label)).not.toHaveAccessibleName(/Đã xong/);
+    await expect(station(page, c.label)).toBeVisible();
+    await expect(station(page, c.label)).toHaveAccessibleName(NOT_DONE);
   });
 }
 
@@ -221,6 +223,6 @@ test("làm ngữ pháp rồi sang ngày học sau (cùng kỹ năng gợi ý, +5
   await page.clock.setFixedTime(new Date("2026-12-26T10:00:00")); // Thứ Bảy: xoay lại ngữ pháp
   await page.reload();
   await expect(path(page)).toBeVisible();
-  await page.waitForTimeout(1500);
-  await expect(station(page, "Luyện ngữ pháp")).not.toHaveAccessibleName(/Đã xong/);
+  await expect(station(page, "Luyện ngữ pháp")).toBeVisible();
+  await expect(station(page, "Luyện ngữ pháp")).toHaveAccessibleName(NOT_DONE);
 });

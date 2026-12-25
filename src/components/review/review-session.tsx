@@ -390,14 +390,19 @@ export function ReviewSession() {
   // Mẫu số tăng (Quên xếp thẻ lại cuối phiên): báo nhẹ ≤2s, kèm vùng đọc cho trình đọc màn hình. Không đổi bố cục (badge absolute).
   const liveTotal = load.kind === "ready" ? load.session.cards.length : 0;
   const prevTotal = useRef(0);
-  const [requeueNote, setRequeueNote] = useState(false);
+  const [requeueNoteRaw, setRequeueNote] = useState(false);
+  // Phiên mới/làm lại (liveTotal về 0) thì bỏ nhãn dù timer chưa chạy xong; cleanup cũng xóa cờ.
+  const requeueNote = requeueNoteRaw && liveTotal > 0;
   useEffect(() => {
     const prev = prevTotal.current;
     prevTotal.current = liveTotal;
     if (prev === 0 || liveTotal <= prev) return;
     setRequeueNote(true);
     const t = window.setTimeout(() => setRequeueNote(false), 2000);
-    return () => window.clearTimeout(t);
+    return () => {
+      window.clearTimeout(t);
+      setRequeueNote(false);
+    };
   }, [liveTotal]);
 
   const startSummary = useMemo(

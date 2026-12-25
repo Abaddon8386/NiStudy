@@ -51,7 +51,7 @@ export function advance(s: SessionState, rating: FsrsRating, nextState: CardStat
 
 export interface SessionSummary {
   total: number;
-  /** XP ôn của phiên: số thẻ khác nhau đã chấm (khớp máy chủ, FR-23); thẻ "Quên" gặp lại không cộng thêm. */
+  /** XP ôn của phiên: số thẻ khác nhau đã chấm (FR-23); thẻ "Quên" gặp lại không cộng thêm. Chỉ là ước lượng theo phiên: có thể lệch máy chủ khi thẻ đã ôn ở phiên khác cùng ngày, khi phiên qua 04:00, hoặc khi lượt bị từ chối. */
   xp: number;
   newCards: number;
   byRating: Record<FsrsRating, number>;

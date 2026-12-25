@@ -257,6 +257,28 @@ test("trình đọc: furigana và bản dịch nhớ sau reload, chạm câu hi�
   await expect(page.getByRole("link", { name: /Bài sau/ })).toHaveAttribute("href", "/doc/n5-b");
 });
 
+test("trình đọc: đang chọn chữ bản dịch thì chạm không ẩn bản dịch", async ({ page }) => {
+  await mockReading(page);
+  await loginAndWaitHome(page);
+  await page.goto("/doc/n5-a");
+  await page.getByRole("button", { name: /Dịch câu: 私/ }).first().click();
+  const vi = page.getByTestId("sentence-vi").first();
+  await expect(vi).toBeVisible();
+  await vi.evaluate((el) => {
+    const r = document.createRange();
+    r.selectNodeContents(el);
+    const sel = window.getSelection()!;
+    sel.removeAllRanges();
+    sel.addRange(r);
+  });
+  await vi.click();
+  await expect(vi).toBeVisible();
+  // Bỏ chọn rồi chạm thì ẩn như thường.
+  await page.evaluate(() => window.getSelection()?.removeAllRanges());
+  await vi.click();
+  await expect(page.getByTestId("sentence-vi")).toHaveCount(0);
+});
+
 test("trình đọc: câu đọc, furigana dùng Noto Sans JP (không rơi về font hệ thống)", async ({ page }) => {
   await mockReading(page);
   await loginAndWaitHome(page);
