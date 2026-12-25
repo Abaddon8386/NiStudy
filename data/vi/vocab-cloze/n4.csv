@@ -1,1 +1,460 @@
 card_id,word,d1,d2,d3,bo,trang_thai,nguoi_bien_soan,ghi_chu
+vocab:1000590,あんな,,,,1,duyet,"soạn 25/12/2026; duyệt theo ủy quyền tác giả 25/12/2026, chưa người bản ngữ soát",bỏ: そんな cũng hợp nghĩa; chỉ thị từ khó chắc chỉ một đáp án
+vocab:1001090,うん,,,,1,duyet,"soạn 25/12/2026; duyệt theo ủy quyền tác giả 25/12/2026, chưa người bản ngữ soát",bỏ: thán từ; ああ/なるほど cũng hợp
+vocab:1001640,おかげ,ねだん,ガラス,サラダ,,duyet,"soạn 25/12/2026; duyệt theo ủy quyền tác giả 25/12/2026, chưa người bản ngữ soát",
+vocab:1001870,お見舞い,人口,医学,台風,,duyet,"soạn 25/12/2026; duyệt theo ủy quyền tác giả 25/12/2026, chưa người bản ngữ soát",loại: 入院 世話 会場 屋上 (友だちの〜に行きます đều hợp)
+vocab:1002170,お嬢さん,人口,台風,品物,,duyet,"soạn 25/12/2026; duyệt theo ủy quyền tác giả 25/12/2026, chưa người bản ngữ soát",loại: 大学生 高校生 運転手 店員 (người cũng hợp)
+vocab:1002400,お宅,医学,人口,世話,,duyet,"soạn 25/12/2026; duyệt theo ủy quyền tác giả 25/12/2026, chưa người bản ngữ soát",loại: 研究室 会場 屋上 工場 教会 (nơi chốn hợp)
+vocab:1002500,お土産,人口,台風,医学,,duyet,"soạn 25/12/2026; duyệt theo ủy quyền tác giả 25/12/2026, chưa người bản ngữ soát",loại: 品物 下着 代わり (đều mua được)
+vocab:1003430,きっと,,,,1,duyet,"soạn 25/12/2026; duyệt theo ủy quyền tác giả 25/12/2026, chưa người bản ngữ soát","bỏ: phó từ: nhiễu chỉ sai vì cần phủ định/khác thì, lộ bằng ngữ pháp (rà 25/12)"
+vocab:1004310,こう,,,,1,duyet,"soạn 25/12/2026; duyệt theo ủy quyền tác giả 25/12/2026, chưa người bản ngữ soát","bỏ: phó từ: nhiễu chỉ sai vì cần phủ định/khác thì, lộ bằng ngữ pháp (rà 25/12)"
+vocab:1004690,このあいだ,,,,1,duyet,"soạn 25/12/2026; duyệt theo ủy quyền tác giả 25/12/2026, chưa người bản ngữ soát",bỏ: từ chỉ thời gian; nhiều từ cùng loại đều hợp
+vocab:1004710,このごろ,,,,1,duyet,"soạn 25/12/2026; duyệt theo ủy quyền tác giả 25/12/2026, chưa người bản ngữ soát",bỏ: từ chỉ thời gian; nhiều từ cùng loại đều hợp
+vocab:1004790,これから,,,,1,duyet,"soạn 25/12/2026; duyệt theo ủy quyền tác giả 25/12/2026, chưa người bản ngữ soát","bỏ: phó từ: nhiễu chỉ sai vì cần phủ định/khác thì, lộ bằng ngữ pháp (rà 25/12)"
+vocab:1005180,さっき,,,,1,duyet,"soạn 25/12/2026; duyệt theo ủy quyền tác giả 25/12/2026, chưa người bản ngữ soát",bỏ: từ chỉ thời gian; これから/このあいだ cùng hợp
+vocab:1006110,すっかり,,,,1,duyet,"soạn 25/12/2026; duyệt theo ủy quyền tác giả 25/12/2026, chưa người bản ngữ soát","bỏ: phó từ: nhiễu chỉ sai vì cần phủ định/khác thì, lộ bằng ngữ pháp (rà 25/12)"
+vocab:1006140,すっと,,,,1,duyet,"soạn 25/12/2026; duyệt theo ủy quyền tác giả 25/12/2026, chưa người bản ngữ soát",bỏ: phó từ; しっかり/そろそろ cùng hợp
+vocab:1006280,すると,,,,1,duyet,"soạn 25/12/2026; duyệt theo ủy quyền tác giả 25/12/2026, chưa người bản ngữ soát",bỏ: liên từ; だから/それで/それに cùng hợp
+vocab:1007000,それで,,,,1,duyet,"soạn 25/12/2026; duyệt theo ủy quyền tác giả 25/12/2026, chưa người bản ngữ soát",bỏ: liên từ; だから/すると cùng hợp
+vocab:1007040,それに,,,,1,duyet,"soạn 25/12/2026; duyệt theo ủy quyền tác giả 25/12/2026, chưa người bản ngữ soát",bỏ: liên từ; すると/だから cùng hợp
+vocab:1007060,それほど,,,,1,duyet,"soạn 25/12/2026; duyệt theo ủy quyền tác giả 25/12/2026, chưa người bản ngữ soát",bỏ: ちっとも/ぜんぜん cũng đúng với phủ định
+vocab:1007130,そんな,,,,1,duyet,"soạn 25/12/2026; duyệt theo ủy quyền tác giả 25/12/2026, chưa người bản ngữ soát",bỏ: あんな cũng hợp; nhiễu danh từ lộ bằng ngữ pháp
+vocab:1007560,ちっとも,,,,1,duyet,"soạn 25/12/2026; duyệt theo ủy quyền tác giả 25/12/2026, chưa người bản ngữ soát",bỏ: ぜんぜん/それほど cũng đúng
+vocab:1009320,どんどん,,,,1,duyet,"soạn 25/12/2026; duyệt theo ủy quyền tác giả 25/12/2026, chưa người bản ngữ soát",bỏ: すっかり/ずいぶん cũng hợp
+vocab:1010150,はっきり,,,,1,duyet,"soạn 25/12/2026; duyệt theo ủy quyền tác giả 25/12/2026, chưa người bản ngữ soát",bỏ: しっかり cũng hợp
+vocab:1012500,もし,,,,1,duyet,"soạn 25/12/2026; duyệt theo ủy quyền tác giả 25/12/2026, chưa người bản ngữ soát","bỏ: phó từ: nhiễu chỉ sai vì cần phủ định/khác thì, lộ bằng ngữ pháp (rà 25/12)"
+vocab:1012800,やっと,,,,1,duyet,"soạn 25/12/2026; duyệt theo ủy quyền tác giả 25/12/2026, chưa người bản ngữ soát","bỏ: phó từ: nhiễu chỉ sai vì cần phủ định/khác thì, lộ bằng ngữ pháp (rà 25/12)"
+vocab:1012810,やっぱり,,,,1,duyet,"soạn 25/12/2026; duyệt theo ủy quyền tác giả 25/12/2026, chưa người bản ngữ soát","bỏ: phó từ: nhiễu chỉ sai vì cần phủ định/khác thì, lộ bằng ngữ pháp (rà 25/12)"
+vocab:1015220,アクセサリー,,,,1,duyet,"soạn 25/12/2026; duyệt theo ủy quyền tác giả 25/12/2026, chưa người bản ngữ soát",bỏ: きれい hợp gần mọi vật
+vocab:1015840,アジア,,,,1,duyet,"soạn 25/12/2026; duyệt theo ủy quyền tác giả 25/12/2026, chưa người bản ngữ soát",bỏ: アフリカ/アメリカ cũng hợp
+vocab:1017330,アナウンサー,ガソリン,サンダル,ステーキ,,duyet,"soạn 25/12/2026; duyệt theo ủy quyền tác giả 25/12/2026, chưa người bản ngữ soát",loại: アルバイト パート (người làm TV hợp)
+vocab:1019280,アルコール,,,,1,duyet,"soạn 25/12/2026; duyệt theo ủy quyền tác giả 25/12/2026, chưa người bản ngữ soát",bỏ: câu phủ định: nhiễu nào cũng thành câu đúng logic (rà 25/12)
+vocab:1019420,アルバイト,サンダル,カーテン,ステーキ,,duyet,"soạn 25/12/2026; duyệt theo ủy quyền tác giả 25/12/2026, chưa người bản ngữ soát",loại: コンサート ファックス プレゼント パソコン (〜をします hợp)
+vocab:1028580,エスカレーター,ステレオ,サンドイッチ,ハンドバッグ,,duyet,"soạn 25/12/2026; duyệt theo ủy quyền tác giả 25/12/2026, chưa người bản ngữ soát",
+vocab:1032030,オートバイ,ステーキ,カーテン,ステレオ,,duyet,"soạn 25/12/2026; duyệt theo ủy quyền tác giả 25/12/2026, chưa người bản ngữ soát",loại: エスカレーター サンダル スーツケース
+vocab:1036290,カーテン,アフリカ,ステーキ,ガソリン,,duyet,"soạn 25/12/2026; duyệt theo ủy quyền tác giả 25/12/2026, chưa người bản ngữ soát",loại: パソコン スーツケース (開ける được)
+vocab:1040060,ガス,ケーキ,ジャム,サラダ,,duyet,"soạn 25/12/2026; duyệt theo ủy quyền tác giả 25/12/2026, chưa người bản ngữ soát",loại: ベル ピアノ レジ (止める hợp)
+vocab:1040250,ガソリン,,,,1,duyet,"soạn 25/12/2026; duyệt theo ủy quyền tác giả 25/12/2026, chưa người bản ngữ soát",bỏ: 車に〜を入れます nhiều vật hợp (ケーキ パソコン)
+vocab:1040260,ガソリンスタンド,,,,1,duyet,"soạn 25/12/2026; duyệt theo ủy quyền tác giả 25/12/2026, chưa người bản ngữ soát",bỏ: 駅の近くにある nhiều nơi hợp
+vocab:1040380,ガラス,,,,1,duyet,"soạn 25/12/2026; duyệt theo ủy quyền tác giả 25/12/2026, chưa người bản ngữ soát",bỏ: きれい hợp gần mọi vật
+vocab:1047860,ケーキ,,,,1,duyet,"soạn 25/12/2026; duyệt theo ủy quyền tác giả 25/12/2026, chưa người bản ngữ soát",bỏ: 作りました nhận nhiều danh từ
+vocab:1051970,コンサート,ガソリン,カーテン,サンダル,,duyet,"soạn 25/12/2026; duyệt theo ủy quyền tác giả 25/12/2026, chưa người bản ngữ soát",loại: アルバイト ステーキ パソコン (に行きます hợp)
+vocab:1053350,コンピュータ,,,,1,duyet,"soạn 25/12/2026; duyệt theo ủy quyền tác giả 25/12/2026, chưa người bản ngữ soát",bỏ: 使います nhận gần mọi danh từ
+vocab:1057850,サラダ,ガソリン,カーテン,サンダル,,duyet,"soạn 25/12/2026; duyệt theo ủy quyền tác giả 25/12/2026, chưa người bản ngữ soát",loại: ケーキ ステーキ サンドイッチ (món ăn hợp); nhiễu đều không ăn được
+vocab:1058480,サンダル,ステーキ,カーテン,ガソリン,,duyet,"soạn 25/12/2026; duyệt theo ủy quyền tác giả 25/12/2026, chưa người bản ngữ soát",loại: スーツ アクセサリー
+vocab:1058580,サンドイッチ,ガソリン,カーテン,サンダル,,duyet,"soạn 25/12/2026; duyệt theo ủy quyền tác giả 25/12/2026, chưa người bản ngữ soát",loại: ケーキ ステーキ サラダ (món ăn hợp); nhiễu đều không ăn được
+vocab:1065680,ジャム,ガス,ビル,のど,,duyet,"soạn 25/12/2026; duyệt theo ủy quyền tác giả 25/12/2026, chưa người bản ngữ soát",
+vocab:1066680,スーツ,ケーキ,ジャム,ピアノ,,duyet,"soạn 25/12/2026; duyệt theo ủy quyền tác giả 25/12/2026, chưa người bản ngữ soát",loại: アクセサリー サンダル (hợp với 着ます/phụ kiện)
+vocab:1066690,スーツケース,サンダル,ステレオ,アフリカ,,duyet,"soạn 25/12/2026; duyệt theo ủy quyền tác giả 25/12/2026, chưa người bản ngữ soát",loại: ハンドバッグ (đựng được)
+vocab:1068550,スクリーン,アクセサリー,ガソリン,ステーキ,,duyet,"soạn 25/12/2026; duyệt theo ủy quyền tác giả 25/12/2026, chưa người bản ngữ soát",loại: パソコン コンピュータ (xem phim được)
+vocab:1070280,ステーキ,ガソリン,カーテン,サンダル,,duyet,"soạn 25/12/2026; duyệt theo ủy quyền tác giả 25/12/2026, chưa người bản ngữ soát",loại: ケーキ サラダ サンドイッチ ジャム (món ăn hợp); nhiễu đều không ăn được
+vocab:1070650,ステレオ,ガソリン,カーテン,サンダル,,duyet,"soạn 25/12/2026; duyệt theo ủy quyền tác giả 25/12/2026, chưa người bản ngữ soát",loại: パソコン コンピュータ コンサート (nghe nhạc hợp)
+vocab:1075500,ソフト,,,,1,duyet,"soạn 25/12/2026; duyệt theo ủy quyền tác giả 25/12/2026, chưa người bản ngữ soát","bỏ: ứng viên đều là kana/kanji, đáp án katakana nên đoán bằng mắt"
+vocab:1075940,タイプ,,,,1,duyet,"soạn 25/12/2026; duyệt theo ủy quyền tác giả 25/12/2026, chưa người bản ngữ soát",bỏ: あの〜の人 nhận nhiều danh từ
+vocab:1079290,テキスト,ステーキ,カーテン,ガソリン,,duyet,"soạn 25/12/2026; duyệt theo ủy quyền tác giả 25/12/2026, chưa người bản ngữ soát",loại: レポート (đọc được)
+vocab:1080000,テニス,ガラス,スーツ,ジャム,,duyet,"soạn 25/12/2026; duyệt theo ủy quyền tác giả 25/12/2026, chưa người bản ngữ soát",loại: パート ピアノ サラダ (〜をします có thể hợp)
+vocab:1096770,ハンドバッグ,,,,1,duyet,"soạn 25/12/2026; duyệt theo ủy quyền tác giả 25/12/2026, chưa người bản ngữ soát",bỏ: 買いました nhận gần mọi danh từ
+vocab:1100810,パート,ケーキ,ガラス,ジャム,,duyet,"soạn 25/12/2026; duyệt theo ủy quyền tác giả 25/12/2026, chưa người bản ngữ soát",loại: アルバイト テニス (hợp nghĩa)
+vocab:1101570,パソコン,,,,1,duyet,"soạn 25/12/2026; duyệt theo ủy quyền tác giả 25/12/2026, chưa người bản ngữ soát",bỏ: 使います nhận gần mọi danh từ
+vocab:1106010,ビル,ガス,ベル,ケーキ,,duyet,"soạn 25/12/2026; duyệt theo ủy quyền tác giả 25/12/2026, chưa người bản ngữ soát",
+vocab:1106400,ピアノ,ガラス,ビル,ガス,,duyet,"soạn 25/12/2026; duyệt theo ủy quyền tác giả 25/12/2026, chưa người bản ngữ soát",loại: テニス ケーキ サラダ ジャム (có thể giỏi)
+vocab:1108180,ファックス,,,,1,duyet,"soạn 25/12/2026; duyệt theo ủy quyền tác giả 25/12/2026, chưa người bản ngữ soát",bỏ: 送ります nhận nhiều danh từ
+vocab:1116840,プレゼント,,,,1,duyet,"soạn 25/12/2026; duyệt theo ủy quyền tác giả 25/12/2026, chưa người bản ngữ soát",bỏ: 買いました nhận gần mọi danh từ
+vocab:1120010,ベル,ビル,ガス,ケーキ,,duyet,"soạn 25/12/2026; duyệt theo ủy quyền tác giả 25/12/2026, chưa người bản ngữ soát",loại: レジ
+vocab:1145130,レジ,ガス,ベル,ガラス,,duyet,"soạn 25/12/2026; duyệt theo ủy quyền tác giả 25/12/2026, chưa người bản ngữ soát",loại: ビル (trả tiền ở tòa nhà vẫn hợp)
+vocab:1145990,レポート,ガソリン,カーテン,サンダル,,duyet,"soạn 25/12/2026; duyệt theo ủy quyền tác giả 25/12/2026, chưa người bản ngữ soát",loại: テキスト チェック (viết được)
+vocab:1148520,ワープロ,ガソリン,カーテン,ステーキ,,duyet,"soạn 25/12/2026; duyệt theo ủy quyền tác giả 25/12/2026, chưa người bản ngữ soát",loại: パソコン ファックス (dùng viết thư được)
+vocab:1149830,アメリカ,,,,1,duyet,"soạn 25/12/2026; duyệt theo ủy quyền tác giả 25/12/2026, chưa người bản ngữ soát",bỏ: アフリカ/アジア cũng hợp
+vocab:1151120,あいさつ,おもちゃ,サンダル,ステーキ,,duyet,"soạn 25/12/2026; duyệt theo ủy quyền tác giả 25/12/2026, chưa người bản ngữ soát",loại: ごちそう (ごちそうをします hợp)
+vocab:1153890,安心,親切,特別,楽しみ,,duyet,"soạn 25/12/2026; duyệt theo ủy quyền tác giả 25/12/2026, chưa người bản ngữ soát",nhiễu sai vì không đi với しました
+vocab:1153930,安全,,,,1,duyet,"soạn 25/12/2026; duyệt theo ủy quyền tác giả 25/12/2026, chưa người bản ngữ soát",bỏ: 安心/特別/大事/急 cũng hợp với この道は
+vocab:1154860,案内,入学,入院,医学,,duyet,"soạn 25/12/2026; duyệt theo ủy quyền tác giả 25/12/2026, chưa người bản ngữ soát",loại: 世話 出発
+vocab:1155060,以下,,,,1,duyet,"soạn 25/12/2026; duyệt theo ủy quyền tác giả 25/12/2026, chưa người bản ngữ soát",bỏ: 以上 cũng hợp (trẻ 10 tuổi trở lên)
+vocab:1155090,以外,以上,以下,ちゃん,,duyet,"soạn 25/12/2026; duyệt theo ủy quyền tác giả 25/12/2026, chưa người bản ngữ soát",
+vocab:1155120,以上,,,,1,duyet,"soạn 25/12/2026; duyệt theo ủy quyền tác giả 25/12/2026, chưa người bản ngữ soát",bỏ: 以下/以外 cũng hợp
+vocab:1155180,以内,,,,1,duyet,"soạn 25/12/2026; duyệt theo ủy quyền tác giả 25/12/2026, chưa người bản ngữ soát",bỏ: 以上/以下 cũng hợp
+vocab:1156530,意見,人口,台風,屋上,,duyet,"soạn 25/12/2026; duyệt theo ủy quyền tác giả 25/12/2026, chưa người bản ngữ soát",loại: 時代 気持ち 会話
+vocab:1157080,為,一度,今夜,大体,,duyet,"soạn 25/12/2026; duyệt theo ủy quyền tác giả 25/12/2026, chưa người bản ngữ soát",loại: 昼休み 昼間 (家族の〜に働く vẫn nói được)
+vocab:1159810,医学,,,,1,duyet,"soạn 25/12/2026; duyệt theo ủy quyền tác giả 25/12/2026, chưa người bản ngữ soát",bỏ: 勉強する nhận nhiều môn (文学 地理 工業 会話)
+vocab:1164010,一生懸命,,,,1,duyet,"soạn 25/12/2026; duyệt theo ủy quyền tác giả 25/12/2026, chưa người bản ngữ soát",bỏ: ねっしん/まじめ nghĩa gần
+vocab:1165670,いっぱい,,,,1,duyet,"soạn 25/12/2026; duyệt theo ủy quyền tác giả 25/12/2026, chưa người bản ngữ soát",bỏ: nhiễu danh từ lộ bằng ngữ pháp
+vocab:1172400,嘘,,,,1,duyet,"soạn 25/12/2026; duyệt theo ủy quyền tác giả 25/12/2026, chưa người bản ngữ soát",bỏ: 言う nhận nhiều danh từ (あいさつ 意見 会話)
+vocab:1172830,運転,入学,入院,医学,,duyet,"soạn 25/12/2026; duyệt theo ủy quyền tác giả 25/12/2026, chưa người bản ngữ soát",loại: 出発 世話
+vocab:1172870,運転手,世界,人口,台風,,duyet,"soạn 25/12/2026; duyệt theo ủy quyền tác giả 25/12/2026, chưa người bản ngữ soát",loại: 店員 大学生 高校生 (người hợp)
+vocab:1172910,運動,入学,入院,医学,,duyet,"soạn 25/12/2026; duyệt theo ủy quyền tác giả 25/12/2026, chưa người bản ngữ soát",loại: 出発 会話 世話 (〜をします hợp)
+vocab:1173100,雲,味,力,医学,,duyet,"soạn 25/12/2026; duyệt theo ủy quyền tác giả 25/12/2026, chưa người bản ngữ soát",loại: 字 台風 (có thể hợp)
+vocab:1177820,遠く,,,,1,duyet,"soạn 25/12/2026; duyệt theo ủy quyền tác giả 25/12/2026, chưa người bản ngữ soát",bỏ: 昼間/特に cũng hợp
+vocab:1178450,遠慮,,,,1,duyet,"soạn 25/12/2026; duyệt theo ủy quyền tác giả 25/12/2026, chưa người bản ngữ soát",bỏ: 会話/出発/世話 + しないで cũng hợp
+vocab:1182710,屋上,人口,台風,医学,,duyet,"soạn 25/12/2026; duyệt theo ủy quyền tác giả 25/12/2026, chưa người bản ngữ soát",loại: 工場 教会 旅館 研究室 (nơi chốn hợp)
+vocab:1185290,下宿,医学,台風,人口,,duyet,"soạn 25/12/2026; duyệt theo ủy quyền tác giả 25/12/2026, chưa người bản ngữ soát",loại: 屋上 旅館 教会 世界 (có thể ở)
+vocab:1185930,下着,,,,1,duyet,"soạn 25/12/2026; duyệt theo ủy quyền tác giả 25/12/2026, chưa người bản ngữ soát",bỏ: 買いました nhận gần mọi danh từ
+vocab:1190860,おかしい,,,,1,duyet,"soạn 25/12/2026; duyệt theo ủy quyền tác giả 25/12/2026, chưa người bản ngữ soát",bỏ: うれしい/ひどい/すばらしい cũng hợp
+vocab:1192420,家内,人口,世界,台風,,duyet,"soạn 25/12/2026; duyệt theo ủy quyền tác giả 25/12/2026, chưa người bản ngữ soát",loại: 運転手 店員 大学生 (người hợp)
+vocab:1192700,科学,,,,1,duyet,"soạn 25/12/2026; duyệt theo ủy quyền tác giả 25/12/2026, chưa người bản ngữ soát",bỏ: 〜の本 nhận nhiều danh từ
+vocab:1193610,火,,,,1,duyet,"soạn 25/12/2026; duyệt theo ủy quyền tác giả 25/12/2026, chưa người bản ngữ soát",bỏ: 〜に気をつける nhận nhiều danh từ (音 字 味)
+vocab:1193950,火事,人口,医学,世界,,duyet,"soạn 25/12/2026; duyệt theo ủy quyền tác giả 25/12/2026, chưa người bản ngữ soát",loại: 台風 会話 出発 入院 (có thể xảy ra)
+vocab:1194660,花見,人口,医学,世界,,duyet,"soạn 25/12/2026; duyệt theo ủy quyền tác giả 25/12/2026, chưa người bản ngữ soát",loại: 出発 会話 入学 世話 (〜をします hợp)
+vocab:1195840,課長,人口,台風,医学,,duyet,"soạn 25/12/2026; duyệt theo ủy quyền tác giả 25/12/2026, chưa người bản ngữ soát",loại: 運転手 店員 (người hợp)
+vocab:1198360,会議,人口,世界,医学,,duyet,"soạn 25/12/2026; duyệt theo ủy quyền tác giả 25/12/2026, chưa người bản ngữ soát",loại: 出発 入学 会話 台風 地理
+vocab:1198380,会議室,人口,台風,時代,,duyet,"soạn 25/12/2026; duyệt theo ủy quyền tác giả 25/12/2026, chưa người bản ngữ soát",loại: 研究室 会場 売り場 屋上 教会 (nơi chốn hợp)
+vocab:1198660,会場,人口,台風,時代,,duyet,"soạn 25/12/2026; duyệt theo ủy quyền tác giả 25/12/2026, chưa người bản ngữ soát",loại: 屋上 教会 旅館 工場
+vocab:1198880,会話,入院,台風,屋上,,duyet,"soạn 25/12/2026; duyệt theo ủy quyền tác giả 25/12/2026, chưa người bản ngữ soát",loại: 文学 地理 (日本語の〜 hợp)
+vocab:1200220,けが,ガス,ビル,ごみ,,duyet,"soạn 25/12/2026; duyệt theo ủy quyền tác giả 25/12/2026, chưa người bản ngữ soát",
+vocab:1201280,海岸,人口,医学,台風,,duyet,"soạn 25/12/2026; duyệt theo ủy quyền tác giả 25/12/2026, chưa người bản ngữ soát",loại: 世界 屋上 (歩きます hợp)
+vocab:1207250,楽しみ,,,,1,duyet,"soạn 25/12/2026; duyệt theo ủy quyền tác giả 25/12/2026, chưa người bản ngữ soát",bỏ: không có nhiễu cùng loại trong cấp chắc chắn sai (rà 25/12)
+vocab:1213870,看護婦,人口,世界,台風,,duyet,"soạn 25/12/2026; duyệt theo ủy quyền tác giả 25/12/2026, chưa người bản ngữ soát",loại: 運転手 店員 (người hợp)
+vocab:1214330,簡単,親切,元気,安心,,duyet,"soạn 25/12/2026; duyệt theo ủy quyền tác giả 25/12/2026, chưa người bản ngữ soát",loại: 大事 特別 急 だめ (hợp nghĩa)
+vocab:1215230,間,味,力,字,,duyet,"soạn 25/12/2026; duyệt theo ủy quyền tác giả 25/12/2026, chưa người bản ngữ soát",loại: 日 (勉強している日 hợp)
+vocab:1215810,関係,人口,台風,世界,,duyet,"soạn 25/12/2026; duyệt theo ủy quyền tác giả 25/12/2026, chưa người bản ngữ soát",loại: 意見 気持ち (が ありません hợp)
+vocab:1217070,おもちゃ,,,,1,duyet,"soạn 25/12/2026; duyệt theo ủy quyền tác giả 25/12/2026, chưa người bản ngữ soát",bỏ: 持っています nhận gần mọi danh từ
+vocab:1218560,危険,,,,1,duyet,"soạn 25/12/2026; duyệt theo ủy quyền tác giả 25/12/2026, chưa người bản ngữ soát",bỏ: ここは〜です nhận nhiều tính từ
+vocab:1219510,うれしい,うまい,ひどい,正しい,,duyet,"soạn 25/12/2026; duyệt theo ủy quyền tác giả 25/12/2026, chưa người bản ngữ soát",loại: すばらしい よろしい おかしい
+vocab:1220800,機会,人口,医学,地理,,duyet,"soạn 25/12/2026; duyệt theo ủy quyền tác giả 25/12/2026, chưa người bản ngữ soát",loại: 意見 世話 時代
+vocab:1221250,帰り,人口,医学,台風,,duyet,"soạn 25/12/2026; duyệt theo ủy quyền tác giả 25/12/2026, chưa người bản ngữ soát",loại: 屋上 売り場 近く (hợp)
+vocab:1221520,気,,,,1,duyet,"soạn 25/12/2026; duyệt theo ủy quyền tác giả 25/12/2026, chưa người bản ngữ soát",bỏ: を つけて nhận nhiều danh từ
+vocab:1222590,気分,,,,1,duyet,"soạn 25/12/2026; duyệt theo ủy quyền tác giả 25/12/2026, chưa người bản ngữ soát",bỏ: 味 心 音 cũng いい
+vocab:1222700,汽車,人口,医学,世界,,duyet,"soạn 25/12/2026; duyệt theo ủy quyền tác giả 25/12/2026, chưa người bản ngữ soát",loại: 急行 (tàu cũng hợp)
+vocab:1222840,季節,,,,1,duyet,"soạn 25/12/2026; duyệt theo ủy quyền tác giả 25/12/2026, chưa người bản ngữ soát",bỏ: 四つの〜 nhận nhiều danh từ (台風 時代)
+vocab:1223021,規則,,,,1,duyet,"soạn 25/12/2026; duyệt theo ủy quyền tác giả 25/12/2026, chưa người bản ngữ soát",bỏ: 読みました nhận nhiều danh từ
+vocab:1224880,よろしい,,,,1,duyet,"soạn 25/12/2026; duyệt theo ủy quyền tác giả 25/12/2026, chưa người bản ngữ soát",bỏ: nhiễu tính từ -i đều gần hợp
+vocab:1225130,技術,,,,1,duyet,"soạn 25/12/2026; duyệt theo ủy quyền tác giả 25/12/2026, chưa người bản ngữ soát",bỏ: すごい nhận nhiều danh từ
+vocab:1226630,客,人口,医学,味,,duyet,"soạn 25/12/2026; duyệt theo ủy quyền tác giả 25/12/2026, chưa người bản ngữ soát",loại: 運転手 店員 台風
+vocab:1227370,久しぶり,,,,1,duyet,"soạn 25/12/2026; duyệt theo ủy quyền tác giả 25/12/2026, chưa người bản ngữ soát",bỏ: 急に/特別に cũng hợp
+vocab:1228560,急,楽しみ,安心,親切,,duyet,"soạn 25/12/2026; duyệt theo ủy quyền tác giả 25/12/2026, chưa người bản ngữ soát",loại: 特別 まじめ (に止まりました có thể hợp)
+vocab:1228690,急行,人口,医学,時代,,duyet,"soạn 25/12/2026; duyệt theo ủy quyền tác giả 25/12/2026, chưa người bản ngữ soát",loại: 汽車 運転手
+vocab:1234140,競争,医学,人口,世界,,duyet,"soạn 25/12/2026; duyệt theo ủy quyền tác giả 25/12/2026, chưa người bản ngữ soát",loại: 会話 出発 入学 世話 (友だちと〜します hợp)
+vocab:1236950,教育,,,,1,duyet,"soạn 25/12/2026; duyệt theo ủy quyền tác giả 25/12/2026, chưa người bản ngữ soát",bỏ: 〜について勉強 nhận nhiều danh từ
+vocab:1237030,教会,,,,1,duyet,"soạn 25/12/2026; duyệt theo ủy quyền tác giả 25/12/2026, chưa người bản ngữ soát",bỏ: へ行きます nhận nhiều nơi chốn
+vocab:1238410,興味,人口,台風,屋上,,duyet,"soạn 25/12/2026; duyệt theo ủy quyền tác giả 25/12/2026, chưa người bản ngữ soát",loại: 意見 関係 気持ち (が あります hợp)
+vocab:1238550,鏡,,,,1,duyet,"soạn 25/12/2026; duyệt theo ủy quyền tác giả 25/12/2026, chưa người bản ngữ soát",bỏ: の前に立ちます nhận nhiều danh từ
+vocab:1242350,近所,,,,1,duyet,"soạn 25/12/2026; duyệt theo ủy quyền tác giả 25/12/2026, chưa người bản ngữ soát",bỏ: の人に会いました nhận nhiều danh từ
+vocab:1244310,苦い,,,,1,duyet,"soạn 25/12/2026; duyệt theo ủy quyền tác giả 25/12/2026, chưa người bản ngữ soát",bỏ: không có nhiễu cùng loại trong cấp chắc chắn sai (rà 25/12)
+vocab:1245470,空気,,,,1,duyet,"soạn 25/12/2026; duyệt theo ủy quyền tác giả 25/12/2026, chưa người bản ngữ soát",bỏ: きれい hợp nhiều danh từ
+vocab:1245570,空港,,,,1,duyet,"soạn 25/12/2026; duyệt theo ủy quyền tác giả 25/12/2026, chưa người bản ngữ soát",bỏ: まで行きます nhận nhiều nơi chốn
+vocab:1246440,隅,力,味,字,,duyet,"soạn 25/12/2026; duyệt theo ủy quyền tác giả 25/12/2026, chưa người bản ngữ soát",loại: 間 (có thể hợp)
+vocab:1247250,君,別,力,味,,duyet,"soạn 25/12/2026; duyệt theo ủy quyền tác giả 25/12/2026, chưa người bản ngữ soát",loại: 親 (có thể hợp)
+vocab:1247260,君,以上,以下,つき,,duyet,"soạn 25/12/2026; duyệt theo ủy quyền tác giả 25/12/2026, chưa người bản ngữ soát",loại: 以外 ちゃん 子 (hợp)
+vocab:1250220,形,,,,1,duyet,"soạn 25/12/2026; duyệt theo ủy quyền tác giả 25/12/2026, chưa người bản ngữ soát",bỏ: おもしろい hợp nhiều danh từ (味 音)
+vocab:1250870,景色,,,,1,duyet,"soạn 25/12/2026; duyệt theo ủy quyền tác giả 25/12/2026, chưa người bản ngữ soát",bỏ: きれい hợp nhiều danh từ
+vocab:1251270,経験,人口,台風,医学,,duyet,"soạn 25/12/2026; duyệt theo ủy quyền tác giả 25/12/2026, chưa người bản ngữ soát",loại: 世話 会話 運動
+vocab:1251320,経済,,,,1,duyet,"soạn 25/12/2026; duyệt theo ủy quyền tác giả 25/12/2026, chưa người bản ngữ soát",bỏ: 〜の本 nhận nhiều danh từ
+vocab:1252090,計画,人口,台風,医学,,duyet,"soạn 25/12/2026; duyệt theo ủy quyền tác giả 25/12/2026, chưa người bản ngữ soát",loại: 規則 時代 会話
+vocab:1252390,警察,人口,医学,台風,,duyet,"soạn 25/12/2026; duyệt theo ủy quyền tác giả 25/12/2026, chưa người bản ngữ soát",loại: 運転手 店員 (người hợp)
+vocab:1254130,決して,,,,1,duyet,"soạn 25/12/2026; duyệt theo ủy quyền tác giả 25/12/2026, chưa người bản ngữ soát",bỏ: ぜんぜん/ちっとも/ほとんど cũng hợp
+vocab:1255060,血,味,字,親,,duyet,"soạn 25/12/2026; duyệt theo ủy quyền tác giả 25/12/2026, chưa người bản ngữ soát",loại: 力 音 火 (出ました có thể hợp)
+vocab:1257040,けんか,おかげ,ねだん,ぶどう,,duyet,"soạn 25/12/2026; duyệt theo ủy quyền tác giả 25/12/2026, chưa người bản ngữ soát",loại: テニス ピアノ パート
+vocab:1257110,固い,,,,1,duyet,"soạn 25/12/2026; duyệt theo ủy quyền tác giả 25/12/2026, chưa người bản ngữ soát",bỏ: không có nhiễu cùng loại trong cấp chắc chắn sai (rà 25/12)
+vocab:1258520,研究,人口,台風,世界,,duyet,"soạn 25/12/2026; duyệt theo ủy quyền tác giả 25/12/2026, chưa người bản ngữ soát",loại: 運動 会話 世話 入学
+vocab:1258570,研究室,人口,時代,医学,,duyet,"soạn 25/12/2026; duyệt theo ủy quyền tác giả 25/12/2026, chưa người bản ngữ soát",loại: 屋上 会場 教会 工場 台風
+vocab:1258710,絹,味,力,字,,duyet,"soạn 25/12/2026; duyệt theo ủy quyền tác giả 25/12/2026, chưa người bản ngữ soát",loại: ガラス (chất liệu giả)
+vocab:1260000,見物,医学,人口,入院,,duyet,"soạn 25/12/2026; duyệt theo ủy quyền tác giả 25/12/2026, chưa người bản ngữ soát",loại: 出発 (東京を出発します hợp)
+vocab:1261190,原因,人口,医学,地理,,duyet,"soạn 25/12/2026; duyệt theo ủy quyền tác giả 25/12/2026, chưa người bản ngữ soát",loại: 規則 意見 世話
+vocab:1262530,厳しい,,,,1,duyet,"soạn 25/12/2026; duyệt theo ủy quyền tác giả 25/12/2026, chưa người bản ngữ soát",bỏ: 正しい/ひどい/うまい cũng hợp với 先生は
+vocab:1267180,故障,入学,運動,医学,,duyet,"soạn 25/12/2026; duyệt theo ủy quyền tác giả 25/12/2026, chưa người bản ngữ soát",loại: 出発 運転
+vocab:1267280,湖,,,,1,duyet,"soạn 25/12/2026; duyệt theo ủy quyền tác giả 25/12/2026, chưa người bản ngữ soát",bỏ: があります nhận nhiều danh từ
+vocab:1270390,御主人,人口,下着,仕方,,duyet,"soạn 25/12/2026; duyệt theo ủy quyền tác giả 25/12/2026, chưa người bản ngữ soát","loại: 大学生, 高校生, 運転手 (hợp nghĩa chỉ người)"
+vocab:1270550,おつり,,,,1,duyet,"soạn 25/12/2026; duyệt theo ủy quyền tác giả 25/12/2026, chưa người bản ngữ soát",bỏ: もらう nhận gần mọi danh từ
+vocab:1270810,お礼,下着,屋上,小鳥,,duyet,"soạn 25/12/2026; duyệt theo ủy quyền tác giả 25/12/2026, chưa người bản ngữ soát","loại: 意見, 会場 (nói được)"
+vocab:1272280,交通,人口,下着,台風,,duyet,"soạn 25/12/2026; duyệt theo ủy quyền tác giả 25/12/2026, chưa người bản ngữ soát",
+vocab:1272780,光,味,時代,用,,duyet,"soạn 25/12/2026; duyệt theo ủy quyền tác giả 25/12/2026, chưa người bản ngữ soát","loại: 音, 火, 心, 日"
+vocab:1274820,公務員,人口,下着,食料品,,duyet,"soạn 25/12/2026; duyệt theo ủy quyền tác giả 25/12/2026, chưa người bản ngữ soát","loại: 大学生, 高校生, 運転手, お金持ち, 世界"
+vocab:1278040,工業,,,,1,duyet,"soạn 25/12/2026; duyệt theo ủy quyền tác giả 25/12/2026, chưa người bản ngữ soát","bỏ: nhiều danh từ hợp (工場, 文学, 医学...)"
+vocab:1279590,校長,,,,1,duyet,"soạn 25/12/2026; duyệt theo ủy quyền tác giả 25/12/2026, chưa người bản ngữ soát",bỏ: 数学先生/地理先生 đọc được như thầy dạy môn
+vocab:1279990,港,屋上,教会,下着,,duyet,"soạn 25/12/2026; duyệt theo ủy quyền tác giả 25/12/2026, chưa người bản ngữ soát","loại: 工場, 会場"
+vocab:1282260,講義,,,,1,duyet,"soạn 25/12/2026; duyệt theo ủy quyền tác giả 25/12/2026, chưa người bản ngữ soát","bỏ: 会話, 意見, 文学 đều hợp"
+vocab:1282340,講堂,,,,1,duyet,"soạn 25/12/2026; duyệt theo ủy quyền tác giả 25/12/2026, chưa người bản ngữ soát","bỏ: nhiều địa điểm hợp (会場, 教会)"
+vocab:1282490,郊外,人口,台風,下着,,duyet,"soạn 25/12/2026; duyệt theo ủy quyền tác giả 25/12/2026, chưa người bản ngữ soát","loại: 世界, 工場"
+vocab:1283500,高校,人口,下着,台風,,duyet,"soạn 25/12/2026; duyệt theo ủy quyền tác giả 25/12/2026, chưa người bản ngữ soát","loại: 医学, 文学, 地理, 教会 (hợp)"
+vocab:1283510,高校生,人口,下着,食料品,,duyet,"soạn 25/12/2026; duyệt theo ủy quyền tác giả 25/12/2026, chưa người bản ngữ soát","loại: 大学生, 運転手, お金持ち, 中学校"
+vocab:1283860,高等学校,人口,下着,売り場,,duyet,"soạn 25/12/2026; duyệt theo ủy quyền tác giả 25/12/2026, chưa người bản ngữ soát","loại: 中学校, 小学校, 高校生, 大学生"
+vocab:1286400,国際,下着,台風,地理,,duyet,"soạn 25/12/2026; duyệt theo ủy quyền tác giả 25/12/2026, chưa người bản ngữ soát",
+vocab:1289370,今度,一度,今夜,大体,,duyet,"soạn 25/12/2026; duyệt theo ủy quyền tác giả 25/12/2026, chưa người bản ngữ soát","loại: さ来月, さ来週 (hợp nghĩa), 昼間"
+vocab:1289520,今夜,,,,1,duyet,"soạn 25/12/2026; duyệt theo ủy quyền tác giả 25/12/2026, chưa người bản ngữ soát",bỏ: từ chỉ thời gian cùng loại đều hợp
+vocab:1291500,砂,味,力,心,,duyet,"soạn 25/12/2026; duyệt theo ủy quyền tác giả 25/12/2026, chưa người bản ngữ soát","loại: 火, 字 (hợp hoặc mơ hồ)"
+vocab:1293640,さ来月,,,,1,duyet,"soạn 25/12/2026; duyệt theo ủy quyền tác giả 25/12/2026, chưa người bản ngữ soát",bỏ: từ chỉ thời gian cùng loại đều hợp
+vocab:1293650,さ来週,,,,1,duyet,"soạn 25/12/2026; duyệt theo ủy quyền tác giả 25/12/2026, chưa người bản ngữ soát",bỏ: từ chỉ thời gian cùng loại đều hợp
+vocab:1293700,最も,,,,1,duyet,"soạn 25/12/2026; duyệt theo ủy quyền tác giả 25/12/2026, chưa người bản ngữ soát",bỏ: phó từ cùng loại (特に) cũng hợp
+vocab:1293780,最近,,,,1,duyet,"soạn 25/12/2026; duyệt theo ủy quyền tác giả 25/12/2026, chưa người bản ngữ soát",bỏ: từ chỉ thời gian cùng loại đều hợp
+vocab:1293810,最後,,,,1,duyet,"soạn 25/12/2026; duyệt theo ủy quyền tác giả 25/12/2026, chưa người bản ngữ soát","bỏ: 帰り, 出発 đều hợp sau まで"
+vocab:1293990,最初,,,,1,duyet,"soạn 25/12/2026; duyệt theo ủy quyền tác giả 25/12/2026, chưa người bản ngữ soát",bỏ: phó từ/thời gian cùng loại hợp
+vocab:1294330,妻,人口,台風,下着,,duyet,"soạn 25/12/2026; duyệt theo ủy quyền tác giả 25/12/2026, chưa người bản ngữ soát","loại: 小鳥, 店員 (làm chủ ngữ được)"
+vocab:1295530,細かい,,,,1,duyet,"soạn 25/12/2026; duyệt theo ủy quyền tác giả 25/12/2026, chưa người bản ngữ soát","bỏ: 正しい, ひどい, すばらしい字 đều hợp"
+vocab:1297110,坂,味,力,心,,duyet,"soạn 25/12/2026; duyệt theo ủy quyền tác giả 25/12/2026, chưa người bản ngữ soát","loại: 字, 日 (hợp)"
+vocab:1303770,産業,,,,1,duyet,"soạn 25/12/2026; duyệt theo ủy quyền tác giả 25/12/2026, chưa người bản ngữ soát","bỏ: 人口, 工業 và nhiều từ hợp"
+vocab:1304420,しばらく,すっかり,ぜんぜん,ちっとも,,duyet,"soạn 25/12/2026; duyệt theo ủy quyền tác giả 25/12/2026, chưa người bản ngữ soát","loại: しっかり, そろそろ (hợp)"
+vocab:1304680,残念,,,,1,duyet,"soạn 25/12/2026; duyệt theo ủy quyền tác giả 25/12/2026, chưa người bản ngữ soát","bỏ: tính từ na cùng loại (大事, 親切, だめ) đều hợp"
+vocab:1307770,子,下着,力,味,,duyet,"soạn 25/12/2026; duyệt theo ủy quyền tác giả 25/12/2026, chưa người bản ngữ soát",
+vocab:1308090,市,下着,力,味,,duyet,"soạn 25/12/2026; duyệt theo ủy quyền tác giả 25/12/2026, chưa người bản ngữ soát","loại: 子, 会場"
+vocab:1308690,市民,人口,下着,台風,,duyet,"soạn 25/12/2026; duyệt theo ủy quyền tác giả 25/12/2026, chưa người bản ngữ soát","loại: 店員, 運転手, 大学生 (hợp)"
+vocab:1309650,指,味,字,音,,duyet,"soạn 25/12/2026; duyệt theo ủy quyền tác giả 25/12/2026, chưa người bản ngữ soát",loại: 親
+vocab:1310050,指輪,,,,1,duyet,"soạn 25/12/2026; duyệt theo ủy quyền tác giả 25/12/2026, chưa người bản ngữ soát",bỏ: 買う nhận gần mọi danh từ
+vocab:1310260,支度,人口,台風,下着,,duyet,"soạn 25/12/2026; duyệt theo ủy quyền tác giả 25/12/2026, chưa người bản ngữ soát","loại: 出発, 会話, 世話 (hợp)"
+vocab:1310460,うまい,,,,1,duyet,"soạn 25/12/2026; duyệt theo ủy quyền tác giả 25/12/2026, chưa người bản ngữ soát","bỏ: ひどい, おかしい, すばらしい đều hợp"
+vocab:1310530,枝,味,力,字,,duyet,"soạn 25/12/2026; duyệt theo ủy quyền tác giả 25/12/2026, chưa người bản ngữ soát","loại: 間, 心"
+vocab:1311450,糸,,,,1,duyet,"soạn 25/12/2026; duyệt theo ủy quyền tác giả 25/12/2026, chưa người bản ngữ soát",bỏ: 買う nhận gần mọi danh từ
+vocab:1312350,試験,,,,1,duyet,"soạn 25/12/2026; duyệt theo ủy quyền tác giả 25/12/2026, chưa người bản ngữ soát","bỏ: 入学, 出発, 会話 đều hợp"
+vocab:1312420,試合,人口,下着,屋上,,duyet,"soạn 25/12/2026; duyệt theo ủy quyền tác giả 25/12/2026, chưa người bản ngữ soát","loại: 台風, 出発, 会場 (hợp)"
+vocab:1313080,歯医者,人口,下着,医学,,duyet,"soạn 25/12/2026; duyệt theo ủy quyền tác giả 25/12/2026, chưa người bản ngữ soát","loại: 研究室, 売り場, 新聞社 (địa điểm hợp)"
+vocab:1313580,こと,ごみ,のど,ひげ,,duyet,"soạn 25/12/2026; duyệt theo ủy quyền tác giả 25/12/2026, chưa người bản ngữ soát","loại: つもり, おかげ"
+vocab:1313850,事故,,,,1,duyet,"soạn 25/12/2026; duyệt theo ủy quyền tác giả 25/12/2026, chưa người bản ngữ soát",bỏ: ありました nhận gần mọi danh từ
+vocab:1314400,事務所,,,,1,duyet,"soạn 25/12/2026; duyệt theo ủy quyền tác giả 25/12/2026, chưa người bản ngữ soát",bỏ: nhiều địa điểm hợp
+vocab:1315130,字,力,味,人口,,duyet,"soạn 25/12/2026; duyệt theo ủy quyền tác giả 25/12/2026, chưa người bản ngữ soát","loại: 心, 音 (hợp)"
+vocab:1315240,寺,人口,台風,地理,,duyet,"soạn 25/12/2026; duyệt theo ủy quyền tác giả 25/12/2026, chưa người bản ngữ soát","loại: 会場, 工場"
+vocab:1316300,時代,,,,1,duyet,"soạn 25/12/2026; duyệt theo ủy quyền tác giả 25/12/2026, chưa người bản ngữ soát","bỏ: 医学, 文学, 台風 đều hợp trước の話"
+vocab:1318720,自由,,,,1,duyet,"soạn 25/12/2026; duyệt theo ủy quyền tác giả 25/12/2026, chưa người bản ngữ soát",bỏ: tính từ na cùng loại hợp
+vocab:1320140,失敗,,,,1,duyet,"soạn 25/12/2026; duyệt theo ủy quyền tác giả 25/12/2026, chưa người bản ngữ soát",bỏ: danh từ + する nhiều từ hợp
+vocab:1322700,社会,,,,1,duyet,"soạn 25/12/2026; duyệt theo ủy quyền tác giả 25/12/2026, chưa người bản ngữ soát","bỏ: 医学, 地理, 文学 đều hợp"
+vocab:1322920,社長,人口,下着,工場,,duyet,"soạn 25/12/2026; duyệt theo ủy quyền tác giả 25/12/2026, chưa người bản ngữ soát","loại: 店員, 運転手, 大学生"
+vocab:1323500,じゃま,,,,1,duyet,"soạn 25/12/2026; duyệt theo ủy quyền tác giả 25/12/2026, chưa người bản ngữ soát","bỏ: だめ, 安心 hợp trong ngữ cảnh"
+vocab:1328090,手袋,,,,1,duyet,"soạn 25/12/2026; duyệt theo ủy quyền tác giả 25/12/2026, chưa người bản ngữ soát",bỏ: をして + nhiều danh từ mơ hồ (下着)
+vocab:1329000,趣味,人口,下着,台風,,duyet,"soạn 25/12/2026; duyệt theo ủy quyền tác giả 25/12/2026, chưa người bản ngữ soát","loại: 世界, 意見 (hợp)"
+vocab:1333090,習慣,人口,下着,台風,,duyet,"soạn 25/12/2026; duyệt theo ủy quyền tác giả 25/12/2026, chưa người bản ngữ soát",
+vocab:1334080,住所,,,,1,duyet,"soạn 25/12/2026; duyệt theo ủy quyền tác giả 25/12/2026, chưa người bản ngữ soát",bỏ: 書く nhận gần mọi danh từ
+vocab:1335080,十分,親切,安心,だめ,,duyet,"soạn 25/12/2026; duyệt theo ủy quyền tác giả 25/12/2026, chưa người bản ngữ soát","loại: 大事, 特別, たいてい"
+vocab:1335440,柔道,人口,台風,屋上,,duyet,"soạn 25/12/2026; duyệt theo ủy quyền tác giả 25/12/2026, chưa người bản ngữ soát","loại: 医学, 会話, 入院 (をしています hợp)"
+vocab:1339460,出席,入院,入学,出発,,duyet,"soạn 25/12/2026; duyệt theo ủy quyền tác giả 25/12/2026, chưa người bản ngữ soát",
+vocab:1340000,出発,,,,1,duyet,"soạn 25/12/2026; duyệt theo ủy quyền tác giả 25/12/2026, chưa người bản ngữ soát","bỏ: 入院, 会話 hợp"
+vocab:1340460,できるだけ,ぜんぜん,ちっとも,すっかり,,duyet,"soạn 25/12/2026; duyệt theo ủy quyền tác giả 25/12/2026, chưa người bản ngữ soát","loại: ずいぶん, なるべく (hợp)"
+vocab:1341670,準備,人口,下着,台風,,duyet,"soạn 25/12/2026; duyệt theo ủy quyền tác giả 25/12/2026, chưa người bản ngữ soát","loại: 世話, 出発 (hợp)"
+vocab:1345250,女性,人口,下着,台風,,duyet,"soạn 25/12/2026; duyệt theo ủy quyền tác giả 25/12/2026, chưa người bản ngữ soát","loại: 店員, 運転手"
+vocab:1345605,そろそろ,ぜんぜん,ちっとも,とうとう,,duyet,"soạn 25/12/2026; duyệt theo ủy quyền tác giả 25/12/2026, chưa người bản ngữ soát",
+vocab:1347710,将来,,,,1,duyet,"soạn 25/12/2026; duyệt theo ủy quyền tác giả 25/12/2026, chưa người bản ngữ soát",bỏ: không có nhiễu cùng loại trong cấp chắc chắn sai (rà 25/12)
+vocab:1347870,小学校,,,,1,duyet,"soạn 25/12/2026; duyệt theo ủy quyền tác giả 25/12/2026, chưa người bản ngữ soát",bỏ: nhiều địa điểm hợp
+vocab:1348430,小説,,,,1,duyet,"soạn 25/12/2026; duyệt theo ủy quyền tác giả 25/12/2026, chưa người bản ngữ soát",bỏ: nhiều danh từ hợp với おもしろい
+vocab:1348530,小鳥,人口,下着,台風,,duyet,"soạn 25/12/2026; duyệt theo ủy quyền tác giả 25/12/2026, chưa người bản ngữ soát",
+vocab:1349410,とこや,ケーキ,ぶどう,ごみ,,duyet,"soạn 25/12/2026; duyệt theo ủy quyền tác giả 25/12/2026, chưa người bản ngữ soát","loại: ビル, 店"
+vocab:1349480,承知,人口,下着,台風,,duyet,"soạn 25/12/2026; duyệt theo ủy quyền tác giả 25/12/2026, chưa người bản ngữ soát","loại: 出発, 入院 (hợp)"
+vocab:1349610,招待,出発,入院,入学,,duyet,"soạn 25/12/2026; duyệt theo ủy quyền tác giả 25/12/2026, chưa người bản ngữ soát","loại: 世話, 会話"
+vocab:1350080,消しゴム,,,,1,duyet,"soạn 25/12/2026; duyệt theo ủy quyền tác giả 25/12/2026, chưa người bản ngữ soát",bỏ: 貸す nhận gần mọi vật
+vocab:1351430,紹介,出発,入院,入学,,duyet,"soạn 25/12/2026; duyệt theo ủy quyền tác giả 25/12/2026, chưa người bản ngữ soát",loại: 世話 (hợp)
+vocab:1355810,場合,人口,下着,世界,,duyet,"soạn 25/12/2026; duyệt theo ủy quyền tác giả 25/12/2026, chưa người bản ngữ soát",
+vocab:1355850,場所,人口,下着,台風,,duyet,"soạn 25/12/2026; duyệt theo ủy quyền tác giả 25/12/2026, chưa người bản ngữ soát","loại: 会場, 仕方 (hợp)"
+vocab:1356750,畳,味,力,字,,duyet,"soạn 25/12/2026; duyệt theo ủy quyền tác giả 25/12/2026, chưa người bản ngữ soát","loại: 火, 間, 心"
+vocab:1358490,食事,人口,下着,台風,,duyet,"soạn 25/12/2026; duyệt theo ủy quyền tác giả 25/12/2026, chưa người bản ngữ soát","loại: 会話, 世話 (hợp)"
+vocab:1358680,食料品,人口,入院,医学,,duyet,"soạn 25/12/2026; duyệt theo ủy quyền tác giả 25/12/2026, chưa người bản ngữ soát","loại: 品物, 下着, 売り場 (mua được)"
+vocab:1360320,寝坊,大事,特別,親切,,duyet,"soạn 25/12/2026; duyệt theo ủy quyền tác giả 25/12/2026, chưa người bản ngữ soát","loại: 安心, じゃま (hợp)"
+vocab:1360480,心,味,力,火,,duyet,"soạn 25/12/2026; duyệt theo ủy quyền tác giả 25/12/2026, chưa người bản ngữ soát","loại: 字, 音"
+vocab:1360930,心配,大事,特別,急,,duyet,"soạn 25/12/2026; duyệt theo ủy quyền tác giả 25/12/2026, chưa người bản ngữ soát","loại: 安心, そう (hợp)"
+vocab:1362400,新聞社,,,,1,duyet,"soạn 25/12/2026; duyệt theo ủy quyền tác giả 25/12/2026, chưa người bản ngữ soát",bỏ: nhiều địa điểm hợp
+vocab:1362490,森,味,力,字,,duyet,"soạn 25/12/2026; duyệt theo ủy quyền tác giả 25/12/2026, chưa người bản ngữ soát","loại: 火, 心, 音"
+vocab:1362640,深い,正しい,うまい,うれしい,,duyet,"soạn 25/12/2026; duyệt theo ủy quyền tác giả 25/12/2026, chưa người bản ngữ soát","loại: すばらしい, ひどい"
+vocab:1364670,神社,人口,下着,台風,,duyet,"soạn 25/12/2026; duyệt theo ủy quyền tác giả 25/12/2026, chưa người bản ngữ soát","loại: 教会, 会場, 工場"
+vocab:1365040,親,味,字,力,,duyet,"soạn 25/12/2026; duyệt theo ủy quyền tác giả 25/12/2026, chưa người bản ngữ soát",
+vocab:1365250,親切,,,,1,duyet,"soạn 25/12/2026; duyệt theo ủy quyền tác giả 25/12/2026, chưa người bản ngữ soát","bỏ: 大事, 特別, だめ hợp"
+vocab:1367120,人形,,,,1,duyet,"soạn 25/12/2026; duyệt theo ủy quyền tác giả 25/12/2026, chưa người bản ngữ soát",bỏ: すき nhận gần mọi danh từ
+vocab:1367300,人口,,,,1,duyet,"soạn 25/12/2026; duyệt theo ủy quyền tác giả 25/12/2026, chưa người bản ngữ soát","bỏ: 工場, 台風 và nhiều từ hợp với 多い"
+vocab:1369900,ごみ,,,,1,duyet,"soạn 25/12/2026; duyệt theo ủy quyền tác giả 25/12/2026, chưa người bản ngữ soát",bỏ: ra ngoài cùng nhiều đồ vật khác
+vocab:1371320,水泳,,,,1,duyet,"soạn 25/12/2026; duyệt theo ủy quyền tác giả 25/12/2026, chưa người bản ngữ soát","bỏ: テニス, ピアノ... hợp"
+vocab:1371920,水道,人口,下着,台風,,duyet,"soạn 25/12/2026; duyệt theo ủy quyền tác giả 25/12/2026, chưa người bản ngữ soát","loại: 世界, 工場, 屋上"
+vocab:1372800,ずいぶん,ぜんぜん,ちっとも,そろそろ,,duyet,"soạn 25/12/2026; duyệt theo ủy quyền tác giả 25/12/2026, chưa người bản ngữ soát","loại: しっかり, すっかり, とうとう, どんどん (hợp)"
+vocab:1372980,数学,人口,下着,台風,,duyet,"soạn 25/12/2026; duyệt theo ủy quyền tác giả 25/12/2026, chưa người bản ngữ soát","loại: 医学, 文学, 地理 (hợp)"
+vocab:1373860,世界,人口,下着,台風,,duyet,"soạn 25/12/2026; duyệt theo ủy quyền tác giả 25/12/2026, chưa người bản ngữ soát",
+vocab:1374300,世話,人口,下着,台風,,duyet,"soạn 25/12/2026; duyệt theo ủy quyền tác giả 25/12/2026, chưa người bản ngữ soát",loại: 入院 (hợp)
+vocab:1374530,ぜひ,さっき,やっと,もし,,duyet,"soạn 25/12/2026; duyệt theo ủy quyền tác giả 25/12/2026, chưa người bản ngữ soát","loại: きっと, たまに (hợp)"
+vocab:1374550,凄い,正しい,うまい,よろしい,,duyet,"soạn 25/12/2026; duyệt theo ủy quyền tác giả 25/12/2026, chưa người bản ngữ soát","loại: ひどい, おかしい, うれしい"
+vocab:1375620,なるべく,ぜんぜん,ちっとも,すっかり,,duyet,"soạn 25/12/2026; duyệt theo ủy quyền tác giả 25/12/2026, chưa người bản ngữ soát","loại: しっかり, ずいぶん"
+vocab:1375820,なるほど,,,,1,duyet,"soạn 25/12/2026; duyệt theo ủy quyền tác giả 25/12/2026, chưa người bản ngữ soát","bỏ: thán từ うん, あ đều hợp"
+vocab:1375970,政治,,,,1,duyet,"soạn 25/12/2026; duyệt theo ủy quyền tác giả 25/12/2026, chưa người bản ngữ soát","bỏ: 医学, 地理, 文学 đều hợp"
+vocab:1376310,星,味,力,音,,duyet,"soạn 25/12/2026; duyệt theo ủy quyền tác giả 25/12/2026, chưa người bản ngữ soát","loại: 小鳥, 台風 (hợp)"
+vocab:1376600,正しい,,,,1,duyet,"soạn 25/12/2026; duyệt theo ủy quyền tác giả 25/12/2026, chưa người bản ngữ soát","bỏ: ひどい, おかしい, すばらしい hợp"
+vocab:1378860,生活,,,,1,duyet,"soạn 25/12/2026; duyệt theo ủy quyền tác giả 25/12/2026, chưa người bản ngữ soát","bỏ: 文学, 教会 hợp"
+vocab:1378990,生産,出発,入院,入学,,duyet,"soạn 25/12/2026; duyệt theo ủy quyền tác giả 25/12/2026, chưa người bản ngữ soát",
+vocab:1379750,盛ん,親切,急,安心,,duyet,"soạn 25/12/2026; duyệt theo ủy quyền tác giả 25/12/2026, chưa người bản ngữ soát","loại: 大事, 特別, だめ"
+vocab:1381100,西洋,人口,下着,台風,,duyet,"soạn 25/12/2026; duyệt theo ủy quyền tác giả 25/12/2026, chưa người bản ngữ soát","loại: 世界, 教会, 工場"
+vocab:1382250,席,,,,1,duyet,"soạn 25/12/2026; duyệt theo ủy quyền tác giả 25/12/2026, chưa người bản ngữ soát","bỏ: 会場, 屋上 hợp"
+vocab:1382370,昔,今夜,さ来月,さ来週,,duyet,"soạn 25/12/2026; duyệt theo ủy quyền tác giả 25/12/2026, chưa người bản ngữ soát","loại: 一度, 大体 (hợp)"
+vocab:1382440,石,,,,1,duyet,"soạn 25/12/2026; duyệt theo ủy quyền tác giả 25/12/2026, chưa người bản ngữ soát",bỏ: あります nhận nhiều danh từ
+vocab:1382980,つもり,ごみ,ガラス,ひげ,,duyet,"soạn 25/12/2026; duyệt theo ủy quyền tác giả 25/12/2026, chưa người bản ngữ soát","loại: こと, おかげ (hợp)"
+vocab:1383260,あかちゃん,人口,下着,台風,,duyet,"soạn 25/12/2026; duyệt theo ủy quyền tác giả 25/12/2026, chưa người bản ngữ soát","loại: 小鳥, 店員"
+vocab:1383310,赤ん坊,人口,下着,医学,,duyet,"soạn 25/12/2026; duyệt theo ủy quyền tác giả 25/12/2026, chưa người bản ngữ soát","loại: 運転手, 小学校 (hợp)"
+vocab:1386460,説明,出発,入院,入学,,duyet,"soạn 25/12/2026; duyệt theo ủy quyền tác giả 25/12/2026, chưa người bản ngữ soát",loại: 会話 (hợp)
+vocab:1387240,まず,ほど,もし,さっき,,duyet,"soạn 25/12/2026; duyệt theo ủy quyền tác giả 25/12/2026, chưa người bản ngữ soát","loại: ぜひ, きっと"
+vocab:1388410,先輩,台風,下着,屋上,,duyet,"soạn 25/12/2026; duyệt theo ủy quyền tác giả 25/12/2026, chưa người bản ngữ soát","loại: 店員, 運転手"
+vocab:1390360,戦争,,,,1,duyet,"soạn 25/12/2026; duyệt theo ủy quyền tác giả 25/12/2026, chưa người bản ngữ soát",bỏ: 台風 và nhiều từ hợp với 見る
+vocab:1390800,浅い,正しい,うまい,うれしい,,duyet,"soạn 25/12/2026; duyệt theo ủy quyền tác giả 25/12/2026, chưa người bản ngữ soát",loại: すばらしい
+vocab:1391780,線,台風,人口,味,,duyet,"soạn 25/12/2026; duyệt theo ủy quyền tác giả 25/12/2026, chưa người bản ngữ soát",loại: 子 (hợp)
+vocab:1395620,ぜんぜん,,,,1,duyet,"soạn 25/12/2026; duyệt theo ủy quyền tác giả 25/12/2026, chưa người bản ngữ soát","bỏ: ほとんど, ちっとも, それほど cũng hợp"
+vocab:1396840,祖父,人口,下着,台風,,duyet,"soạn 25/12/2026; duyệt theo ủy quyền tác giả 25/12/2026, chưa người bản ngữ soát",loại: 店員 (hợp)
+vocab:1396860,祖母,人口,下着,台風,,duyet,"soạn 25/12/2026; duyệt theo ủy quyền tác giả 25/12/2026, chưa người bản ngữ soát",
+vocab:1397300,すばらしい,,,,1,duyet,"soạn 25/12/2026; duyệt theo ủy quyền tác giả 25/12/2026, chưa người bản ngữ soát","bỏ: うれしい, よろしい, おかしい hợp"
+vocab:1401210,相談,出発,入院,入学,,duyet,"soạn 25/12/2026; duyệt theo ủy quyền tác giả 25/12/2026, chưa người bản ngữ soát",loại: 会話 (hợp)
+vocab:1401910,草,味,力,字,,duyet,"soạn 25/12/2026; duyệt theo ủy quyền tác giả 25/12/2026, chưa người bản ngữ soát","loại: 火, 心"
+vocab:1404390,息子,人口,下着,会場,,duyet,"soạn 25/12/2026; duyệt theo ủy quyền tác giả 25/12/2026, chưa người bản ngữ soát","loại: 店員, 運転手, 大学生"
+vocab:1405890,卒業,人口,入院,会話,,duyet,"soạn 25/12/2026; duyệt theo ủy quyền tác giả 25/12/2026, chưa người bản ngữ soát",loại: 入学 (hợp)
+vocab:1409110,だめ,,,,1,duyet,"soạn 25/12/2026; duyệt theo ủy quyền tác giả 25/12/2026, chưa người bản ngữ soát",bỏ: cần 〜てはだめ; nhiều ứng viên khó kiểm
+vocab:1411300,退院,,,,1,duyet,"soạn 25/12/2026; duyệt theo ủy quyền tác giả 25/12/2026, chưa người bản ngữ soát","bỏ: 入院, 出発 hợp"
+vocab:1413260,大学生,人口,下着,会場,,duyet,"soạn 25/12/2026; duyệt theo ủy quyền tác giả 25/12/2026, chưa người bản ngữ soát","loại: 高校生, 運転手, お金持ち (hợp)"
+vocab:1413940,大事,,,,1,duyet,"soạn 25/12/2026; duyệt theo ủy quyền tác giả 25/12/2026, chưa người bản ngữ soát","bỏ: 特別, だめ, まじめ cũng hợp"
+vocab:1414470,大体,来週,さ来月,さ来週,,duyet,"soạn 25/12/2026; duyệt theo ủy quyền tác giả 25/12/2026, chưa người bản ngữ soát","loại: 昼間, 一度"
+vocab:1414580,たいてい,,,,1,duyet,"soạn 25/12/2026; duyệt theo ủy quyền tác giả 25/12/2026, chưa người bản ngữ soát",bỏ: phó từ nhiều từ hợp
+vocab:1414920,大分,一度,今夜,昼間,,duyet,"soạn 25/12/2026; duyệt theo ủy quyền tác giả 25/12/2026, chưa người bản ngữ soát",loại: 大体
+vocab:1416700,棚,味,力,字,,duyet,"soạn 25/12/2026; duyệt theo ủy quyền tác giả 25/12/2026, chưa người bản ngữ soát","loại: 間, 火"
+vocab:1419860,暖房,人口,台風,地理,,duyet,"soạn 25/12/2026; duyệt theo ủy quyền tác giả 25/12/2026, chưa người bản ngữ soát",loại: 下着 (つける hợp)
+vocab:1420160,男性,人口,下着,台風,,duyet,"soạn 25/12/2026; duyệt theo ủy quyền tác giả 25/12/2026, chưa người bản ngữ soát","loại: 店員, 運転手"
+vocab:1421210,地震,,,,1,duyet,"soạn 25/12/2026; duyệt theo ủy quyền tác giả 25/12/2026, chưa người bản ngữ soát","bỏ: 台風, 工場 hợp"
+vocab:1421540,地理,,,,1,duyet,"soạn 25/12/2026; duyệt theo ủy quyền tác giả 25/12/2026, chưa người bản ngữ soát","bỏ: 医学, 文学 hợp"
+vocab:1421630,恥ずかしい,,,,1,duyet,"soạn 25/12/2026; duyệt theo ủy quyền tác giả 25/12/2026, chưa người bản ngữ soát",bỏ: tính từ cùng loại hợp
+vocab:1423240,着物,人口,台風,工場,,duyet,"soạn 25/12/2026; duyệt theo ủy quyền tác giả 25/12/2026, chưa người bản ngữ soát",loại: 下着 (hợp)
+vocab:1423650,中学校,人口,下着,医学,,duyet,"soạn 25/12/2026; duyệt theo ủy quyền tác giả 25/12/2026, chưa người bản ngữ soát","loại: 小学校, 研究室, 会場"
+vocab:1426290,昼休み,,,,1,duyet,"soạn 25/12/2026; duyệt theo ủy quyền tác giả 25/12/2026, chưa người bản ngữ soát",bỏ: từ chỉ thời gian cùng loại hợp
+vocab:1426530,注意,出発,入院,入学,,duyet,"soạn 25/12/2026; duyệt theo ủy quyền tác giả 25/12/2026, chưa người bản ngữ soát",
+vocab:1426590,注射,人口,下着,台風,,duyet,"soạn 25/12/2026; duyệt theo ủy quyền tác giả 25/12/2026, chưa người bản ngữ soát","loại: 世話, 入院 (hợp)"
+vocab:1426680,虫,味,力,心,,duyet,"soạn 25/12/2026; duyệt theo ủy quyền tác giả 25/12/2026, chưa người bản ngữ soát","loại: 音, 日 (hợp)"
+vocab:1426920,駐車場,,,,1,duyet,"soạn 25/12/2026; duyệt theo ủy quyền tác giả 25/12/2026, chưa người bản ngữ soát",bỏ: nhiều địa điểm hợp
+vocab:1427360,丁寧,,,,1,duyet,"soạn 25/12/2026; duyệt theo ủy quyền tác giả 25/12/2026, chưa người bản ngữ soát","bỏ: 大事に, 特別に hợp"
+vocab:1431850,珍しい,,,,1,duyet,"soạn 25/12/2026; duyệt theo ủy quyền tác giả 25/12/2026, chưa người bản ngữ soát",bỏ: không có nhiễu cùng loại trong cấp chắc chắn sai (rà 25/12)
+vocab:1437450,適当,親切,急,安心,,duyet,"soạn 25/12/2026; duyệt theo ủy quyền tác giả 25/12/2026, chưa người bản ngữ soát","loại: 大事, 特別"
+vocab:1438770,天気予報,人口,下着,医学,,duyet,"soạn 25/12/2026; duyệt theo ủy quyền tác giả 25/12/2026, chưa người bản ngữ soát","loại: 新聞社, 世界 (hợp)"
+vocab:1440660,展覧会,人口,下着,医学,,duyet,"soạn 25/12/2026; duyệt theo ủy quyền tác giả 25/12/2026, chưa người bản ngữ soát",loại: 会場 教会 世界 (hợp 行きます)
+vocab:1440670,店員,人口,下着,台風,,duyet,"soạn 25/12/2026; duyệt theo ủy quyền tác giả 25/12/2026, chưa người bản ngữ soát",
+vocab:1442750,田舎,人口,下着,医学,,duyet,"soạn 25/12/2026; duyệt theo ủy quyền tác giả 25/12/2026, chưa người bản ngữ soát",loại: 工場 (帰ります hợp)
+vocab:1443660,電灯,人口,下着,台風,,duyet,"soạn 25/12/2026; duyệt theo ủy quyền tác giả 25/12/2026, chưa người bản ngữ soát",
+vocab:1443760,電報,人口,台風,医学,,duyet,"soạn 25/12/2026; duyệt theo ủy quyền tác giả 25/12/2026, chưa người bản ngữ soát",loại: 品物 下着 (送る hợp)
+vocab:1444980,都合,人口,医学,入学,,duyet,"soạn 25/12/2026; duyệt theo ủy quyền tác giả 25/12/2026, chưa người bản ngữ soát",loại: 会場 意見 品物 時代 (が悪い hợp)
+vocab:1446760,島,人口,下着,医学,,duyet,"soạn 25/12/2026; duyệt theo ủy quyền tác giả 25/12/2026, chưa người bản ngữ soát",loại: 工場 教会
+vocab:1448580,湯,世話,会話,入院,,duyet,"soạn 25/12/2026; duyệt theo ủy quyền tác giả 25/12/2026, chưa người bản ngữ soát",
+vocab:1449530,答え,人口,下着,台風,,duyet,"soạn 25/12/2026; duyệt theo ủy quyền tác giả 25/12/2026, chưa người bản ngữ soát",
+vocab:1449890,とうとう,,,,1,duyet,"soạn 25/12/2026; duyệt theo ủy quyền tác giả 25/12/2026, chưa người bản ngữ soát",bỏ: phó từ cùng loại đều hợp
+vocab:1451490,動物園,人口,下着,医学,,duyet,"soạn 25/12/2026; duyệt theo ủy quyền tác giả 25/12/2026, chưa người bản ngữ soát",loại: 工場 教会 旅館 会場
+vocab:1454180,道具,人口,台風,地理,,duyet,"soạn 25/12/2026; duyệt theo ủy quyền tác giả 25/12/2026, chưa người bản ngữ soát",loại: 品物 下着
+vocab:1454670,特に,,,,1,duyet,"soạn 25/12/2026; duyệt theo ủy quyền tác giả 25/12/2026, chưa người bản ngữ soát",bỏ: phó từ cùng loại đều hợp
+vocab:1454750,特急,人口,下着,医学,,duyet,"soạn 25/12/2026; duyệt theo ủy quyền tác giả 25/12/2026, chưa người bản ngữ soát",loại: 急行
+vocab:1455280,特別,,,,1,duyet,"soạn 25/12/2026; duyệt theo ủy quyền tác giả 25/12/2026, chưa người bản ngữ soát","bỏ: adj-na cùng loại (親切, だめ...) hợp được trong ngữ cảnh lạ"
+vocab:1457730,うち,,,,1,duyet,"soạn 25/12/2026; duyệt theo ủy quyền tác giả 25/12/2026, chưa người bản ngữ soát",bỏ: không có nhiễu cùng loại trong cấp chắc chắn sai (rà 25/12)
+vocab:1463770,日,人口,下着,医学,,duyet,"soạn 25/12/2026; duyệt theo ủy quyền tác giả 25/12/2026, chưa người bản ngữ soát",loại: 間 (雨の間は hợp)
+vocab:1463930,日記,下着,台風,屋上,,duyet,"soạn 25/12/2026; duyệt theo ủy quyền tác giả 25/12/2026, chưa người bản ngữ soát",loại: 意見 会話
+vocab:1465720,入院,人口,下着,医学,,duyet,"soạn 25/12/2026; duyệt theo ủy quyền tác giả 25/12/2026, chưa người bản ngữ soát",loại: 入学 出発 世話 会話 (しました hợp)
+vocab:1465850,入学,人口,下着,台風,,duyet,"soạn 25/12/2026; duyệt theo ủy quyền tác giả 25/12/2026, chưa người bản ngữ soát",loại: 入院
+vocab:1467710,熱,,,,1,duyet,"soạn 25/12/2026; duyệt theo ủy quyền tác giả 25/12/2026, chưa người bản ngữ soát",bỏ: 今日は＿＿があります quá mở (台風 医学 地理 用 đều hợp)
+vocab:1467910,ねっしん,じゃま,楽しみ,そう,,duyet,"soạn 25/12/2026; duyệt theo ủy quyền tác giả 25/12/2026, chưa người bản ngữ soát",loại: まじめ 親切 特別 大事 (に hợp)
+vocab:1472270,拝見,入学,出発,入院,,duyet,"soạn 25/12/2026; duyệt theo ủy quyền tác giả 25/12/2026, chưa người bản ngữ soát",
+vocab:1472800,背中,人口,下着,台風,,duyet,"soạn 25/12/2026; duyệt theo ủy quyền tác giả 25/12/2026, chưa người bản ngữ soát",
+vocab:1476430,はず,,,,1,duyet,"soạn 25/12/2026; duyệt theo ủy quyền tác giả 25/12/2026, chưa người bản ngữ soát",bỏ: từ chức năng ngữ pháp; ứng viên (こと ほど) vẫn đúng ngữ pháp
+vocab:1477170,発音,下着,台風,屋上,,duyet,"soạn 25/12/2026; duyệt theo ủy quyền tác giả 25/12/2026, chưa người bản ngữ soát","loại: 会話 文学 医学 (hợp), 人口"
+vocab:1477950,髪,人口,力,味,,duyet,"soạn 25/12/2026; duyệt theo ủy quyền tác giả 25/12/2026, chưa người bản ngữ soát",loại: 気 日 間 音 (が長い hợp)
+vocab:1480670,反対,じゃま,たいてい,ソフト,,duyet,"soạn 25/12/2026; duyệt theo ủy quyền tác giả 25/12/2026, chưa người bản ngữ soát",loại: 安心
+vocab:1482340,番組,,,,1,duyet,"soạn 25/12/2026; duyệt theo ủy quyền tác giả 25/12/2026, chưa người bản ngữ soát",bỏ: この＿＿はおもしろいです quá chung
+vocab:1483070,彼,人口,下着,医学,,duyet,"soạn 25/12/2026; duyệt theo ủy quyền tác giả 25/12/2026, chưa người bản ngữ soát",loại: 親
+vocab:1483090,彼ら,人口,下着,台風,,duyet,"soạn 25/12/2026; duyệt theo ủy quyền tác giả 25/12/2026, chưa người bản ngữ soát",
+vocab:1483150,彼女,人口,下着,台風,,duyet,"soạn 25/12/2026; duyệt theo ủy quyền tác giả 25/12/2026, chưa người bản ngữ soát",
+vocab:1484930,非常に,,,,1,duyet,"soạn 25/12/2026; duyệt theo ủy quyền tác giả 25/12/2026, chưa người bản ngữ soát",bỏ: phó từ cùng loại đều hợp
+vocab:1485520,飛行場,人口,下着,医学,,duyet,"soạn 25/12/2026; duyệt theo ủy quyền tác giả 25/12/2026, chưa người bản ngữ soát",loại: 工場 教会 旅館 会場 売り場
+vocab:1486360,美しい,,,,1,duyet,"soạn 25/12/2026; duyệt theo ủy quyền tác giả 25/12/2026, chưa người bản ngữ soát",bỏ: không có nhiễu cùng loại trong cấp chắc chắn sai (rà 25/12)
+vocab:1486460,美術館,人口,下着,台風,,duyet,"soạn 25/12/2026; duyệt theo ủy quyền tác giả 25/12/2026, chưa người bản ngữ soát",loại: 工場 教会 旅館
+vocab:1487400,必ず,,,,1,duyet,"soạn 25/12/2026; duyệt theo ủy quyền tác giả 25/12/2026, chưa người bản ngữ soát",bỏ: phó từ cùng loại đều hợp
+vocab:1487660,必要,親切,安心,まじめ,,duyet,"soạn 25/12/2026; duyệt theo ủy quyền tác giả 25/12/2026, chưa người bản ngữ soát",loại: 大事 特別 じゃま だめ
+vocab:1489340,表,力,味,心,,duyet,"soạn 25/12/2026; duyệt theo ủy quyền tác giả 25/12/2026, chưa người bản ngữ soát",
+vocab:1490670,品物,人口,医学,台風,,duyet,"soạn 25/12/2026; duyệt theo ủy quyền tác giả 25/12/2026, chưa người bản ngữ soát",loại: 下着 小鳥 (店で見ます hợp)
+vocab:1494860,不便,まじめ,ソフト,ねっしん,,duyet,"soạn 25/12/2026; duyệt theo ủy quyền tác giả 25/12/2026, chưa người bản ngữ soát",loại: 安心 特別 親切 だめ
+vocab:1496480,夫,人口,下着,台風,,duyet,"soạn 25/12/2026; duyệt theo ủy quyền tác giả 25/12/2026, chưa người bản ngữ soát",loại: 親
+vocab:1496890,布団,人口,台風,医学,,duyet,"soạn 25/12/2026; duyệt theo ủy quyền tác giả 25/12/2026, chưa người bản ngữ soát",loại: 旅館 工場 下着
+vocab:1497190,普通,親切,楽しみ,まじめ,,duyet,"soạn 25/12/2026; duyệt theo ủy quyền tác giả 25/12/2026, chưa người bản ngữ soát",loại: 特別
+vocab:1499230,ぶどう,ひげ,ガラス,スーツ,,duyet,"soạn 25/12/2026; duyệt theo ủy quyền tác giả 25/12/2026, chưa người bản ngữ soát",loại: ケーキ サラダ ジャム
+vocab:1499460,部長,人口,下着,医学,,duyet,"soạn 25/12/2026; duyệt theo ủy quyền tác giả 25/12/2026, chưa người bản ngữ soát",
+vocab:1500800,復習,人口,下着,台風,,duyet,"soạn 25/12/2026; duyệt theo ủy quyền tác giả 25/12/2026, chưa người bản ngữ soát",loại: 世話 会話 出発
+vocab:1501350,複雑,親切,ソフト,ねっしん,,duyet,"soạn 25/12/2026; duyệt theo ủy quyền tác giả 25/12/2026, chưa người bản ngữ soát",loại: 大事 特別 急 まじめ
+vocab:1505120,文化,下着,屋上,急行,,duyet,"soạn 25/12/2026; duyệt theo ủy quyền tác giả 25/12/2026, chưa người bản ngữ soát",loại: 人口 地理 文学 時代 工場 台風
+vocab:1505190,文学,下着,屋上,急行,,duyet,"soạn 25/12/2026; duyệt theo ủy quyền tác giả 25/12/2026, chưa người bản ngữ soát",loại: 医学 地理 人口 台風
+vocab:1505600,文法,,,,1,duyet,"soạn 25/12/2026; duyệt theo ủy quyền tác giả 25/12/2026, chưa người bản ngữ soát",bỏ: 〜の本 đi với gần như mọi chủ đề
+vocab:1508750,米,力,心,気,,duyet,"soạn 25/12/2026; duyệt theo ủy quyền tác giả 25/12/2026, chưa người bản ngữ soát",loại: 品物 下着
+vocab:1509290,壁,人口,台風,医学,,duyet,"soạn 25/12/2026; duyệt theo ủy quyền tác giả 25/12/2026, chưa người bản ngữ soát",loại: 屋上
+vocab:1509430,別,力,字,心,,duyet,"soạn 25/12/2026; duyệt theo ủy quyền tác giả 25/12/2026, chưa người bản ngữ soát",loại: 親 (親の店 hợp)
+vocab:1510640,変,ソフト,たいてい,ねっしん,,duyet,"soạn 25/12/2026; duyệt theo ủy quyền tác giả 25/12/2026, chưa người bản ngữ soát",loại: 大事 特別 安心 だめ まじめ
+vocab:1512220,返事,人口,下着,台風,,duyet,"soạn 25/12/2026; duyệt theo ủy quyền tác giả 25/12/2026, chưa người bản ngữ soát",loại: 意見 会話
+vocab:1516750,放送,入学,出発,入院,,duyet,"soạn 25/12/2026; duyệt theo ủy quyền tác giả 25/12/2026, chưa người bản ngữ soát",
+vocab:1517480,法律,下着,屋上,急行,,duyet,"soạn 25/12/2026; duyệt theo ủy quyền tác giả 25/12/2026, chưa người bản ngữ soát",loại: 医学 文学 地理 人口 台風
+vocab:1519230,忘れ物,人口,下着,医学,,duyet,"soạn 25/12/2026; duyệt theo ủy quyền tác giả 25/12/2026, chưa người bản ngữ soát",
+vocab:1520120,貿易,人口,台風,入学,,duyet,"soạn 25/12/2026; duyệt theo ủy quyền tác giả 25/12/2026, chưa người bản ngữ soát",loại: 下着 世界 急行 会話
+vocab:1521400,僕,人口,下着,会場,,duyet,"soạn 25/12/2026; duyệt theo ủy quyền tác giả 25/12/2026, chưa người bản ngữ soát",
+vocab:1522050,ほとんど,,,,1,duyet,"soạn 25/12/2026; duyệt theo ủy quyền tác giả 25/12/2026, chưa người bản ngữ soát",bỏ: phó từ cùng loại đều hợp
+vocab:1523400,翻訳,入学,出発,入院,,duyet,"soạn 25/12/2026; duyệt theo ủy quyền tác giả 25/12/2026, chưa người bản ngữ soát",
+vocab:1526920,漫画,人口,下着,台風,,duyet,"soạn 25/12/2026; duyệt theo ủy quyền tác giả 25/12/2026, chưa người bản ngữ soát",loại: 文学 会話 意見
+vocab:1526960,味,,,,1,duyet,"soạn 25/12/2026; duyệt theo ủy quyền tác giả 25/12/2026, chưa người bản ngữ soát",bỏ: ＿＿がいい hợp với 字 音 間 日 品物 会場
+vocab:1527040,味噌,人口,下着,台風,,duyet,"soạn 25/12/2026; duyệt theo ủy quyền tác giả 25/12/2026, chưa người bản ngữ soát",
+vocab:1529330,眠い,,,,1,duyet,"soạn 25/12/2026; duyệt theo ủy quyền tác giả 25/12/2026, chưa người bản ngữ soát",bỏ: tính từ -i cùng loại (うまい うれしい...) đều hợp
+vocab:1529410,夢,人口,医学,入学,,duyet,"soạn 25/12/2026; duyệt theo ủy quyền tác giả 25/12/2026, chưa người bản ngữ soát",loại: 台風 品物 会場 世界
+vocab:1530970,無理,,,,1,duyet,"soạn 25/12/2026; duyệt theo ủy quyền tác giả 25/12/2026, chưa người bản ngữ soát",bỏ: 今日は＿＿です hợp với nhiều adj-na (だめ 大事 特別 急)
+vocab:1531190,娘,人口,下着,台風,,duyet,"soạn 25/12/2026; duyệt theo ủy quyền tác giả 25/12/2026, chưa người bản ngữ soát",loại: 親
+vocab:1533820,毛,力,味,音,,duyet,"soạn 25/12/2026; duyệt theo ủy quyền tác giả 25/12/2026, chưa người bản ngữ soát",loại: 親 (犬の親は白い hợp)
+vocab:1534870,木綿,人口,医学,地理,,duyet,"soạn 25/12/2026; duyệt theo ủy quyền tác giả 25/12/2026, chưa người bản ngữ soát",loại: 下着 別
+vocab:1535780,もちろん,,,,1,duyet,"soạn 25/12/2026; duyệt theo ủy quyền tác giả 25/12/2026, chưa người bản ngữ soát",bỏ: phó từ cùng loại đều hợp
+vocab:1537980,役に立つ,,,,1,duyet,"soạn 25/12/2026; duyệt theo ủy quyền tác giả 25/12/2026, chưa người bản ngữ soát",bỏ: cụm động từ; không có ứng viên cùng dạng
+vocab:1538130,約束,人口,下着,医学,,duyet,"soạn 25/12/2026; duyệt theo ủy quyền tác giả 25/12/2026, chưa người bản ngữ soát",loại: 用 用事 予定
+vocab:1538330,訳,,,,1,duyet,"soạn 25/12/2026; duyệt theo ủy quyền tác giả 25/12/2026, chưa người bản ngữ soát",bỏ: その＿＿を話してください quá chung (台風 医学 入院 出発 đều hợp)
+vocab:1538820,輸出,入学,出発,入院,,duyet,"soạn 25/12/2026; duyệt theo ủy quyền tác giả 25/12/2026, chưa người bản ngữ soát",
+vocab:1538870,輸入,入学,会話,入院,,duyet,"soạn 25/12/2026; duyệt theo ủy quyền tác giả 25/12/2026, chưa người bản ngữ soát",loại: 出発 (外国から hợp một phần)
+vocab:1539040,優しい,,,,1,duyet,"soạn 25/12/2026; duyệt theo ủy quyền tác giả 25/12/2026, chưa người bản ngữ soát",bỏ: tính từ -i cùng loại đều hợp với 先生
+vocab:1542070,遊び,人口,下着,医学,,duyet,"soạn 25/12/2026; duyệt theo ủy quyền tác giả 25/12/2026, chưa người bản ngữ soát",loại: 入学 用
+vocab:1543070,予習,人口,下着,台風,,duyet,"soạn 25/12/2026; duyệt theo ủy quyền tác giả 25/12/2026, chưa người bản ngữ soát",loại: 世話 用意 会話
+vocab:1543240,予定,,,,1,duyet,"soạn 25/12/2026; duyệt theo ủy quyền tác giả 25/12/2026, chưa người bản ngữ soát",bỏ: câu quá mở (来週の＿＿はありません) (rà 25/12)
+vocab:1543750,予約,入学,出発,入院,,duyet,"soạn 25/12/2026; duyệt theo ủy quyền tác giả 25/12/2026, chưa người bản ngữ soát",
+vocab:1546200,用,,,,1,duyet,"soạn 25/12/2026; duyệt theo ủy quyền tác giả 25/12/2026, chưa người bản ngữ soát",bỏ: 今日は＿＿があります quá mở
+vocab:1546220,用意,人口,下着,入学,,duyet,"soạn 25/12/2026; duyệt theo ủy quyền tác giả 25/12/2026, chưa người bản ngữ soát",loại: 世話 会話
+vocab:1546300,用事,人口,屋上,世界,,duyet,"soạn 25/12/2026; duyệt theo ủy quyền tác giả 25/12/2026, chưa người bản ngữ soát",loại: 台風 会話 医学 地理 出発 入学
+vocab:1546550,葉,人口,医学,入学,,duyet,"soạn 25/12/2026; duyệt theo ủy quyền tác giả 25/12/2026, chưa người bản ngữ soát",loại: 火 気
+vocab:1546880,踊り,,,,1,duyet,"soạn 25/12/2026; duyệt theo ủy quyền tác giả 25/12/2026, chưa người bản ngữ soát",bỏ: câu chỉ ràng buộc ở 見ました (rà 25/12)
+vocab:1549660,利用,入学,入院,会話,,duyet,"soạn 25/12/2026; duyệt theo ủy quyền tác giả 25/12/2026, chưa người bản ngữ soát",loại: 出発 世話
+vocab:1550140,理由,,,,1,duyet,"soạn 25/12/2026; duyệt theo ủy quyền tác giả 25/12/2026, chưa người bản ngữ soát",bỏ: ＿＿を教えてください quá chung
+vocab:1550190,裏,力,味,心,,duyet,"soạn 25/12/2026; duyệt theo ủy quyền tác giả 25/12/2026, chưa người bản ngữ soát",loại: 間 字
+vocab:1552760,留守,人口,下着,医学,,duyet,"soạn 25/12/2026; duyệt theo ủy quyền tác giả 25/12/2026, chưa người bản ngữ soát",
+vocab:1553130,旅館,人口,下着,医学,,duyet,"soạn 25/12/2026; duyệt theo ủy quyền tác giả 25/12/2026, chưa người bản ngữ soát",loại: 工場 教会
+vocab:1554010,両方,人口,台風,医学,,duyet,"soạn 25/12/2026; duyệt theo ủy quyền tác giả 25/12/2026, chưa người bản ngữ soát",
+vocab:1554820,力,人口,下着,台風,,duyet,"soạn 25/12/2026; duyệt theo ủy quyền tác giả 25/12/2026, chưa người bản ngữ soát",loại: 気 心 (が強い hợp)
+vocab:1555440,林,人口,下着,医学,,duyet,"soạn 25/12/2026; duyệt theo ủy quyền tác giả 25/12/2026, chưa người bản ngữ soát",loại: 工場 教会 旅館 売り場
+vocab:1556370,例えば,,,,1,duyet,"soạn 25/12/2026; duyệt theo ủy quyền tác giả 25/12/2026, chưa người bản ngữ soát",bỏ: phó từ cùng loại đều hợp
+vocab:1557290,冷房,人口,台風,医学,,duyet,"soạn 25/12/2026; duyệt theo ủy quyền tác giả 25/12/2026, chưa người bản ngữ soát",
+vocab:1558050,歴史,,,,1,duyet,"soạn 25/12/2026; duyệt theo ủy quyền tác giả 25/12/2026, chưa người bản ngữ soát",bỏ: ＿＿の本 hợp với 地理 医学 文学 v.v.
+vocab:1559900,連絡,入学,出発,入院,,duyet,"soạn 25/12/2026; duyệt theo ủy quyền tác giả 25/12/2026, chưa người bản ngữ soát",loại: 世話 会話
+vocab:1562850,腕,人口,下着,医学,,duyet,"soạn 25/12/2026; duyệt theo ủy quyền tác giả 25/12/2026, chưa người bản ngữ soát",loại: 首 心
+vocab:1567450,すり,ガラス,ケーキ,ベル,,duyet,"soạn 25/12/2026; duyệt theo ủy quyền tác giả 25/12/2026, chưa người bản ngữ soát",loại: けんか とこや
+vocab:1576250,一度,,,,1,duyet,"soạn 25/12/2026; duyệt theo ủy quyền tác giả 25/12/2026, chưa người bản ngữ soát",bỏ: phó từ/thời gian cùng loại đều hợp
+vocab:1576900,音,人口,下着,医学,,duyet,"soạn 25/12/2026; duyệt theo ủy quyền tác giả 25/12/2026, chưa người bản ngữ soát",loại: 気 味 (がしました hợp)
+vocab:1578700,工場,人口,下着,地理,,duyet,"soạn 25/12/2026; duyệt theo ủy quyền tác giả 25/12/2026, chưa người bản ngữ soát",loại: 会場 旅館 教会 世界 医学
+vocab:1579720,寂しい,,,,1,duyet,"soạn 25/12/2026; duyệt theo ủy quyền tác giả 25/12/2026, chưa người bản ngữ soát",bỏ: không có nhiễu cùng loại trong cấp chắc chắn sai (rà 25/12)
+vocab:1581710,昼間,,,,1,duyet,"soạn 25/12/2026; duyệt theo ủy quyền tác giả 25/12/2026, chưa người bản ngữ soát",bỏ: từ chỉ thời gian cùng loại đều hợp
+vocab:1582200,途中,,,,1,duyet,"soạn 25/12/2026; duyệt theo ủy quyền tác giả 25/12/2026, chưa người bản ngữ soát",bỏ: ứng viên là phó từ/thời gian cùng loại
+vocab:1588060,受付,,,,1,duyet,"soạn 25/12/2026; duyệt theo ủy quyền tác giả 25/12/2026, chưa người bản ngữ soát",bỏ: câu quá mở (＿＿はあちらです) (rà 25/12)
+vocab:1588550,売り場,人口,入院,出発,,duyet,"soạn 25/12/2026; duyệt theo ủy quyền tác giả 25/12/2026, chưa người bản ngữ soát",
+vocab:1589030,贈り物,人口,医学,入学,,duyet,"soạn 25/12/2026; duyệt theo ủy quyền tác giả 25/12/2026, chưa người bản ngữ soát",loại: 下着 品物
+vocab:1589110,押し入れ,人口,医学,入院,,duyet,"soạn 25/12/2026; duyệt theo ủy quyền tác giả 25/12/2026, chưa người bản ngữ soát",
+vocab:1589590,終わり,人口,下着,医学,,duyet,"soạn 25/12/2026; duyệt theo ủy quyền tác giả 25/12/2026, chưa người bản ngữ soát",loại: 意見 時代
+vocab:1590480,格好,人口,台風,医学,,duyet,"soạn 25/12/2026; duyệt theo ủy quyền tác giả 25/12/2026, chưa người bản ngữ soát",loại: 下着 (をしています hợp)
+vocab:1590770,代わり,人口,下着,台風,,duyet,"soạn 25/12/2026; duyệt theo ủy quyền tác giả 25/12/2026, chưa người bản ngữ soát",
+vocab:1591430,気持ち,人口,台風,医学,,duyet,"soạn 25/12/2026; duyệt theo ủy quyền tác giả 25/12/2026, chưa người bản ngữ soát",
+vocab:1592270,首,人口,下着,台風,,duyet,"soạn 25/12/2026; duyệt theo ủy quyền tác giả 25/12/2026, chưa người bản ngữ soát",loại: 心
+vocab:1592500,具合,人口,下着,台風,,duyet,"soạn 25/12/2026; duyệt theo ủy quyền tác giả 25/12/2026, chưa người bản ngữ soát",
+vocab:1593480,怖い,おいしい,うれしい,よろしい,,duyet,"soạn 25/12/2026; duyệt theo ủy quyền tác giả 25/12/2026, chưa người bản ngữ soát",loại: ひどい おかしい
+vocab:1593570,ご存じ,人口,下着,医学,,duyet,"soạn 25/12/2026; duyệt theo ủy quyền tác giả 25/12/2026, chưa người bản ngữ soát",
+vocab:1593590,ごちそう,アジア,おかげ,おつり,,duyet,"soạn 25/12/2026; duyệt theo ủy quyền tác giả 25/12/2026, chưa người bản ngữ soát",loại: ケーキ サラダ ジャム ステーキ レポート
+vocab:1594110,仕方,人口,下着,屋上,,duyet,"soạn 25/12/2026; duyệt theo ủy quyền tác giả 25/12/2026, chưa người bản ngữ soát",loại: 会話 世話 意見
+vocab:1594400,しっかり,,,,1,duyet,"soạn 25/12/2026; duyệt theo ủy quyền tác giả 25/12/2026, chưa người bản ngữ soát",bỏ: phó từ cùng loại đều hợp
+vocab:1595270,辞典,人口,台風,医学,,duyet,"soạn 25/12/2026; duyệt theo ủy quyền tác giả 25/12/2026, chưa người bản ngữ soát",loại: 下着 品物
+vocab:1596780,台風,人口,下着,医学,,duyet,"soạn 25/12/2026; duyệt theo ủy quyền tác giả 25/12/2026, chưa người bản ngữ soát",loại: 急行 品物 時代
+vocab:1596930,確か,安心,楽しみ,親切,,duyet,"soạn 25/12/2026; duyệt theo ủy quyền tác giả 25/12/2026, chưa người bản ngữ soát",loại: たいてい そう
+vocab:1599340,泥棒,人口,下着,医学,,duyet,"soạn 25/12/2026; duyệt theo ủy quyền tác giả 25/12/2026, chưa người bản ngữ soát",loại: 小鳥 店員
+vocab:1599420,中々,,,,1,duyet,"soạn 25/12/2026; duyệt theo ủy quyền tác giả 25/12/2026, chưa người bản ngữ soát",bỏ: phó từ cùng loại đều hợp
+vocab:1599760,におい,ビル,タイプ,テニス,,duyet,"soạn 25/12/2026; duyệt theo ủy quyền tác giả 25/12/2026, chưa người bản ngữ soát",loại: ベル ガス ケーキ
+vocab:1599800,二階建て,人口,医学,入学,,duyet,"soạn 25/12/2026; duyệt theo ủy quyền tác giả 25/12/2026, chưa người bản ngữ soát",loại: 別 親 小鳥
+vocab:1600160,ねだん,ガラス,ひげ,ビル,,duyet,"soạn 25/12/2026; duyệt theo ủy quyền tác giả 25/12/2026, chưa người bản ngữ soát",
+vocab:1600280,のど,ごみ,ビル,ベル,,duyet,"soạn 25/12/2026; duyệt theo ủy quyền tác giả 25/12/2026, chưa người bản ngữ soát",loại: けが ひげ
+vocab:1600530,乗り物,人口,下着,医学,,duyet,"soạn 25/12/2026; duyệt theo ủy quyền tác giả 25/12/2026, chưa người bản ngữ soát",loại: 急行
+vocab:1601650,引き出し,人口,医学,入院,,duyet,"soạn 25/12/2026; duyệt theo ủy quyền tác giả 25/12/2026, chưa người bản ngữ soát",loại: 工場 売り場
+vocab:1601810,ひげ,,,,1,duyet,"soạn 25/12/2026; duyệt theo ủy quyền tác giả 25/12/2026, chưa người bản ngữ soát",bỏ: 父は＿＿があります hợp với mọi danh từ sở hữu được
+vocab:1602060,ひどい,正しい,うまい,よろしい,,duyet,"soạn 25/12/2026; duyệt theo ủy quyền tác giả 25/12/2026, chưa người bản ngữ soát",loại: おかしい すばらしい うれしい
+vocab:1602800,舟,人口,下着,医学,,duyet,"soạn 25/12/2026; duyệt theo ủy quyền tác giả 25/12/2026, chưa người bản ngữ soát",
+vocab:1604135,お祭り,人口,下着,医学,,duyet,"soạn 25/12/2026; duyệt theo ủy quyền tác giả 25/12/2026, chưa người bản ngữ soát",loại: 台風 会話 入学
+vocab:1604290,周り,人口,下着,医学,,duyet,"soạn 25/12/2026; duyệt theo ủy quyền tác giả 25/12/2026, chưa người bản ngữ soát",loại: 世界 会場 工場
+vocab:1604350,真ん中,人口,下着,医学,,duyet,"soạn 25/12/2026; duyệt theo ủy quyền tác giả 25/12/2026, chưa người bản ngữ soát",
+vocab:1605630,柔らかい,正しい,うれしい,よろしい,,duyet,"soạn 25/12/2026; duyệt theo ủy quyền tác giả 25/12/2026, chưa người bản ngữ soát",loại: うまい ひどい すばらしい おかしい
+vocab:1606810,割合,,,,1,duyet,"soạn 25/12/2026; duyệt theo ủy quyền tác giả 25/12/2026, chưa người bản ngữ soát",bỏ: câu chỉ ràng buộc ở 見ます (rà 25/12)
+vocab:1612770,お祝い,人口,医学,入学,,duyet,"soạn 25/12/2026; duyệt theo ủy quyền tác giả 25/12/2026, chưa người bản ngữ soát",loại: 品物 下着
+vocab:1621470,都,人口,下着,台風,,duyet,"soạn 25/12/2026; duyệt theo ủy quyền tác giả 25/12/2026, chưa người bản ngữ soát",
+vocab:1634500,たまに,,,,1,duyet,"soạn 25/12/2026; duyệt theo ủy quyền tác giả 25/12/2026, chưa người bản ngữ soát",bỏ: phó từ cùng loại đều hợp
+vocab:1929050,アフリカ,おもちゃ,ガソリン,ステレオ,,duyet,"soạn 25/12/2026; duyệt theo ủy quyền tác giả 25/12/2026, chưa người bản ngữ soát",loại: アメリカ アジア あいさつ
+vocab:2005990,泳ぎ方,,,,1,duyet,"soạn 25/12/2026; duyệt theo ủy quyền tác giả 25/12/2026, chưa người bản ngữ soát",bỏ: ＿＿を習いました hợp với nhiều danh từ
+vocab:2008740,そんなに,,,,1,duyet,"soạn 25/12/2026; duyệt theo ủy quyền tác giả 25/12/2026, chưa người bản ngữ soát",bỏ: phó từ cùng loại đều hợp
+vocab:2015610,もうすぐ,,,,1,duyet,"soạn 25/12/2026; duyệt theo ủy quyền tác giả 25/12/2026, chưa người bản ngữ soát",bỏ: cụm thời gian; ứng viên cùng loại đều hợp
+vocab:2085080,ああ,,,,1,duyet,"soạn 25/12/2026; duyệt theo ủy quyền tác giả 25/12/2026, chưa người bản ngữ soát",bỏ: từ chỉ thị cùng loại đều hợp
+vocab:2394370,あ,,,,1,duyet,"soạn 25/12/2026; duyệt theo ủy quyền tác giả 25/12/2026, chưa người bản ngữ soát",bỏ: thán từ
+vocab:2429350,お金持ち,人口,下着,医学,,duyet,"soạn 25/12/2026; duyệt theo ủy quyền tác giả 25/12/2026, chưa người bản ngữ soát",loại: 店員 運転手 大学生
+vocab:2772770,やはり,,,,1,duyet,"soạn 25/12/2026; duyệt theo ủy quyền tác giả 25/12/2026, chưa người bản ngữ soát",bỏ: phó từ cùng loại đều hợp

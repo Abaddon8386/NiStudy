@@ -11,6 +11,7 @@ Mã trong ngoặc là mã commit ngắn. Nguồn: lịch sử commit và nhật 
 ## [Chưa phát hành]
 
 ### Thêm
+- Câu điền từ (trắc nghiệm, thi thử) dùng bộ 3 từ nhiễu soạn sẵn theo từng câu ví dụ, đã rà để chỉ một đáp án đúng: N5 256 câu, N4 285 câu; câu mơ hồ (N5 271, N4 174) không dùng làm câu điền từ. Thiếu bộ hoặc mất mạng thì chọn nhiễu ngẫu nhiên như cũ (19847a5, d3df503, b863cb1). Duyệt theo ủy quyền, chưa người bản ngữ soát.
 - Lệnh `data:ruby-audit`: đối chiếu cách đọc furigana trong nội dung tự soạn với JMdict và KANJIDIC2 (kể cả biến âm, số đếm); báo cáo ghi ngoài repo. Lần chạy 08/12/2026: 3378 cụm, không có cách đọc sai rõ ràng.
 - Màn "Hôm nay ôn" trước phiên ôn: số thẻ đến hạn và thẻ mới, chia theo loại, vài thẻ mẫu không lộ đáp án, thời gian ước tính; màn hết thẻ gợi ý Đọc, Nghe, Kiểm tra (cea49dc).
 - Chọn giọng đọc: giọng tiếng Nhật có trên thiết bị, 5 kiểu giọng (Tự nhiên, Trẻ con, Dễ thương, Trầm, Chậm rõ, chỉnh cao độ và tốc độ), mỗi nhân vật một giọng ở bài nghe và kaiwa; tùy chọn chỉ lưu trên thiết bị (2c3252b).
