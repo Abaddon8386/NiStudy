@@ -102,29 +102,35 @@ function TappableSentence({
   }
   const showVi = global !== flipped;
   return (
-    <div className="flex items-start justify-between gap-2">
-      <div
-        data-testid="sentence"
-        onClick={() => setFlipped((v) => !v)}
-        className="min-h-11 min-w-0 flex-1 cursor-pointer rounded-xl px-1 text-left hover:bg-paper/60"
-      >
-        <span className="block text-[22px] leading-[2.1] [overflow-wrap:anywhere]">
-          <Ruby text={s.ruby || s.ja} hide={!showRuby} onLookup={onLookup} />
-        </span>
-        {showVi ? <span className="block pb-1 text-base text-ink-2">{s.vi}</span> : null}
-      </div>
-      <div className="mt-1.5 flex shrink-0 flex-col items-center gap-1">
-        <button
-          type="button"
-          aria-expanded={showVi}
-          aria-label={`Dịch câu: ${s.ja}`}
+    <div>
+      <div className="flex flex-wrap items-center gap-x-1">
+        <div
+          data-testid="sentence"
           onClick={() => setFlipped((v) => !v)}
-          className="press inline-flex min-h-11 min-w-11 items-center justify-center rounded-full px-2 text-[14px] font-bold text-ink-2 hover:bg-paper/60"
+          className="min-h-11 min-w-0 max-w-full cursor-pointer rounded-xl px-1 text-left hover:bg-paper/60"
         >
-          Dịch
-        </button>
-        <SpeakButton text={sentenceText(s)} label={s.ja} />
+          <span className="block text-[22px] leading-[2.1] [overflow-wrap:anywhere]">
+            <Ruby text={s.ruby || s.ja} hide={!showRuby} onLookup={onLookup} />
+          </span>
+        </div>
+        <div className="flex shrink-0 items-center">
+          <button
+            type="button"
+            aria-expanded={showVi}
+            aria-label={`Dịch câu: ${s.ja}`}
+            onClick={() => setFlipped((v) => !v)}
+            className="press inline-flex min-h-11 min-w-11 items-center justify-center rounded-full px-2 text-[14px] font-bold text-ink-2 hover:bg-paper/60"
+          >
+            Dịch
+          </button>
+          <SpeakButton text={sentenceText(s)} label={s.ja} />
+        </div>
       </div>
+      {showVi ? (
+        <p onClick={() => setFlipped((v) => !v)} className="cursor-pointer px-1 pb-1 text-base text-ink-2">
+          {s.vi}
+        </p>
+      ) : null}
     </div>
   );
 }

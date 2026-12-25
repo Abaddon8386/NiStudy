@@ -406,3 +406,22 @@ for (const [w, h] of [
     expect(await overflow(page)).toBeLessThanOrEqual(0);
   });
 }
+
+test("trình đọc 1440px: nút Dịch sát cuối chữ câu (không đẩy ra mép phải)", async ({ page }) => {
+  await page.setViewportSize({ width: 1440, height: 900 });
+  await mockReading(page);
+  await loginAndWaitHome(page);
+  await page.goto("/doc/n5-a");
+  await expect(page.locator("ruby rt").first()).toBeVisible();
+  const gap = await page.evaluate(() => {
+    const row = document.querySelector('[data-testid="sentence"]')!;
+    const text = row.firstElementChild!.getBoundingClientRect();
+    // Mép phải của chữ thật (không phải của hộp), để câu ngắn cũng đo đúng.
+    const range = document.createRange();
+    range.selectNodeContents(row.firstElementChild!);
+    const textRight = Math.max(text.left, range.getBoundingClientRect().right);
+    const btn = row.parentElement!.querySelector("button")!.getBoundingClientRect();
+    return btn.left - textRight;
+  });
+  expect(gap).toBeLessThanOrEqual(48);
+});
