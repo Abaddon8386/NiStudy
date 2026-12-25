@@ -34,6 +34,7 @@ Mã trong ngoặc là mã commit ngắn. Nguồn: lịch sử commit và nhật 
 - Đường đi hôm nay đánh dấu xong các trạm Kiểm tra nhanh, Luyện đọc, Luyện nghe, Ngữ pháp, Nói, Kaiwa theo ngày (3950a7c, 226eded).
 - Nhãn thiếu giọng tiếng Nhật ở các màn có phát âm, dẫn tới Cài đặt (676530a, e48ec08).
 - Trang chính sách riêng tư nêu thêm các dữ liệu lưu trên thiết bị: lỗi sai, từ đã lưu, kỷ lục luyện từ, mốc chuỗi, dấu kỹ năng trong ngày.
+- Bấm "Quên" làm tổng số thẻ của phiên tăng thì hiện nhãn ngắn "+1 · Thẻ này sẽ quay lại cuối phiên" và báo cho trình đọc màn hình (564fb1b).
 
 ### Thay đổi
 - Giao diện trong app v3 (383fcd0): bầu trời đổi theo giờ (đêm thay cho chế độ tối), "đường đi hôm nay" trên trang chính, nút lún, màn ăn mừng (pháo hoa, trời sao, dấu triện) sau phiên ôn và trắc nghiệm, màu riêng cho từng kỹ năng, sơ đồ mẫu câu ngữ pháp, dấu 合格 ở kết quả thi thử.
@@ -45,6 +46,8 @@ Mã trong ngoặc là mã commit ngắn. Nguồn: lịch sử commit và nhật 
 - Cài đặt lưu tuần tự từng ô; tab cấp có ARIA và phím mũi tên; đếm ngược ngày thi theo ngày lịch; chế độ tập trung ẩn thanh bên; tổng kết trắc nghiệm hiện đủ câu sai.
 - Trang đăng nhập được lưu sẵn để mở khi mất mạng; đăng nhập báo lỗi mạng rõ ràng (2d6d7ba).
 - Thi thử, kaiwa, ghi âm/shadowing lấy người dùng từ phiên đang giữ trong app, nên vẫn lưu đúng khi mất mạng và token hết hạn (6d08063, d0d0b76).
+- XP ôn thẻ tính mỗi thẻ tối đa một lần trong một ngày học: bấm "Quên" rồi gặp lại thẻ trong cùng phiên không được cộng thêm. Tổng XP của tài khoản cũ giảm một lần khi cập nhật. Màn tổng kết phiên đếm XP theo số thẻ (197d05f, migration `20261225000001_xp_per_card_day.sql`).
+- Trang bài đọc trên máy tính: nút Dịch và nút loa nằm ngay sau câu thay vì ở mép phải, hàng câu gọn hơn (82d0814).
 
 ### Sửa
 - Mất mạng khi token hết hạn: chỉ vào chế độ offline khi còn phiên đang làm mới; đăng xuất offline xóa dữ liệu và cookie phiên (d0d0b76).
@@ -54,6 +57,7 @@ Mã trong ngoặc là mã commit ngắn. Nguồn: lịch sử commit và nhật 
 - Hộp thoại chỉ đóng khi bấm ra ngoài hộp; ước tính thời gian ôn kẹp 10–60 giây mỗi thẻ (4a329c4).
 - Hàng nút chấm điểm dính ở đáy trên điện thoại (d0d0b76).
 - Các e2e chập chờn: chờ dấu đăng nhập, chờ font trước khi đo khoảng cách nhãn (1492167, 5479427).
+- Trang chính để mở qua ranh giới ngày học (04:00) tự tải lại số liệu ngày mới (f944f05).
 
 ### Bảo mật
 - Thẻ chưa published bị từ chối ở máy chủ khi gửi lượt ôn (de2991f).
