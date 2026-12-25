@@ -37,13 +37,29 @@ export function viLabel(c: QuizCard): string {
 }
 
 const HAS_KANJI = /[㐀-鿿]/;
+const KANJI_CH = /[㐀-䶿一-鿿豈-﫿々〆ヶ]/u;
+const escapeRe = (x: string) => x.replace(/[.*+?^${}()|[\]\\]/g, "\\$&");
 
-/** Chuỗi `漢字[かな]` cho `<Ruby>`; chữ không có kanji hoặc không có cách đọc thì giữ nguyên. Rỗng nếu thiếu chữ. */
+/**
+ * `漢字[かな]` cho `<Ruby>` với okurigana nằm ngoài ngoặc: 上げる/あげる → `上[あ]げる`, 食べ物/たべもの → `食[た]べ物[もの]`.
+ * Chữ không có kanji hoặc không có cách đọc thì giữ nguyên; không khớp được cách đọc thì chỉ hiện chữ (không bao giờ lộ ngoặc thô).
+ */
+export function rubyMarkup(textRaw: string | null | undefined, readingRaw: string | null | undefined): string {
+  const text = clean(textRaw);
+  const reading = clean(readingRaw);
+  if (!text || !reading || reading === text || !HAS_KANJI.test(text)) return text;
+  // Chia chữ thành đoạn kanji / không kanji; đoạn kanji khớp lười (.+?), đoạn kana khớp nguyên văn trong cách đọc.
+  const runs = text.match(/[㐀-䶿一-鿿豈-﫿々〆ヶ]+|[^㐀-䶿一-鿿豈-﫿々〆ヶ]+/gu) ?? [];
+  const re = new RegExp(`^${runs.map((r) => (KANJI_CH.test(r[0]) ? "(.+?)" : escapeRe(r))).join("")}$`, "u");
+  const m = re.exec(reading);
+  if (!m) return text;
+  let g = 1;
+  return runs.map((r) => (KANJI_CH.test(r[0]) ? `${r}[${m[g++]}]` : r)).join("");
+}
+
+/** Chuỗi furigana cho `<Ruby>` của thẻ (chỉ từ vựng có kanji mới có furigana). Rỗng nếu thiếu chữ. */
 export function jpRuby(c: QuizCard): string {
-  const text = clean(c.text);
-  const reading = clean(c.reading);
-  if (c.kind === "vocab" && text && reading && reading !== text && HAS_KANJI.test(text)) return `${text}[${reading}]`;
-  return text;
+  return c.kind === "vocab" ? rubyMarkup(c.text, c.reading ?? "") : clean(c.text);
 }
 
 export const isUsable = (c: QuizCard) => clean(c.text) !== "" && viLabel(c) !== "";

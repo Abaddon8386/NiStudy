@@ -556,7 +556,7 @@ export function QuizSession() {
               {q.prompt}
             </p>
           )}
-          {q.promptReading && !(listen && !answered) ? (
+          {q.promptReading && q.promptReading !== q.prompt && !(listen && !answered) ? (
             <p lang="ja" className="mt-3 text-[24px] leading-snug text-ink-2">
               {q.promptReading}
             </p>

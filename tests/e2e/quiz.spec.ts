@@ -608,4 +608,26 @@ test.describe("trắc nghiệm: dạng điền từ vào câu (vocab-cloze)", ()
     await page.getByTestId("choice-option").filter({ hasText: new RegExp(`^${right}$`) }).click();
     await expect(page.getByTestId("choice-feedback")).toContainText("Đúng");
   });
+
+  test("tổng kết: câu điền từ sai hiện bằng furigana, không lộ markup, không lặp cách đọc", async ({ page }) => {
+    await setupCloze(page);
+    await goToCloze(page);
+    const texts = (await page.getByTestId("opt-text").allInnerTexts()).map((t) => t.trim());
+    const n = Number((await page.getByTestId("quiz-cloze-vi").innerText()).replace(/\D/g, ""));
+    const right = WORDS[n][0];
+    await page.keyboard.press(String(((texts.indexOf(right) + 1) % 4) + 1));
+    await expect(page.getByTestId("answer-feedback")).toContainText("Sai");
+    // Các câu còn lại trả lời bừa cho tới khi hiện tổng kết.
+    for (let i = 0; i < 10 && !(await page.getByTestId("quiz-score").count()); i++) {
+      await page.keyboard.press("Enter");
+      if (await page.getByTestId("quiz-score").count()) break;
+      await page.keyboard.press("1");
+    }
+    await expect(page.getByTestId("quiz-score")).toBeVisible();
+    const list = page.getByTestId("wrong-list");
+    await expect(list).not.toContainText("[");
+    await expect(list).not.toContainText("］");
+    expect(await list.locator("ruby rt").count()).toBeGreaterThan(0);
+    await expect(list.locator("ruby", { hasText: right }).first()).toBeVisible();
+  });
 });

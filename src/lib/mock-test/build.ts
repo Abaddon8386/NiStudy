@@ -18,6 +18,9 @@ const KANJI = /[㐀-䶿一-鿿々]/u;
 
 const nfc = (s: string | null | undefined) => (s ?? "").normalize("NFC").trim();
 const keyOf = (s: string) => nfc(s).toLowerCase();
+/** "chữ (cách đọc)"; bỏ ngoặc khi thiếu cách đọc hoặc trùng chữ. */
+export const withReading = (text: string | null | undefined, reading: string | null | undefined) =>
+  reading && keyOf(reading) !== keyOf(text ?? "") ? `${text ?? ""} (${reading})` : (text ?? "");
 const byId = <T extends { id: string }>(a: T, b: T) => (a.id < b.id ? -1 : a.id > b.id ? 1 : 0);
 
 /** Bỏ trùng theo chuỗi đã chuẩn hóa NFC, giữ thứ tự và bản NFC. */
@@ -101,7 +104,7 @@ export function vocabQuestions(
         options: q.options,
         optionsLang: "ja",
         correct: q.correctIndex,
-        explain: `Từ cần điền: ${card.text} (${card.reading}) nghĩa là ${card.meaningVi}.`,
+        explain: `Từ cần điền: ${withReading(card.text, card.reading)} nghĩa là ${card.meaningVi}.`,
         translation: null,
         fill: { word: q.cloze.word, markup: q.cloze.slotMarkup ?? q.cloze.word },
       });
@@ -160,7 +163,7 @@ export function vocabQuestions(
       options: o.options,
       optionsLang: "vi",
       correct: o.correct,
-      explain: `${v.word} (${v.reading}) nghĩa là ${v.meaningVi}.`,
+      explain: `${withReading(v.word, v.reading)} nghĩa là ${v.meaningVi}.`,
       translation: null,
     });
   }

@@ -9,6 +9,7 @@ import {
   initialMatch,
   isBoardDone,
   jpRuby,
+  rubyMarkup,
   pickSource,
   tapTile,
   viLabel,
@@ -28,13 +29,30 @@ const many = (n: number, f = vocab) => Array.from({ length: n }, (_, i) => f(i))
 
 describe("nhãn", () => {
   it("từ vựng có kanji + cách đọc → ruby; kana thuần giữ nguyên", () => {
-    expect(jpRuby(vocab(1))).toBe("語1[ご1]");
+    expect(jpRuby(vocab(1))).toBe("語[ご]1");
     expect(jpRuby({ ...vocab(1), text: "ありがとう", reading: "ありがとう" })).toBe("ありがとう");
     expect(jpRuby(kanji(1))).toBe("漢1");
   });
   it("kanji: ÂM HÁN VIỆT · nghĩa", () => {
     expect(viLabel(kanji(1))).toBe("ÂM1 · ý 1");
     expect(viLabel({ ...kanji(1), meaningVi: null })).toBe("ÂM1");
+  });
+});
+
+describe("rubyMarkup: okurigana nằm ngoài ngoặc", () => {
+  it.each([
+    ["上げる", "あげる", "上[あ]げる"],
+    ["新しい", "あたらしい", "新[あたら]しい"],
+    ["頭", "あたま", "頭[あたま]"],
+    ["食べ物", "たべもの", "食[た]べ物[もの]"],
+    ["お茶", "おちゃ", "お茶[ちゃ]"],
+    ["ありがとう", "ありがとう", "ありがとう"],
+    ["熱い", "あつい", "熱[あつ]い"],
+    ["遊ぶ", "あそぶ", "遊[あそ]ぶ"],
+  ])("%s / %s", (t, r, out) => expect(rubyMarkup(t, r)).toBe(out));
+  it("không khớp được thì chỉ hiện chữ, không lộ ngoặc", () => {
+    expect(rubyMarkup("上げる", "のぼる")).toBe("上げる");
+    expect(rubyMarkup("頭", "")).toBe("頭");
   });
 });
 
@@ -111,7 +129,7 @@ describe("phản xạ", () => {
     expect(q.options).toHaveLength(4);
     expect(new Set(q.options).size).toBe(4);
     expect(q.options[q.correctIndex]).toBe("nghĩa 0");
-    expect(q.prompt).toBe("語0[ご0]");
+    expect(q.prompt).toBe("語[ご]0");
   });
   it("nhiễu cùng loại: kanji chỉ lẫn kanji", () => {
     const pool = [...many(6, kanji)];

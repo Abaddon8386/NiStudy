@@ -11,9 +11,11 @@ const cardRows = [
   ...vocabIds.map((id) => ({ id, kind: "vocab", level: "N5" })),
   ...kanjiIds.map((id) => ({ id, kind: "kanji", level: "N5" })),
 ];
-// Từ chỉ gồm kanji + cách đọc kana (đúng định dạng furigana của app).
-const WORDS = [..."日月火水木金土山川田人大小中上下"];
-const KANA = [..."あいうえおかきくけこさしすせそた"];
+// 8 từ đầu (đã học) có okurigana, 8 từ sau chỉ kanji; cách đọc kana (đúng định dạng furigana của app).
+const WORDS = ["上げる", "熱い", "新しい", "遊ぶ", "食べ物", "大きい", "高い", "早い", ..."日月火水木金土山"];
+const KANA = ["あげる", "あつい", "あたらしい", "あそぶ", "たべもの", "おおきい", "たかい", "はやい", ..."あいうえおかきく"];
+// Chữ kanji đầu của từ (ruby chỉ bọc phần kanji; okurigana nằm ngoài).
+const wordIndex = (base: string) => WORDS.findIndex((w) => w.startsWith(base));
 const vocabRows = vocabIds.map((id, i) => ({ card_id: id, word: WORDS[i], reading: KANA[i], meaning_vi: `nghĩa ${i}` }));
 const kanjiRows = kanjiIds.map((id, i) => ({ card_id: id, kanji: `漢${i}`, han_viet_main: `âm${i}`, meaning_vi: `ý ${i}` }));
 const LEARNED = [...vocabIds.slice(0, 8), ...kanjiIds.slice(0, 4)].map((card_id) => ({ card_id }));
@@ -137,6 +139,20 @@ test.describe("Luyện từ", () => {
     await expect(page.getByRole("button", { name: "Chơi Ghép thẻ" })).toBeVisible();
   });
 
+  test("ghép thẻ không lộ markup furigana thô (từ có okurigana)", async ({ page }) => {
+    await setup(page);
+    await startMatch(page);
+    await expect(page.locator("[data-tile]")).toHaveCount(12);
+    expect(await page.getByTestId("match-game").innerText()).not.toContain("[");
+  });
+
+  test("phản xạ không lộ markup furigana thô", async ({ page }) => {
+    await setup(page, { clock: true });
+    await startReflex(page);
+    await expect(page.getByTestId("reflex-game")).toBeVisible();
+    expect(await page.getByTestId("reflex-game").innerText()).not.toContain("[");
+  });
+
   test("ghép kanji: ô Hán Việt hiện nghĩa", async ({ page }) => {
     await setup(page);
     await page.getByLabel("Kanji").check({ force: true });
@@ -151,7 +167,7 @@ test.describe("Luyện từ", () => {
 
     const solve = async () => {
       const base = await page.locator('[data-testid="reflex-prompt"] ruby').evaluate((r) => r.firstChild!.textContent!);
-      return page.getByRole("button", { name: `nghĩa ${WORDS.indexOf(base)}`, exact: true });
+      return page.getByRole("button", { name: `nghĩa ${wordIndex(base)}`, exact: true });
     };
 
     await (await solve()).click();
@@ -160,7 +176,7 @@ test.describe("Luyện từ", () => {
     await page.clock.fastForward(300);
 
     // Sai: chọn một đáp án khác đáp án đúng.
-    const rightIdx = WORDS.indexOf(
+    const rightIdx = wordIndex(
       await page.locator('[data-testid="reflex-prompt"] ruby').evaluate((r) => r.firstChild!.textContent!),
     );
     // Chọn theo tên truy cập (nhãn "nghĩa N"), bỏ đáp án đúng; innerText có cả số phím nên không lọc theo chữ được.

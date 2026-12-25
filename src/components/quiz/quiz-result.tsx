@@ -1,5 +1,6 @@
 import { useState } from "react";
 import type { QuizScore } from "@/lib/domain/quiz";
+import { Cloze } from "@/components/grammar/cloze";
 import { Button } from "@/ui/Button";
 import { Card } from "@/ui/Card";
 import { Notice } from "@/ui/Notice";
@@ -90,8 +91,8 @@ export function QuizResult({
               <Reveal as="li" index={i} key={q.cardId}>
                 <Card tone="sand">
                   <p lang={q.promptIsJapanese ? "ja" : undefined} className="text-[24px] leading-snug font-bold">
-                    {q.prompt}
-                    {q.promptReading ? (
+                    {q.cloze ? <Cloze prompt={q.prompt} fill={q.cloze.word} fillMarkup={q.cloze.slotMarkup} /> : q.prompt}
+                    {q.promptReading && q.promptReading !== q.prompt ? (
                       <span className="ml-3 text-base font-medium text-ink-2">{q.promptReading}</span>
                     ) : null}
                   </p>

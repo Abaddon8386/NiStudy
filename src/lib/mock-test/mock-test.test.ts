@@ -19,6 +19,7 @@ import {
   shortfalls,
   signatureMatches,
   testSignature,
+  withReading,
   MOCK_DURATION_MS,
   MOCK_STORAGE_PREFIX,
   type HistoryEntry,
@@ -458,5 +459,14 @@ describe("chữ ký đề (nội dung đổi)", () => {
     const h = loadHistory(st, "u");
     expect(h[0].sig).toBeUndefined();
     expect(h[1].sig).toBe("ff");
+  });
+});
+
+describe("withReading", () => {
+  it("bỏ ngoặc khi cách đọc rỗng hoặc trùng chữ", () => {
+    expect(withReading("なぜ", "なぜ")).toBe("なぜ");
+    expect(withReading("なぜ", "")).toBe("なぜ");
+    expect(withReading("なぜ", null)).toBe("なぜ");
+    expect(withReading("学校", "がっこう")).toBe("学校 (がっこう)");
   });
 });
