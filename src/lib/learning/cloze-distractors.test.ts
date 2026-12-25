@@ -7,6 +7,9 @@ afterEach(() => {
 });
 
 describe("parseClozeDistractors", () => {
+  it("giữ giá trị null (câu bị bỏ)", () => {
+    expect(parseClozeDistractors({ a: ["x", "y", "z"], b: null })).toEqual({ a: ["x", "y", "z"], b: null });
+  });
   it("giữ mục đúng dạng 3 chuỗi, bỏ mục hỏng", () => {
     expect(parseClozeDistractors({ a: ["x", "y", "z"], b: ["x", "y"], c: ["x", "", "z"], d: "x", e: [1, 2, 3] })).toEqual({ a: ["x", "y", "z"] });
   });

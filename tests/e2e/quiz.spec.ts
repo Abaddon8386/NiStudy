@@ -594,6 +594,22 @@ test.describe("trắc nghiệm: dạng điền từ vào câu (vocab-cloze)", ()
     await expect(page.getByTestId("answer-feedback")).toContainText("Đúng");
   });
 
+  test("thẻ bị bỏ trong bộ từ nhiễu (null): không có câu điền từ cho nó", async ({ page }) => {
+    // Bỏ mọi thẻ: bài vẫn đủ 10 câu từ các dạng khác, không câu nào là điền từ.
+    await page.route("**/data/cloze-distractors.json", (r) => r.fulfill({ json: Object.fromEntries(ids.map((id) => [id, null])) }));
+    await setupCloze(page);
+    for (let i = 0; i < 10; i++) {
+      await expect(page.getByText(`${i + 1} / 10`)).toBeVisible();
+      await expect(page.getByTestId("quiz-cloze-vi")).toHaveCount(0);
+      const prompt = (await page.getByTestId("quiz-prompt").innerText()).trim();
+      const row = rows.find((r) => r.word === prompt) ?? rows.find((r) => r.meaning_vi === prompt);
+      const right = row?.word === prompt ? row.meaning_vi : row?.word;
+      const texts = (await page.getByTestId("opt-text").allInnerTexts()).map((t) => t.trim());
+      await page.keyboard.press(String(texts.indexOf(right ?? "") + 1));
+      await page.keyboard.press("Enter");
+    }
+  });
+
   test("không tải được bộ từ nhiễu (offline/lỗi): vẫn ra câu điền từ với nhiễu ngẫu nhiên", async ({ page }) => {
     await page.route("**/data/cloze-distractors.json", (r) => r.abort());
     await setupCloze(page);

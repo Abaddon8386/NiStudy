@@ -1,4 +1,4 @@
-export type ClozeVocab = { card_id: string; level: string; word: string; reading: string; example_ja?: string | null; meaning_vi?: string };
+export type ClozeVocab = { card_id: string; level: string; word: string; reading: string; example_ja?: string | null; meaning_vi?: string; group?: string };
 export type ClozeRow = Record<string, string>;
 export type ClozeFile = { file: string; level: string; rows: ClozeRow[]; header?: string[]; error?: string };
 export type ClozeCtx = { byId: Map<string, ClozeVocab>; byWord: Map<string, ClozeVocab[]>; kanjiLevels: Map<string, string> };
@@ -8,5 +8,9 @@ export function loadVocabClozeFiles(dir: string): ClozeFile[];
 export function clozeOf(v: { word: string; example_ja?: string | null }): { slot: { before: string; after: string; slot: string }; sentence: string; plain: string } | null;
 export function validateVocabCloze(row: ClozeRow, ctx: ClozeCtx): string[];
 export function validateVocabClozeSet(files: ClozeFile[], vocabList: ClozeVocab[], exampleMap: Map<string, { ja: string }>, kanjiLevels: Map<string, string>): string[];
-export function buildClozeDistractorMap(files: ClozeFile[], includeDrafts: boolean): Record<string, string[]>;
-export function clozeCandidates(v: ClozeVocab, vocabList: ClozeVocab[], kanjiLevels: Map<string, string>, limit?: number): { word: string; meaning_vi: string }[];
+export function buildClozeDistractorMap(files: ClozeFile[], includeDrafts: boolean): Record<string, string[] | null>;
+export function clozeCandidates(v: ClozeVocab, vocabList: ClozeVocab[], kanjiLevels: Map<string, string>, limit?: number): { word: string; meaning_vi: string; group: string; same: boolean }[];
+export function posGroup(tags: readonly string[] | null | undefined): string;
+export const CLOZE_EXCLUDED_GROUPS: Set<string>;
+export const CLOZE_POS_GROUPS: Set<string>;
+export function sameClozeKind(v: ClozeVocab, p: ClozeVocab): boolean;

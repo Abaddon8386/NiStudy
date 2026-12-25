@@ -139,9 +139,13 @@ check('vocab: example_ja/example_vi cùng null hoặc cùng có, tatoeba_id null
   const lvOf = new Map(cards.map((c) => [c.id, c.level]));
   const files = loadVocabClozeFiles(join(root, 'data', 'vi', 'vocab-cloze'));
   const exFiles = loadVocabExampleFiles(join(root, 'data', 'vi', 'vocab-examples'));
+  // Nhóm POS (từ JMdict) lưu sẵn trong build để kiểm không cần JMdict thô.
+  const posFile = join(dir, 'vocab-pos.json');
+  const pos = existsSync(posFile) ? load('vocab-pos.json') : null;
+  check('vocab-pos.json: đủ nhóm POS cho mọi thẻ vocab', pos !== null && vocab.every((v) => typeof pos[v.card_id] === 'string') && Object.keys(pos).length === vocab.length);
   const errs = validateVocabClozeSet(
     files,
-    vocab.map((v) => ({ card_id: v.card_id, level: lvOf.get(v.card_id), word: v.word, reading: v.reading })),
+    vocab.map((v) => ({ card_id: v.card_id, level: lvOf.get(v.card_id), word: v.word, reading: v.reading, group: pos?.[v.card_id] })),
     buildVocabExampleMap(exFiles, true),
     kl,
   );

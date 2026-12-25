@@ -487,6 +487,16 @@ describe("bộ từ nhiễu soạn sẵn cho câu ngữ cảnh", () => {
     }
   });
 
+  it("thẻ bị bỏ (null) không làm câu ngữ cảnh; phần vẫn đủ câu", () => {
+    const base = buildMockTest("N5", "cz6", source({ clozeDistractors: curated })).sections[0].questions.filter((q) => q.kind === "vocab-context");
+    const skipIds = base.map((q) => q.id.replace("v-c:", ""));
+    const t = buildMockTest("N5", "cz6", source({ clozeDistractors: { ...curated, ...Object.fromEntries(skipIds.map((id) => [id, null])) } }));
+    const cq = t.sections[0].questions.filter((q) => q.kind === "vocab-context");
+    expect(cq).toHaveLength(4);
+    for (const q of cq) expect(skipIds).not.toContain(q.id.replace("v-c:", ""));
+    expect(t.sections[0].questions).toHaveLength(12);
+  });
+
   it("không có bộ thì chọn ngẫu nhiên như cũ (đề giống hệt nguồn không có trường này)", () => {
     const a = buildMockTest("N5", "cz2", source());
     const b = buildMockTest("N5", "cz2", source({ clozeDistractors: {} }));

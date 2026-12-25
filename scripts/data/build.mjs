@@ -8,7 +8,7 @@ import { buildKana } from './lib/kana.mjs';
 import { buildGrammar, loadGrammarFiles, validateGrammarSet } from './lib/grammar.mjs';
 import { buildKaiwa, loadKaiwaFiles, validateKaiwaSet } from './lib/kaiwa.mjs';
 import { buildListening, loadListeningFiles, validateListeningSet } from './lib/listening.mjs';
-import { buildClozeDistractorMap, loadVocabClozeFiles, validateVocabClozeSet } from './lib/vocab-cloze.mjs';
+import { buildClozeDistractorMap, loadVocabClozeFiles, posGroup, validateVocabClozeSet } from './lib/vocab-cloze.mjs';
 import { buildVocabExampleMap, loadVocabExampleFiles, validateVocabExampleSet } from './lib/vocab-examples.mjs';
 import { buildReading, loadKanjiLevels, loadReadingFiles, validateReadingSet } from './lib/reading.mjs';
 import { parseKanjidic, parseJmdict, priScore } from './lib/xml.mjs';
@@ -253,10 +253,12 @@ if (exampleErrors.length) {
 const exampleMap = buildVocabExampleMap(exampleFiles, includeDrafts);
 
 // Bộ từ nhiễu soạn sẵn cho câu điền từ (data/vi/vocab-cloze): kiểm trước, lỗi thì dừng build.
+// Nhóm POS (JMdict) của từng thẻ vocab: validator/data:check dùng khi không có JMdict thô.
+const vocabPos = Object.fromEntries([...chosen].map(([seq, c]) => [`vocab:${seq}`, posGroup(c.entry.senses.find((x) => x.pos.length)?.pos)]).sort((a, b) => cmp(a[0], b[0])));
 const clozeFiles = loadVocabClozeFiles(vocabClozeDir);
 const clozeErrors = validateVocabClozeSet(
   clozeFiles,
-  [...chosen].map(([seq, c]) => ({ card_id: `vocab:${seq}`, level: c.level, word: c.word, reading: c.reading })),
+  [...chosen].map(([seq, c]) => ({ card_id: `vocab:${seq}`, level: c.level, word: c.word, reading: c.reading, group: vocabPos[`vocab:${seq}`] })),
   buildVocabExampleMap(exampleFiles, true),
   loadKanjiLevels(join(root, 'data', 'vi', 'kanji.csv')),
 );
@@ -351,6 +353,7 @@ write('grammar_details.json', grammar.details);
 write('reading_passages.json', passages);
 write('kaiwa_scripts.json', kaiwa);
 write('cloze-distractors.json', clozeDistractors);
+write('vocab-pos.json', vocabPos);
 if (publicOutDir) {
   mkdirSync(resolve(publicOutDir), { recursive: true });
   writeFileSync(join(resolve(publicOutDir), 'cloze-distractors.json'), JSON.stringify(clozeDistractors) + '\n', 'utf8');

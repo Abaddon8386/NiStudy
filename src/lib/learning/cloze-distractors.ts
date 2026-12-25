@@ -6,12 +6,13 @@ export const CLOZE_DISTRACTORS_URL = "/data/cloze-distractors.json";
 let promise: Promise<ClozeDistractors | null> | null = null;
 let failedAt = 0;
 
-/** Giữ lại chỉ các mục đúng dạng `[card_id]: [3 chuỗi]`; trả null nếu không phải object. */
+/** Giữ lại chỉ các mục đúng dạng `[card_id]: [3 chuỗi]` hoặc `null` (câu bị bỏ); trả null nếu không phải object. */
 export function parseClozeDistractors(raw: unknown): ClozeDistractors | null {
   if (!raw || typeof raw !== "object" || Array.isArray(raw)) return null;
-  const out: Record<string, string[]> = {};
+  const out: Record<string, string[] | null> = {};
   for (const [id, v] of Object.entries(raw)) {
-    if (Array.isArray(v) && v.length === 3 && v.every((x) => typeof x === "string" && x.trim() !== "")) out[id] = v as string[];
+    if (v === null) out[id] = null;
+    else if (Array.isArray(v) && v.length === 3 && v.every((x) => typeof x === "string" && x.trim() !== "")) out[id] = v as string[];
   }
   return out;
 }

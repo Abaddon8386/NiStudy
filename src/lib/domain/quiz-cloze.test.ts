@@ -144,12 +144,12 @@ describe("dạng vocab-cloze", () => {
 });
 
 describe("bộ từ nhiễu soạn sẵn (curated)", () => {
-  const build = (seed: number, curated?: Record<string, string[]> | null) => {
+  const build = (seed: number, curated?: Record<string, string[] | null> | null) => {
     const learned = [target, ...kanjiFill.slice(0, 9)];
     const r = buildQuiz(learned, [...pool, ...kanjiFill], mulberry32(seed), "read", curated);
     return r.ok ? r.questions : [];
   };
-  const clozeQs = (curated?: Record<string, string[]> | null) =>
+  const clozeQs = (curated?: Record<string, string[] | null> | null) =>
     Array.from({ length: 40 }, (_, s) => build(s, curated)).flat().filter((q) => q.type === "vocab-cloze");
 
   it("có bộ: lựa chọn đúng là từ đích + 3 từ soạn sẵn, kể cả khác dạng đuôi hoặc ngoài pool", () => {
@@ -171,6 +171,16 @@ describe("bộ từ nhiễu soạn sẵn (curated)", () => {
     const base = clozeQs();
     for (const bad of [["安い", "古い"], ["高い", "安い", "古い"], ["安い", "安い", "古い"], ["本", "安い", "古い"], ["", "安い", "古い"]]) {
       expect(clozeQs({ [target.id]: bad })).toEqual(base);
+    }
+  });
+
+  it("thẻ bị bỏ (null): không bao giờ ra câu điền từ, bài vẫn đủ câu từ dạng khác", () => {
+    expect(clozeQs().length).toBeGreaterThan(0);
+    expect(clozeQs({ [target.id]: null })).toEqual([]);
+    for (let seed = 0; seed < 40; seed++) {
+      const r = build(seed, { [target.id]: null });
+      expect(r).toHaveLength(10);
+      expect(r.some((q) => q.type === "vocab-cloze" && q.cardId === target.id)).toBe(false);
     }
   });
 

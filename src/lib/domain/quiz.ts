@@ -90,11 +90,14 @@ function typesFor(card: QuizCard, mode: QuizMode): QuestionType[] {
   return clozeSlot(card) ? ["vocab-meaning", "vocab-word", "vocab-cloze"] : ["vocab-meaning", "vocab-word"];
 }
 
-/** Bộ từ nhiễu soạn sẵn: card_id -> 3 từ (đã được người rà xác nhận chỉ một đáp án đúng). */
-export type ClozeDistractors = Readonly<Record<string, readonly string[]>>;
+/**
+ * Bộ từ nhiễu soạn sẵn: card_id -> 3 từ (đã được người rà xác nhận chỉ một đáp án đúng),
+ * hoặc `null` = câu này không phân biệt được đáp án nên BỎ (thẻ không dùng làm câu điền từ).
+ */
+export type ClozeDistractors = Readonly<Record<string, readonly string[] | null>>;
 
 /** Bộ soạn sẵn dùng được cho câu này không: đủ số từ, khác nhau, khác đáp án, không nằm trong câu. */
-function usableCurated(list: readonly string[] | undefined, word: string, sentencePlain: string): string[] | null {
+function usableCurated(list: readonly string[] | null | undefined, word: string, sentencePlain: string): string[] | null {
   if (!Array.isArray(list) || list.length !== OPTION_COUNT - 1) return null;
   const out = list.map(clean);
   const keys = new Set([key(word), ...out.map(key)]);
@@ -116,6 +119,8 @@ export function buildCloze(
   const slot = clozeSlot(card, requireVi);
   const word = clean(card.text);
   if (!slot || !card.example) return null;
+  // Thẻ bị bỏ trong bộ soạn sẵn (giá trị null): không dùng làm câu điền từ.
+  if (curated && curated[card.id] === null) return null;
   const { sentence, plain: sentencePlain } = clozeSentence(slot);
   const distractors: string[] = usableCurated(curated?.[card.id], word, sentencePlain) ?? [];
   if (distractors.length === 0) {
