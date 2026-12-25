@@ -142,3 +142,40 @@ describe("dạng vocab-cloze", () => {
     }
   });
 });
+
+describe("bộ từ nhiễu soạn sẵn (curated)", () => {
+  const build = (seed: number, curated?: Record<string, string[]> | null) => {
+    const learned = [target, ...kanjiFill.slice(0, 9)];
+    const r = buildQuiz(learned, [...pool, ...kanjiFill], mulberry32(seed), "read", curated);
+    return r.ok ? r.questions : [];
+  };
+  const clozeQs = (curated?: Record<string, string[]> | null) =>
+    Array.from({ length: 40 }, (_, s) => build(s, curated)).flat().filter((q) => q.type === "vocab-cloze");
+
+  it("có bộ: lựa chọn đúng là từ đích + 3 từ soạn sẵn, kể cả khác dạng đuôi hoặc ngoài pool", () => {
+    const qs = clozeQs({ [target.id]: ["とても", "ゆっくり", "あまり"] });
+    expect(qs.length).toBeGreaterThan(0);
+    for (const q of qs) {
+      expect([...q.options].sort()).toEqual(["あまり", "とても", "ゆっくり", "高い"].sort());
+      expect(q.options[q.correctIndex]).toBe("高い");
+    }
+  });
+
+  it("không có bộ cho thẻ này (hoặc null/undefined): chọn ngẫu nhiên như cũ", () => {
+    const base = clozeQs();
+    expect(clozeQs(null)).toEqual(base);
+    expect(clozeQs({ "vocab:999": ["a", "b", "c"] })).toEqual(base);
+  });
+
+  it("bộ hỏng (thiếu từ, trùng đáp án, trùng nhau, nằm trong câu) thì bỏ qua và chọn ngẫu nhiên", () => {
+    const base = clozeQs();
+    for (const bad of [["安い", "古い"], ["高い", "安い", "古い"], ["安い", "安い", "古い"], ["本", "安い", "古い"], ["", "安い", "古い"]]) {
+      expect(clozeQs({ [target.id]: bad })).toEqual(base);
+    }
+  });
+
+  it("vị trí đáp án vẫn xáo theo rng", () => {
+    const idx = new Set(clozeQs({ [target.id]: ["とても", "ゆっくり", "あまり"] }).map((q) => q.correctIndex));
+    expect(idx.size).toBeGreaterThan(1);
+  });
+});

@@ -7,6 +7,7 @@ import {
   addHistory,
   browserStorage,
   buildMockTest,
+  buildMockTestMatching,
   buildPracticeTest,
   clearProgress,
   isExpired,
@@ -15,7 +16,6 @@ import {
   newSeed,
   saveProgress,
   scoreMockTest,
-  signatureMatches,
   testSignature,
   type Answers,
   type HistoryEntry,
@@ -104,9 +104,10 @@ export function MockTestApp() {
       if (saved) {
         setLevel(saved.level);
         try {
-          const test = buildMockTest(saved.level, saved.seed, await source(saved.level));
+          const built = buildMockTestMatching(saved.level, saved.seed, await source(saved.level), saved.sig);
+          const test = built.test;
           if (!alive) return;
-          if (!signatureMatches(saved.sig, test)) {
+          if (!built.matched) {
             // Nội dung đã cập nhật: đề dựng lại khác đề đã làm, không gán đáp án cũ cho câu khác.
             clearProgress(st, id);
             setNotice(CHANGED_NOTICE);
@@ -192,8 +193,9 @@ export function MockTestApp() {
 
   async function review(e: HistoryEntry) {
     try {
-      const test = buildMockTest(e.level, e.seed, await source(e.level));
-      if (!signatureMatches(e.sig, test)) {
+      const built = buildMockTestMatching(e.level, e.seed, await source(e.level), e.sig);
+      const test = built.test;
+      if (!built.matched) {
         setNotice(`${NO_REVIEW_NOTICE} Điểm đã lưu: ${e.correct}/${e.total} câu đúng.`);
         return;
       }

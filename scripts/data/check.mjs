@@ -6,6 +6,7 @@ import { fileURLToPath } from 'node:url';
 import { readCsvObjects } from './lib/csv.mjs';
 import { buildKaiwa, loadKaiwaFiles, validateKaiwaSet } from './lib/kaiwa.mjs';
 import { buildListening, loadListeningFiles, validateListeningSet } from './lib/listening.mjs';
+import { buildClozeDistractorMap, loadVocabClozeFiles, validateVocabClozeSet } from './lib/vocab-cloze.mjs';
 import { buildVocabExampleMap, loadVocabExampleFiles, validateVocabExample } from './lib/vocab-examples.mjs';
 import { buildReading, loadKanjiLevels, loadReadingFiles, validateReadingSet } from './lib/reading.mjs';
 import { BLANK, loadGrammarFiles, nfcDeep, rubyMatches, validateGrammarSet } from './lib/grammar.mjs';
@@ -130,6 +131,30 @@ check('vocab: example_ja/example_vi cùng null hoặc cùng có, tatoeba_id null
   const mism = [...wantMap].filter(([id, x]) => gotMap.get(id) !== `${x.ja}|${x.vi}`).map(([id]) => id)
     .concat([...gotMap.keys()].filter((id) => !wantMap.has(id)));
   check(`vocab: ví dụ trong build khớp nguồn (${includeDrafts ? 'có' : 'không'} nháp)`, mism.length === 0, sample(mism));
+}
+
+// bộ từ nhiễu câu điền từ (build): nguồn data/vi/vocab-cloze phải qua validator, build và bản public khớp nguồn
+{
+  const kl = loadKanjiLevels(join(root, 'data', 'vi', 'kanji.csv'));
+  const lvOf = new Map(cards.map((c) => [c.id, c.level]));
+  const files = loadVocabClozeFiles(join(root, 'data', 'vi', 'vocab-cloze'));
+  const exFiles = loadVocabExampleFiles(join(root, 'data', 'vi', 'vocab-examples'));
+  const errs = validateVocabClozeSet(
+    files,
+    vocab.map((v) => ({ card_id: v.card_id, level: lvOf.get(v.card_id), word: v.word, reading: v.reading })),
+    buildVocabExampleMap(exFiles, true),
+    kl,
+  );
+  check('cloze-distractors: nguồn qua validator', errs.length === 0, sample(errs));
+  const want = buildClozeDistractorMap(files, includeDrafts);
+  const same = (a, b) => JSON.stringify(a) === JSON.stringify(b);
+  const got = existsSync(join(dir, 'cloze-distractors.json')) ? load('cloze-distractors.json') : null;
+  check(`cloze-distractors: build khớp nguồn (${includeDrafts ? 'có' : 'không'} nháp, ${Object.keys(want).length} câu)`, got !== null && same(got, want));
+  // Bản cho trình duyệt chỉ kiểm khi kiểm thư mục build mặc định (bản có nháp ở thư mục khác không được đưa lên public).
+  const pub = join(root, 'public', 'data', 'cloze-distractors.json');
+  if (dir === resolve(join(root, 'data', 'build'))) {
+    check('cloze-distractors: public/data khớp build', existsSync(pub) && same(JSON.parse(readFileSync(pub, 'utf8')), want));
+  }
 }
 
 // ngữ pháp (build)

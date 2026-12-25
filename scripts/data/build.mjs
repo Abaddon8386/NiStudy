@@ -1,5 +1,5 @@
 // Pipeline dữ liệu nội dung: raw (ngoài repo) + data/vi -> data/build/*.json
-// Dùng: pnpm data:build -- --raw <thư mục raw> [--include-drafts] [--levels N5,N4 (mặc định)] [--out <dir>] [--report <dir>] [--grammar-dir <dir>] [--reading-dir <dir>] [--listening-dir <dir>] [--kaiwa-dir <dir>] [--vocab-examples-dir <dir>] (hoặc đặt NIHONGO_RAW)
+// Dùng: pnpm data:build -- --raw <thư mục raw> [--include-drafts] [--levels N5,N4 (mặc định)] [--out <dir>] [--report <dir>] [--grammar-dir <dir>] [--reading-dir <dir>] [--listening-dir <dir>] [--kaiwa-dir <dir>] [--vocab-examples-dir <dir>] [--vocab-cloze-dir <dir>] [--public-out <dir>] (hoặc đặt NIHONGO_RAW)
 import { readFileSync, writeFileSync, mkdirSync, existsSync } from 'node:fs';
 import { dirname, join, resolve } from 'node:path';
 import { fileURLToPath } from 'node:url';
@@ -8,6 +8,7 @@ import { buildKana } from './lib/kana.mjs';
 import { buildGrammar, loadGrammarFiles, validateGrammarSet } from './lib/grammar.mjs';
 import { buildKaiwa, loadKaiwaFiles, validateKaiwaSet } from './lib/kaiwa.mjs';
 import { buildListening, loadListeningFiles, validateListeningSet } from './lib/listening.mjs';
+import { buildClozeDistractorMap, loadVocabClozeFiles, validateVocabClozeSet } from './lib/vocab-cloze.mjs';
 import { buildVocabExampleMap, loadVocabExampleFiles, validateVocabExampleSet } from './lib/vocab-examples.mjs';
 import { buildReading, loadKanjiLevels, loadReadingFiles, validateReadingSet } from './lib/reading.mjs';
 import { parseKanjidic, parseJmdict, priScore } from './lib/xml.mjs';
@@ -30,7 +31,10 @@ const readingDir = resolve(opt('--reading-dir', join(root, 'data', 'vi', 'readin
 const listeningDir = resolve(opt('--listening-dir', join(root, 'data', 'vi', 'listening')));
 const kaiwaDir = resolve(opt('--kaiwa-dir', join(root, 'data', 'vi', 'kaiwa')));
 const vocabExamplesDir = resolve(opt('--vocab-examples-dir', join(root, 'data', 'vi', 'vocab-examples')));
+const vocabClozeDir = resolve(opt('--vocab-cloze-dir', join(root, 'data', 'vi', 'vocab-cloze')));
 const outDir =resolve(opt('--out', join(root, 'data', 'build')));
+// Bản sao cho trình duyệt (tải lười): chỉ ghi khi build vào thư mục mặc định, hoặc khi chỉ định --public-out.
+const publicOutDir = opt('--public-out', args.includes('--out') ? null : join(root, 'public', 'data'));
 const reportDir = resolve(opt('--report', join(rawDir, '..', 'out')));
 mkdirSync(outDir, { recursive: true });
 mkdirSync(reportDir, { recursive: true });
@@ -248,6 +252,20 @@ if (exampleErrors.length) {
 }
 const exampleMap = buildVocabExampleMap(exampleFiles, includeDrafts);
 
+// Bộ từ nhiễu soạn sẵn cho câu điền từ (data/vi/vocab-cloze): kiểm trước, lỗi thì dừng build.
+const clozeFiles = loadVocabClozeFiles(vocabClozeDir);
+const clozeErrors = validateVocabClozeSet(
+  clozeFiles,
+  [...chosen].map(([seq, c]) => ({ card_id: `vocab:${seq}`, level: c.level, word: c.word, reading: c.reading })),
+  buildVocabExampleMap(exampleFiles, true),
+  loadKanjiLevels(join(root, 'data', 'vi', 'kanji.csv')),
+);
+if (clozeErrors.length) {
+  console.error(`Bộ từ nhiễu câu điền từ không hợp lệ (${clozeErrors.length} lỗi):\n` + clozeErrors.map((x) => '  - ' + x).join('\n'));
+  process.exit(1);
+}
+const clozeDistractors = buildClozeDistractorMap(clozeFiles, includeDrafts);
+
 const vocabDetails = [];
 const glossRows = [];
 let vOrder = 0;
@@ -332,6 +350,11 @@ write('vocab_details.json', vocabDetails.sort(byCard));
 write('grammar_details.json', grammar.details);
 write('reading_passages.json', passages);
 write('kaiwa_scripts.json', kaiwa);
+write('cloze-distractors.json', clozeDistractors);
+if (publicOutDir) {
+  mkdirSync(resolve(publicOutDir), { recursive: true });
+  writeFileSync(join(resolve(publicOutDir), 'cloze-distractors.json'), JSON.stringify(clozeDistractors) + '\n', 'utf8');
+}
 // Nguồn dữ liệu cho bảng data_sources (khớp data/LICENSE.md). downloaded_on: ngày tải bản gốc.
 const TANOS = 'https://github.com/Bluskyo/JLPT_Vocabulary (commit d29a678, mirror của tanos.co.uk)';
 write('data_sources.json', [
@@ -358,6 +381,7 @@ for (const kind of ['kana', 'vocab', 'kanji', 'grammar']) {
 console.log(`reading: ${reading.length} bài (N5 ${reading.filter((r) => r.level === 'N5').length}, N4 ${reading.filter((r) => r.level === 'N4').length}), published ${reading.filter((r) => r.published).length}`);
 console.log(`listening: ${listening.length} bài (N5 ${listening.filter((r) => r.level === 'N5').length}, N4 ${listening.filter((r) => r.level === 'N4').length}), published ${listening.filter((r) => r.published).length}`);
 console.log(`kaiwa: ${kaiwa.length} kịch bản (N5 ${kaiwa.filter((r) => r.level === 'N5').length}, N4 ${kaiwa.filter((r) => r.level === 'N4').length}), published ${kaiwa.filter((r) => r.published).length}`);
+console.log(`cloze-distractors: ${Object.keys(clozeDistractors).length} câu có bộ soạn sẵn`);
 console.log(`vocab: tanos ${tanosRows.length} dòng, không khớp ${unmatched.length}, mơ hồ ${ambiguous.length}`);
 if (kanjiErrors.length) console.log('Lỗi kanji:', kanjiErrors.join('; '));
 console.log(`Ghi vào ${outDir}; báo cáo ở ${reportDir}`);

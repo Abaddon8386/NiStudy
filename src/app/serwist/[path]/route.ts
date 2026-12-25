@@ -25,7 +25,8 @@ export const { dynamic, dynamicParams, revalidate, generateStaticParams, GET } =
   ],
   // Mặc định Serwist precache mọi tệp trong public/: loại ảnh/clip trang giới thiệu (ADR-0004).
   // Âm thanh nhân vật dựng sẵn (public/audio, vài chục MB) cũng không precache: chỉ tải khi nghe.
-  globIgnores: ["**/node_modules/**/*", "public/media/**/*", "public/audio/**/*"],
+  // Bộ từ nhiễu câu điền từ (public/data) cũng không precache: tải lười, thiếu thì dùng nhiễu ngẫu nhiên.
+  globIgnores: ["**/node_modules/**/*", "public/media/**/*", "public/audio/**/*", "public/data/**/*"],
   swSrc: "src/sw.ts",
   useNativeEsbuild: true,
 });

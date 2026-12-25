@@ -1,0 +1,12 @@
+export type ClozeVocab = { card_id: string; level: string; word: string; reading: string; example_ja?: string | null; meaning_vi?: string };
+export type ClozeRow = Record<string, string>;
+export type ClozeFile = { file: string; level: string; rows: ClozeRow[]; header?: string[]; error?: string };
+export type ClozeCtx = { byId: Map<string, ClozeVocab>; byWord: Map<string, ClozeVocab[]>; kanjiLevels: Map<string, string> };
+export const HEADER: string[];
+export const CLOZE_OPTION_COUNT: number;
+export function loadVocabClozeFiles(dir: string): ClozeFile[];
+export function clozeOf(v: { word: string; example_ja?: string | null }): { slot: { before: string; after: string; slot: string }; sentence: string; plain: string } | null;
+export function validateVocabCloze(row: ClozeRow, ctx: ClozeCtx): string[];
+export function validateVocabClozeSet(files: ClozeFile[], vocabList: ClozeVocab[], exampleMap: Map<string, { ja: string }>, kanjiLevels: Map<string, string>): string[];
+export function buildClozeDistractorMap(files: ClozeFile[], includeDrafts: boolean): Record<string, string[]>;
+export function clozeCandidates(v: ClozeVocab, vocabList: ClozeVocab[], kanjiLevels: Map<string, string>, limit?: number): { word: string; meaning_vi: string }[];

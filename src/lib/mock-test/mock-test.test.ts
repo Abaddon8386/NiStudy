@@ -5,6 +5,7 @@ import {
   addHistory,
   allQuestions,
   buildMockTest,
+  buildMockTestMatching,
   clearProgress,
   formatClock,
   historyKey,
@@ -468,5 +469,50 @@ describe("withReading", () => {
     expect(withReading("なぜ", "")).toBe("なぜ");
     expect(withReading("なぜ", null)).toBe("なぜ");
     expect(withReading("学校", "がっこう")).toBe("学校 (がっこう)");
+  });
+});
+
+describe("bộ từ nhiễu soạn sẵn cho câu ngữ cảnh", () => {
+  const curated = Object.fromEntries(Array.from({ length: 46 }, (_, k) => [`vocab:${k + 14}`, [`甲${k}`, `乙${k}`, `丙${k}`]]));
+
+  it("thẻ có bộ thì lựa chọn là từ đích + đúng 3 từ đó", () => {
+    const t = buildMockTest("N5", "cz1", source({ clozeDistractors: curated }));
+    const cq = t.sections[0].questions.filter((q) => q.kind === "vocab-context");
+    expect(cq).toHaveLength(4);
+    for (const q of cq) {
+      const id = q.id.replace("v-c:", "");
+      const k = Number(id.replace("vocab:", "")) - 14;
+      expect([...q.options].sort()).toEqual([q.fill!.word, `甲${k}`, `乙${k}`, `丙${k}`].sort());
+      expect(q.options[q.correct]).toBe(q.fill!.word);
+    }
+  });
+
+  it("không có bộ thì chọn ngẫu nhiên như cũ (đề giống hệt nguồn không có trường này)", () => {
+    const a = buildMockTest("N5", "cz2", source());
+    const b = buildMockTest("N5", "cz2", source({ clozeDistractors: {} }));
+    const c = buildMockTest("N5", "cz2", source({ clozeDistractors: null }));
+    expect(testSignature(b)).toBe(testSignature(a));
+    expect(testSignature(c)).toBe(testSignature(a));
+  });
+
+  it("buildMockTestMatching: đề đã lưu khi chưa có bộ vẫn khớp khi bộ tải được ở lần mở lại", () => {
+    const plain = buildMockTest("N5", "cz3", source());
+    const sig = testSignature(plain);
+    const m = buildMockTestMatching("N5", "cz3", source({ clozeDistractors: curated }), sig);
+    expect(m.matched).toBe(true);
+    expect(testSignature(m.test)).toBe(sig);
+  });
+
+  it("buildMockTestMatching: đề đã lưu cùng bộ khớp; chữ ký lạ hoặc thiếu thì không khớp", () => {
+    const withSet = source({ clozeDistractors: curated });
+    const sig = testSignature(buildMockTest("N5", "cz4", withSet));
+    expect(buildMockTestMatching("N5", "cz4", withSet, sig).matched).toBe(true);
+    expect(buildMockTestMatching("N5", "cz4", withSet, "00000000").matched).toBe(false);
+    expect(buildMockTestMatching("N5", "cz4", withSet, undefined).matched).toBe(false);
+  });
+
+  it("buildMockTestMatching: lưu cùng bộ nhưng lần mở lại không tải được bộ thì không khớp (đề xin làm lại)", () => {
+    const sig = testSignature(buildMockTest("N5", "cz5", source({ clozeDistractors: curated })));
+    expect(buildMockTestMatching("N5", "cz5", source({ clozeDistractors: null }), sig).matched).toBe(false);
   });
 });

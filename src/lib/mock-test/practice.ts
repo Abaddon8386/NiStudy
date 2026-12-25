@@ -25,7 +25,7 @@ export function buildPracticeTest(level: MockLevel, seed: string, source: MockSo
   const rng = rngFromSeed(`${seed}|${level}|luyen|${section}`);
   let sec: MockSection;
   if (section === "vocab") {
-    const questions = vocabQuestions(source.vocab, rng, { reading: 4, meaning: 3, context: 3 });
+    const questions = vocabQuestions(source.vocab, rng, { reading: 4, meaning: 3, context: 3 }, source.clozeDistractors);
     sec = { id: section, title: SECTION_TITLE.vocab, questions, passages: [], target: PRACTICE_QUESTIONS, actual: questions.length, unit: "câu" };
   } else if (section === "grammar") {
     const questions = grammarQuestions(source.grammar, rng, PRACTICE_QUESTIONS);

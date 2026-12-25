@@ -1,3 +1,4 @@
+import type { ClozeDistractors } from "@/lib/domain/quiz";
 import type { GrammarExercise } from "@/lib/domain/queue";
 import type { ReadingPassage } from "@/lib/learning/reading";
 
@@ -30,6 +31,8 @@ export interface MockSource {
   grammar: GrammarInput[];
   readings: ReadingPassage[];
   listenings: ReadingPassage[];
+  /** Bộ từ nhiễu soạn sẵn cho câu ngữ cảnh (card_id -> 3 từ); thiếu/null = chọn ngẫu nhiên. Đổi nó đổi đề, xem `buildMockTestMatching`. */
+  clozeDistractors?: ClozeDistractors | null;
 }
 
 export type MockQuestionKind = "vocab-reading" | "vocab-meaning" | "vocab-context" | "grammar-cloze" | "passage";

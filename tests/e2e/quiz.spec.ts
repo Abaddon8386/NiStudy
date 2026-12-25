@@ -582,6 +582,27 @@ test.describe("trắc nghiệm: dạng điền từ vào câu (vocab-cloze)", ()
     await axe(page);
   });
 
+  test("có bộ từ nhiễu soạn sẵn: lựa chọn đúng là từ đích và 3 từ đó", async ({ page }) => {
+    const curated = Object.fromEntries(ids.map((id, i) => [id, [`甲${i}`, `乙${i}`, `丙${i}`]]));
+    await page.route("**/data/cloze-distractors.json", (r) => r.fulfill({ json: curated }));
+    await setupCloze(page);
+    await goToCloze(page);
+    const n = Number((await page.getByTestId("quiz-cloze-vi").innerText()).replace(/\D/g, ""));
+    const texts = (await page.getByTestId("opt-text").allInnerTexts()).map((t) => t.trim());
+    expect([...texts].sort()).toEqual([WORDS[n][0], `甲${n}`, `乙${n}`, `丙${n}`].sort());
+    await page.keyboard.press(String(texts.indexOf(WORDS[n][0]) + 1));
+    await expect(page.getByTestId("answer-feedback")).toContainText("Đúng");
+  });
+
+  test("không tải được bộ từ nhiễu (offline/lỗi): vẫn ra câu điền từ với nhiễu ngẫu nhiên", async ({ page }) => {
+    await page.route("**/data/cloze-distractors.json", (r) => r.abort());
+    await setupCloze(page);
+    await goToCloze(page);
+    const texts = (await page.getByTestId("opt-text").allInnerTexts()).map((t) => t.trim());
+    expect(new Set(texts).size).toBe(4);
+    expect(texts.every((t) => WORDS.some(([w]) => w === t))).toBe(true);
+  });
+
   test("câu điền từ sai: lưu vào ôn lỗi sai và hiện lại ở /on-loi-sai", async ({ page }) => {
     await setupCloze(page);
     await goToCloze(page);

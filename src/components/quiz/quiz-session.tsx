@@ -5,7 +5,8 @@ import { useCallback, useEffect, useMemo, useRef, useState, useSyncExternalStore
 import { useCurrentUserId } from "@/components/auth/current-user";
 import { useMistakeCount } from "@/components/mistakes/use-mistake-count";
 import { newId } from "@/lib/domain/review";
-import { buildQuiz, QUIZ_LENGTH, scoreQuiz, type QuizMode, type QuizQuestion } from "@/lib/domain/quiz";
+import { buildQuiz, QUIZ_LENGTH, scoreQuiz, type ClozeDistractors, type QuizMode, type QuizQuestion } from "@/lib/domain/quiz";
+import { loadClozeDistractors } from "@/lib/learning/cloze-distractors";
 import { loadQuizData, submitQuiz, type QuizData } from "@/lib/learning/quiz";
 import { mistakeFromQuiz, recordMistakes } from "@/lib/mistakes";
 import { speak, useJapaneseVoice } from "@/lib/speech";
@@ -81,6 +82,7 @@ export function QuizSession() {
   const promptRef = useRef<HTMLDivElement>(null);
   const online = useOnline();
   const data = useRef<QuizData | null>(null);
+  const curated = useRef<ClozeDistractors | null>(null);
   const { status: voiceStatus, voice } = useJapaneseVoice();
   const listenOk = voiceStatus === "ready";
   const [pickedMode, setPickedMode] = useState<QuizMode>(readMode);
@@ -113,7 +115,7 @@ export function QuizSession() {
     (m: QuizMode) => {
       if (!data.current) return;
       reset();
-      const b = buildQuiz(data.current.learned, data.current.pool, Math.random, m);
+      const b = buildQuiz(data.current.learned, data.current.pool, Math.random, m, curated.current);
       if (!b.ok) return setPhase({ kind: "not-enough", available: b.available, mode: m });
       setPhase({ kind: "playing", questions: b.questions });
       play(b.questions[0]);
@@ -128,6 +130,8 @@ export function QuizSession() {
     const r = await loadQuizData();
     if (!r.ok) return setPhase({ kind: "offline" });
     data.current = r.data;
+    // Bộ từ nhiễu soạn sẵn: tải không được (offline, lỗi) thì chọn ngẫu nhiên như trước, không chặn bài.
+    curated.current = await loadClozeDistractors();
     setPhase({ kind: "menu" });
   }, [reset]);
 

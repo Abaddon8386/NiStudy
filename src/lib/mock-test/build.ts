@@ -1,7 +1,8 @@
-import { buildCloze, type QuizCard } from "@/lib/domain/quiz";
+import { buildCloze, type ClozeDistractors, type QuizCard } from "@/lib/domain/quiz";
 import { splitCloze } from "@/components/grammar/pick-exercise";
 import type { ReadingPassage } from "@/lib/learning/reading";
 import { rngFromSeed, shuffle, type Rng } from "./rng";
+import { signatureMatches } from "./signature";
 import {
   MOCK_TARGETS,
   type GrammarInput,
@@ -59,6 +60,7 @@ export function vocabQuestions(
     meaning: MOCK_TARGETS.vocabMeaning,
     context: MOCK_TARGETS.vocabContext,
   },
+  curated?: ClozeDistractors | null,
 ): MockQuestion[] {
   const sorted = vocab
     .map((v) => ({ id: v.id, word: nfc(v.word), reading: nfc(v.reading), meaningVi: nfc(v.meaningVi), example: nfc(v.example) }))
@@ -89,7 +91,7 @@ export function vocabQuestions(
     for (const card of shuffle(pool, rng)) {
       if (contextQs.length >= contextTarget) break;
       if (!card.example || usedWords.has(keyOf(card.text ?? ""))) continue;
-      const q = buildCloze(card, pool, rng, false);
+      const q = buildCloze(card, pool, rng, false, curated);
       if (!q?.cloze) continue;
       usedWords.add(keyOf(card.text ?? ""));
       used.add(card.id);
@@ -251,7 +253,7 @@ export function passageSection(
 /** Dựng đề thi thử theo seed: cùng nguồn và cùng seed thì luôn ra cùng đề. Thiếu nội dung thì phần đó ít hơn, không lỗi. */
 export function buildMockTest(level: MockLevel, seed: string, source: MockSource): MockTest {
   const sub = (name: string) => rngFromSeed(`${seed}|${level}|${name}`);
-  const vocab = vocabQuestions(source.vocab, sub("vocab"));
+  const vocab = vocabQuestions(source.vocab, sub("vocab"), undefined, source.clozeDistractors);
   const grammar = grammarQuestions(source.grammar, sub("grammar"));
   const sections: MockSection[] = [
     {
@@ -276,6 +278,18 @@ export function buildMockTest(level: MockLevel, seed: string, source: MockSource
     passageSection("listening", "Nghe", source.listenings, sub("listening")),
   ];
   return { level, seed, sections };
+}
+
+/**
+ * Dựng lại đề đã lưu khi mở lại / xem lại. Bộ nhiễu soạn sẵn có thể có hoặc không tùy lần tải (mất mạng, tệp đổi),
+ * nên thử có bộ rồi không bộ; đề nào khớp chữ ký `sig` thì dùng. Không khớp cả hai thì `matched = false`
+ * và trả đề dựng với nguồn hiện tại. Đề đã bắt đầu với bộ mà lúc mở lại không tải được bộ thì không dựng lại được (không khớp).
+ */
+export function buildMockTestMatching(level: MockLevel, seed: string, source: MockSource, sig: string | undefined) {
+  const first = buildMockTest(level, seed, source);
+  if (signatureMatches(sig, first) || !source.clozeDistractors) return { test: first, matched: signatureMatches(sig, first) };
+  const plain = buildMockTest(level, seed, { ...source, clozeDistractors: null });
+  return signatureMatches(sig, plain) ? { test: plain, matched: true } : { test: first, matched: false };
 }
 
 /** Mọi câu theo thứ tự làm bài. */
