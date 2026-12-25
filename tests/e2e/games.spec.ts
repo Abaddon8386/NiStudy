@@ -15,7 +15,13 @@ const cardRows = [
 const WORDS = ["上げる", "熱い", "新しい", "遊ぶ", "食べ物", "大きい", "高い", "早い", ..."日月火水木金土山"];
 const KANA = ["あげる", "あつい", "あたらしい", "あそぶ", "たべもの", "おおきい", "たかい", "はやい", ..."あいうえおかきく"];
 // Chữ kanji đầu của từ (ruby chỉ bọc phần kanji; okurigana nằm ngoài).
-const wordIndex = (base: string) => WORDS.findIndex((w) => w.startsWith(base));
+const wordIndex = (word: string) => WORDS.indexOf(word);
+// Chữ của đề, bỏ furigana: một từ có okurigana (食べ物) hiện bằng nhiều <ruby>.
+const promptWord = (p: Element) => {
+  const c = p.cloneNode(true) as Element;
+  c.querySelectorAll("rt, rp").forEach((n) => n.remove());
+  return c.textContent!.replace(/\s/g, "");
+};
 const vocabRows = vocabIds.map((id, i) => ({ card_id: id, word: WORDS[i], reading: KANA[i], meaning_vi: `nghĩa ${i}` }));
 const kanjiRows = kanjiIds.map((id, i) => ({ card_id: id, kanji: `漢${i}`, han_viet_main: `âm${i}`, meaning_vi: `ý ${i}` }));
 const LEARNED = [...vocabIds.slice(0, 8), ...kanjiIds.slice(0, 4)].map((card_id) => ({ card_id }));
@@ -166,7 +172,7 @@ test.describe("Luyện từ", () => {
     await expect(page.getByTestId("reflex-game")).toBeVisible();
 
     const solve = async () => {
-      const base = await page.locator('[data-testid="reflex-prompt"] ruby').evaluate((r) => r.firstChild!.textContent!);
+      const base = await page.getByTestId("reflex-prompt").evaluate(promptWord);
       return page.getByRole("button", { name: `nghĩa ${wordIndex(base)}`, exact: true });
     };
 
@@ -177,7 +183,7 @@ test.describe("Luyện từ", () => {
 
     // Sai: chọn một đáp án khác đáp án đúng.
     const rightIdx = wordIndex(
-      await page.locator('[data-testid="reflex-prompt"] ruby').evaluate((r) => r.firstChild!.textContent!),
+      await page.getByTestId("reflex-prompt").evaluate(promptWord),
     );
     // Chọn theo tên truy cập (nhãn "nghĩa N"), bỏ đáp án đúng; innerText có cả số phím nên không lọc theo chữ được.
     const wrongBtn = page.getByRole("button", { name: new RegExp(`^nghĩa (?!${rightIdx}$)\\d+$`) }).first();
