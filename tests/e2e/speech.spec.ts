@@ -99,6 +99,14 @@ test.describe("phát âm tiếng Nhật (FR-C1, FR-C2)", () => {
     await expect(page.getByText("がくせい").first()).toBeVisible();
     const btn = page.getByRole("button", { name: "Phát âm: がくせい" });
     await expect(btn).toBeVisible();
+    // WCAG 3.1.2: phần chữ Nhật trong tên nút mang lang="ja", "Phát âm:" giữ tiếng Việt.
+    expect(await btn.evaluate((el) => {
+      const ids = (el.getAttribute("aria-labelledby") ?? "").split(" ");
+      return ids.map((id) => {
+        const n = document.getElementById(id)!;
+        return [n.textContent?.trim(), n.getAttribute("lang")];
+      });
+    })).toEqual([["Phát âm:", null], ["がくせい", "ja"]]);
     // Đo sau khi hiệu ứng lật thẻ kết thúc: giữa chừng khung bị co theo transform.
     await expect.poll(async () => (await btn.boundingBox())?.width ?? 0).toBeGreaterThanOrEqual(44);
     await expect.poll(async () => (await btn.boundingBox())?.height ?? 0).toBeGreaterThanOrEqual(44);

@@ -63,7 +63,7 @@ for (const [w, h] of [
     await page.getByRole("button", { name: "か, ka" }).click();
     const detail = page.getByTestId("kana-detail");
     await expect(detail).toContainText("ka");
-    const kana = await detail.locator('[lang="ja"]').boundingBox();
+    const kana = await detail.locator('[lang="ja"]:not([hidden])').boundingBox();
     expect(kana!.height).toBeGreaterThanOrEqual(80);
 
     const r = await new AxeBuilder({ page }).withTags(["wcag2a", "wcag2aa", "wcag21a", "wcag21aa"]).analyze();

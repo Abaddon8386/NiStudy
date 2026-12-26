@@ -99,7 +99,7 @@ test.describe("phiên ôn (S-07, S-08)", () => {
         // Phát âm dùng cách đọc (không kèm dấu [ ]) nên nút có sẵn và không có ngoặc trong văn bản hiển thị.
         await expect(page.getByText("[")).toHaveCount(0);
       } else {
-        await expect(page.getByText("がくせいです。")).toBeVisible();
+        await expect(page.getByText("がくせいです。").filter({ visible: true })).toBeVisible();
         await expect(page.locator("ruby")).toHaveCount(0);
       }
       await axe(page);
@@ -117,7 +117,7 @@ test.describe("phiên ôn (S-07, S-08)", () => {
     await axe(page);
 
     await page.keyboard.press("Space");
-    await expect(page.getByText("がくせい")).toBeVisible();
+    await expect(page.getByText("がくせい").filter({ visible: true })).toBeVisible();
     await expect(page.getByText("sinh viên")).toBeVisible();
     await axe(page);
     await page.keyboard.press("3");
@@ -135,7 +135,7 @@ test.describe("phiên ôn (S-07, S-08)", () => {
     await expect(page.getByText("HỌC", { exact: true })).toBeVisible();
     await expect(page.getByText("ガク")).toBeVisible();
     await expect(page.getByText("まな(ぶ)", { exact: true })).toBeVisible(); // KANJIDIC まな.ぶ hiển thị gốc + okurigana
-    await expect(page.getByText("がくせい").last()).toBeVisible();
+    await expect(page.getByText("がくせい").filter({ visible: true }).last()).toBeVisible();
     await page.keyboard.press("4");
 
     // Kana xuất hiện lại.

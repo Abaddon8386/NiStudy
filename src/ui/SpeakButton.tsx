@@ -1,7 +1,9 @@
 "use client";
 
-import { useEffect, useRef, useState } from "react";
+import { useEffect, useId, useRef, useState } from "react";
 import { playClip, speak, stopSpeaking, useJapaneseVoice } from "@/lib/speech";
+
+const JA_RE = /[\u3040-\u30ff\u3400-\u9fff]/;
 
 /**
  * Nút tròn biểu tượng loa phát `text` bằng giọng tiếng Nhật của thiết bị (FR-C1).
@@ -32,6 +34,7 @@ export function SpeakButton({
   const voice = voiceOverride === undefined ? chosen : voiceOverride;
   const [playing, setPlaying] = useState(false);
   const alive = useRef(true);
+  const uid = useId();
   useEffect(() => {
     alive.current = true;
     return () => {
@@ -40,11 +43,12 @@ export function SpeakButton({
   }, []);
 
   if (status !== "ready" && !clipUrl) return null;
+  const shown = label ?? text;
 
   return (
     <button
       type="button"
-      aria-label={`Phát âm: ${label ?? text}`}
+      aria-labelledby={`${uid}-p ${uid}-t`}
       aria-pressed={playing}
       data-playing={playing ? "true" : "false"}
       onClick={() => {
@@ -69,6 +73,12 @@ export function SpeakButton({
         playing ? "bg-marker" : "bg-paper hover:bg-sand"
       } ${className ?? ""}`.trim()}
     >
+      <span hidden id={`${uid}-p`}>
+        Phát âm:
+      </span>
+      <span hidden id={`${uid}-t`} lang={JA_RE.test(shown) ? "ja" : undefined}>
+        {shown}
+      </span>
       <svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
         <path d="M4 9.5v5h3.5L12 18.5v-13L7.5 9.5H4z" fill="currentColor" />
         <path className="ui-speak-wave" d="M15.5 9a4 4 0 0 1 0 6" />
