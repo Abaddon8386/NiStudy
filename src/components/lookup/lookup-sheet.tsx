@@ -43,9 +43,10 @@ export function LookupSheet({ target, onClose }: { target: LookupTarget | null; 
   const lastEl = useRef<HTMLElement | null>(null);
   const titleId = useId();
   const [index, setIndex] = useState<LookupIndex | null>(null);
-  const [failed, setFailed] = useState(false);
+  // Lỗi tải gắn với đúng lần mở (target) đã lỗi: mở cụm khác thì không còn coi là lỗi.
+  const [failedFor, setFailedFor] = useState<LookupTarget | null>(null);
+  const failed = failedFor !== null && failedFor === target;
   const [attempt, setAttempt] = useState(0);
-  const open = target !== null;
 
   useEffect(() => {
     const d = ref.current;
@@ -63,17 +64,17 @@ export function LookupSheet({ target, onClose }: { target: LookupTarget | null; 
   }, [target]);
 
   useEffect(() => {
-    if (!open || index) return;
+    if (!target || index) return;
     let live = true;
     getLookupIndex().then((i) => {
       if (!live) return;
       if (i) setIndex(i);
-      else setFailed(true);
+      else setFailedFor(target);
     });
     return () => {
       live = false;
     };
-  }, [open, index, attempt]);
+  }, [target, index, attempt]);
 
   const result = useMemo(() => (target && index ? lookupRuby(target.base, target.rt, index, target.trail, target.lead) : null), [target, index]);
   const found = result !== null && (result.vocab !== null || result.related.length > 0 || result.kanji.length > 0);
@@ -124,7 +125,7 @@ export function LookupSheet({ target, onClose }: { target: LookupTarget | null; 
                 variant="secondary"
                 className="mt-3"
                 onClick={() => {
-                  setFailed(false);
+                  setFailedFor(null);
                   setAttempt((a) => a + 1);
                 }}
               >

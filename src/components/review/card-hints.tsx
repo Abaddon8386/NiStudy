@@ -34,6 +34,7 @@ export function CardHints({ hints, shown, onReveal }: { hints: Hint[]; shown: nu
             type="button"
             onClick={onReveal}
             data-testid="hint-btn"
+            aria-keyshortcuts="H"
             className={buttonClasses("secondary", "md")}
           >
             Gợi ý ({shown + 1}/{hints.length})

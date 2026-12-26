@@ -89,12 +89,13 @@ const CARDS = [
 interface Ctl {
   vocabCalls: number;
   failVocab: boolean;
+  delayVocabMs: number;
   cardStatesCalls: number;
 }
 
 async function setup(page: Page, vp = { width: 1280, height: 800 }) {
   await page.setViewportSize(vp);
-  const ctl: Ctl = { vocabCalls: 0, failVocab: false, cardStatesCalls: 0 };
+  const ctl: Ctl = { vocabCalls: 0, failVocab: false, delayVocabMs: 0, cardStatesCalls: 0 };
   await mockLoggedInBackend(page);
   await page.route("**/rest/v1/reading_passages**", (r) => {
     const url = new URL(r.request().url());
@@ -116,9 +117,10 @@ async function setup(page: Page, vp = { width: 1280, height: 800 }) {
     return r.fulfill({ json: [] });
   });
   await page.route("**/rest/v1/cards**", (r) => r.fulfill({ json: CARDS }));
-  await page.route("**/rest/v1/vocab_details**", (r) => {
+  await page.route("**/rest/v1/vocab_details**", async (r) => {
     ctl.vocabCalls++;
     if (ctl.failVocab) return r.abort("failed");
+    if (ctl.delayVocabMs) await new Promise((res) => setTimeout(res, ctl.delayVocabMs));
     return r.fulfill({ json: VOCAB });
   });
   await page.route("**/rest/v1/kanji_details**", (r) => r.fulfill({ json: KANJI }));
@@ -331,6 +333,24 @@ test.describe("Chạm từ", () => {
     await sheet(page).getByRole("button", { name: "Thử lại" }).click();
     await expect(sheet(page).getByText("sinh viên")).toBeVisible();
     await expect(sheet(page).getByText("Cần mạng để tra từ.")).toHaveCount(0);
+  });
+
+  test("sau một lần lỗi mạng, mở cụm khác: không hiện lại 'Cần mạng' lúc đang tải", async ({ page }) => {
+    const ctl = await setup(page);
+    ctl.failVocab = true;
+    await page.goto("/doc/doc-a");
+    await hit(page, "学生").click();
+    await expect(sheet(page).getByText("Cần mạng để tra từ.")).toBeVisible({ timeout: 15_000 });
+    await sheet(page).getByRole("button", { name: "Đóng" }).click();
+    await expect(sheet(page)).toBeHidden();
+    ctl.failVocab = false;
+    ctl.delayVocabMs = 2500;
+    await hit(page, "猫").click();
+    await expect(sheet(page)).toBeVisible();
+    await expect(sheet(page).getByRole("status")).toHaveText("Đang tra…");
+    await expect(sheet(page).getByRole("alert")).toHaveCount(0);
+    await expect(sheet(page).getByRole("status")).toHaveCount(0, { timeout: 10_000 });
+    await expect(sheet(page).getByRole("alert")).toHaveCount(0);
   });
 
   test("tắt furigana: cụm vẫn tra được", async ({ page }) => {

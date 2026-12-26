@@ -90,6 +90,8 @@ export function ReviewSession() {
   const owner = useRef<string | null>(null);
   const studyDay = useRef<string>("");
   const busy = useRef(false);
+  // Chuỗi ghi/xóa snapshot nền: "Ôn tiếp" chờ chuỗi này xong để không khôi phục snapshot cũ của phiên vừa xong.
+  const snapOps = useRef<Promise<unknown>>(Promise.resolve());
   const [gradeError, setGradeError] = useState(false);
   const flipBtn = useRef<HTMLButtonElement>(null);
   const backRef = useRef<HTMLDivElement>(null);
@@ -124,6 +126,7 @@ export function ReviewSession() {
     // Tiếp tục phiên đã lưu (cùng tài khoản, cùng ngày học, chưa xong), kể cả khi offline (FR-28).
     if (userId) {
       try {
+        await Promise.race([snapOps.current, new Promise((r) => setTimeout(r, 3000))]);
         const snap = await loadSnapshot(userId);
         if (canResume(snap, userId, today)) {
           sessionId.current = snap.sessionId;
@@ -255,13 +258,15 @@ export function ReviewSession() {
         const day = studyDay.current;
         const sid = sessionId.current;
         const lim = limitedRef.current;
-        void persisted
-          .then(() =>
-            isFinished(next)
-              ? deleteSnapshot(userId)
-              : saveSnapshot({ userId, sessionId: sid, studyDate: day, state: next, limited: lim }),
-          )
-          .catch((e) => console.warn("review: không lưu được phiên", e));
+        snapOps.current = snapOps.current.then(() =>
+          persisted
+            .then(() =>
+              isFinished(next)
+                ? deleteSnapshot(userId)
+                : saveSnapshot({ userId, sessionId: sid, studyDate: day, state: next, limited: lim }),
+            )
+            .catch((e) => console.warn("review: không lưu được phiên", e)),
+        );
         setPreviews(null);
         setFlipped(false);
         setHintsShown(0);
@@ -284,6 +289,8 @@ export function ReviewSession() {
   useEffect(() => {
     const onKey = (e: KeyboardEvent) => {
       if (e.metaKey || e.ctrlKey || e.altKey || !card) return;
+      // Đang gõ bằng IME hoặc có hộp thoại modal mở: không tác động thẻ phía sau.
+      if (e.isComposing || document.querySelector("dialog[open]")) return;
       const t = e.target as HTMLElement | null;
       if (e.key === " ") {
         // Nút đang focus tự xử lý Space (click); chỉ xử lý khi focus ở nơi khác.
