@@ -157,7 +157,10 @@ export function QuizSession() {
   const choose = useCallback(
     (i: number) => {
       if (!q || answers[index] != null) return;
-      if (i !== q.correctIndex) recordMistakes(userId, [mistakeFromQuiz(q)]);
+      if (i !== q.correctIndex) {
+        const m = mistakeFromQuiz(q);
+        if (m) recordMistakes(userId, [m]);
+      }
       setAnswers((a) => {
         const n = a.slice();
         n[index] = i;

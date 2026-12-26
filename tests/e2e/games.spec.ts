@@ -130,6 +130,7 @@ test.describe("Luyện từ", () => {
     const result = page.getByTestId("match-result");
     await expect(result).toBeVisible();
     await expect(result).toContainText("sai 1 lần");
+    await expect(result.getByRole("heading", { name: "Xong rồi!" })).toBeFocused();
     await expect(page.getByTestId("match-record")).toContainText("Kỷ lục đầu tiên");
     await expect(page.getByTestId("game-live")).toContainText("Xong");
     await shot(page, "match-result");
@@ -176,6 +177,8 @@ test.describe("Luyện từ", () => {
       return page.getByRole("button", { name: `nghĩa ${wordIndex(base)}`, exact: true });
     };
 
+    await expect(page.getByTestId("reflex-announce")).toContainText("Từ mới:");
+    await expect(page.getByTestId("reflex-announce").locator("[lang=ja]")).not.toHaveText("");
     await (await solve()).click();
     await expect(page.getByTestId("reflex-score")).toHaveText("Điểm: 1");
     await expect(page.getByTestId("game-live")).toContainText("Đúng");
@@ -204,6 +207,7 @@ test.describe("Luyện từ", () => {
     await page.clock.fastForward(61_000);
     await expect(page.getByTestId("reflex-result")).toBeVisible();
     await expect(page.getByTestId("reflex-record")).toBeVisible();
+    await expect(page.getByTestId("reflex-result").getByRole("heading", { name: "Hết giờ!" })).toBeFocused();
     await expect(page.getByTestId("game-live")).toContainText("Hết giờ");
     await shot(page, "reflex-result");
     await page.getByRole("button", { name: "Chơi lại" }).click();

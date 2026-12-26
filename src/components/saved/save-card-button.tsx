@@ -19,7 +19,7 @@ export function SaveCardButton({ card }: { card: SessionCard }) {
     <button
       type="button"
       aria-pressed={saved}
-      aria-label={saved ? "Đã lưu" : "Lưu từ"}
+      aria-label={`Lưu từ ${input.text}`}
       data-testid="save-card"
       onClick={() => toggle(input)}
       className="inline-flex min-h-11 min-w-11 items-center justify-center gap-2 self-end rounded-full border-2 border-ink px-3 text-base font-bold transition-colors duration-100 data-[saved=true]:bg-marker sm:min-w-[116px]"
@@ -29,7 +29,7 @@ export function SaveCardButton({ card }: { card: SessionCard }) {
         {saved ? "★" : "☆"}
       </span>
       <span aria-hidden="true" className="max-sm:hidden">
-        {saved ? "Đã lưu" : "Lưu từ"}
+        Lưu từ
       </span>
     </button>
   );

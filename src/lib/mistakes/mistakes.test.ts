@@ -164,6 +164,18 @@ describe("adapters", () => {
     });
     expect(m).toMatchObject({ id: "quiz:vocab:1:vocab-meaning", stemKind: "ja", optionsLang: "vi", correct: 1, stemNote: "にほん" });
   });
+  it("quiz nghe-chọn-nghĩa không vào ôn lỗi sai (stem lộ chữ và cách đọc)", () => {
+    expect(
+      mistakeFromQuiz({ cardId: "vocab:1", type: "listen-meaning", prompt: "日本", promptReading: "にほん", promptIsJapanese: true, optionsAreJapanese: false, options: ["a", "b"], correctIndex: 1 }),
+    ).toBeNull();
+  });
+  it("parseMistake: chỉ nhận href nội bộ, bỏ mục có href ngoài", () => {
+    const base = { ...addMistakes([], [input("a")], 1)[0] };
+    for (const href of ["//evil.example/x", "https://evil.example", "javascript:alert(1)", "/\\evil.example", "trac-nghiem"]) {
+      expect(parseMistake({ ...base, href })).toBeNull();
+    }
+    expect(parseMistake({ ...base, href: "/ngu-phap/p1" })?.href).toBe("/ngu-phap/p1");
+  });
   it("quiz điền từ: stem là câu có chỗ trống, kiểu cloze, bản dịch làm gợi ý", () => {
     const m = mistakeFromQuiz({
       cardId: "vocab:2",
@@ -184,7 +196,7 @@ describe("adapters", () => {
       cardId: "vocab:2", type: "vocab-cloze", prompt: "＿＿です", promptReading: null, promptIsJapanese: true, optionsAreJapanese: true,
       options: ["学生", "先生"], correctIndex: 0, cloze: { full: "x", word: "学生", vi: "v", slotMarkup: "学生[がくせい]" },
     });
-    expect(q.fill).toBe("学生[がくせい]");
+    expect(q!.fill).toBe("学生[がくせい]");
     const mq = { id: "v-m:1", section: "vocab", groupId: null, kind: "vocab-context", instruction: "i", stem: "s", stemNote: null, options: ["a", "b"], optionsLang: "ja", correct: 0, explain: null, translation: null, fill: { word: "学生", markup: "学生[がくせい]" } } as MockQuestion;
     expect(mistakeFromMock(mq)!.fill).toBe("学生[がくせい]");
     const ex = { type: "cloze" as const, prompt_ja: "わたし＿＿", answer: "は", choices: ["が", "は"], vi: "Tôi" };

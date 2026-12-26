@@ -1,5 +1,5 @@
 import { afterEach, beforeEach, describe, expect, it, vi } from "vitest";
-import { gamesStorageKey, readRecords, recordMatch, recordReflex } from "./records";
+import { gamesStorageKey, readRecords, recordKey, recordMatch, recordReflex } from "./records";
 
 function fakeStorage() {
   const m = new Map<string, string>();
@@ -35,6 +35,16 @@ describe("kỷ lục Luyện từ", () => {
     expect(recordReflex("u", "N5:kanji", 5).isBest).toBe(false);
     expect(readRecords("u").reflex["N5:kanji"]).toBe(7);
     expect(readRecords("khac").reflex).toEqual({});
+  });
+  it("kỷ lục theo bài tách khỏi toàn cấp và vẫn đọc lại được", () => {
+    expect(recordKey("N5", "vocab")).toBe("N5:vocab");
+    expect(recordKey("N5", "vocab", "n5-3")).toBe("N5:vocab:n5-3");
+    recordReflex("u", recordKey("N5", "vocab"), 9);
+    recordReflex("u", recordKey("N5", "vocab", "n5-3"), 4);
+    recordMatch("u", recordKey("N5", "vocab", "n5-3"), 15_000);
+    const r = readRecords("u");
+    expect(r.reflex).toEqual({ "N5:vocab": 9, "N5:vocab:n5-3": 4 });
+    expect(r.match).toEqual({ "N5:vocab:n5-3": 15_000 });
   });
   it("chưa biết người dùng thì không ghi", () => {
     expect(recordMatch(null, "N5:vocab", 1000).isBest).toBe(true);

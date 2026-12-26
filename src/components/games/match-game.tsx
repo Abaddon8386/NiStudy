@@ -38,8 +38,13 @@ export function MatchGame({
   const [result, setResult] = useState<Result | null>(null);
   const [elapsed, setElapsed] = useState(0);
   const start = useRef(0);
+  const resultRef = useRef<HTMLHeadingElement>(null);
   const timer = useRef<ReturnType<typeof setTimeout> | undefined>(undefined);
   const tick = useRef<ReturnType<typeof setInterval> | undefined>(undefined);
+
+  useEffect(() => {
+    if (result) resultRef.current?.focus();
+  }, [result]);
 
   useEffect(() => {
     start.current = performance.now();
@@ -128,7 +133,7 @@ export function MatchGame({
       </ul>
       {result ? (
         <Card tone="slab" className="mt-6 text-center" data-testid="match-result">
-          <h2 className="text-[28px] leading-[1.2] font-extrabold">Xong rồi!</h2>
+          <h2 ref={resultRef} tabIndex={-1} className="text-[28px] leading-[1.2] font-extrabold outline-none">Xong rồi!</h2>
           <p className="mt-2 text-[20px] font-bold tabular-nums">
             {formatTime(result.ms)} · sai {result.mistakes} lần
           </p>

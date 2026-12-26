@@ -27,8 +27,8 @@ export function rowsToExamples(rows: readonly Row[]): Map<string, SavedExample> 
   return m;
 }
 
-/** Tải câu ví dụ cho các id vocab. Lỗi/offline/quá giờ: trả map rỗng cho lô đó, không ném lỗi. */
-export async function loadSavedExamples(ids: readonly string[]): Promise<Map<string, SavedExample>> {
+/** Tải câu ví dụ cho các id vocab. Không ném lỗi; lỗi/offline/quá giờ ở bất kỳ lô nào thì trả null để thử lại sau. */
+export async function loadSavedExamples(ids: readonly string[]): Promise<Map<string, SavedExample> | null> {
   const out = new Map<string, SavedExample>();
   if (ids.length === 0) return out;
   try {
@@ -40,12 +40,13 @@ export async function loadSavedExamples(ids: readonly string[]): Promise<Map<str
           .select("card_id,example_ja,example_vi")
           .in("card_id", batch)
           .abortSignal(AbortSignal.timeout(TIMEOUT_MS));
-        return error || !data ? [] : (data as Row[]);
+        if (error || !data) throw new Error("saved-examples");
+        return data as Row[];
       }),
     );
     for (const rows of parts) for (const [k, v] of rowsToExamples(rows)) out.set(k, v);
   } catch {
-    /* offline: không hiện câu ví dụ */
+    return null;
   }
   return out;
 }

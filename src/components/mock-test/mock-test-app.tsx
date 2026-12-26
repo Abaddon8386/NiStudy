@@ -245,7 +245,7 @@ export function MockTestApp() {
       <PracticeView
         key={test.seed}
         test={test}
-        onAgain={() => void practice(test.level, section)}
+        onAgain={() => practice(test.level, section)}
         onBack={() => {
           setNotice(null);
           setPhase({ k: "start" });

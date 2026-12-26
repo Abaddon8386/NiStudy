@@ -79,10 +79,10 @@ test.describe("Lưu từ", () => {
     await openReview(page);
     await flip(page);
     await expect(saveBtn(page)).toHaveAttribute("aria-pressed", "false");
-    await expect(saveBtn(page)).toHaveAccessibleName("Lưu từ");
+    await expect(saveBtn(page)).toHaveAccessibleName(/^Lưu từ \S/);
     await saveBtn(page).click();
     await expect(saveBtn(page)).toHaveAttribute("aria-pressed", "true");
-    await expect(saveBtn(page)).toHaveAccessibleName("Đã lưu");
+    await expect(saveBtn(page)).toHaveAccessibleName(/^Lưu từ \S/);
     expect((await stored(page))?.map((i) => i.id)).toEqual(["vocab:1"]);
 
     // Chấm thẻ rồi tới thẻ kanji.

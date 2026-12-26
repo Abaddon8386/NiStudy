@@ -47,11 +47,14 @@ const isStr = (v: unknown): v is string => typeof v === "string";
 const isNum = (v: unknown): v is number => typeof v === "number" && Number.isFinite(v);
 const strOrNull = (v: unknown) => (isStr(v) ? v : null);
 
+/** Chỉ nhận đường dẫn nội bộ (bắt đầu bằng một dấu /, không phải //host hay \\). */
+export const isSafeHref = (h: string) => h.startsWith("/") && !h.startsWith("//") && !h.includes("\\");
+
 /** Mục hỏng hoặc không dựng lại được câu hỏi thì bỏ. */
 export function parseMistake(v: unknown): Mistake | null {
   const o = v as Partial<Mistake> | null;
   if (!o || typeof o !== "object") return null;
-  if (!isStr(o.id) || !o.id || !isStr(o.stem) || !isStr(o.instruction) || !isStr(o.href)) return null;
+  if (!isStr(o.id) || !o.id || !isStr(o.stem) || !isStr(o.instruction) || !isStr(o.href) || !isSafeHref(o.href)) return null;
   if (o.source !== "quiz" && o.source !== "grammar" && o.source !== "mock") return null;
   if (o.stemKind !== "ja" && o.stemKind !== "vi" && o.stemKind !== "ruby" && o.stemKind !== "cloze") return null;
   if (!Array.isArray(o.options) || o.options.length < 2 || !o.options.every(isStr)) return null;

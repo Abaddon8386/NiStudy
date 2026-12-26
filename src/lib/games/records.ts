@@ -8,7 +8,8 @@ export interface GameRecords {
   reflex: Record<string, number>;
 }
 
-export const recordKey = (level: string, kind: string) => `${level}:${kind}`;
+/** Khóa kỷ lục: toàn cấp "N5:vocab" (giữ nguyên để không mất kỷ lục cũ); lọc theo bài thì thêm id bài "N5:vocab:n5-3". */
+export const recordKey = (level: string, kind: string, lessonId?: string | null) => (lessonId ? `${level}:${kind}:${lessonId}` : `${level}:${kind}`);
 export const gamesStorageKey = (userId: string) => `${GAMES_STORAGE_PREFIX}${userId}`;
 
 const isNum = (v: unknown): v is number => typeof v === "number" && Number.isFinite(v) && v >= 0;

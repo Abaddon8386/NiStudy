@@ -50,15 +50,20 @@ export function ReflexGame({
   const counts = useRef({ score: 0, wrong: 0 });
   const done = useRef(false);
   const warned = useRef(false);
+  const ids = useRef({ userId, recordId });
+  useEffect(() => {
+    ids.current = { userId, recordId };
+  }, [userId, recordId]);
+  const resultRef = useRef<HTMLHeadingElement>(null);
 
   const finish = useCallback(() => {
     if (done.current) return;
     done.current = true;
     clearTimeout(timer.current);
     const { score: s, wrong: w } = counts.current;
-    setResult({ score: s, wrong: w, ...recordReflex(userId, recordId, s) });
+    setResult({ score: s, wrong: w, ...recordReflex(ids.current.userId, ids.current.recordId, s) });
     setSaid(`Hết giờ. Bạn được ${s} điểm.`);
-  }, [userId, recordId]);
+  }, []);
 
   useEffect(() => {
     endAt.current = performance.now() + REFLEX_SECONDS * 1000;
@@ -156,6 +161,13 @@ export function ReflexGame({
     return () => window.removeEventListener("keydown", onKey);
   }, [choose, result]);
 
+  useEffect(() => {
+    if (result) resultRef.current?.focus();
+  }, [result]);
+
+  const promptPlain = q.prompt.replace(/\[[^\]]*\]/g, "");
+  const announce = paused || result ? "" : promptPlain;
+
   const secs = Math.ceil(left / 1000);
   const state = (i: number) =>
     picked === null ? undefined : i === q.correctIndex ? "right" : i === picked ? "wrong" : "muted";
@@ -183,9 +195,16 @@ export function ReflexGame({
       <p role="status" aria-live="polite" className="sr-only" data-testid="game-live">
         {said}
       </p>
+      <p aria-live="polite" className="sr-only" data-testid="reflex-announce">
+        {announce ? (
+          <>
+            Từ mới: <span lang="ja">{announce}</span>
+          </>
+        ) : null}
+      </p>
       {result ? (
         <Card tone="slab" className="mt-6 text-center" data-testid="reflex-result">
-          <h2 className="text-[28px] leading-[1.2] font-extrabold">Hết giờ!</h2>
+          <h2 ref={resultRef} tabIndex={-1} className="text-[28px] leading-[1.2] font-extrabold outline-none">Hết giờ!</h2>
           <p className="mt-2 text-[20px] font-bold tabular-nums">
             {result.score} điểm · sai {result.wrong} lần
           </p>

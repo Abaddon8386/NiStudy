@@ -78,7 +78,9 @@ export function GamesHome({ lessonId = null }: { lessonId?: string | null }) {
     };
   }, [data, level, kind, members]);
 
-  const recordId = recordKey(level, kind);
+  // Lọc theo bài: kỷ lục riêng cho bài; toàn cấp giữ khóa cũ.
+  const recordId = recordKey(level, kind, members && lesson ? lessonId : null);
+  const badLesson = Boolean(lessonId) && !lesson;
   const shell = "mx-auto w-full max-w-[760px] px-4 pt-4 pb-10 lg:px-8 lg:pt-10";
 
   if (phase.kind === "loading") {
@@ -164,7 +166,7 @@ export function GamesHome({ lessonId = null }: { lessonId?: string | null }) {
             </span>
           </Notice>
         ) : null}
-        {lessonMissing ? <Notice tone="warn">Không có bài này, đang dùng toàn bộ từ vựng.</Notice> : null}
+        {lessonMissing || badLesson ? <Notice tone="warn">Không có bài này, đang dùng toàn bộ từ vựng.</Notice> : null}
         {fallback ? <Notice tone="info">Bạn chưa học đủ từ, dùng từ trong giáo trình.</Notice> : null}
         <ul className="grid list-none grid-cols-1 gap-5 p-0 sm:grid-cols-2">
           {GAMES.map((g) => {

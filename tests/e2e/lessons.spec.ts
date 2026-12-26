@@ -199,11 +199,29 @@ test.describe("Luyện bài này (/luyen-tu?bai=)", () => {
     await expect(page.getByRole("group", { name: "Cấp độ" })).toBeVisible();
   });
 
+  test("kỷ lục tách theo bài: kỷ lục toàn cấp không hiện ở bài, kỷ lục bài không lẫn vào toàn cấp", async ({ page }) => {
+    await setup(page);
+    await page.goto("/luyen-tu");
+    await expect(page.locator('[data-game="reflex"]')).toBeVisible({ timeout: 15_000 });
+    // Id người dùng suy từ khóa onboarded của phiên giả.
+    const uid = await page.evaluate(() => Object.keys(localStorage).find((x) => x.startsWith("nihongo:onboarded:"))?.slice("nihongo:onboarded:".length) ?? "");
+    expect(uid).not.toBe("");
+    await page.evaluate((u) => localStorage.setItem(`nihongo:games:${u}`, JSON.stringify({ match: {}, reflex: { "N5:vocab": 9 } })), uid);
+    await page.goto("/luyen-tu");
+    await expect(page.locator('[data-game="reflex"]')).toContainText("Kỷ lục: 9 điểm", { timeout: 15_000 });
+    await page.goto("/luyen-tu?bai=n5-2");
+    await expect(page.getByTestId("lesson-filter")).toBeVisible({ timeout: 15_000 });
+    await expect(page.locator('[data-game="reflex"]')).toContainText("Chưa có kỷ lục");
+  });
+
   test("tham số sai thì bỏ qua, bài không tồn tại thì báo", async ({ page }) => {
     await setup(page);
     await page.goto("/luyen-tu?bai=xyz");
     await expect(page.getByRole("heading", { level: 1, name: "Luyện từ" })).toBeVisible({ timeout: 15_000 });
     await expect(page.getByTestId("lesson-filter")).toHaveCount(0);
+    await expect(page.getByText("Không có bài này, đang dùng toàn bộ từ vựng.")).toBeVisible({ timeout: 15_000 });
+    await page.goto("/luyen-tu?bai=n9-999");
+    await expect(page.getByText("Không có bài này, đang dùng toàn bộ từ vựng.")).toBeVisible({ timeout: 15_000 });
     await page.goto("/luyen-tu?bai=n5-9");
     await expect(page.getByText("Không có bài này, đang dùng toàn bộ từ vựng.")).toBeVisible({ timeout: 15_000 });
   });

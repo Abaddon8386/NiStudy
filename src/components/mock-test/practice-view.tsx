@@ -9,6 +9,7 @@ import { mistakeFromMock, recordMistakes } from "@/lib/mistakes";
 import { LISTEN_MAX_PLAYS, allQuestions, practiceLabel, type MockQuestion, type MockTest } from "@/lib/mock-test";
 import { Button } from "@/ui/Button";
 import { Card } from "@/ui/Card";
+import { Notice } from "@/ui/Notice";
 import { Ruby } from "@/ui/Ruby";
 import { ToggleChip } from "@/ui/ToggleChip";
 import { ListeningPlayer } from "./listening-player";
@@ -19,7 +20,7 @@ import "./mock-test.css";
  * Bài luyện phần yếu sau thi thử: các câu của một phần, báo đúng/sai ngay, không đồng hồ.
  * Không ghi lịch sử thi thử, không XP; câu sai vào danh sách ôn lại như các nơi khác.
  */
-export function PracticeView({ test, onAgain, onBack }: { test: MockTest; onAgain: () => void; onBack: () => void }) {
+export function PracticeView({ test, onAgain, onBack }: { test: MockTest; onAgain: () => Promise<boolean>; onBack: () => void }) {
   const section = test.sections[0];
   const questions = allQuestions(test);
   const userId = useCurrentUserId();
@@ -27,6 +28,8 @@ export function PracticeView({ test, onAgain, onBack }: { test: MockTest; onAgai
   const [showRuby, setShowRuby] = useState(() => readFlag(FURIGANA_KEY, true));
   const [plays, setPlays] = useState<Record<string, number>>({});
   const [result, setResult] = useState<{ correct: number; total: number } | null>(null);
+  const [againBusy, setAgainBusy] = useState(false);
+  const [againFailed, setAgainFailed] = useState(false);
 
   const view = (q: MockQuestion, answered: boolean): ChoiceView => {
     const passage = q.groupId ? section.passages.find((p) => p.id === q.groupId) : undefined;
@@ -78,7 +81,23 @@ export function PracticeView({ test, onAgain, onBack }: { test: MockTest; onAgai
           <p className="text-base text-ink-2">Bài luyện không tính vào lịch sử thi thử.</p>
         </Card>
         <div className="flex flex-col gap-3">
-          <Button variant="lift" size="lg" onClick={onAgain}>
+          {againFailed ? <Notice tone="error">Chưa dựng được bài luyện, cần kết nối mạng. Thử lại sau nhé.</Notice> : null}
+          <Button
+            variant="lift"
+            size="lg"
+            data-testid="practice-again"
+            loading={againBusy}
+            onClick={() => {
+              setAgainBusy(true);
+              setAgainFailed(false);
+              void onAgain().then((ok) => {
+                if (!ok) {
+                  setAgainFailed(true);
+                  setAgainBusy(false);
+                }
+              });
+            }}
+          >
             Luyện bộ khác
           </Button>
           {mistakeCount > 0 ? (

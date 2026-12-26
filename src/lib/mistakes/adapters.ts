@@ -12,7 +12,9 @@ const QUIZ_INSTRUCTION: Record<QuizQuestion["type"], string> = {
   "kanji-hanviet": "Âm Hán Việt của chữ này?",
 };
 
-export function mistakeFromQuiz(q: QuizQuestion): MistakeInput {
+/** Câu nghe-chọn-nghĩa không dựng lại được nếu thiếu âm thanh (stem sẽ lộ chữ và cách đọc) nên bỏ (null). */
+export function mistakeFromQuiz(q: QuizQuestion): MistakeInput | null {
+  if (q.type === "listen-meaning") return null;
   return {
     id: `quiz:${q.cardId}:${q.type}`,
     source: "quiz",

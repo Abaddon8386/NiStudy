@@ -40,6 +40,7 @@ export function SavedList() {
     let live = true;
     loadSavedExamples(ids).then((m) => {
       if (!live) return;
+      if (m === null) return;
       setTried((t) => new Set([...t, ...ids]));
       if (m.size > 0) setExamples((prev) => new Map([...prev, ...m]));
     });
