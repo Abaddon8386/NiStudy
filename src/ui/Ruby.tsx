@@ -21,7 +21,8 @@ function renderPiece(p: Piece, i: number, hide: boolean, slot: ReactNode, onLook
     onLookup ? (
       <span
         role="button"
-        tabIndex={0}
+        // -1 mặc định: nhóm cha (use-roving-ruby) đặt đúng một cụm tabindex=0 cho cả bài.
+        tabIndex={-1}
         aria-haspopup="dialog"
         className="ruby-hit"
         onClick={(e) => {

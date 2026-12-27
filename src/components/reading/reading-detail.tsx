@@ -9,6 +9,7 @@ import { EmptyState } from "@/ui/EmptyState";
 import { Notice } from "@/ui/Notice";
 import { Ruby, type LookupTarget } from "@/ui/Ruby";
 import { useWordLookup } from "../lookup/lookup-sheet";
+import { useRovingRuby } from "../lookup/use-roving-ruby";
 import { Fold } from "@/ui/Fold";
 import { LessonHero, heroButtonVariant } from "@/ui/LessonHero";
 import { ToggleChip } from "@/ui/ToggleChip";
@@ -144,6 +145,7 @@ function Body({ passage, prev, next }: { passage: ReadingPassage; prev: ReadingL
   const [showRuby, setShowRuby] = useState(() => readFlag(FURIGANA_KEY, true));
   const [showVi, setShowVi] = useState(() => readFlag(TRANSLATION_KEY, false));
   const { onLookup, sheet } = useWordLookup();
+  const { ref: rovingRef, props: rovingProps, hint: rovingHint } = useRovingRuby();
 
   return (
     <main id="noi-dung" tabIndex={-1} className={wrap}>
@@ -184,7 +186,13 @@ function Body({ passage, prev, next }: { passage: ReadingPassage; prev: ReadingL
         </div>
         <p className="mt-2 text-[14px] text-ink-2">Chạm vào chữ có furigana để tra nghĩa. Nút Dịch hiện bản dịch của từng câu.</p>
 
-        <section aria-label="Nội dung bài đọc" className="mt-6 flex flex-col gap-4">
+        <section
+          ref={rovingRef}
+          {...rovingProps}
+          aria-label="Nội dung bài đọc"
+          className="mt-6 flex flex-col gap-4"
+        >
+          {rovingHint}
           {passage.paragraphs.map((para, pi) => (
             <Card key={pi} tone="sand" className="flex flex-col gap-1 lg:p-5">
               {para.map((s, si) => (

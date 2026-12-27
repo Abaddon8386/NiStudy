@@ -6,6 +6,7 @@ import { Button } from "@/ui/Button";
 import { Notice } from "@/ui/Notice";
 import { Ruby } from "@/ui/Ruby";
 import { useWordLookup } from "../lookup/lookup-sheet";
+import { useRovingRuby } from "../lookup/use-roving-ruby";
 import { Fold } from "@/ui/Fold";
 import { LessonHero, heroButtonVariant } from "@/ui/LessonHero";
 import { SpeedChips } from "@/ui/SpeedChips";
@@ -63,6 +64,7 @@ export function ListeningBody({
   const [playing, setPlaying] = useState(false);
   const [current, setCurrent] = useState(-1);
   const { onLookup, sheet } = useWordLookup();
+  const { ref: rovingRef, props: rovingProps, hint: rovingHint } = useRovingRuby();
   const alive = useRef(true);
   const playingRef = useRef(false);
 
@@ -242,7 +244,15 @@ export function ListeningBody({
           />
         </div>
 
-        <section id="ls-transcript" aria-label="Lời thoại" hidden={!transcriptShown} className="mt-6">
+        <section
+          id="ls-transcript"
+          ref={rovingRef}
+          {...rovingProps}
+          aria-label="Lời thoại"
+          hidden={!transcriptShown}
+          className="mt-6"
+        >
+          {rovingHint}
           {transcriptShown && showRuby ? <p className="mb-3 text-[14px] text-ink-2">Chạm vào chữ có furigana để tra nghĩa.</p> : null}
           {transcriptShown
             ? passage.paragraphs.map((para, pi) => {

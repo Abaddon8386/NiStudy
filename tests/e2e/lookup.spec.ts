@@ -290,6 +290,61 @@ test.describe("Chạm từ", () => {
     await expect(h).toBeFocused();
   });
 
+  test("bàn phím: roving tabindex, một cụm tabindex=0 cho cả bài, mũi tên/End chuyển cụm, Tab đi ra khỏi vùng", async ({ page }) => {
+    await setup(page);
+    await page.goto("/doc/doc-a");
+    const hits = page.locator(".ruby-hit");
+    const zero = page.locator('.ruby-hit[tabindex="0"]');
+    await expect(hits.first()).toBeVisible();
+    expect(await hits.count()).toBeGreaterThan(2);
+    await expect(zero).toHaveCount(1);
+    await expect(hits.first()).toHaveAttribute("tabindex", "0");
+    await page.getByRole("button", { name: "Bản dịch" }).focus();
+    await page.keyboard.press("Tab");
+    await expect(hits.first()).toBeFocused();
+    await page.keyboard.press("ArrowRight");
+    await expect(hits.nth(1)).toBeFocused();
+    await expect(zero).toHaveCount(1);
+    await expect(hits.nth(1)).toHaveAttribute("tabindex", "0");
+    await page.keyboard.press("End");
+    await expect(hits.last()).toBeFocused();
+    await page.keyboard.press("ArrowRight");
+    await expect(hits.last()).toBeFocused();
+    await page.keyboard.press("Home");
+    await expect(hits.first()).toBeFocused();
+    await page.keyboard.press("End");
+    await page.keyboard.press("Enter");
+    await expect(sheet(page)).toBeVisible();
+    await page.keyboard.press("Escape");
+    await expect(sheet(page)).toBeHidden();
+    await expect(hits.last()).toBeFocused();
+    await page.keyboard.press("Tab");
+    expect(await page.evaluate(() => document.activeElement?.classList.contains("ruby-hit"))).toBe(false);
+    // Shift+Tab quay lại đúng cụm gần nhất.
+    await page.keyboard.press("Shift+Tab");
+    await expect(hits.last()).toBeFocused();
+    // Tắt furigana: Ruby render lại, vẫn đúng một tabindex=0.
+    await page.getByRole("button", { name: "Furigana" }).click();
+    await expect(page.locator("ruby")).toHaveCount(0);
+    await expect(zero).toHaveCount(1);
+  });
+
+  test("bài nghe: roving tabindex trong lời thoại sau khi hiện", async ({ page }) => {
+    await setup(page);
+    await page.goto("/nghe/nghe-a");
+    await page.getByRole("button", { name: "Lời thoại" }).click();
+    const hits = page.locator(".ruby-hit");
+    await expect(hits.first()).toBeVisible();
+    await expect(page.locator('.ruby-hit[tabindex="0"]')).toHaveCount(1);
+    await hits.first().focus();
+    if ((await hits.count()) > 1) {
+      await page.keyboard.press("End");
+      await expect(hits.last()).toBeFocused();
+      await expect(page.locator('.ruby-hit[tabindex="0"]')).toHaveCount(1);
+      await expect(hits.last()).toHaveAttribute("tabindex", "0");
+    }
+  });
+
   test("bấm ra ngoài bảng thì đóng; chạm cụm không làm hiện bản dịch câu, nút Dịch vẫn hoạt động", async ({ page }) => {
     await setup(page);
     await page.goto("/doc/doc-a");
