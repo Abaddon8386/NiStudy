@@ -1,6 +1,7 @@
 import { buildLessons, lessonCardIds, type Lesson, type LessonCardRef, type LessonLevel } from "@/lib/lessons";
 import { createClient } from "@/lib/supabase/client";
 import { fetchAllPages } from "./fetch-all";
+import { createTtlCache } from "./ttl-cache";
 
 /** Quá hạn này coi là mất mạng (như thống kê và trắc nghiệm, FR-26). */
 export const LESSONS_LOAD_TIMEOUT_MS = 10_000;
@@ -42,8 +43,10 @@ async function withTimeout<T>(work: Promise<T>): Promise<T> {
   }
 }
 
-/** Thẻ published kanji/vocab/grammar của cả hai cấp (id, loại, cấp, sort_order). */
-export async function fetchLessonCards(): Promise<LessonCardRef[]> {
+/** Nội dung published hầu như không đổi trong phiên: giữ kết quả thành công 30 phút. */
+const LESSON_CARDS_TTL_MS = 30 * 60 * 1000;
+
+async function fetchLessonCardsUncached(): Promise<LessonCardRef[]> {
   const db = createClient();
   return fetchAllPages<LessonCardRef>((a, b) =>
     db
@@ -55,6 +58,21 @@ export async function fetchLessonCards(): Promise<LessonCardRef[]> {
       .order("id")
       .range(a, b),
   );
+}
+
+// Cache theo module: chỉ chứa nội dung chung (không cá nhân) nên đăng xuất/đổi tài khoản không ảnh hưởng.
+// Không cache `card_states` (fetchLearned) vì đổi mỗi khi ôn.
+// Timeout nằm trong fetcher: request treo thì promise trong cache cũng hỏng và bị xóa, không kẹt 30 phút.
+const lessonCardsCache = createTtlCache(() => withTimeout(fetchLessonCardsUncached()), LESSON_CARDS_TTL_MS);
+
+/** Thẻ published kanji/vocab/grammar của cả hai cấp (id, loại, cấp, sort_order); có cache. */
+export function fetchLessonCards(): Promise<LessonCardRef[]> {
+  return lessonCardsCache.get();
+}
+
+/** Chỉ cho test: xóa cache thẻ bài. */
+export function __resetLessonCardsCache(): void {
+  lessonCardsCache.reset();
 }
 
 async function fetchLearned(userId: string): Promise<Set<string>> {
