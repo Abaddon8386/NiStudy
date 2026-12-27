@@ -54,6 +54,23 @@ const ROWS = [
     ],
     paragraphs: [[{ speaker: "a", ja: "百円です。", ruby: "百円[ひゃくえん]です。", vi: "Một trăm yên ạ." }]],
   },
+  {
+    ...base,
+    id: "nghe-b",
+    kind: "listening",
+    title: "Bài nghe B",
+    scene_vi: "Cảnh.",
+    speakers: [
+      { id: "a", name: "てんいん", name_vi: "Nhân viên" },
+      { id: "b", name: "ミン", name_vi: "Minh" },
+    ],
+    paragraphs: [
+      [
+        { speaker: "a", ja: "学生の猫です。", ruby: "学生[がくせい]の 猫[ねこ]です。", vi: "Mèo của sinh viên." },
+        { speaker: "b", ja: "来週来ます。", ruby: "来週[らいしゅう] 来[き]ます。", vi: "Tuần sau đến." },
+      ],
+    ],
+  },
 ];
 
 const VOCAB = [
@@ -329,20 +346,56 @@ test.describe("Chạm từ", () => {
     await expect(zero).toHaveCount(1);
   });
 
-  test("bài nghe: roving tabindex trong lời thoại sau khi hiện", async ({ page }) => {
+  test("bài nghe: roving tabindex qua nhiều câu, mũi tên/Home/End, Enter/Escape, ẩn rồi hiện lại", async ({ page }) => {
     await setup(page);
-    await page.goto("/nghe/nghe-a");
-    await page.getByRole("button", { name: "Lời thoại" }).click();
+    await page.goto("/nghe/nghe-b");
+    const toggle = page.getByRole("button", { name: "Lời thoại" });
+    await toggle.click();
     const hits = page.locator(".ruby-hit");
+    const zero = page.locator('.ruby-hit[tabindex="0"]');
     await expect(hits.first()).toBeVisible();
-    await expect(page.locator('.ruby-hit[tabindex="0"]')).toHaveCount(1);
+    const count = await hits.count();
+    expect(count).toBeGreaterThanOrEqual(3);
+    // Ít nhất 2 câu khác nhau có cụm furigana.
+    const sentenceIds = await hits.evaluateAll((els) => els.map((e) => e.closest('[id^="ls-"]')?.id ?? ""));
+    expect(new Set(sentenceIds).size).toBeGreaterThanOrEqual(2);
+    expect(sentenceIds[0]).not.toBe(sentenceIds[count - 1]);
+    await expect(zero).toHaveCount(1);
+    await expect(hits.first()).toHaveAttribute("tabindex", "0");
+
     await hits.first().focus();
-    if ((await hits.count()) > 1) {
-      await page.keyboard.press("End");
-      await expect(hits.last()).toBeFocused();
-      await expect(page.locator('.ruby-hit[tabindex="0"]')).toHaveCount(1);
-      await expect(hits.last()).toHaveAttribute("tabindex", "0");
-    }
+    await page.keyboard.press("ArrowRight");
+    await expect(hits.nth(1)).toBeFocused();
+    await expect(zero).toHaveCount(1);
+    await expect(hits.nth(1)).toHaveAttribute("tabindex", "0");
+    // Đi qua ranh giới câu: tìm cụm đầu tiên thuộc câu sau.
+    const firstOfNext = sentenceIds.findIndex((id) => id !== sentenceIds[0]);
+    expect(firstOfNext).toBeGreaterThan(0);
+    for (let i = 1; i < firstOfNext; i++) await page.keyboard.press("ArrowRight");
+    await expect(hits.nth(firstOfNext)).toBeFocused();
+    await expect(zero).toHaveCount(1);
+    await expect(hits.nth(firstOfNext)).toHaveAttribute("tabindex", "0");
+
+    await page.keyboard.press("End");
+    await expect(hits.last()).toBeFocused();
+    await expect(hits.last()).toHaveAttribute("tabindex", "0");
+    await page.keyboard.press("Home");
+    await expect(hits.first()).toBeFocused();
+    await expect(zero).toHaveCount(1);
+
+    await page.keyboard.press("End");
+    await page.keyboard.press("Enter");
+    await expect(sheet(page)).toBeVisible();
+    await page.keyboard.press("Escape");
+    await expect(sheet(page)).toBeHidden();
+    await expect(hits.last()).toBeFocused();
+
+    // Ẩn rồi hiện lại lời thoại: vẫn đúng một tabindex=0.
+    await toggle.click();
+    await expect(hits).toHaveCount(0);
+    await toggle.click();
+    await expect(hits.first()).toBeVisible();
+    await expect(zero).toHaveCount(1);
   });
 
   test("bấm ra ngoài bảng thì đóng; chạm cụm không làm hiện bản dịch câu, nút Dịch vẫn hoạt động", async ({ page }) => {
