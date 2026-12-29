@@ -49,6 +49,7 @@ Mã trong ngoặc là mã commit ngắn. Nguồn: lịch sử commit và nhật 
 - Thi thử, kaiwa, ghi âm/shadowing lấy người dùng từ phiên đang giữ trong app, nên vẫn lưu đúng khi mất mạng và token hết hạn (6d08063, d0d0b76).
 - XP ôn thẻ tính mỗi thẻ tối đa một lần trong một ngày học: bấm "Quên" rồi gặp lại thẻ trong cùng phiên không được cộng thêm. Tổng XP của tài khoản cũ giảm một lần khi cập nhật. Màn tổng kết phiên đếm XP theo số thẻ (197d05f, migration `20261225000001_xp_per_card_day.sql`).
 - Trang bài đọc trên máy tính: nút Dịch và nút loa nằm ngay sau câu thay vì ở mép phải, hàng câu gọn hơn (82d0814).
+- Câu "Bạn đã học hết nội dung N4 hiện có" chỉ còn ở màn hết thẻ, không lặp lại mỗi ngày ở màn "Hôm nay ôn" và tổng kết.
 
 ### Sửa
 - Mất mạng khi token hết hạn: chỉ vào chế độ offline khi còn phiên đang làm mới; đăng xuất offline xóa dữ liệu và cookie phiên (d0d0b76).
@@ -59,6 +60,7 @@ Mã trong ngoặc là mã commit ngắn. Nguồn: lịch sử commit và nhật 
 - Hàng nút chấm điểm dính ở đáy trên điện thoại (d0d0b76).
 - Các e2e chập chờn: chờ dấu đăng nhập, chờ font trước khi đo khoảng cách nhãn (1492167, 5479427).
 - Trang chính để mở qua ranh giới ngày học (04:00) tự tải lại số liệu ngày mới (f944f05).
+- Bấm "Ôn tiếp" khi bộ nhớ trên máy ghi chậm không còn mở lại phiên vừa xong và chấm thẻ cuối lần hai.
 
 ### Bảo mật
 - Thẻ chưa published bị từ chối ở máy chủ khi gửi lượt ôn (de2991f).

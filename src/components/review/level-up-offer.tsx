@@ -12,10 +12,11 @@ export interface LevelOfferState {
 }
 
 /**
- * Đề nghị chuyển cấp khi hết thẻ mới mọi loại (FR-06, UC-03 5a). N5: nút "Chuyển sang N4"; N4: chỉ báo đã học hết.
+ * Đề nghị chuyển cấp khi hết thẻ mới mọi loại (FR-06, UC-03 5a). N5: nút "Chuyển sang N4"; N4: chỉ báo đã học hết,
+ * và chỉ ở màn hết thẻ (`explainDone`) để không lặp lại mỗi ngày.
  * Đổi cấp xong thì tải cứng `/on-tap` để hàng chờ lấy thẻ N4.
  */
-export function LevelUpOffer({ offer }: { offer: LevelOfferState | null }) {
+export function LevelUpOffer({ offer, explainDone = false }: { offer: LevelOfferState | null; explainDone?: boolean }) {
   const [saving, setSaving] = useState(false);
   const [failed, setFailed] = useState(false);
   const [done, setDone] = useState(false);
@@ -23,6 +24,7 @@ export function LevelUpOffer({ offer }: { offer: LevelOfferState | null }) {
   if (!offer || !offer.exhausted) return null;
 
   if (offer.level === "N4") {
+    if (!explainDone) return null;
     return (
       <Card tone="slab" data-testid="level-offer">
         <p className="text-base">Bạn đã học hết nội dung N4 hiện có. Thẻ đã học vẫn đến hạn để ôn.</p>

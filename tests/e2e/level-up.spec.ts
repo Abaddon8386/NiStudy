@@ -67,6 +67,18 @@ test.describe("đề nghị chuyển cấp (FR-06)", () => {
     expect((await axe(page)).violations.map((v) => v.id)).toEqual([]);
   });
 
+  test("N4 còn thẻ đến hạn, hết thẻ mới: Hôm nay ôn và tổng kết không lặp câu đã học hết", async ({ page }) => {
+    await open(page, ONE_DUE, "N4");
+    await expect(page.getByTestId("review-start")).toBeVisible();
+    await expect(page.getByTestId("level-offer")).toHaveCount(0);
+    await beginReview(page);
+    await page.keyboard.press("Space");
+    await expect(page.getByRole("button", { name: /^Nhớ/ })).toBeVisible();
+    await page.keyboard.press("3");
+    await expect(page.getByRole("heading", { name: "Xong rồi." })).toBeVisible();
+    await expect(page.getByTestId("level-offer")).toHaveCount(0);
+  });
+
   test("còn thẻ mới chưa học: không có đề nghị", async ({ page }) => {
     await open(page, { ...EMPTY, new_candidates: sample.new_candidates.slice(0, 1) });
     await beginReview(page);

@@ -31,7 +31,7 @@ export function ReviewEmpty({ levelOffer = null }: { levelOffer?: LevelOfferStat
           </div>
         }
       />
-      <LevelUpOffer offer={levelOffer} />
+      <LevelUpOffer offer={levelOffer} explainDone />
       <section aria-labelledby="empty-next">
         <h2 id="empty-next" className="text-[14px] font-bold text-ink-2">
           Luyện thêm trong lúc chờ

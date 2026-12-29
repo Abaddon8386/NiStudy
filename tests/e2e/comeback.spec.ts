@@ -113,6 +113,24 @@ test.describe("quay lại sau khi nghỉ", () => {
     await expect(page.getByTestId("comeback")).toBeVisible();
   });
 
+  test("lệnh xóa snapshot bị treo: Ôn tiếp không khôi phục phiên vừa xong", async ({ page }) => {
+    // Lệnh xóa ở store "session" không bao giờ xong (IndexedDB chậm hơn hạn chờ): snapshot còn thẻ cuối vẫn nằm đó.
+    await page.addInitScript(() => {
+      const original = IDBObjectStore.prototype.delete;
+      IDBObjectStore.prototype.delete = function (this: IDBObjectStore, key: IDBValidKey | IDBKeyRange) {
+        if (this.name !== "session") return original.call(this, key);
+        return new Promise(() => {}) as unknown as IDBRequest<undefined>;
+      };
+    });
+    await open(page, queueWith(80));
+    await page.getByRole("button", { name: "Ôn 30 thẻ trước" }).click();
+    await gradeAll(page, 30);
+    await expect(page.getByRole("heading", { name: "Xong rồi." })).toBeVisible();
+    await page.getByRole("button", { name: "Ôn tiếp" }).click();
+    await expect(page.getByTestId("comeback")).toBeVisible({ timeout: 10_000 }); // gồm tối đa 3s chờ chuỗi ghi
+    await expect(flip(page)).toHaveCount(0);
+  });
+
   test("ôn bớt rồi tải lại giữa phiên: cuối phiên vẫn có Ôn tiếp", async ({ page }) => {
     await open(page, queueWith(80));
     await page.getByRole("button", { name: "Ôn 30 thẻ trước" }).click();

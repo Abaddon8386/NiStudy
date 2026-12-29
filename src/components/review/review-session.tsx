@@ -14,6 +14,7 @@ import { useCurrentUserId } from "@/components/auth/current-user";
 import { dismissRejected, getOutbox, settleOutboxBeforeLoad, useOutboxFailing, usePendingCount, useRejectedCount, useUnpersistedCount } from "@/lib/learning/outbox";
 import { deleteSnapshot, loadSnapshot, saveSnapshot } from "@/lib/offline/db";
 import { useOnline } from "@/lib/offline/network-status";
+import { isSessionDone, markSessionDone, queueSnapshotOp, waitSnapshotOps } from "@/lib/offline/snapshot-queue";
 import { ExitLink } from "@/ui/ExitLink";
 import { NoVoiceHint } from "@/ui/NoVoiceHint";
 import { speak, speechTextForCard, useAutoSpeak, useJapaneseVoice } from "@/lib/speech";
@@ -90,8 +91,6 @@ export function ReviewSession() {
   const owner = useRef<string | null>(null);
   const studyDay = useRef<string>("");
   const busy = useRef(false);
-  // Chuỗi ghi/xóa snapshot nền: "Ôn tiếp" chờ chuỗi này xong để không khôi phục snapshot cũ của phiên vừa xong.
-  const snapOps = useRef<Promise<unknown>>(Promise.resolve());
   const [gradeError, setGradeError] = useState(false);
   const flipBtn = useRef<HTMLButtonElement>(null);
   const backRef = useRef<HTMLDivElement>(null);
@@ -126,16 +125,17 @@ export function ReviewSession() {
     // Tiếp tục phiên đã lưu (cùng tài khoản, cùng ngày học, chưa xong), kể cả khi offline (FR-28).
     if (userId) {
       try {
-        await Promise.race([snapOps.current, new Promise((r) => setTimeout(r, 3000))]);
+        await waitSnapshotOps();
         const snap = await loadSnapshot(userId);
-        if (canResume(snap, userId, today)) {
+        // Lệnh xóa của phiên vừa xong có thể còn chậm: không khôi phục lại phiên đó.
+        if (canResume(snap, userId, today) && !isSessionDone(snap.sessionId)) {
           sessionId.current = snap.sessionId;
           studyDay.current = snap.studyDate;
           setLimited(snap.limited === true);
           setLoad({ kind: "ready", session: snap.state });
           return;
         }
-        if (snap) await deleteSnapshot(userId); // khác ngày hoặc đã xong: bỏ
+        if (snap) queueSnapshotOp(() => deleteSnapshot(userId)); // khác ngày hoặc đã xong: bỏ, không chờ
       } catch (e) {
         console.warn("review: không đọc được phiên đã lưu", e);
       }
@@ -168,9 +168,8 @@ export function ReviewSession() {
     setLimited(limit);
     setLoad({ kind: "ready", session: s0 });
     if (userId) {
-      saveSnapshot({ userId, sessionId: sessionId.current, studyDate: studyDay.current, state: s0, limited: limit }).catch((e) =>
-        console.warn("review: không lưu được phiên", e),
-      );
+      const snap = { userId, sessionId: sessionId.current, studyDate: studyDay.current, state: s0, limited: limit };
+      queueSnapshotOp(() => saveSnapshot(snap));
     }
   }, [load, setLimited]);
 
@@ -258,14 +257,13 @@ export function ReviewSession() {
         const day = studyDay.current;
         const sid = sessionId.current;
         const lim = limitedRef.current;
-        snapOps.current = snapOps.current.then(() =>
-          persisted
-            .then(() =>
-              isFinished(next)
-                ? deleteSnapshot(userId)
-                : saveSnapshot({ userId, sessionId: sid, studyDate: day, state: next, limited: lim }),
-            )
-            .catch((e) => console.warn("review: không lưu được phiên", e)),
+        if (isFinished(next)) markSessionDone(sid);
+        queueSnapshotOp(() =>
+          persisted.then(() =>
+            isFinished(next)
+              ? deleteSnapshot(userId)
+              : saveSnapshot({ userId, sessionId: sid, studyDate: day, state: next, limited: lim }),
+          ),
         );
         setPreviews(null);
         setFlipped(false);
